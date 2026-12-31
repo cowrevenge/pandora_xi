@@ -24,7 +24,7 @@ void menu_sortyn_fn_102225b0(void *self, uint32_t in_eax, uintptr_t in_edx, uint
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_101f33a0_v144 *ecx;
+    struct o_101f33a0_v150 *ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t10;

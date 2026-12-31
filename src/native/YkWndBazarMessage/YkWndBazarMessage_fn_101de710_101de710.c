@@ -9,7 +9,7 @@ void YkWndBazarMessage_fn_101de710(struct o_101dce20_v41 *param_1, uintptr_t in_
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    param_1->f_0 = (struct o_n16511 *)c_10338ed4;
+    param_1->f_0 = (struct o_n17391 *)c_10338ed4;
     if (param_1->f_8 != 0)
     {
         (XI_AT(-12) operator_delete(in_eax, &pnx_callee_eax, &pnx_callee_ecx));

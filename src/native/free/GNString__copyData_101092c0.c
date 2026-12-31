@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101092c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "GNString__copyData_101092c0.h"
+#include "GNHeap_free_filled_10108600.h"
 #include "GNString_Empty_101094d0.h"
 #include "GNString__expand_101091d0.h"
 #include "GNString_set__rec_const_10109100.h"
 
 uint32_t GNString__copyData(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -94,12 +98,12 @@ L_10109311: ;
         *out_ecx = t8;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t9 = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t8));
+        t9 = GNHeap_free_filled(0u, t8, in_df, in_ebx, edi, 0u, esi, in_ebx, edi, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t10 = (*out_ecx);
         t11 = (*out_edx);
         *out_edx = t11;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t12 = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        t12 = GNHeap_free_filled(0u, esi, in_df, in_ebx, edi, 0u, esi, in_ebx, edi, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t13 = (*out_edx);
         eax = t12;
         edx = t13;

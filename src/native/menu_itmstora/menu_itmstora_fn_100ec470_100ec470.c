@@ -1,20 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ec470.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ec470 */
+#define XI_TYPED
 #include "menu_itmstora_fn_100ec470_100ec470.h"
 
-uint32_t menu_itmstora_fn_100ec470()
+uintptr_t menu_itmstora_fn_100ec470(void)
 {
-uint32_t eax;
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
+    uintptr_t eax;
+    if (g_104dfd98 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100ec485;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (104598)) < 0x1eu) goto L_100ec485;
-    return (eax & 0xffffff00u) | 1u;
-L_100ec485: ;
-    return eax & 0xffffff00u;
+    eax = g_104dfd98;
+    if (((struct o_10014220_v6 *)eax)->f_19896 < 0x1eu)
+    {
+        goto L_100ec485;
+    }
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_100ec485:;
+    return (uint32_t)eax & 0xffffff00u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_itmstora_fn_100ec470() ((uint32_t)(uintptr_t)menu_itmstora_fn_100ec470())

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10248b00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sound_thread_proc_inner_step_inner_step_a_10248b00.h"
+#include "sound_stream_thread_shared_step_10248920.h"
 #include "sound_stream_thread_shared_step_a_10246900.h"
 
 void sound_thread_proc_inner_step_inner_step_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
@@ -105,7 +106,7 @@ E_10248b47:
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
         *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        pnx_gcall_at(pnx_esp, 0x10248920u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))), (uint32_t)(uintptr_t)(in_esi));
+        sound_stream_thread_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) == 0u)

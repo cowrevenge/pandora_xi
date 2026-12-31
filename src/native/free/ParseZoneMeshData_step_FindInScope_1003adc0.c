@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003adc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ParseZoneMeshData_step_FindInScope_1003adc0.h"
+#include "fn_10312980_10312980.h"
 #include "CMoResource_FindInScope_10072430.h"
 #include "TexMgr_GetField8_1003aab0.h"
 
@@ -47,7 +48,7 @@ L_1003adf1: ;
     *out_ecx = ecx;
     *out_edx = esi + 0x48u;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t2 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi + 0x48u), (uint32_t)(uintptr_t)(arg1 + 8u), 8u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t2 = fn_10312980(esi + 0x48u, arg1 + 8u, 8u, 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 != 0u)

@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10135300 */
 #define XI_TYPED
 #include "CTkInspect_item_row_is_valid_step_Set_b_10135300.h"
+#include "YkWndListItem_Set_101f4b20.h"
 
 /* not converted yet: get_font_by_index */
 #ifdef XI_JUDGE32
@@ -8,13 +9,6 @@
 #define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
 #else
 extern void get_font_by_index(uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: YkWndListItem_Set */
-#ifdef XI_JUDGE32
-#include "YkWndListItem_Set_101f4b20.h"
-#define YkWndListItem_Set(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(YkWndListItem_Set)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-extern uintptr_t YkWndListItem_Set(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
 uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10135300_1 *self, struct o_10130c00_2 *arg1, uintptr_t in_edx, uintptr_t in_esi, struct o_10135300_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -49,7 +43,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
     uint32_t t25;
     uint32_t t26;
     uintptr_t t27;
-    struct o_10130c00_v52 **t28;
+    struct o_10130c00_v51 **t28;
     uintptr_t t29;
     uintptr_t t3;
     uintptr_t t30;
@@ -317,16 +311,16 @@ E_10135300:;
     }
 E_101353b1:;
     *out_eax = eax;
-    t25 = ((uint32_t)YkWndListItem_Set((uintptr_t)arg1, 0x80808080u, 0u, 0x40u, loc_c, edx, out_edx));
+    t25 = (uint32_t)YkWndListItem_Set((struct o_101f4b20_0 *)arg1, 0x80808080u, 0u, 0x40u, loc_c, edx, out_edx);
     t26 = (uint32_t)(*out_ecx);
     t27 = (*out_edx);
     *out_edx = t27;
-    t28 = (get_font_by_index(4u, out_eax), ((struct o_10130c00_v52 **)(*out_eax)));
+    t28 = (get_font_by_index(4u, out_eax), ((struct o_10130c00_v51 **)(*out_eax)));
     t29 = (*out_edx);
     t30 = (*t28)->f_2e4;
     *out_eax = (uintptr_t)(*t28);
     t31 = (uintptr_t)(*t28);
-    t32 = ((uint32_t)YkWndListItem_Set((uintptr_t)arg1, 0x80808080u, 1u, 0x41u, t30, t29, out_edx));
+    t32 = (uint32_t)YkWndListItem_Set((struct o_101f4b20_0 *)arg1, 0x80808080u, 1u, 0x41u, t30, t29, out_edx);
     arg1->f_4c = 0u;
     arg1->f_48 = 0xffffffffu;
     *out_esi = in_esi;
@@ -335,7 +329,6 @@ E_101353b1:;
 }
 
 #undef get_font_by_index
-#undef YkWndListItem_Set
 #undef l_4
 #undef l_c
 

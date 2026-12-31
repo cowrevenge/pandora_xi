@@ -9,14 +9,14 @@ void D3DX_alloc_funny_pointers(uint32_t pnx_entry, uintptr_t in_ebx, uintptr_t i
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_1000b3f0_v38 **)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10071d80_3 **)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_1c;
     uint32_t l_18;
     uint32_t l_10;
-    struct o_1000b3f0_v38 *l_c;
+    struct o_10071d80_3 *l_c;
     uint32_t l_8;
     uint32_t l_4;
 #endif
@@ -47,7 +47,7 @@ void D3DX_alloc_funny_pointers(uint32_t pnx_entry, uintptr_t in_ebx, uintptr_t i
     {
         case 1:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_1000b3f0_v38 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10071d80_3 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = (uintptr_t)machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -60,7 +60,7 @@ void D3DX_alloc_funny_pointers(uint32_t pnx_entry, uintptr_t in_ebx, uintptr_t i
             goto E_10302956;
         case 2:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_1000b3f0_v38 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10071d80_3 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = (uintptr_t)machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -76,7 +76,7 @@ void D3DX_alloc_funny_pointers(uint32_t pnx_entry, uintptr_t in_ebx, uintptr_t i
             goto E_10302964;
         case 3:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_1000b3f0_v38 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10071d80_3 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = (uintptr_t)machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -92,7 +92,7 @@ void D3DX_alloc_funny_pointers(uint32_t pnx_entry, uintptr_t in_ebx, uintptr_t i
             goto E_10302967;
         case 4:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_1000b3f0_v38 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10071d80_3 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = (uintptr_t)machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -163,7 +163,7 @@ E_103029b8:;
     return;
 L_10302964:;
 E_10302964:;
-    ecx = (uintptr_t)((struct o_1000b3f0_v38 *)loc_c);
+    ecx = (uintptr_t)((struct o_10071d80_3 *)loc_c);
     goto L_10302967;
 }
 

@@ -297,7 +297,7 @@ E_101bb961:
     *out_eax = t43;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x6cu;
-    t44 = (uint32_t)(uintptr_t)(FsWordCompletion__prepareAllData((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, t42), in_df, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t44 = (uint32_t)(uintptr_t)(FsWordCompletion__prepareAllData(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), in_df, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t45 = (*out_ecx);
     t46 = (*out_edx);
     if ((uint8_t)t44 == 0u)

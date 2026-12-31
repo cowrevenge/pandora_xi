@@ -24,15 +24,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(self + (52), (uint32_t)(arg3));
     if (arg3 - 1u > 7u) goto L_10035aa3;
     edx = t1;
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x10035abcu + arg3 * 4u - 4u));
-    switch (t2 - XI_RD)
+    switch (arg3 - 1u)
     {
-    case 0x10035a26u: goto L_10035a26;
-    case 0x10035a48u: goto L_10035a48;
-    case 0x10035a66u: goto L_10035a66;
-    case 0x10035a84u: goto L_10035a84;
-    case 0x10035aa3u: goto L_10035aa3;
-    default: XI_TRAP(0x10035a1fu, "switch");
+    case 0: goto L_10035a26;
+    case 1: goto L_10035a48;
+    case 3: goto L_10035a66;
+    case 7: goto L_10035a84;
+    case 2: case 4: case 5: case 6: goto L_10035aa3;
+    default: XI_TRAP(0x035a1fu, "switch");
     }
     return 0;
 L_10035a26: ;

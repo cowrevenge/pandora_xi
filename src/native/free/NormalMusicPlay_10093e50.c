@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10093e50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NormalMusicPlay_10093e50.h"
+#include "YmMusicServer_Play_10037350.h"
 #include "CalcMove_fn_10095680_10095680.h"
 #include "CalcMove_fn_100956a0_100956a0.h"
 #include "KaMenuBuff_fn_10193890_10193890.h"
@@ -14,6 +15,9 @@
 
 void NormalMusicPlay(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -142,7 +146,7 @@ L_10093fcc: ;
 L_10094018: ;
         *out_ecx = ecx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        pnx_gcall_at(pnx_esp, 0x10037350u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(loc_2c), (uint32_t)(uintptr_t)(loc_28), (uint32_t)(uintptr_t)(loc_24), (uint32_t)(uintptr_t)(loc_20), 0x3cu, (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(in_ebp));
+        YmMusicServer_Play(loc_20, 0x3cu, loc_18, loc_2c, loc_28, loc_24, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t35 = (*out_ecx);
         t36 = xi_ld16(XI_PTR(unsigned char *, edi) + (0));
         XI_GLOBAL(uint8_t, 0x10482f1fu) = (uint8_t)((uint8_t)ebx);
@@ -226,7 +230,7 @@ L_10093ef9: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t20 = (KaMenuBuff_fn_10193890(0u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (KaMenuBuff_fn_10193890(0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)((pnx_esp - 0x8u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if ((uint8_t)t20 == 0u)

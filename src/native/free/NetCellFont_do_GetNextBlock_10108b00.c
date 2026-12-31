@@ -65,7 +65,7 @@ L_10108b32: ;
     {
         *out_ebx = ebx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        (debug_hex_dump_with_address((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), 0u, 0u, 0u, arg1, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        (debug_hex_dump_with_address(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, arg1, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     }
     *out_ebx = in_ebx;
     return;

@@ -15,7 +15,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uintptr_t sqsdGlowPrint(void *self, struct o_1028c560_v956 *arg1, uintptr_t arg3, uintptr_t in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t sqsdGlowPrint(void *self, struct o_1028c560_v1003 *arg1, uintptr_t arg3, uintptr_t in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -113,4 +113,4 @@ uintptr_t sqsdGlowPrint(void *self, struct o_1028c560_v956 *arg1, uintptr_t arg3
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqsdGlowPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) sqsdGlowPrint((void *)(uintptr_t)(a0), (struct o_1028c560_v956 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define sqsdGlowPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) sqsdGlowPrint((void *)(uintptr_t)(a0), (struct o_1028c560_v1003 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

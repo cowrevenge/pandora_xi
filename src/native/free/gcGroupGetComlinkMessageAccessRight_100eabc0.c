@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eabc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcGroupGetComlinkMessageAccessRight_100eabc0.h"
+#include "enQueSet_100ddd20.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
 uint32_t gcGroupGetComlinkMessageAccessRight(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
@@ -83,7 +85,7 @@ E_100eac21:
     xi_st8(XI_PTR(unsigned char *, eax) + (16), (uint8_t)(0u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t9 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x90u, 0u);
+    t9 = enQueSet(eax, 0x90u, 0u, &pnx_callee_edx);
     eax = t9;
 E_100eac60:
     return (eax & 0xffffff00u) | 1u;

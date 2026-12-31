@@ -113,14 +113,13 @@ E_1024c74a:
     eax = (uint32_t)(int16_t)arg_0x4 - 1u;
     edi = (in_edi & 0xffff0000u) | arg_0x4;
 E_1024c75c:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1024c8d8u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x1024c763u: goto L_1024c763;
-    case 0x1024c787u: goto L_1024c787;
-    case 0x1024c796u: goto L_1024c796;
-    case 0x1024c88au: goto L_1024c88a;
-    default: XI_TRAP(0x1024c75cu, "switch");
+    case 4: goto L_1024c763;
+    case 0: case 1: goto L_1024c787;
+    case 2: case 3: goto L_1024c796;
+    case 5: goto L_1024c88a;
+    default: XI_TRAP(0x24c75cu, "switch");
     }
     return;
 L_1024c763: ;

@@ -9,7 +9,7 @@ void KzOSM_fn_10029bb0(struct o_10029bb0_0 *param_1)
     param_1->f_8 = 0;
     param_1->f_c = 0;
     param_1->f_10 = 0;
-    param_1->a_14[0] = 0;
+    param_1->f_14 = 0;
     param_1->f_18 = 0;
     param_1->f_1c = 0;
     param_1->f_20 = 0;

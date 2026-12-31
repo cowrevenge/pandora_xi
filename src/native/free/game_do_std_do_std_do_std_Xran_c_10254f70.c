@@ -10,7 +10,7 @@
 #include "operator_delete_10311bf0.h"
 #include "std_do_std_do_std_Xran_c_102560b0.h"
 
-void game_do_std_do_std_do_std_Xran_c(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t game_do_std_do_std_do_std_Xran_c(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -178,7 +178,7 @@ E_10255009:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t12 = (game_do_std_do_std_do_std_Xran_c_step_game_do_std_Xran_b((*out_ecx), XI_CAST(unsigned char *, ebx), ebp, in_edi, 0u, in_df, ebp, ebx, edi, 0u, in_of, 0u, in_sf, in_zf, ebp, ebx, edi, 0u, (pnx_esp - 0x10u), ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t12 = (game_do_std_do_std_do_std_Xran_c_step_game_do_std_Xran_b(0u, (unsigned char *)(uintptr_t)((*out_ecx)), ebp, in_edi, 0u, in_df, ebp, ebx, edi, 0u, in_of, 0u, in_sf, in_zf, ebp, ebx, edi, 0u, (pnx_esp - 0x10u), ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (ebp + 0x30u != edi)
@@ -197,10 +197,10 @@ E_1025501d:
     *out_eax = arg1;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t15 = (uint32_t)(uintptr_t)((std_do_std_do_std_Xran_c(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, 1u, arg1, in_df, ebp, ebx, edi, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x10u), ebx, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t15 = (uint32_t)(uintptr_t)((std_do_std_do_std_Xran_c(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, arg1, in_df, ebp, ebx, edi, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x10u), ebx, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t16 = (*out_edx);
     t17 = xi_ld32(self + (8));
-    *out_eax = (uint32_t)(uintptr_t)((game_do_std_do_std_Xran_c((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, t17, ebx + 0x30u, in_df, edi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x10u), edi, ebx + 0x30u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    *out_eax = (uint32_t)(uintptr_t)((game_do_std_do_std_Xran_c((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t17, t17, ebx + 0x30u, in_df, edi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x10u), edi, ebx + 0x30u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t18 = xi_ld32(self + (8));
     t19 = xi_ld32(self + (4));
     *out_eax = t19;
@@ -229,7 +229,7 @@ E_10255071:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = 0u;
-    return;
+    return eax;
 L_1025508c: ;
 E_1025508c:
     t25 = xi_ld32(self + (8));
@@ -243,7 +243,7 @@ E_1025508c:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t27 + (t27 >> 0x1fu);
-    return;
+    return (uint32_t)(t27 >> 0x1fu);
 L_102550bb: ;
 E_102550bb:
     q29 = (int64_t)cow_muls(0x2aaaaaabu, ecx - edi);
@@ -258,18 +258,18 @@ E_102550bb:
 E_102550d5:
     *out_edx = edi + 0x30u;
     pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (uint32_t)(uintptr_t)((game_do_std_do_std_Xran_c((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, ecx, edi + 0x30u, in_df, edi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x10u), edi, edi + 0x30u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    *out_eax = (uint32_t)(uintptr_t)((game_do_std_do_std_Xran_c((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ecx, ecx, edi + 0x30u, in_df, edi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x10u), edi, edi + 0x30u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t31 = (*out_edx);
     t32 = xi_ld32(self + (8));
     q33 = (int64_t)cow_muls(0x2aaaaaabu, t32 - edi);
     t34 = (uint32_t)((int32_t)cow_qhi(q33) >> 3u);
     t35 = 1u - (t34 + (t34 >> 0x1fu));
     *out_eax = t34 >> 0x1fu;
-    t36 = (uint32_t)(uintptr_t)((std_do_std_do_std_Xran_c(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t32, t35, arg1, in_df, ebp, ebx, edi, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x10u), t32, t35, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t36 = (uint32_t)(uintptr_t)((std_do_std_do_std_Xran_c(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, t35, arg1, in_df, ebp, ebx, edi, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x10u), t32, t35, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t37 = (*out_ecx);
     t38 = xi_ld32(self + (8));
     *out_edx = t38;
-    *out_eax = (game_do_game_do_std_Xran_a(0u, edi, t38, arg1, in_df, ebp, ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x10u), edi, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    *out_eax = (game_do_game_do_std_Xran_a(0u, t38, t38, arg1, in_df, ebp, ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x10u), edi, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t39 = (*out_edx);
     t40 = xi_ld32(self + (8)) + 0x30u;
     xi_st32(self + (8), (uint32_t)(t40));
@@ -278,22 +278,22 @@ E_102550d5:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t39;
-    return;
+    return t40;
 L_10255130: ;
 E_10255130:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (uint32_t)(uintptr_t)((game_do_std_do_std_Xran_c((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ecx - 0x30u, ecx, ecx, in_df, edi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x10u), ecx - 0x30u, ecx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    *out_eax = (uint32_t)(uintptr_t)((game_do_std_do_std_Xran_c((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ecx, ecx, ecx, in_df, edi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x10u), ecx - 0x30u, ecx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t41 = (*out_ecx);
     t42 = (*out_edx);
     t43 = xi_ld32(self + (8));
     *out_edx = t42;
     pnx_esp = pnx_sp0_src - 0x14u;
-    *out_eax = game_do_game_do_std_Xran(t41, XI_CAST(unsigned char *, edi), t43 - 0x30u, t43, in_edi, in_df, ebp, ebx, edi, edx, 0u, in_of, 0u, in_sf, in_zf, ebp, ebx, edi, 0u, (pnx_esp - 0x14u), t43 - 0x30u, t43, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    *out_eax = game_do_game_do_std_Xran(0u, XI_CAST(unsigned char *, t41), edi, t43, in_edi, in_df, ebp, ebx, edi, edx, 0u, in_of, 0u, in_sf, in_zf, ebp, ebx, edi, 0u, (pnx_esp - 0x14u), t43 - 0x30u, t43, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t44 = (*out_edx);
     *out_edx = t44;
     pnx_esp = pnx_sp0_src - 0x24u;
-    *out_eax = (game_do_game_do_std_Xran_a(0u, edi, edi + 0x30u, arg1, in_df, ebp, ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x10u), edi, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    *out_eax = (game_do_game_do_std_Xran_a(0u, edi + 0x30u, edi + 0x30u, arg1, in_df, ebp, ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x10u), edi, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t45 = (*out_edx);
     t46 = xi_ld32(self + (8)) + 0x30u;
     xi_st32(self + (8), (uint32_t)(t46));
@@ -302,5 +302,5 @@ E_10255130:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t45;
-    return;
+    return t46;
 }

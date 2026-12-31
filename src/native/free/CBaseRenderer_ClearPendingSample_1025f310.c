@@ -28,7 +28,7 @@ uint32_t CBaseRenderer_ClearPendingSample(struct o_1025f310_0 *self, uint32_t in
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    struct o_100030c0_v5 *t4;
+    struct o_100030c0_v14 *t4;
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
@@ -58,11 +58,11 @@ uint32_t CBaseRenderer_ClearPendingSample(struct o_1025f310_0 *self, uint32_t in
     {
         eax = (uintptr_t)self->f_6c;
         edx = t3;
-        l_1c = (uintptr_t)((struct o_100030c0_v5 **)eax);
-        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
+        l_1c = (uintptr_t)((struct o_100030c0_v14 **)eax);
+        *out_eax = (uintptr_t)((struct o_100030c0_v14 **)eax);
         *out_edx = edx;
-        t4 = *((struct o_100030c0_v5 **)eax);
-        t5 = XI_CALL_AT(-24, (uintptr_t)t4->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t4 = *((struct o_100030c0_v14 **)eax);
+        t5 = XI_CALL_AT(-24, (uintptr_t)t4->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)((struct o_100030c0_v14 **)eax));
         t6 = (uint32_t)(*out_ecx);
         t7 = (uint32_t)(*out_edx);
         self->f_6c = 0;

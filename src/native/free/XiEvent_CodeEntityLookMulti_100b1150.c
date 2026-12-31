@@ -258,24 +258,23 @@ E_100b1150:
     ecx = t2;
     edi = t1;
 E_100b117e:
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x100b1d8cu + xi_ld8(XI_PTR(unsigned char *, 0x100b1dc4u + eax)) * 4u));
-    switch (t3 - XI_RD)
+    switch (eax)
     {
-    case 0x100b118du: edx = xi_ld8(XI_PTR(unsigned char *, 0x100b1dc4u + eax)); goto L_100b118d;
-    case 0x100b11d8u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100b1dc4u + eax)); goto L_100b11d8;
-    case 0x100b1238u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100b1dc4u + eax)); goto L_100b1238;
-    case 0x100b12abu: goto L_100b12ab;
-    case 0x100b1493u: goto L_100b1493;
-    case 0x100b151eu: edx = xi_ld8(XI_PTR(unsigned char *, 0x100b1dc4u + eax)); goto L_100b151e;
-    case 0x100b1751u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100b1dc4u + eax)); goto L_100b1751;
-    case 0x100b1999u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100b1dc4u + eax)); goto L_100b1999;
-    case 0x100b19ddu: goto L_100b19dd;
-    case 0x100b1a1au: edx = xi_ld8(XI_PTR(unsigned char *, 0x100b1dc4u + eax)); goto L_100b1a1a;
-    case 0x100b1a50u: goto L_100b1a50;
-    case 0x100b1a99u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100b1dc4u + eax)); goto L_100b1a99;
-    case 0x100b1b14u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100b1dc4u + eax)); goto L_100b1b14;
-    case 0x100b1d35u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100b1dc4u + eax)); goto L_100b1d35;
-    default: XI_TRAP(0x100b1186u, "switch");
+    case 0: edx = 0u; goto L_100b118d;
+    case 1: edx = 1u; goto L_100b11d8;
+    case 2: case 3: case 4: case 5: case 6: case 7: case 8: case 9: case 10: edx = 2u; goto L_100b1238;
+    case 11: goto L_100b12ab;
+    case 12: goto L_100b1493;
+    case 13: edx = 5u; goto L_100b151e;
+    case 14: edx = 6u; goto L_100b1751;
+    case 15: edx = 7u; goto L_100b1999;
+    case 16: goto L_100b19dd;
+    case 17: edx = 9u; goto L_100b1a1a;
+    case 18: case 19: goto L_100b1a50;
+    case 20: case 21: edx = 11u; goto L_100b1a99;
+    case 22: edx = 12u; goto L_100b1b14;
+    case 23: edx = 13u; goto L_100b1d35;
+    default: XI_TRAP(0x0b1186u, "switch");
     }
     return;
 L_100b118d: ;

@@ -13,17 +13,17 @@ uint32_t TexMgr_GetField8_wrapper_b(struct o_1003ac40_0 *self, uintptr_t *out_ec
     uintptr_t t1;
     struct o_1003ac40_2 *t2;
     uintptr_t t3;
-    self->f_c = 0u;
+    self->a_0[0].f_c = 0u;
     t1 = (TexMgr_GetField8((uintptr_t)self, &pnx_callee_eax), pnx_callee_eax);
     t2 = ((struct o_1003ac40_2 *)(*out_ecx));
-    if ((*((struct o_n16259 **)t1)) == 0)
+    if ((*((struct o_n17829 **)t1)) == 0)
     {
         eax = t1;
         goto L_1003ac6a;
     }
     eax = t1;
     ecx = t2;
-    edx = (uintptr_t)(*((struct o_n16259 **)t1));
+    edx = (uintptr_t)(*((struct o_n17829 **)t1));
 L_1003ac53:;
     if (((struct o_1003ac40_v8 *)edx)->f_3c == 1u)
     {

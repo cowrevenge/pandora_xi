@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "net_cipher_decrypt_shared_step_100dcf60.h"
 
-void net_cipher_decrypt_shared_step(struct o_100dca00_0 *arg1, uint32_t arg2, uint32_t arg3)
+void net_cipher_decrypt_shared_step(struct o_100dcf60_0 *arg1, uint32_t arg2, uint32_t arg3)
 {
     uintptr_t eax;
     uint32_t edi;
@@ -158,4 +158,4 @@ void net_cipher_decrypt_shared_step(struct o_100dca00_0 *arg1, uint32_t arg2, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define net_cipher_decrypt_shared_step(a0, a1, a2) net_cipher_decrypt_shared_step((struct o_100dca00_0 *)(uintptr_t)(a0), (a1), (a2))
+#define net_cipher_decrypt_shared_step(a0, a1, a2) net_cipher_decrypt_shared_step((struct o_100dcf60_0 *)(uintptr_t)(a0), (a1), (a2))

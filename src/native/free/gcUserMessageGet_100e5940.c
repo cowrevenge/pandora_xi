@@ -1,24 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e5940.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e5940 */
+#define XI_TYPED
 #include "gcUserMessageGet_100e5940.h"
 #include "gcUserMessageReady_100e57c0.h"
 
-void gcUserMessageGet(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcUserMessageGet(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = g_104dfd98;
     char cVar1;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0) {
-        cVar1 = gcUserMessageReady(0u, (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx);
-        if (cVar1 != '\0') {
-          *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105936))); return;
+    if (g_104dfd98 != 0)
+    {
+        cVar1 = (XI_AT(-4) gcUserMessageReady(0u, (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx));
+        if (cVar1 != '\0')
+        {
+            *out_eax = (uintptr_t)((struct o_10014220_v6 *)g_104dfd98)->f_19dd0;
+            return;
         }
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcUserMessageGet(a0, a1, a2, a3) (XI_SP(a0) gcUserMessageGet((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

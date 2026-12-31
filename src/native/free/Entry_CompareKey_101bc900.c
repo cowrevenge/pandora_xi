@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bc900.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Entry_CompareKey_101bc900.h"
+#include "fn_10312980_10312980.h"
 #include "TextInputFiles_GetUsed_101bc9b0.h"
 #include "YkCommon_CompareMapped_101c88a0.h"
 #include "free_strnicmp_10325d40_10325d40.h"
@@ -89,7 +90,7 @@ L_101bc965: ;
     t13 = (*out_ecx);
     t14 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    t15 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t15 = fn_10312980(t12, t10, ebx, 0u);
     return t15;
 L_101bc980: ;
     t16 = xi_ld32(self + (4));

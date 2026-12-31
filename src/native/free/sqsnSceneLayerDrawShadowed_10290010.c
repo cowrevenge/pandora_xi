@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10290010.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqsnSceneLayerDrawShadowed_10290010.h"
+#include "SqPlanarShadow_DrawShadowedShape_102a2c20.h"
+#include "SqShadowVolumeDraw_CopyBounds_102a2150.h"
+#include "SqsnScene_DrawMatrixShape_1028f4e0.h"
 #include "SqShadowVolumeDraw_ContainsInAnyEntry_102a21b0.h"
 #include "SqShadowVolumeDraw_ContainsInt_102a2180.h"
 #include "SqsnScene_DrawFadeSprite_1028ffa0.h"
@@ -11,6 +14,9 @@
 
 void sqsnSceneLayerDrawShadowed(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -116,7 +122,7 @@ E_10290010:
     t2 = arg_0x8;
     t3 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    *out_eax = (sqrdCamera_Apply(t1, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (sqrdCamera_Apply(t1, (uint32_t *)(uintptr_t)(eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (24)) + xi_ld32(XI_PTR(unsigned char *, t2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, t3) + (72)) + 8u)) * 0xcu + 4u));
     *out_ecx = t4;
     pnx_esp = pnx_sp0_src - 0x18u;
@@ -173,7 +179,7 @@ E_102900c8:
                 t8 = xi_ld32(XI_PTR(unsigned char *, edi) + (12));
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                *out_eax = pnx_gcall_at(pnx_esp, 0x102a2150u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (0))), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp));
+                *out_eax = (SqShadowVolumeDraw_CopyBounds(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))), XI_CAST(uint32_t *, t8), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
                 t9 = (*out_edx);
                 edx = t9;
             }
@@ -202,7 +208,7 @@ E_102900fe:
             t10 = (SqsnScene_SetupLayerLights(0u, XI_CAST(unsigned char *, (*out_ecx)), edi, ebp, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t11 = (*out_ecx);
             t12 = (*out_edx);
-            *out_eax = pnx_gcall_at(pnx_esp, 0x1028f4e0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi));
+            *out_eax = (SqsnScene_DrawMatrixShape(XI_CAST(uint32_t *, esi), edi, (*out_ebx), (*out_edi), (*out_esi), in_fswx, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         }
 L_1029010f: ;
 E_1029010f:
@@ -266,7 +272,7 @@ E_1029018f:
             t16 = (SqsnScene_SetupLayerLights(0u, XI_CAST(unsigned char *, (*out_ecx)), edi, ebp, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t17 = (*out_ecx);
             t18 = (*out_edx);
-            *out_eax = pnx_gcall_at(pnx_esp, 0x1028f4e0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi));
+            *out_eax = (SqsnScene_DrawMatrixShape(XI_CAST(uint32_t *, esi), edi, (*out_ebx), (*out_edi), (*out_esi), in_fswx, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
             if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (24))) + (0)) != 0xf0001u)
             {
                 eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (24))) + (0));
@@ -368,7 +374,7 @@ E_1029024f:
                                 edx = t28;
 E_1029025d:
                                 pnx_esp = pnx_sp0_src - 0x18u;
-                                *out_eax = (sqrdCamera_Apply(loc_4, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                *out_eax = (sqrdCamera_Apply(loc_4, (uint32_t *)(uintptr_t)(eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                                 t29 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (24)) + xi_ld32(XI_PTR(unsigned char *, ebp + xi_ld32(XI_PTR(unsigned char *, esi) + (72)) + 8u)) * 0xcu + 4u));
                                 *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (24));
                                 *out_ecx = t29;
@@ -380,7 +386,7 @@ E_1029025d:
                                 t33 = (*out_ecx);
                                 t34 = (*out_edx);
                                 pnx_esp = pnx_sp0_src - 0x4u;
-                                *out_eax = pnx_gcall_at(pnx_esp, 0x102a2c20u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(ebx), 0u, (uint32_t)(uintptr_t)(t29), (uint32_t)(uintptr_t)(loc_4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(loc_8));
+                                *out_eax = (SqPlanarShadow_DrawShadowedShape(0u, 0u, esi, edi, ebx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (*out_ebx), pnx_esp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
                             }
                         }
                     }

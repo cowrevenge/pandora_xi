@@ -1,55 +1,82 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1032319d.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1032319d */
+#define XI_TYPED
 #include "GetLcidFromCountry_1032319d.h"
-#include "fn_10317480_10317480.h"
 
-uint32_t GetLcidFromCountry(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: fn_10317480 */
+#ifdef XI_JUDGE32
+#include "fn_10317480_10317480.h"
+#define fn_10317480(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10317480)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t fn_10317480(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uintptr_t GetLcidFromCountry(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx, uintptr_t machine_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax = in_eax;
-    uint32_t edx;
-    uint32_t loc_4;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uintptr_t eax = in_eax;
+    uintptr_t edx;
+    uintptr_t loc_4;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    ;
     switch (pnx_entry)
     {
-    case 0x103231a8u: eax = machine_eax; edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103231a8;
-    case 0x103231c3u: eax = machine_eax; edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103231c3;
-    case 0x103231ccu: eax = machine_eax; edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103231cc;
-    case 0x103231d3u: eax = machine_eax; edx = (*out_edx); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_103231d3;
-    default: break;
+        case 1:
+            eax = machine_eax;
+            edx = (*out_edx);
+            loc_4 = l_4;
+            goto E_103231a8;
+        case 2:
+            eax = machine_eax;
+            edx = (*out_edx);
+            loc_4 = l_4;
+            goto E_103231c3;
+        case 3:
+            eax = machine_eax;
+            edx = (*out_edx);
+            loc_4 = l_4;
+            goto E_103231cc;
+        case 4:
+            eax = machine_eax;
+            edx = (*out_edx);
+            loc_4 = l_4;
+            goto E_103231d3;
+        default:
+            break;
     }
-E_1032319d:
+E_1032319d:;
     *out_edx = in_edx;
-    t1 = (XI_GLOBAL(uint32_t, 0x109b2a30u));
-
-    t2 = fn_10317480(t1, in_eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (uintptr_t)g_109b2a30;
+    t2 = fn_10317480(t1, in_eax, (*out_edx), out_edx);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
     loc_4 = t1;
-E_103231a8:
-    t4 = -(eax != 3u) + 1u;
-    XI_GLOBAL(uint32_t, 0x109b2a20u) = (uint32_t)(t4);
-;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f4u))), 0x10u, 0u, 0u, 0u, 2u, 0x103231d4u, 1u);   /* kernel32.dll!EnumSystemLocalesA */
-E_103231c3:
-    t5 = (XI_GLOBAL(uint8_t, 0x109b2a34u));
+E_103231a8:;
+    t4 = (-(eax != 3u)) + 1u;
+    g_109b2a20 = t4;
+    XI_CALL_AT(0, (uintptr_t)g_103290f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)c_103231d4, (uintptr_t)1u);
+E_103231c3:;
+    t5 = g_109b2a34.f_0_1;
     if ((t5 & 4u) == 0u)
     {
-E_103231cc:
-        t6 = (XI_GLOBAL(uint32_t, 0x109b2a34u));
-        XI_GLOBAL(uint32_t, 0x109b2a34u) = (uint32_t)(0u);
-;
+    E_103231cc:;
+        t6 = (uint32_t)g_109b2a34.f_0_4;
+        g_109b2a34.f_0_4 = 0u;
     }
-E_103231d3:
-    return (uint32_t)(eax);
+E_103231d3:;
+    return eax;
 }
+
+#undef fn_10317480
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define GetLcidFromCountry(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) GetLcidFromCountry(((a0) == 0x103231a8u ? 1u : (a0) == 0x103231c3u ? 2u : (a0) == 0x103231ccu ? 3u : (a0) == 0x103231d3u ? 4u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

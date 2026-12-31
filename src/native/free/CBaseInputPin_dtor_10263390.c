@@ -47,10 +47,10 @@ void CBaseInputPin_dtor(struct o_10263390_0 *self, uint32_t in_edx, uint32_t in_
     {
         eax = (uintptr_t)self->f_9c;
         loc_c = t1;
-        l_18 = (uintptr_t)((struct o_100030c0_v5 **)eax);
-        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
+        l_18 = (uintptr_t)((struct o_100030c0_v14 **)eax);
+        *out_eax = (uintptr_t)((struct o_100030c0_v14 **)eax);
         *out_edx = in_edx;
-        t2 = XI_CALL_AT(28, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t2 = XI_CALL_AT(28, (uintptr_t)(*((struct o_100030c0_v14 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v14 **)eax)), (uintptr_t)((struct o_100030c0_v14 **)eax));
         t3 = (uint32_t)(*out_edx);
         self->f_9c = 0;
         eax = t2;

@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10116c90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawCtrlFrame_LocateCalc_10116c90.h"
+#include "md5_final_copy_digest_100d7560.h"
 #include "md5_init_second_copy_100d7420.h"
 
 uint32_t CTkDrawCtrlFrame_LocateCalc(uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
 
@@ -53,7 +55,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x8cu);
             xi_st32(pnx_sp0 + (-132), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-88))));
             xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
             pnx_esp = pnx_sp0_src - 0x74u;
-            pnx_gcall_at(pnx_esp, 0x100d7560u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-88))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-88))), (uint32_t)(uintptr_t)(arg1));
+            md5_final_copy_digest(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-104))), (uint32_t)(pnx_sp0_src + (uint32_t)(-88)), 0u, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
             t3 = xi_ld32(pnx_sp0 + (-104));
             t4 = xi_ld32(pnx_sp0 + (-96));
             t5 = xi_ld32(pnx_sp0 + (-100));

@@ -7,7 +7,7 @@ uint32_t DmsgText_CallFreeData_on_static_object_a(uint32_t eax, uint32_t ecx, ui
 {
     XI_ENTER
     struct o_10578498 *target_ecx = &g_10578498;
-    uint32_t result = ((XI_AT(-4) fs_free_owned_pointer((uintptr_t *)target_ecx, 0u, out_edx)), 0u);
+    uint32_t result = ((XI_AT(-4) fs_free_owned_pointer((struct o_100108b0_v497 *)target_ecx, 0u, out_edx)), 0u);
     return result;
     return 0u;
 }

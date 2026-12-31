@@ -321,7 +321,7 @@ E_100e207b:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-624));
     t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x298u);
-    t2 = ntCacheCheckStatus(t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-624)), in_edi, in_edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = ntCacheCheckStatus(0u, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-624)), in_edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;
@@ -359,7 +359,7 @@ E_100e20ac:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x29cu;
-    t9 = net_packet_decrypt(ecx, arg3, ebx, 0u, 0u, in_df, ebx, edi, 0u, 0u, 0u, 0u, zf, edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = net_packet_decrypt(0u, arg3, ebx, 0u, 0u, in_df, ebx, edi, 0u, 0u, 0u, 0u, zf, edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;
@@ -657,7 +657,7 @@ E_100e22d4:
     case 0x100e21ebu: goto L_100e21eb;
     case 0x100e22e3u: goto L_100e22e3;
     case 0x100e2333u: goto L_100e2333;
-    default: XI_TRAP(0x100e22dcu, "switch");
+    default: XI_TRAP(0x0e22dcu, "switch");
     }
     return 0;
 L_100e22e3: ;
@@ -899,13 +899,12 @@ E_100e24cf:
     eax = (xi_ld8(XI_PTR(unsigned char *, ebx) + (11)) & 0x1fu) - 4u;
     edx = xi_ld8(XI_PTR(unsigned char *, ebx) + (11)) & 0x1fu;
 E_100e24e5:
-    t66 = xi_ld32(XI_PTR(unsigned char *, 0x100e2834u + xi_ld8(XI_PTR(unsigned char *, 0x100e2840u + eax)) * 4u));
-    switch (t66 - XI_RD)
+    switch (eax)
     {
-    case 0x100e24f4u: ecx = xi_ld8(XI_PTR(unsigned char *, 0x100e2840u + eax)); goto L_100e24f4;
-    case 0x100e25c9u: goto L_100e25c9;
-    case 0x100e268au: ecx = xi_ld8(XI_PTR(unsigned char *, 0x100e2840u + eax)); goto L_100e268a;
-    default: XI_TRAP(0x100e24edu, "switch");
+    case 0: case 17: ecx = 0u; goto L_100e24f4;
+    case 1: case 2: goto L_100e25c9;
+    case 3: case 4: case 5: case 6: case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: case 16: ecx = 2u; goto L_100e268a;
+    default: XI_TRAP(0x0e24edu, "switch");
     }
     return 0;
 L_100e24f4: ;
@@ -1283,7 +1282,7 @@ E_100e27ba:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-624));
     t115 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x298u);
-    t116 = ntCacheCheckStatus(t115, (uint32_t)(pnx_sp0_src + (uint32_t)(-624)), xi_ld32(pnx_sp0 + (-668)), edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t116 = ntCacheCheckStatus(0u, t115, (uint32_t)(pnx_sp0_src + (uint32_t)(-624)), edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t117 = (*out_ecx);
     t118 = (*out_edx);
     eax = t116;

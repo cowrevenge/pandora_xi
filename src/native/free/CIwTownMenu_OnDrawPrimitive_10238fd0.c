@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10238fd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwTownMenu_OnDrawPrimitive_10238fd0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CIwHnListNew_OnDrawPrimitive_shared_step_1011d7f0.h"
 
 uint32_t CIwTownMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[136];
@@ -58,7 +61,7 @@ uint32_t t1;
     *out_ecx = t4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-56)));
-    t5 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, (uint32_t)(uintptr_t)(t4));
+    t5 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t4, 0u, 0u, 8u, t4, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = machine_edx;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t5));
@@ -77,7 +80,7 @@ uint32_t t1;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
     *out_edx = t10;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-56)));
-    t12 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, (uint32_t)(uintptr_t)(t11));
+    t12 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t11, 0u, 0u, 8u, t11, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t13 = in_ecx;
     t14 = machine_edx;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t12));
@@ -93,7 +96,7 @@ uint32_t t1;
     *out_edx = xi_ld32(self + (20));
     t16 = xi_ld32(self + (20));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-56)));
-    t17 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, (uint32_t)(uintptr_t)(t15));
+    t17 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t15, 0u, 0u, 8u, t15, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t18 = in_ecx;
     t19 = machine_edx;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t17));

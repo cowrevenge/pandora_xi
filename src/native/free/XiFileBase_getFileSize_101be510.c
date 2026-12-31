@@ -1,28 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101be510.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101be510 */
+#define XI_TYPED
 #include "XiFileBase_getFileSize_101be510.h"
-#include "free_stat_103124c7_103124c7.h"
 
-uint32_t XiFileBase_getFileSize(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_stat_103124c7 */
+#ifdef XI_JUDGE32
+#include "free_stat_103124c7_103124c7.h"
+#ifdef XI_STACK
+#define free_stat_103124c7(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(free_stat_103124c7)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
+#else
+#define free_stat_103124c7(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(free_stat_103124c7)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
+#endif
+#else
+extern uintptr_t free_stat_103124c7(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define free_stat_103124c7(sp, ...) (free_stat_103124c7)(__VA_ARGS__)
+#endif
+uint32_t XiFileBase_getFileSize(uintptr_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
-uint32_t eax;
-    uint32_t edx = in_edx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-36)))
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#else
+    uintptr_t l_2c;
+    uintptr_t l_28;
+    struct x_YmMcb l_24;
+    uint32_t l_10;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t eax;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
-;
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
-    xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
+    l_28 = (uintptr_t)(&l_24);
+    l_2c = arg1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    t1 = free_stat_103124c7((*out_ecx), XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), xi_ld32(pnx_sp0 + (-36)), 0u, 0u, 0u, edx, 0u, 0u, 0u, (pnx_sp0_src - 0x30u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t2 = (*out_edx);
+    t1 = ((uint32_t)free_stat_103124c7(-48, 0x0u, (*out_ecx), arg1, (uintptr_t)(&l_24), 0u, 0u, 0u, edx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (uint32_t)(*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
@@ -30,10 +49,19 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     }
     eax = t1;
     edx = t2;
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     return 0xffffffffu;
-L_101be532: ;
-    *out_edx = edx;
-    return xi_ld32(pnx_sp0 + (-16));
+L_101be532:;
+    *out_edx = (uint32_t)edx;
+    return l_10;
     return eax;
 }
+
+#undef free_stat_103124c7
+#undef l_10
+#undef l_24
+#undef l_28
+#undef l_2c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiFileBase_getFileSize(a0, a1, a2, a3, a4) (XI_SP(a2) XiFileBase_getFileSize((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

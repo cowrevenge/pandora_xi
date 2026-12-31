@@ -68,17 +68,16 @@ L_101f97b7: ;
     eax = (eax & 0xffffff00u) | 1u;
     ecx = xi_ld16(XI_PTR(unsigned char *, esi) + (2));
     edx = xi_ld8(XI_PTR(unsigned char *, esi) + (7));
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x101f991cu + ecx * 4u));
-    switch (t1 - XI_RD)
+    switch (ecx)
     {
-    case 0x101f980bu: goto L_101f980b;
-    case 0x101f9813u: goto L_101f9813;
-    case 0x101f981bu: goto L_101f981b;
-    case 0x101f9823u: goto L_101f9823;
-    case 0x101f982bu: goto L_101f982b;
-    case 0x101f9833u: goto L_101f9833;
-    case 0x101f983cu: goto L_101f983c;
-    default: XI_TRAP(0x101f9804u, "switch");
+    case 0: goto L_101f980b;
+    case 1: goto L_101f9813;
+    case 2: goto L_101f981b;
+    case 3: goto L_101f9823;
+    case 9: goto L_101f982b;
+    case 10: goto L_101f9833;
+    case 4: case 5: case 6: case 7: case 8: goto L_101f983c;
+    default: XI_TRAP(0x1f9804u, "switch");
     }
     return 0;
 L_101f980b: ;
@@ -131,7 +130,7 @@ L_101f9899: ;
     *out_ebx = ebx;
     *out_eax = cow_f2bits(loc_8_f);
     pnx_esp = pnx_sp0_src - 0x28u;
-    t23 = (uint32_t)(uintptr_t)((YkWndMapMain_do_world_to_map_pos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t22, cow_f2bits(loc_10_f), cow_f2bits(loc_8_f), edx, eax, edi, edi, (uint32_t *)(uintptr_t)(out_ecx)), 0u));
+    t23 = (uint32_t)(uintptr_t)((YkWndMapMain_do_world_to_map_pos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t22, t22, cow_f2bits(loc_10_f), cow_f2bits(loc_8_f), edx, eax, edi, (uint32_t *)(uintptr_t)(out_ecx)), 0u));
     if ((uint8_t)t23 == 0u)
     {
         eax = t23;

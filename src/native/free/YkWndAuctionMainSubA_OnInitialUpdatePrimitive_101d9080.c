@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d9080.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndAuctionMainSubA_OnInitialUpdatePrimitive_101d9080.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "YkWndAuctionItem_MakeListOwn_shared_step_101d7280.h"
@@ -8,6 +9,9 @@
 
 uint32_t YkWndAuctionMainSubA_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -118,7 +122,7 @@ E_101d90e5:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t14 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, (uint32_t)(uintptr_t)(loc_8));
+        t14 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), loc_8, 0u, pnx_esp, 0xeu, loc_8, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t15 = (*out_edx);
         *out_edx = t15;
         t16 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, t14, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));

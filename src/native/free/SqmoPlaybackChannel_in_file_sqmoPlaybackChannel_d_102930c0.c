@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102930c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_102930c0.h"
+#include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_e_10292720.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_a_10293900.h"
 #include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b_10293860.h"
@@ -12,6 +13,8 @@
 
 void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
 
     uint32_t pnx_callee_ebp = 0u;
@@ -698,7 +701,7 @@ E_10293455:
     *out_edx = edx;
     t47 = xi_ld32(XI_PTR(unsigned char *, esi) + (52));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t48 = pnx_gcall_at(pnx_esp, 0x10292720u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t46), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))));
+    t48 = (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_e(t46, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t49 = (*out_ecx);
     t50 = (*out_edx);
     if ((int32_t)(ebx + 1u) < (int32_t)edi)

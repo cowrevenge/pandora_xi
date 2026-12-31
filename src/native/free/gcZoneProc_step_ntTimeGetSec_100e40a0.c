@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e40a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneProc_step_ntTimeGetSec_100e40a0.h"
+#include "cow_net_clock_seconds_100dc080.h"
 
 uint32_t gcZoneProc_step_ntTimeGetSec(uint32_t *out_eax)
 {
@@ -19,7 +20,7 @@ uint32_t eax;
     eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105940));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = cow_net_clock_seconds();
     if (t1 - xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105948)) <= 2u)
     {
         eax = t1 - xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105948));
@@ -34,7 +35,7 @@ L_100e40dd: ;
     {
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t2 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
+        t2 = cow_net_clock_seconds();
         if (t2 - xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105952)) <= 0x1eu)
         {
             eax = t2 - xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105952));

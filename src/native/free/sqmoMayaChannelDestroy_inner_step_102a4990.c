@@ -22,5 +22,5 @@ const uint32_t arg = arg_0x4 + 0x40u;
      * helper's pushes the callee sees esp == (uint32_t)(pnx_sp0_src + (uint32_t)(0)) and [esp+4] == arg.
      */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x8u); return;
-    (game_in_file_sqStructArray_d(XI_CAST(uint32_t *, arg), 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (game_in_file_sqStructArray_d((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, arg)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)((pnx_esp - 0x8u)), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 }

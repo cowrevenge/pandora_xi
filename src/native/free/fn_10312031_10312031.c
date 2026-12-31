@@ -47,7 +47,7 @@ E_10312031:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t1 = free_output_10318c9e((uint32_t)(pnx_sp0_src + (uint32_t)(-36)), arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), in_esi, 0u, edx, esi, 0u, 0u, 0u, 0u, esi, (pnx_esp - 0x14u), arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = free_output_10318c9e(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), in_esi, 0u, edx, esi, 0u, 0u, 0u, 0u, esi, (pnx_esp - 0x14u), arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

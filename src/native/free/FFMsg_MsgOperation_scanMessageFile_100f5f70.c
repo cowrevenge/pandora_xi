@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f5f70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation_scanMessageFile_100f5f70.h"
+#include "NetCellFont_CopyBounded_100f3010.h"
 #include "FFMsg_MsgOperation_getDirEntry_100f42d0.h"
 #include "sqPlayOnlineGetBlackInfo_1030ff89.h"
 #include "sqPlayOnlineGetFriendInfo_1030ff73.h"
@@ -363,7 +364,7 @@ E_100f616f:
                             *out_ecx = ecx;
                             *out_edx = edx;
                             pnx_esp = pnx_sp0_src - 0x200u;
-                            pnx_gcall_at(pnx_esp, 0x100f3010u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x78u)), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0x10u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-516))));
+                            NetCellFont_CopyBounded((uint32_t)(uintptr_t)(self + 0x78u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x10u, 0u);
                             t23 = (*out_ecx);
                             t24 = (*out_edx);
                             xi_st32(pnx_sp0 + (-488), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x78u));

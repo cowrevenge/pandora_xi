@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "Sqgx_do_sqgxColor_102a2aa0.h"
 #include "sqDrawableDraw_10285870.h"
+#include "sqgxMatrixShape_10283e20.h"
 
 /* not converted yet: sqgxBlendMultAlpha */
 #ifdef XI_JUDGE32
@@ -23,13 +24,6 @@ extern void sqgxBlendOff(uintptr_t, uintptr_t *, uintptr_t *);
 #define sqgxColor(a0) (sqgxColor)((uint32_t *)(uintptr_t)(a0))
 #else
 extern void sqgxColor(uintptr_t);
-#endif
-/* not converted yet: sqgxMatrixShape */
-#ifdef XI_JUDGE32
-#include "sqgxMatrixShape_10283e20.h"
-#define sqgxMatrixShape(a0, a1, a2, a3) (sqgxMatrixShape)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void sqgxMatrixShape(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #endif
 /* not converted yet: sqgxPassAdd */
 #ifdef XI_JUDGE32
@@ -69,7 +63,7 @@ extern void SqPlanarShadow_do_sqsdShaderNewByType_shared_step(uintptr_t, uintptr
 extern void sqgxShadowStencilEnable(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define sqgxShadowStencilEnable(sp, ...) (sqgxShadowStencilEnable)(__VA_ARGS__)
 #endif
-uint32_t Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint32_t in_esi, struct o_1001ab60_v14 **machine_esi, struct o_102a2aa0_6 *arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint32_t in_esi, struct o_102997c0_v49 **machine_esi, struct o_102a2aa0_6 *arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -85,7 +79,7 @@ uint32_t Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n17271 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n18672 *)(uintptr_t)(xi_my + (-16)))
 #else
     uint32_t l_40;
     uint32_t l_3c;
@@ -99,7 +93,7 @@ uint32_t Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint
     uint32_t l_1c;
     uintptr_t l_18;
     uint32_t l_14;
-    struct o_n17271 l_10;
+    struct o_n18672 l_10;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -115,9 +109,9 @@ uint32_t Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint
     uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    struct o_1001ab60_v14 *t19;
+    struct o_102997c0_v49 *t19;
     uintptr_t t2;
-    uint32_t t20;
+    uintptr_t t20;
     uintptr_t t21;
     uintptr_t t22;
     uint32_t t23;
@@ -279,19 +273,19 @@ E_102a2aee:;
     ecx = t18;
 E_102a2af7:;
     l_30 = 4u;
-    l_34 = (uintptr_t)(*((struct o_1001ab60_v14 **)esi));
+    l_34 = (uintptr_t)(*((struct o_102997c0_v49 **)esi));
     *out_eax = eax;
     *out_ecx = ecx;
-    *out_edx = (uintptr_t)(*((struct o_1001ab60_v14 **)esi));
-    t19 = *((struct o_1001ab60_v14 **)esi);
-    t20 = (sqDrawableDraw((struct o_100441a0_v4 *)t19, eax, ecx, out_eax, out_ecx), (uint32_t)(*out_eax));
+    *out_edx = (uintptr_t)(*((struct o_102997c0_v49 **)esi));
+    t19 = *((struct o_102997c0_v49 **)esi);
+    t20 = (sqDrawableDraw((struct o_10285870_0 *)t19, eax, ecx, out_eax, out_ecx), (*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;
     ecx = t21;
     edx = t22;
 E_102a2b01:;
-    *out_eax = (uint32_t)eax;
+    *out_eax = eax;
     *out_ecx = ecx;
     t23 = (sqgxBlendOff((*out_eax), out_ecx, out_edx), 0u);
     t24 = (*out_ecx);
@@ -337,7 +331,6 @@ E_102a2b1b:;
 #undef sqgxBlendMultAlpha
 #undef sqgxBlendOff
 #undef sqgxColor
-#undef sqgxMatrixShape
 #undef sqgxPassAdd
 #undef sqgxContext_SelectShaderMode
 #undef SqPlanarShadow_do_sqsdShaderNewByType_shared_step
@@ -357,4 +350,4 @@ E_102a2b1b:;
 #undef l_40
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Sqgx_do_sqgxColor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) Sqgx_do_sqgxColor(((a0) == 0x102a2aceu ? 1u : (a0) == 0x102a2ad5u ? 2u : (a0) == 0x102a2adcu ? 3u : (a0) == 0x102a2ae1u ? 4u : (a0) == 0x102a2aeeu ? 5u : (a0) == 0x102a2af7u ? 6u : (a0) == 0x102a2b01u ? 7u : (a0) == 0x102a2b06u ? 8u : (a0) == 0x102a2b0du ? 9u : (a0) == 0x102a2b14u ? 10u : (a0) == 0x102a2b1bu ? 11u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (struct o_1001ab60_v14 **)(uintptr_t)(a4), (struct o_102a2aa0_6 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define Sqgx_do_sqgxColor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) Sqgx_do_sqgxColor(((a0) == 0x102a2aceu ? 1u : (a0) == 0x102a2ad5u ? 2u : (a0) == 0x102a2adcu ? 3u : (a0) == 0x102a2ae1u ? 4u : (a0) == 0x102a2aeeu ? 5u : (a0) == 0x102a2af7u ? 6u : (a0) == 0x102a2b01u ? 7u : (a0) == 0x102a2b06u ? 8u : (a0) == 0x102a2b0du ? 9u : (a0) == 0x102a2b14u ? 10u : (a0) == 0x102a2b1bu ? 11u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (struct o_102997c0_v49 **)(uintptr_t)(a4), (struct o_102a2aa0_6 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

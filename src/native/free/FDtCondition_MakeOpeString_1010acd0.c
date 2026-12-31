@@ -54,16 +54,15 @@ L_1010ad00: ;
 L_1010ad09: ;
     if (xi_ld32(self + (28)) > 5u) goto L_1010ad49;
     eax = xi_ld32(self + (28));
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x1010ad6cu + eax * 4u));
-    switch (t3 - XI_RD)
+    switch (eax)
     {
-    case 0x1010ad18u: goto L_1010ad18;
-    case 0x1010ad1fu: goto L_1010ad1f;
-    case 0x1010ad26u: goto L_1010ad26;
-    case 0x1010ad2du: goto L_1010ad2d;
-    case 0x1010ad34u: goto L_1010ad34;
-    case 0x1010ad3bu: goto L_1010ad3b;
-    default: XI_TRAP(0x1010ad11u, "switch");
+    case 0: goto L_1010ad18;
+    case 1: goto L_1010ad1f;
+    case 2: goto L_1010ad26;
+    case 3: goto L_1010ad2d;
+    case 4: goto L_1010ad34;
+    case 5: goto L_1010ad3b;
+    default: XI_TRAP(0x10ad11u, "switch");
     }
     return 0;
 L_1010acf4: ;

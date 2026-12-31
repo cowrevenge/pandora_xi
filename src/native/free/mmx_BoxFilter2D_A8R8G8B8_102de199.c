@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102de199.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "mmx_BoxFilter2D_A8R8G8B8_102de199.h"
+#include "c_BoxFilter2D_A8R8G8B8_102ddf3a.h"
 #include "pnx_simd.h"
 
 uint32_t mmx_BoxFilter2D_A8R8G8B8(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t ebp, uint32_t ecx, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
@@ -37,7 +38,7 @@ uint32_t eax;
     *out_eax = in_eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
-    t2 = pnx_gcall_at(pnx_esp, 0x102ddf3au, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(arg5)), (uint32_t)(uintptr_t)(arg6), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))));
+    t2 = c_BoxFilter2D_A8R8G8B8((uint32_t)(uintptr_t)(arg5), arg6, t1, pnx_esp, arg1, arg2, arg4);
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;

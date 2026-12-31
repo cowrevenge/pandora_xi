@@ -19,16 +19,16 @@ void menu_album_ctor(struct o_101eab70_0 *param_1, uintptr_t *out_eax, uintptr_t
     param_1->f_0 = (uintptr_t)c_10339c40;
     param_1->f_14 = (uint16_t)0;
     param_1->f_1a = (uint16_t)0;
-    if (g_10662f68 == 0)
+    if ((*(&g_10662e98.f_d0)) == 0)
     {
         this_00 = ((struct x_YkDiary *)(XI_AT(-16) Mem_AllocDefault(1012u, (*out_edx), &pnx_callee_ecx, out_edx)));
         if (this_00 != 0)
         {
-            g_10662f68 = ((XI_AT(-16) YkDiary_ctor((struct o_101cc9c0_0 *)this_00, (uintptr_t)(&g_1037d7a0), 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), ((struct x_YkDiary *)(*out_eax)));
+            *(&g_10662e98.f_d0) = ((XI_AT(-16) YkDiary_ctor((struct o_101cc9c0_0 *)this_00, (uintptr_t)(&g_1037d7a0), 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), ((struct x_YkDiary *)(*out_eax)));
             *out_eax = (uintptr_t)param_1;
             return;
         }
-        g_10662f68 = 0;
+        *(&g_10662e98.f_d0) = 0;
     }
     *out_eax = (uintptr_t)param_1;
     return;

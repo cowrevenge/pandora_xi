@@ -1,26 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101303e0 */
 #define XI_TYPED
 #include "TkEnd_do_gcEquipLookStart_101303e0.h"
-
-/* not converted yet: gcEquipLookStart */
-#ifdef XI_JUDGE32
-#include "gcEquipLookStart_100e5290.h"
-#ifdef XI_STACK
-#define gcEquipLookStart(sp, a0, a2) ((uintptr_t)(uint32_t)(gcEquipLookStart)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2)))
-#else
-#define gcEquipLookStart(sp, a0, a2) ((uintptr_t)(uint32_t)(gcEquipLookStart)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2)))
-#endif
-#else
-extern uintptr_t gcEquipLookStart(uintptr_t, uintptr_t *);
-#define gcEquipLookStart(sp, ...) (gcEquipLookStart)(__VA_ARGS__)
-#endif
-/* not converted yet: gcEquipLookNext */
-#ifdef XI_JUDGE32
 #include "gcEquipLookNext_100e52c0.h"
-#define gcEquipLookNext(a0) (gcEquipLookNext)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void gcEquipLookNext(uintptr_t *);
-#endif
+#include "gcEquipLookStart_100e5290.h"
+
 uint32_t TkEnd_do_gcEquipLookStart(uint32_t ebp, uintptr_t edx, uint32_t esi, uint32_t final_edx, uint32_t final_esi, uint32_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -40,7 +23,7 @@ uint32_t TkEnd_do_gcEquipLookStart(uint32_t ebp, uintptr_t edx, uint32_t esi, ui
     {
         buf->a_0[(int32_t)i] = 0u;
     }
-    uintptr_t node = (uintptr_t)((struct o_10024a70_8 *)gcEquipLookStart(-208, edx, &pnx_callee_eax));
+    uintptr_t node = (uintptr_t)gcEquipLookStart(edx, &pnx_callee_eax);
     uint32_t count = 0u;
     for (; ; )
     {
@@ -115,8 +98,6 @@ uint32_t TkEnd_do_gcEquipLookStart(uint32_t ebp, uintptr_t edx, uint32_t esi, ui
     return (uint32_t)eax;
 }
 
-#undef gcEquipLookStart
-#undef gcEquipLookNext
 #undef l_c0
 
 /* the judge's shim includes this file and calls it with 32-bit words */

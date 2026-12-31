@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10246d50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "bgm_stream_read_and_decode_10246d50.h"
+#include "bgm_stream_decode_block_shared_step_10246ad0.h"
 #include "atrac3_dec_decode_frame_102ca210.h"
 #include "bgm_stream_decode_block_shared_step_a_10246a90.h"
 #include "fn_10311f70_10311f70.h"
@@ -700,7 +701,7 @@ E_10246f25:
         t29 = xi_ld8(XI_PTR(unsigned char *, ebp) + (54));
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t29));
         pnx_esp = pnx_sp0_src - 0x0u;
-        pnx_gcall_at(pnx_esp, 0x10246ad0u, 0x0u, 0u, 0u, 0u, 15u, (uint32_t)(uintptr_t)(t29), (uint32_t)(uintptr_t)(t28), (uint32_t)(uintptr_t)(t27), (uint32_t)(uintptr_t)(t26), (uint32_t)(uintptr_t)(ebp + 0x9cu), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(loc_24), (uint32_t)(uintptr_t)(loc_20), (uint32_t)(uintptr_t)(loc_1c), (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(loc_14), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(loc_c), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-4))));
+        bgm_stream_decode_block_shared_step(t26, t27, pnx_esp, t29, t28, ebp + 0x9cu, arg4);
 E_10246f56:
         loc_18 = xi_ld32(pnx_sp0 + (-24));
         loc_1c = xi_ld32(pnx_sp0 + (-28));

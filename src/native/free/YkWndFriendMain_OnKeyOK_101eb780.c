@@ -63,7 +63,7 @@ E_101eb797:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (uint32_t)(int16_t)t4 + 0xa4u);
     *out_edx = t5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t6 = (uint32_t)(uintptr_t)((YkWndFriendMain_YkWndFriendMain_rebuild_rows((uint32_t)(uintptr_t)(self), XI_CAST(struct YkWndFriendMain *, t5), 0u, 0u, in_ebx, in_edi, edx, 0u, 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t6 = (uint32_t)(uintptr_t)((YkWndFriendMain_YkWndFriendMain_rebuild_rows(0u, XI_CAST(struct YkWndFriendMain *, (uint32_t)(uintptr_t)(self)), 0u, 0u, in_ebx, in_edi, edx, 0u, 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t7 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t7;

@@ -16,32 +16,32 @@ void menu_bluinven_fn_101fd100(struct o_101fd100_0 *self, uint32_t in_eax, uint3
     uintptr_t t5;
     uintptr_t t6;
     self->a_0[0].f_0 = (uintptr_t)c_1033aab0;
-    if (g_10663ab0 == 0)
+    if ((*(&g_10662e98.f_c18)) == 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = (uintptr_t)g_10663ab0;
+        ecx = (uintptr_t)(*(&g_10662e98.f_c18));
         *out_eax = (uintptr_t)((struct o_101450c0_v17 *)ecx)->f_0;
         *out_edx = in_edx;
         t1 = ((struct o_101450c0_v17 *)ecx)->f_0;
         t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101450c0_v17 *)ecx), (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
-        g_10663ab0 = 0;
+        *(&g_10662e98.f_c18) = 0;
         eax = t2;
         edx = t3;
     }
-    if (g_10663ab4 != 0)
+    if ((*(&g_10662e98.f_c1c)) != 0)
     {
-        ecx = (uintptr_t)g_10663ab4;
+        ecx = (uintptr_t)(*(&g_10662e98.f_c1c));
         *out_eax = eax;
         *out_edx = (uintptr_t)((struct o_101fd100_v10 *)ecx)->f_0;
         t4 = ((struct o_101fd100_v10 *)ecx)->f_0;
         t5 = XI_CALL_AT(-4, (uintptr_t)t4->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101fd100_v10 *)ecx), (uintptr_t)1u);
         t6 = (*out_edx);
-        g_10663ab4 = 0;
+        *(&g_10662e98.f_c1c) = 0;
         eax = t5;
         edx = t6;
     }

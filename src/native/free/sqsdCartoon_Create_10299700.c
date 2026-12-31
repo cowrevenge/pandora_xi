@@ -8,9 +8,9 @@ void sqsdCartoon_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_e
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_10299700_v3 *uVar1;
-    uVar1 = ((XI_AT(-24) SqMem_AllocZeroed(1u, 88u, (uintptr_t)(&g_103bbfc8), 28u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_10299700_v3 *)(*out_eax)));
-    (SqrdMaterial_Init_wrapper((struct o_10299720_0 *)uVar1, (uintptr_t)((struct o_10299700_v3 *)(*out_eax)), &pnx_callee_ecx, out_edx), 0u);
+    struct o_10298ec0_v13 *uVar1;
+    uVar1 = ((XI_AT(-24) SqMem_AllocZeroed(1u, 88u, (uintptr_t)(&g_103bbfc8), 28u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_10298ec0_v13 *)(*out_eax)));
+    (SqrdMaterial_Init_wrapper((struct o_10299720_0 *)uVar1, (uintptr_t)((struct o_10298ec0_v13 *)(*out_eax)), &pnx_callee_ecx, out_edx), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;
 }

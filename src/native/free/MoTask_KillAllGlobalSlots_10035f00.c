@@ -64,10 +64,10 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     else
     {
         ecx = (uintptr_t)g_1046392c;
-        *out_eax = (uintptr_t)((struct o_10035a00_v10 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_10035a00_v9 *)ecx)->f_0;
         *out_edx = in_edx;
-        t1 = ((struct o_10035a00_v10 *)ecx)->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035a00_v10 *)ecx), (uintptr_t)1u);
+        t1 = ((struct o_10035a00_v9 *)ecx)->f_0;
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035a00_v9 *)ecx), (uintptr_t)1u);
         t3 = (*out_edx);
         g_1046392c = 0;
         eax = t2;
@@ -88,10 +88,10 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     if (g_10463930 != 0)
     {
         ecx = (uintptr_t)g_10463930;
-        *out_eax = (uintptr_t)((struct o_10035a00_v10 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_10035a00_v9 *)ecx)->f_0;
         *out_edx = edx;
-        t7 = ((struct o_10035a00_v10 *)ecx)->f_0;
-        t8 = XI_CALL_AT(-4, (uintptr_t)t7->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035a00_v10 *)ecx), (uintptr_t)1u);
+        t7 = ((struct o_10035a00_v9 *)ecx)->f_0;
+        t8 = XI_CALL_AT(-4, (uintptr_t)t7->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035a00_v9 *)ecx), (uintptr_t)1u);
         t9 = (*out_edx);
         g_10463930 = 0;
         eax = t8;

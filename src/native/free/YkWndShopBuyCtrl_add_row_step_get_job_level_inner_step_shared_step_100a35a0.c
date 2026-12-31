@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step_100a35a0.h"
 
-uint32_t YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step(uint32_t arg1, uint32_t *arg2, uint32_t in_eax)
+uintptr_t YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step(uintptr_t arg1, uint32_t *arg2, uint32_t in_eax)
 {
     uint32_t eax;
     if (arg2 != 0)
@@ -17,12 +17,12 @@ L_100a35ab:;
     }
     return in_eax & 0xffffff00u;
 L_100a35b7:;
-    if (((int8_t)(g_104856a4[(int32_t)arg1] >> 8u)) >= 0)
+    if (((int8_t)(g_104856a4[(int32_t)((uint32_t)arg1)] >> 8u)) >= 0)
     {
-        eax = (arg1 & 0xffff0000u) | g_104856a4[(int32_t)arg1];
+        eax = ((uint32_t)arg1 & 0xffff0000u) | g_104856a4[(int32_t)((uint32_t)arg1)];
         goto L_100a35d1;
     }
-    eax = (arg1 & 0xffff0000u) | g_104856a4[(int32_t)arg1];
+    eax = ((uint32_t)arg1 & 0xffff0000u) | g_104856a4[(int32_t)((uint32_t)arg1)];
     if ((eax & 0x7fffu) != 0u)
     {
         goto L_100a35d1;
@@ -35,4 +35,4 @@ L_100a35d1:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step(a0, a1, a2) YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step((a0), (uint32_t *)(uintptr_t)(a1), (a2))
+#define YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step(a0, a1, a2) ((uint32_t)(uintptr_t)YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step((uintptr_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (a2)))

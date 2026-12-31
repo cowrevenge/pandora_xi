@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10207150.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlSeed_OnKey_10207150.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "YkWndItem_Close_101f2600.h"
 #include "YkWndItem_Open_101f23a0.h"
@@ -10,6 +11,9 @@
 
 uint32_t YkWndItemCtrlSeed_OnKey(uint32_t arg4, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -69,7 +73,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t10 = (*out_edx);
     *out_edx = t10;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t11 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x30u);
+    t11 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x30u, 0u, pnx_esp, 0xcu, 0x30u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t12 = (*out_edx);
     *out_eax = arg4;
     *out_edx = t12;

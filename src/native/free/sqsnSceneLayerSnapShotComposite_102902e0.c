@@ -22,8 +22,8 @@ uint32_t sqsnSceneLayerSnapShotComposite(struct o_102902e0_0 *arg1, uint32_t arg
 #define l_10c (*(float *)(uintptr_t)(xi_my + (-268)))
 #define l_108 (*(uintptr_t *)(uintptr_t)(xi_my + (-264)))
 #define l_104 (*(uintptr_t *)(uintptr_t)(xi_my + (-260)))
-#define l_100 (*(struct o_n17254 *)(uintptr_t)(xi_my + (-256)))
-#define l_fc (*(struct o_n17254 *)(uintptr_t)(xi_my + (-252)))
+#define l_100 (*(struct o_n18636 *)(uintptr_t)(xi_my + (-256)))
+#define l_fc (*(struct o_n18636 *)(uintptr_t)(xi_my + (-252)))
 #define l_f8 (*(uint32_t *)(uintptr_t)(xi_my + (-248)))
 #define l_f4 (*(uint32_t *)(uintptr_t)(xi_my + (-244)))
 #define l_f0 (*(uint32_t *)(uintptr_t)(xi_my + (-240)))
@@ -61,8 +61,8 @@ uint32_t sqsnSceneLayerSnapShotComposite(struct o_102902e0_0 *arg1, uint32_t arg
     float l_10c;
     uintptr_t l_108;
     uintptr_t l_104;
-    struct o_n17254 l_100;
-    struct o_n17254 l_fc;
+    struct o_n18636 l_100;
+    struct o_n18636 l_fc;
     uint32_t l_f8;
     uint32_t l_f4;
     uint32_t l_f0;

@@ -1,7 +1,6 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e2a60 */
 #define XI_TYPED
 #include "YkWndItemSubA_on_key_confirm_or_cancel_step_GetItemDataMenber_101e2a60.h"
-#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 
 /* not converted yet: YmSePlayBeep */
 #ifdef XI_JUDGE32
@@ -26,6 +25,18 @@ extern uintptr_t YmSePlayBeep(uintptr_t, uintptr_t, uintptr_t, double *, unsigne
 #else
 extern uintptr_t CTkItemData_GetItemDataMenber(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkItemData_GetItemDataMenber(sp, ...) (CTkItemData_GetItemDataMenber)(__VA_ARGS__)
+#endif
+/* not converted yet: YkMyroom_fn_101cc0d0 */
+#ifdef XI_JUDGE32
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
+#ifdef XI_STACK
+#define YkMyroom_fn_101cc0d0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkMyroom_fn_101cc0d0)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+#define YkMyroom_fn_101cc0d0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkMyroom_fn_101cc0d0)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#endif
+#else
+extern uintptr_t YkMyroom_fn_101cc0d0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YkMyroom_fn_101cc0d0(sp, ...) (YkMyroom_fn_101cc0d0)(__VA_ARGS__)
 #endif
 /* not converted yet: menu_tskill2_fn_101e0e30 */
 #ifdef XI_JUDGE32
@@ -55,7 +66,7 @@ void YkWndItemSubA_on_key_confirm_or_cancel_step_GetItemDataMenber(struct o_100e
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    struct o_101e2a40_1 *t2;
+    struct o_101dbdb0_2 *t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -68,17 +79,17 @@ void YkWndItemSubA_on_key_confirm_or_cancel_step_GetItemDataMenber(struct o_100e
         *out_eax = arg1->f_0;
         *out_edx = in_edx;
         t1 = arg1->f_0;
-        t2 = ((struct o_101e2a40_1 *)CTkItemData_GetItemDataMenber(-12, 0x0u, (uintptr_t)g_10621808, t1, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t2 = ((struct o_101dbdb0_2 *)CTkItemData_GetItemDataMenber(-12, 0x0u, (uintptr_t)g_10621808, t1, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t3 = (*out_edx);
         if (t2 != 0)
         {
             eax = (uintptr_t)t2;
             edx = t3;
-            if ((*((struct o_101e2a40_1 *)eax)->f_14b4) == 8u)
+            if ((*((struct o_101dbdb0_2 *)eax)->f_14b4) == 8u)
             {
-                ecx = (uintptr_t)((struct o_101e2a40_1 *)eax)->f_14b4;
+                ecx = (uintptr_t)((struct o_101dbdb0_2 *)eax)->f_14b4;
                 *out_ecx = (uintptr_t)((uint16_t *)ecx);
-                t4 = (XI_AT(-16) YkMyroom_fn_101cc0d0((void *)((uint16_t *)(*out_ecx)), 0x77u, 0u, (uintptr_t)((struct o_101e2a40_1 *)eax), 0u, edx, &pnx_callee_ebx, out_ecx, out_edx));
+                t4 = YkMyroom_fn_101cc0d0(-16, (uintptr_t)((uint16_t *)(*out_ecx)), 0x77u, 0u, (uintptr_t)((struct o_101dbdb0_2 *)eax), 0u, edx, &pnx_callee_ebx, out_ecx, out_edx);
                 t5 = (*out_ecx);
                 t6 = (*out_edx);
                 if (((uint8_t)t4) == 0u)
@@ -94,7 +105,7 @@ void YkWndItemSubA_on_key_confirm_or_cancel_step_GetItemDataMenber(struct o_100e
                 t8 = ((uint32_t)eax & 0xffffff00u) | arg1->f_2;
                 *out_eax = t8;
                 *out_edx = t7;
-                t9 = g_106634ac;
+                t9 = ((struct o_106634ac *)&g_10662e98.f_614)->f_0;
                 t10 = menu_tskill2_fn_101e0e30(-20, t9, t8, t7, 1u, 0u, 0u, 0u, 0u, edx, 0u, 0u, out_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi, t8, t7, 1u);
                 t11 = (*out_ecx);
                 t12 = (*out_edx);
@@ -116,6 +127,7 @@ L_101e2ab8:;
 
 #undef YmSePlayBeep
 #undef CTkItemData_GetItemDataMenber
+#undef YkMyroom_fn_101cc0d0
 #undef menu_tskill2_fn_101e0e30
 
 /* the judge's shim includes this file and calls it with 32-bit words */

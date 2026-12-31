@@ -3,7 +3,7 @@
 #include "SqskSkeleton_logic_small_a_1027cb10.h"
 #include "SqskSkeleton_logic_small_b_1027cb40.h"
 
-void SqskSkeleton_logic_small_a(struct o_1003b730_v3 *param_1, void *param_2, struct o_1027cb10_2 *param_3, uint32_t in_edi, struct o_1027cb10_2 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqskSkeleton_logic_small_a(struct o_1002c990_v204 *param_1, void *param_2, struct o_1027cb10_2 *param_3, uint32_t in_edi, struct o_1027cb10_2 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -21,4 +21,4 @@ void SqskSkeleton_logic_small_a(struct o_1003b730_v3 *param_1, void *param_2, st
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqskSkeleton_logic_small_a(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) SqskSkeleton_logic_small_a((struct o_1003b730_v3 *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (struct o_1027cb10_2 *)(uintptr_t)(a2), (a3), (struct o_1027cb10_2 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define SqskSkeleton_logic_small_a(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) SqskSkeleton_logic_small_a((struct o_1002c990_v204 *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (struct o_1027cb10_2 *)(uintptr_t)(a2), (a3), (struct o_1027cb10_2 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -2,11 +2,13 @@
 #define XI_TYPED
 #include "YkSoldierSubA_deleting_dtor_step_album_index_filename_101d71a0.h"
 #include "CTkObject_dtor_10126330.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "album_index_filename_101c6e70.h"
 
 void YkSoldierSubA_deleting_dtor_step_album_index_filename(struct o_101d71a0_0 *param_1, uint32_t edi, uint32_t esi, struct o_101d71a0_3 *in_edi, uint32_t arg_0x0, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
     uintptr_t iVar1;
     iVar1 = param_1->a_0[0].f_20;
@@ -14,7 +16,7 @@ void YkSoldierSubA_deleting_dtor_step_album_index_filename(struct o_101d71a0_0 *
     if (iVar1 != 0)
     {
         *out_eax = (XI_AT(-12) album_index_filename((struct o_101c6e70_0 *)in_edi, (uint32_t)(*out_eax), 0u, 0u, out_edx));
-        *out_eax = XI_CALL_AT(0, (uintptr_t)c_1002c8b0, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 1u, (uintptr_t)in_edi);
+        *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), (uintptr_t)in_edi, &pnx_callee_edx);
         param_1->a_0[0].f_20 = 0;
     }
     param_1->a_0[0].f_0 = (uintptr_t)c_10333360;

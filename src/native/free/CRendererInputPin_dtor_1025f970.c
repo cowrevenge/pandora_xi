@@ -11,8 +11,8 @@ void CRendererInputPin_dtor(uintptr_t in_edx, uintptr_t arg_0x4)
     uintptr_t a_4;
     a_4 = arg_0x4;
 #endif
-    struct o_100030c0_v5 **t1;
-    t1 = ((struct o_100030c0_v5 ***)arg_0x4)[-2];
+    struct o_100030c0_v14 **t1;
+    t1 = ((struct o_100030c0_v14 ***)arg_0x4)[-2];
     a_4 = (uintptr_t)t1;
     arg_0x4 = (uintptr_t)t1;
     XI_CALL_AT(0, (uintptr_t)(*t1)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)(*t1), (uintptr_t)in_edx);

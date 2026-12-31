@@ -89,7 +89,7 @@ uintptr_t sqArrayPrint(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t i
     uintptr_t t48;
     uintptr_t t49;
     struct o_102a3930_13 *t5;
-    struct o_10017d90_16 *t50;
+    struct o_10250f30_9 *t50;
     uintptr_t t51;
     void *t52;
     uintptr_t t53;
@@ -788,7 +788,7 @@ E_102a3951:;
         edx = t10;
         ebx = (uint32_t)ebp + 1u;
     E_102a3966:;
-        t11 = ((struct o_1002b390_1 *)edi)->f_14;
+        t11 = ((struct o_10028cd0_v254 *)edi)->f_14;
         *out_ebx = ebx;
         *out_eax = eax;
         *out_ecx = t11;

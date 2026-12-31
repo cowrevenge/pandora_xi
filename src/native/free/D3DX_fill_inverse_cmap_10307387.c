@@ -1,27 +1,87 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10307387.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10307387 */
+#define XI_TYPED
 #include "D3DX_fill_inverse_cmap_10307387.h"
-#include "D3DX_find_best_colors_1030726d.h"
-#include "D3DX_find_nearby_colors_103070ed.h"
 
-uint32_t D3DX_fill_inverse_cmap(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: D3DX_find_nearby_colors */
+#ifdef XI_JUDGE32
+#include "D3DX_find_nearby_colors_103070ed.h"
+#ifdef XI_STACK
+#define D3DX_find_nearby_colors(sp, a0, a1, a2, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(D3DX_find_nearby_colors)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp))))
+#else
+#define D3DX_find_nearby_colors(sp, a0, a1, a2, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(D3DX_find_nearby_colors)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
+#endif
+#else
+extern uintptr_t D3DX_find_nearby_colors(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#define D3DX_find_nearby_colors(sp, ...) (D3DX_find_nearby_colors)(__VA_ARGS__)
+#endif
+/* not converted yet: D3DX_find_best_colors */
+#ifdef XI_JUDGE32
+#include "D3DX_find_best_colors_1030726d.h"
+#ifdef XI_STACK
+#define D3DX_find_best_colors(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (D3DX_find_best_colors)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#else
+#define D3DX_find_best_colors(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (D3DX_find_best_colors)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#endif
+#else
+extern void D3DX_find_best_colors(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#define D3DX_find_best_colors(sp, ...) (D3DX_find_best_colors)(__VA_ARGS__)
+#endif
+uintptr_t D3DX_fill_inverse_cmap(uint32_t pnx_entry, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, struct o_10004f10_18 *machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x1c0u;
-uint32_t eax = in_eax;
-    uint32_t ebx = in_ebx;
-    uint32_t ecx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_1c0 (*(uintptr_t *)(uintptr_t)(xi_my + (-448)))
+#define l_1bc (*(uint32_t *)(uintptr_t)(xi_my + (-444)))
+#define l_1b8 (*(uint32_t *)(uintptr_t)(xi_my + (-440)))
+#define l_1b4 (*(uint32_t *)(uintptr_t)(xi_my + (-436)))
+#define l_1b0 (*(uint32_t *)(uintptr_t)(xi_my + (-432)))
+#define l_1ac (*(uintptr_t *)(uintptr_t)(xi_my + (-428)))
+#define l_1a8 (*(uintptr_t *)(uintptr_t)(xi_my + (-424)))
+#define l_1a4 (*(uint32_t *)(uintptr_t)(xi_my + (-420)))
+#define l_1a0 (*(uint32_t *)(uintptr_t)(xi_my + (-416)))
+#define l_19c (*(uintptr_t *)(uintptr_t)(xi_my + (-412)))
+#define l_198 (*(uint32_t *)(uintptr_t)(xi_my + (-408)))
+#define l_194 (*(uint32_t *)(uintptr_t)(xi_my + (-404)))
+#define l_190 (*(uint32_t *)(uintptr_t)(xi_my + (-400)))
+#define l_18c (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-396)))
+#define l_8c (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-140)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_1c0;
+    uint32_t l_1bc;
+    uint32_t l_1b8;
+    uint32_t l_1b4;
+    uint32_t l_1b0;
+    uintptr_t l_1ac;
+    uintptr_t l_1a8;
+    uint32_t l_1a4;
+    uint32_t l_1a0;
+    uintptr_t l_19c;
+    uint32_t l_198;
+    uint32_t l_194;
+    uint32_t l_190;
+    struct x_YmMcb l_18c;
+    struct x_menu_conf1 l_8c;
+    uint32_t l_c;
+    uint32_t l_8;
+    uint32_t l_4;
+#endif
+    uintptr_t eax = in_eax;
+    uintptr_t ebx = in_ebx;
+    uintptr_t ecx;
     uint32_t edi = in_edi;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
     uint32_t t13;
     uint32_t t14;
     uint32_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     uint32_t t17;
     uint32_t t18;
     uint32_t t19;
@@ -29,118 +89,179 @@ uint32_t eax = in_eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
-    ;
-;
     switch (pnx_entry)
     {
-    case 0x10307423u: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; esi = machine_esi; edi = machine_edi; goto E_10307423;
-    case 0x1030742du: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; esi = machine_esi; edi = machine_edi; goto E_1030742d;
-    case 0x10307434u: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; esi = machine_esi; edi = machine_edi; goto E_10307434;
-    case 0x10307442u: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; esi = machine_esi; edi = machine_edi; goto E_10307442;
-    case 0x1030744au: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; esi = machine_esi; edi = machine_edi; goto E_1030744a;
-    case 0x10307452u: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; esi = machine_esi; edi = machine_edi; goto E_10307452;
-    default: break;
+        case 1:
+            eax = (uintptr_t)machine_eax;
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
+            edx = (uintptr_t)((struct x_menu_conf1 *)(*out_edx));
+            ebx = machine_ebx;
+            esi = machine_esi;
+            edi = machine_edi;
+            goto E_10307423;
+        case 2:
+            eax = (uintptr_t)machine_eax;
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
+            edx = (uintptr_t)((struct x_menu_conf1 *)(*out_edx));
+            ebx = machine_ebx;
+            esi = machine_esi;
+            edi = machine_edi;
+            goto E_1030742d;
+        case 3:
+            eax = (uintptr_t)machine_eax;
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
+            edx = (uintptr_t)((struct x_menu_conf1 *)(*out_edx));
+            ebx = machine_ebx;
+            esi = machine_esi;
+            edi = machine_edi;
+            goto E_10307434;
+        case 4:
+            eax = (uintptr_t)machine_eax;
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
+            edx = (uintptr_t)((struct x_menu_conf1 *)(*out_edx));
+            ebx = machine_ebx;
+            esi = machine_esi;
+            edi = machine_edi;
+            goto E_10307442;
+        case 5:
+            eax = (uintptr_t)machine_eax;
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
+            edx = (uintptr_t)((struct x_menu_conf1 *)(*out_edx));
+            ebx = machine_ebx;
+            esi = machine_esi;
+            edi = machine_edi;
+            goto E_1030744a;
+        case 6:
+            eax = (uintptr_t)machine_eax;
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
+            edx = (uintptr_t)((struct x_menu_conf1 *)(*out_edx));
+            ebx = machine_ebx;
+            esi = machine_esi;
+            edi = machine_edi;
+            goto E_10307452;
+        default:
+            break;
     }
-E_10307387:
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
+E_10307387:;
+    l_4 = in_ebp;
     t1 = arg_0xc;
-    arg_0xc = (uint32_t)((uint32_t)((int32_t)t1 >> 2u));
+    arg_0xc = (uint32_t)((uint32_t)(((int32_t)t1) >> 2u));
     t2 = arg_0x8;
-    arg_0x8 = (uint32_t)((uint32_t)((int32_t)t2 >> 2u));
-    xi_st32(pnx_sp0 + (-400), (uint32_t)(in_ebx));
-    xi_st32(pnx_sp0 + (-404), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-408), (uint32_t)(in_edi));
-    t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (420))) + (24));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(t3));
-    xi_st32(pnx_sp0 + (-412), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-396))));
+    arg_0x8 = (uint32_t)((uint32_t)(((int32_t)t2) >> 2u));
+    l_190 = in_ebx;
+    l_194 = in_esi;
+    l_198 = in_edi;
+    t3 = ((struct o_10307387_11 *)arg_0x4)->f_1a4->f_18;
+    l_8 = t3;
+    l_19c = (uintptr_t)(&l_18c);
     t4 = (arg_0xc << 5u) + 4u;
-    xi_st32(pnx_sp0 + (-416), (uint32_t)(t4));
+    l_1a0 = t4;
     t5 = (arg_0x8 << 5u) + 4u;
-    xi_st32(pnx_sp0 + (-420), (uint32_t)(t5));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(t4));
-    *out_edi = ((uint32_t)((int32_t)in_eax >> 3u) << 5u) + 2u;
-    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-396));
-    t6 = arg_0x4;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x198u);
-
-    t7 = D3DX_find_nearby_colors(t5, t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-396)), t6, 0u, ebx, edi, esi, (pnx_esp - 0x10u));
+    l_1a4 = t5;
+    l_c = t4;
+    *out_edi = (((uint32_t)(((int32_t)in_eax) >> 3u)) << 5u) + 2u;
+    *out_edx = (uintptr_t)(&l_18c);
+    t6 = (uintptr_t)((struct o_10307387_11 *)arg_0x4);
+    t7 = ((uint32_t)D3DX_find_nearby_colors(-424, t5, t4, (uintptr_t)(&l_18c), t6, 0u, (uint32_t)ebx, edi, esi));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
     ebx = t5;
-E_103073d9:
-    xi_st32(pnx_sp0 + (-424), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-140))));
-    xi_st32(pnx_sp0 + (-428), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-396))));
-    xi_st32(pnx_sp0 + (-432), (uint32_t)(eax));
-    t9 = xi_ld32(pnx_sp0 + (-12));
-    xi_st32(pnx_sp0 + (-436), (uint32_t)(t9));
-    t10 = ((uint32_t)((int32_t)in_eax >> 3u) << 5u) + 2u;
-    xi_st32(pnx_sp0 + (-440), (uint32_t)(t10));
-    xi_st32(pnx_sp0 + (-444), (uint32_t)(ebx));
-    t11 = arg_0x4;
-    xi_st32(pnx_sp0 + (-448), (uint32_t)(t11));
-    pnx_esp = pnx_sp0_src - 0x1a4u;
-
-    (D3DX_find_best_colors(t9, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-396)), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), t11, ebx, t10, 0u, 0u, ebx, edi, esi, (pnx_esp - 0x20u)), 0u);
-E_103073f5:
+E_103073d9:;
+    l_1a8 = (uintptr_t)(&l_8c);
+    l_1ac = (uintptr_t)(&l_18c);
+    l_1b0 = (uint32_t)eax;
+    t9 = l_c;
+    l_1b4 = t9;
+    t10 = (((uint32_t)(((int32_t)in_eax) >> 3u)) << 5u) + 2u;
+    l_1b8 = t10;
+    l_1bc = (uint32_t)ebx;
+    t11 = (uintptr_t)((struct o_10307387_11 *)arg_0x4);
+    l_1c0 = t11;
+    (D3DX_find_best_colors(-452, t9, (uint32_t)eax, (uintptr_t)(&l_18c), (uintptr_t)(&l_8c), t11, (uint32_t)ebx, t10, 0u, 0u, (uint32_t)ebx, edi, esi), 0u);
+E_103073f5:;
     t12 = arg_0xc;
     arg_0xc = (uint32_t)(t12 << 2u);
-    t13 = (uint32_t)((int32_t)in_eax >> 3u) * 0x200u + arg_0xc * 2u;
+    t13 = (((uint32_t)(((int32_t)in_eax) >> 3u)) * 0x200u) + (arg_0xc * 2u);
     t14 = arg_0x8;
-    t15 = xi_ld32(pnx_sp0 + (-8));
-    arg_0x4 = (uint32_t)(t13);
-    arg_0x8 = (uint32_t)(4u);
-    ecx = t14 * 0x10u + t15;
-    edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-140));
+    t15 = l_8;
+    arg_0x4 = t13;
+    arg_0x8 = 4u;
+    ecx = (t14 * 0x10u) + t15;
+    edx = (uintptr_t)(&l_8c);
     esi = t13;
-L_10307423: ;
-E_10307423:
+L_10307423:;
+E_10307423:;
     t16 = arg_0x4;
-    arg_0xc = (uint32_t)(8u);
+    arg_0xc = 8u;
     ebx = t16;
-L_1030742d: ;
-E_1030742d:
-    xi_st32(pnx_sp0 + (-412), (uint32_t)(4u));
-    eax = ebx + xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+L_1030742d:;
+E_1030742d:;
+    l_19c = 4u;
+    eax = (uint32_t)ebx + (*((uint32_t *)ecx));
     edi = 4u;
-L_10307434: ;
-E_10307434:
-    t17 = xi_ld8(XI_PTR(unsigned char *, edx) + (0));
-    xi_st16(XI_PTR(unsigned char *, eax) + (0), (uint16_t)((uint16_t)(((esi & 0xffff0000u) | t17) + 1u)));
+L_10307434:;
+E_10307434:;
+    t17 = *((uint8_t *)edx);
+    *((uint16_t *)eax) = (uint16_t)((uint16_t)(((esi & 0xffff0000u) | t17) + 1u));
     if (edi != 1u)
     {
-        eax = eax + 2u;
-        edx = edx + 1u;
+        eax = (uintptr_t)(((uint16_t *)eax) + (1));
+        edx = (uintptr_t)(((uint8_t *)edx) + (1));
         esi = ((esi & 0xffff0000u) | t17) + 1u;
         edi = edi - 1u;
         goto L_10307434;
     }
-    edx = edx + 1u;
+    edx = (uintptr_t)(((uint8_t *)edx) + (1));
     esi = ((esi & 0xffff0000u) | t17) + 1u;
-E_10307442:
+E_10307442:;
     t18 = arg_0xc;
     arg_0xc = (uint32_t)(t18 - 1u);
     if (t18 != 1u)
     {
-        ebx = ebx + 0x40u;
+        ebx = (uint32_t)ebx + 0x40u;
         goto L_1030742d;
     }
-E_1030744a:
+E_1030744a:;
     t19 = arg_0x8;
     arg_0x8 = (uint32_t)(t19 - 1u);
     if (t19 != 1u)
     {
-        ecx = ecx + 4u;
+        ecx = (uint32_t)ecx + 4u;
         goto L_10307423;
     }
-E_10307452:
-    *out_ebx = xi_ld32(pnx_sp0 + (-400));
-    *out_esi = xi_ld32(pnx_sp0 + (-404));
-    *out_edi = xi_ld32(pnx_sp0 + (-408));
-    *out_ebp = xi_ld32(pnx_sp0 + (-4));
-    return (uint32_t)(eax);
+E_10307452:;
+    *out_ebx = l_190;
+    *out_esi = l_194;
+    *out_edi = l_198;
+    *out_ebp = l_4;
+    return eax;
 }
+
+#undef D3DX_find_nearby_colors
+#undef D3DX_find_best_colors
+#undef l_18c
+#undef l_190
+#undef l_194
+#undef l_198
+#undef l_19c
+#undef l_1a0
+#undef l_1a4
+#undef l_1a8
+#undef l_1ac
+#undef l_1b0
+#undef l_1b4
+#undef l_1b8
+#undef l_1bc
+#undef l_1c0
+#undef l_4
+#undef l_8
+#undef l_8c
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_fill_inverse_cmap(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a10) D3DX_fill_inverse_cmap(((a0) == 0x10307423u ? 1u : (a0) == 0x1030742du ? 2u : (a0) == 0x10307434u ? 3u : (a0) == 0x10307442u ? 4u : (a0) == 0x1030744au ? 5u : (a0) == 0x10307452u ? 6u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_10004f10_18 *)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

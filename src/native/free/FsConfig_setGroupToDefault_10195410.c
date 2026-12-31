@@ -1,8 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10195410 */
 #define XI_TYPED
 #include "FsConfig_setGroupToDefault_10195410.h"
-#include "FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue_10196090.h"
 
+/* not converted yet: FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue */
+#ifdef XI_JUDGE32
+#include "FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue_10196090.h"
+#ifdef XI_STACK
+#define FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(sp, a0, a1, a2, a4, a5, a6, a7, a8) (FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+#define FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(sp, a0, a1, a2, a4, a5, a6, a7, a8) (FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
+#else
+extern void FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(sp, ...) (FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue)(__VA_ARGS__)
+#endif
 /* not converted yet: FsConfig_reset_keyboard_group */
 #ifdef XI_JUDGE32
 #include "FsConfig_reset_keyboard_group_10196210.h"
@@ -36,7 +47,7 @@ void FsConfig_setGroupToDefault(uintptr_t param_1, uintptr_t *out_eax, uintptr_t
     *out_eax = param_1;
     if (param_1 == 1)
     {
-        ((XI_AT(-4) FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(((struct o_10195410_3 *)(*out_ecx)), 0u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx)), (*out_eax));
+        (FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(-4, (uintptr_t)((struct o_10195410_3 *)(*out_ecx)), 0u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
         *out_eax = 1;
         return;
     }
@@ -56,6 +67,7 @@ void FsConfig_setGroupToDefault(uintptr_t param_1, uintptr_t *out_eax, uintptr_t
     return;
 }
 
+#undef FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue
 #undef FsConfig_reset_keyboard_group
 #undef FsConfig_FsConfig_apply_chat_filter_values
 

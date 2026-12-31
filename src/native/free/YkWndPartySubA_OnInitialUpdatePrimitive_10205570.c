@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10205570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartySubA_OnInitialUpdatePrimitive_10205570.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
@@ -9,6 +10,9 @@
 
 void YkWndPartySubA_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
@@ -94,7 +98,7 @@ E_102055c8:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t14 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0xfu);
+            t14 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0xfu, 0u, pnx_esp, 0xeu, 0xfu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t15 = (*out_edx);
             t16 = (t15 & 0xffff0000u) | xi_ld16(self + (20));
             eax = t14;
@@ -112,7 +116,7 @@ E_102055b4:
             *out_ecx = ecx;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t10 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x10u);
+            t10 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x10u, 0u, pnx_esp, 0xeu, 0x10u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t11 = (*out_ecx);
             t12 = (*out_edx);
             t13 = (t11 & 0xffff0000u) | xi_ld16(self + (20));

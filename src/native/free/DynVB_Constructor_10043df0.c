@@ -7,7 +7,7 @@ uintptr_t DynVB_Constructor(struct o_10043df0_0 *self, uintptr_t *out_edx)
     uintptr_t edx;
     uint32_t esi;
     self->f_0 = (uintptr_t)c_1032afd4;
-    edx = (uintptr_t)(&self->p_4);
+    edx = (uintptr_t)(&self->f_4);
     esi = 2u;
 L_10043e03:;
     ((struct o_10043df0_v0 *)edx)->f_0 = 0;

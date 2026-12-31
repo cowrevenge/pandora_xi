@@ -35,12 +35,12 @@ void XiEvent_CodeGetAppFlag(struct o_100afee0_0 *self)
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 4u));
     return;
 L_100bbaa7:;
-    t2 = (uint32_t)((struct o_10001240_v326 *)g_10456a28)->f_18 & 1u;
+    t2 = (uint32_t)((struct o_10001240_v326 *)g_10456a28)->f_18_4 & 1u;
     ((XI_AT(-16) XiEvent_setwork(2u, t2, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 4u));
     return;
 L_100bbac6:;
-    t3 = ((uint32_t)((struct o_10001240_v326 *)g_10456a28)->f_18 >> 1u) & 3u;
+    t3 = ((uint32_t)((struct o_10001240_v326 *)g_10456a28)->f_18_4 >> 1u) & 3u;
     ((XI_AT(-16) XiEvent_setwork(2u, t3, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 4u));
 L_100bbae6:;

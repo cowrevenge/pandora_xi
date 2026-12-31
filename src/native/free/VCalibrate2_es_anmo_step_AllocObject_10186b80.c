@@ -413,7 +413,7 @@ E_10186b80:;
         L_10186bff:;
         E_10186bff:;
             t6 = (uint32_t)arg_0x4 + 1u;
-            t7 = ((struct o_10047ce0_v391 *)edi)->f_24;
+            t7 = ((struct o_10047ce0_v402 *)edi)->f_24;
             t8 = arg_0x4;
             arg_0x4 = t6;
             if (((int32_t)((uint32_t)t8 + 1u)) < ((int32_t)t7))

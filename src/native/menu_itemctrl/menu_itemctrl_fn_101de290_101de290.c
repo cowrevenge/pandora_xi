@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101de290.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_itemctrl_fn_101de290_101de290.h"
+#include "gpBazaarGetPriceIncludingTax_100fd820.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 #include "YkCommon_MeasureText_101c9550.h"
@@ -15,6 +16,9 @@
 
 uint32_t menu_itemctrl_fn_101de290(uint32_t pnx_entry, struct menu_itemctrl *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -381,7 +385,7 @@ E_101de3e9:
             xi_st32(pnx_sp0 + (-312), (uint32_t)(t48));
             *out_edx = t51;
             pnx_esp = pnx_sp0_src - 0x13cu;
-            t52 = pnx_gcall_at(pnx_esp, 0x100fd820u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t51), 1u, (uint32_t)(uintptr_t)(t50), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-328))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-324))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-320))));
+            t52 = (gpBazaarGetPriceIncludingTax(t51, 1u, t50, (*out_edi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
             t53 = (*out_edx);
             if (t52 > arg2)
             {

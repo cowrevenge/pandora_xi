@@ -1,28 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10070c60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10070c60 */
+#define XI_TYPED
 #include "CMoProcessor_fn_10070c60_10070c60.h"
 
-uint32_t CMoProcessor_fn_10070c60(struct CMoProcessor *self, uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t CMoProcessor_fn_10070c60(struct o_1006fbc0_0 *self, struct o_10001e70_v183 *arg1, uint32_t in_df, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d2;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
+    uintptr_t edi;
+    uintptr_t esi;
     d1 = xi_fr(pnx_fcw, cos((double)arg_0x8));
-    self->field_0x8b8 = (float)((float)d1);
-;
-    self->field_0x890 = (float)((float)d1);
-;
+    self->f_8b8 = (float)((float)d1);
+    self->f_890 = (float)((float)d1);
     d2 = xi_fr(pnx_fcw, sin((double)arg_0x8));
-    self->field_0x8b0 = (float)((float)d2);
-;
-    self->field_0x898 = (float)((float)-d2);
-;
-    esi = (uint32_t)(uintptr_t)(self) + 0x890u;
-    edi = arg1;
+    self->f_8b0 = (float)((float)d2);
+    self->f_898 = (float)((float)(-d2));
+    esi = (uintptr_t)(&self->f_890);
+    edi = (uintptr_t)arg1;
     ecx = 0x10u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    return arg1;
+    while (ecx)
+    {
+        *((uint32_t *)edi) = (uint32_t)(*((uintptr_t *)esi));
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    return (uintptr_t)arg1;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoProcessor_fn_10070c60(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)CMoProcessor_fn_10070c60((struct o_1006fbc0_0 *)(uintptr_t)(a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7)))

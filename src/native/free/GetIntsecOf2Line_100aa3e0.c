@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100aa3e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "GetIntsecOf2Line_100aa3e0.h"
+#include "vec3_normalize_copy_10027510.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "sceVu0OuterProduct_10027550.h"
 #include "vec3_sub_10027120.h"
 
 uint32_t GetIntsecOf2Line(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x68u;
 double d10;
@@ -52,11 +55,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t3 = pnx_gcall_at(pnx_esp, 0x10027510u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
+    t3 = vec3_normalize_copy((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, (*out_esi), (*out_esi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
     xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
     pnx_esp = pnx_sp0_src - 0x44u;
-    pnx_gcall_at(pnx_esp, 0x10027510u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+    vec3_normalize_copy((uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 0u, (*out_esi), (*out_esi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));

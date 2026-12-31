@@ -23,7 +23,7 @@ uintptr_t D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t a
     uintptr_t eax;
     uint32_t edx = in_edx;
     struct o_10302dea_v5 *esi;
-    struct o_101f2bb0_v457 *t1;
+    struct o_102f5da8_v53 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;

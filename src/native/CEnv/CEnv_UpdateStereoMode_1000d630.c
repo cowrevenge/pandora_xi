@@ -7,16 +7,16 @@ void CEnv_UpdateStereoMode(struct o_1000d630_0 *param_1, uintptr_t *out_edx)
 {
     char cVar1;
     short sVar2;
-    param_1->f_18 = g_10456abc;
+    param_1->a_0_148[0].f_18 = g_10456abc;
     cVar1 = CEnv_CEnv_IsStereoMode((struct o_1000d660_0 *)param_1);
     if (cVar1 != '\0')
     {
-        sVar2 = param_1->f_1c + 1;
+        sVar2 = param_1->f_1c_2 + 1;
         if (3 < sVar2)
         {
             sVar2 = 0;
         }
-        param_1->f_1c = (uint16_t)sVar2;
+        param_1->f_1c_2 = (uint16_t)sVar2;
     }
     return;
 }

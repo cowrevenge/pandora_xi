@@ -5,7 +5,7 @@
 void macro_palette_key_char_is_valid(uintptr_t param_1, uintptr_t *out_eax)
 {
     char cVar1;
-    cVar1 = ((struct o_10064440_0 *)param_1)->f_0;
+    cVar1 = ((struct o_1007a150_t3 *)param_1)->f_0_1;
     while (1)
     {
         if (cVar1 == '\0')

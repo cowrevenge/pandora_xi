@@ -1,79 +1,81 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10181aa0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10181aa0 */
+#define XI_TYPED
 #include "VCalibrate2_fn_10181aa0_10181aa0.h"
 
-uint32_t VCalibrate2_fn_10181aa0(struct VCalibrate2 *self, uint32_t arg1)
+uintptr_t VCalibrate2_fn_10181aa0(uintptr_t self, struct o_10181aa0_1 *arg1)
 {
-uint32_t ecx;
+    uintptr_t ecx;
     uint32_t t1;
-
-    t1 = xi_ld8(XI_PTR(unsigned char *, arg1) + (32));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (48), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (40), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(0u));
-    if ((uint8_t)t1 == 0u)
+    t1 = arg1->f_20;
+    arg1->f_30 = 0u;
+    arg1->f_2c = 0u;
+    arg1->f_28 = 0u;
+    arg1->f_24 = 0u;
+    if (((uint8_t)t1) == 0u)
     {
-        ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | t1;
+        ecx = ((uint32_t)self & 0xffffff00u) | t1;
     }
     else
     {
-        ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | t1;
-        if ((xi_ld32(XI_PTR(unsigned char *, 0x10631fd0u + (uint8_t)ecx * 0x70u)) & 0xffffff00u) == 0x62676c00u)
+        ecx = ((uint32_t)self & 0xffffff00u) | t1;
+        if ((g_10631fd0.a_0[(uint8_t)((uint32_t)ecx)].f_0 & 0xffffff00u) == 0x62676c00u)
         {
-            ecx = 0x10631fd0u + (uint8_t)ecx * 0x70u;
+            ecx = (uintptr_t)(&g_10631fd0.a_0[(uint8_t)((uint32_t)ecx)]);
         }
         else
         {
-            ecx = 0x10631fd0u + (uint8_t)ecx * 0x70u;
-            xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(ecx + 8u));
-            ecx = ecx + 8u;
+            ecx = (uintptr_t)(&g_10631fd0.a_0[(uint8_t)((uint32_t)ecx)]);
+            arg1->f_24 = (uint32_t)((uint32_t)ecx + 8u);
+            ecx = (uint32_t)ecx + 8u;
         }
     }
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (33)) == 0u)
+    if (arg1->f_21 == 0u)
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (33));
+        ecx = ((uint32_t)ecx & 0xffffff00u) | arg1->f_21;
     }
     else
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (33));
-        if ((xi_ld32(XI_PTR(unsigned char *, 0x10631fd0u + (uint8_t)ecx * 0x70u)) & 0xffffff00u) == 0x62676c00u)
+        ecx = ((uint32_t)ecx & 0xffffff00u) | arg1->f_21;
+        if ((g_10631fd0.a_0[(uint8_t)((uint32_t)ecx)].f_0 & 0xffffff00u) == 0x62676c00u)
         {
-            ecx = 0x10631fd0u + (uint8_t)ecx * 0x70u;
+            ecx = (uintptr_t)(&g_10631fd0.a_0[(uint8_t)((uint32_t)ecx)]);
         }
         else
         {
-            ecx = 0x10631fd0u + (uint8_t)ecx * 0x70u;
-            xi_st32(XI_PTR(unsigned char *, arg1) + (40), (uint32_t)(ecx + 8u));
-            ecx = ecx + 8u;
+            ecx = (uintptr_t)(&g_10631fd0.a_0[(uint8_t)((uint32_t)ecx)]);
+            arg1->f_28 = (uint32_t)((uint32_t)ecx + 8u);
+            ecx = (uint32_t)ecx + 8u;
         }
     }
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (34)) == 0u)
+    if (arg1->f_22 == 0u)
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (34));
+        ecx = ((uint32_t)ecx & 0xffffff00u) | arg1->f_22;
     }
     else
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (34));
-        if ((xi_ld32(XI_PTR(unsigned char *, 0x10631fd0u + (uint8_t)ecx * 0x70u)) & 0xffffff00u) == 0x62676c00u)
+        ecx = ((uint32_t)ecx & 0xffffff00u) | arg1->f_22;
+        if ((g_10631fd0.a_0[(uint8_t)((uint32_t)ecx)].f_0 & 0xffffff00u) == 0x62676c00u)
         {
-            ecx = 0x10631fd0u + (uint8_t)ecx * 0x70u;
+            ecx = (uintptr_t)(&g_10631fd0.a_0[(uint8_t)((uint32_t)ecx)]);
         }
         else
         {
-            ecx = 0x10631fd0u + (uint8_t)ecx * 0x70u;
-            xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(ecx + 8u));
-            ecx = ecx + 8u;
+            ecx = (uintptr_t)(&g_10631fd0.a_0[(uint8_t)((uint32_t)ecx)]);
+            arg1->f_2c = (uint32_t)((uint32_t)ecx + 8u);
+            ecx = (uint32_t)ecx + 8u;
         }
     }
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (35)) != 0u)
+    if (arg1->f_23 != 0u)
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (35));
-        if ((xi_ld32(XI_PTR(unsigned char *, 0x10631fd0u + (uint8_t)ecx * 0x70u)) & 0xffffff00u) != 0x62676c00u)
+        ecx = ((uint32_t)ecx & 0xffffff00u) | arg1->f_23;
+        if ((g_10631fd0.a_0[(uint8_t)((uint32_t)ecx)].f_0 & 0xffffff00u) != 0x62676c00u)
         {
-            ecx = 0x10631fd0u + (uint8_t)ecx * 0x70u;
-            xi_st32(XI_PTR(unsigned char *, arg1) + (48), (uint32_t)(ecx + 8u));
+            ecx = (uintptr_t)(&g_10631fd0.a_0[(uint8_t)((uint32_t)ecx)]);
+            arg1->f_30 = (uint32_t)((uint32_t)ecx + 8u);
         }
     }
-    return arg1;
+    return (uintptr_t)arg1;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define VCalibrate2_fn_10181aa0(a0, a1) ((uint32_t)(uintptr_t)VCalibrate2_fn_10181aa0((uintptr_t)(uintptr_t)(a0), (struct o_10181aa0_1 *)(uintptr_t)(a1)))

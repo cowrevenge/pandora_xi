@@ -31,7 +31,7 @@ void sqmdModelValidate(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx
     if ((((uint32_t)uVar1) & 2) == 0)
     {
         *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-        uVar1 = sq_debug_printf(-20, (uintptr_t)(&g_103b381c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b381c));
+        uVar1 = sq_debug_printf(-20, (uintptr_t)(((struct o_103b381c *)&g_103b37ec.a_0[3])), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(((struct o_103b381c *)&g_103b37ec.a_0[3])));
         *out_eax = (uint32_t)((uint32_t)uVar1 & 0xffffff00);
         return;
     }

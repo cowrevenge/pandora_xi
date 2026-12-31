@@ -4,5 +4,5 @@
 #include "objects64.h"
 void YmMusicServer_FadeOut(uint32_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmMusicServer_FadeOut(a0, a1) YmMusicServer_FadeOut((a0))
+#define YmMusicServer_FadeOut(a0, a1) (XI_SP(a1) YmMusicServer_FadeOut((a0)))
 #endif

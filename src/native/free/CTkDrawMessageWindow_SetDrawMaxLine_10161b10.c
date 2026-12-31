@@ -1,32 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10161b10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10161b10 */
+#define XI_TYPED
 #include "CTkDrawMessageWindow_SetDrawMaxLine_10161b10.h"
 
-uint32_t CTkDrawMessageWindow_SetDrawMaxLine(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+uint32_t CTkDrawMessageWindow_SetDrawMaxLine(struct o_10161b10_0 *self, uint32_t arg1, uintptr_t *out_edx)
 {
-uint32_t eax = 0u;
+    uint32_t eax = 0u;
     uint32_t edx;
     int64_t q1;
     uint32_t t2;
-
-    q1 = (int64_t)cow_muls(0x51eb851fu, (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u)) - 0x200u) * (uint32_t)(int16_t)arg1);
-    t2 = (uint32_t)((int32_t)cow_qhi(q1) >> 5u);
-    if ((int16_t)(t2 + (t2 >> 0x1fu) + 0x160u) <= (int32_t)((uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u))) - 0xa0u))
+    q1 = (int64_t)cow_muls(0x51eb851fu, ((uint32_t)((int16_t)(((uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4) - 0x200u))) * ((uint32_t)((int16_t)arg1)));
+    t2 = (uint32_t)(((int32_t)cow_qhi(q1)) >> 5u);
+    if (((int16_t)((t2 + (t2 >> 0x1fu)) + 0x160u)) <= ((int32_t)(((uint32_t)((int16_t)((uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4))) - 0xa0u)))
     {
-        eax = (XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u));
-        edx = t2 + (t2 >> 0x1fu) + 0x160u;
+        eax = (uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4;
+        edx = (t2 + (t2 >> 0x1fu)) + 0x160u;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u));
+        eax = (uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4;
         edx = eax - 0xa0u;
     }
-    if ((int16_t)edx >= 352) goto L_10161b77;
-    xi_st16(self + (82), (uint16_t)(0x160u));
+    if (((int16_t)edx) >= 352)
+    {
+        goto L_10161b77;
+    }
+    self->f_52_2 = (uint16_t)0x160u;
     *out_edx = edx;
-    return (uint32_t)(eax);
-L_10161b77: ;
-    xi_st16(self + (82), (uint16_t)((uint16_t)edx));
+    return eax;
+L_10161b77:;
+    self->f_52_2 = (uint16_t)((uint16_t)edx);
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkDrawMessageWindow_SetDrawMaxLine(a0, a1, a2) CTkDrawMessageWindow_SetDrawMaxLine((struct o_10161b10_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

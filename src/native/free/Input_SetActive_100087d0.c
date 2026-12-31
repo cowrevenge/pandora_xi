@@ -2,15 +2,15 @@
 #define XI_TYPED
 #include "Input_SetActive_100087d0.h"
 
-void Input_SetActive(uintptr_t self, uint32_t arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_edx)
+void Input_SetActive(uintptr_t self, uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_10005720_v4 **eax;
+    uintptr_t *eax;
     uint32_t ecx;
     uintptr_t edx;
     uintptr_t loc_4;
-    uint32_t t1;
-    struct o_10005720_v4 *t2;
+    uintptr_t t1;
+    uintptr_t t2;
     uintptr_t t3;
     if (arg1 != 6u)
     {
@@ -22,19 +22,19 @@ void Input_SetActive(uintptr_t self, uint32_t arg1, uintptr_t arg2, uint32_t in_
     }
     ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | 1u));
 L_100087e5:;
-    if (((struct o_10069ee0_v2 *)g_10455c20)->f_88 == 0)
+    if (((struct o_10018850_v130 *)g_10455c20)->f_88 == 0)
     {
         edx = in_edx;
     }
     else
     {
-        eax = ((struct o_10069ee0_v2 *)g_10455c20)->f_88;
+        eax = ((struct o_10018850_v130 *)g_10455c20)->f_88;
         if (((uint8_t)ecx) == 0u)
         {
             loc_4 = (uintptr_t)eax;
-            *out_edx = (uintptr_t)(*eax);
+            *out_edx = *eax;
             t2 = *eax;
-            XI_CALL_AT(0, (uintptr_t)t2->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)loc_4);
+            XI_CALL_AT(0, (uintptr_t)((struct o_10005720_v4 *)t2)->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)loc_4);
             t3 = (*out_edx);
             edx = t3;
         }
@@ -42,15 +42,15 @@ L_100087e5:;
         {
             loc_4 = (uintptr_t)eax;
             *out_edx = in_edx;
-            XI_CALL_AT(0, (uintptr_t)(*eax)->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)loc_4);
-            t1 = (uint32_t)(*out_edx);
+            XI_CALL_AT(0, (uintptr_t)((struct o_10005720_v4 *)(*eax))->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)loc_4);
+            t1 = (*out_edx);
             edx = t1;
         }
     }
-    if (((struct o_10069ee0_v2 *)g_10455c20)->f_90 != 0)
+    if (((struct o_10018850_v130 *)g_10455c20)->f_90 != 0)
     {
-        eax = ((struct o_10069ee0_v2 *)g_10455c20)->f_90;
-        XI_CALL_AT(0, (uintptr_t)(*eax)->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
+        eax = ((struct o_10018850_v130 *)g_10455c20)->f_90;
+        XI_CALL_AT(0, (uintptr_t)((struct o_10005720_v4 *)(*eax))->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
     }
     return;
 L_100087e3:;
@@ -59,4 +59,4 @@ L_100087e3:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Input_SetActive(a0, a1, a2, a3, a4, a5) (XI_SP(a4) Input_SetActive((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define Input_SetActive(a0, a1, a2, a3, a4, a5) (XI_SP(a4) Input_SetActive((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

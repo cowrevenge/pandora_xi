@@ -93,7 +93,7 @@ L_10098694: ;
             xi_st32(pnx_sp0 + (-288), (uint32_t)(t7));
             *out_eax = t7;
             pnx_esp = pnx_sp0_src - 0x11cu;
-            t8 = (RecvGmScitem_forward_helper(ecx, t7, t7), 0u);
+            t8 = (RecvGmScitem_forward_helper(t7, t7, t7), 0u);
             xi_st32(pnx_sp0 + (-292), (uint32_t)(t8));
             xi_st32(pnx_sp0 + (-296), (uint32_t)(edi + esi));
             xi_st32(pnx_sp0 + (-300), (uint32_t)(0x1035bb20u));

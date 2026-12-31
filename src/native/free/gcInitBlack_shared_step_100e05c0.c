@@ -1,22 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e05c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e05c0 */
+#define XI_TYPED
 #include "gcInitBlack_shared_step_100e05c0.h"
 
-void gcInitBlack_shared_step()
+void gcInitBlack_shared_step(void)
 {
-uint32_t eax;
-
+    uint32_t eax;
     eax = 0u;
-L_100e05c5: ;
-    xi_st16(XI_PTR(unsigned char *, eax + (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x1a6a6u), (uint16_t)(0xffffu));
-    xi_st16(XI_PTR(unsigned char *, eax + (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x1a6a4u), (uint16_t)(0xffffu));
-    xi_st16(XI_PTR(unsigned char *, eax + (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x1a6a8u), (uint16_t)(0xffffu));
-    if ((int32_t)(eax + 0x1cu) < 8400)
+L_100e05c5:;
+    *(uint16_t *)&((struct o_10014220_v6 *)g_104dfd98)->a_1a6a6[(int32_t)eax] = (uint16_t)0xffffu;
+    *(uint16_t *)&((struct o_10014220_v6 *)g_104dfd98)->a_1a6a4[(int32_t)eax] = (uint16_t)0xffffu;
+    *(uint16_t *)&((struct o_10014220_v6 *)g_104dfd98)->a_1a6a8[(int32_t)eax] = (uint16_t)0xffffu;
+    if (((int32_t)(eax + 0x1cu)) < 8400)
     {
         eax = eax + 0x1cu;
         goto L_100e05c5;
     }
-    xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108192), (uint16_t)(0xffffu));
-    xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108194), (uint16_t)(0xffffu));
+    ((struct o_10014220_v6 *)g_104dfd98)->f_1a6a0 = (uint16_t)0xffffu;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_1a6a2 = (uint16_t)0xffffu;
     return;
 }

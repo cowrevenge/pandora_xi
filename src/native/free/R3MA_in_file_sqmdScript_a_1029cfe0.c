@@ -26,7 +26,7 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 extern uintptr_t sqScript_TokenEquals(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define sqScript_TokenEquals(sp, ...) (sqScript_TokenEquals)(__VA_ARGS__)
 #endif
-uintptr_t R3MA_in_file_sqmdScript_a(void *self, struct x_menu_conf1 *arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t R3MA_in_file_sqmdScript_a(void *self, struct o_1024da30_v400 *arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t edx;
@@ -34,9 +34,9 @@ uintptr_t R3MA_in_file_sqmdScript_a(void *self, struct x_menu_conf1 *arg1, uintp
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    void *t4;
+    struct o_1024da30_v400 *t4;
     uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uintptr_t t7;
     if (arg1 != 0)
     {
@@ -59,12 +59,12 @@ L_1029d010:;
     edx = in_edx;
     esi = 0u;
 L_1029d01b:;
-    t4 = g_109a284c[(int32_t)esi];
-    *out_eax = (uintptr_t)g_109a284c;
-    t5 = (uintptr_t)g_109a284c;
-    t6 = sqScript_TokenEquals(-20, (uintptr_t)t4, (uintptr_t)t4, (*out_eax), 0u, edx, (uintptr_t)arg1, out_ecx, out_edx);
+    t4 = ((struct o_1024da30_v400 **)g_109a284c)[(int32_t)esi];
+    *out_eax = g_109a284c;
+    t5 = g_109a284c;
+    t6 = ((uint32_t)sqScript_TokenEquals(-20, (uintptr_t)t4, (uintptr_t)t4, (*out_eax), 0u, edx, (uintptr_t)arg1, out_ecx, out_edx));
     t7 = (*out_edx);
-    if (t6 == 0)
+    if (t6 == 0u)
     {
         goto L_1029d040;
     }
@@ -84,4 +84,4 @@ L_1029d040:;
 #undef sqScript_TokenEquals
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define R3MA_in_file_sqmdScript_a(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) R3MA_in_file_sqmdScript_a((void *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define R3MA_in_file_sqmdScript_a(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) R3MA_in_file_sqmdScript_a((void *)(uintptr_t)(a0), (struct o_1024da30_v400 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

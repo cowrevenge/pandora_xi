@@ -14,7 +14,7 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uint32_t TextInputFiles_FormatPathByKind(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32_t arg2, struct x_menu_conf1 *arg3, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uintptr_t machine_edi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t TextInputFiles_FormatPathByKind(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32_t arg2, struct o_101334c0_v154 *arg3, uintptr_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uintptr_t machine_edi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -25,7 +25,7 @@ uint32_t TextInputFiles_FormatPathByKind(uint32_t pnx_entry, uintptr_t self, uin
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t af;
+    uintptr_t af;
     uint32_t cf;
     uintptr_t eax;
     uintptr_t ecx;
@@ -227,7 +227,7 @@ E_101c3ec0:;
     {
         {
             uint8_t a = (uint8_t)((uint32_t)eax);
-            uint8_t b = *((uint8_t *)edi);
+            uint8_t b = ((struct o_100bdb80_2 *)edi)->f_0_1;
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -290,4 +290,4 @@ E_101c3f2c:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_FormatPathByKind(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (XI_SP(a20) TextInputFiles_FormatPathByKind(((a0) == 0x101c3e99u ? 1u : (a0) == 0x101c3ea0u ? 2u : (a0) == 0x101c3ec0u ? 3u : (a0) == 0x101c3ef0u ? 4u : (a0) == 0x101c3ef7u ? 5u : (a0) == 0x101c3efeu ? 6u : (a0) == 0x101c3f19u ? 7u : (a0) == 0x101c3f2cu ? 8u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct x_menu_conf1 *)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (a14), (a15), (a16), (a17), (a18), (uintptr_t)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25)))
+#define TextInputFiles_FormatPathByKind(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (XI_SP(a20) TextInputFiles_FormatPathByKind(((a0) == 0x101c3e99u ? 1u : (a0) == 0x101c3ea0u ? 2u : (a0) == 0x101c3ec0u ? 3u : (a0) == 0x101c3ef0u ? 4u : (a0) == 0x101c3ef7u ? 5u : (a0) == 0x101c3efeu ? 6u : (a0) == 0x101c3f19u ? 7u : (a0) == 0x101c3f2cu ? 8u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_101334c0_v154 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (a14), (a15), (a16), (a17), (a18), (uintptr_t)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25)))

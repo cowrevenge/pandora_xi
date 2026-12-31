@@ -97,9 +97,9 @@ uintptr_t chasmPreallocate(struct o_10273c40_0 *self, uintptr_t count1, uintptr_
                 do
                 {
                     edx = self->f_10 + ((uint32_t)edi);
-                    *out_edx = (uintptr_t)((struct o_10023290_v29 *)edx);
+                    *out_edx = (uintptr_t)((struct o_10003640_1 *)edx);
                     *out_eax = eax;
-                    *out_eax = Chasm_in_file_chasm_c_shared_step((struct o_1000d950_0 *)((struct o_10023290_v29 *)edx), out_ecx);
+                    *out_eax = Chasm_in_file_chasm_c_shared_step((struct o_1000d950_0 *)((struct o_10003640_1 *)edx), out_ecx);
                     eax = self->f_c;
                     ++ebp;
                     edi = (uint32_t)edi + (0xcu);

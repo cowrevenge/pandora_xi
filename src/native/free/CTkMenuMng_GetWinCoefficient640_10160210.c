@@ -8,10 +8,10 @@ void CTkMenuMng_GetWinCoefficient640(struct o_10160210_0 *self, float *arg2, uin
     double d4;
     uint32_t t1;
     uint32_t t3;
-    t1 = (uint32_t)((int16_t)self->f_80);
+    t1 = (uint32_t)((int16_t)self->f_80_2);
     d2 = xi_fr(pnx_fcw, ((double)((int32_t)t1)) * ((double)g_10329cf0));
     *((float *)arg_0x4) = (float)((float)d2);
-    t3 = (uint32_t)((int16_t)self->f_82);
+    t3 = (uint32_t)((int16_t)self->f_82_2);
     arg_0x4 = t3;
     d4 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_1033530c));
     *arg2 = (float)((float)d4);

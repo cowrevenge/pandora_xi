@@ -128,7 +128,7 @@ E_10085d17:;
 L_10085d31:;
 E_10085d31:;
     t2 = ((struct o_10085cf0_v40 *)eax)->f_30;
-    self->f_6c = (struct o_n16338 *)t2;
+    self->f_6c = (struct o_n17316 *)t2;
     arg1->f_30 = 0u;
     (YmAttachments_YmAttachments_OnDeleteTarget(-12, (uintptr_t)arg1, 0u, (uintptr_t)((struct o_10085cf0_7 *)(*out_edx)), out_edx), 0u);
 L_10085d47:;

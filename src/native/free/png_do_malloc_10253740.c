@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10253740.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_do_malloc_10253740.h"
+#include "fn_10312fd6_10312fd6.h"
 #include "XiPng_wraps_free_10253820.h"
 
 uint32_t png_do_malloc(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
@@ -32,7 +33,7 @@ uint32_t eax;
     *out_eax = eax * 3u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10312fd6u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax * 3u), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t1 = fn_10312fd6(eax * 3u, pnx_esp, &pnx_callee_ecx);
     t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(t1));
     if (t1 == 0u) goto L_10253819;
@@ -41,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = pnx_gcall_at(pnx_esp, 0x10312fd6u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t4 = fn_10312fd6(t3, pnx_esp, &pnx_callee_ecx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (40), (uint32_t)(t4));
     if (t4 != 0u) goto L_10253784;
     return 0u;
@@ -59,13 +60,13 @@ L_10253784: ;
     *out_eax = t5 * 4u;
     *out_edx = t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t10 = pnx_gcall_at(pnx_esp, 0x10312fd6u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t5 * 4u), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t10 = fn_10312fd6(t5 * 4u, pnx_esp, &pnx_callee_ecx);
     t11 = (*out_edx);
     t12 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
     xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(t10));
     *out_edx = t11;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t13 = pnx_gcall_at(pnx_esp, 0x10312fd6u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t5 * 4u), (uint32_t)(uintptr_t)(in_edi));
+    t13 = fn_10312fd6(t12, pnx_esp, &pnx_callee_ecx);
     t14 = (*out_edx);
     t15 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
     xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(t13));

@@ -57,7 +57,7 @@ uint32_t MusicFont_do_sound_set_world_position(uintptr_t arg1, uint32_t arg3, ui
         l_8 = 0u;
         *out_eax = arg3;
         *out_edx = (uintptr_t)(&l_10);
-        t2 = (sound_set_world_position((struct o_10035fb0_v13 *)arg1, &l_10, arg3, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
+        t2 = ((XI_AT(-32) sound_set_world_position((struct o_10035fb0_v13 *)arg1, &l_10, arg3, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx)), 0u);
         t3 = (*out_edx);
         eax = t2;
         edx = t3;

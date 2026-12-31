@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ff310.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMessage_OnDrawPrimitive_101ff310.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuMng_IsDrawWindow_1015ec50.h"
 #include "XiTextInputContext_getDisplayStringLen_101c6060.h"
 #include "XiTextInputContext_getDisplayString_101c6020.h"
@@ -10,6 +11,9 @@
 
 void YkWndMessage_OnDrawPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -58,7 +62,7 @@ L_101ff333: ;
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x22u);
+    t1 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x22u, 0u, pnx_esp, 9u, 0x22u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = (*out_edx);
     t3 = (uint32_t)(int16_t)xi_ld16(self + (24));
     *out_eax = t3;

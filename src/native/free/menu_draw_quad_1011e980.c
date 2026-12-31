@@ -444,7 +444,7 @@ E_1011ed01: ;
 E_1011ecba:
             *out_ebx = ebx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
-            (Cell_DrawWithDefaultBlend((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (Cell_DrawWithDefaultBlend((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)((pnx_esp - 0x4u)), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_1011ecc1: ;
         }
     }

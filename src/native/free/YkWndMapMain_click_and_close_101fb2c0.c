@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fb2c0 */
 #define XI_TYPED
 #include "YkWndMapMain_click_and_close_101fb2c0.h"
+#include "YkWndMapMain_Close_101fa420.h"
 
 /* not converted yet: CTkMoneyCtrl_fn_10037b90 */
 #ifdef XI_JUDGE32
@@ -26,18 +27,6 @@ extern uintptr_t CTkMoneyCtrl_fn_10037b90(uintptr_t, uintptr_t, uintptr_t, doubl
 extern uintptr_t CTkMenuMng_fn_10087070(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CTkMenuMng_fn_10087070(sp, ...) (CTkMenuMng_fn_10087070)(__VA_ARGS__)
 #endif
-/* not converted yet: YkWndMapMain_Close */
-#ifdef XI_JUDGE32
-#include "YkWndMapMain_Close_101fa420.h"
-#ifdef XI_STACK
-#define YkWndMapMain_Close(sp, a0, a1, a2, a4, a5, a6, a7, a8, a9, a10) (YkWndMapMain_Close)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
-#else
-#define YkWndMapMain_Close(sp, a0, a1, a2, a4, a5, a6, a7, a8, a9, a10) (YkWndMapMain_Close)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
-#endif
-#else
-extern void YkWndMapMain_Close(uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndMapMain_Close(sp, ...) (YkWndMapMain_Close)(__VA_ARGS__)
-#endif
 void YkWndMapMain_click_and_close(struct o_101fb2c0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -55,7 +44,7 @@ void YkWndMapMain_click_and_close(struct o_101fb2c0_0 *param_1, uintptr_t *out_e
         }
         if (1 < param_1->f_a50)
         {
-            *out_eax = (YkWndMapMain_Close(-12, (*out_ecx), 0u, (*out_edx), 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+            *out_eax = ((XI_AT(-12) YkWndMapMain_Close((struct o_101fa420_0 *)(*out_ecx), 0u, (*out_edx), 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
         }
     }
     else
@@ -71,7 +60,6 @@ void YkWndMapMain_click_and_close(struct o_101fb2c0_0 *param_1, uintptr_t *out_e
 
 #undef CTkMoneyCtrl_fn_10037b90
 #undef CTkMenuMng_fn_10087070
-#undef YkWndMapMain_Close
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndMapMain_click_and_close(a0, a1, a2, a3, a4) (XI_SP(a1) YkWndMapMain_click_and_close((struct o_101fb2c0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

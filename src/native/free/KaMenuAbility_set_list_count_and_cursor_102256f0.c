@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102256f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuAbility_set_list_count_and_cursor_102256f0.h"
+#include "KaMenuAbility_set_list_count_and_cursor_shared_step_10225600.h"
 #include "KaListBox_SetCursor_10221b90.h"
 #include "KaListBox_SetListCnt_10221a80.h"
 #include "KaListBox_free_buffers_10221a30.h"
@@ -9,6 +10,7 @@
 
 void KaMenuAbility_set_list_count_and_cursor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
@@ -72,7 +74,7 @@ E_1022574b:
                 *out_eax = loc_4;
                 *out_ecx = t4;
                 pnx_esp = pnx_sp0_src - 0x0u;
-                t5 = pnx_gcall_at(pnx_esp, 0x10225600u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(loc_4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(loc_8), (uint32_t)(uintptr_t)(loc_4));
+                t5 = KaMenuAbility_set_list_count_and_cursor_shared_step(t4, ebp, loc_4, 0u, &pnx_callee_edx);
                 t6 = (*out_ecx);
                 *out_eax = arg1;
                 *out_edx = t5;

@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027ce20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqBoneTransform_do_sq_vec3_copy_1027ce20.h"
+#include "SqMatrixConnect_SetIdentity_1027ebf0.h"
+#include "sqskSkeletonFindBone_1027c920.h"
 #include "M4fTransform_1027ef40.h"
 #include "SqBoneTransform_do_sqskSkeletonFindBone_1027cf30.h"
 #include "SqMat44_Multiply_10280160.h"
@@ -8,6 +10,9 @@
 
 uint32_t SqBoneTransform_do_sq_vec3_copy(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -79,13 +84,13 @@ E_1027ce5d:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x98u);
-    t3 = pnx_gcall_at(pnx_esp, 0x1027eb10u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
+    t3 = (SqMatrixConnect_SetIdentity((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-160), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-164), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x94u;
-    t6 = pnx_gcall_at(pnx_esp, 0x1027c920u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), (uint32_t)(uintptr_t)(in_edi));
+    t6 = (sqskSkeletonFindBone(XI_CAST(uint32_t *, arg1), arg2, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     eax = t6 * 0x9cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
     esi = arg2;
 L_1027ce86: ;
@@ -123,7 +128,7 @@ E_1027ceb6:
     xi_st32(pnx_sp0 + (-160), (uint32_t)(arg1));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x90u;
-    t11 = pnx_gcall_at(pnx_esp, 0x1027c920u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-152))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-148))));
+    t11 = (sqskSkeletonFindBone(XI_CAST(uint32_t *, arg1), esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     eax = t11 * 0x9cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
     goto L_1027ce86;
 L_1027ced0: ;

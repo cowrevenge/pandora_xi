@@ -14,7 +14,7 @@
 extern uintptr_t StAvatarSetBodyShader_step_CountSlotsFlag80(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define StAvatarSetBodyShader_step_CountSlotsFlag80(sp, ...) (StAvatarSetBodyShader_step_CountSlotsFlag80)(__VA_ARGS__)
 #endif
-uint32_t StAvatarSetBodyShader(struct o_102507b0_0 *arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf)
+uint32_t StAvatarSetBodyShader(struct o_102507b0_0 *arg1, uintptr_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,11 +24,11 @@ uint32_t StAvatarSetBodyShader(struct o_102507b0_0 *arg1, uint32_t arg2, uint32_
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    if (arg1->f_0 & 1u)
+    if (arg1->f_0_1 & 1u)
     {
         if (((int32_t)arg1->f_4) > 1)
         {
-            ((uint32_t)StAvatarSetBodyShader_step_CountSlotsFlag80(-8, 0x0u, arg2 + 1u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, arg2 + 1u));
+            ((uint32_t)StAvatarSetBodyShader_step_CountSlotsFlag80(-16, 0x0u, (uint32_t)arg2 + 1u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, (uint32_t)arg2 + 1u));
         }
         arg1->f_14 = arg2;
     }
@@ -39,4 +39,4 @@ uint32_t StAvatarSetBodyShader(struct o_102507b0_0 *arg1, uint32_t arg2, uint32_
 #undef StAvatarSetBodyShader_step_CountSlotsFlag80
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StAvatarSetBodyShader(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a14) StAvatarSetBodyShader((struct o_102507b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13)))
+#define StAvatarSetBodyShader(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a14) StAvatarSetBodyShader((struct o_102507b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13)))

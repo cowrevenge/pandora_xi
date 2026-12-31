@@ -195,7 +195,7 @@ E_102af0b0:
                     *out_ecx = arg2;
                     *out_edx = t16;
                     pnx_esp = pnx_sp0_src - 0x1cu;
-                    (V3fPrint((*out_ecx), XI_CAST(unsigned char *, t16), arg2, 0u, eax, edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    (V3fPrint(0u, (unsigned char *)(uintptr_t)((*out_ecx)), t16, 0u, eax, edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t17 = (*out_ecx);
                     t18 = (*out_edx);
                     ecx = t17;

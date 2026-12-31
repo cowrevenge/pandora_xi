@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026be74.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntTcpClient_1026be74.h"
+#include "ntTcpClient_compute_helper_1026d2eb.h"
 #include "fn_103169e0_103169e0.h"
 #include "fn_10316d15_10316d15.h"
 #include "ntTcpClient_do_perror_fragment_1026d0ea.h"
@@ -22,6 +23,7 @@
 
 uint32_t ntTcpClient(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_df = 0u;
@@ -891,7 +893,7 @@ E_1026bf27:
     xi_st32(pnx_sp0 + (-5680), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-5652))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x162cu);
 
-    *out_eax = (ntTcpClient_shared_step_b(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-5652))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+    *out_eax = (ntTcpClient_shared_step_b((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-5652)))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
 E_1026bf33:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(0u));
     loc_3c = 0u;
@@ -2083,7 +2085,7 @@ E_1026c4d7:
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-5652));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x162cu);
 
-        t248 = pnx_gcall_at(pnx_esp, 0x1026d2ebu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t247), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-5652))));
+        t248 = (ntTcpClient_compute_helper(t247, &pnx_callee_eax), pnx_callee_eax);
         t249 = (*out_ecx);
         t250 = (*out_edx);
         eax = t248;
@@ -2501,7 +2503,7 @@ E_1026c677:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x162cu);
 
-    t316 = pnx_gcall_at(pnx_esp, 0x1026d2ebu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t315), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-5652))));
+    t316 = (ntTcpClient_compute_helper(t315, &pnx_callee_eax), pnx_callee_eax);
     t317 = (*out_ecx);
     t318 = (*out_edx);
     eax = t316;

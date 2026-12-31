@@ -29,11 +29,11 @@ uintptr_t FDtHist_do_text_ctor(struct o_1010f300_0 *self, struct o_10109430_1 *a
 #ifdef XI_STACK
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_n16858 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_n18195 *)(uintptr_t)(xi_my + (-8)))
 #else
     uintptr_t l_10;
     uint32_t l_c;
-    struct o_n16858 l_8;
+    struct o_n18195 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;

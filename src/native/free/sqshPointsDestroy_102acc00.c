@@ -12,8 +12,8 @@ void sqshPointsDestroy(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_ea
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = sqObjectDestroy_wrapper((*out_ecx), (*out_eax), (*out_eax));
-      *out_eax = (uint32_t)(uintptr_t)(sqMemFree((uint32_t)(xi_ld32((uint32_t)param_1)), 0x103bec10u, 0x54, 0u, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, out_edx));
+    *out_eax = sqObjectDestroy_wrapper((*out_eax), (*out_eax), (*out_eax));
+      *out_eax = (uint32_t)(uintptr_t)(sqMemFree((uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)((uint32_t)param_1))), 0x103bec10u, 0x54, 0u, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, out_edx));
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       return;

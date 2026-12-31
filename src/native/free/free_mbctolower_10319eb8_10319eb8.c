@@ -96,7 +96,7 @@ E_10319f0a:
 L_10319f30: ;
 E_10319f30:
     sp2 = ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x10319f32u, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x319f32u, "returns from another frame");
     *out_ebx = loc_c;
     *out_esi = esi;
     *out_edi = edi;

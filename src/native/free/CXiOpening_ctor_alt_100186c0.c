@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100186c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiOpening_ctor_alt_100186c0.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "CXiOpening_clear_state_10018ce0.h"
 #include "CXiOpening_ctor_base_10018c50.h"
 #include "GammaRamp_GetRGB_100170d0.h"
@@ -11,6 +12,9 @@
 
 uint32_t CXiOpening_ctor_alt(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -62,7 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (*out_edx);
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x14u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u)), (uint32_t)(uintptr_t)(arg1)));
+    t6 = (uint32_t)(uintptr_t)(Allocator_Generic(0x14u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t7 = (*out_edx);
     if (t6 == 0u)
     {
@@ -102,7 +106,7 @@ L_10018776: ;
         t11 = (*out_edx);
         *out_edx = t11;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t12 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x3cu, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+        t12 = Allocator_Generic(0x3cu, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t13 = (*out_edx);
         if (t12 == 0u)
         {

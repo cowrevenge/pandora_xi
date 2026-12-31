@@ -24,7 +24,7 @@ uintptr_t FontGlyphCache_dtor(struct o_1025d600_0 *self, uint32_t arg1, uint32_t
     uint32_t t8;
     uintptr_t t9;
     t1 = self->f_48;
-    self->f_0 = (struct o_1000c050_v3 *)c_1033cf38;
+    self->f_0 = (struct o_n17367 *)c_1033cf38;
     *out_eax = t1;
     *out_edx = in_edx;
     t2 = (uint32_t)(XI_AT(-12) operator_delete(t1, out_eax, out_ecx));

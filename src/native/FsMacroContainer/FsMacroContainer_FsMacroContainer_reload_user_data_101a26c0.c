@@ -47,7 +47,7 @@ void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a2660_0 *sel
 #define l_288 (*(uintptr_t *)(uintptr_t)(xi_my + (-648)))
 #define l_284 (*(uint32_t *)(uintptr_t)(xi_my + (-644)))
 #define l_280 (*(struct o_101a26c0_v45 *)(uintptr_t)(xi_my + (-640)))
-#define l_120 (*(struct o_n16998 *)(uintptr_t)(xi_my + (-288)))
+#define l_120 (*(struct o_n18360 *)(uintptr_t)(xi_my + (-288)))
 #else
     uint32_t l_2a8;
     uintptr_t l_2a4;
@@ -60,7 +60,7 @@ void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a2660_0 *sel
     uintptr_t l_288;
     uint32_t l_284;
     struct o_101a26c0_v45 l_280;
-    struct o_n16998 l_120;
+    struct o_n18360 l_120;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -119,18 +119,18 @@ void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a2660_0 *sel
     l_2a8 = 1u;
     *out_eax = (uintptr_t)(&l_280);
     *out_edx = t3;
-    t4 = ((uint32_t)TextInputFiles_DatEntryCtor((uintptr_t)(((struct o_n17000 *)&l_280.f_40)), 0x1db0u, ebx, (uintptr_t)self, 1u, 1u, (uintptr_t)(&l_280), (uintptr_t)(&self->p_4), out_edx));
+    t4 = ((uint32_t)TextInputFiles_DatEntryCtor((uintptr_t)(((struct o_n18362 *)&l_280.f_40)), 0x1db0u, ebx, (uintptr_t)self, 1u, 1u, (uintptr_t)(&l_280), (uintptr_t)(&self->p_4), out_edx));
     t5 = (*out_edx);
     l_290 = (uintptr_t)(&self->p_4);
     *out_edx = t5;
     t6 = (XI_AT(-660) FsUserDataArchive_unregisterUserData(0u, (struct o_101b9f90_1 *)g_10662db0, (uintptr_t)(&self->p_4), in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     t7 = (*out_edx);
-    l_290 = (uintptr_t)(((struct o_n17000 *)&l_280.f_40));
+    l_290 = (uintptr_t)(((struct o_n18362 *)&l_280.f_40));
     *out_edx = t7;
-    t8 = (XI_AT(-660) FsUserDataArchive_registerUserData_P10FsUserData((struct o_101b9ec0_0 *)g_10662db0, (struct o_101b9e00_1 *)(((struct o_n17000 *)&l_280.f_40)), (*out_edx), out_edx));
+    t8 = (XI_AT(-660) FsUserDataArchive_registerUserData_P10FsUserData((struct o_101b9ec0_0 *)g_10662db0, (struct o_101b9e00_1 *)(((struct o_n18362 *)&l_280.f_40)), (*out_edx), out_edx));
     t9 = (*out_edx);
     *out_edx = t9;
-    t10 = (FsUserData_dtor((uintptr_t *)(((struct o_n17000 *)&l_280.f_40))), 0u);
+    t10 = (FsUserData_dtor((uintptr_t *)(((struct o_n18362 *)&l_280.f_40))), 0u);
     t11 = (*out_edx);
     (FsUserData_dtor((uintptr_t *)(&l_120)), 0u);
     return;

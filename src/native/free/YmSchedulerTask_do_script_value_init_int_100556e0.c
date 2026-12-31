@@ -1,79 +1,82 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100556e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100556e0 */
+#define XI_TYPED
 #include "YmSchedulerTask_do_script_value_init_int_100556e0.h"
 #include "YmSchedulerTask_interpret_actor_opcode_shared_step_10068340.h"
 #include "script_value_init_int_10068300.h"
 
-uint32_t YmSchedulerTask_do_script_value_init_int(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t YmSchedulerTask_do_script_value_init_int(struct o_100556e0_0 *self, struct o_100556e0_1 *arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t t1;
     uint32_t t10;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
-    if (xi_ld32(self + (4)) == 0u)
+    if (self->f_4 == 0)
     {
-        eax = xi_ld32(self + (4));
+        eax = (uintptr_t)self->f_4;
         goto L_1005574f;
     }
-    eax = xi_ld32(self + (4));
-    if (arg2 - 0x22u > 3u) goto L_1005574f;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10055764u + arg2 * 4u - 0x88u));
-    switch (t1 - XI_RD)
+    eax = (uintptr_t)self->f_4;
+    if ((arg2 - 0x22u) > 3u)
     {
-    case 0x100556fbu: goto L_100556fb;
-    case 0x10055710u: goto L_10055710;
-    case 0x10055725u: goto L_10055725;
-    case 0x1005573au: goto L_1005573a;
-    default: XI_TRAP(0x100556f4u, "switch");
+        goto L_1005574f;
+    }
+    switch (arg2 - 34u)
+    {
+        case 0:
+            goto L_100556fb;
+        case 1:
+            goto L_10055710;
+        case 2:
+            goto L_10055725;
+        case 3:
+            goto L_1005573a;
+        default:
+            XI_TRAP(0x0556f4u, "switch");
     }
     return 0;
-L_100556fb: ;
-    t8 = xi_ld32(XI_PTR(unsigned char *, eax) + (12));
+L_100556fb:;
+    t8 = ((struct o_100556e0_v2 *)eax)->f_c;
     *out_edx = t8;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (YmSchedulerTask_interpret_actor_opcode_shared_step(XI_CAST(uint32_t *, arg1), t8), 0u);
-    t9 = (*out_edx);
+    (YmSchedulerTask_interpret_actor_opcode_shared_step((struct o_10062900_1 *)arg1, t8), 0u);
+    t9 = (uint32_t)(*out_edx);
     *out_edx = t9;
-    return arg1;
-L_10055710: ;
-    t6 = xi_ld32(XI_PTR(unsigned char *, eax) + (16));
+    return (uintptr_t)arg1;
+L_10055710:;
+    t6 = ((struct o_100556e0_v2 *)eax)->f_10;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (YmSchedulerTask_interpret_actor_opcode_shared_step(XI_CAST(uint32_t *, arg1), t6), 0u);
-    t7 = (*out_edx);
+    (YmSchedulerTask_interpret_actor_opcode_shared_step((struct o_10062900_1 *)arg1, t6), 0u);
+    t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
-    return arg1;
-L_10055725: ;
-    t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
+    return (uintptr_t)arg1;
+L_10055725:;
+    t4 = ((struct o_100556e0_v2 *)eax)->f_14;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (YmSchedulerTask_interpret_actor_opcode_shared_step(XI_CAST(uint32_t *, arg1), t4), 0u);
-    t5 = (*out_edx);
+    (YmSchedulerTask_interpret_actor_opcode_shared_step((struct o_10062900_1 *)arg1, t4), 0u);
+    t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    return arg1;
-L_1005573a: ;
-    t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (24));
+    return (uintptr_t)arg1;
+L_1005573a:;
+    t2 = ((struct o_100556e0_v2 *)eax)->f_18;
     *out_edx = t2;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (YmSchedulerTask_interpret_actor_opcode_shared_step(XI_CAST(uint32_t *, arg1), t2), 0u);
-    t3 = (*out_edx);
+    (YmSchedulerTask_interpret_actor_opcode_shared_step((struct o_10062900_1 *)arg1, t2), 0u);
+    t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    return arg1;
-L_1005574f: ;
+    return (uintptr_t)arg1;
+L_1005574f:;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (script_value_init_int(XI_CAST(uint32_t *, arg1), 0u), 0u);
-    t10 = (*out_edx);
+    (script_value_init_int((struct o_10062900_1 *)arg1, 0u), 0u);
+    t10 = (uint32_t)(*out_edx);
     *out_edx = t10;
-    return arg1;
+    return (uintptr_t)arg1;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSchedulerTask_do_script_value_init_int(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)YmSchedulerTask_do_script_value_init_int((struct o_100556e0_0 *)(uintptr_t)(a0), (struct o_100556e0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

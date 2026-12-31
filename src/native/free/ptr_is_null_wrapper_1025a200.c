@@ -4,7 +4,7 @@
 #include "ptr_is_null_10259f40.h"
 #include "ptr_is_null_wrapper_shared_step_10259ee0.h"
 
-uintptr_t ptr_is_null_wrapper(uint32_t pnx_entry, struct o_10259340_1 *self, struct o_1001b0f0_6 *arg1, struct o_1025a200_3 *in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_edi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t ptr_is_null_wrapper(uint32_t pnx_entry, struct o_1025a0e0_1 *self, struct o_10018310_3 *arg1, struct o_1025a200_3 *in_eax, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_edi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -20,7 +20,7 @@ uintptr_t ptr_is_null_wrapper(uint32_t pnx_entry, struct o_10259340_1 *self, str
     uintptr_t edx;
     uint32_t t1;
     struct o_1025a200_9 *t2;
-    uint32_t t3;
+    uintptr_t t3;
     switch (pnx_entry)
     {
         case 1:
@@ -100,9 +100,9 @@ uintptr_t ptr_is_null_wrapper(uint32_t pnx_entry, struct o_10259340_1 *self, str
     }
 E_1025a200:;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(ptr_is_null_wrapper_shared_step((struct o_10259120_0 *)self, arg1), 0u));
+    t1 = (uint32_t)((uint32_t)(ptr_is_null_wrapper_shared_step((struct o_10259ee0_0 *)self, arg1), 0u));
     t2 = ((struct o_1025a200_9 *)(*out_ecx));
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     if (t2->f_0 != 1u)
     {
         eax = t1;
@@ -157,4 +157,4 @@ E_1025a23a:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ptr_is_null_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a8) ptr_is_null_wrapper(((a0) == 0x1025a210u ? 1u : (a0) == 0x1025a217u ? 2u : (a0) == 0x1025a21du ? 3u : (a0) == 0x1025a222u ? 4u : (a0) == 0x1025a229u ? 5u : (a0) == 0x1025a22cu ? 6u : (a0) == 0x1025a233u ? 7u : (a0) == 0x1025a234u ? 8u : (a0) == 0x1025a23au ? 9u : 0u), (struct o_10259340_1 *)(uintptr_t)(a1), (struct o_1001b0f0_6 *)(uintptr_t)(a2), (struct o_1025a200_3 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))
+#define ptr_is_null_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a8) ptr_is_null_wrapper(((a0) == 0x1025a210u ? 1u : (a0) == 0x1025a217u ? 2u : (a0) == 0x1025a21du ? 3u : (a0) == 0x1025a222u ? 4u : (a0) == 0x1025a229u ? 5u : (a0) == 0x1025a22cu ? 6u : (a0) == 0x1025a233u ? 7u : (a0) == 0x1025a234u ? 8u : (a0) == 0x1025a23au ? 9u : 0u), (struct o_1025a0e0_1 *)(uintptr_t)(a1), (struct o_10018310_3 *)(uintptr_t)(a2), (struct o_1025a200_3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

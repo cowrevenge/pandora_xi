@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ee900.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginChrCreatePreProc_100ee900.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "ntTcpDLLRequestResetError_10115820.h"
 #include "NetCellFont_ResetCounter_100edea0.h"
 #include "gcLoginGetError_100ef8f0.h"
 #include "gcLoginSetInfoMationString_100f0000.h"
@@ -12,6 +14,9 @@
 
 uint32_t gcLoginChrCreatePreProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -114,21 +119,20 @@ E_100ee932:
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) > 0xau) goto L_100ee9d8;
     eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
 E_100ee93d:
-    t6 = xi_ld32(XI_PTR(unsigned char *, 0x100eeb40u + eax * 4u));
-    switch (t6 - XI_RD)
+    switch (eax)
     {
-    case 0x100ee944u: goto L_100ee944;
-    case 0x100ee987u: goto L_100ee987;
-    case 0x100ee9bfu: goto L_100ee9bf;
-    case 0x100ee9ddu: goto L_100ee9dd;
-    case 0x100eea1fu: goto L_100eea1f;
-    case 0x100eea37u: goto L_100eea37;
-    case 0x100eea79u: goto L_100eea79;
-    case 0x100eeaa9u: goto L_100eeaa9;
-    case 0x100eeae3u: goto L_100eeae3;
-    case 0x100eeb03u: goto L_100eeb03;
-    case 0x100eeb36u: goto L_100eeb36;
-    default: XI_TRAP(0x100ee93du, "switch");
+    case 0: goto L_100ee944;
+    case 1: goto L_100ee987;
+    case 2: goto L_100ee9bf;
+    case 3: goto L_100ee9dd;
+    case 4: goto L_100eea1f;
+    case 5: goto L_100eea37;
+    case 6: goto L_100eea79;
+    case 7: goto L_100eeaa9;
+    case 8: goto L_100eeae3;
+    case 9: goto L_100eeb03;
+    case 10: goto L_100eeb36;
+    default: XI_TRAP(0x0ee93du, "switch");
     }
     return 0;
 L_100ee925: ;
@@ -150,7 +154,7 @@ E_100ee944:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t22 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, 0x17u);
+    t22 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x17u, 0u, pnx_esp, 8u, 0x17u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t23 = (*out_ecx);
     t24 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x10u;
@@ -218,7 +222,7 @@ L_100eea1f: ;
 E_100eea1f:
     t16 = xi_ld32(XI_PTR(unsigned char *, edx) + (79504));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (ntTcpDLLRequestGetWork(XI_CAST(uint32_t *, t16), edx + 0x136dcu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    (ntTcpDLLRequestGetWork((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, t16)), edx + 0x136dcu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
 L_100eeabc: ;
 E_100eeabc:
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79512)) == 0u)
@@ -249,12 +253,12 @@ L_100eea79: ;
 E_100eea79:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t11 = gcLoginGetError(ecx, XI_CAST(unsigned char *, in_edi), eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx));
+    t11 = gcLoginGetError(0u, XI_CAST(unsigned char *, ecx), eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx));
     t12 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st32(XI_PTR(unsigned char *, t12) + (79532), (uint32_t)(t11));
     t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79504));
     pnx_esp = pnx_sp0_src - 0x0u;
-    pnx_gcall_at(pnx_esp, 0x10115820u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    ntTcpDLLRequestResetError(t13, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t14 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) + 1u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t14));
     *out_esi = in_esi;
@@ -270,7 +274,7 @@ L_100eeae3: ;
 E_100eeae3:
     t8 = xi_ld32(XI_PTR(unsigned char *, edx) + (79504));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (ntTcpDLLRequestGetWork(XI_CAST(uint32_t *, t8), edx + 0x136dcu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    (ntTcpDLLRequestGetWork((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, t8)), edx + 0x136dcu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) + 1u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t9));
     *out_esi = in_esi;

@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10088380 */
 #define XI_TYPED
 #include "send_0x110_fishing_2_10088380.h"
+#include "enQueSet_100ddd20.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
 /* not converted yet: gcZoneSendQueSearch */
@@ -12,7 +13,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 uintptr_t send_0x110_fishing_2(void *self, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx = in_edx;
@@ -22,7 +23,7 @@ uintptr_t send_0x110_fishing_2(void *self, uintptr_t arg1, uint32_t arg2, uintpt
     uintptr_t t3;
     struct o_10088270_v18 *t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
@@ -42,14 +43,14 @@ uintptr_t send_0x110_fishing_2(void *self, uintptr_t arg1, uint32_t arg2, uintpt
     t4 = ((struct o_10088270_v18 *)menu_fulllog_fn_101cc4f0());
     t5 = (*out_edx);
     t6 = t4->f_78;
-    ((struct o_10088380_v11 *)esi)->f_4 = t6;
-    ((struct o_10088380_v11 *)esi)->f_c = (uint16_t)t4->f_74;
-    ((struct o_10088380_v11 *)esi)->f_8 = arg1;
-    ((struct o_10088380_v11 *)esi)->f_e = (uint8_t)((uint8_t)arg2);
-    ((struct o_10088380_v11 *)esi)->f_10 = arg3;
-    ((struct o_10088380_v11 *)esi)->f_f = (uint8_t)0u;
+    ((struct o_10088320_v11 *)esi)->f_4 = t6;
+    ((struct o_10088320_v11 *)esi)->f_c_2 = (uint16_t)t4->f_74;
+    ((struct o_10088320_v11 *)esi)->f_8 = arg1;
+    ((struct o_10088320_v11 *)esi)->f_e_1 = (uint8_t)((uint8_t)arg2);
+    ((struct o_10088320_v11 *)esi)->f_10 = arg3;
+    ((struct o_10088320_v11 *)esi)->f_f_1 = (uint8_t)0u;
     *out_eax = arg1;
-    t7 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)0x14u, (uintptr_t)0u);
+    t7 = enQueSet((struct o_100ddd20_0 *)esi, 0x14u, 0u, &pnx_callee_edx);
     return ((uint32_t)t7 & 0xffffff00u) | 1u;
 L_100883d5:;
     return (uint32_t)eax & 0xffffff00u;
@@ -59,4 +60,4 @@ L_100883d5:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x110_fishing_2(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) send_0x110_fishing_2((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define send_0x110_fishing_2(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)send_0x110_fishing_2((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

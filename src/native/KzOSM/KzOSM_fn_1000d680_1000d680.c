@@ -5,6 +5,6 @@
 uint32_t KzOSM_fn_1000d680(void)
 {
     uintptr_t ptr = g_104566e8;
-    return ((uint32_t)ptr & 0xFFFFFF00u) | ((uint32_t)((struct o_1000bb90_v17 *)ptr)->f_9);
+    return ((uint32_t)ptr & 0xFFFFFF00u) | ((uint32_t)((struct o_1000bb90_v17 *)ptr)->f_9_1);
     return 0u;
 }

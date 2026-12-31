@@ -1,20 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b4570.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b4570 */
+#define XI_TYPED
 #include "FsTextInputInit_inner_step_101b4570.h"
 
-void FsTextInputInit_inner_step(uint32_t *param_1)
+void FsTextInputInit_inner_step(struct o_101b4570_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     uint8_t uVar1;
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x103379bcu);
-;
-      uVar1 = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
-      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 4u) = (uint8_t)(uVar1);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_0 = (uintptr_t)c_103379bc;
+    uVar1 = ((struct o_10001240_v326 *)g_10456a28)->f_8_1;
+    param_1->f_c = 0;
+    param_1->f_4 = (uint8_t)uVar1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextInputInit_inner_step(a0) FsTextInputInit_inner_step((struct o_101b4570_0 *)(uintptr_t)(a0))

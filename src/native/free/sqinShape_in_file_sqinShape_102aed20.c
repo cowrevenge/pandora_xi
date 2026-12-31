@@ -15,7 +15,7 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-uintptr_t sqinShape_in_file_sqinShape(void *self, struct o_n17284 **arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t sqinShape_in_file_sqinShape(void *self, struct o_n18689 **arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -63,4 +63,4 @@ uintptr_t sqinShape_in_file_sqinShape(void *self, struct o_n17284 **arg1, uint32
 #undef sqMemFree
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqinShape_in_file_sqinShape(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) sqinShape_in_file_sqinShape((void *)(uintptr_t)(a0), (struct o_n17284 **)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define sqinShape_in_file_sqinShape(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) sqinShape_in_file_sqinShape((void *)(uintptr_t)(a0), (struct o_n18689 **)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

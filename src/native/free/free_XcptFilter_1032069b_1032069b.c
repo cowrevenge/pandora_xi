@@ -1,10 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1032069b.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_XcptFilter_1032069b_1032069b.h"
+#include "xcptlookup_103207d9.h"
 #include "free_getptd_1031a04d_1031a04d.h"
 
 uint32_t free_XcptFilter_1032069b(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
@@ -69,7 +73,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t5 = arg_0x4;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t6 = pnx_gcall_at(pnx_esp, 0x103207d9u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_esi));
+    t6 = (xcptlookup(t5, t4, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t7 = (*out_edx);
     if (t6 == 0u)
     {

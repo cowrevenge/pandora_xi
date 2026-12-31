@@ -1,15 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fd350.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fd350 */
+#define XI_TYPED
 #include "menu_level_fn_100fd350_100fd350.h"
 
-uint32_t menu_level_fn_100fd350()
+uintptr_t menu_level_fn_100fd350(void)
 {
-uint32_t eax;
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u) goto L_100fd360;
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    return xi_ld32(XI_PTR(unsigned char *, eax) + (265712));
-L_100fd360: ;
+    uintptr_t eax;
+    if (g_104dfd98 == 0)
+    {
+        goto L_100fd360;
+    }
+    eax = g_104dfd98;
+    return ((struct o_10014220_v6 *)eax)->f_40df0;
+L_100fd360:;
     return 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_level_fn_100fd350() ((uint32_t)(uintptr_t)menu_level_fn_100fd350())

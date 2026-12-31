@@ -1,17 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10057be0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10057be0 */
+#define XI_TYPED
 #include "YmSchedulerTask_YmSchedulerTask_GetCaster_d_10057be0.h"
-#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 
-void YmSchedulerTask_YmSchedulerTask_GetCaster_d(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YmAttachments_YmAttachments_GetCaster */
+#ifdef XI_JUDGE32
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
+#ifdef XI_STACK
+#define YmAttachments_YmAttachments_GetCaster(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(YmAttachments_YmAttachments_GetCaster)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
+#else
+#define YmAttachments_YmAttachments_GetCaster(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(YmAttachments_YmAttachments_GetCaster)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
+#endif
+#else
+extern uintptr_t YmAttachments_YmAttachments_GetCaster(uintptr_t, uintptr_t, uintptr_t *);
+#define YmAttachments_YmAttachments_GetCaster(sp, ...) (YmAttachments_YmAttachments_GetCaster)(__VA_ARGS__)
+#endif
+void YmSchedulerTask_YmSchedulerTask_GetCaster_d(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_1003b6d0_10057be0((uint32_t)(uintptr_t)(XI_CAST(struct YmAttachments *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
+    YmAttachments_YmAttachments_GetCaster(0, (*out_ecx), (*out_edx), &pnx_callee_edx);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+#undef YmAttachments_YmAttachments_GetCaster
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSchedulerTask_YmSchedulerTask_GetCaster_d(a0, a1, a2, a3) (XI_SP(a1) YmSchedulerTask_YmSchedulerTask_GetCaster_d((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

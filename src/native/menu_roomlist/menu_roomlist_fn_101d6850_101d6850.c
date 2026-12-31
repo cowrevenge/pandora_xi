@@ -5,6 +5,8 @@
 
 uint32_t menu_roomlist_fn_101d6850(struct menu_roomlist *self, uint32_t eax, uint32_t esi, uint32_t in_eax, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -21,7 +23,7 @@ const unsigned char *saved_esp = pnx_sp0 + (0);
     if (v != 0u)
     {
         /* push eax / call 0x10311bf0 / add esp, 4 */
-        pnx_gcall(0x10311bf0u, 0x1u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(v));
+        operator_delete(v, 0u, &pnx_callee_eax, &pnx_callee_ecx);
 
         /* mov dword ptr [esi + 0x5c], 0 */
         self->field_0x5c = (uint32_t)(0u);
@@ -33,7 +35,7 @@ const unsigned char *saved_esp = pnx_sp0 + (0);
     if (v != 0u)
     {
         /* push eax / call 0x10311bf0 / add esp, 4 */
-        pnx_gcall(0x10311bf0u, 0x1u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(v));
+        operator_delete(v, 0u, &pnx_callee_eax, &pnx_callee_ecx);
 
         /* mov dword ptr [esi + 0x60], 0 */
         self->field_0x60 = (uint32_t)(0u);

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a2450.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqShadowVolumeDraw_in_file_sqsnShadow_102a2450.h"
+#include "call_sq_debug_printf_stub_102a2200.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqPlanarShadow_do_SetCurrentIndex_1028f610.h"
 #include "SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear_102981d0.h"
@@ -11,6 +12,8 @@
 
 void SqShadowVolumeDraw_in_file_sqsnShadow(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -240,7 +243,7 @@ E_102a2513:
                 t27 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
                 pnx_esp = pnx_sp0_src - 0x10u;
 
-                pnx_gcall_at(pnx_esp, 0x102a2200u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(t27));
+                call_sq_debug_printf_stub(0u, pnx_esp, &pnx_callee_eax, &pnx_callee_edx);
                 t28 = (*out_ecx);
                 t29 = (*out_edx);
                 ecx = t28;

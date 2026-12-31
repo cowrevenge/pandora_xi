@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102230d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_bstpet_step_make_ability_index_102230d0.h"
+#include "ChatLog_AddFormattedMessage_10077e30.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "DrawAbilityList_do_GetCell_10223b10.h"
 #include "KaMenuAbilitySel_make_ability_index_10223c90.h"
 #include "XiAtelMess_fn_10223930_10223930.h"
@@ -8,6 +10,9 @@
 
 uint32_t cmd_bstpet_step_make_ability_index(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -107,7 +112,7 @@ E_1022313f:
             *out_eax = eax;
             *out_ecx = t2;
             pnx_esp = pnx_sp0_src - 0x158u;
-            t3 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x135u);
+            t3 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x135u, 0u, pnx_esp, 9u, 0x135u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t4 = (*out_ecx);
             xi_st32(pnx_sp0 + (-348), (uint32_t)(t3));
             xi_st32(pnx_sp0 + (-352), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-320))));
@@ -141,7 +146,7 @@ E_1022313f:
             xi_st32(pnx_sp0 + (-364), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
             *out_ebx = (ebx & 0xffffff00u) | t1;
             pnx_esp = pnx_sp0_src - 0x164u;
-            pnx_gcall_at(pnx_esp, 0x10077e30u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
+            ChatLog_AddFormattedMessage((uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0u, 0u, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             ebx = (ebx & 0xffffff00u) | t1;
             esi = esi + 1u;
             loc_144 = xi_ld32(pnx_sp0 + (-324));

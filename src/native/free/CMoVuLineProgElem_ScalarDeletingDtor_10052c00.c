@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "CMoVuLineProgElem_ScalarDeletingDtor_10052c00.h"
 #include "CMoDisintegrateProgElem_ScalarDeletingDtor_shared_step_10063c60.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 
 /* not converted yet: YmElem_dtor */
 #ifdef XI_JUDGE32
@@ -18,6 +19,7 @@ extern void YmElem_dtor(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, ui
 void CMoVuLineProgElem_ScalarDeletingDtor(uint32_t param_1, uint32_t param_2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_af = 0u;
     uintptr_t pnx_callee_cf = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -34,7 +36,7 @@ void CMoVuLineProgElem_ScalarDeletingDtor(uint32_t param_1, uint32_t param_2, ui
     *out_eax = (YmElem_dtor(-8, 0x0u, in_esi, in_esi, in_ebx, in_edi, in_esi, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     if ((param_2 & 1) != 0)
     {
-        *out_eax = XI_CALL_AT(0, (uintptr_t)c_10028710, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((struct o_10052c00_10 *)(*out_ecx)), (uintptr_t)(*out_edx), 1u, (uintptr_t)in_esi);
+        *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), in_esi, &pnx_callee_edx);
     }
     *out_eax = param_1;
     return;

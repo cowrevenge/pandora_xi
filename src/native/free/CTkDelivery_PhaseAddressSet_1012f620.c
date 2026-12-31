@@ -99,15 +99,14 @@ L_1012f651: ;
     }
     eax = (uint32_t)(int16_t)edi;
     edi = xi_ld32(pnx_sp0 + (-40));
-    t8 = xi_ld32(XI_PTR(unsigned char *, 0x1012f770u + eax * 4u));
-    switch (t8 - XI_RD)
+    switch (eax)
     {
-    case 0x1012f691u: goto L_1012f691;
-    case 0x1012f6fcu: goto L_1012f6fc;
-    case 0x1012f713u: goto L_1012f713;
-    case 0x1012f73eu: goto L_1012f73e;
-    case 0x1012f76au: goto L_1012f76a;
-    default: XI_TRAP(0x1012f68au, "switch");
+    case 1: goto L_1012f691;
+    case 2: goto L_1012f6fc;
+    case 5: goto L_1012f713;
+    case 3: case 4: goto L_1012f73e;
+    case 0: goto L_1012f76a;
+    default: XI_TRAP(0x12f68au, "switch");
     }
     return;
 L_1012f691: ;

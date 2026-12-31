@@ -23,7 +23,7 @@ uint32_t eax;
     switch (t1 - XI_RD)
     {
     case 0x1019d4ebu: goto L_1019d4eb;
-    default: XI_TRAP(0x1019d4e4u, "switch");
+    default: XI_TRAP(0x19d4e4u, "switch");
     }
     return 0;
 L_1019d4eb: ;

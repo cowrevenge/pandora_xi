@@ -14,7 +14,7 @@
 extern uintptr_t menu_holdtime_fn_10210e30(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_holdtime_fn_10210e30(sp, ...) (menu_holdtime_fn_10210e30)(__VA_ARGS__)
 #endif
-uintptr_t GSellCallBack(uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t GSellCallBack(uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -28,15 +28,15 @@ uintptr_t GSellCallBack(uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr
         goto L_101ed3bd;
     }
     t1 = (uintptr_t)g_10664514;
-    g_106636a8 = arg1;
+    *(&g_10662e98.f_810) = arg1;
     *out_edx = in_edx;
     t2 = menu_holdtime_fn_10210e30(-32, t1, 0u, 0u, 1u, 0u, (uintptr_t)c_101ed3e0, arg2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_edx);
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;
 L_101ed3bd:;
-    t4 = g_106636b8;
-    g_106636a8 = 0xffffffffu;
+    t4 = *(&g_10662e98.f_820);
+    *(&g_10662e98.f_810) = 0xffffffffu;
     t4->f_10 = (uint8_t)0u;
     return arg1;
 }
@@ -44,4 +44,4 @@ L_101ed3bd:;
 #undef menu_holdtime_fn_10210e30
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GSellCallBack(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) GSellCallBack((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))
+#define GSellCallBack(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) GSellCallBack((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

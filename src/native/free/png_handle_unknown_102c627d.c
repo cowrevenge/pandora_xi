@@ -225,7 +225,7 @@ E_102c62fd:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(arg1));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x2cu;
-        t13 = png_malloc(ecx, XI_CAST(unsigned char *, arg1), arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), ebx, edi, edx, 0u, edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t13 = png_malloc(0u, XI_CAST(unsigned char *, ecx), arg1, arg3, ebx, edi, edx, 0u, edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t14 = (*out_ecx);
         t15 = (*out_edx);
         eax = t13;

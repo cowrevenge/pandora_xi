@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10104f00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_10104f00.h"
+#include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step_10104e50.h"
 #include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_inner_step_10107f70.h"
 #include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_inner_step_a_10105fa0.h"
 #include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_inner_step_b_101055f0.h"
@@ -525,7 +526,7 @@ E_10105073:
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-20), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg5) + (0))));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (YkWndSearchMenuMain_OnKeyDown_shared_step_f(esi, (uint32_t)(xi_ld32(arg5)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx), 0u);
+    *out_eax = (YkWndSearchMenuMain_OnKeyDown_shared_step_f(esi, (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(arg5))), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx), 0u);
     t24 = xi_ld32(XI_PTR(unsigned char *, esi) + (0)) | 1u << (ebp & 0x1fu);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t24));
     eax = t24;
@@ -1274,7 +1275,7 @@ E_101053ef:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t96 = pnx_gcall_at(pnx_esp, 0x10104e50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(t95), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))));
+    t96 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(esi, t95, (*out_ebx));
     t97 = (*out_ecx);
     t98 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (0)) == 0u)

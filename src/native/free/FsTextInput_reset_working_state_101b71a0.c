@@ -5,7 +5,7 @@
 
 void FsTextInput_reset_working_state(struct o_101b71a0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (TextInputFiles_ClearAll((struct o_101b4bb0_0 *)((struct o_101b71a0_2 *)(*out_ecx))), 0u);
+    (TextInputFiles_ClearAll((struct o_101b4bb0_0 *)((struct o_101b7190_1 *)(*out_ecx))), 0u);
     param_1->f_8c81 = (uint8_t)0;
     param_1->f_8c84 = 0;
     param_1->f_ec2c = (uint8_t)0;

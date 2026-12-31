@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102cf2f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_dec_tonal_components_102cf2f0.h"
+#include "atrac3_dec_peek_bits_102cf280.h"
 #include "atrac3_dec_get_bit_102cf4a0.h"
 #include "atrac3_dec_read_mantissas_102cf4d0.h"
 
 uint32_t atrac3_dec_tonal_components(uint32_t arg5, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -109,7 +113,7 @@ L_102cf340: ;
     arg_0x4 = (uint32_t)(0u);
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t7 = pnx_gcall_at(pnx_esp, 0x102cf280u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), 9u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t7 = (atrac3_dec_peek_bits(t6, t5, 9u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t8 = (*out_edx);
     t9 = arg3 + t5 + 4u;
     xi_st32(XI_PTR(unsigned char *, esi) + (64), (uint32_t)(t9));

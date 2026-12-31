@@ -10,17 +10,17 @@ void CTkMenuMng_release_shape_resource(struct o_101606a0_0 *self, uintptr_t in_e
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t *eax;
+    struct o_100398d0_0 *eax;
     uintptr_t t1;
     uintptr_t t2;
     if (self->f_b8 != 0)
     {
         eax = self->f_b8;
-        if ((*eax) != 0)
+        if (eax->a_0[0].f_0 != 0)
         {
             *out_eax = (uintptr_t)eax;
             *out_edx = in_edx;
-            t1 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*eax), in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t1 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)eax->a_0[0].f_0, in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t2 = (*out_edx);
             ((XI_AT(-8) YmResource_fn_10071050((uintptr_t)eax, 0u, 0u, &pnx_callee_ecx, out_edx)), 0u);
             self->f_b8 = 0;

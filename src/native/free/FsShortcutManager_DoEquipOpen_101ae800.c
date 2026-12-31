@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ae800 */
 #define XI_TYPED
 #include "FsShortcutManager_DoEquipOpen_101ae800.h"
-
-/* not converted yet: player_can_use_item_gate */
-#ifdef XI_JUDGE32
 #include "player_can_use_item_gate_10097d50.h"
-#define player_can_use_item_gate() ((uintptr_t)(uint32_t)(player_can_use_item_gate)())
-#else
-extern uintptr_t player_can_use_item_gate(void);
-#endif
+
 /* not converted yet: CTkEquip_OpenEquip */
 #ifdef XI_JUDGE32
 #include "CTkEquip_OpenEquip_10133130.h"
@@ -35,7 +29,6 @@ void FsShortcutManager_DoEquipOpen(uintptr_t *out_eax, uintptr_t *out_ecx, uintp
     return;
 }
 
-#undef player_can_use_item_gate
 #undef CTkEquip_OpenEquip
 
 /* the judge's shim includes this file and calls it with 32-bit words */

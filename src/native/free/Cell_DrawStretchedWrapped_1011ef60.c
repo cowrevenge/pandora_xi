@@ -294,7 +294,7 @@ L_1011f054: ;
     eax = (arg10 & 0xffffff00u) | xi_ld8(self + (45));
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0x6cu;
-    *out_eax = (uint32_t)(uintptr_t)((Cell_DrawWithDefaultBlend((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    *out_eax = (uint32_t)(uintptr_t)((Cell_DrawWithDefaultBlend((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)((pnx_esp - 0x4u)), (uint32_t *)(uintptr_t)(out_edx)), 0u));
 L_1011f26e: ;
     eax = 0u;
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x64u);

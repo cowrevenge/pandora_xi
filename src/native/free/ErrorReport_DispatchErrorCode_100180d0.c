@@ -50,7 +50,7 @@ L_10018107: ;
     *out_eax = eax;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t1 = XiErrMsgGetErrCode(ecx, arg1, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = XiErrMsgGetErrCode(0u, arg1, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     if (t1 != 0u)
     {

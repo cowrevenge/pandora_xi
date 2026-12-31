@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "MogLayout1Menu_get_member_101f4470.h"
 
-void MogLayout1Menu_get_member(struct o_1000d400_0 *param_1, uintptr_t *out_eax)
+void MogLayout1Menu_get_member(struct o_10010120_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_4;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MogLayout1Menu_get_member(a0, a1) MogLayout1Menu_get_member((struct o_1000d400_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define MogLayout1Menu_get_member(a0, a1) MogLayout1Menu_get_member((struct o_10010120_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

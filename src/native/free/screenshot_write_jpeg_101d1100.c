@@ -5,6 +5,7 @@
 #include "Camera_GetWord12_10015610.h"
 #include "JpegScreenshot_WriteWithFileMngB_101d1180.h"
 #include "Mem_AllocDefault_1002c890.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "YkJpeg_YkJpeg_CaptureAndEncode_101d1060.h"
 #include "YkJpeg_YkJpeg_ctor_101d08c0.h"
 #include "YkJpeg_YkJpeg_ctor_alt_101d08d0.h"
@@ -12,6 +13,7 @@
 void screenshot_write_jpeg(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     char cVar1;
@@ -36,7 +38,7 @@ void screenshot_write_jpeg(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out
                 uVar2 = (XI_AT(-28) JpegScreenshot_WriteWithFileMngB((struct o_101d1180_0 *)iVar5, param_1, out_eax));
             }
             *out_eax = (XI_AT(-20) YkJpeg_YkJpeg_ctor_alt(((uintptr_t *)(*out_ecx)), (*out_eax), &pnx_callee_ecx, out_edx));
-            *out_eax = XI_CALL_AT(0, (uintptr_t)c_1002c8b0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((uintptr_t *)(*out_ecx)), (uintptr_t)(*out_edx), 1u, (uintptr_t)iVar5);
+            *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), (uintptr_t)iVar5, &pnx_callee_edx);
         }
     }
     *out_eax = (uint32_t)uVar2;

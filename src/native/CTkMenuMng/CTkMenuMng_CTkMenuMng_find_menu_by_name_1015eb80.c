@@ -38,7 +38,7 @@ extern uintptr_t CTkMenuMng_GetMenuCtrlData(uintptr_t, uintptr_t, uintptr_t, uin
 extern uintptr_t CTkMenuMng_make_menu_key(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CTkMenuMng_make_menu_key(sp, ...) (CTkMenuMng_make_menu_key)(__VA_ARGS__)
 #endif
-uintptr_t CTkMenuMng_CTkMenuMng_find_menu_by_name(struct o_1015e910_0 *self, struct o_10004f10_18 *arg1, uintptr_t in_esi, uintptr_t *out_edx)
+uintptr_t CTkMenuMng_CTkMenuMng_find_menu_by_name(struct o_1015e910_0 *self, struct o_101336d0_v48 *arg1, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -109,4 +109,4 @@ uintptr_t CTkMenuMng_CTkMenuMng_find_menu_by_name(struct o_1015e910_0 *self, str
 #undef l_2c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_CTkMenuMng_find_menu_by_name(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) CTkMenuMng_CTkMenuMng_find_menu_by_name((struct o_1015e910_0 *)(uintptr_t)(a0), (struct o_10004f10_18 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))
+#define CTkMenuMng_CTkMenuMng_find_menu_by_name(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) CTkMenuMng_CTkMenuMng_find_menu_by_name((struct o_1015e910_0 *)(uintptr_t)(a0), (struct o_101336d0_v48 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

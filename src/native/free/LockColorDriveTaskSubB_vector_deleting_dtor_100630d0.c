@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100630d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "LockColorDriveTaskSubB_vector_deleting_dtor_100630d0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "LockColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_10061c30.h"
 
 uint32_t LockColorDriveTaskSubB_vector_deleting_dtor(unsigned char *self, uint32_t flags, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t adjusted_self = 0u;
@@ -40,7 +42,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
         
         if (bl & 1)
         {
-            pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp_val));
+            Mem_FreeBlockMergeNeighbours(0u, pnx_esp, ebp_val, &pnx_callee_edx);
         }
         
         // edx is not explicitly set by the function body logic itself, 
@@ -62,7 +64,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
         
         if (bl & 1)
         {
-            pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(adjusted_self));
+            Mem_FreeBlockMergeNeighbours(0u, pnx_esp, adjusted_self, &pnx_callee_edx);
         }
         
         return adjusted_self;

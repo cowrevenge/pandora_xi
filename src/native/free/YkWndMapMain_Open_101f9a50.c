@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f9a50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMapMain_Open_101f9a50.h"
+#include "Acter_TestFlagBit_10097e80.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuMng_CTkMenuMng_CloseDrawMenu_1015e6e0.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
@@ -31,6 +32,9 @@
 
 void YkWndMapMain_Open(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -495,18 +499,17 @@ E_101f9c22:
     xi_st16(self + (260), (uint16_t)((uint16_t)arg3));
     if (arg3 > 7u) goto L_101fa2f4;
 E_101f9c3e:
-    t24 = xi_ld32(XI_PTR(unsigned char *, 0x101fa3e4u + arg3 * 4u));
-    switch (t24 - XI_RD)
+    switch (arg3)
     {
-    case 0x101f9c45u: goto L_101f9c45;
-    case 0x101f9c61u: goto L_101f9c61;
-    case 0x101f9cecu: goto L_101f9cec;
-    case 0x101f9ed5u: goto L_101f9ed5;
-    case 0x101f9fc0u: goto L_101f9fc0;
-    case 0x101fa08eu: goto L_101fa08e;
-    case 0x101fa0abu: goto L_101fa0ab;
-    case 0x101fa2ceu: goto L_101fa2ce;
-    default: XI_TRAP(0x101f9c3eu, "switch");
+    case 4: goto L_101f9c45;
+    case 3: goto L_101f9c61;
+    case 6: goto L_101f9cec;
+    case 1: goto L_101f9ed5;
+    case 2: goto L_101f9fc0;
+    case 5: goto L_101fa08e;
+    case 0: goto L_101fa0ab;
+    case 7: goto L_101fa2ce;
+    default: XI_TRAP(0x1f9c3eu, "switch");
     }
     return;
 L_101f9ba1: ;
@@ -757,7 +760,7 @@ E_101f9d38:
             *out_eax = eax;
             *out_ecx = ecx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-            t138 = pnx_gcall_at(pnx_esp, 0x101f74e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
+            t138 = (Acter_TestFlagBit(eax, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
             t139 = (*out_ecx);
             xi_st8(self + (2630), (uint8_t)((uint8_t)t138));
             ecx = t139;
@@ -1170,7 +1173,7 @@ E_101fa159:
             xi_st32(pnx_sp0 + (-36), (uint32_t)(eax));
             *out_eax = eax;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-            t47 = pnx_gcall_at(pnx_esp, 0x101f74e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
+            t47 = (Acter_TestFlagBit(eax, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
             xi_st8(self + (2630), (uint8_t)((uint8_t)t47));
             eax = t47;
         }

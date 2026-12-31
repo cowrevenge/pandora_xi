@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d3a70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkMyroom_YkMyroom_delete_furniture_slot_101d3a70.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
 #include "Mem_AllocDefault_1002c890.h"
 #include "PlantMenu_GetWord58_101cd990.h"
@@ -12,6 +13,7 @@
 
 uint32_t YkMyroom_YkMyroom_delete_furniture_slot(uint32_t pnx_entry, struct YkMyroom *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -136,7 +138,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
             t7 = (*out_edx);
             *out_ecx = t6;
             *out_edx = t7;
-            t8 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+            t8 = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
             t9 = (*out_ecx);
             t10 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0u));
@@ -204,7 +206,7 @@ E_101d3b4d:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t20 = (YkMyroom_YkMyroom_place_furniture_by_item((uint32_t)(uintptr_t)(self), esi, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (YkMyroom_YkMyroom_place_furniture_by_item((uint32_t)(uintptr_t)(self), esi, (uint32_t *)(uintptr_t)(eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t21 = (*out_edx);
     if (arg_0xc == 0u)
     {

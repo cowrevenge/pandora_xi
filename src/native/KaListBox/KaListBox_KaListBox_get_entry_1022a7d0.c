@@ -13,17 +13,17 @@ uintptr_t KaListBox_KaListBox_get_entry(struct o_1022a7d0_0 *self, uintptr_t arg
         eax = arg1;
         goto L_1022a7e7;
     }
-    if (((int32_t)arg1) >= ((int32_t)self->f_44))
+    if (((int32_t)arg1) >= ((int32_t)self->a_10[0].f_34))
     {
         eax = arg1;
         goto L_1022a7e7;
     }
-    if ((((uint32_t)arg1 * 8u) + (uint32_t)self->f_20) != 0u)
+    if ((((uint32_t)arg1 * 8u) + (uint32_t)self->a_10[0].f_10) != 0u)
     {
-        eax = ((uint32_t)arg1 * 8u) + (uint32_t)self->f_20;
+        eax = ((uint32_t)arg1 * 8u) + (uint32_t)self->a_10[0].f_10;
         goto L_1022a7ed;
     }
-    eax = ((uint32_t)arg1 * 8u) + (uint32_t)self->f_20;
+    eax = ((uint32_t)arg1 * 8u) + (uint32_t)self->a_10[0].f_10;
 L_1022a7e7:;
     return 0xffffffffu;
 L_1022a7ed:;

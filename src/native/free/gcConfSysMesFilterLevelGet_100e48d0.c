@@ -1,17 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e48d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e48d0 */
+#define XI_TYPED
 #include "gcConfSysMesFilterLevelGet_100e48d0.h"
 
-uint32_t gcConfSysMesFilterLevelGet()
+uintptr_t gcConfSysMesFilterLevelGet(void)
 {
-const uint32_t ptr = (XI_GLOBAL(uint32_t, 0x104DFD98u));
-
-    if (ptr == 0u)
+    uintptr_t ptr = g_104dfd98;
+    if (ptr == 0)
     {
         return 0u;
     }
-
-    const uint32_t byte = xi_ld8(XI_PTR(unsigned char *, ptr) + (184281));
-    return (ptr & 0xFFFFFF00u) | ((byte >> 3) & 3u);
+    uint32_t byte = ((struct o_10014220_v6 *)ptr)->f_2cfd9_1;
+    return ((uint32_t)ptr & 0xFFFFFF00u) | ((byte >> 3) & 3u);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcConfSysMesFilterLevelGet() ((uint32_t)(uintptr_t)gcConfSysMesFilterLevelGet())

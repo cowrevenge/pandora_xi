@@ -4,7 +4,7 @@
 
 void CTkDrawMessageWindow_CTkDrawMessageWindow_DrawCursor(struct o_10161870_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)param_1->f_5a) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)param_1->f_5a_1) & 0xffu))));
     return;
 }
 

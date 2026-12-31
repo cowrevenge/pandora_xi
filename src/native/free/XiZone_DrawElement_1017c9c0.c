@@ -846,13 +846,12 @@ E_1017ce25:
     }
     eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (28));
 E_1017ce31:
-    t55 = xi_ld32(XI_PTR(unsigned char *, 0x1017de0cu + eax * 4u));
-    switch (t55 - XI_RD)
+    switch (eax)
     {
-    case 0x1017ce38u: goto L_1017ce38;
-    case 0x1017ce7du: goto L_1017ce7d;
-    case 0x1017cebcu: goto L_1017cebc;
-    default: XI_TRAP(0x1017ce31u, "switch");
+    case 2: goto L_1017ce38;
+    case 0: case 1: goto L_1017ce7d;
+    case 3: goto L_1017cebc;
+    default: XI_TRAP(0x17ce31u, "switch");
     }
     return;
 L_1017cab4: ;

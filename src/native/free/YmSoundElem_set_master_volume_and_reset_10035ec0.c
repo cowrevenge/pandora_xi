@@ -8,6 +8,7 @@
 
 void YmSoundElem_set_master_volume_and_reset(void *self, uint32_t in_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     double d5;
     uint32_t t1;
     uintptr_t t10;
@@ -24,7 +25,7 @@ void YmSoundElem_set_master_volume_and_reset(void *self, uint32_t in_edx, uint32
     *out_eax = t1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t2 = YmSoundElem__SetZoneVolume(((void *)(*out_ecx)), 0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx);
+    t2 = (XI_AT(-8) YmSoundElem__SetZoneVolume(((void *)(*out_ecx)), 0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx));
     t3 = (*out_ecx);
     t4 = ((void *)(*out_edx));
     d5 = xi_fpop(pnx_st, pnx_top);
@@ -41,10 +42,10 @@ void YmSoundElem_set_master_volume_and_reset(void *self, uint32_t in_edx, uint32
     arg_0x4 = 0x3f800000u;
     *out_edx = (uintptr_t)t11;
     xi_fpush(pnx_st, pnx_top, d5);
-    YmSoundElem_fn_100360f0(t11, t10, (uintptr_t)t11, 0u, arg_0x4, pnx_st, pnx_top, 0u, out_ecx, out_edx);
+    (XI_AT(-8) YmSoundElem_fn_100360f0(t11, t10, (uintptr_t)t11, 0u, arg_0x4, pnx_st, pnx_top, 0u, out_ecx, out_edx));
     return;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSoundElem_set_master_volume_and_reset(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) YmSoundElem_set_master_volume_and_reset((void *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))
+#define YmSoundElem_set_master_volume_and_reset(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a2) YmSoundElem_set_master_volume_and_reset((void *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

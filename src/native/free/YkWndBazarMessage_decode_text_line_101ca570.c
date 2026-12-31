@@ -137,7 +137,7 @@ L_101ca5fc: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg3));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t12 = fn_10315210(arg3, XI_CAST(unsigned char *, arg3), ebx, xi_ld32(pnx_sp0 + (-16)), eax, ebx, esi, ebx, (pnx_sp0_src - 0x1cu), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = fn_10315210(0u, XI_CAST(unsigned char *, arg3), arg3, ebx, eax, ebx, esi, ebx, (pnx_sp0_src - 0x1cu), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (t12 == 0u)

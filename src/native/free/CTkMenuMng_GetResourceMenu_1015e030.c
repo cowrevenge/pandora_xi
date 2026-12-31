@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015e030.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuMng_GetResourceMenu_1015e030.h"
+#include "fn_10312980_10312980.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 
@@ -55,7 +56,7 @@ L_1015e04a: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t5 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(esi + 0x46u), 0x10u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
+    t5 = fn_10312980(arg1, esi + 0x46u, 0x10u, 0u);
     t6 = (*out_edx);
     if (t5 == 0u) goto L_1015e080;
     edx = t6;

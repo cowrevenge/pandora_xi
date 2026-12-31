@@ -59,7 +59,7 @@ L_102627b6:;
     }
     eax = t5;
     edx = t6;
-    self->f_18 = (struct o_100030c0_v5 **)arg1;
+    self->f_18 = (struct o_100030c0_v14 **)arg1;
     *out_eax = eax;
     t7 = XI_CALL_AT(-16, (uintptr_t)(*arg1)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1), (uintptr_t)arg1);
     *out_edx = (uintptr_t)self->f_0;
@@ -110,7 +110,7 @@ L_1026281b:;
     {
         eax = (uintptr_t)self->f_18;
         edx = t20;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_100030c0_v14 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v14 **)eax)), (uintptr_t)((struct o_100030c0_v14 **)eax));
         self->f_18 = 0;
     }
 L_10262836:;

@@ -1,41 +1,58 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10218560.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10218560 */
+#define XI_TYPED
 #include "FaqWndMainW_FaqWndMainW_mouseMoveCheck_10218560.h"
 
-uint32_t FaqWndMainW_FaqWndMainW_mouseMoveCheck(struct FaqWndMainW *self, uint32_t arg1)
+uintptr_t FaqWndMainW_FaqWndMainW_mouseMoveCheck(struct o_10218560_0 *self, struct o_10118cb0_1 *arg1)
 {
-uint32_t eax;
-    uint32_t edx;
-
-    if ((XI_GLOBAL(uint32_t, 0x104e1d4cu)) == 0u)
+    uintptr_t eax;
+    uintptr_t edx;
+    if ((*(&g_104e1958.a_0[0].f_3f4)) == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
+        eax = *(&g_104e1958.a_0[0].f_3f4);
         goto L_102185ba;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (78)) == 0u) goto L_102185ba;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (77)) == 0u) goto L_10218580;
-    eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (77));
-    if ((uint8_t)eax == 1u) goto L_10218580;
-    if ((uint8_t)eax != 2u) goto L_102185ba;
-L_10218580: ;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) < (int16_t)(uintptr_t)(self->field_0x52))
+    eax = *(&g_104e1958.a_0[0].f_3f4);
+    if (((struct o_100088f0_v37 *)eax)->f_4e == 0u)
     {
-        eax = (uint32_t)(int16_t)(uintptr_t)(self->field_0x52);
         goto L_102185ba;
     }
-    eax = (uint32_t)(int16_t)(uintptr_t)(self->field_0x52);
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    if ((int32_t)edx >= (int32_t)(eax + (self->field_0x5a))) goto L_102185ba;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) < (int16_t)(uintptr_t)(self->field_0x54))
+    if (((struct o_100088f0_v37 *)eax)->f_4d == 0u)
     {
-        eax = (uint32_t)(int16_t)(uintptr_t)(self->field_0x54);
+        goto L_10218580;
+    }
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100088f0_v37 *)eax)->f_4d;
+    if (((uint8_t)eax) == 1u)
+    {
+        goto L_10218580;
+    }
+    if (((uint8_t)eax) != 2u)
+    {
         goto L_102185ba;
     }
-    eax = (uint32_t)(int16_t)(uintptr_t)(self->field_0x54);
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    return (int32_t)edx < (int32_t)(eax + (self->field_0x5c));
-L_102185ba: ;
-    return eax & 0xffff0000u;
+L_10218580:;
+    if (((int32_t)arg1->f_0) < ((int16_t)((uintptr_t)self->f_52)))
+    {
+        eax = (uint32_t)((int16_t)((uintptr_t)self->f_52));
+        goto L_102185ba;
+    }
+    eax = (uint32_t)((int16_t)((uintptr_t)self->f_52));
+    edx = arg1->f_0;
+    if (((int32_t)edx) >= ((int32_t)((uint32_t)eax + self->f_5a)))
+    {
+        goto L_102185ba;
+    }
+    if (((int32_t)arg1->f_4) < ((int16_t)((uintptr_t)self->f_54)))
+    {
+        eax = (uint32_t)((int16_t)((uintptr_t)self->f_54));
+        goto L_102185ba;
+    }
+    eax = (uint32_t)((int16_t)((uintptr_t)self->f_54));
+    edx = arg1->f_4;
+    return ((int32_t)edx) < ((int32_t)(((uint32_t)eax) + self->f_5c));
+L_102185ba:;
+    return (uint32_t)eax & 0xffff0000u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FaqWndMainW_FaqWndMainW_mouseMoveCheck(a0, a1) ((uint32_t)(uintptr_t)FaqWndMainW_FaqWndMainW_mouseMoveCheck((struct o_10218560_0 *)(uintptr_t)(a0), (struct o_10118cb0_1 *)(uintptr_t)(a1)))

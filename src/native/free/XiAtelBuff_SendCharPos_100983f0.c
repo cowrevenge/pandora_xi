@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100983f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_SendCharPos_100983f0.h"
+#include "enQueSet_100ddd20.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "XiAtelBuff_IdleDefMotionReset_1008d980.h"
@@ -11,6 +12,7 @@
 
 void XiAtelBuff_SendCharPos(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
@@ -250,7 +252,7 @@ L_1009849f: ;
                             xi_st32(pnx_sp0 + (-52), (uint32_t)(0x20u));
                             xi_st32(pnx_sp0 + (-56), (uint32_t)(esi));
                             pnx_esp = pnx_sp0_src - 0x2cu;
-                            pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), 0x20u, 0u);
+                            enQueSet(esi, 0x20u, 0u, &pnx_callee_edx);
                         }
                     }
                 }

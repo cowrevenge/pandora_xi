@@ -1,41 +1,61 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10151880.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10151880 */
+#define XI_TYPED
 #include "CTkTrade_OnDestroyPrimitive_10151880.h"
-#include "CTkTrade_ClearAllStatus_10151140.h"
-#include "CTkTrade_TradeCancel_10151340.h"
 
-uint32_t CTkTrade_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: CTkTrade_ClearAllStatus */
+#ifdef XI_JUDGE32
+#include "CTkTrade_ClearAllStatus_10151140.h"
+#define CTkTrade_ClearAllStatus(a0) (CTkTrade_ClearAllStatus)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void CTkTrade_ClearAllStatus(uintptr_t);
+#endif
+/* not converted yet: CTkTrade_TradeCancel */
+#ifdef XI_JUDGE32
+#include "CTkTrade_TradeCancel_10151340.h"
+#ifdef XI_STACK
+#define CTkTrade_TradeCancel(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(CTkTrade_TradeCancel)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
+#else
+#define CTkTrade_TradeCancel(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(CTkTrade_TradeCancel)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
+#endif
+#else
+extern uintptr_t CTkTrade_TradeCancel(uintptr_t, uintptr_t, uintptr_t *);
+#define CTkTrade_TradeCancel(sp, ...) (CTkTrade_TradeCancel)(__VA_ARGS__)
+#endif
+uint32_t CTkTrade_OnDestroyPrimitive(struct o_10151880_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    if (xi_ld32(self + (112)) == 0u)
+    if (self->a_0[0].f_70 == 0)
     {
-        eax = xi_ld32(self + (112));
+        eax = self->a_0[0].f_70;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(self + (112));
+        eax = self->a_0[0].f_70;
         *out_eax = eax;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(CTkTrade_TradeCancel((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (pnx_sp0_src - 0xcu), out_eax));
-        t2 = (*out_edx);
+        t1 = ((uint32_t)CTkTrade_TradeCancel(-12, (uintptr_t)self, eax, out_eax));
+        t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;
     }
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (uint32_t)(uintptr_t)((CTkTrade_ClearAllStatus((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
-    t4 = (*out_edx);
-    xi_st32(self + (40), (uint32_t)(0u));
+    t3 = (uint32_t)((uint32_t)(CTkTrade_ClearAllStatus((uintptr_t)self), 0u));
+    t4 = (uint32_t)(*out_edx);
+    self->a_0[0].f_28 = 0u;
     *out_edx = t4;
     return t3;
 }
+
+#undef CTkTrade_ClearAllStatus
+#undef CTkTrade_TradeCancel
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkTrade_OnDestroyPrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) CTkTrade_OnDestroyPrimitive((struct o_10151880_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

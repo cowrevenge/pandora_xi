@@ -13,12 +13,11 @@ uint32_t eax = 0u;
     if ((xi_ld32(self + (288)) >> 8u & 2u) == 0u) goto L_1008f2d8;
     if ((uint32_t)(int8_t)xi_ld8(self + (238)) > 8u) goto L_1008f2d8;
     eax = (uint32_t)(int8_t)xi_ld8(self + (238));
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1008f2dcu + xi_ld8(XI_PTR(unsigned char *, 0x1008f2e4u + eax)) * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x1008f2c6u: edx = xi_ld8(XI_PTR(unsigned char *, 0x1008f2e4u + eax)); goto L_1008f2c6;
-    case 0x1008f2d8u: goto L_1008f2d8;
-    default: XI_TRAP(0x1008f2bfu, "switch");
+    case 0: case 1: case 2: case 6: case 7: case 8: edx = 0u; goto L_1008f2c6;
+    case 3: case 4: case 5: goto L_1008f2d8;
+    default: XI_TRAP(0x08f2bfu, "switch");
     }
     return (uint32_t)(eax);
 L_1008f2c6: ;

@@ -12,7 +12,7 @@ uint32_t CEnumPins_Skip(uint32_t pnx_entry, struct o_10261f80_1 *arg1, uint32_t 
 #endif
     uint32_t eax;
     uint32_t edx;
-    struct o_1002b390_1 *t1;
+    struct o_10028cd0_v254 *t1;
     uintptr_t t2;
     uint32_t t3;
     switch (pnx_entry)

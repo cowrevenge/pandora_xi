@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d1c80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_XiSkeletonActor_load_pending_equipment_models_100d1c80.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "ActorHandle_Constructor_100814a0.h"
 #include "ActorModelParts_ProcessResidentListEntries_100d1450.h"
 #include "CMoResource_FindOrCreateTask_100730e0.h"
@@ -14,6 +15,9 @@
 
 void XiSkeletonActor_XiSkeletonActor_load_pending_equipment_models(struct XiSkeletonActor *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -98,13 +102,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
     }
     eax = t1;
     edx = t2;
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x100d1f10u + xi_ld8(XI_PTR(unsigned char *, 0x100d1f1cu + eax)) * 4u));
-    switch (t3 - XI_RD)
+    switch (eax)
     {
-    case 0x100d1ca6u: goto L_100d1ca6;
-    case 0x100d1cdbu: goto L_100d1cdb;
-    case 0x100d1e44u: goto L_100d1e44;
-    default: XI_TRAP(0x100d1c9fu, "switch");
+    case 0: case 1: case 6: goto L_100d1cdb;
+    case 2: case 7: goto L_100d1ca6;
+    case 3: case 4: case 5: goto L_100d1e44;
+    default: XI_TRAP(0x0d1c9fu, "switch");
     }
     return;
 L_100d1ca6: ;
@@ -180,7 +183,7 @@ L_100d1cdb: ;
             xi_st32(pnx_sp0 + (-28), (uint32_t)(0x14u));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t18 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x14u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
+            t18 = Allocator_Generic(0x14u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t19 = (*out_edx);
             if (t18 == 0u)
             {
@@ -280,7 +283,7 @@ L_100d1e0a: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x14u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t35 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x14u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
+    t35 = Allocator_Generic(0x14u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t36 = (*out_edx);
     if (t35 == 0u)
     {
@@ -372,7 +375,7 @@ L_100d1ebe: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x14u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t52 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x14u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
+    t52 = Allocator_Generic(0x14u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t53 = (*out_edx);
     if (t52 == 0u)
     {

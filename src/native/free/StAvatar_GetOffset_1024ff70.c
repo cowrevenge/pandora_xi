@@ -85,7 +85,7 @@ L_1024fff4: ;
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (28))) + (104), (uint32_t)(0u));
     t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (28));
     pnx_esp = pnx_sp0_src - 0xcu;
-    (SqBoneTransform_TransformOrigin(0u, esi, t7, arg2, arg2), 0u);
+    (SqBoneTransform_TransformOrigin(0u, esi, esi, t7, arg2), 0u);
     d8 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x103890e4u)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)));
     xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)d8));
     d9 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x103890e4u)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)));

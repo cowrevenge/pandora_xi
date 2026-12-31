@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fe5f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_Set_101fe5f0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "get_font_by_index_101c8c30.h"
 
 void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_Set(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
@@ -31,7 +35,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t7 = YkWndListItem_Set(XI_CAST(unsigned char *, t4), 0x80808080u, 0u, 0xeu, t5, t6, (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
-    t10 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2a4u);
+    t10 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x2a4u, 0u, pnx_esp, 0xeu, 0x2a4u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     xi_st32(XI_PTR(unsigned char *, t4) + (76), (uint32_t)(t10));
     t11 = xi_ld32(self + (4)) + 1u;
     xi_st32(self + (4), (uint32_t)(t11));

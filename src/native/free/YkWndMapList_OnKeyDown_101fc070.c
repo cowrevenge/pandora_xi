@@ -145,7 +145,7 @@ E_101fc0a1:
     case 0x101fc22du: goto L_101fc22d;
     case 0x101fc264u: goto L_101fc264;
     case 0x101fc274u: goto L_101fc274;
-    default: XI_TRAP(0x101fc0a9u, "switch");
+    default: XI_TRAP(0x1fc0a9u, "switch");
     }
     return 0;
 L_101fc0b0: ;
@@ -195,13 +195,12 @@ E_101fc0ec:
     ecx = (XI_GLOBAL(uint32_t, 0x10663888u));
     edi = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663888u))) + (262));
 E_101fc109:
-    t27 = xi_ld32(XI_PTR(unsigned char *, 0x101fc2a4u + edi * 4u));
-    switch (t27 - XI_RD)
+    switch (edi)
     {
-    case 0x101fc110u: goto L_101fc110;
-    case 0x101fc159u: goto L_101fc159;
-    case 0x101fc18au: goto L_101fc18a;
-    default: XI_TRAP(0x101fc109u, "switch");
+    case 0: goto L_101fc110;
+    case 1: goto L_101fc159;
+    case 2: case 3: goto L_101fc18a;
+    default: XI_TRAP(0x1fc109u, "switch");
     }
     return 0;
 L_101fc110: ;

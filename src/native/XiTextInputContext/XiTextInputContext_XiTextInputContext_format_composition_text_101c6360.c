@@ -1,12 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c6360.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiTextInputContext_XiTextInputContext_format_composition_text_101c6360.h"
+#include "XiTextInputContext_displayText_shared_step_1018fe70.h"
 #include "XiTextInputContext_XiTextInputContext_count_display_chars_101c6720.h"
 #include "font_find_gaiji_shape_for_char_10190830.h"
 #include "font_usgaiji_shape_find_1011cec0.h"
 
 uint32_t XiTextInputContext_XiTextInputContext_format_composition_text(uint32_t pnx_entry, struct XiTextInputContext *self, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x444u;
@@ -557,7 +559,7 @@ E_101c6601:
     *out_ecx = t18;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1052));
     pnx_esp = pnx_sp0_src - 0x430u;
-    t20 = pnx_gcall_at(pnx_esp, 0x1018fe70u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1052))), (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(t18), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1080))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1076))));
+    t20 = (XiTextInputContext_displayText_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-1052)), t19, t18, &pnx_callee_eax), pnx_callee_eax);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;

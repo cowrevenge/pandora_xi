@@ -545,7 +545,7 @@ E_100a0926:
                             *out_ecx = t41;
                             *out_edx = t42;
                             pnx_esp = pnx_sp0_src - 0x4cu;
-                            t44 = (KaMenuBuff_fn_10193890(9u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                            t44 = (KaMenuBuff_fn_10193890(9u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)((pnx_esp - 0x8u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                             t45 = (*out_ecx);
                             t46 = (*out_edx);
                             if ((uint8_t)t44 != 0u)

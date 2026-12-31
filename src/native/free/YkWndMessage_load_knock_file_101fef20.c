@@ -33,7 +33,7 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t ebx;
+    struct o_10072fd0_11 *ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx = in_edx;
@@ -46,7 +46,7 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     uintptr_t t15;
     uint32_t t16;
     uintptr_t t2;
-    uintptr_t t3;
+    struct o_10072fd0_11 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
@@ -63,10 +63,10 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     *out_eax = eax;
     *out_edx = in_edx;
     t2 = g_10662dcc;
-    t3 = FileMng_ResolveOrExit(-20, 0x0u, t2, t1, eax, edx, in_esi, out_ecx, out_edx, &pnx_callee_esi);
+    t3 = ((struct o_10072fd0_11 *)FileMng_ResolveOrExit(-20, 0x0u, t2, t1, eax, edx, in_esi, out_ecx, out_edx, &pnx_callee_esi));
     t4 = (*out_ecx);
     t5 = (*out_edx);
-    if (self->f_204 == t3)
+    if (self->f_204 == (uintptr_t)t3)
     {
         ecx = t4;
         edx = t5;
@@ -91,17 +91,17 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
         }
     }
     t8 = self->f_200;
-    self->f_204 = ebx;
+    self->f_204 = (uintptr_t)ebx;
     if (t8 == 0u)
     {
         eax = t8;
         *out_eax = (uint32_t)eax;
-        t9 = (uint32_t)(XI_AT(-20) Allocator_Generic(XI_ROOM(ebx), out_eax, out_ecx, out_edx));
+        t9 = (uint32_t)(XI_AT(-20) Allocator_Generic(XI_ROOM((uintptr_t)ebx), out_eax, out_ecx, out_edx));
         self->f_200 = t9;
     }
     t10 = self->f_204;
     t11 = self->f_200;
-    *out_ebx = ebx;
+    *out_ebx = (uintptr_t)ebx;
     *out_eax = t11;
     *out_edx = t10;
     t12 = g_10662dcc;

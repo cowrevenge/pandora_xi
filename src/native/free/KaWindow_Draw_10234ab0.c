@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10234ab0 */
 #define XI_TYPED
 #include "KaWindow_Draw_10234ab0.h"
+#include "Menu_GetGlobalTableEntry_10220d10.h"
 
 /* not converted yet: Cell_DrawFirstStretched */
 #ifdef XI_JUDGE32
@@ -13,13 +14,6 @@
 #else
 extern uintptr_t Cell_DrawFirstStretched(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define Cell_DrawFirstStretched(sp, ...) (Cell_DrawFirstStretched)(__VA_ARGS__)
-#endif
-/* not converted yet: Menu_GetGlobalTableEntry */
-#ifdef XI_JUDGE32
-#include "Menu_GetGlobalTableEntry_10220d10.h"
-#define Menu_GetGlobalTableEntry(a0, a1) (Menu_GetGlobalTableEntry)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void Menu_GetGlobalTableEntry(uintptr_t, uintptr_t *);
 #endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
@@ -204,7 +198,6 @@ uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uintptr_t arg4, uintptr_t arg5
 }
 
 #undef Cell_DrawFirstStretched
-#undef Menu_GetGlobalTableEntry
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

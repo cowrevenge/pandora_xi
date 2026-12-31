@@ -63,7 +63,7 @@ uintptr_t D3DX_start_pass_1_quant(uint32_t pnx_entry, void *self, struct o_10308
     uint32_t t18;
     struct o_10308374_v111 *t2;
     uintptr_t t3;
-    struct o_101f2bb0_v457 *t4;
+    struct o_102f5da8_v53 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;

@@ -3,7 +3,7 @@
 #include "File_WriteChunked_101be590.h"
 #include "fn_103121bf_103121bf.h"
 
-uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -31,7 +31,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
     uint32_t t3;
     uint32_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
@@ -39,7 +39,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
     {
         case 1:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -54,7 +54,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
             goto E_101be5b7;
         case 2:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -69,7 +69,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
             goto E_101be5bf;
         case 3:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
@@ -86,7 +86,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
             goto E_101be5cf;
         case 4:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
@@ -103,7 +103,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
             goto E_101be5dd;
         case 5:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
@@ -120,7 +120,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
             goto E_101be5f1;
         case 6:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
@@ -137,7 +137,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
             goto E_101be5ff;
         case 7:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
@@ -154,7 +154,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
             goto E_101be604;
         case 8:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
@@ -171,7 +171,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
             goto E_101be608;
         case 9:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
@@ -188,7 +188,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
             goto E_101be60c;
         case 10:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
@@ -205,7 +205,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
             goto E_101be616;
         case 11:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
@@ -222,7 +222,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
             goto E_101be62a;
         case 12:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
@@ -257,7 +257,7 @@ E_101be590:;
         edx = ((uint32_t)(((int32_t)t1) >> 0x1fu)) & 0x3ffffu;
         esi = (uint32_t)(((int32_t)t2) >> 0x12u);
     E_101be5b7:;
-        ecx = ((((uint32_t)ecx) - 1u) | 0xfffc0000u) + 1u;
+        ecx = (((uint32_t)ecx - 1u) | 0xfffc0000u) + 1u;
     }
 E_101be5bf:;
     arg_0xc = ecx;
@@ -289,10 +289,10 @@ E_101be5dd:;
     eax = (((uint32_t)eax) & 0xffffff00u) | arg1->f_c;
 E_101be5f1:;
     *out_eax = (uint32_t)eax;
-    *out_ecx = (uint32_t)ecx;
+    *out_ecx = ecx;
     *out_edx = edx;
     t5 = XI_CALL_AT(-20, (uintptr_t)g_103290f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0u);
-    t6 = (uint32_t)(*out_ecx);
+    t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     eax = t5;
     ecx = t6;
@@ -352,4 +352,4 @@ E_101be635:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define File_WriteChunked(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a10) File_WriteChunked(((a0) == 0x101be5b7u ? 1u : (a0) == 0x101be5bfu ? 2u : (a0) == 0x101be5cfu ? 3u : (a0) == 0x101be5ddu ? 4u : (a0) == 0x101be5f1u ? 5u : (a0) == 0x101be5ffu ? 6u : (a0) == 0x101be604u ? 7u : (a0) == 0x101be608u ? 8u : (a0) == 0x101be60cu ? 9u : (a0) == 0x101be616u ? 10u : (a0) == 0x101be62au ? 11u : (a0) == 0x101be635u ? 12u : 0u), (struct o_100de9a0_0 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define File_WriteChunked(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a10) File_WriteChunked(((a0) == 0x101be5b7u ? 1u : (a0) == 0x101be5bfu ? 2u : (a0) == 0x101be5cfu ? 3u : (a0) == 0x101be5ddu ? 4u : (a0) == 0x101be5f1u ? 5u : (a0) == 0x101be5ffu ? 6u : (a0) == 0x101be604u ? 7u : (a0) == 0x101be608u ? 8u : (a0) == 0x101be60cu ? 9u : (a0) == 0x101be616u ? 10u : (a0) == 0x101be62au ? 11u : (a0) == 0x101be635u ? 12u : 0u), (struct o_100de9a0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

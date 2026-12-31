@@ -4,7 +4,7 @@
 
 void faq_main_window_destroy(void)
 {
-    struct o_10213c90_v32 *self = g_10664530;
+    struct o_10211f00_v92 *self = g_10664530;
     if (self != 0)
     {
         uint32_t *vtable = self->f_0;

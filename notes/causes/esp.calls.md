@@ -20,3 +20,29 @@ The sixth case, 1018c0c0, has the same esp difference but OURS calls `Time_Norma
 
 Rule: `mine/tailcall_mask.py` changes only `XI_CALL_AT` masks from `0x10u` to `0x18u` when the unit's ORIGINAL
 contains `cow_tailcall`. It does not name a unit, address, or function and does not touch signatures or headers.
+
+## Post-Vendor-v2-write review (pre-final farm samples)
+
+The six shortest current cases are 1019f6b0, 10152cc0, 100a5660, 100a56b0, 10076790 and 10152a80. All six again
+first differ on `esp`, with the original return stack four bytes higher. In each ORIGINAL the tail operation is a
+`cow_bridge_tail_...` call. In OURS the corresponding native callee is called directly. SHIM contains a generated
+`pnx_tail_...` seam whose real-call path executes `g->esp += 4u`, but the converted body bypasses that seam. The
+common cause is therefore the converted body/shim tail-call routing, not a missing arithmetic register replay.
+
+`tailcall_mask.py` was narrowed to units containing exactly one `XI_CALL_AT`; this excludes the multi-call case
+10265e10 instead of changing its unrelated normal call as well. It changes five units (10017010, 1025f920,
+103162d3, 103162da, 103162e1), and all five pass the local candidate compile/rule gates. The judge trial is still
+pending while the Vendor v2 installer owns `build/rules/loop.lock`.
+
+A separate zero-argument seam rule, `tail_seam_direct.py`, changed 26 units on the first local check and all 26
+passed the local gates. After more farm verdicts arrived, it matched 28 units at 21:18 and all 28 passed the local
+gates. Its one-argument form was refused before judging because the pointer-to-`uint32_t` seam call adds
+`address_as_number`; the rule now returns None for that form. Neither rule has a judge result yet.
+
+The parameterized forms are converter-owned under the current rules. `tools/nativeize.py` generates the
+same seam-call form with `(uint32_t)(uintptr_t)(argument)` casts and puts the seam declaration in the
+header; the type64-generated bodies instead call the native callee directly. A body rule reproducing
+that form is rejected by `pnx_true64.adds_box` as `address_as_number`, while changing the generated
+header or shim is outside the body-rule limits. The zero-argument rule is the only currently viable
+body-rule subset; the parameterized arity/marshalling shapes need a converter repair, not repeated
+judge attempts.

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiTextInputManager_unlockEnterKey_101c6950.h"
 
-void XiTextInputManager_unlockEnterKey(struct o_101c6950_0 *param_1)
+void XiTextInputManager_unlockEnterKey(struct o_101c6800_1 *param_1)
 {
     if (param_1->f_c != 0)
     {
@@ -12,4 +12,4 @@ void XiTextInputManager_unlockEnterKey(struct o_101c6950_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiTextInputManager_unlockEnterKey(a0) XiTextInputManager_unlockEnterKey((struct o_101c6950_0 *)(uintptr_t)(a0))
+#define XiTextInputManager_unlockEnterKey(a0) XiTextInputManager_unlockEnterKey((struct o_101c6800_1 *)(uintptr_t)(a0))

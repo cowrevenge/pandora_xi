@@ -20,9 +20,9 @@ void CMoOcclusionMng_ctor_alt(struct o_1006c1e0_0 *self, uint32_t in_edx, uintpt
     else
     {
         eax = (uintptr_t)self->f_18;
-        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
+        *out_eax = (uintptr_t)((struct o_100030c0_v14 **)eax);
         *out_edx = in_edx;
-        t1 = XI_CALL_AT(0, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t1 = XI_CALL_AT(0, (uintptr_t)(*((struct o_100030c0_v14 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v14 **)eax)), (uintptr_t)((struct o_100030c0_v14 **)eax));
         t2 = (uint32_t)(*out_edx);
         self->f_18 = 0;
         eax = t1;

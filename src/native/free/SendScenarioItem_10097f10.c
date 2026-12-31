@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10097f10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SendScenarioItem_10097f10.h"
+#include "enQueSet_100ddd20.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
 uint32_t SendScenarioItem(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -100,7 +102,7 @@ L_10097fa0: ;
     xi_st16(XI_PTR(unsigned char *, eax) + (74), (uint16_t)((uint16_t)ebx));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x4cu, 0u);
+    t8 = enQueSet(eax, 0x4cu, 0u, &pnx_callee_edx);
     return (t8 & 0xffffff00u) | 1u;
 L_10097fc4: ;
     return eax & 0xffffff00u;

@@ -23,20 +23,20 @@ void sqimTM2LoadFile_in_file_sqimImageTM2(uintptr_t param_1, uintptr_t param_2, 
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t iVar1;
+    struct o_10004f10_18 *iVar1;
     if ((uint32_t)param_1 < 1)
     {
         *out_eax = 0;
         return;
     }
-    iVar1 = ((uint32_t)sqMemPoolAlloc(-28, 0x0u, 0x3f4, 1, param_1, param_1, 0x3f4, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    iVar1 = ((struct o_10004f10_18 *)sqMemPoolAlloc(-28, 0x0u, 0x3f4, 1, param_1, param_1, 0x3f4, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (iVar1 == 0)
     {
         *out_eax = 0;
         return;
     }
-    (XI_AT(-28) game_do_fread(param_2, iVar1, 1, param_1, (*out_eax), 0u, 0u, &pnx_callee_ecx, out_edx));
-    *out_eax = iVar1;
+    (XI_AT(-28) game_do_fread(param_2, (uintptr_t)iVar1, 1, param_1, (*out_eax), 0u, 0u, &pnx_callee_ecx, out_edx));
+    *out_eax = (uintptr_t)iVar1;
     return;
 }
 

@@ -14,7 +14,7 @@ void gcStepResetError(uintptr_t param_1, uint32_t param_2, uintptr_t param_3, ui
     uint32_t iVar1;
     if (param_3 != 0)
     {
-        iVar1 = (XI_AT(-8) ntCacheResetError(0u, ((void *)(*out_ecx)), (struct o_100d8ba0_2 *)(*((struct o_n16823 **)param_3)), in_edi, (uint32_t)(*out_edx), in_esi, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        iVar1 = (XI_AT(-8) ntCacheResetError(0u, ((void *)(*out_ecx)), (struct o_100d8ba0_2 *)(*((struct o_n18161 **)param_3)), in_edi, (uint32_t)(*out_edx), in_esi, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         if (iVar1 == 0)
         {
             *((uint16_t *)param_1) = (uint16_t)((*((uint16_t *)param_1)) + 1);

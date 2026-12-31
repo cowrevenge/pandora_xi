@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10043d00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnMove__Q215YmSchedulerTask39DoorSlideDriveTask_3034ymschdecript_cppFv_10043d00.h"
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 
 uint32_t OnMove__Q215YmSchedulerTask39DoorSlideDriveTask_3034ymschdecript_cppFv(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -74,7 +76,7 @@ E_10043d34:
     xi_stf32(pnx_sp0 + (-4), (float)((float)(double)(float)d10));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t11 = pnx_gcall(0x1003b6d0u, 0x0u, 0u, 0u, 0u, 0u);
+    t11 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, 0u), 0u, 0u, &pnx_callee_edx);
     eax = t11;
 E_10043d8f:
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));

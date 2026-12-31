@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10322c2a.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_get_qualified_locale_10322c2a_10322c2a.h"
+#include "fn_10325b9e_10325b9e.h"
 #include "GetLcidFromCountry_1032319d.h"
 #include "GetLcidFromDefault_1032325a.h"
 #include "GetLcidFromLangCountry_10322dff.h"
@@ -199,7 +200,7 @@ L_10322ce7: ;
     ecx = t35;
     edx = t36;
     pnx_esp = pnx_sp0_src - 0xcu;
-    pnx_gcall_at(pnx_esp, 0x10325b9eu, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(arg3 + 0x80u), 0xau, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    fn_10325b9e(edi, arg3 + 0x80u, 0xau);
 L_10322d9c: ;
     eax = 1u;
 L_10322da3: ;

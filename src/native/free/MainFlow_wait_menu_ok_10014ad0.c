@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10014ad0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MainFlow_wait_menu_ok_10014ad0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "AppStartup_IncrementShort6_10010d10.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
@@ -13,6 +14,7 @@
 
 uint32_t MainFlow_wait_menu_ok(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -96,7 +98,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t6 = (YkMyroom_YkMyroom_dtor(XI_CAST(struct YkMyroom *, esi), eax, edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t7 = (*out_ecx);
         t8 = (*out_edx);
-        t9 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        t9 = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
         XI_GLOBAL(uint32_t, 0x106631d4u) = (uint32_t)(0u);
 ;
         eax = t9;

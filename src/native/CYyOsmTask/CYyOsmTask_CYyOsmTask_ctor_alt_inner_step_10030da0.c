@@ -15,7 +15,7 @@
 extern void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_inner_step(uintptr_t);
 #define CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_inner_step(sp, ...) (CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_inner_step)(__VA_ARGS__)
 #endif
-void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t eax;
@@ -23,7 +23,7 @@ void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uint32
     uintptr_t ecx;
     uint32_t edi;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
     uint32_t t11;
     uintptr_t t12;
@@ -38,20 +38,20 @@ void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uint32
     uintptr_t t20;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
-    uintptr_t *t9;
+    uintptr_t t9;
     *out_edx = in_edx;
     *out_eax = (CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_inner_step(-16, (uintptr_t)self), 0u);
-    t1 = (uint32_t)(*out_edx);
-    t2 = (uintptr_t)self->f_8;
+    t1 = (*out_edx);
+    t2 = self->f_8;
     t3 = self->f_10;
     *out_edx = t1;
     *out_eax = XI_CALL_AT(0, (uintptr_t)g_103291c0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)t3, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)1u, (uintptr_t)0xffffffffu);
     t4 = (uint32_t)(*out_ecx);
-    t5 = (uint32_t)(*out_edx);
+    t5 = (*out_edx);
     if (self->f_8 == 0)
     {
         ecx = t4;
@@ -66,24 +66,24 @@ void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uint32
             ebx = g_103291bc;
             edi = 0u;
         L_10030dd2:;
-            if (self->f_8[(int32_t)edi] == 0)
+            if (((uintptr_t *)self->f_8)[(int32_t)edi] == 0)
             {
-                edx = (uintptr_t)self->f_8;
+                edx = self->f_8;
             }
             else
             {
-                eax = (uint32_t)self->f_8[(int32_t)edi];
-                edx = (uintptr_t)self->f_8;
+                eax = (uint32_t)((uintptr_t *)self->f_8)[(int32_t)edi];
+                edx = self->f_8;
                 *out_edx = edx;
                 *out_eax = XI_CALL_AT(-12, (uintptr_t)ebx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((uint32_t)ecx), (uintptr_t)eax, (uintptr_t)0u);
                 t6 = (*out_edx);
-                t7 = (uint32_t)self->f_8[(int32_t)edi];
+                t7 = (uint32_t)((uintptr_t *)self->f_8)[(int32_t)edi];
                 *out_eax = XI_CALL_AT(-12, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t7, (uintptr_t)t7);
                 t8 = (uint32_t)(*out_ecx);
                 t9 = self->f_8;
-                t9[(int32_t)edi] = 0u;
+                ((uintptr_t *)t9)[(int32_t)edi] = 0u;
                 ecx = t8;
-                edx = (uintptr_t)t9;
+                edx = t9;
             }
             if (((int32_t)(edi + 1u)) < ((int32_t)self->f_10))
             {
@@ -91,11 +91,11 @@ void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uint32
                 goto L_10030dd2;
             }
         }
-        t10 = (uintptr_t)self->f_8;
+        t10 = self->f_8;
         *out_eax = (XI_AT(-20) operator_delete(t10, out_eax, out_ecx));
         t11 = (uint32_t)(*out_ecx);
         t12 = (*out_edx);
-        self->f_8 = 0;
+        self->f_8 = 0u;
         ecx = t11;
         edx = t12;
     }
@@ -177,4 +177,4 @@ void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uint32
 #undef CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_inner_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CYyOsmTask_CYyOsmTask_ctor_alt_inner_step((struct o_10030da0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CYyOsmTask_CYyOsmTask_ctor_alt_inner_step((struct o_10030da0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -1,26 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ede30 */
 #define XI_TYPED
 #include "YkWndImage_Zoom_101ede30.h"
-
-/* not converted yet: YkWndImage_MovePos */
-#ifdef XI_JUDGE32
-#include "YkWndImage_MovePos_101edaf0.h"
-#ifdef XI_STACK
-#define YkWndImage_MovePos(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(YkWndImage_MovePos)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a8), (a9), (uint32_t)(uintptr_t)(a10), (a11), (a12), (a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define YkWndImage_MovePos(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(YkWndImage_MovePos)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a8), (a9), (uint32_t)(uintptr_t)(a10), (a11), (a12), (a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t YkWndImage_MovePos(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndImage_MovePos(sp, ...) (YkWndImage_MovePos)(__VA_ARGS__)
-#endif
-/* not converted yet: YkWindows_UpdateScreenTransform */
-#ifdef XI_JUDGE32
 #include "YkWindows_UpdateScreenTransform_101ee040.h"
-#define YkWindows_UpdateScreenTransform(a0, a1, a2, a3, a4) (YkWindows_UpdateScreenTransform)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (a2), (a3), (a4))
-#else
-extern void YkWindows_UpdateScreenTransform(uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
-#endif
+#include "YkWndImage_MovePos_101edaf0.h"
+
 uint32_t YkWndImage_Zoom(struct o_101ede30_0 *self, uintptr_t in_edx, uint32_t in_fswx, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -78,7 +61,7 @@ uint32_t YkWndImage_Zoom(struct o_101ede30_0 *self, uintptr_t in_edx, uint32_t i
         *(uint32_t *)&self->f_58 = t7;
         edx = t7;
     }
-    (YkWindows_UpdateScreenTransform((uintptr_t)self, 0u, pnx_st, pnx_top, 0u), 0u);
+    (YkWindows_UpdateScreenTransform((struct o_101ee040_0 *)self, 0u, pnx_st, pnx_top, 0u), 0u);
     t8 = ((uint32_t)((int16_t)self->f_1a)) + ((uint32_t)((int16_t)self->f_1e));
     arg_0x4 = t8;
     t9 = ((uint32_t)((int16_t)self->f_18)) + ((uint32_t)((int16_t)self->f_1c));
@@ -90,12 +73,9 @@ uint32_t YkWndImage_Zoom(struct o_101ede30_0 *self, uintptr_t in_edx, uint32_t i
     d14 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d11 * ((double)((int32_t)t12))) - xi_fr(pnx_fcw, d13 * ((double)((int32_t)t12)))) * ((double)self->f_58)));
     d15 = (double)((int32_t)((uint32_t)arg_0x4));
     d16 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d15 * d11) - xi_fr(pnx_fcw, d15 * d13)) * ((double)self->f_58)));
-    (YkWndImage_MovePos(-24, (uintptr_t)self, cow_f2bits(d16), cow_f2bits(d14), 1u, 0u, 0u, 0u, cow_f2bits(d16), cow_f2bits(d14), 1u, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    ((XI_AT(-24) YkWndImage_MovePos((struct o_101edaf0_0 *)self, cow_f2bits(d16), cow_f2bits(d14), 1u, 0u, 0u, 0u, cow_f2bits(d16), cow_f2bits(d14), 1u, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     return eax;
 }
-
-#undef YkWndImage_MovePos
-#undef YkWindows_UpdateScreenTransform
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndImage_Zoom(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a3) YkWndImage_Zoom((struct o_101ede30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8)))

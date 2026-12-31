@@ -2,20 +2,26 @@
 #define XI_TYPED
 #include "Camera_GetWrappedYaw_10220c20.h"
 #include "YmCameraManager_fn_1001e4d0_1001e4d0.h"
-#include "camera_manager_get_current_camera_10015250.h"
 
-uintptr_t Camera_GetWrappedYaw(uint32_t pnx_entry, void *self, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+/* not converted yet: camera_manager_get_current_camera */
+#ifdef XI_JUDGE32
+#include "camera_manager_get_current_camera_10015250.h"
+#define camera_manager_get_current_camera(a0) (camera_manager_get_current_camera)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void camera_manager_get_current_camera(uintptr_t *);
+#endif
+uintptr_t Camera_GetWrappedYaw(uint32_t pnx_entry, void *self, uintptr_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d7;
     double d8;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     double x0;
     switch (pnx_entry)
@@ -23,62 +29,62 @@ uintptr_t Camera_GetWrappedYaw(uint32_t pnx_entry, void *self, uint32_t in_edx, 
         case 1:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             goto E_10220c2e;
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             goto E_10220c32;
         case 3:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             goto E_10220c37;
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_10220c3e;
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             goto E_10220c40;
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_10220c44;
         case 7:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_10220c59;
         case 8:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_10220c61;
         case 9:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_10220c6e;
         case 10:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_10220c74;
@@ -90,7 +96,7 @@ E_10220c20:;
     *out_edx = in_edx;
     t1 = (camera_manager_get_current_camera(out_eax), (*out_eax));
     t2 = (*out_ecx);
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
@@ -106,7 +112,7 @@ E_10220c2e:;
         *out_eax = eax;
         *out_edx = edx;
         t4 = (camera_manager_get_current_camera(out_eax), (*out_eax));
-        t5 = (uint32_t)(*out_edx);
+        t5 = (*out_edx);
         eax = t4;
         edx = t5;
     E_10220c37:;
@@ -138,9 +144,11 @@ E_10220c61:;
     }
 E_10220c74:;
     xi_fpush(pnx_st, pnx_top, x0);
-    return (uint32_t)eax;
+    return eax;
     return eax;
 }
 
+#undef camera_manager_get_current_camera
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Camera_GetWrappedYaw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)Camera_GetWrappedYaw(((a0) == 0x10220c2eu ? 1u : (a0) == 0x10220c32u ? 2u : (a0) == 0x10220c37u ? 3u : (a0) == 0x10220c3eu ? 4u : (a0) == 0x10220c40u ? 5u : (a0) == 0x10220c44u ? 6u : (a0) == 0x10220c59u ? 7u : (a0) == 0x10220c61u ? 8u : (a0) == 0x10220c6eu ? 9u : (a0) == 0x10220c74u ? 10u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define Camera_GetWrappedYaw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)Camera_GetWrappedYaw(((a0) == 0x10220c2eu ? 1u : (a0) == 0x10220c32u ? 2u : (a0) == 0x10220c37u ? 3u : (a0) == 0x10220c3eu ? 4u : (a0) == 0x10220c40u ? 5u : (a0) == 0x10220c44u ? 6u : (a0) == 0x10220c59u ? 7u : (a0) == 0x10220c61u ? 8u : (a0) == 0x10220c6eu ? 9u : (a0) == 0x10220c74u ? 10u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

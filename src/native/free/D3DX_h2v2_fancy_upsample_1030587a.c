@@ -49,12 +49,12 @@ uintptr_t D3DX_h2v2_fancy_upsample(struct o_1030555f_v82 *arg1, struct o_1030587
         else
         {
             edx = (uintptr_t)((struct o_1030587a_v8 *)eax)->f_0;
-            edi = (uintptr_t)((struct o_n17343 *)((unsigned char *)((struct o_1030587a_v8 *)eax) - XI_BY(4, 8)))->f_0;
+            edi = (uintptr_t)((struct o_n18762 *)((unsigned char *)((struct o_1030587a_v8 *)eax) - XI_BY(4, 8)))->f_0;
         }
-        t2 = ((struct o_102c994c_v790 *)edi)->f_1;
-        t3 = ((struct o_102c994c_v790 *)edx)->f_1;
-        t4 = ((struct o_102c994c_v790 *)edi)->f_0;
-        t5 = ((struct o_102c994c_v790 *)edx)->f_0;
+        t2 = ((struct o_1030587a_v12 *)edi)->f_1;
+        t3 = ((struct o_1030587a_v12 *)edx)->f_1;
+        t4 = ((struct o_1030587a_v12 *)edi)->f_0;
+        t5 = ((struct o_1030587a_v12 *)edx)->f_0;
         t6 = loc_18[(int32_t)loc_8];
         t6->f_0 = (uint8_t)((uint8_t)((uint32_t)(((int32_t)(((t4 * 4u) + (t5 * 0xcu)) + 8u)) >> 4u)));
         t6->f_1 = (uint8_t)((uint8_t)((uint32_t)(((int32_t)((((t2 + (t3 * 3u)) + (t4 * 3u)) + (t5 * 9u)) + 7u)) >> 4u)));
@@ -69,10 +69,10 @@ uintptr_t D3DX_h2v2_fancy_upsample(struct o_1030555f_v82 *arg1, struct o_1030587
         else
         {
             ecx = t4 + (t5 * 3u);
-            edx = (uintptr_t)(&((struct o_102c994c_v790 *)edx)->p_2);
+            edx = (uintptr_t)(&((struct o_1030587a_v12 *)edx)->p_2);
             ebx = arg2->f_28 - 2u;
             esi = (uintptr_t)(&t6->p_2);
-            edi = (uintptr_t)(&((struct o_102c994c_v790 *)edi)->p_2);
+            edi = (uintptr_t)(&((struct o_1030587a_v12 *)edi)->p_2);
             loc_8 = loc_8 + 1u;
             loc_c = t7;
             loc_14 = ebx;

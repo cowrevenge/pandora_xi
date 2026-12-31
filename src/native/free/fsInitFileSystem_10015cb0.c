@@ -162,13 +162,12 @@ E_10015cba:
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103d3cb8u))) + (32)) - 1u > 3u) goto L_10015e1a;
     eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103d3cb8u))) + (32)) - 1u;
 E_10015ccf:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10015f34u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x10015cd6u: goto L_10015cd6;
-    case 0x10015d52u: goto L_10015d52;
-    case 0x10015ddau: goto L_10015dda;
-    default: XI_TRAP(0x10015ccfu, "switch");
+    case 0: case 1: goto L_10015cd6;
+    case 2: goto L_10015d52;
+    case 3: goto L_10015dda;
+    default: XI_TRAP(0x015ccfu, "switch");
     }
     return 0;
 L_10015cd6: ;

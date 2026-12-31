@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10228300 */
 #define XI_TYPED
 #include "MenuPanels_buff_list_dtor_10228300.h"
-
-/* not converted yet: KaListBox_dtor */
-#ifdef XI_JUDGE32
 #include "KaListBox_dtor_102270b0.h"
-#define KaListBox_dtor(a0, a1, a2, a3, a4) (KaListBox_dtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void KaListBox_dtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
+
 /* not converted yet: KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper */
 #ifdef XI_JUDGE32
 #include "KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper_102270e0.h"
@@ -48,7 +42,7 @@ L_1022830d:;
         ecx = t2;
         edx = (uint32_t)t3;
         *out_eax = eax;
-        t4 = (KaListBox_dtor((uintptr_t)ecx, eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+        t4 = (KaListBox_dtor((struct o_102270b0_0 *)ecx, eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
         t5 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t5;
@@ -64,7 +58,6 @@ L_1022830d:;
     return (uint32_t)eax;
 }
 
-#undef KaListBox_dtor
 #undef KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper
 
 /* the judge's shim includes this file and calls it with 32-bit words */

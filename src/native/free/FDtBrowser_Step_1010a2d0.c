@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010a2d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtBrowser_Step_1010a2d0.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "FDtDataSet_FDtDataSet_GetNode_1010b690.h"
 #include "FDtFileParser_DoFileParse_1010c990.h"
 #include "FDtHist_Eval_1010ea10.h"
@@ -10,6 +11,9 @@
 
 uint32_t FDtBrowser_Step(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -40,14 +44,13 @@ uint32_t eax;
     uint32_t t9;
     if (xi_ld32(self + (2280)) > 6u) goto L_1010a391;
     eax = xi_ld32(self + (2280));
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1010a3ecu + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x1010a2e9u: goto L_1010a2e9;
-    case 0x1010a37au: goto L_1010a37a;
-    case 0x1010a391u: goto L_1010a391;
-    case 0x1010a399u: goto L_1010a399;
-    default: XI_TRAP(0x1010a2e2u, "switch");
+    case 0: case 1: goto L_1010a2e9;
+    case 6: goto L_1010a37a;
+    case 4: case 5: goto L_1010a391;
+    case 2: case 3: goto L_1010a399;
+    default: XI_TRAP(0x10a2e2u, "switch");
     }
     return 0;
 L_1010a2e9: ;
@@ -90,7 +93,7 @@ L_1010a306: ;
         edx = t14;
     }
     pnx_esp = pnx_sp0_src - 0x8u;
-    t15 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x4cu, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t15 = Allocator_Generic(0x4cu, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     if (t15 == 0u)
     {
         eax = 0u;
@@ -125,14 +128,13 @@ L_1010a399: ;
     t2 = FDtHist_Eval(0u, XI_CAST(unsigned char *, ecx), in_cf, in_ebp, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (t2 > 3u) goto L_1010a391;
     eax = t2;
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x1010a408u + eax * 4u));
-    switch (t3 - XI_RD)
+    switch (eax)
     {
-    case 0x1010a368u: goto L_1010a368;
-    case 0x1010a3b4u: goto L_1010a3b4;
-    case 0x1010a3c6u: goto L_1010a3c6;
-    case 0x1010a3d8u: goto L_1010a3d8;
-    default: XI_TRAP(0x1010a3adu, "switch");
+    case 2: goto L_1010a368;
+    case 0: goto L_1010a3b4;
+    case 1: goto L_1010a3c6;
+    case 3: goto L_1010a3d8;
+    default: XI_TRAP(0x10a3adu, "switch");
     }
     return 0;
 L_1010a3b4: ;

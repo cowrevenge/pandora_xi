@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoDX_CMoDX_ctor_10069d70.h"
 
-void CMoDX_CMoDX_ctor(uint32_t pnx_entry, struct o_10069d70_1 *self, uintptr_t in_eax, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10069d70_1 *machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void CMoDX_CMoDX_ctor(uint32_t pnx_entry, struct o_10069d70_1 *self, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10069d70_1 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -13,16 +13,16 @@ void CMoDX_CMoDX_ctor(uint32_t pnx_entry, struct o_10069d70_1 *self, uintptr_t i
     uint32_t l_4;
 #endif
     uintptr_t eax;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t edx;
+    uintptr_t esi;
     struct o_10025f70_v204 **t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     switch (pnx_entry)
     {
         case 1:
             eax = (*out_eax);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
             in_edi = l_8;
@@ -32,7 +32,7 @@ void CMoDX_CMoDX_ctor(uint32_t pnx_entry, struct o_10069d70_1 *self, uintptr_t i
             goto E_10069d7c;
         case 2:
             eax = (*out_eax);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
             in_edi = l_8;
@@ -42,7 +42,7 @@ void CMoDX_CMoDX_ctor(uint32_t pnx_entry, struct o_10069d70_1 *self, uintptr_t i
             goto E_10069d87;
         case 3:
             eax = (*out_eax);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
             in_edi = l_8;
@@ -52,7 +52,7 @@ void CMoDX_CMoDX_ctor(uint32_t pnx_entry, struct o_10069d70_1 *self, uintptr_t i
             goto E_10069d99;
         case 4:
             eax = (*out_eax);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             in_edi = l_8;
             in_esi = l_4;
@@ -69,9 +69,9 @@ E_10069d70:;
     esi = 0u;
 L_10069d7c:;
 E_10069d7c:;
-    if (self->a_ec0[(int32_t)esi] == 0u)
+    if (self->a_ec0[(int32_t)((uint32_t)esi)] == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->a_ec0[(int32_t)esi];
+        eax = ((uint32_t)eax & 0xffffff00u) | self->a_ec0[(int32_t)((uint32_t)esi)];
     }
     else
     {
@@ -80,14 +80,14 @@ E_10069d7c:;
         *out_eax = (uintptr_t)t1;
         *out_edx = edx;
         t2 = XI_CALL_AT(-8, (uintptr_t)(*t1)->f_f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*t1), (uintptr_t)t1, (uintptr_t)esi, (uintptr_t)0u);
-        t3 = (uint32_t)(*out_edx);
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }
 E_10069d99:;
-    if (((int32_t)(esi + 1u)) < 8)
+    if (((int32_t)((uint32_t)esi + 1u)) < 8)
     {
-        esi = esi + 1u;
+        esi = (uint32_t)esi + 1u;
         goto L_10069d7c;
     }
 E_10069d9f:;
@@ -100,4 +100,4 @@ E_10069d9f:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoDX_CMoDX_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) CMoDX_CMoDX_ctor(((a0) == 0x10069d7cu ? 1u : (a0) == 0x10069d87u ? 2u : (a0) == 0x10069d99u ? 3u : (a0) == 0x10069d9fu ? 4u : 0u), (struct o_10069d70_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (struct o_10069d70_1 *)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define CMoDX_CMoDX_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) CMoDX_CMoDX_ctor(((a0) == 0x10069d7cu ? 1u : (a0) == 0x10069d87u ? 2u : (a0) == 0x10069d99u ? 3u : (a0) == 0x10069d9fu ? 4u : 0u), (struct o_10069d70_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10069d70_1 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

@@ -47,7 +47,7 @@ uint32_t CBaseRenderer_OnDisplayChange(uint32_t pnx_entry, uintptr_t self, uint3
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
-    struct o_1003b730_v3 *t8;
+    struct o_1002c990_v204 *t8;
     uintptr_t t9;
     switch (pnx_entry)
     {

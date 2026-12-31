@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101df730.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_persona_OnCalc_101df730.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "CTkMenuResource_get_entry_101c8020.h"
 #include "CTkMouse_IsLockedByMenu_101262e0.h"
@@ -16,6 +17,9 @@
 
 uint32_t menu_persona_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -502,7 +506,7 @@ E_101df95c:
         t59 = (*out_edx);
         xi_st32(pnx_sp0 + (-40), (uint32_t)(0x28bu));
         xi_st32(pnx_sp0 + (-44), (uint32_t)(0xeu));
-        t60 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x28bu);
+        t60 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x28bu, 0u, pnx_esp, 0xeu, 0x28bu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t61 = xi_ld32(pnx_sp0 + (-20)) + 4u;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t61));
         t62 = xi_ld32(pnx_sp0 + (-16));

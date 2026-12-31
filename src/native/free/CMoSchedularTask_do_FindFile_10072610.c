@@ -668,11 +668,11 @@ E_10072720:;
         goto L_1007275a;
     }
 E_10072729:;
-    if ((uintptr_t)((struct o_100108b0_v443 *)g_1047d128)->f_40008 == ((struct o_10072610_v101 *)edx)->f_14)
+    if ((uintptr_t)((struct o_100108b0_v444 *)g_1047d128)->f_40008 == ((struct o_10072610_v101 *)edx)->f_14)
     {
         goto L_1007275a;
     }
-    eax = (uintptr_t)((struct o_100108b0_v443 *)g_1047d128)->f_40008;
+    eax = (uintptr_t)((struct o_100108b0_v444 *)g_1047d128)->f_40008;
     edx = g_1047d128;
 E_1007273c:;
     (XI_AT(-52) CMoSchedularTask_do_FindFile(0u, (struct o_10072610_1 *)((struct o_10072610_v134 *)eax)->f_0, arg4, arg5, 0u, arg1, arg2, arg3, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));

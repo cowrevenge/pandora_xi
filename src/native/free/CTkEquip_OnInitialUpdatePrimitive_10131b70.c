@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10131b70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_OnInitialUpdatePrimitive_10131b70.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkEquip_OnInitialUpdatePrimitive_shared_step_10131df0.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
@@ -9,6 +10,9 @@
 
 uint32_t CTkEquip_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -333,7 +337,7 @@ E_10131dd0:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t37 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 0x14u);
+        t37 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x14u, 0u, pnx_esp, 0xdu, 0x14u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t38 = (*out_edx);
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t37));
         *out_edx = t38;

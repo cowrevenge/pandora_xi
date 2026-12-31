@@ -1,132 +1,84 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ccd20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ccd20 */
+#define XI_TYPED
 #include "diary_entry_read_wrapper_a_101ccd20.h"
+
+/* not converted yet: diary_entry_read */
+#ifdef XI_JUDGE32
 #include "diary_entry_read_101cc720.h"
-
-uint32_t diary_entry_read_wrapper_a(unsigned char *self, uint32_t arg0, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t old_edi, uint32_t old_esi, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+#ifdef XI_STACK
+#define diary_entry_read(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(diary_entry_read)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
+#else
+#define diary_entry_read(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(diary_entry_read)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
+#endif
+#else
+extern uintptr_t diary_entry_read(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define diary_entry_read(sp, ...) (diary_entry_read)(__VA_ARGS__)
+#endif
+uint32_t diary_entry_read_wrapper_a(struct o_101ccc90_1 *self, uintptr_t arg0, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t old_edi, uint32_t old_esi, uint32_t arg_0x0, uint32_t arg_0x4, struct o_10001e70_v183 *arg_0x8, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t edi = in_edi;
-    uint32_t esi = in_esi;
-    /* 101ccd20: mov eax, dword ptr [esp + 4] */
-    uint32_t eax = arg0;
-
-    /* 101ccd24: push esi */
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    arg_0x4 = (uint32_t)(old_esi);
-
-    /* 101ccd28: mov esi, ecx */
-    *out_esi = (uint32_t)(uintptr_t)(self);
-
-    /*
-       101ccd25: push 0
-       101ccd27: push eax
-       101ccd2a: call 0x101cc720
-
-       The callee is thiscall with ecx = (uint32_t)(uintptr_t)(self) and two stack arguments:
-       (eax, 0).  The saved esi remains below those arguments and is left
-       on the stack by the callee's ret 8.
-    */
-    eax = (uint32_t)(uintptr_t)(diary_entry_read(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, in_ebp, in_ebx, edi, esi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    /* 101ccd2f: test eax, eax / 101ccd31: jne 0x101ccd56 */
-    if (eax != 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t edi = in_edi;
+    uintptr_t esi = in_esi;
+    uintptr_t eax = arg0;
+    arg_0x4 = old_esi;
+    *out_esi = (uintptr_t)self;
+    eax = ((uint32_t)diary_entry_read(-16, 0x0u, (uintptr_t)self, eax, 0u, in_ebp, in_ebx, (uint32_t)edi, esi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    if (((uint32_t)eax) != 0u)
     {
-        /* 101ccd56: pop esi */
         *out_esi = arg_0x4;
-        pnx_esp = pnx_sp0_src - 0x0u;
-
-        /* 101ccd57: ret 8 */
-        return eax;
+        return (uint32_t)eax;
     }
-
-    /* 101ccd33: add esi, 0x328 */
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x328u);
-    /* 101ccd39: push edi */
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    arg_0x4 = (uint32_t)(old_edi);
-
-    /* 101ccd3a: mov edi, esi */
-    edi = esi;
-
-    /* 101ccd3c: or ecx, 0xffffffff */
+    esi = (uintptr_t)(&self->a_c[99].p_4);
+    arg_0x4 = old_edi;
+    edi = (uintptr_t)((struct o_10001e70_v183 *)esi);
     uint32_t ecx = 0xFFFFFFFFu;
-
-    /* 101ccd3f: repne scasb al, byte ptr es:[edi] */
-    const uint8_t al = (uint8_t)eax;
+    uint8_t al = (uint8_t)((uint32_t)eax);
     while (ecx != 0u)
     {
-        uint8_t b = xi_ld8(XI_PTR(unsigned char *, edi) + (0));
+        uint8_t b = *((uint8_t *)edi);
         uint8_t r = (uint8_t)(al - b);
-        edi += 1u;
+        edi = (uint32_t)edi + (1u);
         ecx -= 1u;
         if (r == 0u)
+        {
             break;
+        }
     }
-
-    /* 101ccd41: mov edi, dword ptr [esp + 0x10] */
-    /*
-       At this point the stack is:
-         esp + 0x00 : saved edi
-         esp + 0x04 : saved esi
-         esp + 0x08 : return address
-         esp + 0x0c : first stack argument
-         esp + 0x10 : second stack argument (destination pointer)
-    */
-    edi = arg_0x8;
-
-    /* 101ccd45: not ecx */
+    edi = (uintptr_t)arg_0x8;
     ecx = ~ecx;
-
-    /* 101ccd47: mov edx, ecx */
     uint32_t edx = ecx;
-
-    /* 101ccd49: shr ecx, 2 */
     ecx >>= 2u;
-
-    /* 101ccd4c: rep movsd dword ptr es:[edi], dword ptr [esi] */
     while (ecx != 0u)
     {
-        xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
-        esi += 4u;
-        edi += 4u;
+        *((uint32_t *)edi) = *((uint32_t *)esi);
+        esi = (uint32_t)esi + (4u);
+        edi = (uint32_t)edi + (4u);
         ecx -= 1u;
     }
-
-    /* 101ccd4e: mov ecx, edx */
     ecx = edx;
-
-    /* 101ccd50: and ecx, 3 */
     ecx &= 3u;
-
-    /* 101ccd53: rep movsb byte ptr es:[edi], byte ptr [esi] */
     while (ecx != 0u)
     {
-        xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0))));
-        esi += 1u;
-        edi += 1u;
+        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+        esi = (uint32_t)esi + (1u);
+        edi = (uint32_t)edi + (1u);
         ecx -= 1u;
     }
-
-    /* 101ccd55: pop edi */
     edi = arg_0x4;
-    pnx_esp = pnx_sp0_src - 0x0u;
-
-    /* 101ccd56: pop esi */
     esi = arg_0x0;
-    pnx_esp = pnx_sp0_src + 0x4u;
-
-    /* Restore callee-saved registers to the values the original leaves. */
     *out_edi = old_edi;
     *out_esi = old_esi;
-
-    /* 101ccd57: ret 8 */
     *out_edx = edx;
-    return eax;
-    return eax;
+    return (uint32_t)eax;
+    return (uint32_t)eax;
 }
+
+#undef diary_entry_read
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define diary_entry_read_wrapper_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) diary_entry_read_wrapper_a((struct o_101ccc90_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a9), (a10), (struct o_10001e70_v183 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

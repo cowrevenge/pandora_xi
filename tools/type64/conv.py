@@ -207,7 +207,6 @@ def load(entries,paths,root):
     for e in entries:
         raw=open(paths[e],encoding='utf-8',errors='replace').read()
         u=Unit(); u.e=e; u.path=paths[e]; u.raw=None
-        u.dt={}; u.ut={}; u.ph={}; u.fro={}; u.fown={}; u.home={}   # reset() re-clears them; frame()/An.run() read them before that
         u.incs=re.findall(r'(?m)^[ \t]*#[ \t]*include[ \t]*"([^"]+)"',raw)
         try: ast=parsed(P,raw)
         except Exception as x: bad[e]='parse: '+str(x)[-50:]; continue
@@ -591,10 +590,10 @@ class An:
                 return V(t,lin=(t,0,[]))
             if c.ret=='void': return V(k='v')
             w,k=width_of(c.ret); return V(k=k,w=w)
-        if re.match(r'^(xi_|cow_|PARITY|XI_TRAP|sqrt|fabs|sin|cos|floor|ceil|atan2?|memcpy$)',nm) and nm!='memcpy':
+        if re.match(r'^(xi_|cow_|PARITY|XI_TRAP|sqrt|fabs|sin|cos|floor|ceil|atan2?|tan$|exp2$|pow$|log\w*$|tolower$|toupper$|memcpy$)',nm) and nm!='memcpy':
             if any(v.k in('s','e') or v.lin and v.lin[0]=='F' for v in vs): raise No('old stack address used')
             for v in vs: num(v)
-            if nm in('xi_fr','sqrt','fabs','sin','cos','floor','ceil','atan','atan2','xi_fpop','xi_frnd_cw'): return V(k='d')
+            if nm in('xi_fr','sqrt','fabs','sin','cos','floor','ceil','atan','atan2','tan','exp2','pow','log','log2','log10','xi_fpop','xi_frnd_cw'): return V(k='d')
             if nm in('xi_as_f32',): return V(k='f')
             if nm in('cow_mulu','cow_muls','xi_fist64','xi_st80','xi_ld80'): return V(k='q')
             return V()
@@ -1122,9 +1121,15 @@ def solve(live,most=40):
         if VERB>2: print('        %d: %d relations, %d links, %d objects, %d changes %.0f s'%(n_,len(done),len(LINK),len(ALLO),CH[0]-c0,time.time()-T0),MSN[0][0],'%.0f %.0f %.0f %.0f'%tuple(TM),flush=True)
         if DIAG: DIAG[0](n_)
         if len(LINK)>STOPL[0]: raise SystemExit('too many links')
+        SZ_=(len(LINK),len(ALLO),sum(len(o.cells)+4*len(o.idx) for o in ALLO if o.p is None)); print('          solve %d: links %d objects %d parts %d, %d changes, %.0f s'%((n_,)+SZ_+(CH[0]-c0,time.time()-T0)),flush=True)
+        if n_==0: SZ0=SZ_
+        if n_>2 and (SZ_[2]>1.6*SZ0[2] or SZ_[1]>1.6*SZ0[1] or SZ_[0]>2.5*SZ0[0]+100000):
+            big=sorted((o for o in ALLO if o.p is None),key=lambda o:-(len(o.cells)+4*len(o.idx)))[:12]
+            for o in big: print('          grows: %s ext %x step %x cells %d idx %d %s'%(sorted(o.names)[:3] or ['%x'%x for x in sorted(o.imgs)[:3]],ext0(o),o.step,len(o.cells),len(o.idx),sorted(o.idx)[:6]),flush=True)
+            print('          stopped growing here',flush=True); break
         if CH[0]==c0: break
     return n_
-NU={}; TU={}; LASTN=[45]
+NU={}; TU={}; LASTN=[13]          # from about 20 rounds on a few wrong joins feed each other and everything grows
 def places():
     for u in UN.values():
         for n,_up in walk(u.fn.body):
@@ -1576,7 +1581,7 @@ def analyse(entries):
             m=solve(live,4 if r==0 else 5 if q<CUTR[0]-1 else 9)
             if VERB: print('    round %d pass %d: %d changes, %d units readable, %d rounds of solving, %.0f s'%(q,r,CH[0]-c0,len(live),m,time.time()-T0),flush=True)
             if r>=1: break
-        n,k,new=conflicts()
+        n,k,new=conflicts() if q<CUTR[0]-1 else (0,0,[])          # the last round has nobody left to cut for
         if VERB: print('    %d fields in conflict, %d of them for no function; cut: %s'%(n,k,[(c,x[0],UN[x[1]].name if x[1] in UN else x[1])+x[2:] for c,x in new][:40]),flush=True)
         if DIAG: DIAG[0](('round',q))
         last_=q==CUTR[0]-1; CUTS.update(x for c,x in new if c>1 or x[0]=='w')

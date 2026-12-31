@@ -3,15 +3,9 @@
 #include "CTkMenuMng_CTkMenuMng_CloseDrawMenu_1015e6e0.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_SaveCursolInfo_10118830.h"
 #include "CTkMenuCtrlData_ReqWindowClose_101187f0.h"
+#include "CTkMenuMng_fn_10123ea0_10123ea0.h"
 #include "NetCellFont_InvokeCallback7C_1011a3b0.h"
 
-/* not converted yet: CTkMenuMng_fn_10123ea0 */
-#ifdef XI_JUDGE32
-#include "CTkMenuMng_fn_10123ea0_10123ea0.h"
-#define CTkMenuMng_fn_10123ea0() (CTkMenuMng_fn_10123ea0)()
-#else
-extern void CTkMenuMng_fn_10123ea0(void);
-#endif
 uintptr_t CTkMenuMng_CTkMenuMng_CloseDrawMenu(struct o_1015e6e0_0 *self, uint32_t arg4, uint32_t arg5, struct o_1015e6e0_3 *arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -74,15 +68,15 @@ L_1015e719:;
     t6 = CTkMenuCtrlData_ReqWindowClose((struct o_101187f0_0 *)arg1, arg2, out_edx);
     t7 = (*out_ecx);
     t8 = (*out_edx);
-    if (arg1->f_34 & 1u)
+    if (arg1->f_34_1 & 1u)
     {
-        eax = (t6 & 0xffffff00u) | arg1->f_34;
+        eax = (t6 & 0xffffff00u) | arg1->f_34_1;
         ecx = ((uint32_t)t7 & 0xffffff00u) | 1u;
         edx = t8;
     }
     else
     {
-        eax = (t6 & 0xffffff00u) | arg1->f_34;
+        eax = (t6 & 0xffffff00u) | arg1->f_34_1;
         ecx = ((uint32_t)t7 & 0xffffff00u) | 1u;
         edx = t8;
         if (arg1->f_72 == 0u)
@@ -128,8 +122,6 @@ L_1015e788:;
     *out_edx = edx;
     return eax;
 }
-
-#undef CTkMenuMng_fn_10123ea0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkMenuMng_CTkMenuMng_CloseDrawMenu(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) CTkMenuMng_CTkMenuMng_CloseDrawMenu((struct o_1015e6e0_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_1015e6e0_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

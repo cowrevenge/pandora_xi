@@ -1,15 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327bf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10327bf0 */
+#define XI_TYPED
 #include "CBaseInputPin_GetAllocator_eh_unwind_10327bf0.h"
 #include "CCritSec_Unlock_1025e8c0.h"
 
-void CBaseInputPin_GetAllocator_eh_unwind(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CBaseInputPin_GetAllocator_eh_unwind(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_1025e8c0_10327bf0((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))));
+    CCritSec_Unlock((uint32_t *)((struct o_10001e70_v183 *)(*out_ecx)));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseInputPin_GetAllocator_eh_unwind(a0, a1, a2) CBaseInputPin_GetAllocator_eh_unwind((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

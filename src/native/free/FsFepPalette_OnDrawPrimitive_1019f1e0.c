@@ -145,13 +145,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (44))) + (44)) > 4u) goto L_1019f31c;
     eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (44))) + (44));
     ecx = xi_ld32(self + (44));
-    t10 = xi_ld32(XI_PTR(unsigned char *, 0x1019f470u + eax * 4u));
-    switch (t10 - XI_RD)
+    switch (eax)
     {
-    case 0x1019f267u: goto L_1019f267;
-    case 0x1019f284u: goto L_1019f284;
-    case 0x1019f31cu: goto L_1019f31c;
-    default: XI_TRAP(0x1019f260u, "switch");
+    case 0: case 1: goto L_1019f267;
+    case 2: case 4: goto L_1019f284;
+    case 3: goto L_1019f31c;
+    default: XI_TRAP(0x19f260u, "switch");
     }
     return 0;
 L_1019f267: ;
@@ -370,7 +369,7 @@ L_1019f417: ;
     *out_eax = xi_ld32(self + (36));
     t57 = xi_ld32(self + (36));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t58 = YmMenuShape_Draw(0u, XI_CAST(unsigned char *, (uint32_t)(xi_ld32(xi_ld32(t57) + 0x18u))), 0u, t56, t55, 0x80808080u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t58 = YmMenuShape_Draw(0u, XI_CAST(unsigned char *, (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(xi_ld32((const unsigned char *)(uintptr_t)(t57)) + 0x18u)))), 0u, t56, t55, 0x80808080u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));

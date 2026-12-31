@@ -38,7 +38,7 @@ uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10004f10_18 *arg1, u
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_n16760 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_n18057 *)(uintptr_t)(xi_my + (-28)))
 #else
     uintptr_t l_3c;
     uint32_t l_38;
@@ -48,7 +48,7 @@ uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10004f10_18 *arg1, u
     uintptr_t l_28;
     uint32_t l_24;
     uint32_t l_20;
-    struct o_n16760 l_1c;
+    struct o_n18057 l_1c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t cf;

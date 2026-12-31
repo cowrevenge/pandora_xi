@@ -9,6 +9,6 @@ uint32_t Gfx_IsGammaSupported(void)
     {
         return 0u;
     }
-    return ((uint32_t)p & 0xFFFFFF00u) | ((uint32_t)*(const uint8_t *)((const char *)p + 0x915u));
+    return ((uint32_t)p & 0xFFFFFF00u) | ((uint32_t)((struct o_10002be0_v0 *)p)->f_915);
     return 0u;
 }

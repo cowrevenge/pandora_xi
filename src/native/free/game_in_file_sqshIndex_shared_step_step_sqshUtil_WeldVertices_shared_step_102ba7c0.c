@@ -200,7 +200,7 @@ E_102ba90b:
             t20 = xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, ebx) + (12));
             t21 = xi_ld32(XI_PTR(unsigned char *, edi) + (0)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, ebx) + (12));
             pnx_esp = pnx_sp0_src - 0x18u;
-            t22 = sqshUtil_WeldVertices_shared_step(t21, t20, arg8, in_edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u);
+            t22 = sqshUtil_WeldVertices_shared_step(t21, t20, arg8, in_edi, arg8, pnx_callee_st, &pnx_callee_top, 0u);
             if ((uint8_t)t22 != 0u)
             {
 E_102ba931:

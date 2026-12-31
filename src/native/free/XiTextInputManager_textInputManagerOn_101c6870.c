@@ -22,14 +22,14 @@ void XiTextInputManager_textInputManagerOn(uintptr_t param_1, struct o_101c6870_
     uintptr_t pnx_callee_esi = 0u;
     *out_edx = (uintptr_t)((struct o_101c6870_6 *)(*out_ecx));
     *out_ecx = (uintptr_t)param_2;
-    ((struct o_101c6870_0 *)param_1)->f_4 = (struct o_10023290_v29 *)param_2;
+    ((struct o_101c6870_0 *)param_1)->f_4 = (struct o_n17748 *)param_2;
     ((struct o_101c6870_0 *)param_1)->f_8 = (uint8_t)1;
     if (param_2 != 0)
     {
         *out_eax = (XiTextInputContext_XiTextInputContext_store_members_for_XiTextInputManager_textInputManagerOn((struct o_101c60a0_0 *)((struct o_101c6870_1 *)(*out_ecx)), (uintptr_t)((struct o_101c6870_6 *)(*out_edx))), 0u);
         param_1 = (uintptr_t)((struct o_101c6870_6 *)(*out_edx));
     }
-    *out_eax = (XiTextInputManager__setTextInput(-8, 0x0u, (uintptr_t)((struct o_101c6870_1 *)(*out_ecx)), (uintptr_t)((struct o_101c6870_6 *)param_1)->f_4, in_edi, in_esi, in_edi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    *out_eax = (XiTextInputManager__setTextInput(-8, 0x0u, (uintptr_t)((struct o_101c6870_1 *)(*out_ecx)), (uintptr_t)((struct o_101c6870_6 *)param_1)->f_4, in_edi, in_esi, in_edi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     *out_eax = 1;
     return;
 }

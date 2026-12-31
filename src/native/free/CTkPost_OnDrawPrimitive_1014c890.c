@@ -121,7 +121,7 @@ E_1014c8ee:
     {
     case 0x1014c8fdu: goto L_1014c8fd;
     case 0x1014c95cu: goto L_1014c95c;
-    default: XI_TRAP(0x1014c8f6u, "switch");
+    default: XI_TRAP(0x14c8f6u, "switch");
     }
     return 0;
 L_1014c8fd: ;
@@ -145,7 +145,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t5));
     t6 = (t3 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (32));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t6));
-    (CTkItemData_IsLoaded(t6, t5, t4, 0x3f800000u, t3, 0x60808080u, 0u, ebp, ebx, edi, esi, (pnx_esp - 0x20u), (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkItemData_IsLoaded(t6, t5, t4, 0x3f800000u, t3, 0x60808080u, 0u, ebp, ebx, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)((pnx_esp - 0x20u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if (xi_ld16(XI_PTR(unsigned char *, esi) + (32)) != 0xffffu)
     {
         loc_10 = xi_ld32(pnx_sp0 + (-16));

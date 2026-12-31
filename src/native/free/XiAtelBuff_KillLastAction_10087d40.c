@@ -1,37 +1,36 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10087d40 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10087d40.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_KillLastAction_10087d40.h"
 
-uintptr_t XiAtelBuff_KillLastAction(struct o_10087d40_0 *self, uintptr_t in_eax, uintptr_t *out_eax)
+uint32_t XiAtelBuff_KillLastAction(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    XI_ENTER
-    uintptr_t eax;
-    uintptr_t edx;
-    uintptr_t t1;
-    if (self->f_1ec == 0)
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    if (xi_ld32(self + (492)) == 0u)
     {
         eax = in_eax;
     }
     else
     {
-        edx = self->f_1ec;
-        if (self->f_1f4 == 0)
+        edx = xi_ld32(self + (492));
+        if (xi_ld32(self + (500)) == 0u)
         {
-            eax = self->f_1f4;
+            eax = xi_ld32(self + (500));
         }
         else
         {
-            eax = self->f_1f4;
-            if (((uint32_t)self->f_120 & 0x200u) != 0u)
+            eax = xi_ld32(self + (500));
+            if ((xi_ld32(self + (288)) & 0x200u) != 0u)
             {
                 *out_eax = eax;
-                t1 = XI_CALL_AT(0, (uintptr_t)self->f_a0->f_0->f_29c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self->f_a0, (uintptr_t)edx, (uintptr_t)eax);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (160))) + (0))) + (668))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (160)))), (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(eax));
                 eax = t1;
             }
         }
     }
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_KillLastAction(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) XiAtelBuff_KillLastAction((struct o_10087d40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

@@ -1,89 +1,103 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10122b20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10122b20 */
+#define XI_TYPED
 #include "Cell_switch_routine_n_10122b20.h"
 
-uint32_t Cell_switch_routine_n(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uint32_t Cell_switch_routine_n(uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
-
-    if (arg1 > 5u) goto L_10122bee;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10122bf4u + arg1 * 4u));
-    switch (t1 - XI_RD)
+    if (arg1 > 5u)
     {
-    case 0x10122b34u: goto L_10122b34;
-    case 0x10122b44u: goto L_10122b44;
-    case 0x10122b55u: goto L_10122b55;
-    case 0x10122b8au: goto L_10122b8a;
-    case 0x10122bc2u: goto L_10122bc2;
-    case 0x10122bd0u: goto L_10122bd0;
-    default: XI_TRAP(0x10122b2du, "switch");
+        goto L_10122bee;
+    }
+    switch (arg1)
+    {
+        case 0:
+            goto L_10122b34;
+        case 1:
+            goto L_10122b44;
+        case 2:
+            goto L_10122b55;
+        case 3:
+            goto L_10122b8a;
+        case 4:
+            goto L_10122bc2;
+        case 5:
+            goto L_10122bd0;
+        default:
+            XI_TRAP(0x122b2du, "switch");
     }
     return 0;
-L_10122b34: ;
-    ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (572));
+L_10122b34:;
+    ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_23c;
     edx = in_edx;
-L_10122bdc: ;
-    if ((ecx & 2u) == 0u) goto L_10122beb;
+L_10122bdc:;
+    if ((((uint32_t)ecx) & 2u) == 0u)
+    {
+        goto L_10122beb;
+    }
     *out_edx = edx;
     return 1u;
-L_10122b44: ;
-    ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (556));
+L_10122b44:;
+    ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c;
     edx = in_edx;
     goto L_10122bdc;
-L_10122b55: ;
-    if ((xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (572)) & 2u) == 0u)
+L_10122b55:;
+    if ((((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_23c & 2u) == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (572)) & 2u;
-        ecx = (XI_GLOBAL(uint32_t, 0x104e1d44u));
+        eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_23c & 2u;
+        ecx = *(&g_104e1958.a_0[0].f_3ec);
         eax = eax & 0xffffff00u;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (572)) & 2u;
-        ecx = (XI_GLOBAL(uint32_t, 0x104e1d44u));
+        eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_23c & 2u;
+        ecx = *(&g_104e1958.a_0[0].f_3ec);
         eax = (eax & 0xffffff00u) | 1u;
     }
-    t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (556));
-    xi_st32(XI_PTR(unsigned char *, ecx) + (552), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, ecx) + (556), (uint32_t)(t2 & 2u));
+    t2 = ((struct o_10122a30_v8 *)ecx)->f_22c;
+    ((struct o_10122a30_v8 *)ecx)->f_228 = 0u;
+    ((struct o_10122a30_v8 *)ecx)->f_22c = (uint32_t)(t2 & 2u);
     *out_edx = t2 & 2u;
     return eax;
-L_10122b8a: ;
-    if ((xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (556)) & 2u) == 0u)
+L_10122b8a:;
+    if ((((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c & 2u) == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (556)) & 2u;
-        ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (556)) & 2u;
-        edx = (XI_GLOBAL(uint32_t, 0x104e1d44u));
+        eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c & 2u;
+        ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c & 2u;
+        edx = *(&g_104e1958.a_0[0].f_3ec);
         goto L_10122bb2;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (556)) & 2u;
-    ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (556)) & 2u;
-    edx = (XI_GLOBAL(uint32_t, 0x104e1d44u));
-    xi_st32(XI_PTR(unsigned char *, edx) + (552), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, edx) + (556), (uint32_t)(ecx));
+    eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c & 2u;
+    ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c & 2u;
+    edx = *(&g_104e1958.a_0[0].f_3ec);
+    ((struct o_10120d70_v1 *)edx)->f_228 = 0u;
+    ((struct o_10120d70_v1 *)edx)->f_22c = (uint32_t)ecx;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
-L_10122bb2: ;
-    xi_st32(XI_PTR(unsigned char *, edx) + (552), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, edx) + (556), (uint32_t)(ecx));
+L_10122bb2:;
+    ((struct o_10120d70_v1 *)edx)->f_228 = 0u;
+    ((struct o_10120d70_v1 *)edx)->f_22c = (uint32_t)ecx;
     *out_edx = edx;
     return eax & 0xffffff00u;
-L_10122bc2: ;
-    ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (548));
+L_10122bc2:;
+    ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_224;
     edx = in_edx;
     goto L_10122bdc;
-L_10122bd0: ;
-    ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (564));
-    edx = (XI_GLOBAL(uint32_t, 0x104e1d44u));
+L_10122bd0:;
+    ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_234;
+    edx = *(&g_104e1958.a_0[0].f_3ec);
     goto L_10122bdc;
-L_10122beb: ;
+L_10122beb:;
     *out_edx = edx;
     return 0u;
-L_10122bee: ;
+L_10122bee:;
     return arg1 & 0xffffff00u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Cell_switch_routine_n(a0, a1, a2) Cell_switch_routine_n((a0), (a1), (uintptr_t *)(uintptr_t)(a2))

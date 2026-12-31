@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019a470.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_windowps_OnKeyDown_1019a470.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp_101186a0.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_SetCursolNoSelect_10118e90.h"
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
@@ -12,6 +13,8 @@
 
 uint32_t menu_windowps_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
 
     uint32_t pnx_callee_ebp = 0u;
@@ -168,18 +171,17 @@ E_1019a470:
     }
     ebx = xi_ld32(self + (52));
 E_1019a483:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1019a668u + (uint32_t)(int16_t)arg1 * 4u - 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)(int16_t)arg1 - 1u)
     {
-    case 0x1019a48au: goto L_1019a48a;
-    case 0x1019a4c2u: eax = (uint32_t)(int16_t)arg1 - 1u; ecx = (uint32_t)(uintptr_t)(self); edx = in_edx; goto L_1019a4c2;
-    case 0x1019a4d2u: goto L_1019a4d2;
-    case 0x1019a4e4u: goto L_1019a4e4;
-    case 0x1019a510u: goto L_1019a510;
-    case 0x1019a53cu: goto L_1019a53c;
-    case 0x1019a5adu: goto L_1019a5ad;
-    case 0x1019a5e2u: goto L_1019a5e2;
-    default: XI_TRAP(0x1019a483u, "switch");
+    case 4: goto L_1019a48a;
+    case 6: case 7: eax = (uint32_t)(int16_t)arg1 - 1u; ecx = (uint32_t)(uintptr_t)(self); edx = in_edx; goto L_1019a4c2;
+    case 5: goto L_1019a4d2;
+    case 2: goto L_1019a4e4;
+    case 3: goto L_1019a510;
+    case 0: goto L_1019a53c;
+    case 1: goto L_1019a5ad;
+    case 8: goto L_1019a5e2;
+    default: XI_TRAP(0x19a483u, "switch");
     }
     return 0;
 L_1019a48a: ;
@@ -205,7 +207,7 @@ E_1019a49d:
     t58 = xi_ld32(self + (60));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    t59 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xbu, (uint32_t)(uintptr_t)(t57));
+    t59 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t57, 0u, pnx_esp, 0xbu, t57, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t60 = (*out_ecx);
     t61 = (*out_edx);
     eax = t59;
@@ -376,7 +378,7 @@ E_1019a54e:
     t26 = xi_ld32(self + (60));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    t27 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xbu, (uint32_t)(uintptr_t)(t24));
+    t27 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t24, 0u, pnx_esp, 0xbu, t24, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t28 = (*out_ecx);
     t29 = (*out_edx);
     eax = t27;
@@ -493,7 +495,7 @@ E_1019a5fd:
     t3 = xi_ld32(self + (60));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    t4 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xbu, (uint32_t)(uintptr_t)(t2));
+    t4 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t2, 0u, pnx_esp, 0xbu, t2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;

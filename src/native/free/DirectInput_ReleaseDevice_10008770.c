@@ -16,7 +16,7 @@ uint32_t DirectInput_ReleaseDevice(uint32_t pnx_entry, struct o_10008770_1 *self
     uint32_t t2;
     struct o_10005720_v10 *t3;
     uintptr_t t4;
-    struct o_100030c0_v5 **t5;
+    struct o_100030c0_v14 **t5;
     uintptr_t t6;
     switch (pnx_entry)
     {

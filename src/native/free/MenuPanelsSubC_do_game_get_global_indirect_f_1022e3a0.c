@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022e3a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubC_do_game_get_global_indirect_f_1022e3a0.h"
+#include "MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_b_100988c0.h"
+#include "MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_c_10098880.h"
 #include "MenuPanelsSubC_do_game_get_global_indirect_a_shared_step_1022f0f0.h"
 #include "MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_100989b0.h"
 #include "MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_a_10098960.h"
@@ -144,22 +146,21 @@ E_1022e3a0:
     edx = t1 * 0x25u;
     esi = 0x10667a90u + t1 * 0x94u;
 E_1022e3c2:
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x1022e694u + eax * 4u));
-    switch (t2 - XI_RD)
+    switch (eax)
     {
-    case 0x1022e3c9u: goto L_1022e3c9;
-    case 0x1022e40au: goto L_1022e40a;
-    case 0x1022e531u: goto L_1022e531;
-    case 0x1022e54bu: goto L_1022e54b;
-    case 0x1022e565u: goto L_1022e565;
-    case 0x1022e57fu: goto L_1022e57f;
-    case 0x1022e599u: goto L_1022e599;
-    case 0x1022e5b2u: goto L_1022e5b2;
-    case 0x1022e5ceu: goto L_1022e5ce;
-    case 0x1022e5eau: goto L_1022e5ea;
-    case 0x1022e61du: goto L_1022e61d;
-    case 0x1022e64cu: goto L_1022e64c;
-    default: XI_TRAP(0x1022e3c2u, "switch");
+    case 0: case 1: case 2: case 3: goto L_1022e3c9;
+    case 4: goto L_1022e40a;
+    case 5: goto L_1022e531;
+    case 6: goto L_1022e54b;
+    case 7: goto L_1022e565;
+    case 8: goto L_1022e57f;
+    case 12: goto L_1022e599;
+    case 13: goto L_1022e5b2;
+    case 14: goto L_1022e5ce;
+    case 9: goto L_1022e5ea;
+    case 10: goto L_1022e61d;
+    case 11: goto L_1022e64c;
+    default: XI_TRAP(0x22e3c2u, "switch");
     }
     return 0;
 L_1022e3c9: ;
@@ -306,7 +307,7 @@ E_1022e531:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t32 = pnx_gcall_at(pnx_esp, 0x10098880u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
+    t32 = (MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_c(arg1, &pnx_callee_eax), pnx_callee_eax);
     if (t32 == 0u)
     {
         loc_10 = in_esi;
@@ -319,7 +320,7 @@ E_1022e54b:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_eax = arg1;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t31 = pnx_gcall_at(pnx_esp, 0x100988c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
+    t31 = (MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_b(arg1, &pnx_callee_eax), pnx_callee_eax);
     if (t31 == 0u)
     {
         loc_10 = in_esi;

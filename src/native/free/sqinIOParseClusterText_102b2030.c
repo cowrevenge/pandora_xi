@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b2030.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqinIOParseClusterText_102b2030.h"
+#include "SqinSkin_ResizeItemArray_1029a350.h"
+#include "sqinClusterDestroy_102af600.h"
 #include "SqinSkinAppend_Append_1029a3a0.h"
 #include "fn_103170c4_103170c4.h"
 #include "sqMemPoolAlloc_10275da0.h"
@@ -9,6 +11,9 @@
 
 void sqinIOParseClusterText(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -134,7 +139,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
     *out_ecx = arg1;
     pnx_esp = pnx_sp0_src - 0x4cu;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x1029a350u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(arg2));
+    *out_eax = SqinSkin_ResizeItemArray(arg1, t8, 0u, (*out_ebp), (*out_ebx), (*out_edi), 0u, (*out_esi), pnx_esp);
     t9 = (*out_ecx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
     if ((int32_t)xi_ld32(pnx_sp0 + (-56)) <= 0)
@@ -417,7 +422,7 @@ E_102b22f0:
 E_102b230d:
             xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-60))));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-            *out_eax = pnx_gcall_at(pnx_esp, 0x102af600u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-60))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-76))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-72))));
+            *out_eax = (sqinClusterDestroy(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-60))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         }
         else
         {

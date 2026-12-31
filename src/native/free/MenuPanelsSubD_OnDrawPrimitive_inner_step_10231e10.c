@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10231e10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubD_OnDrawPrimitive_inner_step_10231e10.h"
+#include "MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step_1022f330.h"
 #include "MenuPanelsSubC_do_GetEntryPtr_method_1022f150.h"
 #include "MenuPanelsSubC_do_GetTableEntry_10233190.h"
 #include "MenuPanelsSubC_do_ctor_10233130.h"
@@ -9,6 +10,7 @@
 
 void MenuPanelsSubD_OnDrawPrimitive_inner_step(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -83,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x50u);
         *out_eax = t9;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x30u;
-        t10 = pnx_gcall_at(pnx_esp, 0x1022f330u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(eax));
+        t10 = MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step(t9, edi, &pnx_callee_eax);
         t11 = (*out_edx);
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t10));
         *out_edx = t11;

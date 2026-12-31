@@ -12,13 +12,13 @@ uintptr_t CD3DXRenderToSurface_dtor(struct o_102e884f_0 *self, uintptr_t in_eax,
     uint32_t edx;
     uint32_t t1;
     self->f_0 = (uintptr_t)c_103464bc;
-    (XI_AT(-12) CD3DXRenderToSurface_OnLostDevice(0u, (struct o_102e87d1_1 *)self, (struct o_100030c0_v5 **)in_eax, in_edi, in_edx, in_esi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-12) CD3DXRenderToSurface_OnLostDevice(0u, (struct o_102e87d1_1 *)self, (struct o_100030c0_v14 **)in_eax, in_edi, in_edx, in_esi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t1 = (uint32_t)(*out_edx);
     if (self->f_8 != 0)
     {
         eax = (uintptr_t)self->f_8;
         edx = t1;
-        XI_CALL_AT(-4, (uintptr_t)(*((struct o_n16446 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n16446 **)eax)), (uintptr_t)((struct o_n16446 **)eax));
+        XI_CALL_AT(-4, (uintptr_t)(*((struct o_n17913 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n17913 **)eax)), (uintptr_t)((struct o_n17913 **)eax));
         self->f_8 = 0;
     }
     return eax;

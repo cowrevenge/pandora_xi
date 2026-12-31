@@ -35,7 +35,7 @@ void Gfx_forward_indirect_shared_step(struct o_1006a9d0_0 *self, uint32_t in_edx
             eax = self->f_1c;
             *out_ecx = (uintptr_t)self;
             *out_edx = in_edx;
-            (XI_AT(-8) operator_delete(eax, &pnx_callee_eax, out_ecx));
+            (XI_AT(-12) operator_delete(eax, &pnx_callee_eax, out_ecx));
             t1 = ((void *)(*out_ecx));
             t2 = (uint32_t)(*out_edx);
             self->f_1c = 0u;
@@ -63,7 +63,7 @@ void Gfx_forward_indirect_shared_step(struct o_1006a9d0_0 *self, uint32_t in_edx
     if (self->f_8 != 0)
     {
         eax = (uintptr_t)self->f_8;
-        XI_CALL_AT(-4, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        XI_CALL_AT(-4, (uintptr_t)(*((struct o_100030c0_v14 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v14 **)eax));
         self->f_8 = 0;
     }
     return;

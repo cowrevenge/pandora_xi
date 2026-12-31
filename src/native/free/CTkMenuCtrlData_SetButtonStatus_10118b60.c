@@ -81,7 +81,7 @@ L_10118b93:;
 L_10118ba1:;
     l_10 = arg1;
     *out_eax = eax;
-    t5 = CTkDrawCtrlButton_SetMenuCtrlID((uintptr_t)((struct o_10118b60_8 *)(*out_ecx)), arg1, edx, out_edx);
+    t5 = CTkDrawCtrlButton_SetMenuCtrlID((uintptr_t)((struct o_10118260_v570 *)(*out_ecx)), arg1, edx, out_edx);
     eax = t5;
 L_10118bad:;
     return eax;

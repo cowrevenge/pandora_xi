@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10079d40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_do_AddSystemString_10079d40.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMsgWinData_AddSystemString_10129e80.h"
 #include "fn_10312031_10312031.h"
 
 uint32_t cmd_do_AddSystemString(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -93,7 +97,7 @@ E_10079d52:
         *out_ecx = (ecx & 0xffffff00u) | (uint8_t)(ecx | 1u);
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
-        t1 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x5eu);
+        t1 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x5eu, 0u, pnx_esp, 0xcu, 0x5eu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         xi_st32(pnx_sp0 + (-288), (uint32_t)(0x5fu));
@@ -103,7 +107,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
         *out_ecx = t2;
         *out_edx = t3;
         pnx_esp = pnx_sp0_src - 0x11cu;
-        t4 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x5fu);
+        t4 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x5fu, 0u, pnx_esp, 0xcu, 0x5fu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         xi_st32(pnx_sp0 + (-296), (uint32_t)(0x60u));
@@ -113,7 +117,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
         *out_ecx = t5;
         *out_edx = t6;
         pnx_esp = pnx_sp0_src - 0x124u;
-        t7 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x60u);
+        t7 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x60u, 0u, pnx_esp, 0xcu, 0x60u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t8 = (*out_ecx);
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-304), (uint32_t)(0x61u));
@@ -122,7 +126,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 ;
         *out_edx = t9;
         pnx_esp = pnx_sp0_src - 0x12cu;
-        t10 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x61u);
+        t10 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x61u, 0u, pnx_esp, 0xcu, 0x61u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t11 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x1047d4bcu) = (uint32_t)(t10);
 ;
@@ -184,7 +188,7 @@ E_10079ed0:
             *out_eax = eax;
             *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-272));
             pnx_esp = pnx_sp0_src - 0x120u;
-            t35 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x69u);
+            t35 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x69u, 0u, pnx_esp, 0xau, 0x69u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t36 = (*out_ecx);
             xi_st32(pnx_sp0 + (-292), (uint32_t)(t35));
             xi_st32(pnx_sp0 + (-296), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
@@ -209,7 +213,7 @@ E_10079e71:
             *out_ecx = arg2 + 0x48u;
             *out_edx = t23;
             pnx_esp = pnx_sp0_src - 0x12cu;
-            t24 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x68u);
+            t24 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x68u, 0u, pnx_esp, 0xau, 0x68u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t25 = (*out_ecx);
             t26 = (*out_edx);
             xi_st32(pnx_sp0 + (-304), (uint32_t)(t24));
@@ -230,7 +234,7 @@ E_10079e71:
             *out_ecx = t31;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-272));
             pnx_esp = pnx_sp0_src - 0x120u;
-            t32 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x6au);
+            t32 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x6au, 0u, pnx_esp, 0xau, 0x6au, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t33 = (*out_ecx);
             t34 = (*out_edx);
             xi_st32(pnx_sp0 + (-292), (uint32_t)(t32));
@@ -261,7 +265,7 @@ E_10079dc0:
         *out_ecx = t14;
         t15 = xi_ld8(XI_PTR(unsigned char *, arg2) + (6));
         pnx_esp = pnx_sp0_src - 0x128u;
-        t16 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x67u);
+        t16 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x67u, 0u, pnx_esp, 0xau, 0x67u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t17 = (*out_ecx);
         xi_st32(pnx_sp0 + (-300), (uint32_t)(t16));
         xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));

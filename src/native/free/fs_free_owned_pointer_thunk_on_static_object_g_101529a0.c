@@ -6,8 +6,8 @@
 uint32_t fs_free_owned_pointer_thunk_on_static_object_g(uint32_t ecx, uint32_t edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_105784a8 *ecx_val = &g_105784a8;
-    uint32_t result = ((XI_AT(-4) fs_free_owned_pointer((uintptr_t *)ecx_val, 0u, out_edx)), 0u);
+    struct o_105784a8 *ecx_val = ((struct o_105784a8 *)&g_10578498.a_8[0].f_8);
+    uint32_t result = ((XI_AT(-4) fs_free_owned_pointer((struct o_100108b0_v497 *)ecx_val, 0u, out_edx)), 0u);
     return result;
     return 0u;
 }

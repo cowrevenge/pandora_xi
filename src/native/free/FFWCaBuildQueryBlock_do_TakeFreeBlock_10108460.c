@@ -373,10 +373,10 @@ E_101084e8:;
     l_24 = (uintptr_t)arg2;
     *out_eax = (NetCellFont_InitBlock((struct o_101086c0_0 *)esi, (uintptr_t)arg2, t17, out_edx), 0u);
 E_101084f5:;
-    ((struct o_10108460_v200 *)esi)->f_0 = (uintptr_t)((struct o_100255c0_1 *)ebx);
-    t18 = ((struct o_100255c0_1 *)ebx)->f_4;
+    ((struct o_10108460_v200 *)esi)->f_0 = (uintptr_t)((struct o_1007a1c0_v615 *)ebx);
+    t18 = ((struct o_1007a1c0_v615 *)ebx)->f_4;
     ((struct o_10108460_v200 *)esi)->f_4 = t18;
-    ((struct o_100255c0_1 *)ebx)->f_4 = (uintptr_t)((struct o_10108460_v200 *)esi);
+    ((struct o_1007a1c0_v615 *)ebx)->f_4 = (uintptr_t)((struct o_10108460_v200 *)esi);
     if (((struct o_10108460_v200 *)esi)->f_4 == 0)
     {
         eax = ((struct o_10108460_v200 *)esi)->f_4;

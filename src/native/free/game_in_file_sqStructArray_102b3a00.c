@@ -25,7 +25,7 @@ void game_in_file_sqStructArray(struct o_102b3a00_0 *param_1, uintptr_t in_ebp, 
     uintptr_t pnx_callee_esi = 0u;
     struct o_102b3a00_0 *uVar1;
     uVar1 = ((struct o_102b3a00_0 *)sqMemPoolAlloc(-24, 0x0u, 112u, 1u, 48u, (uintptr_t)(&g_103bfe40), 112u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    ((XI_AT(-32) game_in_file_sqStructArray_e_wrapper_b((struct o_102b3a30_0 *)uVar1, (struct o_102b3a30_1 *)param_1, (uint32_t)(*out_eax), 0, &pnx_callee_ecx, out_edx)), 0u);
+    ((XI_AT(-32) game_in_file_sqStructArray_e_wrapper_b((struct o_102b3a30_0 *)uVar1, (struct o_102b3a30_1 *)param_1, (*out_eax), 0, &pnx_callee_ecx, out_edx)), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;
 }

@@ -20,9 +20,9 @@ void cmd_bank(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t in
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = g_10663760;
+    *out_eax = *(&g_10662e98.a_8c4[0].f_4);
     char cVar1;
-    cVar1 = item_bag_window_open(-20, 0x0u, 0u, (*out_eax), 1u, 0u, 0u, in_cf, in_df, g_10663760, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+    cVar1 = item_bag_window_open(-20, 0x0u, 0u, (*out_eax), 1u, 0u, 0u, in_cf, in_df, *(&g_10662e98.a_8c4[0].f_4), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
     if (cVar1 == '\0')
     {
         param_3 = -param_3;

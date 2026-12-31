@@ -22,7 +22,7 @@ uint32_t eax = in_eax;
     }
 E_10190680:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = FsPhraseConstructor_fn_1018fb00((*out_ecx), XI_CAST(struct FsPhraseConstructor *, arg1), arg2, arg2, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t1 = FsPhraseConstructor_fn_1018fb00(0u, (struct FsPhraseConstructor *)(uintptr_t)((*out_ecx)), arg1, arg2, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     eax = t1;
 E_10190692:
     xi_st8(XI_PTR(unsigned char *, arg1 + arg2 - eax), (uint8_t)(0u));

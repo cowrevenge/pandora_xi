@@ -45,15 +45,15 @@ void sound_command_set_listener_a_step_se_open_wave_file(void *self, uintptr_t a
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_10249d30_v8 *t1;
+    struct o_10249e20_18 *t1;
     void *t2;
     uintptr_t t3;
-    struct o_10249e20_16 *t4;
+    struct o_10249e20_v781 *t4;
     void *t5;
     uintptr_t t6;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((struct o_10249d30_v8 *)sound_command_set_listener_a_step_se_open_wave_file_shared_step_a(arg1, out_edx));
+    t1 = ((struct o_10249e20_18 *)sound_command_set_listener_a_step_se_open_wave_file_shared_step_a(arg1, out_edx));
     t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     if (t1 != 0)
@@ -67,10 +67,10 @@ void sound_command_set_listener_a_step_se_open_wave_file(void *self, uintptr_t a
     eax = (uintptr_t)t1;
     ecx = (uintptr_t)t2;
     edx = t3;
-    *out_eax = (uintptr_t)((struct o_10249d30_v8 *)eax);
+    *out_eax = (uintptr_t)((struct o_10249e20_18 *)eax);
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = ((struct o_10249e20_16 *)se_open_wave_file(-16, 0x0u, arg1, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t4 = ((struct o_10249e20_v781 *)se_open_wave_file(-16, 0x0u, arg1, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t5 = ((void *)(*out_ecx));
     t6 = (*out_edx);
     if (t4 == 0)

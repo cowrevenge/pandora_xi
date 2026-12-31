@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10096c90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_UpdateFrame_step_is_dead_status_10096c90.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkMenuPrimitive_CTkMenuPrimitive_DestroyMenu_1012e180.h"
 #include "CTkMenuPrimitive_CTkMenuPrimitive_do_ntGameTimeGet_1012e000.h"
@@ -19,6 +20,9 @@
 
 void Acter_UpdateFrame_step_is_dead_status(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -529,7 +533,7 @@ E_10096dca:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t21 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x60u);
+    t21 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x60u, 0u, pnx_esp, 0xeu, 0x60u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t22 = (*out_edx);
     eax = t21;
     edx = t22;
@@ -814,15 +818,14 @@ E_1009700c:
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) > 4u) goto L_10097108;
     eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
 E_10097018:
-    t50 = xi_ld32(XI_PTR(unsigned char *, 0x10097350u + eax * 4u));
-    switch (t50 - XI_RD)
+    switch (eax)
     {
-    case 0x1009701fu: goto L_1009701f;
-    case 0x100970e5u: goto L_100970e5;
-    case 0x10097214u: goto L_10097214;
-    case 0x1009726au: goto L_1009726a;
-    case 0x10097295u: goto L_10097295;
-    default: XI_TRAP(0x10097018u, "switch");
+    case 0: goto L_1009701f;
+    case 1: goto L_100970e5;
+    case 2: goto L_10097214;
+    case 3: goto L_1009726a;
+    case 4: goto L_10097295;
+    default: XI_TRAP(0x097018u, "switch");
     }
     return;
 L_1009701f: ;

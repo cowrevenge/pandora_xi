@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100be760.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelMess_XiAtelMess_MesDecode_step_ctor_b_100be760.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkSocial_fn_10153ff0_10153ff0.h"
 #include "DmsgCodeNode_forward_indirect_shared_step_10259ea0.h"
 #include "DmsgCodeNode_store_members_indirect_10259ed0.h"
@@ -43,6 +44,9 @@
 
 uint32_t XiAtelMess_XiAtelMess_MesDecode_step_ctor_b(uint32_t pnx_entry, struct XiAtelMess *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -666,29 +670,28 @@ E_100be7e9:
     eax = (uint8_t)t14 - 1u;
     ebp = (uint8_t)t14;
 E_100be806:
-    t15 = xi_ld32(XI_PTR(unsigned char *, 0x100bf25cu + xi_ld8(XI_PTR(unsigned char *, 0x100bf2a8u + eax)) * 4u));
-    switch (t15 - XI_RD)
+    switch (eax)
     {
-    case 0x100be815u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2a8u + eax)); goto L_100be815;
-    case 0x100be827u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2a8u + eax)); goto L_100be827;
-    case 0x100be864u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2a8u + eax)); goto L_100be864;
-    case 0x100be8a4u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2a8u + eax)); goto L_100be8a4;
-    case 0x100be8c7u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2a8u + eax)); goto L_100be8c7;
-    case 0x100be907u: goto L_100be907;
-    case 0x100be996u: goto L_100be996;
-    case 0x100be9d9u: goto L_100be9d9;
-    case 0x100bea18u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2a8u + eax)); goto L_100bea18;
-    case 0x100bea57u: goto L_100bea57;
-    case 0x100bea96u: goto L_100bea96;
-    case 0x100beaaeu: goto L_100beaae;
-    case 0x100beae9u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2a8u + eax)); goto L_100beae9;
-    case 0x100bebf2u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2a8u + eax)); goto L_100bebf2;
-    case 0x100bed24u: goto L_100bed24;
-    case 0x100bee87u: goto L_100bee87;
-    case 0x100befdau: goto L_100befda;
-    case 0x100bf104u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2a8u + eax)); goto L_100bf104;
-    case 0x100bf1c6u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2a8u + eax)); goto L_100bf1c6;
-    default: XI_TRAP(0x100be80eu, "switch");
+    case 0: edx = 0u; goto L_100be864;
+    case 1: edx = 1u; goto L_100be815;
+    case 2: case 3: edx = 2u; goto L_100be827;
+    case 15: edx = 3u; goto L_100be8a4;
+    case 16: edx = 4u; goto L_100be8c7;
+    case 17: goto L_100be907;
+    case 18: goto L_100be996;
+    case 19: goto L_100be9d9;
+    case 20: case 21: edx = 8u; goto L_100bf104;
+    case 22: edx = 9u; goto L_100bea18;
+    case 23: goto L_100bea57;
+    case 31: case 32: case 33: case 34: case 35: case 36: case 37: case 38: case 39: edx = 11u; goto L_100bebf2;
+    case 40: case 41: goto L_100bed24;
+    case 47: case 48: case 49: case 50: case 51: case 52: case 65: case 66: case 67: goto L_100bee87;
+    case 53: case 68: goto L_100befda;
+    case 54: goto L_100bea96;
+    case 55: goto L_100beaae;
+    case 56: case 63: case 64: edx = 17u; goto L_100beae9;
+    case 4: case 5: case 6: case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 24: case 25: case 26: case 27: case 28: case 29: case 30: case 42: case 43: case 44: case 45: case 46: case 57: case 58: case 59: case 60: case 61: case 62: edx = 18u; goto L_100bf1c6;
+    default: XI_TRAP(0x0be80eu, "switch");
     }
     return 0;
 L_100be815: ;
@@ -1111,7 +1114,7 @@ E_100beace:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x130u;
-    t201 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0x14u, (uint32_t)(uintptr_t)(loc_134));
+    t201 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), loc_134, 0u, pnx_esp, 0x14u, loc_134, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t202 = (*out_edx);
     eax = t201;
     edx = t202;
@@ -1335,13 +1338,12 @@ E_100bec02:
     }
     ebx = ebp - 0x20u;
 E_100bec0d:
-    t128 = xi_ld32(XI_PTR(unsigned char *, 0x100bf2f0u + xi_ld8(XI_PTR(unsigned char *, 0x100bf2fcu + ebx)) * 4u));
-    switch (t128 - XI_RD)
+    switch (ebx)
     {
-    case 0x100bec1cu: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2fcu + ebx)); goto L_100bec1c;
-    case 0x100bec23u: edx = xi_ld8(XI_PTR(unsigned char *, 0x100bf2fcu + ebx)); goto L_100bec23;
-    case 0x100bec34u: goto L_100bec34;
-    default: XI_TRAP(0x100bec15u, "switch");
+    case 0: case 1: case 2: edx = 0u; goto L_100bec1c;
+    case 3: case 4: case 5: edx = 1u; goto L_100bec23;
+    case 6: case 7: case 8: goto L_100bec34;
+    default: XI_TRAP(0x0bec15u, "switch");
     }
     return 0;
 L_100bec1c: ;
@@ -1445,13 +1447,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x124u);
 E_100becca:
     if (ebx > 8u) goto L_100befae;
 E_100becd3:
-    t143 = xi_ld32(XI_PTR(unsigned char *, 0x100bf308u + xi_ld8(XI_PTR(unsigned char *, 0x100bf314u + ebx)) * 4u));
-    switch (t143 - XI_RD)
+    switch (ebx)
     {
-    case 0x100bece2u: goto L_100bece2;
-    case 0x100becffu: goto L_100becff;
-    case 0x100bef87u: goto L_100bef87;
-    default: XI_TRAP(0x100becdbu, "switch");
+    case 0: case 3: case 6: goto L_100bece2;
+    case 1: case 4: case 7: goto L_100becff;
+    case 2: case 5: case 8: goto L_100bef87;
+    default: XI_TRAP(0x0becdbu, "switch");
     }
     return 0;
 L_100bece2: ;
@@ -1781,14 +1782,13 @@ E_100bee97:
     }
     ebx = ebp - 0x30u;
 E_100beea2:
-    t75 = xi_ld32(XI_PTR(unsigned char *, 0x100bf320u + xi_ld8(XI_PTR(unsigned char *, 0x100bf330u + ebx)) * 4u));
-    switch (t75 - XI_RD)
+    switch (ebx)
     {
-    case 0x100beeb1u: goto L_100beeb1;
-    case 0x100beeb8u: goto L_100beeb8;
-    case 0x100beec9u: goto L_100beec9;
-    case 0x100beedau: goto L_100beeda;
-    default: XI_TRAP(0x100beeaau, "switch");
+    case 0: case 1: case 2: goto L_100beeb1;
+    case 3: case 4: case 5: goto L_100beeb8;
+    case 18: case 19: case 20: goto L_100beec9;
+    case 6: case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: case 16: case 17: goto L_100beeda;
+    default: XI_TRAP(0x0beeaau, "switch");
     }
     return 0;
 L_100beeb1: ;
@@ -1899,14 +1899,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x124u);
 E_100bef73:
     if (ebx > 0x14u) goto L_100befae;
 E_100bef78:
-    t90 = xi_ld32(XI_PTR(unsigned char *, 0x100bf348u + xi_ld8(XI_PTR(unsigned char *, 0x100bf358u + ebx)) * 4u));
-    switch (t90 - XI_RD)
+    switch (ebx)
     {
-    case 0x100bece2u: eax = xi_ld8(XI_PTR(unsigned char *, 0x100bf358u + ebx)); goto L_100bece2;
-    case 0x100becffu: goto L_100becff;
-    case 0x100bef87u: goto L_100bef87;
-    case 0x100befaeu: goto L_100befae;
-    default: XI_TRAP(0x100bef80u, "switch");
+    case 0: case 3: case 18: eax = 0u; goto L_100bece2;
+    case 1: case 4: case 19: goto L_100becff;
+    case 2: case 5: case 20: goto L_100bef87;
+    case 6: case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: case 16: case 17: goto L_100befae;
+    default: XI_TRAP(0x0bef80u, "switch");
     }
     return 0;
 L_100bef87: ;

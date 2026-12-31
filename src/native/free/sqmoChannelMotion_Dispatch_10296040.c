@@ -49,8 +49,8 @@ void sqmoChannelMotion_Dispatch(uintptr_t param_1, uintptr_t param_2, uintptr_t 
     }
     if (piVar1->f_0 == 0x50003)
     {
-        uVar2 = (uintptr_t)((struct x_KzFQuat *)sqmoKeyChannel_Sample(-16, 0x0u, (uintptr_t)((void *)(*out_ecx)), param_2, (uintptr_t)piVar1, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)piVar1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-        *out_eax = (uintptr_t)((struct x_KzFQuat *)uVar2);
+        uVar2 = (uintptr_t)((struct o_1028d930_v10 *)sqmoKeyChannel_Sample(-16, 0x0u, (uintptr_t)((void *)(*out_ecx)), param_2, (uintptr_t)piVar1, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)piVar1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        *out_eax = (uintptr_t)((struct o_1028d930_v10 *)uVar2);
         return;
     }
     *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));

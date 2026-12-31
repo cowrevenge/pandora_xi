@@ -1,21 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10015480.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10015480 */
+#define XI_TYPED
 #include "Camera_BuildProjection_10015480.h"
+
+/* not converted yet: YmDB_set_perspective_projection */
+#ifdef XI_JUDGE32
 #include "YmDB_set_perspective_projection_10015490.h"
-
-void Camera_BuildProjection(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define YmDB_set_perspective_projection(sp, a0, a1, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(YmDB_set_perspective_projection)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+#define YmDB_set_perspective_projection(sp, a0, a1, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(YmDB_set_perspective_projection)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#endif
+#else
+extern uintptr_t YmDB_set_perspective_projection(uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#define YmDB_set_perspective_projection(sp, ...) (YmDB_set_perspective_projection)(__VA_ARGS__)
+#endif
+void Camera_BuildProjection(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x104568fcu));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_10015490_10015480((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu)))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(pnx_callee_st), (uint32_t)(uintptr_t)(&pnx_callee_top), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(out_edx));
+    uint32_t pnx_callee_top = 0u;
+    *out_ecx = g_104568fc;
+    ((uint32_t)YmDB_set_perspective_projection(0, g_104568fc, (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, out_edx));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+#undef YmDB_set_perspective_projection
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Camera_BuildProjection(a0, a1, a2, a3) (XI_SP(a1) Camera_BuildProjection((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

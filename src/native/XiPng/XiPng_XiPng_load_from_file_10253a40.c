@@ -93,11 +93,11 @@ uint32_t XiPng_XiPng_load_from_file(struct o_10253a40_0 *self, uintptr_t arg1, u
     }
     l_34 = in_edi;
     l_38 = (uintptr_t)(&g_1034f2d0);
-    l_3c = (uintptr_t)(&self->p_4);
+    l_3c = (uintptr_t)(&self->a_0[0].f_4);
     *out_eax = arg1;
-    *out_ecx = (uintptr_t)(&self->p_4);
+    *out_ecx = (uintptr_t)(&self->a_0[0].f_4);
     *out_edx = in_edx;
-    t1 = ((XI_AT(-64) fn_1031201e((uintptr_t)(&self->p_4), (uintptr_t)(&g_1034f2d0), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    t1 = ((XI_AT(-64) fn_1031201e((uintptr_t)(&self->a_0[0].f_4), (uintptr_t)(&g_1034f2d0), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t2 = (uintptr_t)((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     if (t1 == 0u)

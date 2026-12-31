@@ -1,21 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10233c40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10233c40 */
+#define XI_TYPED
 #include "forward_to_KaMenuYN_dtor_stub_a_10233c40.h"
+
+/* not converted yet: KaMenuMagicSel_dtor */
+#ifdef XI_JUDGE32
 #include "KaMenuMagicSel_dtor_102218c0.h"
-
-void forward_to_KaMenuYN_dtor_stub_a(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define KaMenuMagicSel_dtor(sp, a0, a1, a3, a4) (KaMenuMagicSel_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+#define KaMenuMagicSel_dtor(sp, a0, a1, a3, a4) (KaMenuMagicSel_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#endif
+#else
+extern void KaMenuMagicSel_dtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define KaMenuMagicSel_dtor(sp, ...) (KaMenuMagicSel_dtor)(__VA_ARGS__)
+#endif
+void forward_to_KaMenuYN_dtor_stub_a(struct o_1022f3d0_v56 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033c720u);
-;
-    pnx_tail_102218c0_10233c40((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    param_1->f_0 = (struct o_n17377 *)c_1033c720;
+    KaMenuMagicSel_dtor(0, (*out_ecx), 0u, &pnx_callee_ecx, &pnx_callee_esi);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+#undef KaMenuMagicSel_dtor
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define forward_to_KaMenuYN_dtor_stub_a(a0, a1, a2, a3, a4) (XI_SP(a2) forward_to_KaMenuYN_dtor_stub_a((struct o_1022f3d0_v56 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

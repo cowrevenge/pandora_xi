@@ -15,6 +15,18 @@
 extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define system_message_show_formatted(sp, ...) (system_message_show_formatted)(__VA_ARGS__)
 #endif
+/* not converted yet: cmdf_COM_CAMP_step_gcItemMaxSpaceGet */
+#ifdef XI_JUDGE32
+#include "cmdf_COM_CAMP_step_gcItemMaxSpaceGet_101f01e0.h"
+#ifdef XI_STACK
+#define cmdf_COM_CAMP_step_gcItemMaxSpaceGet(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(cmdf_COM_CAMP_step_gcItemMaxSpaceGet)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
+#else
+#define cmdf_COM_CAMP_step_gcItemMaxSpaceGet(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(cmdf_COM_CAMP_step_gcItemMaxSpaceGet)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
+#endif
+#else
+extern uintptr_t cmdf_COM_CAMP_step_gcItemMaxSpaceGet(uintptr_t, uintptr_t, uintptr_t *);
+#define cmdf_COM_CAMP_step_gcItemMaxSpaceGet(sp, ...) (cmdf_COM_CAMP_step_gcItemMaxSpaceGet)(__VA_ARGS__)
+#endif
 uintptr_t cmdf_COM_CAMP(uintptr_t in_df, uint32_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -35,6 +47,7 @@ uintptr_t cmdf_COM_CAMP(uintptr_t in_df, uint32_t in_eax, uint32_t in_ebp, uintp
     uint32_t l_58;
     struct o_10077ed0_v111 l_54;
 #endif
+    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -110,7 +123,7 @@ L_1007b135:;
     *out_edx = edx;
     t5 = *((uint16_t *)ecx);
     t6 = ((struct o_1007b0f0_v33 *)edi)->f_2;
-    t7 = XI_CALL_AT(-92, (uintptr_t)c_101f01e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t5, (uintptr_t)t4, (uintptr_t)in_esi, (uintptr_t)in_ebx, (uintptr_t)in_edi, (uintptr_t)in_ebp);
+    t7 = cmdf_COM_CAMP_step_gcItemMaxSpaceGet(-92, t5, t4, &pnx_callee_ecx);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (t7 == 0)
@@ -187,6 +200,7 @@ L_1007b1b5:;
 }
 
 #undef system_message_show_formatted
+#undef cmdf_COM_CAMP_step_gcItemMaxSpaceGet
 #undef l_54
 #undef l_58
 #undef l_5c

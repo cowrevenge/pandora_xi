@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10224a80 */
 #define XI_TYPED
 #include "DrawAbilityList_10224a80.h"
+#include "DrawAbilityList_do_GetCell_10223b10.h"
 #include "DrawAbilityList_do_config_flag_get_10220d40.h"
 #include "XiAtelMess_fn_10223930_10223930.h"
 #include "menu_abisortw_fn_10224120_10224120.h"
@@ -18,18 +19,6 @@
 extern uintptr_t YmMenuShape_Draw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YmMenuShape_Draw(sp, ...) (YmMenuShape_Draw)(__VA_ARGS__)
 #endif
-/* not converted yet: DrawAbilityList_do_GetCell */
-#ifdef XI_JUDGE32
-#include "DrawAbilityList_do_GetCell_10223b10.h"
-#ifdef XI_STACK
-#define DrawAbilityList_do_GetCell(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(DrawAbilityList_do_GetCell)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define DrawAbilityList_do_GetCell(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(DrawAbilityList_do_GetCell)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t DrawAbilityList_do_GetCell(uintptr_t, uintptr_t, uintptr_t);
-#define DrawAbilityList_do_GetCell(sp, ...) (DrawAbilityList_do_GetCell)(__VA_ARGS__)
-#endif
 /* not converted yet: CheckUse_ii */
 #ifdef XI_JUDGE32
 #include "CheckUse_ii_10224b70.h"
@@ -42,7 +31,7 @@ extern uintptr_t DrawAbilityList_do_GetCell(uintptr_t, uintptr_t, uintptr_t);
 extern uintptr_t CheckUse_ii(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CheckUse_ii(sp, ...) (CheckUse_ii)(__VA_ARGS__)
 #endif
-uintptr_t DrawAbilityList(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg5, uint32_t arg6, struct o_10224a80_4 *arg1, uintptr_t arg3, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, struct o_10024a70_8 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t DrawAbilityList(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg5, uint32_t arg6, struct o_10224a80_4 *arg1, uintptr_t arg3, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uint32_t machine_ebx, struct o_10024a70_8 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -431,7 +420,7 @@ E_10224a80:;
             t15 = (*out_edx);
             *out_ebx = ebx;
             *out_ecx = (uintptr_t)t14;
-            t16 = DrawAbilityList_do_GetCell(-32, (uintptr_t)((struct o_1007bb90_v29 *)(*out_ecx)), esi, esi);
+            t16 = (XI_AT(-32) DrawAbilityList_do_GetCell(((struct o_1007bb90_v29 *)(*out_ecx)), esi, esi));
             t17 = (uintptr_t)((struct o_1007bb90_v29 *)(*out_ecx));
             *out_edx = (uint32_t)arg3 + 0x12u;
             XI_CALL_AT(-24, (uintptr_t)c_10129f00, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((uint32_t)((uint32_t)((uint32_t)arg3 + 0x12u))), (uintptr_t)arg4, (uintptr_t)t16);
@@ -490,7 +479,6 @@ E_10224ae0:;
 }
 
 #undef YmMenuShape_Draw
-#undef DrawAbilityList_do_GetCell
 #undef CheckUse_ii
 #undef l_10
 #undef l_14
@@ -499,4 +487,4 @@ E_10224ae0:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DrawAbilityList(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uint32_t)(uintptr_t)(XI_SP(a16) DrawAbilityList(((a0) == 0x10224a92u ? 1u : (a0) == 0x10224aacu ? 2u : (a0) == 0x10224ac6u ? 3u : (a0) == 0x10224aceu ? 4u : (a0) == 0x10224ad2u ? 5u : (a0) == 0x10224ae0u ? 6u : (a0) == 0x10224ae2u ? 7u : (a0) == 0x10224aecu ? 8u : (a0) == 0x10224af7u ? 9u : (a0) == 0x10224afdu ? 10u : (a0) == 0x10224b02u ? 11u : (a0) == 0x10224b0eu ? 12u : (a0) == 0x10224b4au ? 13u : (a0) == 0x10224b5cu ? 14u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_10224a80_4 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (a13), (struct o_10024a70_8 *)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23))))
+#define DrawAbilityList(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uint32_t)(uintptr_t)(XI_SP(a16) DrawAbilityList(((a0) == 0x10224a92u ? 1u : (a0) == 0x10224aacu ? 2u : (a0) == 0x10224ac6u ? 3u : (a0) == 0x10224aceu ? 4u : (a0) == 0x10224ad2u ? 5u : (a0) == 0x10224ae0u ? 6u : (a0) == 0x10224ae2u ? 7u : (a0) == 0x10224aecu ? 8u : (a0) == 0x10224af7u ? 9u : (a0) == 0x10224afdu ? 10u : (a0) == 0x10224b02u ? 11u : (a0) == 0x10224b0eu ? 12u : (a0) == 0x10224b4au ? 13u : (a0) == 0x10224b5cu ? 14u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_10224a80_4 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (struct o_10024a70_8 *)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23))))

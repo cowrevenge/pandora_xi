@@ -42,7 +42,7 @@ uintptr_t CBaseFilter_Pause(uint32_t pnx_entry, void *self, struct o_10261590_2 
     uintptr_t t1;
     struct o_10261590_v98 *t10;
     uintptr_t t11;
-    struct o_1002b390_1 *t12;
+    struct o_10028cd0_v254 *t12;
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
@@ -55,11 +55,11 @@ uintptr_t CBaseFilter_Pause(uint32_t pnx_entry, void *self, struct o_10261590_2 
     uintptr_t t21;
     uintptr_t t3;
     uint32_t t4;
-    struct o_100108b0_v477 *t5;
+    struct o_10161200_4 *t5;
     uintptr_t t6;
     uintptr_t t7;
     uint32_t t8;
-    struct o_100108b0_v477 *t9;
+    struct o_10161200_4 *t9;
     switch (pnx_entry)
     {
         case 1:
@@ -182,10 +182,10 @@ E_10261590:;
     }
     edx = t4;
 E_102615cf:;
-    *out_eax = (uintptr_t)((struct o_n17200 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
+    *out_eax = (uintptr_t)((struct o_n18586 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
     *out_edx = (uint32_t)edx;
-    t5 = ((struct o_n17200 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
-    t6 = XI_CALL_AT(-36, (uintptr_t)t5->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n17200 *)((unsigned char *)arg1 - XI_BY(12, 16)))));
+    t5 = ((struct o_n18586 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
+    t6 = XI_CALL_AT(-36, (uintptr_t)t5->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n18586 *)((unsigned char *)arg1 - XI_BY(12, 16)))));
     t7 = (*out_ecx);
     t8 = (uint32_t)(*out_edx);
     if (((int32_t)t6) <= 0)
@@ -202,9 +202,9 @@ L_102615e0:;
 E_102615e0:;
     l_28 = edi;
     *out_eax = eax;
-    *out_edx = (uintptr_t)((struct o_n17200 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
-    t9 = ((struct o_n17200 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
-    t10 = (struct o_10261590_v98 *)((struct o_10261590_v98 *)(XI_CALL_AT(-36, (uintptr_t)t9->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(((struct o_n17200 *)((unsigned char *)arg1 - XI_BY(12, 16)))), (uintptr_t)edi)));
+    *out_edx = (uintptr_t)((struct o_n18586 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
+    t9 = ((struct o_n18586 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
+    t10 = (struct o_10261590_v98 *)((struct o_10261590_v98 *)(XI_CALL_AT(-36, (uintptr_t)t9->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(((struct o_n18586 *)((unsigned char *)arg1 - XI_BY(12, 16)))), (uintptr_t)edi)));
     t11 = (*out_edx);
     if (t10->f_18 == 0u)
     {
@@ -215,10 +215,10 @@ E_102615e0:;
     }
     eax = (uintptr_t)t10;
 E_102615ef:;
-    *out_eax = (uintptr_t)((struct o_1002b390_1 **)eax);
-    *out_edx = (uintptr_t)(*((struct o_1002b390_1 **)eax));
-    t12 = *((struct o_1002b390_1 **)eax);
-    t13 = XI_CALL_AT(-36, (uintptr_t)t12->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1002b390_1 **)eax));
+    *out_eax = (uintptr_t)((struct o_10028cd0_v254 **)eax);
+    *out_edx = (uintptr_t)(*((struct o_10028cd0_v254 **)eax));
+    t12 = *((struct o_10028cd0_v254 **)eax);
+    t13 = XI_CALL_AT(-36, (uintptr_t)t12->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10028cd0_v254 **)eax));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if (((int32_t)t13) < 0)

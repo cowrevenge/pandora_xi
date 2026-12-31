@@ -1,36 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100db9e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100db9e0 */
+#define XI_TYPED
 #include "NT_float_math_routine_100db9e0.h"
 
-uint32_t NT_float_math_routine(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, float arg_0xc, float arg_0x10, float arg_0x14, float arg_0x18, uint32_t *out_edx)
+uintptr_t NT_float_math_routine(uintptr_t arg1, uint32_t arg2, float arg_0xc, float arg_0x10, float arg_0x14, float arg_0x18, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d3;
     double d4;
     double d5;
-    uint32_t eax;
-    uint32_t t2;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
+    uintptr_t eax;
+    uintptr_t t2;
+    if (g_104dfd98 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100db9ec;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+    eax = g_104dfd98;
     return eax;
-L_100db9ec: ;
+L_100db9ec:;
     d1 = (double)arg_0xc;
-    xi_st32(XI_PTR(unsigned char *, eax) + (246584), (uint32_t)(arg1));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246588), (uint32_t)(arg2));
-    xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246592), (float)((float)d1));
-    t2 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+    ((struct o_10014220_v6 *)eax)->f_3c338 = arg1;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_3c33c = arg2;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_3c340 = (float)((float)d1);
+    t2 = g_104dfd98;
     d3 = (double)arg_0x10;
-    xi_stf32(XI_PTR(unsigned char *, t2) + (246596), (float)((float)d3));
+    ((struct o_10014220_v6 *)t2)->f_3c344 = (float)((float)d3);
     d4 = (double)arg_0x14;
-    xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246600), (float)((float)d4));
+    ((struct o_10014220_v6 *)g_104dfd98)->f_3c348 = (float)((float)d4);
     d5 = (double)arg_0x18;
-    xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246604), (float)((float)d5));
+    ((struct o_10014220_v6 *)g_104dfd98)->f_3c34c = (float)((float)d5);
     *out_edx = t2;
     return 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NT_float_math_routine(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)NT_float_math_routine((uintptr_t)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7)))

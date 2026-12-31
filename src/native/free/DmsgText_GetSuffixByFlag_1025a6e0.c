@@ -1,20 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025a6e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025a6e0 */
+#define XI_TYPED
 #include "DmsgText_GetSuffixByFlag_1025a6e0.h"
 
-void DmsgText_GetSuffixByFlag(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void DmsgText_GetSuffixByFlag(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    if (param_1 != 0) {
-        *out_eax = (uint32_t)(0x103d3c84u); return;
-      }
-      puVar1 = 0x1038a378u;
-      if (param_2 == 0) {
-        puVar1 = 0x1038a374u;
-      }
-      *out_eax = (uint32_t)(puVar1); return;
-/* COW_LIFTED END */
+    uintptr_t puVar1;
+    if (param_1 != 0)
+    {
+        *out_eax = (uintptr_t)(&g_103d3c84);
+        return;
+    }
+    puVar1 = (uintptr_t)(&g_1038a378);
+    if (param_2 == 0)
+    {
+        puVar1 = (uintptr_t)(&g_1038a374);
+    }
+    *out_eax = puVar1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_GetSuffixByFlag(a0, a1, a2) DmsgText_GetSuffixByFlag((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

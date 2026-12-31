@@ -3,21 +3,10 @@
 #include "vulgar_word_dictionary_load_101ba480.h"
 #include "TextInputFiles_AllocZeroed_101907a0.h"
 #include "TextInputFiles_ClearBufferB_101ba300.h"
+#include "XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load_101c47d0.h"
 #include "XiFileManager_getSaveDataFileSize_101c4b80.h"
 #include "sqPlayOnlineVulgarMapCharaEntryDictionary_1031132c.h"
 
-/* not converted yet: XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load */
-#ifdef XI_JUDGE32
-#include "XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load_101c47d0.h"
-#ifdef XI_STACK
-#define XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(sp, a0, a1, a2, a3, a4, a5, a6) (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load)((a0), (struct XiFileManager *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)))
-#else
-#define XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(sp, a0, a1, a2, a3, a4, a5, a6) (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load)((a0), (struct XiFileManager *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
-#endif
-#else
-extern void XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#define XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(sp, ...) (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load)(__VA_ARGS__)
-#endif
 uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, struct o_101ba480_1 *self, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_101ba480_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -174,7 +163,7 @@ E_101ba4b3:;
     *out_eax = t6;
     *out_edx = t5;
     t8 = g_10662dcc;
-    t9 = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(-32, 0x0u, t8, t6, 0u, (uintptr_t)(&g_1037c950), 0x13u, t7), 0u);
+    t9 = ((XI_AT(-32) XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, (struct o_10160ca0_3 *)t8, t6, 0u, (uintptr_t)(&g_1037c950), 0x13u, t7)), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (((int32_t)t9) >= 0)
@@ -219,7 +208,6 @@ E_101ba511:;
     return (uint32_t)eax;
 }
 
-#undef XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load
 #undef l_4
 #undef l_8
 

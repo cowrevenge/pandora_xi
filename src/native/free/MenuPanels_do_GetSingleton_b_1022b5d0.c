@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022b5d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_do_GetSingleton_b_1022b5d0.h"
+#include "MenuPanels_IsEntryAvailable_1022b7d0.h"
 #include "MenuPanels_GetRowFirstCell_1022bf00.h"
 #include "XiAtelMess_fn_1022bda0_1022bda0.h"
 
 uint32_t MenuPanels_do_GetSingleton_b(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t cf;
@@ -143,7 +146,7 @@ E_1022b64e:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t6 = pnx_gcall_at(pnx_esp, 0x1022b7d0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx));
+    t6 = MenuPanels_IsEntryAvailable(edi, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((uint8_t)t6 != 0u)

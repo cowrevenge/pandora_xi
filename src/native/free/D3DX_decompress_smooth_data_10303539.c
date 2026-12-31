@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10303539.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_decompress_smooth_data_10303539.h"
+#include "D3DX_jcopy_block_row_102f593c.h"
 
 uint32_t D3DX_decompress_smooth_data(uint32_t pnx_entry, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x7, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x12cu;
 uint32_t eax;
@@ -460,7 +463,7 @@ E_10303734:
                 xi_st32(pnx_sp0 + (-292), (uint32_t)(loc_10));
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x10cu;
-                pnx_gcall_at(pnx_esp, 0x102f593cu, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-268))), 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-280))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-276))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-272))));
+                D3DX_jcopy_block_row(loc_10, (uint32_t)(pnx_sp0_src + (uint32_t)(-268)), 1u, &pnx_callee_eax, &pnx_callee_ecx);
                 t25 = (*out_edx);
                 if (xi_ld32(pnx_sp0 + (-76)) >= xi_ld32(pnx_sp0 + (-120)))
                 {

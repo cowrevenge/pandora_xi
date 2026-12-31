@@ -1,20 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10097d50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10097d50 */
+#define XI_TYPED
 #include "player_can_use_item_gate_10097d50.h"
 
-uint32_t player_can_use_item_gate()
+uintptr_t player_can_use_item_gate(void)
 {
-uint32_t eax;
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
+    uintptr_t eax;
+    if (g_104dfd98 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_10097d66;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    if (xi_ld16(XI_PTR(unsigned char *, eax) + (265654)) == 0u) goto L_10097d66;
-    return (eax & 0xffffff00u) | 1u;
-L_10097d66: ;
-    return (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u)) == 0x17u;
+    eax = g_104dfd98;
+    if (((struct o_10014220_v6 *)eax)->f_40db6 == 0u)
+    {
+        goto L_10097d66;
+    }
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_10097d66:;
+    return ((uint32_t)eax & 0xffffff00u) | (g_10485640.f_0_1 == 0x17u);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define player_can_use_item_gate() ((uint32_t)(uintptr_t)player_can_use_item_gate())

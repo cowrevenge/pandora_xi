@@ -1,14 +1,17 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10116d10 */
 #define XI_TYPED
 #include "rand_thunk_a_wrapper_10116d10.h"
+#include "fn_103149e0_103149e0.h"
 
 uint32_t rand_thunk_a_wrapper(struct o_10116d10_0 *param, uint32_t eax, uint32_t edx, uint32_t in_eax)
 {
+    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     if (param->f_134 & 1u)
     {
         return 0u;
     }
-    (void)XI_CALL((uintptr_t)c_100d7e80, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)param);
+    (void)(XI_AT(-64) fn_103149e0(0, 0u, &pnx_callee_edx));
     return in_eax;
     return 0u;
 }

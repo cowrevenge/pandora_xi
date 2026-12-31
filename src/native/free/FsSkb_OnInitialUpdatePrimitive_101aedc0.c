@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101aedc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsSkb_OnInitialUpdatePrimitive_101aedc0.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "CTkMenuCtrlData_GetOrignalRect_1011a710.h"
@@ -15,6 +16,9 @@
 
 uint32_t FsSkb_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -376,7 +380,7 @@ L_101aef62: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t61 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x25cu, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))));
+    t61 = Allocator_Generic(0x25cu, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t62 = (*out_edx);
     if (t61 == 0u)
     {

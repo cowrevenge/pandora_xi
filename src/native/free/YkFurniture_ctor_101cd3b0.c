@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cd3b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkFurniture_ctor_101cd3b0.h"
+#include "XiDancerActor_XiDancerActor_create_doll_actor_100ab510.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "CopyPair_CopyFrom_100abc20.h"
@@ -31,6 +32,8 @@
 
 uint32_t YkFurniture_ctor(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ecx = 0u;
 
     uint32_t pnx_callee_ebp = 0u;
@@ -398,7 +401,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x7cu);
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-40));
         pnx_esp = pnx_sp0_src - 0x60u;
-        t36 = pnx_gcall_at(pnx_esp, 0x100ab510u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-40))), 0x1eu, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-96))));
+        t36 = (XiDancerActor_XiDancerActor_create_doll_actor((uint32_t)(pnx_sp0_src + (uint32_t)(-80)), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), 0x1eu, ecx, eax, (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t37 = (*out_edx);
         xi_st16(self + (90), (uint16_t)((uint16_t)t36));
         xi_st16(self + (88), (uint16_t)((uint16_t)t36));

@@ -73,11 +73,11 @@ void XiFileImpl_stamp_md5_into_header(struct o_10244540_0 *arg1, uint32_t arg2, 
     l_70 = (uintptr_t)(&l_68);
     (MD5Init((uintptr_t)(&l_68)), 0u);
     l_74 = (uint32_t)(arg2 - 0x18u);
-    l_78 = (uintptr_t)(&arg1->p_18);
+    l_78 = (uintptr_t)(&arg1->a_18[0]);
     l_7c = (uintptr_t)(&l_68);
     *out_eax = (uintptr_t)(&l_68);
-    *out_edx = (uintptr_t)(&arg1->p_18);
-    t1 = ((uint32_t)MD5Update(-128, (uintptr_t)(&l_68), (uintptr_t)(&arg1->p_18), arg2 - 0x18u, 0u, 0u, 0u, in_esi, out_edx));
+    *out_edx = (uintptr_t)(&arg1->a_18[0]);
+    t1 = ((uint32_t)MD5Update(-128, (uintptr_t)(&l_68), (uintptr_t)(&arg1->a_18[0]), arg2 - 0x18u, 0u, 0u, 0u, in_esi, out_edx));
     t2 = (uint32_t)(*out_edx);
     l_80 = (uintptr_t)(&l_68);
     (((uint32_t)MD5Final(-132, (uintptr_t)(&l_68), 0u, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);

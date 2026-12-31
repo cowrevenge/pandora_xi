@@ -45,12 +45,11 @@ L_1012a984: ;
 L_1012a98a: ;
     if ((uint32_t)(int8_t)edx > 0x2cu) goto L_1012a984;
     esi = (uint32_t)(int8_t)edx;
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x1012a9acu + xi_ld8(XI_PTR(unsigned char *, 0x1012a9b4u + esi)) * 4u));
-    switch (t3 - XI_RD)
+    switch (esi)
     {
-    case 0x1012a984u: goto L_1012a984;
-    case 0x1012a9a1u: goto L_1012a9a1;
-    default: XI_TRAP(0x1012a99au, "switch");
+    case 0: case 9: case 10: case 13: case 32: case 44: goto L_1012a9a1;
+    case 1: case 2: case 3: case 4: case 5: case 6: case 7: case 8: case 11: case 12: case 14: case 15: case 16: case 17: case 18: case 19: case 20: case 21: case 22: case 23: case 24: case 25: case 26: case 27: case 28: case 29: case 30: case 31: case 33: case 34: case 35: case 36: case 37: case 38: case 39: case 40: case 41: case 42: case 43: goto L_1012a984;
+    default: XI_TRAP(0x12a99au, "switch");
     }
     return;
 L_1012a9a1: ;

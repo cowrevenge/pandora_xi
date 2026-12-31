@@ -395,18 +395,17 @@ E_10318d03:
     eax = t3;
     loc_40 = t3;
 E_10318d1a:
-    t4 = xi_ld32(XI_PTR(unsigned char *, 0x1031941cu + eax * 4u));
-    switch (t4 - XI_RD)
+    switch (eax)
     {
-    case 0x10318d21u: goto L_10318d21;
-    case 0x10318d3eu: goto L_10318d3e;
-    case 0x10318d8au: goto L_10318d8a;
-    case 0x10318dc1u: goto L_10318dc1;
-    case 0x10318dcau: goto L_10318dca;
-    case 0x10318e02u: goto L_10318e02;
-    case 0x10318e51u: goto L_10318e51;
-    case 0x10318e96u: goto L_10318e96;
-    default: XI_TRAP(0x10318d1au, "switch");
+    case 1: goto L_10318d21;
+    case 2: goto L_10318d3e;
+    case 3: goto L_10318d8a;
+    case 4: goto L_10318dc1;
+    case 5: goto L_10318dca;
+    case 6: goto L_10318e02;
+    case 0: goto L_10318e51;
+    case 7: goto L_10318e96;
+    default: XI_TRAP(0x318d1au, "switch");
     }
     return 0;
 L_10318cd2: ;

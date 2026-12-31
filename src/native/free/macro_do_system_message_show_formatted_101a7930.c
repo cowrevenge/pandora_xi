@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a7930.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "macro_do_system_message_show_formatted_101a7930.h"
+#include "macro_do_gcItemMaxSpaceGet_b_101a7810.h"
 #include "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_10134e90.h"
 #include "macro_do_gcItemMaxSpaceGet_a_101a7710.h"
 #include "macro_do_system_message_show_formatted_inner_step_101a76c0.h"
@@ -9,6 +10,9 @@
 
 void macro_do_system_message_show_formatted(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -149,7 +153,7 @@ L_101a7999: ;
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
         *out_edx = t14;
         pnx_esp = pnx_sp0_src - 0x64u;
-        t16 = pnx_gcall_at(pnx_esp, 0x101a7810u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(t15), (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-96))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-92))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-88))));
+        t16 = macro_do_gcItemMaxSpaceGet_b(0u, esi, t15, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), 0u, (*out_ebx), (*out_edi), 0u, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), pnx_esp, t14, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t17 = (*out_ecx);
         t18 = (*out_edx);
         if ((uint8_t)t16 != 1u)

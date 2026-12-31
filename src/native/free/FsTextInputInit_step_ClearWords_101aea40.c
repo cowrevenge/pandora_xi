@@ -11,7 +11,7 @@ void FsTextInputInit_step_ClearWords(struct o_101aea40_0 *param_1, uintptr_t *ou
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;
     param_1->f_0 = (uintptr_t)c_10337940;
-    if (((int32_t)((struct o_10001240_v326 *)g_10456a28)->f_8) == 0)
+    if (((int32_t)((struct o_10001240_v326 *)g_10456a28)->f_8_4) == 0)
     {
         param_1->f_2c = 0;
     }

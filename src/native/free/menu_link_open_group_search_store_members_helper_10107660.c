@@ -1,12 +1,15 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10107660 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10107660.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_link_open_group_search_store_members_helper_10107660.h"
 
-void menu_link_open_group_search_store_members_helper(struct o_1003b4e0_v34 *param_1, uintptr_t param_2)
+void menu_link_open_group_search_store_members_helper(uint32_t *param_1, uint32_t param_2)
 {
-    param_1->f_8 = param_2;
-    return;
-}
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_link_open_group_search_store_members_helper(a0, a1) menu_link_open_group_search_store_members_helper((struct o_1003b4e0_v34 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+    *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(param_2);
+;
+      return;
+/* COW_LIFTED END */
+}

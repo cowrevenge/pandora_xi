@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10302f74.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_decompress_onepass_10302f74.h"
+#include "D3DX_jzero_far_102f595e.h"
 #include "D3DX_start_iMCU_row_10302f25.h"
 
 uint32_t D3DX_decompress_onepass(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -158,7 +159,7 @@ E_10302fb3:
     t9 = xi_ld32(XI_PTR(unsigned char *, ebx) + (32));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x44u;
-    pnx_gcall_at(pnx_esp, 0x102f595eu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(in_edi));
+    D3DX_jzero_far(t9, t8);
     t10 = (*out_edx);
     *out_eax = ebx + 0x20u;
     *out_edx = t10;

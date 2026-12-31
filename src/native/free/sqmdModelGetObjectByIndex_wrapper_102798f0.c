@@ -22,7 +22,7 @@ void sqmdModelGetObjectByIndex_wrapper(struct o_10279850_0 *param_1, uintptr_t p
     uintptr_t pnx_callee_edx = 0u;
     *out_eax = param_2;
     *out_ecx = (uintptr_t)param_1;
-    *out_eax = (uintptr_t)((struct o_10001e70_v183 *)sqmdModelGetObjectByIndex(-16, (uintptr_t)((struct o_10279850_0 *)(*out_ecx)), (uintptr_t)((struct o_10279850_0 *)(*out_ecx)), 5u, (*out_eax), param_2, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    *out_eax = (uintptr_t)((struct o_1024f920_v104 *)sqmdModelGetObjectByIndex(-16, (uintptr_t)((struct o_10279850_0 *)(*out_ecx)), (uintptr_t)((struct o_10279850_0 *)(*out_ecx)), 5u, (*out_eax), param_2, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     return;
 }
 

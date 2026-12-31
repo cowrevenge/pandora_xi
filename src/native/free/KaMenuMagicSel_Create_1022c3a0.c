@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022c3a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuMagicSel_Create_1022c3a0.h"
+#include "MenuPanels_IsEntryAvailable_1022b7d0.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "CheckUse_i_shared_step_a_100fcbc0.h"
@@ -12,6 +13,8 @@
 
 void KaMenuMagicSel_Create(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -179,7 +182,7 @@ E_1022c49b:
             *out_eax = esi * 5u;
             *out_ecx = esi * 0x19u;
             pnx_esp = pnx_sp0_src - 0x28u;
-            t6 = pnx_gcall_at(pnx_esp, 0x1022b7d0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_ebx));
+            t6 = MenuPanels_IsEntryAvailable(t5, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
             t7 = (*out_ecx);
             if ((uint8_t)t6 == 0u) goto L_1022c579;
             eax = t6;

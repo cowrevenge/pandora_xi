@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fc9d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_maplist_menu_maplist_step_Set_101fc9d0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "menu_do_marker_display_enabled_101f7340.h"
@@ -8,6 +9,9 @@
 
 uint32_t menu_maplist_menu_maplist_step_Set(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x128u;
 uint32_t eax;
@@ -132,7 +136,7 @@ E_101fca2b:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x118u;
-            t8 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0x14u, (uint32_t)(uintptr_t)((uint16_t)arg1));
+            t8 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), (uint16_t)arg1, 0u, pnx_esp, 0x14u, (uint16_t)arg1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t9 = (*out_ecx);
             t10 = (*out_edx);
             if (t8 == 0u)
@@ -174,7 +178,7 @@ E_101fca3e:
                 t23 = t11 + t12 * 8u;
                 xi_st32(XI_PTR(unsigned char *, t16) + (72), (uint32_t)(t23));
                 *out_edx = t22;
-                t24 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x14u);
+                t24 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x14u, 0u, pnx_esp, 0xeu, 0x14u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t25 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, t16) + (76), (uint32_t)(t24));
                 t26 = xi_ld32(self + (84)) + 1u;

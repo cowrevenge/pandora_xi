@@ -1,34 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10056a50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10056a50 */
+#define XI_TYPED
 #include "YmScheduler_Open_10056a50.h"
 #include "YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open_10056e80.h"
 #include "YmScheduler_CalcTotalFrame_10056ae0.h"
 #include "YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus_10056b80.h"
 
-void YmScheduler_Open(uint32_t *param_1, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YmScheduler_Open(struct o_10056a50_0 *param_1, uintptr_t in_edi, struct o_10022460_1 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_esi = (uint32_t)(*out_ecx);
     char cVar1;
-    if ((*(uint32_t *)((char *)(param_1) + 112u)) < 0x10000) {
-        *(uint32_t *)((char *)(param_1) + 112u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 112u)) + 0x50 + param_1);
-;
-        *(uint32_t *)((char *)(param_1) + 116u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 116u)) + param_1 + 0x50);
-;
-        *(uint32_t *)((char *)(param_1) + 120u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 120u)) + param_1 + 0x50);
-;
-        *out_eax = YmScheduler_CalcTotalFrame(XI_CAST(unsigned char *, in_esi));
-        cVar1 = (YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open(in_esi, (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-        if (cVar1 != '\0') {
-          *out_eax = YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus(0u, XI_CAST(struct YmScheduler *, in_esi), 0u, 0u, (uint32_t)((*out_eax)), in_edi, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0x10u), out_eax, out_edx, &pnx_callee_esi);
+    if ((uint32_t)param_1->f_70 < 0x10000)
+    {
+        param_1->f_70 = (uintptr_t)(&param_1->a_0[(int32_t)((uint32_t)param_1->f_70 + 0x50)]);
+        param_1->f_74 = (uintptr_t)(&param_1->a_50[(int32_t)((uint32_t)param_1->f_74)]);
+        param_1->f_78 = (uintptr_t)(&param_1->a_50[(int32_t)((uint32_t)param_1->f_78)]);
+        *out_eax = YmScheduler_CalcTotalFrame((struct o_10056ae0_0 *)in_esi);
+        cVar1 = ((XI_AT(-8) YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open((uintptr_t)in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+        if (cVar1 != '\0')
+        {
+            *out_eax = (XI_AT(-16) YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus(0u, (struct o_10056b80_1 *)in_esi, 0u, 0u, (*out_eax), in_edi, (*out_edx), (uintptr_t)in_esi, (struct o_10056b80_8 *)in_esi, out_eax, out_edx, &pnx_callee_esi));
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmScheduler_Open(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) YmScheduler_Open((struct o_10056a50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10022460_1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

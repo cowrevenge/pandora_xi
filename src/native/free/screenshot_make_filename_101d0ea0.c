@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d0ea0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "screenshot_make_filename_101d0ea0.h"
+#include "sqLocalTime_101c8d10.h"
 #include "fn_10312031_10312031.h"
 #include "ntGameMinGet_10103b30.h"
 #include "ntGameTimeGet_101039e0.h"
@@ -10,6 +11,8 @@
 
 uint32_t screenshot_make_filename(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -100,7 +103,7 @@ E_101d0eb2:
     xi_st32(pnx_sp0 + (-520), (uint32_t)(eax));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1fcu;
-    t4 = pnx_gcall_at(pnx_esp, 0x101c8d10u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-512))));
+    t4 = sqLocalTime(0u, (*out_esi), pnx_esp, eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t4;
 E_101d0eb8:
     if (eax == 0u)

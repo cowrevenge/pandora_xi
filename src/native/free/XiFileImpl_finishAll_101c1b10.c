@@ -1,16 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c1b10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c1b10 */
+#define XI_TYPED
 #include "XiFileImpl_finishAll_101c1b10.h"
 #include "FsFileThreadManager_FsFileThreadManager_doAllEvents_1019fa40.h"
 
-void XiFileImpl_finishAll(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void XiFileImpl_finishAll(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_1019fa40_101c1b10((uint32_t)(uintptr_t)(XI_CAST(struct FsFileThreadManager *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(out_edx));
+    XI_ENTER
+    (XI_AT(0) FsFileThreadManager_FsFileThreadManager_doAllEvents(((struct o_1019fa40_0 *)(*out_ecx)), (*out_edx), out_edx));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiFileImpl_finishAll(a0, a1, a2, a3) (XI_SP(a1) XiFileImpl_finishAll((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

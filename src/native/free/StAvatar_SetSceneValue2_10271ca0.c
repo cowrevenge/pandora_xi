@@ -14,7 +14,7 @@ void StAvatar_SetSceneValue2(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (sqsnSceneShadowPeallocate(XI_CAST(uint32_t *, 278507836u), (*out_ecx), (*out_eax), param_2, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_ecx, out_edx), 0u);
+    (sqsnSceneShadowPeallocate(XI_CAST(uint32_t *, 278507836u), (*out_ecx), (*out_eax), param_2, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)((pnx_esp - 0x10u)), &pnx_callee_ecx, out_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

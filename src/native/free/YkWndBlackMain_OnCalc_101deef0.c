@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101deef0 */
 #define XI_TYPED
 #include "YkWndBlackMain_OnCalc_101deef0.h"
-
-/* not converted yet: YkWndBlackMain_fn_100e0a20 */
-#ifdef XI_JUDGE32
 #include "YkWndBlackMain_fn_100e0a20_100e0a20.h"
-#define YkWndBlackMain_fn_100e0a20(a0) (YkWndBlackMain_fn_100e0a20)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void YkWndBlackMain_fn_100e0a20(uintptr_t *);
-#endif
+
 /* not converted yet: YkWndBlackMain_YkWndBlackMain_MakeList */
 #ifdef XI_JUDGE32
 #include "YkWndBlackMain_YkWndBlackMain_MakeList_101decc0.h"
@@ -40,7 +34,6 @@ void YkWndBlackMain_OnCalc(uint32_t param_1, uint32_t in_eax, uintptr_t in_ebp, 
     return;
 }
 
-#undef YkWndBlackMain_fn_100e0a20
 #undef YkWndBlackMain_YkWndBlackMain_MakeList
 
 /* the judge's shim includes this file and calls it with 32-bit words */

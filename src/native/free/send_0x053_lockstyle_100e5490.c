@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e5490.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x053_lockstyle_100e5490.h"
+#include "enQueSet_100ddd20.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
 uint32_t send_0x053_lockstyle(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -78,7 +80,7 @@ L_100e54cb: ;
     xi_st8(XI_PTR(unsigned char *, esi) + (6), (uint8_t)((uint8_t)(((t8 ^ arg3) & 1u) ^ t8)));
     *out_eax = (eax & 0xffffff00u) | t8;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t9 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), 0x88u, 0u);
+    t9 = enQueSet(esi, 0x88u, 0u, &pnx_callee_edx);
     return (t9 & 0xffffff00u) | 1u;
     return eax;
 }

@@ -154,10 +154,10 @@ E_10074259:;
     return (uintptr_t)arg1;
 L_10074267:;
 E_10074267:;
-    t3 = ((struct o_1002b390_1 *)edx)->f_14;
+    t3 = ((struct o_10028cd0_v254 *)edx)->f_14;
     *arg1 = t3;
     *out_esi = in_esi;
-    *out_edx = (uintptr_t)((struct o_1002b390_1 *)edx);
+    *out_edx = (uintptr_t)((struct o_10028cd0_v254 *)edx);
     return (uintptr_t)arg1;
 }
 

@@ -41,7 +41,7 @@ uintptr_t D3DXLoadVolumeFromMemory(uint32_t arg4, uintptr_t arg5, uint32_t arg6,
 #define l_b8 (*(uint32_t *)(uintptr_t)(xi_my + (-184)))
 #define l_b4 (*(uintptr_t *)(uintptr_t)(xi_my + (-180)))
 #define l_b0 (*(uintptr_t *)(uintptr_t)(xi_my + (-176)))
-#define l_ac (*(struct o_n17299 *)(uintptr_t)(xi_my + (-172)))
+#define l_ac (*(struct o_n18718 *)(uintptr_t)(xi_my + (-172)))
 #define l_60 (*(struct o_1007eb60_v96 *)(uintptr_t)(xi_my + (-96)))
 #define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
 #define l_54 (*(uint32_t *)(uintptr_t)(xi_my + (-84)))
@@ -49,7 +49,7 @@ uintptr_t D3DXLoadVolumeFromMemory(uint32_t arg4, uintptr_t arg5, uint32_t arg6,
 #define l_38 (*(uintptr_t *)(uintptr_t)(xi_my + (-56)))
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_n17298 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_n18717 *)(uintptr_t)(xi_my + (-20)))
 #define l_8 (*(struct o_100446a0_v227 ***)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
@@ -60,7 +60,7 @@ uintptr_t D3DXLoadVolumeFromMemory(uint32_t arg4, uintptr_t arg5, uint32_t arg6,
     uint32_t l_b8;
     uintptr_t l_b4;
     uintptr_t l_b0;
-    struct o_n17299 l_ac;
+    struct o_n18718 l_ac;
     struct o_1007eb60_v96 l_60;
     uint32_t l_58;
     uint32_t l_54;
@@ -68,7 +68,7 @@ uintptr_t D3DXLoadVolumeFromMemory(uint32_t arg4, uintptr_t arg5, uint32_t arg6,
     uintptr_t l_38;
     uint32_t l_1c;
     uintptr_t l_18;
-    struct o_n17298 l_14;
+    struct o_n18717 l_14;
     struct o_100446a0_v227 **l_8;
     uint32_t l_4;
 #endif

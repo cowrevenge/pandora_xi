@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10095900.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_UpdateAllLists_10095900.h"
+#include "Acter_update_mount_state_10095e30.h"
 #include "Acter_ClearPendingState_10095dd0.h"
 #include "Acter_IsEvent_10087060.h"
 #include "Acter_UpdateActionState_10095e90.h"
@@ -18,6 +19,9 @@
 
 void Acter_UpdateAllLists(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -504,7 +508,7 @@ E_10095ac7:
         *out_eax = eax;
         *out_ecx = t50;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t51 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), in_cf, in_df, (*out_eax), ebp, 0u, edi, esi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t51 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), in_cf, in_df, ebp, ebp, 0u, (uint32_t)(uintptr_t)(XI_CAST(uint32_t *, esi)), esi, 0u, in_of, 0u, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)((pnx_esp - 0x10u)), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t52 = (*out_ecx);
         t53 = (*out_edx);
         *out_ecx = t52;
@@ -516,7 +520,7 @@ E_10095ac7:
         *out_ecx = t55;
         *out_edx = t56;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t57 = pnx_gcall_at(pnx_esp, 0x10095e30u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(esi));
+        t57 = (Acter_update_mount_state(esi, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t58 = (*out_ecx);
         t59 = (*out_edx);
         *out_edx = t59;
@@ -566,7 +570,7 @@ E_10095b39:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t65 = Acter_UpdateAllLists_step_gcGroupLookStart(ecx, XI_CAST(unsigned char *, esi), edi, in_edi, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t65 = Acter_UpdateAllLists_step_gcGroupLookStart(0u, XI_CAST(unsigned char *, ecx), esi, in_edi, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t66 = (*out_ecx);
         t67 = (*out_edx);
         if ((uint8_t)t65 != 0u) goto L_10095b54;
@@ -672,7 +676,7 @@ E_10095c44:
         *out_ecx = t92;
         *out_edx = t93;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t94 = pnx_gcall_at(pnx_esp, 0x10095e30u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(in_edi));
+        t94 = (Acter_update_mount_state(esi, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t95 = (*out_ecx);
         t96 = (*out_edx);
         *out_edx = t96;
@@ -746,7 +750,7 @@ E_10095a47:
         *out_eax = eax;
         *out_ecx = ecx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t30 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), in_cf, in_df, (*out_eax), ebp, 0u, edi, esi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t30 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), in_cf, in_df, ebp, ebp, 0u, (uint32_t)(uintptr_t)(XI_CAST(uint32_t *, esi)), esi, 0u, in_of, 0u, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)((pnx_esp - 0x10u)), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t31 = (*out_ecx);
         t32 = (*out_edx);
         *out_ecx = t31;
@@ -758,7 +762,7 @@ E_10095a47:
         *out_ecx = t34;
         *out_edx = t35;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t36 = pnx_gcall_at(pnx_esp, 0x10095e30u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(esi));
+        t36 = (Acter_update_mount_state(esi, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t37 = (*out_ecx);
         t38 = (*out_edx);
         *out_edx = t38;
@@ -800,7 +804,7 @@ E_10095b9a:
         *out_eax = eax;
         *out_ecx = ecx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t74 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), in_cf, in_df, (*out_eax), ebp, 0u, edi, esi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t74 = (Acter_rebuild_object_if_flagged(XI_CAST(uint32_t *, esi), in_cf, in_df, ebp, ebp, 0u, (uint32_t)(uintptr_t)(XI_CAST(uint32_t *, esi)), esi, 0u, in_of, 0u, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)((pnx_esp - 0x10u)), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t75 = (*out_ecx);
         t76 = (*out_edx);
         *out_ecx = t75;
@@ -812,7 +816,7 @@ E_10095b9a:
         *out_ecx = t78;
         *out_edx = t79;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t80 = pnx_gcall_at(pnx_esp, 0x10095e30u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(esi));
+        t80 = (Acter_update_mount_state(esi, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t81 = (*out_ecx);
         t82 = (*out_edx);
         *out_edx = t82;
@@ -870,7 +874,7 @@ E_10095cf7:
         *out_ecx = t102;
         *out_edx = t103;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t104 = pnx_gcall_at(pnx_esp, 0x10095e30u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(in_edi));
+        t104 = (Acter_update_mount_state(esi, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t105 = (*out_ecx);
         t106 = (*out_edx);
         *out_edx = t106;

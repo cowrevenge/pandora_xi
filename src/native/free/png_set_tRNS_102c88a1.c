@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c88a1.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_set_tRNS_102c88a1.h"
+#include "fn_103169e0_103169e0.h"
 #include "png_free_data_102c379b.h"
 #include "png_malloc_102c43fc.h"
 
 void png_set_tRNS(unsigned char *self, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_df = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -56,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 *out_ecx = t5;
                 *out_edx = t6;
                 pnx_esp = pnx_sp0_src - 0x1cu;
-                t9 = pnx_gcall_at(pnx_esp, 0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(arg1), 0x100u);
+                t9 = fn_103169e0(0u, t8, arg3, t7, 0u, 0u, 0u, in_edi, in_esi, pnx_esp, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, arg2) + (184), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (184)) | 0x2000u));
@@ -68,7 +71,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             {
                 *out_eax = arg2 + 0x50u;
                 pnx_esp = pnx_sp0_src - 0x20u;
-                t12 = pnx_gcall_at(pnx_esp, 0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg2 + 0x50u), (uint32_t)(uintptr_t)(arg5), 0xau, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+                t12 = fn_103169e0(0u, arg2 + 0x50u, arg5, 0xau, 0u, 0u, 0u, in_edi, in_esi, pnx_esp, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 if (arg_0x10 != 0u)
                 {
                     eax = t12;

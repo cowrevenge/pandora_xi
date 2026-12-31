@@ -7,7 +7,7 @@ uint32_t FsShortcutConfigMenu_OnDrawCalc(struct o_1019da60_0 *self, uintptr_t *o
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    struct o_1014d220_v3 *t1;
+    struct o_1019da60_v0 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;

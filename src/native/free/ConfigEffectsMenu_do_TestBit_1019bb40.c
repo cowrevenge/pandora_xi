@@ -1,58 +1,140 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019bb40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019bb40 */
+#define XI_TYPED
 #include "ConfigEffectsMenu_do_TestBit_1019bb40.h"
 #include "TextInputFiles_TestBit_101938d0.h"
 
-void ConfigEffectsMenu_do_TestBit(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void ConfigEffectsMenu_do_TestBit(struct o_1019bb40_0 *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
+    uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    if (arg1 - 0x99u > 0x2au) goto L_1019bbc0;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1019bbc4u + xi_ld8(XI_PTR(unsigned char *, 0x1019bbe0u + arg1 - 0x99u)) * 4u));
-    switch (t1 - XI_RD)
+    if (((uint32_t)arg1 - 0x99u) > 0x2au)
     {
-    case 0x1019bb60u: goto L_1019bb60;
-    case 0x1019bb6bu: goto L_1019bb6b;
-    case 0x1019bb76u: goto L_1019bb76;
-    case 0x1019bb81u: goto L_1019bb81;
-    case 0x1019bb8cu: goto L_1019bb8c;
-    case 0x1019bb97u: ecx = xi_ld8(XI_PTR(unsigned char *, 0x1019bbe0u + arg1 - 0x99u)); goto L_1019bb97;
-    case 0x1019bbc0u: goto L_1019bbc0;
-    default: XI_TRAP(0x1019bb59u, "switch");
+        goto L_1019bbc0;
+    }
+    switch ((uint32_t)arg1 - 0x99u)
+    {
+        case 0:
+            ecx = 0u;
+            goto L_1019bb97;
+        case 37:
+            goto L_1019bb60;
+        case 38:
+            goto L_1019bb6b;
+        case 39:
+            goto L_1019bb76;
+        case 41:
+            goto L_1019bb81;
+        case 42:
+            goto L_1019bb8c;
+        case 1:
+            ;
+        case 2:
+            ;
+        case 3:
+            ;
+        case 4:
+            ;
+        case 5:
+            ;
+        case 6:
+            ;
+        case 7:
+            ;
+        case 8:
+            ;
+        case 9:
+            ;
+        case 10:
+            ;
+        case 11:
+            ;
+        case 12:
+            ;
+        case 13:
+            ;
+        case 14:
+            ;
+        case 15:
+            ;
+        case 16:
+            ;
+        case 17:
+            ;
+        case 18:
+            ;
+        case 19:
+            ;
+        case 20:
+            ;
+        case 21:
+            ;
+        case 22:
+            ;
+        case 23:
+            ;
+        case 24:
+            ;
+        case 25:
+            ;
+        case 26:
+            ;
+        case 27:
+            ;
+        case 28:
+            ;
+        case 29:
+            ;
+        case 30:
+            ;
+        case 31:
+            ;
+        case 32:
+            ;
+        case 33:
+            ;
+        case 34:
+            ;
+        case 35:
+            ;
+        case 36:
+            ;
+        case 40:
+            goto L_1019bbc0;
+        default:
+            XI_TRAP(0x19bb59u, "switch");
     }
     return;
-L_1019bb60: ;
-    xi_st32(self + (32), (uint32_t)(arg2));
+L_1019bb60:;
+    self->f_20 = arg2;
     return;
-L_1019bb6b: ;
-    xi_st32(self + (36), (uint32_t)(arg2));
+L_1019bb6b:;
+    self->f_24 = arg2;
     return;
-L_1019bb76: ;
-    xi_st32(self + (40), (uint32_t)(arg2));
+L_1019bb76:;
+    self->f_28 = arg2;
     return;
-L_1019bb81: ;
-    xi_st32(self + (48), (uint32_t)(arg2));
+L_1019bb81:;
+    self->f_30 = arg2;
     return;
-L_1019bb8c: ;
-    xi_st32(self + (52), (uint32_t)(arg2));
+L_1019bb8c:;
+    self->f_34 = arg2;
     return;
-L_1019bb97: ;
+L_1019bb97:;
     *out_ecx = ecx;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = TextInputFiles_TestBit(arg2, 7u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
-    t3 = (*out_ecx);
-    t4 = (*out_edx);
-    xi_st32(self + (44), (uint32_t)((uint8_t)t2));
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = TextInputFiles_TestBit(arg2, 6u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
-    xi_st32(self + (56), (uint32_t)((uint8_t)t5));
-L_1019bbc0: ;
+    t2 = TextInputFiles_TestBit(arg2, 7u, (*out_edx), out_edx);
+    t3 = (uint32_t)(*out_ecx);
+    t4 = (uint32_t)(*out_edx);
+    self->f_2c = (uint32_t)((uint8_t)t2);
+    t5 = TextInputFiles_TestBit(arg2, 6u, (*out_edx), out_edx);
+    self->f_38 = (uint32_t)((uint8_t)t5);
+L_1019bbc0:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ConfigEffectsMenu_do_TestBit(a0, a1, a2, a3, a4, a5, a6) ConfigEffectsMenu_do_TestBit((struct o_1019bb40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

@@ -49,7 +49,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     edx = t2;
 E_101427b0:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (CTkHelp_SetHelpString((XI_GLOBAL(uint32_t, 0x105781f8u)), eax, eax, 1u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkHelp_SetHelpString(eax, eax, eax, 1u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = in_esi;
     return;
 L_101427c2: ;
@@ -93,7 +93,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     edx = t5;
 E_1014280c:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (CTkHelp_SetHelpString((XI_GLOBAL(uint32_t, 0x105781f8u)), eax, eax, 1u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkHelp_SetHelpString(eax, eax, eax, 1u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = in_esi;
     return;
 L_1014281c: ;

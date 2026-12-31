@@ -1,17 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e0a20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e0a20 */
+#define XI_TYPED
 #include "YkWndBlackMain_fn_100e0a20_100e0a20.h"
 
-void YkWndBlackMain_fn_100e0a20(uint32_t *out_eax)
+void YkWndBlackMain_fn_100e0a20(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0) || ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108185)) == '\0')) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108185), (uint8_t)(0));
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    if ((g_104dfd98 == 0) || (((int8_t)((struct o_10014220_v6 *)g_104dfd98)->f_1a699_1) == '\0'))
+    {
+        *out_eax = 0;
+        return;
+    }
+    ((struct o_10014220_v6 *)g_104dfd98)->f_1a699_1 = (uint8_t)0;
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndBlackMain_fn_100e0a20(a0) YkWndBlackMain_fn_100e0a20((uintptr_t *)(uintptr_t)(a0))

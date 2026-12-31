@@ -194,7 +194,7 @@ E_1003655a:
     t6 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     t7 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
     pnx_esp = pnx_sp0_src - 0x28u;
-    t8 = (uint32_t)(uintptr_t)(YmGenerater_MakeRefMatrix((uint32_t)(uintptr_t)(self), (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x54u), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)));
+    t8 = (uint32_t)(uintptr_t)(YmGenerater_MakeRefMatrix(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)));
     t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t8));
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));

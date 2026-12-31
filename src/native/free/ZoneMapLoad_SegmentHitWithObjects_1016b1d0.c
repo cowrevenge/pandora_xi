@@ -901,7 +901,7 @@ E_1016bd21:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe0u);
-    t94 = (KaMenuBuff_fn_10193890(6u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t94 = (KaMenuBuff_fn_10193890(6u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)((pnx_esp - 0x8u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t95 = (*out_edx);
     eax = t94;
     edx = t95;

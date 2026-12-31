@@ -1,34 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10014220.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10014220 */
+#define XI_TYPED
 #include "App_InitCamera_10014220.h"
 #include "CYyCamMng2_CreateGlobal_1001e470.h"
 #include "KmItem_fn_100fc160_100fc160.h"
 #include "gc_get_zone_kind_100db930.h"
 
-uint32_t App_InitCamera(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t App_InitCamera(struct o_10014220_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = KmItem_fn_100fc160();
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (!(t1 >> 8u & 1u))
+    if (!(((uint32_t)t1 >> 8u) & 1u))
     {
         ecx = t2;
         edx = t3;
@@ -36,42 +34,42 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     ecx = t2;
     edx = t3;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
+    if (g_104dfd98 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_1001423c;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    return eax & 0xffffff00u;
-L_1001423c: ;
-    t4 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (265600));
-    xi_st32(self + (76), (uint32_t)(t4));
-    XI_GLOBAL(uint32_t, 0x104570e0u) = (uint32_t)(t4);
-;
+    eax = g_104dfd98;
+    return (uint32_t)eax & 0xffffff00u;
+L_1001423c:;
+    t4 = (uint32_t)((int16_t)((struct o_10014220_v6 *)eax)->f_40d80);
+    self->a_0[0].f_4c = t4;
+    g_104570e0 = t4;
     *out_eax = t4;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (CYyCamMng2_CreateGlobal(edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    return (t5 & 0xffffff00u) | 1u;
-L_10014256: ;
-    if ((uint16_t)arg1 != 0u) goto L_10014282;
+    t5 = ((XI_AT(-8) CYyCamMng2_CreateGlobal(edx, out_eax, out_ecx, out_edx)), (*out_eax));
+    return ((uint32_t)t5 & 0xffffff00u) | 1u;
+L_10014256:;
+    if (((uint16_t)arg1) != 0u)
+    {
+        goto L_10014282;
+    }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (gc_get_zone_kind(out_eax), (*out_eax));
+    t6 = (gc_get_zone_kind(out_eax), (uint32_t)(*out_eax));
     t7 = (*out_edx);
-    xi_st32(self + (76), (uint32_t)((uint32_t)(int16_t)t6));
-    XI_GLOBAL(uint32_t, 0x104570e0u) = (uint32_t)((uint32_t)(int16_t)t6);
-;
-    *out_eax = (uint32_t)(int16_t)t6;
-    t8 = (CYyCamMng2_CreateGlobal(edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    return (t8 & 0xffffff00u) | 1u;
-L_10014282: ;
-    t9 = (uint32_t)(int16_t)(arg1 - 1u);
-    xi_st32(self + (76), (uint32_t)(t9));
-    XI_GLOBAL(uint32_t, 0x104570e0u) = (uint32_t)(t9);
-;
+    self->a_0[0].f_4c = (uint32_t)((uint32_t)((int16_t)t6));
+    g_104570e0 = (uint32_t)((uint32_t)((int16_t)t6));
+    *out_eax = (uint32_t)((int16_t)t6);
+    t8 = ((XI_AT(-8) CYyCamMng2_CreateGlobal(edx, out_eax, out_ecx, out_edx)), (*out_eax));
+    return ((uint32_t)t8 & 0xffffff00u) | 1u;
+L_10014282:;
+    t9 = (uint32_t)((int16_t)(arg1 - 1u));
+    self->a_0[0].f_4c = t9;
+    g_104570e0 = t9;
     *out_eax = t9;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t10 = (CYyCamMng2_CreateGlobal(edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    return (t10 & 0xffffff00u) | 1u;
-    return eax;
+    t10 = ((XI_AT(-8) CYyCamMng2_CreateGlobal(edx, out_eax, out_ecx, out_edx)), (*out_eax));
+    return ((uint32_t)t10 & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define App_InitCamera(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) App_InitCamera((struct o_10014220_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

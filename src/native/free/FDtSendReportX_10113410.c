@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10113410.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtSendReportX_10113410.h"
+#include "FDtSendReportX_step_gcZoneActIndex_10113940.h"
+#include "enQueSet_100ddd20.h"
 #include "BuildReportAttrLine_10113a70.h"
 #include "FDtHistAttrIter_IsDone_1010f600.h"
 #include "FDtHistAttrIter_Next_1010f7a0.h"
@@ -12,6 +14,8 @@
 
 void FDtSendReportX(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -227,7 +231,7 @@ E_1011345a:
         *out_ecx = 0u;
         *out_edx = arg2 & 0xfu;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-        t5 = pnx_gcall_at(pnx_esp, 0x10113940u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(ebp + 8u));
+        t5 = FDtSendReportX_step_gcZoneActIndex(ebp + 8u, in_df, (*out_edi), (*out_esi), pnx_esp, &pnx_callee_eax);
         t6 = (*out_ecx);
         t7 = (*out_edx);
         eax = t5;
@@ -306,7 +310,7 @@ E_10113533:
                 *out_ecx = ebx - ebp;
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-                t16 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-560))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-556))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-552))));
+                t16 = enQueSet(xi_ld32(pnx_sp0 + (-560)), xi_ld32(pnx_sp0 + (-556)), xi_ld32(pnx_sp0 + (-552)), &pnx_callee_edx);
                 t17 = (*out_ecx);
                 t18 = (*out_edx);
                 eax = t16;
@@ -482,7 +486,7 @@ E_101136b6:
                 *out_ecx = ecx;
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-                pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-560))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-556))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-552))));
+                enQueSet(xi_ld32(pnx_sp0 + (-560)), xi_ld32(pnx_sp0 + (-556)), xi_ld32(pnx_sp0 + (-552)), &pnx_callee_edx);
                 t37 = (*out_ecx);
                 t38 = (*out_edx);
                 ecx = t37;
@@ -652,7 +656,7 @@ E_10113807:
         *out_ecx = t52;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-        pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-560))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-556))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-552))));
+        enQueSet(xi_ld32(pnx_sp0 + (-560)), xi_ld32(pnx_sp0 + (-556)), xi_ld32(pnx_sp0 + (-552)), &pnx_callee_edx);
         t53 = (*out_ecx);
         t54 = (*out_edx);
         ecx = t53;
@@ -740,7 +744,7 @@ E_1011390a:
             t61 = xi_ld32(pnx_sp0 + (-532));
             xi_st32(XI_PTR(unsigned char *, ebp) + (4), (uint32_t)(t61));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-            pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-560))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-556))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-552))));
+            enQueSet(xi_ld32(pnx_sp0 + (-560)), xi_ld32(pnx_sp0 + (-556)), xi_ld32(pnx_sp0 + (-552)), &pnx_callee_edx);
 E_10113926:
             loc_218 = xi_ld32(pnx_sp0 + (-536));
             loc_21c = xi_ld32(pnx_sp0 + (-540));

@@ -23,7 +23,7 @@ uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndRet
 #define l_48 (*(uintptr_t *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(uint32_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_101d5140_v274 *)(uintptr_t)(xi_my + (-60)))
+#define l_3c (*(struct o_101d5140_v275 *)(uintptr_t)(xi_my + (-60)))
 #define l_30 (*(float *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(float *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(float *)(uintptr_t)(xi_my + (-40)))
@@ -38,7 +38,7 @@ uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndRet
     uintptr_t l_48;
     uint32_t l_44;
     uint32_t l_40;
-    struct o_101d5140_v274 l_3c;
+    struct o_101d5140_v275 l_3c;
     float l_30;
     float l_2c;
     float l_28;

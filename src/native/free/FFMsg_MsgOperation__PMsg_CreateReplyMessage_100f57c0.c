@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f57c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_CreateReplyMessage_100f57c0.h"
+#include "NetCellFont_CopyBounded_100f3010.h"
 #include "FFMsg_MsgOperation__PMsg_CreateMessage_shared_step_100f4eb0.h"
 #include "NT_SYS_getChrName_100db6d0.h"
 #include "sqPlayOnlineGetBlackInfo_1030ff89.h"
@@ -140,14 +141,13 @@ uint32_t eax;
 E_100f57c0:
     if (arg2 > 3u) goto L_100f5b0b;
 E_100f57d3:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x100f5b18u + arg2 * 4u));
-    switch (t1 - XI_RD)
+    switch (arg2)
     {
-    case 0x100f57dau: goto L_100f57da;
-    case 0x100f57e3u: goto L_100f57e3;
-    case 0x100f57efu: goto L_100f57ef;
-    case 0x100f5affu: goto L_100f5aff;
-    default: XI_TRAP(0x100f57d3u, "switch");
+    case 3: goto L_100f57da;
+    case 0: goto L_100f57e3;
+    case 1: goto L_100f57ef;
+    case 2: goto L_100f5aff;
+    default: XI_TRAP(0x0f57d3u, "switch");
     }
     return 0;
 L_100f57da: ;
@@ -196,7 +196,7 @@ E_100f5823:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x15cu);
-    pnx_gcall_at(pnx_esp, 0x100f3010u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-336))), (uint32_t)(uintptr_t)(loc_168), 0x10u, (uint32_t)(uintptr_t)(in_edi));
+    NetCellFont_CopyBounded((uint32_t)(pnx_sp0_src + (uint32_t)(-336)), loc_168, 0x10u, in_df);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     ecx = t3;
@@ -461,7 +461,7 @@ E_100f5a94:
     t49 = xi_ld32(XI_PTR(unsigned char *, t48) + (4));
     xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(t49));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x15cu);
-    pnx_gcall_at(pnx_esp, 0x100f3010u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-364))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-360))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-356))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-352))));
+    NetCellFont_CopyBounded(xi_ld32(pnx_sp0 + (-364)), xi_ld32(pnx_sp0 + (-360)), xi_ld32(pnx_sp0 + (-356)), in_df);
 E_100f5ab4:
     xi_st32(pnx_sp0 + (-368), (uint32_t)(0x10u));
     t50 = xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (160))) + (60));
@@ -475,7 +475,7 @@ E_100f5ab4:
     xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(t53));
     *out_edx = arg1 + 0x44u;
     pnx_esp = pnx_sp0_src - 0x168u;
-    pnx_gcall_at(pnx_esp, 0x100f3010u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-376))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-372))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-368))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-364))));
+    NetCellFont_CopyBounded(xi_ld32(pnx_sp0 + (-376)), xi_ld32(pnx_sp0 + (-372)), xi_ld32(pnx_sp0 + (-368)), in_df);
     t54 = (*out_edx);
     edx = t54;
 E_100f5ade:
@@ -511,7 +511,7 @@ E_100f5923:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-336));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x15cu);
-    pnx_gcall_at(pnx_esp, 0x100f3010u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-336))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))), 0x10u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-352))));
+    NetCellFont_CopyBounded((uint32_t)(pnx_sp0_src + (uint32_t)(-336)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), 0x10u, in_df);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     ecx = t15;

@@ -1,24 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011dfa0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011dfa0 */
+#define XI_TYPED
 #include "YmScheduler_fn_1011dfa0_1011dfa0.h"
-#include "menu_shape_sheet_remove_101202d0.h"
 
-uint32_t YmScheduler_fn_1011dfa0(struct YmScheduler *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uint32_t YmScheduler_fn_1011dfa0(struct o_10056270_0 *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_4;
+#endif
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-const unsigned char *buf = pnx_sp0 + (-4);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));
-
-    *out_eax = (pnx_gcall(0x101202d0u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 0x104e1bf8u)), (uint32_t)(uintptr_t)(in_edx), 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(buf))), 0u);
-
-    /* pop ecx after the call does not affect eax/edx; leave them as the callee left them. */
-    return (*out_eax);
+    uintptr_t *buf = &l_4;
+    l_4 = (uintptr_t)(&self->p_30);
+    *out_eax = (XI_CALL((uintptr_t)c_101202d0, 0x6u, (uintptr_t)0u, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].f_2a0)), (uintptr_t)in_edx, 1u, (uintptr_t)buf), 0u);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmScheduler_fn_1011dfa0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a9) YmScheduler_fn_1011dfa0((struct o_10056270_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10)))

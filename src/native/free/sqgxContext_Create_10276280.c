@@ -34,8 +34,8 @@ void sqgxContext_Create(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, ui
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10251520_6 *uVar1;
-    uVar1 = ((struct o_10251520_6 *)sqMemPoolAlloc(-24, 0x0u, 27u, 1u, 3624u, (uintptr_t)(&g_103b2e54), 27u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    struct o_102512d0_t3 *uVar1;
+    uVar1 = ((struct o_102512d0_t3 *)sqMemPoolAlloc(-24, 0x0u, 27u, 1u, 3624u, (uintptr_t)(&g_103b2e54), 27u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     (sqgxContext_Init(-28, (uintptr_t)uVar1, (uintptr_t)uVar1, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     *out_eax = (uintptr_t)uVar1;
     return;

@@ -1,74 +1,127 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10176ed0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10176ed0 */
+#define XI_TYPED
 #include "KO_Rid_Draw_10176ed0.h"
-#include "KO_RectData_Draw_101792f0.h"
 
-uint32_t KO_Rid_Draw(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: KO_RectData_Draw */
+#ifdef XI_JUDGE32
+#include "KO_RectData_Draw_101792f0.h"
+#define KO_RectData_Draw(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(KO_RectData_Draw)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8)))
+#else
+extern uintptr_t KO_RectData_Draw(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#endif
+uintptr_t KO_Rid_Draw(struct o_10176ed0_0 *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x34u;
-uint32_t eax = (*out_eax);
-    uint32_t ebp;
-    uint32_t ebx;
-    uint32_t edx;
-    uint32_t esi;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_34 (*(uintptr_t *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_34;
+    uintptr_t l_30;
+    uintptr_t l_2c;
+    uint32_t l_28;
+    uintptr_t l_24;
+    uint32_t l_20;
+    uint32_t l_1c;
+    uint32_t l_18;
+    uint32_t l_14;
+    uint32_t l_10;
+    uint32_t l_c;
+    uint32_t l_8;
+    uint32_t l_4;
+#endif
+    uint32_t eax = (uint32_t)(*out_eax);
+    uintptr_t ebp;
+    uintptr_t ebx;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-;
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(in_ebx));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)(in_edi));
-    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10631f24u))) + (60)) != 0xedu)
+    uintptr_t t2;
+    uintptr_t t3;
+    l_14 = in_ebx;
+    l_18 = in_ebp;
+    l_10 = 0u;
+    l_c = 0u;
+    l_8 = 0u;
+    l_4 = 0u;
+    l_1c = in_esi;
+    l_20 = in_edi;
+    if (((struct o_10013ad0_v163 *)g_10631f24)->f_3c != 0xedu)
     {
         edx = in_edx;
-        ebx = xi_ld32(self + (40));
-        ebp = (XI_GLOBAL(uint32_t, 0x10631f24u));
-        esi = xi_ld32(self + (32));
+        ebx = self->a_0[10];
+        ebp = g_10631f24;
+        esi = self->a_0[8];
     }
     else
     {
-        ebx = xi_ld32(self + (40));
-        ebp = (XI_GLOBAL(uint32_t, 0x10631f24u));
-        esi = xi_ld32(self + (32));
-        if ((XI_GLOBAL(uint32_t, 0x10376c78u)) == 0u)
+        ebx = self->a_0[10];
+        ebp = g_10631f24;
+        esi = self->a_0[8];
+        if (g_10376c78.f_0 == 0u)
         {
-            edx = 0x10376c78u;
+            edx = (uintptr_t)(&g_10376c78);
             goto L_10176f36;
         }
-        eax = (XI_GLOBAL(uint32_t, 0x10376c78u));
-        edx = 0x10376c78u;
-L_10176f1e: ;
-        if (esi == eax) goto L_10176f2e;
-        if (xi_ld32(XI_PTR(unsigned char *, edx) + (4)) != 0u)
+        eax = g_10376c78.f_0;
+        edx = (uintptr_t)(&g_10376c78);
+    L_10176f1e:;
+        if (esi == eax)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, edx) + (4));
-            edx = edx + 4u;
+            goto L_10176f2e;
+        }
+        if (((struct o_100ca9b0_v31 *)edx)[1].f_0 != 0u)
+        {
+            eax = ((struct o_100ca9b0_v31 *)edx)[1].f_0;
+            edx = (uintptr_t)((((struct o_100ca9b0_v31 *)edx) + (1)));
             goto L_10176f1e;
         }
-        edx = edx + 4u;
+        edx = (uintptr_t)((((struct o_100ca9b0_v31 *)edx) + (1)));
     }
-L_10176f36: ;
-    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    t1 = xi_ld32(self + (36)) >> 3u & 0x7ffff0u;
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(t1));
-    xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
-    xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));
-    xi_st32(pnx_sp0 + (-52), (uint32_t)(ebx));
-    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
+L_10176f36:;
+    l_24 = (uintptr_t)(&l_10);
+    t1 = ((uint32_t)self->a_0[9] >> 3u) & 0x7ffff0u;
+    l_28 = t1;
+    l_2c = esi;
+    l_30 = (uintptr_t)(&self->a_0[12]);
+    l_34 = ebx;
+    *out_eax = (uintptr_t)(&l_10);
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
-    t2 = (uint32_t)(uintptr_t)(KO_RectData_Draw(ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), esi, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, ebp, edx));
+    t2 = KO_RectData_Draw((uintptr_t)((struct o_10176ed0_v16 *)ebp), ebx, (uintptr_t)(&self->a_0[12]), esi, t1, (uintptr_t)(&l_10), eax, (uintptr_t)((struct o_10176ed0_v16 *)ebp), edx);
     t3 = (*out_edx);
-    xi_st32(self + (48), (uint32_t)(t2));
+    self->a_0[12] = t2;
     *out_edx = t3;
     return t2;
-L_10176f2e: ;
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(0xbf4ccccdu));
+L_10176f2e:;
+    l_c = 0xbf4ccccdu;
     goto L_10176f36;
 }
+
+#undef KO_RectData_Draw
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_24
+#undef l_28
+#undef l_2c
+#undef l_30
+#undef l_34
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KO_Rid_Draw(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) KO_Rid_Draw((struct o_10176ed0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

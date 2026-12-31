@@ -756,14 +756,14 @@ E_10072319:;
     edx = eax;
 L_10072367:;
 E_10072367:;
-    if (((struct o_100030c0_v5 *)eax)->f_8 == 0u)
+    if (((struct o_100030c0_v14 *)eax)->f_8 == 0u)
     {
     E_10072372:;
         eax = 0u;
     }
     else
     {
-        eax = ((struct o_100030c0_v5 *)eax)->f_8;
+        eax = ((struct o_100030c0_v14 *)eax)->f_8;
     E_1007236e:;
         eax = *((uint32_t *)eax);
     }
@@ -825,7 +825,7 @@ E_100723c6:;
     return (uintptr_t)arg1;
 L_1007231d:;
 E_1007231d:;
-    if ((((struct o_10047ce0_v391 *)eax)->f_24 & 0x7fu) == 1u)
+    if ((((struct o_10047ce0_v402 *)eax)->f_24 & 0x7fu) == 1u)
     {
     E_10072328:;
         t3 = ((struct o_1001b230_v8 *)eax)->f_38;
@@ -868,7 +868,7 @@ E_10072343:;
     return (uintptr_t)arg1;
 L_10072354:;
 E_10072354:;
-    if (((struct o_10047ce0_v391 *)eax)->f_24 & 0x7fu != arg2)
+    if (((struct o_10047ce0_v402 *)eax)->f_24 & 0x7fu != arg2)
     {
         goto L_10072367;
     }
@@ -886,7 +886,7 @@ E_10072362:;
     goto L_10072367;
 L_10072387:;
 E_10072387:;
-    t6 = ((struct o_1002b390_1 *)eax)->f_14;
+    t6 = ((struct o_10028cd0_v254 *)eax)->f_14;
     arg1[0] = t6;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -909,11 +909,11 @@ E_100723df:;
     return (uintptr_t)arg1;
 L_100723e9:;
 E_100723e9:;
-    if ((uintptr_t)((struct o_100108b0_v443 *)g_1047d128)->f_40008 == self->f_14)
+    if ((uintptr_t)((struct o_100108b0_v444 *)g_1047d128)->f_40008 == self->f_14)
     {
         goto L_10072414;
     }
-    eax = (uintptr_t)((struct o_100108b0_v443 *)g_1047d128)->f_40008;
+    eax = (uintptr_t)((struct o_100108b0_v444 *)g_1047d128)->f_40008;
 E_100723fb:;
     *out_edx = edx;
     (XI_AT(-40) YmGenerater_fn_100722c0(0u, (struct o_100722c0_1 *)(*((uintptr_t *)eax)), arg4, arg1, arg2, arg3, in_ebp, in_ebx, in_edi, in_esi, (struct o_100722c0_1 *)in_ebp, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));

@@ -102,20 +102,19 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     edx = xi_ld32(self + (32));
     esi = xi_ld32(XI_PTR(unsigned char *, ecx) + (160));
     ecx = xi_ld8(XI_PTR(unsigned char *, xi_ld16(self + (598)) + xi_ld32(self + (32)) + 1u)) & 0xfu;
-    t9 = xi_ld32(XI_PTR(unsigned char *, 0x100bb5f4u + ecx * 4u));
-    switch (t9 - XI_RD)
+    switch (ecx)
     {
-    case 0x100bb453u: goto L_100bb453;
-    case 0x100bb47cu: goto L_100bb47c;
-    case 0x100bb4a9u: goto L_100bb4a9;
-    case 0x100bb4d2u: goto L_100bb4d2;
-    case 0x100bb4fbu: goto L_100bb4fb;
-    case 0x100bb524u: goto L_100bb524;
-    case 0x100bb54du: goto L_100bb54d;
-    case 0x100bb576u: goto L_100bb576;
-    case 0x100bb59fu: goto L_100bb59f;
-    case 0x100bb5c8u: goto L_100bb5c8;
-    default: XI_TRAP(0x100bb44cu, "switch");
+    case 0: goto L_100bb453;
+    case 1: goto L_100bb47c;
+    case 2: goto L_100bb4a9;
+    case 3: goto L_100bb4d2;
+    case 4: goto L_100bb4fb;
+    case 5: goto L_100bb524;
+    case 6: goto L_100bb54d;
+    case 7: goto L_100bb576;
+    case 8: goto L_100bb59f;
+    case 9: goto L_100bb5c8;
+    default: XI_TRAP(0x0bb44cu, "switch");
     }
     return;
 L_100bb453: ;

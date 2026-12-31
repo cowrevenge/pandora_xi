@@ -14,7 +14,7 @@
 extern uintptr_t sqMemRealloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemRealloc(sp, ...) (sqMemRealloc)(__VA_ARGS__)
 #endif
-uint32_t SqinSkin_ResizeItemArray(struct o_1029a350_0 *arg1, uint32_t arg2, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
+uint32_t SqinSkin_ResizeItemArray(struct o_1029a350_0 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -37,8 +37,8 @@ uint32_t SqinSkin_ResizeItemArray(struct o_1029a350_0 *arg1, uint32_t arg2, uint
         eax = in_eax;
         goto L_1029a38f;
     }
-    t1 = arg1->a_0[3].f_8;
-    t2 = sqMemRealloc(-28, 0x0u, t1, 0x195u, arg2 * 4u, (uintptr_t)(&g_103bc310), 0x195u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, t1, arg2 * 4u, (uintptr_t)(&g_103bc310), 0x195u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t1 = arg1->f_38;
+    t2 = sqMemRealloc(-28, 0x0u, t1, 0x195u, (uint32_t)arg2 * 4u, (uintptr_t)(&g_103bc310), 0x195u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, t1, (uint32_t)arg2 * 4u, (uintptr_t)(&g_103bc310), 0x195u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if (t2 == 0)
     {
         eax = t2;
@@ -46,7 +46,7 @@ uint32_t SqinSkin_ResizeItemArray(struct o_1029a350_0 *arg1, uint32_t arg2, uint
     }
     eax = t2;
     arg1->f_40 = arg2;
-    arg1->a_0[3].f_8 = eax;
+    arg1->f_38 = eax;
     return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)eax | 0xffu));
 L_1029a38f:;
     return (uint32_t)eax & 0xffffff00u;
@@ -56,4 +56,4 @@ L_1029a38f:;
 #undef sqMemRealloc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqinSkin_ResizeItemArray(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a8) SqinSkin_ResizeItemArray((struct o_1029a350_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7)))
+#define SqinSkin_ResizeItemArray(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a8) SqinSkin_ResizeItemArray((struct o_1029a350_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7)))

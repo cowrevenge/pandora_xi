@@ -14,7 +14,7 @@
 extern uintptr_t YmTask_fn_100750b0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define YmTask_fn_100750b0(sp, ...) (YmTask_fn_100750b0)(__VA_ARGS__)
 #endif
-void YmTask_fn_100749f0(struct o_100749e0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YmTask_fn_100749f0(struct o_100749f0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     *out_ecx = g_1047d140;
@@ -25,4 +25,4 @@ void YmTask_fn_100749f0(struct o_100749e0_0 *param_1, uintptr_t *out_eax, uintpt
 #undef YmTask_fn_100750b0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_fn_100749f0(a0, a1, a2, a3, a4) (XI_SP(a1) YmTask_fn_100749f0((struct o_100749e0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define YmTask_fn_100749f0(a0, a1, a2, a3, a4) (XI_SP(a1) YmTask_fn_100749f0((struct o_100749f0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

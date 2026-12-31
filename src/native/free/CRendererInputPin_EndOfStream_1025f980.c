@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025f980 */
 #define XI_TYPED
 #include "CRendererInputPin_EndOfStream_1025f980.h"
+#include "CBasePin_EndOfStream_10262f40.h"
 
 uintptr_t CRendererInputPin_EndOfStream(void *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -26,6 +27,7 @@ uintptr_t CRendererInputPin_EndOfStream(void *self, uint32_t in_ebp, uint32_t in
     uintptr_t l_8;
     struct o_1008a350_v69 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ebp;
     struct o_1025f980_8 *ebx;
@@ -47,7 +49,7 @@ uintptr_t CRendererInputPin_EndOfStream(void *self, uint32_t in_ebp, uint32_t in
     uintptr_t t16;
     uint32_t t17;
     uintptr_t t18;
-    uintptr_t t19;
+    uint32_t t19;
     uintptr_t t2;
     uint32_t t20;
     uintptr_t t21;
@@ -95,11 +97,11 @@ uintptr_t CRendererInputPin_EndOfStream(void *self, uint32_t in_ebp, uint32_t in
     *out_edx = t7;
     XI_CALL_AT(40, (uintptr_t)t4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t6, (uintptr_t)t8);
     t9 = (uint32_t)(*out_edx);
-    t10 = ((struct o_n17195 *)((unsigned char *)t3 - XI_BY(12, 16)))->f_0;
+    t10 = ((struct o_n18581 *)((unsigned char *)t3 - XI_BY(12, 16)))->f_0;
     l_4.f_0_1 = (uint8_t)1u;
     *out_eax = (uintptr_t)t10;
     *out_edx = t9;
-    t11 = XI_CALL_AT(40, (uintptr_t)t10->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n17195 *)((unsigned char *)t3 - XI_BY(12, 16)))));
+    t11 = XI_CALL_AT(40, (uintptr_t)t10->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n18581 *)((unsigned char *)t3 - XI_BY(12, 16)))));
     t12 = (uint32_t)(*out_ecx);
     t13 = (uint32_t)(*out_edx);
     if (t11 != 0)
@@ -148,7 +150,7 @@ uintptr_t CRendererInputPin_EndOfStream(void *self, uint32_t in_ebp, uint32_t in
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t19 = XI_CALL_AT(-32, (uintptr_t)c_10262f40, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ebx);
+            t19 = (CBasePin_EndOfStream(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
             t20 = (uint32_t)(*out_ecx);
             t21 = (*out_edx);
             eax = t19;

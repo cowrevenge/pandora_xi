@@ -15,7 +15,7 @@ uintptr_t XiAtelMess_XiAtelMess_MesDecode_inner_step_a(uint32_t eax, uint32_t ec
     arg_0x4 = arg;
     *out_eax = arg;
     *out_ecx = self;
-    return (XI_AT(-8) CTkMenuMng_fn_10161720((struct o_10161270_0 *)self, arg, 0u, 0u, 0, 0u, arg));
+    return (XI_AT(-8) CTkMenuMng_fn_10161720((struct o_10161720_0 *)self, arg, 0u, 0u, 0, 0u, arg));
     return eax;
 }
 

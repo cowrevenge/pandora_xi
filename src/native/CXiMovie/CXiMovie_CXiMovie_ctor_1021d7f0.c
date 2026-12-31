@@ -113,7 +113,7 @@ E_1021d7f0:;
     self->f_14 = 0;
     self->f_18 = 0;
     self->f_1c = 0;
-    self->f_0 = (struct o_10049570_v225 *)c_1033bdd0;
+    self->f_0 = (struct o_1006d9c0_10 *)c_1033bdd0;
     self->f_4 = 0u;
     if (self->f_10 == 0)
     {

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10013ad0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Frame_Render_step_XiPowerThreadResume_10013ad0.h"
+#include "LobbyThread_ResetZone_10245bd0.h"
 #include "Actor_ResetDrawLists_10081a50.h"
 #include "App_AdvanceSeqStep_10010d00.h"
 #include "App_SetGlobalAndClearCamera_set_global_helper_10016400.h"
@@ -23,6 +24,9 @@
 
 uint32_t Frame_Render_step_XiPowerThreadResume(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -119,14 +123,13 @@ uint32_t eax;
     }
     eax = (uint32_t)(int16_t)xi_ld16(self + (4));
     ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(self + (4)));
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10013dd8u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x10013aedu: goto L_10013aed;
-    case 0x10013c7au: goto L_10013c7a;
-    case 0x10013d40u: goto L_10013d40;
-    case 0x10013d76u: goto L_10013d76;
-    default: XI_TRAP(0x10013ae6u, "switch");
+    case 0: goto L_10013aed;
+    case 1: goto L_10013c7a;
+    case 2: goto L_10013d40;
+    case 3: goto L_10013d76;
+    default: XI_TRAP(0x013ae6u, "switch");
     }
     return 0;
 L_10013aed: ;
@@ -350,7 +353,7 @@ L_10013c7a: ;
         t21 = (*out_ecx);
         t22 = (*out_edx);
         *out_edx = t22;
-        t23 = pnx_gcall_at(pnx_esp, 0x10245bc0u, 0x0u, 0u, 0u, 0u, 0u);
+        t23 = LobbyThread_ResetZone(pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t24 = (*out_edx);
         if ((int32_t)esi >= 0)
         {

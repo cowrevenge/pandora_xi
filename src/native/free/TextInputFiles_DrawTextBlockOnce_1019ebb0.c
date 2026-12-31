@@ -1,53 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019ebb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019ebb0 */
+#define XI_TYPED
 #include "TextInputFiles_DrawTextBlockOnce_1019ebb0.h"
 #include "TextInputFiles_DrawTextLines_1019edb0.h"
 #include "TextInputFiles_GetScaleTimes0_1019ed20.h"
 #include "text_input_get_line_height_1019ed10.h"
 #include "text_input_scale_y_1019ed50.h"
 
-uint32_t TextInputFiles_DrawTextBlockOnce(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t TextInputFiles_DrawTextBlockOnce(struct o_1019ebb0_0 *self, uint32_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
+    uint32_t pnx_callee_top = 0u;
+    struct o_10004f10_18 *t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
-    if (xi_ld8(self + (84)) == 0u)
+    if (self->f_54 == 0u)
     {
-        t1 = xi_ld32(self + (60));
-        t2 = xi_ld32(self + (64));
+        t1 = self->f_3c;
+        t2 = self->f_40;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (uint32_t)(uintptr_t)((text_input_scale_y((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, t1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t3 = (uint32_t)((uint32_t)(text_input_scale_y((struct o_1019ed50_0 *)self, t2, (uintptr_t)t1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u));
         t4 = (*out_edx);
         *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)((TextInputFiles_GetScaleTimes0((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u), 0u));
+        t5 = (uint32_t)((uint32_t)(TextInputFiles_GetScaleTimes0((struct o_1019ed10_0 *)self, t3, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u), 0u));
         t6 = (*out_edx);
         *out_edx = t6;
-        pnx_esp = pnx_sp0_src - 0x14u;
-    t7 = (uint32_t)(uintptr_t)((text_input_get_line_height((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5 - t3, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u), 0u));
+        t7 = (uint32_t)((uint32_t)(text_input_get_line_height((struct o_1019ed10_0 *)self, t5 - t3, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u), 0u));
         t8 = (*out_edx);
-        pnx_esp = pnx_sp0_src - 0x18u;
-    t9 = (uint32_t)(uintptr_t)(TextInputFiles_DrawTextLines(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x80808080u, 0x25u, t7, t5 - t3, 0x25u, in_eax, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x20u), t1, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
-        if ((int32_t)t9 < 0)
+        t9 = (XI_AT(-32) TextInputFiles_DrawTextLines(0u, (struct o_1019edb0_1 *)self, 0x80808080u, 0x25u, t7, t5 - t3, 0x25u, in_eax, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, (struct o_1019edb0_1 *)in_esi, (uintptr_t)t1, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        if (((int32_t)t9) < 0)
         {
-            xi_st8(self + (84), (uint8_t)(1u));
+            self->f_54 = (uint8_t)1u;
         }
     }
     return 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFiles_DrawTextBlockOnce(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a12) TextInputFiles_DrawTextBlockOnce((struct o_1019ebb0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13)))

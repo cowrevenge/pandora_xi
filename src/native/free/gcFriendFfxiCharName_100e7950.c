@@ -4,12 +4,12 @@
 
 void gcFriendFfxiCharName(struct o_100e7950_0 *param_1, uintptr_t *out_eax)
 {
-    if ((param_1->f_b0 & 1) == 0)
+    if ((param_1->f_b0_1 & 1) == 0)
     {
         *out_eax = 0;
         return;
     }
-    *out_eax = (uintptr_t)(&param_1->p_b4);
+    *out_eax = (uintptr_t)(&param_1->f_b4);
     return;
 }
 

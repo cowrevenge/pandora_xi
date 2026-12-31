@@ -4,15 +4,15 @@
 #include "game_in_file_sqStructArray_e_102b3b20.h"
 #include "game_in_file_sqStructArray_e_wrapper_a_shared_step_102b3c30.h"
 
-void fn_102b3d20(uintptr_t arg1, uint32_t arg2, struct o_10001e70_v183 *arg3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t *out_ecx, uintptr_t *out_edx)
+void fn_102b3d20(uintptr_t arg1, uintptr_t arg2, struct o_10001e70_v183 *arg3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx = (uint32_t)(*out_edx);
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -20,7 +20,7 @@ void fn_102b3d20(uintptr_t arg1, uint32_t arg2, struct o_10001e70_v183 *arg3, ui
     uintptr_t t6;
     uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     if (((struct o_102b3d20_0 *)arg1)->f_14 != ((struct o_102b3d20_0 *)arg1)->f_18)
     {
         ecx = ((struct o_102b3d20_0 *)arg1)->f_18;
@@ -28,7 +28,7 @@ void fn_102b3d20(uintptr_t arg1, uint32_t arg2, struct o_10001e70_v183 *arg3, ui
     else
     {
         eax = ((struct o_102b3d20_0 *)arg1)->f_14;
-        t1 = eax + ((struct o_102b3d20_0 *)arg1)->f_1c;
+        t1 = (uint32_t)eax + ((struct o_102b3d20_0 *)arg1)->f_1c;
         *out_ecx = t1;
         (XI_AT(-20) game_in_file_sqStructArray_e(arg1, t1, 0u, 0u, in_ebx, in_edi, edx, 0u));
         t2 = (uint32_t)(*out_ecx);
@@ -36,14 +36,14 @@ void fn_102b3d20(uintptr_t arg1, uint32_t arg2, struct o_10001e70_v183 *arg3, ui
     }
     if (((struct o_102b3d20_0 *)arg1)->f_14 == arg2)
     {
-        edx = ((struct o_102b3d20_0 *)arg1)->f_14 - arg2;
+        edx = (uint32_t)((struct o_102b3d20_0 *)arg1)->f_14 - (uint32_t)arg2;
     }
     else
     {
-        edx = ((struct o_102b3d20_0 *)arg1)->f_14 - arg2;
+        edx = (uint32_t)((struct o_102b3d20_0 *)arg1)->f_14 - (uint32_t)arg2;
         t3 = ((struct o_102b3d20_0 *)arg1)->f_20;
-        t4 = (t3 * arg2) + (uint32_t)((struct o_102b3d20_0 *)arg1)->f_24;
-        t5 = (uint32_t)((struct o_102b3d20_0 *)arg1)->f_24 + ((arg2 + 1u) * t3);
+        t4 = (t3 * (uint32_t)arg2) + (uint32_t)((struct o_102b3d20_0 *)arg1)->f_24;
+        t5 = (uint32_t)((struct o_102b3d20_0 *)arg1)->f_24 + (((uint32_t)arg2 + 1u) * t3);
         *out_ecx = ((struct o_102b3d20_0 *)arg1)->f_24;
         *out_edx = t5;
         t6 = ((struct o_102b3d20_0 *)arg1)->f_24;
@@ -53,11 +53,11 @@ void fn_102b3d20(uintptr_t arg1, uint32_t arg2, struct o_10001e70_v183 *arg3, ui
         ecx = t7;
         edx = t8;
     }
-    (game_in_file_sqStructArray_e_wrapper_a_shared_step((struct o_102b3c30_0 *)arg1, arg2, (uintptr_t)arg3, ecx, &pnx_callee_eax, &pnx_callee_edi), pnx_callee_eax);
-    t9 = ((struct o_102b3d20_0 *)arg1)->f_14 + 1u;
+    (game_in_file_sqStructArray_e_wrapper_a_shared_step((struct o_102b3be0_0 *)arg1, arg2, (uintptr_t)arg3, ecx, &pnx_callee_eax, &pnx_callee_edi), pnx_callee_eax);
+    t9 = (uint32_t)((struct o_102b3d20_0 *)arg1)->f_14 + 1u;
     ((struct o_102b3d20_0 *)arg1)->f_14 = t9;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_102b3d20(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) fn_102b3d20((uintptr_t)(uintptr_t)(a0), (a1), (struct o_10001e70_v183 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define fn_102b3d20(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) fn_102b3d20((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10001e70_v183 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

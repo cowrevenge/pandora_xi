@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ef1a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginCliinitProcStart2_100ef1a0.h"
+#include "ntTcpDLLRequestMakeMD5_101159b0.h"
 #include "NetCellFont_ReturnOneA_101152d0.h"
 #include "ntTcpDLLEnd_101152e0.h"
 #include "ntTcpDLLRequestCreateObject_10115500.h"
@@ -12,6 +13,7 @@
 
 uint32_t gcLoginCliinitProcStart2(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -73,20 +75,19 @@ uint32_t eax;
         goto L_100ef22b;
     }
     eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x100ef410u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x100ef1b3u: goto L_100ef1b3;
-    case 0x100ef20bu: goto L_100ef20b;
-    case 0x100ef22fu: goto L_100ef22f;
-    case 0x100ef24du: goto L_100ef24d;
-    case 0x100ef26au: goto L_100ef26a;
-    case 0x100ef28eu: goto L_100ef28e;
-    case 0x100ef34bu: goto L_100ef34b;
-    case 0x100ef368u: goto L_100ef368;
-    case 0x100ef380u: goto L_100ef380;
-    case 0x100ef3c0u: goto L_100ef3c0;
-    default: XI_TRAP(0x100ef1acu, "switch");
+    case 0: goto L_100ef1b3;
+    case 2: goto L_100ef20b;
+    case 4: goto L_100ef22f;
+    case 6: goto L_100ef24d;
+    case 8: goto L_100ef26a;
+    case 10: goto L_100ef28e;
+    case 12: goto L_100ef34b;
+    case 14: goto L_100ef368;
+    case 1: case 3: case 5: case 7: case 9: case 11: goto L_100ef380;
+    case 13: goto L_100ef3c0;
+    default: XI_TRAP(0x0ef1acu, "switch");
     }
     return 0;
 L_100ef1b3: ;
@@ -151,7 +152,7 @@ L_100ef26a: ;
     t24 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79504));
     *out_edx = t23;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (ntTcpDLLRequestGetWork(XI_CAST(uint32_t *, t24), t23, &pnx_callee_eax), pnx_callee_eax);
+    (ntTcpDLLRequestGetWork((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, t24)), t23, &pnx_callee_eax), pnx_callee_eax);
     t25 = (*out_edx);
     t26 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) + 1u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t26));
@@ -179,7 +180,7 @@ L_100ef28e: ;
     t20 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79504));
     *out_edx = t20;
     pnx_esp = pnx_sp0_src - 0x4u;
-    pnx_gcall_at(pnx_esp, 0x101159b0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t20), (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(in_edi));
+    ntTcpDLLRequestMakeMD5(XI_CAST(uint32_t *, t20), t19, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t21 = (*out_edx);
     t22 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) + 1u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t22));

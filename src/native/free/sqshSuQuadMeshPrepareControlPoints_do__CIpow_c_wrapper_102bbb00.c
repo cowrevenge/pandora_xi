@@ -14,7 +14,7 @@
 extern void sqshSuQuadMeshPrepareControlPoints_do__CIpow_c(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqshSuQuadMeshPrepareControlPoints_do__CIpow_c(sp, ...) (sqshSuQuadMeshPrepareControlPoints_do__CIpow_c)(__VA_ARGS__)
 #endif
-void sqshSuQuadMeshPrepareControlPoints_do__CIpow_c_wrapper(uint32_t param_1, uintptr_t param_2, uintptr_t param_3, struct o_10023290_v29 *param_4, uintptr_t param_5, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqshSuQuadMeshPrepareControlPoints_do__CIpow_c_wrapper(uint32_t param_1, uintptr_t param_2, uintptr_t param_3, struct o_10003640_1 *param_4, uintptr_t param_5, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -27,11 +27,11 @@ void sqshSuQuadMeshPrepareControlPoints_do__CIpow_c_wrapper(uint32_t param_1, ui
     *out_eax = param_5;
     *out_ecx = (uintptr_t)param_4;
     *out_edx = param_2;
-    (sqshSuQuadMeshPrepareControlPoints_do__CIpow_c(-24, 0x0u, (uintptr_t)((struct o_10023290_v29 *)(*out_ecx)), (uintptr_t)param_4, param_5, param_1, param_2, param_5, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, param_3, param_2, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    (sqshSuQuadMeshPrepareControlPoints_do__CIpow_c(-24, 0x0u, (uintptr_t)((struct o_10003640_1 *)(*out_ecx)), (uintptr_t)param_4, param_5, param_1, param_2, param_5, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, param_3, param_2, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     return;
 }
 
 #undef sqshSuQuadMeshPrepareControlPoints_do__CIpow_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshSuQuadMeshPrepareControlPoints_do__CIpow_c_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a10) sqshSuQuadMeshPrepareControlPoints_do__CIpow_c_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10023290_v29 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define sqshSuQuadMeshPrepareControlPoints_do__CIpow_c_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a10) sqshSuQuadMeshPrepareControlPoints_do__CIpow_c_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10003640_1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

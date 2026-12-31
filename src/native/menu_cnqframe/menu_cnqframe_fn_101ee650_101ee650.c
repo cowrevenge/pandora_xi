@@ -29,7 +29,7 @@ extern uintptr_t YmMenuShape_Draw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uin
 extern uintptr_t YmMenuShape_ExtraDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, float, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YmMenuShape_ExtraDraw(sp, ...) (YmMenuShape_ExtraDraw)(__VA_ARGS__)
 #endif
-uintptr_t menu_cnqframe_fn_101ee650(struct o_101ee650_0 *self, uintptr_t arg4, struct o_101ee650_2 *arg5, uintptr_t arg6, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t menu_cnqframe_fn_101ee650(struct o_101ee650_0 *self, uintptr_t arg4, struct o_101ee650_2 *arg5, uintptr_t arg6, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -109,9 +109,9 @@ L_101ee691:;
     t5 = arg5->f_14;
     *out_eax = (uint32_t)((int16_t)arg1);
     *out_edx = edx;
-    t6 = (XI_AT(-40) BlueMagicSetListMenu_do_GetHeadPosition(0u, ebp, 0x80808080u, arg6, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), t5, ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062e80_v20 *)esi), ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062e80_v20 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t6 = (XI_AT(-40) BlueMagicSetListMenu_do_GetHeadPosition(0u, ebp, 0x80808080u, arg6, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), t5, ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062ed0_v41 *)esi), ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062ed0_v41 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t7 = (*out_edx);
-    if (((struct o_10062e80_v20 *)esi) == 0)
+    if (((struct o_10062ed0_v41 *)esi) == 0)
     {
         eax = t6;
         edx = t7;
@@ -120,7 +120,7 @@ L_101ee691:;
     t8 = arg5->f_14;
     *out_eax = (uint32_t)((int16_t)arg1);
     *out_edx = t8;
-    t9 = (XI_AT(-40) BlueMagicSetListMenu_do_GetHeadPosition(0u, (uintptr_t)((struct o_10062e80_v20 *)esi), 0x80808080u, 0u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), t8, ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062e80_v20 *)esi), ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062e80_v20 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t9 = (XI_AT(-40) BlueMagicSetListMenu_do_GetHeadPosition(0u, (uintptr_t)((struct o_10062ed0_v41 *)esi), 0x80808080u, 0u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), t8, ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062ed0_v41 *)esi), ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062ed0_v41 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t10 = (*out_edx);
     *out_edx = t10;
     return t9;
@@ -130,9 +130,9 @@ L_101ee68f:;
 L_101ee6e4:;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t11 = YmMenuShape_Draw(-40, 0x0u, ebp, 0u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), 0x80808080u, ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062e80_v20 *)esi), in_fswx, ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062e80_v20 *)esi), arg6, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t11 = YmMenuShape_Draw(-40, 0x0u, ebp, 0u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), 0x80808080u, ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062ed0_v41 *)esi), in_fswx, ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062ed0_v41 *)esi), arg6, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t12 = (*out_edx);
-    if (((struct o_10062e80_v20 *)esi) == 0)
+    if (((struct o_10062ed0_v41 *)esi) == 0)
     {
         eax = t11;
         edx = t12;
@@ -142,7 +142,7 @@ L_101ee6e4:;
     edx = t12;
     *out_eax = eax;
     *out_edx = edx;
-    t13 = YmMenuShape_Draw(-40, 0x0u, (uintptr_t)((struct o_10062e80_v20 *)esi), 0u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), 0x80808080u, 0u, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062e80_v20 *)esi), in_fswx, ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062e80_v20 *)esi), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t13 = YmMenuShape_Draw(-40, 0x0u, (uintptr_t)((struct o_10062ed0_v41 *)esi), 0u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), 0x80808080u, 0u, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062ed0_v41 *)esi), in_fswx, ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062ed0_v41 *)esi), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t14 = (*out_edx);
     *out_edx = t14;
     return t13;
@@ -154,9 +154,9 @@ L_101ee71a:;
     t15 = arg5->f_14;
     *out_eax = (uint32_t)((int16_t)arg2);
     *out_edx = t15;
-    t16 = (XI_AT(-40) BlueMagicSetListMenu_do_GetHeadPosition(0u, ebp, arg6, 0x44u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), t15, ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062e80_v20 *)esi), ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062e80_v20 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t16 = (XI_AT(-40) BlueMagicSetListMenu_do_GetHeadPosition(0u, ebp, arg6, 0x44u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), t15, ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062ed0_v41 *)esi), ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062ed0_v41 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t17 = (*out_edx);
-    if (((struct o_10062e80_v20 *)esi) == 0)
+    if (((struct o_10062ed0_v41 *)esi) == 0)
     {
         eax = t16;
         edx = t17;
@@ -166,16 +166,16 @@ L_101ee71a:;
     t18 = arg5->f_14;
     *out_eax = (uint32_t)((int16_t)arg1);
     *out_edx = edx;
-    t19 = (XI_AT(-40) BlueMagicSetListMenu_do_GetHeadPosition(0u, (uintptr_t)((struct o_10062e80_v20 *)esi), arg6, 0x44u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), t18, ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062e80_v20 *)esi), ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062e80_v20 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t19 = (XI_AT(-40) BlueMagicSetListMenu_do_GetHeadPosition(0u, (uintptr_t)((struct o_10062ed0_v41 *)esi), arg6, 0x44u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), t18, ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062ed0_v41 *)esi), ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062ed0_v41 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t20 = (*out_edx);
     *out_edx = t20;
     return t19;
 L_101ee75d:;
     *out_eax = (uint32_t)((int16_t)arg1);
     *out_edx = edx;
-    t21 = YmMenuShape_ExtraDraw(-52, 0x0u, ebp, 0x3f800000u, arg6, 0x44u, 0u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), 0x3f800000u, 0u, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062e80_v20 *)esi), in_fswx, ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062e80_v20 *)esi), 0x3f800000u, 0x3f800000u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t21 = YmMenuShape_ExtraDraw(-52, 0x0u, ebp, 0x3f800000u, arg6, 0x44u, 0u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), 0x3f800000u, 0u, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062ed0_v41 *)esi), in_fswx, ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062ed0_v41 *)esi), 0x3f800000u, 0x3f800000u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t22 = (*out_edx);
-    if (((struct o_10062e80_v20 *)esi) == 0)
+    if (((struct o_10062ed0_v41 *)esi) == 0)
     {
         eax = t21;
         edx = t22;
@@ -185,7 +185,7 @@ L_101ee75d:;
         edx = t22;
         *out_eax = (uint32_t)((int16_t)arg1);
         *out_edx = edx;
-        t23 = YmMenuShape_ExtraDraw(-52, 0x0u, (uintptr_t)((struct o_10062e80_v20 *)esi), 0x3f800000u, arg6, 0x44u, 0u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), 0x3f800000u, 0u, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062e80_v20 *)esi), in_fswx, ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062e80_v20 *)esi), 0x3f800000u, 0x3f800000u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t23 = YmMenuShape_ExtraDraw(-52, 0x0u, (uintptr_t)((struct o_10062ed0_v41 *)esi), 0x3f800000u, arg6, 0x44u, 0u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), 0x3f800000u, 0u, in_ebx, in_edi, edx, (uintptr_t)((struct o_10062ed0_v41 *)esi), in_fswx, ebp, in_ebx, in_edi, (uintptr_t)((struct o_10062ed0_v41 *)esi), 0x3f800000u, 0x3f800000u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         t24 = (*out_edx);
         eax = t23;
         edx = t24;
@@ -199,4 +199,4 @@ L_101ee7a4:;
 #undef YmMenuShape_ExtraDraw
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_cnqframe_fn_101ee650(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a11) menu_cnqframe_fn_101ee650((struct o_101ee650_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_101ee650_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define menu_cnqframe_fn_101ee650(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a11) menu_cnqframe_fn_101ee650((struct o_101ee650_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_101ee650_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

@@ -50,7 +50,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
     uint32_t loc_18;
     uintptr_t loc_8;
     uintptr_t loc_c;
-    uintptr_t *t1;
+    struct o_10013ad0_v65 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -62,7 +62,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
     void *t5;
     uintptr_t t6;
     uintptr_t t7;
-    uintptr_t *t8;
+    struct o_10013ad0_v65 *t8;
     uintptr_t t9;
     switch (pnx_entry)
     {

@@ -125,7 +125,7 @@ E_1031edd1:
     t13 = xi_ld32(pnx_sp0 + (-36));
     xi_st32(XI_PTR(unsigned char *, t8) + (4), (uint32_t)(t9 - t10));
     sp2 = ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x1031ede9u, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x31ede9u, "returns from another frame");
     *out_ebx = xi_ld32(pnx_sp0 + (-32));
     *out_esi = t13;
     *out_edi = t12;

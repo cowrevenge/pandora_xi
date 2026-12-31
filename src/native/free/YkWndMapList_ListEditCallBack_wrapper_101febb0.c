@@ -29,17 +29,17 @@ uintptr_t YkWndMapList_ListEditCallBack_wrapper(uintptr_t arg1, uint32_t arg2, u
         goto L_101febe6;
     }
     *out_edx = in_edx;
-    ((XI_AT(-12) YkWndMapList_ListEditCallBack((struct o_101fd1f0_0 *)g_10663aac, arg1, 1u)), 0u);
+    ((XI_AT(-12) YkWndMapList_ListEditCallBack((struct o_101fd1f0_0 *)(*(&g_10662e98.f_c14)), arg1, 1u)), 0u);
     t1 = (uint32_t)(*out_edx);
-    t2 = g_10663ab4;
+    t2 = *(&g_10662e98.f_c1c);
     t2->f_10 = (uint8_t)1u;
     t2->f_12 = (uint8_t)1u;
-    t3 = g_10663ab4;
+    t3 = *(&g_10662e98.f_c1c);
     t3->f_11 = (uint8_t)0xffu;
     *out_edx = t1;
     return CTkMoneyCtrl_fn_10037b90(0, (uintptr_t)t3, t1, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
 L_101febe6:;
-    return (in_eax & 0xffffff00u) | (uint8_t)arg2;
+    return in_eax;
 }
 
 #undef CTkMoneyCtrl_fn_10037b90

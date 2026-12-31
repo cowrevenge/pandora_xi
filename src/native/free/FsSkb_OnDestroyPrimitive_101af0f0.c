@@ -54,9 +54,9 @@ uintptr_t FsSkb_OnDestroyPrimitive(struct o_101af0f0_0 *self, uint32_t in_edi, u
             goto L_101af104;
         }
         edx = t2;
-        if (((struct o_10001240_v326 *)g_10456a28)->f_8 != 0)
+        if (((struct o_10001240_v326 *)g_10456a28)->f_8_4 != 0)
         {
-            ecx = ((struct o_10001240_v326 *)g_10456a28)->f_8;
+            ecx = ((struct o_10001240_v326 *)g_10456a28)->f_8_4;
         }
         else
         {

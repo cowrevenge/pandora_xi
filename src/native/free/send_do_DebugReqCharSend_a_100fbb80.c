@@ -3,9 +3,8 @@
 #include "send_do_DebugReqCharSend_a_100fbb80.h"
 #include "DebugReqCharSend_100fc830.h"
 
-uint32_t send_do_DebugReqCharSend_a(struct o_100fbb80_0 *arg1, struct o_100e9590_v6 *arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t send_do_DebugReqCharSend_a(struct o_100fbb80_0 *arg1, struct o_100fbb80_1 *arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t ecx;
@@ -53,8 +52,7 @@ L_100fbbe0:;
         t1 = ((uint32_t)edx & 0xffff0000u) | ((uint8_t)edx);
         t2 = (t1 & 0xffff0000u) | ((struct o_100fbb80_v28 *)esi)->f_4;
         *out_edx = t2;
-        *out_ecx = ecx;
-        t3 = (XI_AT(-36) DebugReqCharSend(((void *)(*out_ecx)), t2, t1, edi, (uintptr_t)((void *)(*out_ecx)), eax, (uint32_t)edx, &pnx_callee_eax, out_ecx, out_edx));
+        t3 = DebugReqCharSend(((void *)(*out_ecx)), t2, t1, edi, (uintptr_t)((void *)(*out_ecx)), eax, (uint32_t)edx, &pnx_callee_eax, out_ecx, out_edx);
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -95,4 +93,4 @@ L_100fbc10:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_do_DebugReqCharSend_a(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) send_do_DebugReqCharSend_a((struct o_100fbb80_0 *)(uintptr_t)(a0), (struct o_100e9590_v6 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define send_do_DebugReqCharSend_a(a0, a1, a2, a3, a4, a5, a6, a7) send_do_DebugReqCharSend_a((struct o_100fbb80_0 *)(uintptr_t)(a0), (struct o_100fbb80_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

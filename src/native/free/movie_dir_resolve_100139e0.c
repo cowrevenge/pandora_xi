@@ -55,11 +55,11 @@ uint32_t movie_dir_resolve(struct o_100139e0_0 *self, uint32_t in_edx, uintptr_t
     uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (((uint32_t)((int16_t)self->f_4)) == 0u)
+    if (((uint32_t)((int16_t)self->f_4_2)) == 0u)
     {
         goto L_10013a25;
     }
-    eax = (uint32_t)((int16_t)self->f_4);
+    eax = (uint32_t)((int16_t)self->f_4_2);
     if (((uint32_t)eax) != 1u)
     {
         eax = ((uint32_t)eax) - 1u;
@@ -105,7 +105,7 @@ L_10013a25:;
     t6 = (uint32_t)(*out_ecx);
     t7 = (*out_edx);
     *out_ecx = t6;
-    t8 = ((uint32_t)fn_10313560((uintptr_t)(&g_10456798), (uintptr_t)(&g_10350324), 0x103u, t5, t7, out_edx));
+    t8 = ((uint32_t)fn_10313560((uintptr_t)(&g_10456798), (uintptr_t)(((struct o_10350324 *)&g_1034f7e0.f_b44)), 0x103u, t5, t7, out_edx));
     t9 = (uint32_t)(*out_ecx);
     t10 = (uint32_t)(*out_edx);
     eax = t8;
@@ -138,7 +138,7 @@ L_10013a71:;
 L_10013a5d:;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t11 = ((uint32_t)fn_10312090((uintptr_t)(&g_10456798), (uintptr_t)(&g_10350310), 0x103u, eax, (*out_edx), out_edx));
+    t11 = ((uint32_t)fn_10312090((uintptr_t)(&g_10456798), (uintptr_t)(((struct o_10350310 *)&g_1034f7e0.f_b30)), 0x103u, eax, (*out_edx), out_edx));
     t12 = (*out_ecx);
     t13 = (uint32_t)(*out_edx);
     eax = t11;

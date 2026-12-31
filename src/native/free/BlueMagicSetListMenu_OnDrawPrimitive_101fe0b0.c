@@ -155,7 +155,7 @@ L_101fe179: ;
             t18 = xi_ld32(XI_PTR(unsigned char *, ebp) + (-6));
             *out_edx = t18;
             pnx_esp = pnx_sp0_src - 0x8u;
-            (menu_bluinven_fn_101fdcc0((struct menu_bluinven *)(uintptr_t)(uintptr_t)(self), t18, t17, t18, t17, t16, (uint32_t)((uint32_t)(int8_t)xi_ld8(ebp)), 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            (menu_bluinven_fn_101fdcc0((struct menu_bluinven *)(uintptr_t)(uintptr_t)(self), t18, t17, t18, t17, t16, (uint32_t)((uint32_t)(int8_t)xi_ld8((const unsigned char *)(uintptr_t)(ebp))), 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t19 = (*out_edx);
             edx = t19;
         }
@@ -235,7 +235,7 @@ L_101fe216: ;
 L_101fe231: ;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x14u;
-                    (menu_bluinven_fn_101fdcc0((struct menu_bluinven *)(uintptr_t)(uintptr_t)(self), loc_28, loc_24, loc_20, loc_1c, loc_18, loc_1c, loc_18, pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                    (menu_bluinven_fn_101fdcc0((struct menu_bluinven *)(uintptr_t)(uintptr_t)(self), loc_28, loc_24, loc_28, loc_24, loc_20, loc_1c, loc_18, pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t33 = (*out_edx);
                     edx = t33;
                 }
@@ -259,7 +259,7 @@ L_101fe231: ;
             *out_eax = t38;
             *out_edx = t37;
             pnx_esp = pnx_sp0_src - 0x14u;
-    t39 = (uint32_t)(uintptr_t)((menu_bluinven_fn_101fdcc0((struct menu_bluinven *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t38, t37, t36, t35, t34, t35, t34, pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t39 = (uint32_t)(uintptr_t)((menu_bluinven_fn_101fdcc0((struct menu_bluinven *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t38, t37, t38, t37, t36, t35, t34, pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
             t40 = (*out_edx);
             eax = t39;
             edx = t40;

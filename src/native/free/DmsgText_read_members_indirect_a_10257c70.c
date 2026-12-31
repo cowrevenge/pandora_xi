@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "DmsgText_read_members_indirect_a_10257c70.h"
 
-uint32_t DmsgText_read_members_indirect_a(struct o_100493f0_v7 *self)
+uint32_t DmsgText_read_members_indirect_a(struct o_10028cd0_v172 *self)
 {
     uint32_t eax = self->f_4;
     if (eax != 0)
@@ -18,4 +18,4 @@ uint32_t DmsgText_read_members_indirect_a(struct o_100493f0_v7 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_read_members_indirect_a(a0) DmsgText_read_members_indirect_a((struct o_100493f0_v7 *)(uintptr_t)(a0))
+#define DmsgText_read_members_indirect_a(a0) DmsgText_read_members_indirect_a((struct o_10028cd0_v172 *)(uintptr_t)(a0))

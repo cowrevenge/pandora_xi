@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10076ff0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "getNounFromPronoun_10076ff0.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "format_hours_minutes_seconds_101c93c0.h"
+#include "ntSysGetLastTeller_100d9b00.h"
 #include "Acter_CopyNameToBuffer_10077cf0.h"
 #include "Acter_GetCurrentIdRef_10077d40.h"
 #include "Acter_GetDwordIfIdMatch_10087610.h"
@@ -35,6 +38,9 @@
 
 uint32_t getNounFromPronoun(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -372,41 +378,40 @@ E_10077048:
     }
     ecx = xi_ld16(XI_PTR(unsigned char *, eax) + (6)) - 1u;
 E_10077058:
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x100778d0u + ecx * 4u));
-    switch (t3 - XI_RD)
+    switch (ecx)
     {
-    case 0x1007705fu: goto L_1007705f;
-    case 0x100770cbu: goto L_100770cb;
-    case 0x10077114u: goto L_10077114;
-    case 0x1007712au: goto L_1007712a;
-    case 0x10077172u: goto L_10077172;
-    case 0x100771b7u: goto L_100771b7;
-    case 0x100771e1u: goto L_100771e1;
-    case 0x10077220u: goto L_10077220;
-    case 0x10077270u: goto L_10077270;
-    case 0x1007729eu: goto L_1007729e;
-    case 0x100772dau: goto L_100772da;
-    case 0x100772fbu: goto L_100772fb;
-    case 0x10077320u: goto L_10077320;
-    case 0x10077332u: goto L_10077332;
-    case 0x1007736cu: goto L_1007736c;
-    case 0x10077399u: goto L_10077399;
-    case 0x100773c8u: goto L_100773c8;
-    case 0x10077404u: goto L_10077404;
-    case 0x10077440u: goto L_10077440;
-    case 0x100774beu: goto L_100774be;
-    case 0x100774ddu: goto L_100774dd;
-    case 0x10077534u: goto L_10077534;
-    case 0x1007757au: goto L_1007757a;
-    case 0x10077599u: goto L_10077599;
-    case 0x100775dcu: goto L_100775dc;
-    case 0x10077668u: goto L_10077668;
-    case 0x100776b6u: goto L_100776b6;
-    case 0x100776cfu: goto L_100776cf;
-    case 0x10077717u: goto L_10077717;
-    case 0x1007772cu: goto L_1007772c;
-    case 0x1007777cu: goto L_1007777c;
-    default: XI_TRAP(0x10077058u, "switch");
+    case 0: goto L_1007705f;
+    case 15: goto L_100770cb;
+    case 16: goto L_10077114;
+    case 17: goto L_1007712a;
+    case 18: goto L_10077172;
+    case 19: goto L_100771b7;
+    case 20: goto L_100771e1;
+    case 21: goto L_10077220;
+    case 22: goto L_10077270;
+    case 23: goto L_1007729e;
+    case 1: goto L_100772da;
+    case 2: goto L_100772fb;
+    case 3: goto L_10077320;
+    case 4: goto L_10077332;
+    case 5: goto L_1007736c;
+    case 6: goto L_10077399;
+    case 7: goto L_100773c8;
+    case 8: goto L_10077404;
+    case 9: goto L_10077440;
+    case 10: goto L_100774be;
+    case 11: goto L_100774dd;
+    case 12: goto L_10077534;
+    case 13: goto L_1007757a;
+    case 14: goto L_10077599;
+    case 24: goto L_100775dc;
+    case 25: goto L_10077668;
+    case 26: goto L_100776b6;
+    case 27: goto L_100776cf;
+    case 28: goto L_10077717;
+    case 29: goto L_1007772c;
+    case 30: goto L_1007777c;
+    default: XI_TRAP(0x077058u, "switch");
     }
     return 0;
 L_1007705f: ;
@@ -767,7 +772,7 @@ E_10077320:
     *out_ebx = in_ebx;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x154u;
-    t88 = pnx_gcall_at(pnx_esp, 0x100e3e30u, 0x0u, 0u, 0u, 0u, 0u);
+    t88 = (ntSysGetLastTeller(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     *out_ebx = xi_ld32(pnx_sp0 + (-336));
     *out_esi = xi_ld32(pnx_sp0 + (-332));
     *out_edi = xi_ld32(pnx_sp0 + (-340));
@@ -941,7 +946,7 @@ E_10077458:
     *out_eax = eax;
     *out_edx = (uint8_t)eax;
     pnx_esp = pnx_sp0_src - 0x158u;
-    t63 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 2u, (uint32_t)(uintptr_t)((uint8_t)eax));
+    t63 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), (uint8_t)eax, 0u, pnx_esp, 2u, (uint8_t)eax, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t64 = (*out_edx);
     xi_st32(pnx_sp0 + (-348), (uint32_t)(t63));
     t65 = (uint8_t)((XI_GLOBAL(uint32_t, 0x10485640u)) >> 8u);
@@ -953,7 +958,7 @@ E_10077458:
     *out_ecx = t65;
     *out_edx = t64;
     pnx_esp = pnx_sp0_src - 0x160u;
-    t67 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 2u, (uint32_t)(uintptr_t)(t66));
+    t67 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t66, 0u, pnx_esp, 2u, t66, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t68 = (*out_ecx);
     t69 = (*out_edx);
     xi_st32(pnx_sp0 + (-356), (uint32_t)(t67));
@@ -984,7 +989,7 @@ E_10077505:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x158u;
-    t72 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 2u, (uint32_t)(uintptr_t)(loc_15c));
+    t72 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), loc_15c, 0u, pnx_esp, 2u, loc_15c, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t73 = (*out_ecx);
     t74 = (*out_edx);
     xi_st32(pnx_sp0 + (-348), (uint32_t)(t72));
@@ -1555,7 +1560,7 @@ E_100778a2:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14cu;
-        t26 = pnx_gcall_at(pnx_esp, 0x101c93c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-340))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-336))));
+        t26 = format_hours_minutes_seconds(edi, (*out_ebp), 0u, (*out_esi), pnx_esp, &pnx_callee_ecx);
         t27 = (*out_ecx);
         t28 = (*out_edx);
         xi_st32(pnx_sp0 + (-348), (uint32_t)(t26));
@@ -1579,7 +1584,7 @@ E_1007788f:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x150u;
-        t23 = pnx_gcall_at(pnx_esp, 0x101c93c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-340))));
+        t23 = format_hours_minutes_seconds(edi, (*out_ebp), 0u, (*out_esi), pnx_esp, &pnx_callee_ecx);
         t24 = (*out_ecx);
         t25 = (*out_edx);
         xi_st32(pnx_sp0 + (-348), (uint32_t)(t23));

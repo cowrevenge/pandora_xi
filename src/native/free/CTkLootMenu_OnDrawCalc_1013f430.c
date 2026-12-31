@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013f430 */
 #define XI_TYPED
 #include "CTkLootMenu_OnDrawCalc_1013f430.h"
+#include "CTkLootMenu_CTkLootMenu_DestroyMenu_1013f3a0.h"
 #include "CTkLootMenu_get_selected_item_id_1013f030.h"
 #include "CTkLoot_GetCurLootSlotNo_1013f000.h"
 
-/* not converted yet: CTkLootMenu_CTkLootMenu_DestroyMenu */
-#ifdef XI_JUDGE32
-#include "CTkLootMenu_CTkLootMenu_DestroyMenu_1013f3a0.h"
-#ifdef XI_STACK
-#define CTkLootMenu_CTkLootMenu_DestroyMenu(sp, a0, a2) ((uintptr_t)(uint32_t)(CTkLootMenu_CTkLootMenu_DestroyMenu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2)))
-#else
-#define CTkLootMenu_CTkLootMenu_DestroyMenu(sp, a0, a2) ((uintptr_t)(uint32_t)(CTkLootMenu_CTkLootMenu_DestroyMenu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2)))
-#endif
-#else
-extern uintptr_t CTkLootMenu_CTkLootMenu_DestroyMenu(uintptr_t, uintptr_t *);
-#define CTkLootMenu_CTkLootMenu_DestroyMenu(sp, ...) (CTkLootMenu_CTkLootMenu_DestroyMenu)(__VA_ARGS__)
-#endif
 uintptr_t CTkLootMenu_OnDrawCalc(struct o_1013f430_0 *self, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -58,7 +47,7 @@ uintptr_t CTkLootMenu_OnDrawCalc(struct o_1013f430_0 *self, uint32_t in_eax, uin
 L_1013f44e:;
     *out_eax = eax;
     *out_edx = edx;
-    t7 = CTkLootMenu_CTkLootMenu_DestroyMenu(-4, eax, out_edx);
+    t7 = (XI_AT(-4) CTkLootMenu_CTkLootMenu_DestroyMenu(eax, out_edx));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -66,8 +55,6 @@ L_1013f455:;
     *out_edx = edx;
     return eax;
 }
-
-#undef CTkLootMenu_CTkLootMenu_DestroyMenu
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkLootMenu_OnDrawCalc(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkLootMenu_OnDrawCalc((struct o_1013f430_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

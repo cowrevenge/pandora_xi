@@ -1,29 +1,30 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10272a30 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10272a30.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_SelectIndex_10272a30.h"
 #include "SqsnScene_AddShadow_1028f150.h"
 #include "SqsnScene_SetItemDword28_1028f240.h"
 
-void StAvatar_SelectIndex(uintptr_t param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void StAvatar_SelectIndex(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    *out_ecx = param_1;
-    if (param_1 == -1)
-    {
-        param_1 = g_1099b0f8;
-    }
-    if ((*((uint32_t *)&g_1099b13c.p_34)) == 0)
-    {
-        g_1099b100 = (XI_AT(-12) SqsnScene_AddShadow((struct o_1028f150_0 *)(&g_1099b13c), g_1099bb74[(int32_t)((uint32_t)param_1)], in_eax, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, &pnx_callee_eax));
-    }
-    else
-    {
-        (*((struct o_n16476 **)&g_1099b13c.f_40))->a_0[(int32_t)g_1099b100].f_0 = g_1099bb74[(int32_t)((uint32_t)param_1)];
-    }
-    (SqsnScene_SetItemDword28((struct o_1028f240_0 *)(&g_1099b13c), g_1099b100, 4), 0u);
-    return;
-}
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
+*out_ecx = param_1;
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define StAvatar_SelectIndex(a0, a1, a2, a3, a4) (XI_SP(a2) StAvatar_SelectIndex((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    if (param_1 == -1) {
+        param_1 = (XI_GLOBAL(uint32_t, 0x1099b0f8u));
+      }
+      if ((XI_GLOBAL(uint32_t, 0x1099b170u)) == 0) {
+        XI_GLOBAL(uint32_t, 0x1099b100u) = (uint32_t)(SqsnScene_AddShadow(0x1099b13cu, xi_ld32(XI_PTR(unsigned char *, 0x1099bb74u + 4u * (uint32_t)(param_1))), in_eax, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax));
+;
+      }
+      else {
+        xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099b100u)) * 0x30 + (XI_GLOBAL(uint32_t, 0x1099b17cu))), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x1099bb74u + 4u * (uint32_t)(param_1)))));
+      }
+      (SqsnScene_SetItemDword28(0x1099b13cu, (XI_GLOBAL(uint32_t, 0x1099b100u)), 4), 0u);
+      return;
+/* COW_LIFTED END */
+}

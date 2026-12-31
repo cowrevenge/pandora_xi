@@ -16,7 +16,7 @@
 extern uintptr_t os_version_service_pack_string(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define os_version_service_pack_string(sp, ...) (os_version_service_pack_string)(__VA_ARGS__)
 #endif
-void main_step_os_version_service_pack_string(uint32_t in_edi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void main_step_os_version_service_pack_string(uintptr_t in_edi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -43,4 +43,4 @@ void main_step_os_version_service_pack_string(uint32_t in_edi, uint32_t in_zf, u
 #undef os_version_service_pack_string
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define main_step_os_version_service_pack_string(a0, a1, a2, a3, a4, a5) (XI_SP(a2) main_step_os_version_service_pack_string((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define main_step_os_version_service_pack_string(a0, a1, a2, a3, a4, a5) (XI_SP(a2) main_step_os_version_service_pack_string((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

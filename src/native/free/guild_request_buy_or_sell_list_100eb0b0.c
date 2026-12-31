@@ -1,10 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eb0b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "guild_request_buy_or_sell_list_100eb0b0.h"
+#include "cow_net_clock_seconds_100dc080.h"
+#include "send_0x0AB_guild_buylist_100eb100.h"
+#include "send_0x0AD_guild_selllist_100eb130.h"
 #include "gcGuildGetList_shared_step_100eaeb0.h"
 
 uint32_t guild_request_buy_or_sell_list(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -36,7 +41,7 @@ L_100eb0cd: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
+    t4 = cow_net_clock_seconds();
     t5 = in_ecx;
     t6 = machine_edx;
     if (t4 - xi_ld32(XI_PTR(unsigned char *, esi) + (1028)) >= 5u)
@@ -49,11 +54,11 @@ L_100eb0cd: ;
 L_100eb0e5: ;
     if ((uint8_t)arg1 != 0u) goto L_100eb0f3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    pnx_gcall(0x100eb100u, 0x0u, 0u, 0u, 0u, 0u);
+    send_0x0AB_guild_buylist(0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return 0u;
 L_100eb0f3: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    pnx_gcall(0x100eb130u, 0x0u, 0u, 0u, 0u, 0u);
+    send_0x0AD_guild_selllist(0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return 0u;
     return 0u;
 }

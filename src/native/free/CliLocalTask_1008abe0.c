@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008abe0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CliLocalTask_1008abe0.h"
+#include "enQueSet_100ddd20.h"
 #include "CMoTask_CreateMode1_10035d90.h"
 #include "CMoTask_CreateMode2_10035d40.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
@@ -17,6 +18,7 @@
 
 uint32_t CliLocalTask(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -183,14 +185,13 @@ E_1008ac29:
     eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104807f3u));
     ecx = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x104807f3u)) - 1u;
 E_1008ac37:
-    t4 = xi_ld32(XI_PTR(unsigned char *, 0x1008aea8u + ecx * 4u));
-    switch (t4 - XI_RD)
+    switch (ecx)
     {
-    case 0x1008ac3eu: goto L_1008ac3e;
-    case 0x1008ad3cu: goto L_1008ad3c;
-    case 0x1008add1u: goto L_1008add1;
-    case 0x1008adfbu: goto L_1008adfb;
-    default: XI_TRAP(0x1008ac37u, "switch");
+    case 3: goto L_1008ac3e;
+    case 0: goto L_1008ad3c;
+    case 1: goto L_1008add1;
+    case 2: goto L_1008adfb;
+    default: XI_TRAP(0x08ac37u, "switch");
     }
     return 0;
 L_1008ac3e: ;
@@ -259,7 +260,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     xi_st8(XI_PTR(unsigned char *, esi) + (22), (uint8_t)((uint8_t)t41));
     t44 = (XI_GLOBAL(uint8_t, 0x104807f2u));
     xi_st8(XI_PTR(unsigned char *, esi) + (23), (uint8_t)((uint8_t)t44));
-    t45 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), 0x18u, 0u);
+    t45 = enQueSet(esi, 0x18u, 0u, &pnx_callee_edx);
     XI_GLOBAL(uint8_t, 0x1048098eu) = (uint8_t)(2u);
 ;
     if (!(xi_ld32(XI_PTR(unsigned char *, edi) + (288)) >> 9u & 1u))

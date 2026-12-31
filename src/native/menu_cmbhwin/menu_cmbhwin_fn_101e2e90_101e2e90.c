@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e2e90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_cmbhwin_fn_101e2e90_101e2e90.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkItemInfo_CTkItemInfo_open_or_reset_1013e260.h"
 #include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_101e27d0.h"
@@ -11,6 +12,9 @@
 
 uint32_t menu_cmbhwin_fn_101e2e90(struct menu_cmbhwin *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -67,7 +71,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t4 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x1edu);
+        t4 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x1edu, 0u, pnx_esp, 0xeu, 0x1edu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t5 = (*out_edx);
         *out_edx = t5;
         pnx_esp = pnx_sp0_src - 0x10u;

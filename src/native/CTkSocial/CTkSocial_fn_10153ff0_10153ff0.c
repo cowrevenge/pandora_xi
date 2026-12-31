@@ -23,10 +23,10 @@ void CTkSocial_fn_10153ff0(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *ou
     if ((g_10578764 & 1) == 0)
     {
         g_10578764 = (uint32_t)(g_10578764 | 1);
-        *out_eax = (TargetMenu_MessageSetCtor((struct o_10154070_0 *)(&g_105786d8), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        *out_eax = (TargetMenu_MessageSetCtor((struct o_10154070_0 *)(((struct o_105786d8 *)&g_105785c8.a_10c[0].f_4)), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         *out_eax = ((uint32_t)fn_103134c6(-8, 269828144u, (*out_eax), (*out_edx), (*out_eax), (*out_ecx), out_eax, &pnx_callee_ecx, out_edx));
     }
-    *out_eax = (uintptr_t)(&g_105786d8);
+    *out_eax = (uintptr_t)(((struct o_105786d8 *)&g_105785c8.a_10c[0].f_4));
     return;
 }
 

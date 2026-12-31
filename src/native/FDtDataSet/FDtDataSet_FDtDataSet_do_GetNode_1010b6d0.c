@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "FDtDataSet_FDtDataSet_do_GetNode_1010b6d0.h"
 #include "FDtDataSet_FDtDataSet_GetNode_1010b690.h"
-
-/* not converted yet: FDtSubSlot_set_range_wrapper_a */
-#ifdef XI_JUDGE32
 #include "FDtSubSlot_set_range_wrapper_a_101115e0.h"
-#define FDtSubSlot_set_range_wrapper_a(a0, a1, a2, a3, a4, a5) (FDtSubSlot_set_range_wrapper_a)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-extern void FDtSubSlot_set_range_wrapper_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
+
 void FDtDataSet_FDtDataSet_do_GetNode(struct o_1010b6d0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
@@ -67,7 +61,7 @@ L_1010b6d9:;
             eax = (uintptr_t)t6;
             edx = t7;
             *out_edx = edx;
-            (FDtSubSlot_set_range_wrapper_a((uintptr_t)ebx, (uintptr_t)((struct o_10018370_0 *)eax), (uintptr_t)esi, (uintptr_t)((struct o_10018370_0 *)eax), &pnx_callee_ecx, out_edx), 0u);
+            (FDtSubSlot_set_range_wrapper_a((struct o_101115e0_0 *)ebx, ((struct o_10018370_0 *)eax), (struct o_101115e0_2 *)esi, (uintptr_t)((struct o_10018370_0 *)eax), &pnx_callee_ecx, out_edx), 0u);
             t8 = (*out_edx);
             edx = t8;
         }
@@ -81,8 +75,6 @@ L_1010b6d9:;
 L_1010b71d:;
     return;
 }
-
-#undef FDtSubSlot_set_range_wrapper_a
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FDtDataSet_FDtDataSet_do_GetNode(a0, a1, a2, a3, a4) FDtDataSet_FDtDataSet_do_GetNode((struct o_1010b6d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

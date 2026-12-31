@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020bf90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMain_OpenWindow_1020bf90.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndList_SetLine_101f6700.h"
@@ -9,6 +10,9 @@
 
 uint32_t YkWndSearchMain_OpenWindow(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -91,7 +95,7 @@ E_1020bfec:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t9 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, (uint32_t)(uintptr_t)(loc_8));
+        t9 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), loc_8, 0u, pnx_esp, 0xdu, loc_8, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t10 = (*out_edx);
         *out_edx = t10;
         t11 = TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t9, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));

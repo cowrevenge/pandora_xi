@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007ec90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_groundtargetst_1007ec90.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMsgWinData_AddSystemString_10129e80.h"
 #include "FsConfig_setConfigValue_10193830.h"
 #include "config_get_value_10193850.h"
@@ -9,6 +10,9 @@
 
 uint32_t cmd_groundtargetst(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -63,7 +67,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x200u);
         xi_st32(pnx_sp0 + (-524), (uint32_t)(9u));
         *out_ecx = t11;
         pnx_esp = pnx_sp0_src - 0x204u;
-        t13 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x13fu);
+        t13 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x13fu, 0u, pnx_esp, 9u, 0x13fu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t14 = (*out_ecx);
         xi_st32(pnx_sp0 + (-520), (uint32_t)(t13));
         xi_st32(pnx_sp0 + (-524), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));
@@ -121,7 +125,7 @@ E_1007ecc4:
         xi_st32(pnx_sp0 + (-528), (uint32_t)(9u));
         *out_edx = t6;
         pnx_esp = pnx_sp0_src - 0x208u;
-        t7 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x13eu);
+        t7 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x13eu, 0u, pnx_esp, 9u, 0x13eu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t8 = (*out_edx);
         xi_st32(pnx_sp0 + (-524), (uint32_t)(t7));
         xi_st32(pnx_sp0 + (-528), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));

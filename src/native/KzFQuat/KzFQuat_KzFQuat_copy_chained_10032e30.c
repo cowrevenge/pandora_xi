@@ -20,7 +20,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
     *out_edx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    (KzFQuat_KzFQuat_from_euler(XI_CAST(struct KzFQuat *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), arg1, arg2, arg3, arg3, pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (KzFQuat_KzFQuat_from_euler(XI_CAST(struct KzFQuat *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), arg1, arg1, arg2, arg3, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t1 = (*out_edx);
     t2 = xi_ld32(pnx_sp0 + (-16));
     t3 = xi_ld32(pnx_sp0 + (-12));

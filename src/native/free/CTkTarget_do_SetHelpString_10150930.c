@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10150930.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkTarget_do_SetHelpString_10150930.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkTarget_do_SetHelpString_a_101509d0.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
 uint32_t CTkTarget_do_SetHelpString(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
@@ -61,7 +65,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_ecx = ~ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t3 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(~ecx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+        t3 = Allocator_Generic(~ecx, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         xi_st32(self + (116), (uint32_t)(t3));
@@ -86,7 +90,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t6 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(~ecx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+        t6 = Allocator_Generic(~ecx, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         xi_st32(self + (112), (uint32_t)(t6));
         eax = t6;
     }

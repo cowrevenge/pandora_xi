@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100683f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_value_assign_100683f0.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "CMoSchedularTask_Interpret_forward_helper_shared_step_100699a0.h"
 #include "ScriptMacro_AssignTyped_10068590.h"
 #include "ScriptMacro_SetDwordValue_100684f0.h"
@@ -15,6 +16,9 @@
 
 uint32_t script_value_assign(unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 unsigned af;
@@ -68,15 +72,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
     if (xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (4)) > 4u) goto L_100684c6;
     eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (4));
     esi = arg_0x4;
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x100684d0u + eax * 4u));
-    switch (t2 - XI_RD)
+    switch (eax)
     {
-    case 0x10068423u: goto L_10068423;
-    case 0x10068439u: goto L_10068439;
-    case 0x1006844fu: goto L_1006844f;
-    case 0x10068468u: goto L_10068468;
-    case 0x1006847eu: goto L_1006847e;
-    default: XI_TRAP(0x1006841cu, "switch");
+    case 0: goto L_10068423;
+    case 1: goto L_10068439;
+    case 2: goto L_1006844f;
+    case 3: goto L_10068468;
+    case 4: goto L_1006847e;
+    default: XI_TRAP(0x06841cu, "switch");
     }
     return 0;
 L_10068423: ;
@@ -140,7 +143,7 @@ L_1006847e: ;
     *out_eax = eax;
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t6 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(~ecx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t6 = Allocator_Generic(~ecx, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t7 = (*out_edx);
     arg_0x4 = (uint32_t)(t6);
     if (t6 == 0u)

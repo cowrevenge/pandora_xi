@@ -107,7 +107,7 @@ L_102b413b: ;
                 {
                     t8 = arg_0x18;
                     pnx_esp = pnx_sp0_src - 0x34u;
-                    t9 = sqshUtil_WeldVertices_shared_step(loc_18, loc_14, t8, in_edi, in_esi, pnx_st, pnx_top, 0u);
+                    t9 = sqshUtil_WeldVertices_shared_step(loc_18, loc_14, t8, in_edi, t8, pnx_st, pnx_top, 0u);
                     if ((uint8_t)t9 != 0u)
                     {
                         t10 = arg_0x8;

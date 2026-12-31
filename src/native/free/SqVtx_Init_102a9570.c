@@ -11,9 +11,9 @@ void SqVtx_Init(struct o_102a9570_0 *param_1, uintptr_t *out_eax, uintptr_t *out
     uint32_t iVar1;
     uintptr_t puVar2;
     iVar1 = 0;
-    param_1->a_0[0].f_0 = 0x10001;
-    param_1->a_0[0].f_8 = (uintptr_t)c_102a95b0;
-    param_1->a_0[0].f_c = (uintptr_t)c_102a95c0;
+    param_1->f_0 = 0x10001;
+    param_1->f_8 = (uintptr_t)c_102a95b0;
+    param_1->f_c = (uintptr_t)c_102a95c0;
     param_1->f_10 = (uintptr_t)c_102a96e0;
     param_1->f_14 = 0;
     puVar2 = (uintptr_t)(&param_1->p_54);

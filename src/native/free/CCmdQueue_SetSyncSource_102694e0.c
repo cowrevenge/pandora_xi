@@ -3,7 +3,7 @@
 #include "CCmdQueue_SetSyncSource_102694e0.h"
 #include "CCmdQueue_SetTimeAdvise_10269570.h"
 
-uint32_t CCmdQueue_SetSyncSource(struct o_102694e0_0 *self, struct o_1025cd50_v1 **arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CCmdQueue_SetSyncSource(struct o_102694e0_0 *self, struct o_n17865 **arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -129,4 +129,4 @@ uint32_t CCmdQueue_SetSyncSource(struct o_102694e0_0 *self, struct o_1025cd50_v1
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CCmdQueue_SetSyncSource(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) CCmdQueue_SetSyncSource((struct o_102694e0_0 *)(uintptr_t)(a0), (struct o_1025cd50_v1 **)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define CCmdQueue_SetSyncSource(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) CCmdQueue_SetSyncSource((struct o_102694e0_0 *)(uintptr_t)(a0), (struct o_n17865 **)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

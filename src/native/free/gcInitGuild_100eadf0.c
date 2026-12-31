@@ -3,25 +3,25 @@
 #include "gcInitGuild_100eadf0.h"
 #include "RecvPacketControl_100fc370.h"
 
-uint32_t gcInitGuild(uint32_t in_df, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t gcInitGuild(uint32_t in_df, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
     uintptr_t t13;
-    uint32_t t14;
-    uint32_t t2;
+    uintptr_t t14;
+    uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
     t1 = g_104dfd98;
     edi = g_104dfd98 + 0x19de4u;
@@ -29,7 +29,7 @@ uint32_t gcInitGuild(uint32_t in_df, uintptr_t *out_ecx, uintptr_t *out_edx)
     ecx = 0x204u;
     while (ecx)
     {
-        *((uint32_t *)edi) = eax;
+        *((uintptr_t *)edi) = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -90,9 +90,9 @@ L_100eae4c:;
     return eax;
 L_100eae63:;
     t14 = RecvPacketControl(0x86u, (uintptr_t)c_100eae80, eax);
-    return (t14 & 0xffffff00u) | (((uint8_t)t14) != 0u);
+    return ((uint32_t)t14 & 0xffffff00u) | (((uint8_t)t14) != 0u);
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcInitGuild(a0, a1, a2, a3) gcInitGuild((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define gcInitGuild(a0, a1, a2, a3) ((uint32_t)(uintptr_t)gcInitGuild((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

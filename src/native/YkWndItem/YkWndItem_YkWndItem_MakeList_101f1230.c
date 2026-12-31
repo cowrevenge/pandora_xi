@@ -797,13 +797,12 @@ E_101f15f6:
     }
     eax = xi_ld8(XI_PTR(unsigned char *, edi) + (8));
 E_101f1600:
-    t81 = xi_ld32(XI_PTR(unsigned char *, 0x101f1794u + xi_ld8(XI_PTR(unsigned char *, 0x101f17a0u + eax)) * 4u));
-    switch (t81 - XI_RD)
+    switch (eax)
     {
-    case 0x101f160fu: goto L_101f160f;
-    case 0x101f161bu: goto L_101f161b;
-    case 0x101f1620u: goto L_101f1620;
-    default: XI_TRAP(0x101f1608u, "switch");
+    case 0: case 5: case 27: goto L_101f1620;
+    case 19: goto L_101f160f;
+    case 1: case 2: case 3: case 4: case 6: case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: case 16: case 17: case 18: case 20: case 21: case 22: case 23: case 24: case 25: case 26: goto L_101f161b;
+    default: XI_TRAP(0x1f1608u, "switch");
     }
     return;
 L_101f1534: ;
@@ -1051,7 +1050,7 @@ E_101f1631:
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0x19u));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(1u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
-    *out_eax = YkWndListItem_Set(XI_CAST(unsigned char *, ebx), ebp, 1u, 0x19u, (uint32_t)(xi_ld16(edi)), edx, (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = YkWndListItem_Set(XI_CAST(unsigned char *, ebx), ebp, 1u, 0x19u, (uint32_t)(xi_ld16((const unsigned char *)(uintptr_t)(edi))), edx, (uint32_t *)(uintptr_t)(out_edx));
     t83 = (*out_ecx);
     t84 = (*out_edx);
     ecx = t83;

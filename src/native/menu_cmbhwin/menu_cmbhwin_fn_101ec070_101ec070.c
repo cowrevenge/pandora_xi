@@ -1,13 +1,15 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ec070 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ec070.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_cmbhwin_fn_101ec070_101ec070.h"
 
-void menu_cmbhwin_fn_101ec070(struct o_101ec070_0 *param_1, uint32_t param_2, struct o_100446a0_v307 *in_eax, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+void menu_cmbhwin_fn_101ec070(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_CALL((uintptr_t)in_eax->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)param_1, (uintptr_t)param_2);
-    XI_CALL((uintptr_t)(*param_1->f_58)->f_24, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_esi);
-    return;
-}
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_cmbhwin_fn_101ec070(a0, a1, a2, a3, a4, a5) menu_cmbhwin_fn_101ec070((struct o_101ec070_0 *)(uintptr_t)(a0), (a1), (struct o_100446a0_v307 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (28))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(param_2));
+      pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (88))) + (0))) + (36))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in_esi));
+      return;
+/* COW_LIFTED END */
+}

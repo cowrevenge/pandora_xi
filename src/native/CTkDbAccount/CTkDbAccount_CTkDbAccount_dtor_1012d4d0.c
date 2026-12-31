@@ -16,7 +16,7 @@ void CTkDbAccount_CTkDbAccount_dtor(uint32_t pnx_entry, struct x_CTkDbAccount *s
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10009710_1 **t1;
+    struct o_1012d4d0_v32 *t1;
     uintptr_t t10;
     struct o_10009710_1 *t11;
     uintptr_t t12;

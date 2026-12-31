@@ -4,7 +4,7 @@
 
 uint32_t cpu_detect_vendor(struct o_1000d400_0 *self, uintptr_t *out_edx)
 {
-    self->f_4 = 0u;
+    self->a_0[0].f_4 = 0u;
     *out_edx = 0u;
     return 0x46u;
     return 0u;

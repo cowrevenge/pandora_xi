@@ -41,7 +41,7 @@ void CEnumPins_dtor(struct o_10261cc0_0 *self, uint32_t in_edx, uint32_t in_esi,
     l_18 = t2;
     *out_eax = t2;
     *out_edx = in_edx;
-    t3 = XI_CALL_AT(28, (uintptr_t)(*((struct o_100030c0_v5 **)t2))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)t2)), (uintptr_t)t2);
+    t3 = XI_CALL_AT(28, (uintptr_t)(*((struct o_100030c0_v14 **)t2))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v14 **)t2)), (uintptr_t)t2);
     t4 = (*out_edx);
     l_4 = 0xffffffffu;
     ((XI_AT(24) CGenericList_dtor((struct o_10269ac0_0 *)(&self->f_18), t4, in_esi, 0, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));

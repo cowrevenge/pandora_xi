@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b9140.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeWorldPass_100b9140.h"
+#include "enQueSet_100ddd20.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
 void XiEvent_CodeWorldPass(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -55,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st16(XI_PTR(unsigned char *, eax) + (4), (uint16_t)(2u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x1cu, 0u);
+    t6 = enQueSet(eax, 0x1cu, 0u, &pnx_callee_edx);
     XI_GLOBAL(uint8_t, 0x1048557au) = (uint8_t)(1u);
 ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 2u)));
@@ -82,7 +84,7 @@ L_100b91ca: ;
     xi_st16(XI_PTR(unsigned char *, eax) + (4), (uint16_t)(0u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x1cu, 0u);
+    t11 = enQueSet(eax, 0x1cu, 0u, &pnx_callee_edx);
     XI_GLOBAL(uint8_t, 0x1048557au) = (uint8_t)(1u);
 ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 2u)));

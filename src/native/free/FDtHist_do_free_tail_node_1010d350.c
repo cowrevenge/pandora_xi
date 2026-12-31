@@ -77,7 +77,7 @@ L_1010d3bf:;
     if (((struct o_1010d350_v1 *)edi)->f_8 != 0)
     {
         eax = (uintptr_t)((struct o_1010d350_v1 *)edi)->f_8;
-        edi = (uintptr_t)((struct o_100295a0_0 *)eax);
+        edi = (uintptr_t)((struct o_1006b090_v0 *)eax);
     }
     goto L_1010d35f;
 L_1010d3ca:;

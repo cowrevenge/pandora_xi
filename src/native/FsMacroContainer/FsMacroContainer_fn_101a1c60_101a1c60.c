@@ -11,7 +11,7 @@ void FsMacroContainer_fn_101a1c60(struct o_101a1c60_0 *param_1, uint32_t param_2
         *out_eax = 0xffffffff;
         return;
     }
-    (TextInputFiles_CopyMcrEntry((uintptr_t)(&param_1->a_4[21].p_118), (uintptr_t)(&param_1->a_4[(int32_t)param_2]), (uintptr_t)(&param_1->a_4[21].p_118), out_eax), (*out_eax));
+    (TextInputFiles_CopyMcrEntry((uintptr_t)(&param_1->p_2048), (uintptr_t)(&param_1->a_4[(int32_t)param_2]), (uintptr_t)(&param_1->p_2048), out_eax), (*out_eax));
     param_1->f_21c4 = 0;
     param_1->f_21c8 = 0;
     *out_eax = 1;

@@ -17,14 +17,14 @@ uintptr_t YkWndFriendMenuLv_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    if (g_10663684 == 0)
+    if ((*(&g_10662e98.f_7ec)) == 0)
     {
-        eax = g_10663684;
+        eax = *(&g_10662e98.f_7ec);
         edx = in_edx;
     }
     else
     {
-        eax = g_10663684;
+        eax = *(&g_10662e98.f_7ec);
         if (((uint16_t)arg1) != 5u)
         {
             edx = in_edx;

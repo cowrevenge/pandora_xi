@@ -28,7 +28,7 @@ uint32_t QfInvert(void *self, struct o_10026ef0_0 *arg1, uintptr_t in_edx, uintp
     double d7;
     double d8;
     double d9;
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -74,12 +74,12 @@ L_1027b03e:;
     t15 = (*out_edx);
     *out_ecx = (uintptr_t)t14;
     *out_edx = t15;
-    t16 = ((XI_AT(-36) Sq_PrintFloat4Indented(0u, ((void *)(*out_ecx)), (struct o_1000be50_v41 *)arg1, 0u, eax, (*out_edx), 0u, out_ecx, out_edx)), 0u);
+    t16 = ((XI_AT(-36) Sq_PrintFloat4Indented(0u, ((void *)(*out_ecx)), (uintptr_t)arg1, 0u, eax, (*out_edx), 0u, out_ecx, out_edx)), 0u);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     (SqQuat_SetIdentity((struct o_1000f790_1 *)arg1), 0u);
     return 0u;
-    return eax;
+    return (uint32_t)eax;
 }
 
 #undef sq_debug_printf

@@ -3,7 +3,7 @@
 #include "LobbyThread_forward_indirect_a_shared_step_102469c0.h"
 #include "operator_delete_10311bf0.h"
 
-void LobbyThread_forward_indirect_a_shared_step(struct o_1010c990_v324 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void LobbyThread_forward_indirect_a_shared_step(struct o_1010c990_v323 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -53,4 +53,4 @@ void LobbyThread_forward_indirect_a_shared_step(struct o_1010c990_v324 *self, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define LobbyThread_forward_indirect_a_shared_step(a0, a1, a2, a3, a4) (XI_SP(a2) LobbyThread_forward_indirect_a_shared_step((struct o_1010c990_v324 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define LobbyThread_forward_indirect_a_shared_step(a0, a1, a2, a3, a4) (XI_SP(a2) LobbyThread_forward_indirect_a_shared_step((struct o_1010c990_v323 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

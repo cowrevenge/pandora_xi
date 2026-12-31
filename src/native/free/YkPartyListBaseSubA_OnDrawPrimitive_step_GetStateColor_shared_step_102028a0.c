@@ -24,7 +24,7 @@ uint32_t YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step(uint
 #define l_54 (*(uint32_t *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(uint32_t *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_n17112 *)(uintptr_t)(xi_my + (-72)))
+#define l_48 (*(struct o_n18489 *)(uintptr_t)(xi_my + (-72)))
 #else
     uintptr_t l_60;
     uintptr_t l_5c;
@@ -32,11 +32,11 @@ uint32_t YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step(uint
     uint32_t l_54;
     uint32_t l_50;
     uintptr_t l_4c;
-    struct o_n17112 l_48;
+    struct o_n18489 l_48;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t eax = 0u;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     uintptr_t edi;
     l_4c = in_edi;
@@ -45,7 +45,7 @@ uint32_t YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step(uint
     ecx = 0x12u;
     while (ecx)
     {
-        *((uint32_t *)edi) = eax;
+        ((struct o_10072610_v134 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

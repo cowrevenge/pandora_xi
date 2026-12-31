@@ -38,12 +38,12 @@ uint32_t CBaseFilter_SetSyncSource(uint32_t pnx_entry, void *self, struct o_1000
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
-    struct o_100030c0_v5 *t8;
+    struct o_100030c0_v14 *t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -56,7 +56,7 @@ uint32_t CBaseFilter_SetSyncSource(uint32_t pnx_entry, void *self, struct o_1000
             *out_esi = l_14;
             goto E_102613fa;
         case 2:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -69,7 +69,7 @@ uint32_t CBaseFilter_SetSyncSource(uint32_t pnx_entry, void *self, struct o_1000
             *out_esi = l_14;
             goto E_10261400;
         case 3:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -82,7 +82,7 @@ uint32_t CBaseFilter_SetSyncSource(uint32_t pnx_entry, void *self, struct o_1000
             *out_esi = l_14;
             goto E_10261407;
         case 4:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -147,11 +147,11 @@ E_10261400:;
     {
         eax = (uintptr_t)((struct o_102613c0_v50 *)edi)->f_c;
     E_10261407:;
-        l_1c = (uintptr_t)((struct o_100030c0_v5 **)eax);
-        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
+        l_1c = (uintptr_t)((struct o_100030c0_v14 **)eax);
+        *out_eax = (uintptr_t)((struct o_100030c0_v14 **)eax);
         *out_edx = edx;
-        t8 = *((struct o_100030c0_v5 **)eax);
-        t9 = XI_CALL_AT(-24, (uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t8, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t8 = *((struct o_100030c0_v14 **)eax);
+        t9 = XI_CALL_AT(-24, (uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t8, (uintptr_t)((struct o_100030c0_v14 **)eax));
         t10 = (*out_ecx);
         t11 = (uint32_t)(*out_edx);
         eax = t9;

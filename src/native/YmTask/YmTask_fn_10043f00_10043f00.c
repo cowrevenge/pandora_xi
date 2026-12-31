@@ -3,7 +3,7 @@
 #include "YmTask_fn_10043f00_10043f00.h"
 #include "VBPool_Insert_1006b120.h"
 
-uintptr_t YmTask_fn_10043f00(struct o_10043f00_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YmTask_fn_10043f00(struct o_10043f00_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t eax;
@@ -12,7 +12,7 @@ uintptr_t YmTask_fn_10043f00(struct o_10043f00_0 *self, uint32_t in_eax, uintptr
     uintptr_t esi;
     uint32_t t1;
     uintptr_t t2;
-    struct o_100030c0_v5 **t3;
+    struct o_100030c0_v14 **t3;
     uintptr_t t4;
     uintptr_t t5;
     eax = in_eax;
@@ -55,4 +55,4 @@ L_10043f0a:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_fn_10043f00(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) YmTask_fn_10043f00((struct o_10043f00_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define YmTask_fn_10043f00(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) YmTask_fn_10043f00((struct o_10043f00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

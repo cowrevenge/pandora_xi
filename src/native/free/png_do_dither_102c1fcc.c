@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "png_do_dither_102c1fcc.h"
 
-void png_do_dither(uint32_t pnx_entry, uintptr_t self, uint8_t *arg4, uint8_t *arg3, uintptr_t in_eax, uintptr_t in_ecx, struct o_10019250_0 *in_edi, struct o_100bdc50_v229 *in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
+void png_do_dither(uint32_t pnx_entry, uintptr_t self, uint8_t *arg4, uint8_t *arg3, uintptr_t in_eax, uintptr_t in_ecx, struct o_10019250_0 *in_edi, struct o_100e5e80_8 *in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     uint32_t l_14;
     uint32_t l_10;
@@ -16,7 +16,7 @@ void png_do_dither(uint32_t pnx_entry, uintptr_t self, uint8_t *arg4, uint8_t *a
     uintptr_t loc_8;
     uintptr_t t1;
     uint32_t t10;
-    struct o_100bdc50_v229 *t11;
+    struct o_100e5e80_8 *t11;
     uintptr_t t12;
     uint32_t t13;
     uint32_t t14;
@@ -27,7 +27,7 @@ void png_do_dither(uint32_t pnx_entry, uintptr_t self, uint8_t *arg4, uint8_t *a
     uint32_t t19;
     uint32_t t2;
     uint32_t t20;
-    struct o_100bdc50_v229 *t3;
+    struct o_100e5e80_8 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
@@ -281,7 +281,7 @@ E_102c1fe9:;
         goto L_102c2056;
     }
 E_102c1fef:;
-    t3 = ((struct o_100bdc50_v229 *)arg_0x8);
+    t3 = ((struct o_100e5e80_8 *)arg_0x8);
     arg_0x8 = (uintptr_t)t3;
     if (eax == 0)
     {
@@ -339,7 +339,7 @@ E_102c2061:;
         goto L_102c20af;
     }
 E_102c2067:;
-    t11 = ((struct o_100bdc50_v229 *)arg_0x8);
+    t11 = ((struct o_100e5e80_8 *)arg_0x8);
     arg_0x8 = (uintptr_t)t11;
     if (eax == 0)
     {
@@ -382,7 +382,7 @@ E_102c20af:;
                 {
                     goto L_102c20d4;
                 }
-                ecx = (uintptr_t)((struct o_100bdc50_v229 *)arg_0x8);
+                ecx = (uintptr_t)((struct o_100e5e80_8 *)arg_0x8);
             L_102c20c8:;
             E_102c20c8:;
                 *((uint8_t *)ecx) = (uint8_t)arg4[*((uint8_t *)ecx)];
@@ -399,4 +399,4 @@ E_102c20af:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_do_dither(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) png_do_dither(((a0) == 0x102c1fe3u ? 1u : (a0) == 0x102c1fe9u ? 2u : (a0) == 0x102c1fefu ? 3u : (a0) == 0x102c1ff9u ? 4u : (a0) == 0x102c2001u ? 5u : (a0) == 0x102c2034u ? 6u : (a0) == 0x102c2037u ? 7u : (a0) == 0x102c2056u ? 8u : (a0) == 0x102c205bu ? 9u : (a0) == 0x102c2061u ? 10u : (a0) == 0x102c2067u ? 11u : (a0) == 0x102c2071u ? 12u : (a0) == 0x102c2079u ? 13u : (a0) == 0x102c20adu ? 14u : (a0) == 0x102c20afu ? 15u : (a0) == 0x102c20b4u ? 16u : (a0) == 0x102c20bbu ? 17u : (a0) == 0x102c20c1u ? 18u : (a0) == 0x102c20c8u ? 19u : (a0) == 0x102c20d4u ? 20u : 0u), (uintptr_t)(uintptr_t)(a1), (uint8_t *)(uintptr_t)(a2), (uint8_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10019250_0 *)(uintptr_t)(a6), (struct o_100bdc50_v229 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))
+#define png_do_dither(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) png_do_dither(((a0) == 0x102c1fe3u ? 1u : (a0) == 0x102c1fe9u ? 2u : (a0) == 0x102c1fefu ? 3u : (a0) == 0x102c1ff9u ? 4u : (a0) == 0x102c2001u ? 5u : (a0) == 0x102c2034u ? 6u : (a0) == 0x102c2037u ? 7u : (a0) == 0x102c2056u ? 8u : (a0) == 0x102c205bu ? 9u : (a0) == 0x102c2061u ? 10u : (a0) == 0x102c2067u ? 11u : (a0) == 0x102c2071u ? 12u : (a0) == 0x102c2079u ? 13u : (a0) == 0x102c20adu ? 14u : (a0) == 0x102c20afu ? 15u : (a0) == 0x102c20b4u ? 16u : (a0) == 0x102c20bbu ? 17u : (a0) == 0x102c20c1u ? 18u : (a0) == 0x102c20c8u ? 19u : (a0) == 0x102c20d4u ? 20u : 0u), (uintptr_t)(uintptr_t)(a1), (uint8_t *)(uintptr_t)(a2), (uint8_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10019250_0 *)(uintptr_t)(a6), (struct o_100e5e80_8 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))

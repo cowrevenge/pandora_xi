@@ -2,8 +2,14 @@
 #define XI_TYPED
 #include "XiEvent_CodeGetCameraPos_100bb9c0.h"
 #include "XiEvent_setwork_100af310.h"
-#include "camera_manager_get_current_camera_10015250.h"
 
+/* not converted yet: camera_manager_get_current_camera */
+#ifdef XI_JUDGE32
+#include "camera_manager_get_current_camera_10015250.h"
+#define camera_manager_get_current_camera(a0) (camera_manager_get_current_camera)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void camera_manager_get_current_camera(uintptr_t *);
+#endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -161,6 +167,7 @@ L_100bba1b:;
     goto L_100bba51;
 }
 
+#undef camera_manager_get_current_camera
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

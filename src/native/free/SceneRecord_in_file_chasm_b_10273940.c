@@ -53,13 +53,13 @@ L_1027398a: ;
                 t2 = edi + xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) + 8u;
                 *out_ecx = t2;
                 pnx_esp = pnx_sp0_src - 0x8u;
-                Chn_ReleaseIfSet(XI_CAST(uint32_t *, t2), eax, (pnx_esp - 0x8u), t2, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                Chn_ReleaseIfSet((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, t2)), (pnx_esp - 0x8u), t2, (uint32_t *)(uintptr_t)(t2), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t3 = (*out_ecx);
                 t4 = edi + xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) + 0x70u;
                 *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
                 t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
                 pnx_esp = pnx_sp0_src - 0x10u;
-                Chn_ReleaseIfSet(XI_CAST(uint32_t *, t4), eax, (pnx_esp - 0x8u), t4, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                Chn_ReleaseIfSet((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, t4)), (pnx_esp - 0x8u), t4, (uint32_t *)(uintptr_t)(t4), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t6 = (*out_edx);
                 if ((int32_t)(ebx + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (24)))
                 {

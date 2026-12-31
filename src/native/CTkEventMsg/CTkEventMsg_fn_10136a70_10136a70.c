@@ -1,50 +1,62 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10136a70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10136a70 */
+#define XI_TYPED
 #include "CTkEventMsg_fn_10136a70_10136a70.h"
-#include "CTkEventMsg_OnInitialUpdatePrimitive_10136450.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 
-uint32_t CTkEventMsg_fn_10136a70(struct CTkEventMsg *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CTkEventMsg_OnInitialUpdatePrimitive */
+#ifdef XI_JUDGE32
+#include "CTkEventMsg_OnInitialUpdatePrimitive_10136450.h"
+#ifdef XI_STACK
+#define CTkEventMsg_OnInitialUpdatePrimitive(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) (CTkEventMsg_OnInitialUpdatePrimitive)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+#define CTkEventMsg_OnInitialUpdatePrimitive(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) (CTkEventMsg_OnInitialUpdatePrimitive)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#endif
+#else
+extern void CTkEventMsg_OnInitialUpdatePrimitive(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkEventMsg_OnInitialUpdatePrimitive(sp, ...) (CTkEventMsg_OnInitialUpdatePrimitive)(__VA_ARGS__)
+#endif
+uint32_t CTkEventMsg_fn_10136a70(struct o_10136a70_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    struct o_10136a70_v13 *t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkEventMsg_OnInitialUpdatePrimitive(XI_PTRP(unsigned char *, self), 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    t1 = (CTkEventMsg_OnInitialUpdatePrimitive(-8, (uintptr_t)self, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if ((XI_GLOBAL(uint8_t, 0x10485a70u)) == 1u)
+    if (g_10485a70.f_0_1 == 1u)
     {
-        eax = t1 & 0xffffff00u;
-        ecx = (t2 & 0xffffff00u) | 1u;
+        eax = (uint32_t)t1 & 0xffffff00u;
+        ecx = ((uint32_t)t2 & 0xffffff00u) | 1u;
     }
     else
     {
-        eax = t1 & 0xffffff00u;
-        ecx = (t2 & 0xffffff00u) | 1u;
-        xi_st8(XI_PTR(unsigned char *, (self->field_0x8)) + (132), (uint8_t)((uint8_t)eax));
+        eax = (uint32_t)t1 & 0xffffff00u;
+        ecx = ((uint32_t)t2 & 0xffffff00u) | 1u;
+        self->f_8->f_84 = (uint8_t)((uint8_t)eax);
     }
-    t4 = (self->field_0x8);
-    xi_st8(XI_PTR(unsigned char *, t4) + (134), (uint8_t)((uint8_t)eax));
-    xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))) + (135), (uint8_t)((uint8_t)ecx));
-    *out_edx = t4;
-    t5 = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_eax), pnx_callee_eax);
+    t4 = self->f_8;
+    t4->f_86 = (uint8_t)((uint8_t)eax);
+    ((struct o_100088f0_v37 *)(*(&g_104e1958.a_0[0].f_3f4)))->f_87 = (uint8_t)((uint8_t)ecx);
+    *out_edx = (uintptr_t)t4;
+    t5 = *(&g_104e1958.a_0[0].f_3f4);
+    t6 = (CTkObList_GetHeadPosition((uint32_t *)(&self->p_14), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t7 = (*out_edx);
-    self->field_0x58 = (uint32_t)(t6);
-;
+    self->f_58 = t6;
     *out_edx = t7;
     return t6;
 }
+
+#undef CTkEventMsg_OnInitialUpdatePrimitive
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkEventMsg_fn_10136a70(a0, a1, a2, a3, a4) (XI_SP(a2) CTkEventMsg_fn_10136a70((struct o_10136a70_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -1,80 +1,79 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a1a20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a1a20 */
+#define XI_TYPED
 #include "FsMacroContainer_file_name_for_kind_101a1a20.h"
 #include "FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v_101b9f20.h"
 #include "TextInputFiles_McrEntryCtor_101a16e0.h"
 
-uint32_t FsMacroContainer_file_name_for_kind(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t FsMacroContainer_file_name_for_kind(struct o_101a1a20_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     edx = in_edx;
     ebx = 0x14u;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
-L_101a1a2d: ;
+    edi = (uintptr_t)(&self->a_4[0]);
+L_101a1a2d:;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (TextInputFiles_McrEntryCtor(edi, out_eax), (*out_eax));
-    t1 = (*out_edx);
+    (TextInputFiles_McrEntryCtor((struct o_101a16e0_0 *)((struct o_101a1a20_v2 *)edi), out_eax), (*out_eax));
+    t1 = (uint32_t)(*out_edx);
     if (ebx != 1u)
     {
         edx = t1;
         ebx = ebx - 1u;
-        edi = edi + 0x17cu;
+        edi = (uintptr_t)((((struct o_101a1a20_v2 *)edi) + (1)));
         goto L_101a1a2d;
     }
     edx = t1;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    (TextInputFiles_McrEntryCtor((uint32_t)(uintptr_t)(self + 0x2048u), out_eax), (*out_eax));
-    t2 = (*out_edx);
-    (TextInputFiles_McrEntryCtor((uint32_t)(uintptr_t)(self + 0x21d0u), out_eax), (*out_eax));
-    xi_st32(self + (0), (uint32_t)(0x103372f4u));
-    xi_st32(self + (7604), (uint32_t)(0u));
-    xi_st32(self + (7608), (uint32_t)(0u));
-    xi_st32(self + (7612), (uint32_t)(0u));
-    xi_st32(self + (7616), (uint32_t)(0u));
-    xi_st8(self + (7620), (uint8_t)(0u));
-    xi_st8(self + (7621), (uint8_t)(0u));
-    xi_st8(self + (9052), (uint8_t)(0u));
-    xi_st8(self + (9053), (uint8_t)(0u));
-    xi_st8(self + (9054), (uint8_t)(0u));
-    xi_st8(self + (9055), (uint8_t)(0u));
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1dc6u);
+    (TextInputFiles_McrEntryCtor((struct o_101a16e0_0 *)(&self->f_2048), out_eax), (*out_eax));
+    t2 = (uint32_t)(*out_edx);
+    (TextInputFiles_McrEntryCtor((struct o_101a16e0_0 *)(&self->f_21d0), out_eax), (*out_eax));
+    self->f_0 = (uintptr_t)c_103372f4;
+    self->f_1db4 = 0u;
+    self->f_1db8 = 0u;
+    self->f_1dbc = 0u;
+    self->f_1dc0 = 0u;
+    self->f_1dc4 = (uint8_t)0u;
+    self->f_1dc5 = (uint8_t)0u;
+    self->f_235c = (uint8_t)0u;
+    self->f_235d = (uint8_t)0u;
+    self->f_235e = (uint8_t)0u;
+    self->f_235f = (uint8_t)0u;
+    eax = (uintptr_t)(&self->p_1dc6);
     ecx = 0x28u;
-L_101a1aa6: ;
-    xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)(0u));
-    if (ecx != 1u)
+L_101a1aa6:;
+    ((struct o_1018dcb0_v2 *)eax)->f_0 = (uint8_t)0u;
+    if (((uint32_t)ecx) != 1u)
     {
-        eax = eax + 0x10u;
-        ecx = ecx - 1u;
+        eax = (uintptr_t)((((struct o_1018dcb0_v2 *)eax) + (1)));
+        ecx = ((uint32_t)ecx) - 1u;
         goto L_101a1aa6;
     }
-    eax = eax + 0x10u;
-    if ((XI_GLOBAL(uint32_t, 0x10662db0u)) != 0u)
+    eax = (uintptr_t)((((struct o_1018dcb0_v2 *)eax) + (1)));
+    if (g_10662db0 != 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x10662db0u));
+        ecx = (uintptr_t)g_10662db0;
         *out_eax = eax;
-        *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1dbcu);
-        pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = (uint32_t)(uintptr_t)((FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1dbcu), 4u, 0x101a23d0u, (uint32_t)(uintptr_t)(self), 1u, 1u, 0x1037aa40u, 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+        *out_edx = (uintptr_t)(&self->f_1dbc);
+        t3 = ((XI_AT(-48) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)((struct o_1018d640_v6 *)ecx), (uintptr_t)(&self->f_1dbc), 4u, (uintptr_t)c_101a23d0, (uintptr_t)self, 1u, 1u, (uintptr_t)(&g_1037aa40), 0u, out_eax, out_edx)), (*out_eax));
         t4 = (*out_edx);
         *out_edx = t4;
-        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), (uint32_t)(uintptr_t)(self + 0x1dc6u), 0x140u, 0x101a2410u, (uint32_t)(uintptr_t)(self), 1u, 1u, 0x1037aa38u, 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        ((XI_AT(-48) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)g_10662db0, (uintptr_t)(&self->p_1dc6), 0x140u, (uintptr_t)c_101a2410, (uintptr_t)self, 1u, 1u, (uintptr_t)(&g_1037aa38), 0u, out_eax, out_edx)), (*out_eax));
         t5 = (*out_edx);
-        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), (uint32_t)(uintptr_t)(self + 0x1f06u), 0x140u, 0x101a2440u, (uint32_t)(uintptr_t)(self), 1u, 1u, 0x1037aa2cu, 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        ((XI_AT(-48) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)g_10662db0, (uintptr_t)(&self->p_1f06), 0x140u, (uintptr_t)c_101a2440, (uintptr_t)self, 1u, 1u, (uintptr_t)(&g_1037aa2c), 0u, out_eax, out_edx)), (uint32_t)(*out_eax));
     }
-    xi_st32(self + (8644), (uint32_t)(0xffffffffu));
-    return (uint32_t)(uintptr_t)(self);
+    self->f_21c4 = 0xffffffffu;
+    return (uintptr_t)self;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMacroContainer_file_name_for_kind(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) FsMacroContainer_file_name_for_kind((struct o_101a1a20_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

@@ -9,16 +9,16 @@ uintptr_t YkWndBank_free_list(struct o_101dc1d0_0 *self, uintptr_t in_edx, uintp
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
     uintptr_t t1;
-    if (self->f_54 == 0)
+    if (self->a_0[0].f_54 == 0)
     {
-        eax = self->f_54;
+        eax = self->a_0[0].f_54;
     }
     else
     {
-        eax = self->f_54;
+        eax = self->a_0[0].f_54;
         *out_eax = eax;
         t1 = (XI_AT(-12) operator_delete(eax, out_eax, &pnx_callee_ecx));
-        self->f_54 = 0u;
+        self->a_0[0].f_54 = 0u;
         eax = t1;
     }
     return eax;

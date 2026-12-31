@@ -42,7 +42,7 @@ void TargetMenuSubB_get_second_text_raw(uint32_t pnx_entry, struct o_10154d00_1 
             break;
     }
 E_10154d00:;
-    if (self->f_4 != 0)
+    if (self->a_4[0] != 0)
     {
         goto L_10154d0c;
     }
@@ -51,7 +51,7 @@ E_10154d07:;
     return;
 L_10154d0c:;
 E_10154d0c:;
-    t1 = self->f_18;
+    t1 = self->a_4[5];
     *out_eax = arg2;
     *out_edx = arg3;
     t2 = ((uint32_t)TargetMenuSubB_do_IsTypeOne(-24, arg4, t1, arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, out_ecx, out_edx));

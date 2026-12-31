@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e3400.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcChatStdSend_100e3400.h"
+#include "enQueSet_100ddd20.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 #include "gcGroupNumGet_100e8f70.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
@@ -8,6 +9,7 @@
 
 uint32_t gcChatStdSend(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -55,13 +57,12 @@ unsigned af;
         edx = in_edx;
         goto L_100e34d4;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x100e3548u + xi_ld8(XI_PTR(unsigned char *, 0x100e3554u + (uint8_t)arg1 - 4u)) * 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)((uint8_t)arg1 - 4u))
     {
-    case 0x100e3453u: ecx = xi_ld8(XI_PTR(unsigned char *, 0x100e3554u + (uint8_t)arg1 - 4u)); goto L_100e3453;
-    case 0x100e347eu: ecx = xi_ld8(XI_PTR(unsigned char *, 0x100e3554u + (uint8_t)arg1 - 4u)); goto L_100e347e;
-    case 0x100e34d4u: eax = (uint8_t)arg1 - 4u; ecx = xi_ld8(XI_PTR(unsigned char *, 0x100e3554u + (uint8_t)arg1 - 4u)); edx = in_edx; goto L_100e34d4;
-    default: XI_TRAP(0x100e344cu, "switch");
+    case 0: ecx = 0u; goto L_100e3453;
+    case 1: case 23: case 26: ecx = 1u; goto L_100e347e;
+    case 2: case 3: case 4: case 5: case 6: case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: case 16: case 17: case 18: case 19: case 20: case 21: case 22: case 24: case 25: eax = (uint8_t)arg1 - 4u; ecx = 2u; edx = in_edx; goto L_100e34d4;
+    default: XI_TRAP(0x0e344cu, "switch");
     }
     return 0;
 L_100e3453: ;
@@ -191,7 +192,7 @@ L_100e34f4: ;
     xi_st32(pnx_sp0 + (-112), (uint32_t)(edx));
     *out_eax = eax - 1u;
     pnx_esp = pnx_sp0_src - 0x64u;
-    t14 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edx), 8u, (uint32_t)(uintptr_t)(eax - 1u));
+    t14 = enQueSet(edx, 8u, eax - 1u, &pnx_callee_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-92));
     *out_esi = xi_ld32(pnx_sp0 + (-96));
     *out_edi = xi_ld32(pnx_sp0 + (-100));

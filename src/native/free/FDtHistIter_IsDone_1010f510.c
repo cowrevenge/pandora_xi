@@ -1,15 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010f510.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010f510 */
+#define XI_TYPED
 #include "FDtHistIter_IsDone_1010f510.h"
 #include "FDtNodeSlotIter_IsDone_10112420.h"
 
-void FDtHistIter_IsDone(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FDtHistIter_IsDone(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_10112420_1010f510((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(in_eax));
+    FDtNodeSlotIter_IsDone((struct o_10112420_0 *)((struct o_1010f510_1 *)(*out_ecx)), in_eax);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtHistIter_IsDone(a0, a1, a2) FDtHistIter_IsDone((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

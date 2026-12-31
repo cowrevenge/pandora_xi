@@ -19,11 +19,11 @@ uintptr_t FaqWndMainW__InputCB_shared_step(struct o_10109540_0 *self, uintptr_t 
         goto L_1010955d;
     }
     eax = (uintptr_t)self->f_4;
-    if (((struct o_10109540_v0 *)eax)->f_4 == 0)
+    if (((struct o_101094d0_1 *)eax)->a_0[1].f_0 == 0)
     {
         goto L_1010955d;
     }
-    edi = ((struct o_10109540_v0 *)eax)->f_4;
+    edi = ((struct o_101094d0_1 *)eax)->a_0[1].f_0;
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;

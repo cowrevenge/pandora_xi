@@ -10,7 +10,7 @@ void send_0x0F2_submapchange_wrapper(struct o_10178790_0 *param_1, uintptr_t in_
     uintptr_t iVar1;
     if (g_10376ee8.f_0_4 == '\0')
     {
-        iVar1 = param_1->f_17c;
+        iVar1 = param_1->a_4c[76];
         if ((uint32_t)iVar1 < 1)
         {
             iVar1 = 0;

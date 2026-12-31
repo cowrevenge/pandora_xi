@@ -12,7 +12,7 @@ extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 void gcLogin_set_character_name(struct o_100fa150_0 *arg1, uintptr_t arg2, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t t1;
-    t1 = ((uint32_t)fn_10312090((uintptr_t)(&arg1->p_3c3a4), arg2, 0x10u, arg2, (*out_edx), out_edx));
+    t1 = ((uint32_t)fn_10312090((uintptr_t)(&arg1->a_3c394[4]), arg2, 0x10u, arg2, (*out_edx), out_edx));
     arg1->f_3c439 = (uint8_t)1u;
     return;
 }

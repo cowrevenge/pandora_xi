@@ -6,12 +6,12 @@
 void sqmoChannelMotion_logic_small(void *in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
-    struct o_1000b3f0_v38 *t1;
+    struct o_10071d80_3 *t1;
     uintptr_t t2;
     t1 = ((struct o_102960a0_2 *)arg_0x4)->f_28;
     t2 = (uintptr_t)((struct o_102960a0_2 *)arg_0x4);
     arg_0x4 = (uintptr_t)t1;
-    (XI_AT(0) SqgxVertexShaderRelease_forward_indirect(in_edx, (uintptr_t)t1, (uintptr_t)((struct o_1000b3f0_v38 *)arg_0x4)));
+    (XI_AT(0) SqgxVertexShaderRelease_forward_indirect(in_edx, (uintptr_t)t1, (uintptr_t)((struct o_10071d80_3 *)arg_0x4)));
     return;
 }
 

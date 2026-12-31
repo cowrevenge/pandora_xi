@@ -1,9 +1,21 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026d771 */
 #define XI_TYPED
 #include "ntTcpServerInit_step_nt_queue_push_1026d771.h"
-#include "nt_queue_push_1026d1d4.h"
+#include "ntTcpServerInit_do_perror_fragment_1026ccc5.h"
 #include "perror_fragment_10316dab.h"
 
+/* not converted yet: nt_queue_push */
+#ifdef XI_JUDGE32
+#include "nt_queue_push_1026d1d4.h"
+#ifdef XI_STACK
+#define nt_queue_push(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (nt_queue_push)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16))
+#else
+#define nt_queue_push(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (nt_queue_push)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16))
+#endif
+#else
+extern void nt_queue_push(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define nt_queue_push(sp, ...) (nt_queue_push)(__VA_ARGS__)
+#endif
 void ntTcpServerInit_step_nt_queue_push(uint32_t arg4, uint32_t arg5, uint32_t arg6, struct o_1026d771_3 *arg1, uint32_t arg3, uint32_t in_ebp, uintptr_t in_edx, uintptr_t arg_0x8, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_ebp, uintptr_t *out_edx, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
     XI_ENTER
@@ -37,7 +49,7 @@ void ntTcpServerInit_step_nt_queue_push(uint32_t arg4, uint32_t arg5, uint32_t a
     uint32_t loc_18;
     uint32_t loc_1c;
     uint32_t loc_4;
-    uintptr_t t1;
+    struct o_1026d771_v9 *t1;
     uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
@@ -69,9 +81,9 @@ L_1026d7a0:;
     }
     ecx = loc_18;
     l_20 = 0u;
-    t1 = (uintptr_t)(&arg1->a_0[(int32_t)loc_18]);
-    l_24 = t1;
-    XI_CALL_AT(40, (uintptr_t)c_1026ccc5, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)loc_1c);
+    t1 = &arg1->a_0[(int32_t)loc_18];
+    l_24 = (uintptr_t)t1;
+    (XI_AT(40) ntTcpServerInit_do_perror_fragment((struct o_1026ccc5_0 *)t1, 0u, (uint32_t)(*out_ebp)));
     t2 = arg_0x8;
     l_14.f_0 = t2;
     *((uint32_t *)&l_14.p_4) = arg4;
@@ -85,10 +97,10 @@ L_1026d7ea:;
         goto L_1026d823;
     }
     l_20 = (uintptr_t)(&l_14);
-    t3 = (struct o_1026d771_t3 *)(&arg1->a_0[(int32_t)l_18].p_803c);
+    t3 = (struct o_1026d771_t3 *)(&arg1->a_0[(int32_t)l_18].f_803c);
     l_24 = (uintptr_t)t3;
     *out_edx = (uintptr_t)t3;
-    ((XI_AT(-40) nt_queue_push((void *)arg1, (uintptr_t)t3, (struct o_101d31e0_0 *)(&l_14), 0u, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), pnx_callee_eax);
+    (nt_queue_push(-40, (uintptr_t)arg1, (uintptr_t)t3, (uintptr_t)(&l_14), 0u, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
     t4 = (*out_edx);
     t5 = arg4 + (uint32_t)arg_0x8;
     arg_0x8 = t5;
@@ -114,9 +126,9 @@ L_1026d835:;
         goto L_1026d86e;
     }
     l_20 = (uintptr_t)(&l_14);
-    t8 = (struct o_1026d771_t3 *)(&arg1->a_0[(int32_t)l_18].p_4034);
+    t8 = (struct o_1026d771_t3 *)(&arg1->a_0[(int32_t)l_18].f_4034);
     l_24 = (uintptr_t)t8;
-    ((XI_AT(-40) nt_queue_push((void *)t8, (uintptr_t)t8, (struct o_101d31e0_0 *)(&l_14), 0u, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), pnx_callee_eax);
+    (nt_queue_push(-40, (uintptr_t)t8, (uintptr_t)t8, (uintptr_t)(&l_14), 0u, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
     t9 = arg4 + (uint32_t)arg_0x8;
     arg_0x8 = t9;
     t10 = (uint32_t)arg_0x8;
@@ -140,6 +152,7 @@ L_1026d873:;
     return;
 }
 
+#undef nt_queue_push
 #undef l_14
 #undef l_18
 #undef l_1c

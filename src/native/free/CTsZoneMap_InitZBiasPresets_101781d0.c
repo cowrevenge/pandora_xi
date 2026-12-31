@@ -1,33 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101781d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101781d0 */
+#define XI_TYPED
 #include "CTsZoneMap_InitZBiasPresets_101781d0.h"
 
-void CTsZoneMap_InitZBiasPresets(unsigned char *self)
+void CTsZoneMap_InitZBiasPresets(struct o_101781d0_0 *self)
 {
-XI_GLOBAL(uint32_t, 0x10632038u) = (uint32_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x10631f18u) = (uint32_t)(8u);
-;
-    XI_GLOBAL(uint32_t, 0x1065c4d0u) = (uint32_t)(0xfu);
-;
-    XI_GLOBAL(uint32_t, 0x10631c88u) = (uint32_t)(0xfu);
-;
-    XI_GLOBAL(uint32_t, 0x10621c00u) = (uint32_t)(0u);
-;
-    xi_st32(self + (234828), (uint32_t)(0x3f800000u));
-    if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (2336)) != 0u)
+    *(&g_10631fd0.a_0[0].f_68) = 0u;
+    g_10631f18 = 8u;
+    g_1065c4d0 = 0xfu;
+    g_10631c88 = 0xfu;
+    g_10621c00 = 0u;
+    self->f_3954c = 0x3f800000u;
+    if (((struct o_10002be0_v0 *)g_1045666c)->f_920 != 0u)
     {
-        XI_GLOBAL(uint32_t, 0x10632038u) = (uint32_t)(0u);
-;
-        XI_GLOBAL(uint32_t, 0x10631f18u) = (uint32_t)(1u);
-;
-        XI_GLOBAL(uint32_t, 0x1065c4d0u) = (uint32_t)(2u);
-;
-        XI_GLOBAL(uint32_t, 0x10631c88u) = (uint32_t)(2u);
-;
-        XI_GLOBAL(uint32_t, 0x10621c00u) = (uint32_t)(0u);
-;
-        xi_st32(self + (234828), (uint32_t)(0x3f800000u));
+        *(&g_10631fd0.a_0[0].f_68) = 0u;
+        g_10631f18 = 1u;
+        g_1065c4d0 = 2u;
+        g_10631c88 = 2u;
+        g_10621c00 = 0u;
+        self->f_3954c = 0x3f800000u;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTsZoneMap_InitZBiasPresets(a0) CTsZoneMap_InitZBiasPresets((struct o_101781d0_0 *)(uintptr_t)(a0))

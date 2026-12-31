@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000c6e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_MapLocation_fn_1000c6e0_1000c6e0.h"
+#include "KO_MapLocation_fn_1000c7c0_1000c7c0.h"
 
 uint32_t KO_MapLocation_fn_1000c6e0(struct KO_MapLocation *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -90,7 +94,7 @@ L_1000c7a0: ;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
         t9 = pnx_gcall(0x1000d620u, 0x0u, 0u, 0u, 0u, 0u);
         t10 = in_edx;
-        t11 = pnx_gcall(0x1000c7c0u, 0x0u, 0u, 0u, 0u, 0u);
+        t11 = KO_MapLocation_fn_1000c7c0(XI_CAST(struct KO_MapLocation *, 0u), 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         eax = t11;
     }
 L_1000c7b2: ;

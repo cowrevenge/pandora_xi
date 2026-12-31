@@ -4,5 +4,5 @@
 #include "objects64.h"
 void sound_set_world_position(struct o_10035fb0_v13 *arg1, float *arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sound_set_world_position(a0, a1, a2, a3, a4, a5, a6, a7, a8) sound_set_world_position((struct o_10035fb0_v13 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define sound_set_world_position(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a3) sound_set_world_position((struct o_10035fb0_v13 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
 #endif

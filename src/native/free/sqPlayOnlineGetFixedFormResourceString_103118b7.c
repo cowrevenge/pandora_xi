@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqPlayOnlineGetFixedFormResourceString_103118b7.h"
 
-void sqPlayOnlineGetFixedFormResourceString(void *self, uint32_t in_edx)
+void sqPlayOnlineGetFixedFormResourceString(void *self, uintptr_t in_edx)
 {
     XI_CALL((uintptr_t)g_10456a2c->f_145c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_10456a2c, (uintptr_t)self, (uintptr_t)in_edx);
     return;
@@ -10,4 +10,4 @@ void sqPlayOnlineGetFixedFormResourceString(void *self, uint32_t in_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqPlayOnlineGetFixedFormResourceString(a0, a1) sqPlayOnlineGetFixedFormResourceString((void *)(uintptr_t)(a0), (a1))
+#define sqPlayOnlineGetFixedFormResourceString(a0, a1) sqPlayOnlineGetFixedFormResourceString((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

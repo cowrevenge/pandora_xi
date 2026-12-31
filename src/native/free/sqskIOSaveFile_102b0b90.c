@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b0b90 */
 #define XI_TYPED
 #include "sqskIOSaveFile_102b0b90.h"
+#include "fn_10311f70_10311f70.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -40,6 +41,9 @@ void sqskIOSaveFile(uint32_t pnx_entry, void *self, uint32_t *arg1, uintptr_t ar
     uint32_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     uintptr_t eax = (*out_eax);
@@ -454,7 +458,7 @@ E_102b0bf9:;
     edx = t16;
 E_102b0c04:;
     *out_edi = (uintptr_t)arg1;
-    XI_CALL((uintptr_t)c_10311f70, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)edx, 1u, (uintptr_t)esi);
+    (XI_AT(-24) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
 E_102b0c0a:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -492,7 +496,7 @@ E_102b0c2f:;
     edx = t22;
 E_102b0c3a:;
     *out_edi = (uintptr_t)arg1;
-    XI_CALL((uintptr_t)c_10311f70, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)edx, 1u, (uintptr_t)esi);
+    (XI_AT(-4) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
 E_102b0c43:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -519,7 +523,7 @@ E_102b0c55:;
     edx = t25;
 E_102b0c5a:;
     *out_edi = (uintptr_t)arg1;
-    XI_CALL((uintptr_t)c_10311f70, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)((uint32_t)edx), 1u, (uintptr_t)esi);
+    (XI_AT(-4) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
 E_102b0c63:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -539,7 +543,7 @@ E_102b0c6a:;
     edx = t28;
 E_102b0c6f:;
     *out_edi = (uintptr_t)arg1;
-    XI_CALL((uintptr_t)c_10311f70, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)((uint32_t)edx), 1u, (uintptr_t)esi);
+    (XI_AT(-4) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
 E_102b0c78:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

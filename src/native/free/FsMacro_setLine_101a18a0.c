@@ -1,35 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a18a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a18a0 */
+#define XI_TYPED
 #include "FsMacro_setLine_101a18a0.h"
 
-uint32_t FsMacro_setLine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uintptr_t FsMacro_setLine(struct o_101a18a0_0 *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_df, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-unsigned af;
-    unsigned cf;
-    uint32_t eax;
+    uint32_t af;
+    uint32_t cf;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
-    uint32_t t1;
+    uintptr_t edi;
+    uintptr_t edx;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
+    uintptr_t t1;
     uint32_t t2;
-    unsigned zf;
-
-    if (arg2 == 0u)
+    uint32_t zf;
+    if (arg2 == 0)
     {
         eax = in_eax;
         edx = in_edx;
         goto L_101a18fc;
     }
-    if ((int32_t)arg1 < 0)
+    if (((int32_t)arg1) < 0)
     {
         eax = in_eax;
         edx = arg1;
         goto L_101a18fc;
     }
-    if ((int32_t)arg1 >= 6)
+    if (((int32_t)arg1) >= 6)
     {
         eax = in_eax;
         edx = arg1;
@@ -44,33 +43,61 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-    if (~ecx - 1u > 0x3cu)
+    while (ecx)
+    {
+        {
+            uint8_t a = (uint8_t)((uint32_t)eax);
+            uint8_t b = ((struct o_10038720_v131 *)edi)->f_0_1;
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (zf)
+        {
+            break;
+        }
+    }
+    if (((~ecx) - 1u) > 0x3cu)
     {
         edx = arg1;
         goto L_101a18fc;
     }
-    t1 = (uint32_t)(uintptr_t)(arg1 * 0x3du + (uint32_t)(uintptr_t)(self) + 4u);
+    t1 = (uintptr_t)(&self->a_4[(int32_t)((uint32_t)arg1)]);
     edi = t1;
     eax = 0u;
     ecx = 0xfu;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)(uint8_t)eax)); edi += (in_df ? (uint32_t)-1 : 1u);
-    eax = arg2;
-    edx = t1 - arg2;
-L_101a18e7: ;
-    t2 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-    xi_st8(XI_PTR(unsigned char *, eax + edx), (uint8_t)((uint8_t)t2));
-    if ((uint8_t)t2 != 0u)
+    while (ecx)
     {
-        eax = eax + 1u;
+        ((struct o_1008a350_v69 *)edi)->f_0_4 = (uint32_t)eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    ((struct o_1008a350_v69 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
+    edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+    eax = arg2;
+    edx = (uint32_t)t1 - (uint32_t)arg2;
+L_101a18e7:;
+    t2 = *((uint8_t *)eax);
+    ((uint8_t *)eax)[(int32_t)((uint32_t)edx)] = (uint8_t)((uint8_t)t2);
+    if (((uint8_t)t2) != 0u)
+    {
+        eax = (uintptr_t)(((uint8_t *)eax) + (1));
         ecx = (ecx & 0xffffff00u) | t2;
         goto L_101a18e7;
     }
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     return 1u;
-L_101a18fc: ;
+L_101a18fc:;
     *out_edx = edx;
     return 0xffffffffu;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMacro_setLine(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)FsMacro_setLine((struct o_101a18a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a6)))

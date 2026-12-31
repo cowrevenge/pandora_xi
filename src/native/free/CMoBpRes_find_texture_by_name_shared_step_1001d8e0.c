@@ -28,10 +28,10 @@ void CMoBpRes_find_texture_by_name_shared_step(uintptr_t self, struct o_1001d8e0
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    t1 = arg1->f_2c;
-    arg1->f_8 = self;
+    t1 = arg1->a_0[0].f_2c;
+    arg1->a_0[0].f_8 = self;
     t2 = ((uint32_t)t1 & 0xffff00ffu) | ((((uint32_t)t1 >> 8u) & 0xfeu) << 8u);
-    arg1->f_2c = t2;
+    arg1->a_0[0].f_2c = t2;
     if ((*((struct o_1001d8e0_0 *)self)->f_28)->f_20 != 0x65666665u)
     {
         edx = (uintptr_t)((struct o_1001d8e0_0 *)self)->f_28;
@@ -47,7 +47,7 @@ void CMoBpRes_find_texture_by_name_shared_step(uintptr_t self, struct o_1001d8e0
         else
         {
             edx = (uintptr_t)(*((struct o_1001d8e0_v7 *)ebx)->f_28);
-            arg1->f_2c = (uint32_t)((uint32_t)esi | 0x100u);
+            arg1->a_0[0].f_2c = (uint32_t)((uint32_t)esi | 0x100u);
         }
     }
     t3 = (((struct o_1001d8e0_0 *)self)->f_30 >> 4u) & 7u;

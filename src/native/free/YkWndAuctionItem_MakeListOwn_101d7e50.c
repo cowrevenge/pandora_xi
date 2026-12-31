@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d7e50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndAuctionItem_MakeListOwn_101d7e50.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
 #include "YkWndAuctionItem_MakeListOwn_shared_step_101d7280.h"
@@ -11,6 +12,9 @@
 
 void YkWndAuctionItem_MakeListOwn(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -258,18 +262,17 @@ E_101d7f3d:
     if (xi_ld8(XI_PTR(unsigned char *, ebp) + (0)) - 3u > 0x13u) goto L_101d8014;
     eax = xi_ld8(XI_PTR(unsigned char *, ebp) + (0)) - 3u;
 E_101d7f4e:
-    t8 = xi_ld32(XI_PTR(unsigned char *, 0x101d8104u + xi_ld8(XI_PTR(unsigned char *, 0x101d8124u + eax)) * 4u));
-    switch (t8 - XI_RD)
+    switch (eax)
     {
-    case 0x101d7f5du: edx = xi_ld8(XI_PTR(unsigned char *, 0x101d8124u + eax)); goto L_101d7f5d;
-    case 0x101d7fa2u: edx = xi_ld8(XI_PTR(unsigned char *, 0x101d8124u + eax)); goto L_101d7fa2;
-    case 0x101d7fb5u: edx = xi_ld8(XI_PTR(unsigned char *, 0x101d8124u + eax)); goto L_101d7fb5;
-    case 0x101d7fc8u: edx = xi_ld8(XI_PTR(unsigned char *, 0x101d8124u + eax)); goto L_101d7fc8;
-    case 0x101d7fdbu: edx = xi_ld8(XI_PTR(unsigned char *, 0x101d8124u + eax)); goto L_101d7fdb;
-    case 0x101d7feeu: edx = xi_ld8(XI_PTR(unsigned char *, 0x101d8124u + eax)); goto L_101d7fee;
-    case 0x101d8001u: edx = xi_ld8(XI_PTR(unsigned char *, 0x101d8124u + eax)); goto L_101d8001;
-    case 0x101d8014u: goto L_101d8014;
-    default: XI_TRAP(0x101d7f56u, "switch");
+    case 0: edx = 0u; goto L_101d7f5d;
+    case 7: edx = 1u; goto L_101d7fa2;
+    case 8: edx = 2u; goto L_101d7fdb;
+    case 9: case 18: edx = 3u; goto L_101d7fc8;
+    case 10: case 19: edx = 4u; goto L_101d8001;
+    case 11: edx = 5u; goto L_101d7fee;
+    case 12: edx = 6u; goto L_101d7fb5;
+    case 1: case 2: case 3: case 4: case 5: case 6: case 13: case 14: case 15: case 16: case 17: goto L_101d8014;
+    default: XI_TRAP(0x1d7f56u, "switch");
     }
     return;
 L_101d7f5d: ;
@@ -396,7 +399,7 @@ E_101d80d7:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x10u;
 
-        t35 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x6au);
+        t35 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x6au, 0u, pnx_esp, 7u, 0x6au, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         eax = t35;
 E_101d80e0:
         xi_st32(self + (60), (uint32_t)(eax));
@@ -418,7 +421,7 @@ E_101d7fa2:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t14 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x3eu);
+    t14 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x3eu, 0u, pnx_esp, 0xeu, 0x3eu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t14;
 E_101d7fb0:
     esi = 0x80909040u;
@@ -428,7 +431,7 @@ E_101d7fb5:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t13 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x3cu);
+    t13 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x3cu, 0u, pnx_esp, 0xeu, 0x3cu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t13;
 E_101d7fc3:
     esi = 0x80404040u;
@@ -438,7 +441,7 @@ E_101d7fc8:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t12 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x40u);
+    t12 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x40u, 0u, pnx_esp, 0xeu, 0x40u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t12;
 E_101d7fd6:
     esi = 0x80909040u;
@@ -448,7 +451,7 @@ E_101d7fdb:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t11 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x3fu);
+    t11 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x3fu, 0u, pnx_esp, 0xeu, 0x3fu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t11;
 E_101d7fe9:
     esi = 0x80804020u;
@@ -458,7 +461,7 @@ E_101d7fee:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t10 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x3du);
+    t10 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x3du, 0u, pnx_esp, 0xeu, 0x3du, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t10;
 E_101d7ffc:
     esi = 0x80404040u;
@@ -468,7 +471,7 @@ E_101d8001:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t9 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x41u);
+    t9 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x41u, 0u, pnx_esp, 0xeu, 0x41u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t9;
 E_101d800f:
     esi = 0x80804020u;

@@ -1,24 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e6000.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e6000 */
+#define XI_TYPED
 #include "gcZoneSysInit_global_state_small_100e6000.h"
 
-uint32_t gcZoneSysInit_global_state_small(uint32_t *out_ecx)
+uintptr_t gcZoneSysInit_global_state_small(uintptr_t *out_ecx)
 {
-const uint32_t base = (XI_GLOBAL(uint32_t, 0x104DFD98u));
-
-    if (base == 0u)
+    uintptr_t base = g_104dfd98;
+    if (base == 0)
     {
         return 0u;
     }
-
-    const uint32_t flag = xi_ld8(XI_PTR(unsigned char *, base) + (184136));
-    *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | (flag & 0xFFu);
-
+    uint32_t flag = ((struct o_10014220_v6 *)base)->f_2cf48;
+    *out_ecx = (((uint32_t)(*out_ecx)) & 0xFFFFFF00u) | (flag & 0xFFu);
     if (flag == 0u)
     {
         return 0u;
     }
-
-    return (uint32_t)(base + 0x2CDD4u);
+    return base + 0x2CDD4u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcZoneSysInit_global_state_small(a0) ((uint32_t)(uintptr_t)gcZoneSysInit_global_state_small((uintptr_t *)(uintptr_t)(a0)))

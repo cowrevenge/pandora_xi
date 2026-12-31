@@ -251,19 +251,18 @@ E_1025aafe:
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) - 1u > 8u) goto L_1025ae64;
     eax = xi_ld32(XI_PTR(unsigned char *, esi) + (8)) - 1u;
 E_1025ab0b:
-    t5 = xi_ld32(XI_PTR(unsigned char *, 0x1025ae8cu + eax * 4u));
-    switch (t5 - XI_RD)
+    switch (eax)
     {
-    case 0x1025ab12u: goto L_1025ab12;
-    case 0x1025ab23u: goto L_1025ab23;
-    case 0x1025ab33u: goto L_1025ab33;
-    case 0x1025ab63u: goto L_1025ab63;
-    case 0x1025ab73u: goto L_1025ab73;
-    case 0x1025abc3u: goto L_1025abc3;
-    case 0x1025ac02u: goto L_1025ac02;
-    case 0x1025ac92u: goto L_1025ac92;
-    case 0x1025addfu: goto L_1025addf;
-    default: XI_TRAP(0x1025ab0bu, "switch");
+    case 7: goto L_1025ab12;
+    case 8: goto L_1025ab23;
+    case 2: goto L_1025ab33;
+    case 0: goto L_1025ab63;
+    case 4: goto L_1025ab73;
+    case 5: goto L_1025abc3;
+    case 3: goto L_1025ac02;
+    case 1: goto L_1025ac92;
+    case 6: goto L_1025addf;
+    default: XI_TRAP(0x25ab0bu, "switch");
     }
     return 0;
 L_1025ab12: ;

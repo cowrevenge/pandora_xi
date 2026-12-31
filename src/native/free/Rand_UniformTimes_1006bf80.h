@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t Rand_UniformTimes(uint32_t in_eax, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Rand_UniformTimes(a0, a1, a2, a3, a4, a5, a6, a7) Rand_UniformTimes((a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))
+#define Rand_UniformTimes(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a2) Rand_UniformTimes((a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7)))
 #endif

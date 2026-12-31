@@ -28,7 +28,7 @@ uint32_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_GetIte
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
-    t1 = ((struct o_100ae3f0_v562 *)g_10663aac)->f_30;
+    t1 = ((struct o_100ae3f0_v562 *)(*(&g_10662e98.f_c14)))->f_30;
     *out_eax = t1;
     t2 = CTkItemData_GetItemDataMenber(-12, 0x0u, (uintptr_t)g_10621808, t1, eax, in_ebp, in_ebx, in_edi, in_edx, esi, in_ebp, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if (t2 == 0)

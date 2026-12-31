@@ -7,12 +7,12 @@ void CEnv_CEnv_UpdateStereoMode_wrapper(struct o_1000d600_0 *param_1, uintptr_t 
 {
     *out_eax = 0u;
     *out_edx = 1u;
-    param_1->f_18 = 0;
-    param_1->f_1c = (uint16_t)0;
-    param_1->f_1e = (uint16_t)1;
-    param_1->f_20 = 0;
-    param_1->f_14 = (uint8_t)1;
-    (CEnv_UpdateStereoMode((struct o_1000d630_0 *)param_1, out_edx), 0u);
+    param_1->a_0_148[0].f_18 = 0;
+    param_1->f_1c_2 = (uint16_t)0;
+    param_1->f_1e_2 = (uint16_t)1;
+    param_1->a_0_148[0].f_20 = 0;
+    param_1->f_14_1 = (uint8_t)1;
+    (CEnv_UpdateStereoMode((struct o_1000d630_0 *)((struct o_1000d600_v5 *)(*out_eax)), out_edx), 0u);
     return;
 }
 

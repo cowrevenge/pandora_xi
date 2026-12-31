@@ -12,11 +12,11 @@ void KaListBox_EnableDrawCursor(struct o_10221ce0_0 *param_1, uintptr_t in_eax, 
     {
         param_1->f_8->f_62 = (uint8_t)1;
     }
-    if (((param_1->f_5c >> 1) & 1) == 1)
+    if (((param_1->f_5c_1 >> 1) & 1) == 1)
     {
         (XI_AT(-8) menu_abisortw_fn_10221ed0((*out_ecx), in_eax, (*out_ecx), (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx));
     }
-    param_1->f_5c = (uint8_t)(param_1->f_5c & 0xfd);
+    param_1->f_5c_1 = (uint8_t)(param_1->f_5c_1 & 0xfd);
     return;
 }
 

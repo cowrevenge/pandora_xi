@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c9d60 */
 #define XI_TYPED
 #include "atrac3_enc_create_102c9d60.h"
+#include "fn_10312fd6_10312fd6.h"
 
 /* not converted yet: fn_10312eed */
 #ifdef XI_JUDGE32
@@ -17,21 +18,22 @@ extern uintptr_t fn_10312eed(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 uint32_t atrac3_enc_create(void *self, uintptr_t *arg1, uint32_t in_eax, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uint32_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_102c9d60_v6 *esi;
-    struct o_102c9d60_v6 *t1;
+    struct o_102c9d60_v5 *esi;
+    struct o_102c9d60_v5 *t1;
     uintptr_t t2;
     uint32_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (struct o_102c9d60_v6 *)((struct o_102c9d60_v6 *)(XI_CALL_AT(0, (uintptr_t)c_10312fd6, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)0x30u, (uintptr_t)in_edi, (uintptr_t)in_esi)));
+    t1 = ((struct o_102c9d60_v5 *)(XI_AT(0) fn_10312fd6(0x30u, &pnx_callee_ecx)));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     *arg1 = 0u;
@@ -51,11 +53,11 @@ L_102c9d84:;
     esi->f_18 = 0x7773u;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t4 = XI_CALL_AT(0, (uintptr_t)c_10312fd6, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)0x7773u, (uintptr_t)in_edi, (uintptr_t)in_esi);
+    t4 = (uint32_t)(XI_AT(0) fn_10312fd6(0x7773u, &pnx_callee_ecx));
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     esi->f_24 = t4;
-    if (t4 != 0)
+    if (t4 != 0u)
     {
         edx = t6;
         goto L_102c9dbe;
@@ -71,7 +73,7 @@ L_102c9dbe:;
     *arg1 = (uintptr_t)esi;
     *out_edx = (uint32_t)edx;
     return 0u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef fn_10312eed

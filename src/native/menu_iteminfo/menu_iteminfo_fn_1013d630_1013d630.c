@@ -41,7 +41,7 @@ L_1013d664: ;
         if ((uint8_t)eax < 0xau) goto L_1013d6a7;
         if ((uint8_t)eax > 0x1du) goto L_1013d6a7;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (CTkItemInfo_draw_name_row(XI_PTRP(unsigned char *, self), edi, loc_4, loc_4, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkItemInfo_draw_name_row(XI_CAST(unsigned char *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), edi, loc_4, loc_4, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     else
     {

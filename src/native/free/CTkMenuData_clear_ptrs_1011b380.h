@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CTkMenuData_clear_ptrs(struct o_1010c990_v324 *param_1);
+void CTkMenuData_clear_ptrs(struct o_1010c990_v323 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkMenuData_clear_ptrs(a0) CTkMenuData_clear_ptrs((struct o_1010c990_v324 *)(uintptr_t)(a0))
+#define CTkMenuData_clear_ptrs(a0) CTkMenuData_clear_ptrs((struct o_1010c990_v323 *)(uintptr_t)(a0))
 #endif

@@ -1,15 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10053000.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10053000 */
+#define XI_TYPED
 #include "YmDistRingElem_SetMultiTexAlpha_10053000.h"
 
-void YmDistRingElem_SetMultiTexAlpha(uint32_t *param_1, uint32_t param_2)
+void YmDistRingElem_SetMultiTexAlpha(struct o_10053000_0 *param_1, uint32_t param_2)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 438u) = (uint32_t)(param_2);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_1b6 = param_2;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmDistRingElem_SetMultiTexAlpha(a0, a1) YmDistRingElem_SetMultiTexAlpha((struct o_10053000_0 *)(uintptr_t)(a0), (a1))

@@ -1,15 +1,15 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f0650 */
 #define XI_TYPED
 #include "gcInitMap_100f0650.h"
+#include "packet_handler_register_impl_100fc340.h"
 
 void gcInitMap(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
     char cVar1;
-    cVar1 = XI_CALL_AT(0, (uintptr_t)c_100fc3a0, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)(*out_edx), 2u, (uintptr_t)160u, (uintptr_t)269420144u);
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(cVar1 != '\0')) & 0xffu));
+    cVar1 = packet_handler_register_impl(160u, 269420144u, (*out_eax));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(cVar1 != '\0')) & 0xffu));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcInitMap(a0, a1, a2, a3) (XI_SP(a0) gcInitMap((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define gcInitMap(a0, a1, a2, a3) gcInitMap((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

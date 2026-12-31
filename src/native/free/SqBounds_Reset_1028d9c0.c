@@ -7,12 +7,12 @@ void SqBounds_Reset(struct o_1028d9c0_0 *param_1, uintptr_t *out_eax, uintptr_t 
     *out_eax = (uintptr_t)param_1;
     *out_ecx = 2139095039u;
     *out_ecx = 4286578687u;
-    param_1->a_0[0].f_0 = 0x7f7fffff;
-    param_1->a_0[0].f_4 = 0x7f7fffff;
-    param_1->a_0[0].f_8 = 0x7f7fffff;
-    param_1->a_0[1].f_0 = 0xff7fffff;
-    param_1->a_0[1].f_4 = 0xff7fffff;
-    param_1->a_0[1].f_8 = 0xff7fffff;
+    param_1->f_0 = 0x7f7fffff;
+    param_1->f_4 = 0x7f7fffff;
+    param_1->f_8 = 0x7f7fffff;
+    param_1->f_c = 0xff7fffff;
+    param_1->f_10 = 0xff7fffff;
+    param_1->f_14 = 0xff7fffff;
     return;
 }
 

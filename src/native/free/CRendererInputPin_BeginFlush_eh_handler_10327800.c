@@ -1,19 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327800.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10327800 */
+#define XI_TYPED
 #include "CRendererInputPin_BeginFlush_eh_handler_10327800.h"
 #include "free_CxxFrameHandler_10316337_10316337.h"
 
-void CRendererInputPin_BeginFlush_eh_handler(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CRendererInputPin_BeginFlush_eh_handler(uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0x10, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_df = 0u;
-*out_eax = 0x1034ba04u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_10316337_10327800((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(0x1034ba04u), (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(arg_0x10), (uint32_t)(uintptr_t)(&pnx_callee_df), (uint32_t)(uintptr_t)(out_eax));
+    XI_ENTER
+    uintptr_t pnx_callee_df = 0u;
+    *out_eax = (uintptr_t)(&g_1034ba04);
+    (XI_AT(0) free_CxxFrameHandler_10316337((void *)(*out_ecx), (*out_edx), (uintptr_t)(&g_1034ba04), arg_0x4, arg_0x8, 0u, 0u, 0u, (*out_edx), 0u, 0u, arg_0x10, &pnx_callee_df, out_eax));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CRendererInputPin_BeginFlush_eh_handler(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a0) CRendererInputPin_BeginFlush_eh_handler((uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

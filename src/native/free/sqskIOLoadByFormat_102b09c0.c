@@ -47,10 +47,10 @@ void sqskIOLoadByFormat(uintptr_t param_1, struct x_menu_conf1 *in_esi, uintptr_
     uintptr_t pnx_callee_esi = 0u;
     char cVar1;
     uintptr_t uVar2;
-    cVar1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)in_esi, (uintptr_t)(&g_103b9930), 0u, 0u, &pnx_callee_ebx));
+    cVar1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)in_esi, (uintptr_t)(((struct o_103b9930 *)&g_103b9924.a_0[0].f_c)), 0u, 0u, &pnx_callee_ebx));
     if (cVar1 == '\0')
     {
-        cVar1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)in_esi, (uintptr_t)(&g_103b992c), 0u, 0u, &pnx_callee_ebx));
+        cVar1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)in_esi, (uintptr_t)(((struct o_103b992c *)&g_103b9924.a_0[0].f_8)), 0u, 0u, &pnx_callee_ebx));
         if (cVar1 == '\0')
         {
             *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));

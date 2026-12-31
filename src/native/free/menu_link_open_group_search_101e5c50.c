@@ -1,9 +1,6 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e5c50 */
 #define XI_TYPED
 #include "menu_link_open_group_search_101e5c50.h"
-#include "FFWCaInitQueryGroupInfo_10103f60.h"
-#include "menu_link_open_group_search_store_members_helper_10107660.h"
-#include "menu_link_open_group_search_store_members_helper_a_10107670.h"
 
 /* not converted yet: gcCacheGetQueryGrpInfoArea */
 #ifdef XI_JUDGE32
@@ -18,6 +15,27 @@ extern void gcCacheGetQueryGrpInfoArea(uintptr_t *, uintptr_t *, uintptr_t *);
 #define gcGroupComlinkActiveGet(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(gcGroupComlinkActiveGet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
 extern uintptr_t gcGroupComlinkActiveGet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: FFWCaInitQueryGroupInfo */
+#ifdef XI_JUDGE32
+#include "FFWCaInitQueryGroupInfo_10103f60.h"
+#define FFWCaInitQueryGroupInfo(a0) (FFWCaInitQueryGroupInfo)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void FFWCaInitQueryGroupInfo(uintptr_t);
+#endif
+/* not converted yet: menu_link_open_group_search_store_members_helper */
+#ifdef XI_JUDGE32
+#include "menu_link_open_group_search_store_members_helper_10107660.h"
+#define menu_link_open_group_search_store_members_helper(a0, a1) (menu_link_open_group_search_store_members_helper)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1))
+#else
+extern void menu_link_open_group_search_store_members_helper(uintptr_t, uintptr_t);
+#endif
+/* not converted yet: menu_link_open_group_search_store_members_helper_a */
+#ifdef XI_JUDGE32
+#include "menu_link_open_group_search_store_members_helper_a_10107670.h"
+#define menu_link_open_group_search_store_members_helper_a(a0, a1) (menu_link_open_group_search_store_members_helper_a)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1))
+#else
+extern void menu_link_open_group_search_store_members_helper_a(uintptr_t, uintptr_t);
 #endif
 /* not converted yet: YkWndSearchList_OpenSearch */
 #ifdef XI_JUDGE32
@@ -71,7 +89,7 @@ void menu_link_open_group_search(uint32_t pnx_entry, void *self, uintptr_t arg1,
     uintptr_t t12;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_100e19c0_v22 *t4;
+    struct o_101e5c50_v52 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -161,7 +179,7 @@ E_101e5c50:;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        t4 = (gcCacheGetQueryGrpInfoArea(out_eax, out_ecx, out_edx), ((struct o_100e19c0_v22 *)(*out_eax)));
+        t4 = (gcCacheGetQueryGrpInfoArea(out_eax, out_ecx, out_edx), ((struct o_101e5c50_v52 *)(*out_eax)));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if (t4 == 0)
@@ -176,9 +194,9 @@ E_101e5c50:;
             edx = t6;
             esi = (uintptr_t)t4;
         E_101e5c77:;
-            l_c = (uintptr_t)((struct o_100e19c0_v22 *)esi);
+            l_c = (uintptr_t)((struct o_101e5c50_v52 *)esi);
             *out_edx = edx;
-            (FFWCaInitQueryGroupInfo((struct o_10103f60_0 *)((struct o_100e19c0_v22 *)esi)), 0u);
+            (FFWCaInitQueryGroupInfo((uintptr_t)((struct o_101e5c50_v52 *)esi)), 0u);
             t7 = (*out_edx);
             if (((uint8_t)arg1) == 1u)
             {
@@ -194,11 +212,11 @@ E_101e5c50:;
             }
         E_101e5c8d:;
             l_c = *((uintptr_t *)arg1);
-            l_10 = (uintptr_t)((struct o_10167330_0 *)esi);
+            l_10 = (uintptr_t)((struct o_101e5c50_v72 *)esi);
             *out_eax = ((uint8_t)arg1) - 2u;
             *out_edx = *((uintptr_t *)arg1);
             t8 = *((uintptr_t *)arg1);
-            t9 = (menu_link_open_group_search_store_members_helper_a((struct o_10107670_0 *)((struct o_10167330_0 *)esi), t8), 0u);
+            t9 = (menu_link_open_group_search_store_members_helper_a((uintptr_t)((struct o_101e5c50_v72 *)esi), t8), 0u);
             t10 = (*out_edx);
             eax = t9;
             edx = t10;
@@ -212,7 +230,7 @@ E_101e5c50:;
             l_18 = 0u;
             l_1c = esi;
             l_20 = 3u;
-            YkWndSearchList_OpenSearch(-36, 0x0u, (uintptr_t)g_10663524, 0u, 0u, arg1, 3u, esi, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            YkWndSearchList_OpenSearch(-36, 0x0u, (uintptr_t)(*(&g_10662e98.f_68c)), 0u, 0u, arg1, 3u, esi, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
             loc_4 = l_4;
             loc_8 = l_8;
         }
@@ -224,10 +242,10 @@ E_101e5cc1:;
 L_101e5c9c:;
 E_101e5c9c:;
     l_c = *((uintptr_t *)arg1);
-    l_10 = (uintptr_t)((struct o_10017520_4 *)esi);
+    l_10 = (uintptr_t)((struct o_101e5c50_v102 *)esi);
     *out_eax = arg1;
     *out_edx = edx;
-    t11 = (menu_link_open_group_search_store_members_helper((struct o_1003b4e0_v34 *)((struct o_10017520_4 *)esi), *((uintptr_t *)arg1)), 0u);
+    t11 = (menu_link_open_group_search_store_members_helper((uintptr_t)((struct o_101e5c50_v102 *)esi), *((uintptr_t *)arg1)), 0u);
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
@@ -236,6 +254,9 @@ E_101e5c9c:;
 
 #undef gcCacheGetQueryGrpInfoArea
 #undef gcGroupComlinkActiveGet
+#undef FFWCaInitQueryGroupInfo
+#undef menu_link_open_group_search_store_members_helper
+#undef menu_link_open_group_search_store_members_helper_a
 #undef YkWndSearchList_OpenSearch
 #undef a_4
 #undef l_10

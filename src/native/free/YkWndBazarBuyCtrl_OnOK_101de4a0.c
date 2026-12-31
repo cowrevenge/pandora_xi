@@ -1,69 +1,88 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101de4a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101de4a0 */
+#define XI_TYPED
 #include "YkWndBazarBuyCtrl_OnOK_101de4a0.h"
 #include "CTkItemCtrl_Open_1013a870.h"
-#include "CTkItemData_GetItemDataMenber_1015b9e0.h"
+#include "gpBazaarGetPriceIncludingTax_100fd820.h"
 #include "menu_itemctrl_fn_101de080_101de080.h"
-#include "pgcBazaarYouList_100e0300.h"
 
-uint32_t YkWndBazarBuyCtrl_OnOK(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: pgcBazaarYouList */
+#ifdef XI_JUDGE32
+#include "pgcBazaarYouList_100e0300.h"
+#define pgcBazaarYouList(a0) ((uintptr_t)(uint32_t)(pgcBazaarYouList)((uint32_t)(uintptr_t)(a0)))
+#else
+extern uintptr_t pgcBazaarYouList(uintptr_t);
+#endif
+/* not converted yet: CTkItemData_GetItemDataMenber */
+#ifdef XI_JUDGE32
+#include "CTkItemData_GetItemDataMenber_1015b9e0.h"
+#ifdef XI_STACK
+#define CTkItemData_GetItemDataMenber(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(CTkItemData_GetItemDataMenber)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#else
+#define CTkItemData_GetItemDataMenber(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(CTkItemData_GetItemDataMenber)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#endif
+#else
+extern uintptr_t CTkItemData_GetItemDataMenber(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkItemData_GetItemDataMenber(sp, ...) (CTkItemData_GetItemDataMenber)(__VA_ARGS__)
+#endif
+uint32_t YkWndBazarBuyCtrl_OnOK(struct o_101de4a0_0 *self, uint32_t arg1, uintptr_t arg2, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = in_eax;
-    uint32_t ebp = in_ebp;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax = in_eax;
+    uintptr_t ebp = in_ebp;
+    uintptr_t ebx;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
     uint32_t t17;
-    uint32_t t18;
+    uintptr_t t18;
     uint32_t t19;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t20;
-    uint32_t t21;
+    uintptr_t t21;
     uint32_t t22;
     uint32_t t23;
     uint32_t t24;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if (xi_ld32(self + (8)) == 0u)
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (self->f_8 == 0)
     {
         eax = in_eax;
-        edx = xi_ld32(self + (8));
+        edx = self->f_8;
         goto L_101de59e;
     }
-    edx = xi_ld32(self + (8));
-    if ((int32_t)(uint8_t)arg1 >= (int16_t)xi_ld16(self + (4)))
+    edx = self->f_8;
+    if (((int32_t)((uint8_t)arg1)) >= ((int16_t)self->f_4))
     {
-        eax = (uint32_t)(int16_t)xi_ld16(self + (4));
+        eax = (uint32_t)((int16_t)self->f_4);
         goto L_101de59e;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, edx + (uint8_t)arg1 * 0x54u + 0x48u));
+    t1 = ((struct o_101de4a0_v4 *)edx)->a_48[(uint8_t)arg1].f_0_4;
     *out_ecx = (uint8_t)arg1;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = pgcBazaarYouList(t1);
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    if (t2 == 0u)
+    if (t2 == 0)
     {
         eax = t2;
         edx = t4;
@@ -71,13 +90,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     ecx = t3;
     edi = t2;
-    t5 = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edi) + (44));
-    t6 = xi_ld32(XI_PTR(unsigned char *, edi) + (12));
+    t5 = ((uint32_t)ecx & 0xffff0000u) | ((struct o_101de4a0_v11 *)edi)->f_2c;
+    t6 = ((struct o_101de4a0_v11 *)edi)->f_c;
     *out_edx = t6;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = pnx_gcall_at(pnx_esp, 0x100fd820u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t6), 1u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp));
+    t7 = (gpBazaarGetPriceIncludingTax(t6, 1u, t5, edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t8 = (*out_edx);
-    if (t7 > arg2)
+    if ((uint32_t)t7 > (uint32_t)arg2)
     {
         eax = arg2;
         edx = t8;
@@ -86,11 +104,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t8;
     ebx = t7;
     *out_edx = edx;
-    t9 = xi_ld16(XI_PTR(unsigned char *, edi) + (0));
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t10 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t9, eax, ebp, ebx, edi, edx, in_esi, ebp, edi, in_esi, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = ((struct o_101de4a0_v11 *)edi)->f_0;
+    t10 = CTkItemData_GetItemDataMenber(-24, 0x0u, (uintptr_t)g_10621808, t9, eax, ebp, ebx, edi, edx, in_esi, ebp, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t11 = (*out_edx);
-    if (t10 == 0u)
+    if (t10 == 0)
     {
         eax = t10;
         edx = t11;
@@ -98,13 +115,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t10;
     *out_eax = eax;
-    *out_edx = xi_ld32(self + (0));
-    t12 = xi_ld32(self + (0));
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t13 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t12) + (32))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(eax)));
+    *out_edx = self->a_0[0];
+    t12 = self->a_0[0];
+    t13 = XI_CALL_AT(-16, (uintptr_t)((struct o_1000fe50_1 *)t12)->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)eax);
     t14 = (*out_ecx);
     t15 = (*out_edx);
-    if (t13 == 0u)
+    if (t13 == 0)
     {
         eax = t13;
         edx = t15;
@@ -113,24 +129,27 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = t13;
     ecx = t14;
     edx = t15;
-    if (eax == 0x80404040u) goto L_101de59e;
-    t16 = xi_ld32(self + (8));
-    xi_st8(self + (16), (uint8_t)(1u));
-    t17 = xi_ld8(XI_PTR(unsigned char *, t16 + (uint8_t)arg1 * 0x54u + 0x48u));
-    xi_st16(self + (18), (uint16_t)((uint8_t)arg1));
-    xi_st8(self + (17), (uint8_t)((uint8_t)t17));
-    if (ebx == 0u)
+    if (eax == 0x80404040u)
+    {
+        goto L_101de59e;
+    }
+    t16 = self->f_8;
+    self->f_10 = (uint8_t)1u;
+    t17 = ((struct o_101de4a0_v4 *)t16)->a_48[(uint8_t)arg1].f_0_1;
+    self->f_12 = (uint16_t)((uint8_t)arg1);
+    self->f_11 = (uint8_t)((uint8_t)t17);
+    if (ebx == 0)
     {
         eax = t16;
-        edx = (edx & 0xffff0000u) | (uint8_t)arg1;
-        ebp = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
+        edx = ((uint32_t)edx & 0xffff0000u) | ((uint8_t)arg1);
+        ebp = ((struct o_101de4a0_v11 *)edi)->f_4;
     }
     else
     {
-        ebp = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
-        t18 = xi_divu(arg2, ebx);
-        t19 = xi_modu(arg2, ebx);
-        if ((int32_t)ebp <= (int32_t)t18)
+        ebp = ((struct o_101de4a0_v11 *)edi)->f_4;
+        t18 = xi_divu((uint32_t)arg2, (uint32_t)ebx);
+        t19 = xi_modu((uint32_t)arg2, (uint32_t)ebx);
+        if (((int32_t)ebp) <= ((int32_t)t18))
         {
             eax = t18;
             edx = t19;
@@ -142,27 +161,32 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             ebp = eax;
         }
     }
-    if (ebp == 0u) goto L_101de59e;
-    XI_GLOBAL(uint32_t, 0x1066347cu) = (uint32_t)(ebx);
-;
-    t20 = xi_ld16(XI_PTR(unsigned char *, edi) + (0));
-    XI_GLOBAL(uint16_t, 0x10663478u) = (uint16_t)((uint16_t)t20);
-;
-    *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t21 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101de080((uint32_t)(uintptr_t)(self), out_eax), (*out_eax)));
-    t22 = (*out_edx);
+    if (ebp == 0)
+    {
+        goto L_101de59e;
+    }
+    *(&g_10662e98.f_5e4) = ebx;
+    t20 = ((struct o_101de4a0_v11 *)edi)->f_0;
+    ((struct o_10663478 *)&g_10662e98.f_5e0)->f_0_2 = (uint16_t)((uint16_t)t20);
+    *out_edx = (uint32_t)edx;
+    t21 = (menu_itemctrl_fn_101de080((struct o_101de080_0 *)self, out_eax), (*out_eax));
+    t22 = (uint32_t)(*out_edx);
     *out_ebx = ebx;
     *out_edx = t22;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t23 = (CTkItemCtrl_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578200u))), t21, 0u, 1u, ebp, 0x101de5b0u, ebx, edi, in_esi, in_zf, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), 0u);
-    t24 = (*out_edx);
+    t23 = ((XI_AT(-44) CTkItemCtrl_Open(0u, (struct o_1013a870_1 *)g_10578200, t21, 0u, 1u, ebp, (uintptr_t)c_101de5b0, ebx, edi, in_esi, in_zf, ebx, &pnx_callee_ebx, out_ecx, &pnx_callee_esi)), 0u);
+    t24 = (uint32_t)(*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t24;
     return (t23 & 0xffffff00u) | 1u;
-L_101de59e: ;
+L_101de59e:;
     *out_ebx = in_ebx;
     *out_edx = edx;
-    return eax & 0xffffff00u;
-    return eax;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+#undef pgcBazaarYouList
+#undef CTkItemData_GetItemDataMenber
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndBazarBuyCtrl_OnOK(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) YkWndBazarBuyCtrl_OnOK((struct o_101de4a0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

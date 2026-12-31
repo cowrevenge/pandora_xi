@@ -203,7 +203,7 @@ E_10063b80:;
         }
     E_10063ba8:;
         t5 = self->f_0;
-        self->f_4 = (struct o_n16018 *)((struct o_10063b80_13 *)eax);
+        self->f_4 = (struct o_n17234 *)((struct o_10063b80_13 *)eax);
         *out_edx = (uint32_t)edx;
         (YmSpline_AllocTable(-40, (uintptr_t)((struct o_10063b80_13 *)eax), t5, 7u, 0u, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
         t6 = (uint32_t)(*out_edx);

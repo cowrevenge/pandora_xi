@@ -36,14 +36,14 @@ uintptr_t YkWndPartySolo1_fn_10205ab0(uint32_t pnx_entry, struct o_10205ab0_1 *s
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_n17119 **t4;
+    struct o_n18496 **t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_n17119 **)(*out_eax));
+            eax = (uintptr_t)((struct o_n18496 **)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
@@ -51,7 +51,7 @@ uintptr_t YkWndPartySolo1_fn_10205ab0(uint32_t pnx_entry, struct o_10205ab0_1 *s
             *out_esi = l_4;
             goto E_10205ab8;
         case 2:
-            eax = (uintptr_t)((struct o_n17119 **)(*out_eax));
+            eax = (uintptr_t)((struct o_n18496 **)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
@@ -72,13 +72,13 @@ E_10205ab0:;
 E_10205ab8:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = (get_font_by_index(2u, out_eax), ((struct o_n17119 **)(*out_eax)));
+    t4 = (get_font_by_index(2u, out_eax), ((struct o_n18496 **)(*out_eax)));
     t5 = (*out_edx);
     eax = (uintptr_t)t4;
     edx = t5;
 E_10205abf:;
-    t6 = (*((struct o_n17119 **)eax))->f_6bc;
-    t7 = (uintptr_t)(*((struct o_n17119 **)eax));
+    t6 = (*((struct o_n18496 **)eax))->f_6bc;
+    t7 = (uintptr_t)(*((struct o_n18496 **)eax));
     self->a_20[5] = t6;
     *out_esi = (uint32_t)in_esi;
     *out_edx = edx;

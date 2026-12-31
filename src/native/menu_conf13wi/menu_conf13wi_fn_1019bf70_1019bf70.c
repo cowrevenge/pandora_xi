@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void menu_conf13wi_fn_1019bf70(struct x_menu_conf12wi *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
+void menu_conf13wi_fn_1019bf70(struct x_menu_conf13wi *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -33,4 +33,4 @@ void menu_conf13wi_fn_1019bf70(struct x_menu_conf12wi *self, uintptr_t arg1, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_conf13wi_fn_1019bf70(a0, a1, a2, a3, a4) (XI_SP(a3) menu_conf13wi_fn_1019bf70((struct x_menu_conf12wi *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define menu_conf13wi_fn_1019bf70(a0, a1, a2, a3, a4) (XI_SP(a3) menu_conf13wi_fn_1019bf70((struct x_menu_conf13wi *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

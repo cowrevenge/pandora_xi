@@ -1,35 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a25d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a25d0 */
+#define XI_TYPED
 #include "FsMacroContainer_setMacro_101a25d0.h"
 #include "FsMacro_setLine_101a18a0.h"
-#include "FsMacro_setName_101a1940.h"
 
-void FsMacroContainer_setMacro(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_edx)
+/* not converted yet: FsMacro_setName */
+#ifdef XI_JUDGE32
+#include "FsMacro_setName_101a1940.h"
+#define FsMacro_setName(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(FsMacro_setName)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t FsMacro_setName(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void FsMacroContainer_setMacro(struct o_101a25d0_0 *param_1, uintptr_t param_2, uintptr_t param_3, struct o_10002f00_r *in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    iVar1 = FsMacro_setName(XI_CAST(unsigned char *, param_1), in_eax, 0u, &pnx_callee_edx);
-      if (-1 < iVar1) {
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t iVar1;
+    uintptr_t iVar2;
+    iVar1 = FsMacro_setName((uintptr_t)param_1, (uintptr_t)in_eax, 0u, &pnx_callee_edx);
+    if ((-1) < (uint32_t)iVar1)
+    {
         iVar1 = 0;
-        do {
-          if (param_3 == (uint32_t)0x0) {
-            return;
-          }
-          if (xi_ld8(XI_PTR(unsigned char *, param_3) + (0)) == '\0') {
-            return;
-          }
-          iVar2 = FsMacro_setLine(XI_CAST(unsigned char *, param_1), iVar1, param_3, 0u, param_2, (*out_edx), &pnx_callee_edx);
-          if (iVar2 < 0) {
-            return;
-          }
-          iVar1 = iVar1 + 1;
-          param_3 = param_3 + 0x3d;
-        } while (iVar1 < 6);
-      }
-      return;
-/* COW_LIFTED END */
+        do
+        {
+            if (((struct o_101a25d0_v5 *)param_3) == 0)
+            {
+                return;
+            }
+            if (((struct o_101a25d0_v5 *)param_3)->f_0 == '\0')
+            {
+                return;
+            }
+            iVar2 = FsMacro_setLine((struct o_101a18a0_0 *)param_1, iVar1, (uintptr_t)((struct o_101a25d0_v5 *)param_3), 0u, param_2, (uint32_t)(*out_edx), &pnx_callee_edx);
+            if ((uint32_t)iVar2 < 0)
+            {
+                return;
+            }
+            iVar1 = (uint32_t)iVar1 + 1;
+            param_3 = (uintptr_t)((((struct o_101a25d0_v5 *)param_3) + (1)));
+        }
+        while ((uint32_t)iVar1 < 6);
+    }
+    return;
 }
+
+#undef FsMacro_setName
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMacroContainer_setMacro(a0, a1, a2, a3, a4) FsMacroContainer_setMacro((struct o_101a25d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10002f00_r *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

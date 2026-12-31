@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10198620.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextColorCategoryMenu_OnInitialUpdatePrimitive_10198620.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp_101186a0.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
@@ -10,6 +11,9 @@
 
 uint32_t FsTextColorCategoryMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -81,7 +85,7 @@ L_1019867f: ;
     *out_edx = xi_ld32(self + (24));
     t11 = xi_ld32(self + (24));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t12 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xbu, (uint32_t)(uintptr_t)(t10));
+    t12 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t10, 0u, pnx_esp, 0xbu, t10, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t13 = (*out_edx);
     if (t12 != 0u)
     {

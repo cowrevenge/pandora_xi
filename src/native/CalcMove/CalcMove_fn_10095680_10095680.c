@@ -1,25 +1,25 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10095680 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10095680.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CalcMove_fn_10095680_10095680.h"
 
-uintptr_t CalcMove_fn_10095680(struct o_10095680_0 *self, uintptr_t arg)
+uint32_t CalcMove_fn_10095680(struct CalcMove *self, uint32_t arg)
 {
-    uintptr_t eax = arg;
+uint32_t eax = arg;
+
     if (arg == 0xFFu)
     {
-        eax = self->f_170;
+    eax = (uint32_t)(uintptr_t)((self->field_0x170));
     }
+
     if (eax == 5u)
     {
-        eax = ((uint32_t)eax & 0xFFFFFF00u) | 1u;
+        eax = (eax & 0xFFFFFF00u) | 1u;
     }
     else
     {
-        eax = (uint32_t)eax & 0xFFFFFF00u;
+        eax = eax & 0xFFFFFF00u;
     }
-    return (uint32_t)eax;
+
+    return eax;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CalcMove_fn_10095680(a0, a1) ((uint32_t)(uintptr_t)CalcMove_fn_10095680((struct o_10095680_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

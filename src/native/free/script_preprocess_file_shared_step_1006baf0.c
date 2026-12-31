@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "script_preprocess_file_shared_step_1006baf0.h"
 
-void script_preprocess_file_shared_step(struct o_1006baf0_0 *param_1, struct o_10028b90_0 *param_2)
+void script_preprocess_file_shared_step(struct o_1006baf0_0 *param_1, struct o_1006baf0_1 *param_2)
 {
     if (param_1->f_8 == 0)
     {
@@ -15,4 +15,4 @@ void script_preprocess_file_shared_step(struct o_1006baf0_0 *param_1, struct o_1
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_preprocess_file_shared_step(a0, a1) script_preprocess_file_shared_step((struct o_1006baf0_0 *)(uintptr_t)(a0), (struct o_10028b90_0 *)(uintptr_t)(a1))
+#define script_preprocess_file_shared_step(a0, a1) script_preprocess_file_shared_step((struct o_1006baf0_0 *)(uintptr_t)(a0), (struct o_1006baf0_1 *)(uintptr_t)(a1))

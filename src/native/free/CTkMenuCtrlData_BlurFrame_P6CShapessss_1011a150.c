@@ -21,7 +21,7 @@ extern uintptr_t YmMenuShape_ExtraDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_fswx, uintptr_t machine_edi, uintptr_t machine_esi, uint32_t arg_0xc, uint32_t arg_0x10, uintptr_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0xc, uintptr_t arg_0x10, uintptr_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -59,10 +59,10 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
     uint32_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    uint32_t t16;
-    uint32_t t17;
+    uintptr_t t16;
+    uintptr_t t17;
     uint32_t t2;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -220,9 +220,9 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
     }
 E_1011a150:;
     t1 = (uint32_t)((int16_t)arg_0x10);
-    t2 = t1 - ((uint32_t)((int16_t)((uint32_t)arg_0x14)));
+    t2 = t1 - ((uint32_t)((int16_t)arg_0x14));
     arg_0x10 = t2;
-    d3 = xi_fr(pnx_fcw, ((double)((int32_t)arg_0x10)) / ((double)((int32_t)t1)));
+    d3 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x10))) / ((double)((int32_t)t1)));
     arg_0x10 = xi_as_u32((float)((float)d3));
     if (!(d3 < ((double)g_103295d8)))
     {
@@ -252,7 +252,7 @@ E_1011a18f:;
     edi = (uint32_t)((int16_t)t5);
 L_1011a1cb:;
 E_1011a1cb:;
-    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x14))) * ((double)arg_0x10)) * ((double)g_10329a30)) + ((double)arg_0x10));
+    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)arg_0x14)) * ((double)arg_0x10)) * ((double)g_10329a30)) + ((double)arg_0x10));
     arg_0xc = xi_as_u32((float)((float)d10));
     *out_edx = edx;
     d11 = xi_fr(pnx_fcw, ((double)g_1032ae60) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, d10 * ((double)g_1032d444)) * ((double)g_1032ae60)));
@@ -271,7 +271,7 @@ E_1011a1cb:;
         eax = 0x80u;
     }
 E_1011a204:;
-    if (((uint32_t)arg_0x14) == 0u)
+    if (arg_0x14 == 0)
     {
         esi = ((uint32_t)esi & 0xffffffu) | ((uint32_t)eax << 0x18u);
         eax = arg_0xc;
@@ -290,10 +290,10 @@ E_1011a225:;
     YmMenuShape_ExtraDraw(-56, 0x0u, arg1, eax, esi, loc_1c, 0u, (uint32_t)((int16_t)arg2), edi, eax, 0u, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, eax, eax, 1u, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t14 = (*out_ecx);
     t15 = (*out_edx);
-    t16 = ((uint32_t)arg_0x14) + 1u;
-    t17 = (uint32_t)arg_0x14;
+    t16 = (uint32_t)arg_0x14 + 1u;
+    t17 = arg_0x14;
     arg_0x14 = t16;
-    if (((int32_t)(t17 + 1u)) < 2)
+    if (((int32_t)((uint32_t)t17 + 1u)) < 2)
     {
         eax = t16;
         ecx = t14;
@@ -319,4 +319,4 @@ E_1011a23f:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_BlurFrame_P6CShapessss(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a11) CTkMenuCtrlData_BlurFrame_P6CShapessss(((a0) == 0x1011a187u ? 1u : (a0) == 0x1011a18fu ? 2u : (a0) == 0x1011a1cbu ? 3u : (a0) == 0x1011a1ffu ? 4u : (a0) == 0x1011a204u ? 5u : (a0) == 0x1011a21fu ? 6u : (a0) == 0x1011a223u ? 7u : (a0) == 0x1011a225u ? 8u : (a0) == 0x1011a23fu ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))
+#define CTkMenuCtrlData_BlurFrame_P6CShapessss(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a11) CTkMenuCtrlData_BlurFrame_P6CShapessss(((a0) == 0x1011a187u ? 1u : (a0) == 0x1011a18fu ? 2u : (a0) == 0x1011a1cbu ? 3u : (a0) == 0x1011a1ffu ? 4u : (a0) == 0x1011a204u ? 5u : (a0) == 0x1011a21fu ? 6u : (a0) == 0x1011a223u ? 7u : (a0) == 0x1011a225u ? 8u : (a0) == 0x1011a23fu ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))

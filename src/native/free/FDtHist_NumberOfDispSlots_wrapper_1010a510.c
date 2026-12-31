@@ -12,7 +12,7 @@ void FDtHist_NumberOfDispSlots_wrapper(struct o_1010a510_0 *param_1, uintptr_t *
         *out_eax = 0;
         return;
     }
-    uVar1 = (XI_AT(-4) FDtHist_NumberOfDispSlots(((struct o_1010a420_v4 *)(*out_ecx)), (uint32_t)(*out_edx), 0u, out_eax, out_edx));
+    uVar1 = (XI_AT(-4) FDtHist_NumberOfDispSlots(((struct o_1010a420_v4 *)(*out_ecx)), (*out_edx), 0u, out_eax, out_edx));
     *out_eax = (uint32_t)uVar1;
     return;
 }

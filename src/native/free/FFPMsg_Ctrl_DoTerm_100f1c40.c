@@ -62,7 +62,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 1:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
             in_esi = l_8;
@@ -73,7 +73,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
             in_esi = l_8;
@@ -84,7 +84,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
             in_esi = l_8;
@@ -95,7 +95,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 4:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
             in_esi = l_8;
@@ -106,7 +106,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
             in_esi = l_8;
@@ -117,7 +117,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
             in_esi = l_8;
@@ -128,7 +128,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 7:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_c;
@@ -141,7 +141,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 8:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_c;
@@ -154,7 +154,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 9:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_c;
@@ -167,7 +167,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 10:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_c;
@@ -180,7 +180,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 11:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_c;
@@ -193,7 +193,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 12:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_c;
@@ -206,7 +206,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 13:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = (uintptr_t)machine_edi;
             in_esi = l_8;
             in_ebx = l_4;
@@ -216,7 +216,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 14:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = (uintptr_t)machine_edi;
             in_esi = l_8;
             in_ebx = l_4;
@@ -226,7 +226,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
         case 15:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f1c40_13 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = (uintptr_t)machine_edi;
             in_esi = l_8;
             in_ebx = l_4;

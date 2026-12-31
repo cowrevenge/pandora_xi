@@ -62,30 +62,29 @@ L_100d9e6b: ;
         goto L_100d9f99;
     }
     loc_1f8 = loc_1f8 & 0xff00ffffu;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x100da0e8u + xi_ld8(XI_PTR(unsigned char *, 0x100da138u + (uint8_t)arg1)) * 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)((uint8_t)arg1))
     {
-    case 0x100d9eafu: goto L_100d9eaf;
-    case 0x100d9ebeu: goto L_100d9ebe;
-    case 0x100d9ecdu: goto L_100d9ecd;
-    case 0x100d9edcu: goto L_100d9edc;
-    case 0x100d9eebu: goto L_100d9eeb;
-    case 0x100d9efau: goto L_100d9efa;
-    case 0x100d9f09u: goto L_100d9f09;
-    case 0x100d9f18u: goto L_100d9f18;
-    case 0x100d9f24u: goto L_100d9f24;
-    case 0x100d9f30u: goto L_100d9f30;
-    case 0x100d9f3cu: goto L_100d9f3c;
-    case 0x100d9f48u: goto L_100d9f48;
-    case 0x100d9f54u: goto L_100d9f54;
-    case 0x100d9f60u: goto L_100d9f60;
-    case 0x100d9f6cu: goto L_100d9f6c;
-    case 0x100d9f78u: goto L_100d9f78;
-    case 0x100d9f7fu: goto L_100d9f7f;
-    case 0x100d9f86u: goto L_100d9f86;
-    case 0x100d9f92u: goto L_100d9f92;
-    case 0x100d9f99u: goto L_100d9f99;
-    default: XI_TRAP(0x100d9ea8u, "switch");
+    case 0: goto L_100d9eaf;
+    case 1: goto L_100d9ebe;
+    case 3: goto L_100d9efa;
+    case 4: goto L_100d9f09;
+    case 5: goto L_100d9f18;
+    case 6: case 7: goto L_100d9f78;
+    case 8: goto L_100d9f86;
+    case 9: case 10: case 11: goto L_100d9f7f;
+    case 13: goto L_100d9f3c;
+    case 14: goto L_100d9f6c;
+    case 15: goto L_100d9f48;
+    case 16: goto L_100d9f54;
+    case 26: goto L_100d9ecd;
+    case 27: goto L_100d9f24;
+    case 28: goto L_100d9f60;
+    case 33: goto L_100d9f30;
+    case 34: goto L_100d9edc;
+    case 35: goto L_100d9eeb;
+    case 41: goto L_100d9f92;
+    case 2: case 12: case 17: case 18: case 19: case 20: case 21: case 22: case 23: case 24: case 25: case 29: case 30: case 31: case 32: case 36: case 37: case 38: case 39: case 40: goto L_100d9f99;
+    default: XI_TRAP(0x0d9ea8u, "switch");
     }
     return 0;
 L_100d9eaf: ;

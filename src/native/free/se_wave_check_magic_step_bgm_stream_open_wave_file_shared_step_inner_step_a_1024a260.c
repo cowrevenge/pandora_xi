@@ -1,23 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024a260.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1024a260 */
+#define XI_TYPED
 #include "se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step_a_1024a260.h"
 
-void se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step_a(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step_a(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = (XI_GLOBAL(uint32_t, 0x106690c8u));
-      do {
-        if (((((int32_t)xi_ld32(XI_PTR(unsigned char *, uVar1) + (192)) != 0) || ((int32_t)xi_ld32(XI_PTR(unsigned char *, uVar1) + (60)) != 0)) &&
-            (((int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, uVar1) + (204))) <= (int32_t)(param_1)))) && ((xi_ld32(XI_PTR(unsigned char *, uVar1) + (208)) & param_2) != 0)) {
-          xi_st32(XI_PTR(unsigned char *, uVar1) + (72), (uint32_t)(0));
-          xi_st32(XI_PTR(unsigned char *, uVar1) + (108), (uint32_t)(0));
-          xi_st32(XI_PTR(unsigned char *, uVar1) + (112), (uint32_t)(0));
+    uintptr_t uVar1;
+    uVar1 = g_106690c8;
+    do
+    {
+        if ((((((int32_t)((struct o_10246180_v4 *)uVar1)->f_c0) != 0) || (((int32_t)((struct o_10246180_v4 *)uVar1)->f_3c) != 0)) && (((int32_t)((int32_t)((struct o_10246180_v4 *)uVar1)->f_cc)) <= ((int32_t)param_1))) && ((((struct o_10246180_v4 *)uVar1)->f_d0_4 & (uint32_t)param_2) != 0))
+        {
+            ((struct o_10246180_v4 *)uVar1)->f_48 = 0;
+            ((struct o_10246180_v4 *)uVar1)->f_6c = 0;
+            ((struct o_10246180_v4 *)uVar1)->f_70 = 0;
         }
-        uVar1 = uVar1 + 0xf4;
-      } while (uVar1 < (XI_GLOBAL(uint32_t, 0x106690c8u)) + 0x1310);
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+        uVar1 = (uintptr_t)((((struct o_10246180_v4 *)uVar1) + (1)));
+    }
+    while ((uint32_t)uVar1 < (uint32_t)(g_106690c8 + 0x1310));
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step_a(a0, a1, a2) se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step_a((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

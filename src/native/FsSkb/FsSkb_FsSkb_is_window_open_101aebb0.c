@@ -1,25 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101aebb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101aebb0 */
+#define XI_TYPED
 #include "FsSkb_FsSkb_is_window_open_101aebb0.h"
+
+/* not converted yet: CTkMenuMng_IsDrawWindow */
+#ifdef XI_JUDGE32
 #include "CTkMenuMng_IsDrawWindow_1015ec50.h"
-
-void FsSkb_FsSkb_is_window_open(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define CTkMenuMng_IsDrawWindow(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkMenuMng_IsDrawWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+#define CTkMenuMng_IsDrawWindow(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkMenuMng_IsDrawWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#endif
+#else
+extern uintptr_t CTkMenuMng_IsDrawWindow(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkMenuMng_IsDrawWindow(sp, ...) (CTkMenuMng_IsDrawWindow)(__VA_ARGS__)
+#endif
+void FsSkb_FsSkb_is_window_open(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x10456a28u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8)) == 0) {
-        CTkMenuMng_IsDrawWindow(XI_CAST(unsigned char *, 274864184u), 272083096u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_eax = g_10456a28;
+    if (((int32_t)((struct o_10001240_v326 *)g_10456a28)->f_8_4) == 0)
+    {
+        CTkMenuMng_IsDrawWindow(-8, (uintptr_t)(&g_10621838), (uintptr_t)(&g_1037a898), 0u, (*out_edx), 0u, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         return;
-      }
-      CTkMenuMng_IsDrawWindow(XI_CAST(unsigned char *, (*out_ecx)), 272090052u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-      return;
-/* COW_LIFTED END */
+    }
+    CTkMenuMng_IsDrawWindow(-8, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&g_1037c3c4), 0u, (*out_edx), 0u, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    return;
 }
+
+#undef CTkMenuMng_IsDrawWindow
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsSkb_FsSkb_is_window_open(a0, a1, a2, a3) (XI_SP(a0) FsSkb_FsSkb_is_window_open((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

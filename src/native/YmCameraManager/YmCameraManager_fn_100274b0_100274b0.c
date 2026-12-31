@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 
-uint32_t YmCameraManager_fn_100274b0(struct o_1001e6d0_1 *arg1, uintptr_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t YmCameraManager_fn_100274b0(struct o_1001e6d0_1 *arg1, uintptr_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -33,8 +33,8 @@ uint32_t YmCameraManager_fn_100274b0(struct o_1001e6d0_1 *arg1, uintptr_t in_eax
     arg1->f_4 = (float)((float)d5);
     d6 = xi_fr(pnx_fcw, x0 * ((double)arg1->f_8));
     arg1->f_8 = (float)((float)d6);
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmCameraManager_fn_100274b0(a0, a1, a2, a3, a4, a5) YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5))
+#define YmCameraManager_fn_100274b0(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5)))

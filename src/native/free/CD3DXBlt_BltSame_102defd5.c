@@ -559,7 +559,7 @@ E_102df109:;
     return eax;
 L_102df04f:;
 E_102df04f:;
-    if (((struct o_1002b390_1 *)eax)->f_14 == 0u)
+    if (((struct o_10028cd0_v254 *)eax)->f_14 == 0u)
     {
         goto L_102df06d;
     }

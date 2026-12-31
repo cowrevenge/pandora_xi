@@ -3,15 +3,9 @@
 #include "YkWndPartyLeader1_fn_102062c0_102062c0.h"
 #include "YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_10205470.h"
 #include "YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a_10205440.h"
+#include "YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo_102053d0.h"
 #include "YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID_102053f0.h"
 
-/* not converted yet: YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo */
-#ifdef XI_JUDGE32
-#include "YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo_102053d0.h"
-#define YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo(a0, a1, a2) (YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo(uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
 /* not converted yet: YkWndParty_OnDrawCalc */
 #ifdef XI_JUDGE32
 #include "YkWndParty_OnDrawCalc_102056c0.h"
@@ -101,7 +95,6 @@ L_10206300:;
     return t13;
 }
 
-#undef YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo
 #undef YkWndParty_OnDrawCalc
 
 /* the judge's shim includes this file and calls it with 32-bit words */

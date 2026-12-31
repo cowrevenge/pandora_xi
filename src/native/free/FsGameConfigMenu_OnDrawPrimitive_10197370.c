@@ -1,33 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10197370 */
 #define XI_TYPED
 #include "FsGameConfigMenu_OnDrawPrimitive_10197370.h"
+#include "FsConfigMenu_DrawButtonShape_10196a20.h"
 #include "FsGameConfigMenu_do_DrawButtonShape_10196b80.h"
 #include "Gfx_IsGammaSupported_10002be0.h"
-
-/* not converted yet: FsConfigMenu_DrawButtonShape */
-#ifdef XI_JUDGE32
-#include "FsConfigMenu_DrawButtonShape_10196a20.h"
-#ifdef XI_STACK
-#define FsConfigMenu_DrawButtonShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(FsConfigMenu_DrawButtonShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#else
-#define FsConfigMenu_DrawButtonShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(FsConfigMenu_DrawButtonShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#endif
-#else
-extern uintptr_t FsConfigMenu_DrawButtonShape(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FsConfigMenu_DrawButtonShape(sp, ...) (FsConfigMenu_DrawButtonShape)(__VA_ARGS__)
-#endif
-/* not converted yet: menu_conf2win_fn_10196b10 */
-#ifdef XI_JUDGE32
 #include "menu_conf2win_fn_10196b10_10196b10.h"
-#ifdef XI_STACK
-#define menu_conf2win_fn_10196b10(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11) (menu_conf2win_fn_10196b10)((struct menu_conf2win *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11))
-#else
-#define menu_conf2win_fn_10196b10(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11) (menu_conf2win_fn_10196b10)((struct menu_conf2win *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11))
-#endif
-#else
-extern void menu_conf2win_fn_10196b10(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define menu_conf2win_fn_10196b10(sp, ...) (menu_conf2win_fn_10196b10)(__VA_ARGS__)
-#endif
+
 uintptr_t FsGameConfigMenu_OnDrawPrimitive(struct o_10197370_0 *self, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -78,7 +56,7 @@ uintptr_t FsGameConfigMenu_OnDrawPrimitive(struct o_10197370_0 *self, uintptr_t 
     uintptr_t t9;
     t1 = self->f_2c;
     *out_eax = t1;
-    t2 = FsConfigMenu_DrawButtonShape(-20, (uintptr_t)self, t1, 1u, 2u, eax, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx);
+    t2 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t1, 1u, 2u, eax, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx));
     t3 = self->f_24;
     t4 = self->f_40;
     t5 = ((uint32_t)t2 & 0xffffff00u) | (self->f_20 == 1u);
@@ -102,13 +80,13 @@ uintptr_t FsGameConfigMenu_OnDrawPrimitive(struct o_10197370_0 *self, uintptr_t 
         edx = t16;
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        t29 = (uint32_t)((uint32_t)(menu_conf2win_fn_10196b10(-20, (uintptr_t)self, 5u, 0x3f800000u, 0x80507070u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_edi), 0u));
+        t29 = (uint32_t)((uint32_t)((XI_AT(-20) menu_conf2win_fn_10196b10((struct o_10196b10_0 *)self, 5u, 0x3f800000u, 0x80507070u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_edi)), 0u));
         t30 = (*out_edx);
         *out_edx = t30;
-        t31 = (uint32_t)((uint32_t)(menu_conf2win_fn_10196b10(-20, (uintptr_t)self, 6u, 0x3f800000u, 0x80507070u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_edi), 0u));
+        t31 = (uint32_t)((uint32_t)((XI_AT(-20) menu_conf2win_fn_10196b10((struct o_10196b10_0 *)self, 6u, 0x3f800000u, 0x80507070u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_edi)), 0u));
         t32 = (*out_edx);
         *out_edx = t32;
-        t33 = (uint32_t)((uint32_t)(menu_conf2win_fn_10196b10(-20, (uintptr_t)self, 7u, 0x3f800000u, 0x80507070u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_edi), 0u));
+        t33 = (uint32_t)((uint32_t)((XI_AT(-20) menu_conf2win_fn_10196b10((struct o_10196b10_0 *)self, 7u, 0x3f800000u, 0x80507070u, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_edi)), 0u));
         t34 = (*out_edx);
         eax = t33;
         edx = t34;
@@ -139,17 +117,14 @@ uintptr_t FsGameConfigMenu_OnDrawPrimitive(struct o_10197370_0 *self, uintptr_t 
     }
     t35 = self->f_34;
     *out_eax = eax;
-    t36 = FsConfigMenu_DrawButtonShape(-20, (uintptr_t)self, t35, 8u, 9u, eax, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx);
+    t36 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t35, 8u, 9u, eax, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx));
     t37 = self->f_38;
     *out_edx = t37;
-    t38 = FsConfigMenu_DrawButtonShape(-20, (uintptr_t)self, t37, 0xau, 0xbu, eax, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx);
+    t38 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t37, 0xau, 0xbu, eax, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx));
     t39 = (*out_edx);
     *out_edx = t39;
     return t38;
 }
-
-#undef FsConfigMenu_DrawButtonShape
-#undef menu_conf2win_fn_10196b10
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsGameConfigMenu_OnDrawPrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a1) FsGameConfigMenu_OnDrawPrimitive((struct o_10197370_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

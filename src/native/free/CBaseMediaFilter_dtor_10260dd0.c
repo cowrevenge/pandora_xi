@@ -34,7 +34,7 @@ uint32_t CBaseMediaFilter_dtor(uint32_t pnx_entry, struct o_10260dd0_1 *self, ui
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             in_edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_14;
@@ -42,7 +42,7 @@ uint32_t CBaseMediaFilter_dtor(uint32_t pnx_entry, struct o_10260dd0_1 *self, ui
             *out_esi = l_14;
             goto E_10260dfc;
         case 2:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_14;
@@ -73,10 +73,10 @@ E_10260dd0:;
         eax = (uintptr_t)self->f_14;
         loc_c = t1;
     E_10260dfc:;
-        l_18 = (uintptr_t)((struct o_100030c0_v5 **)eax);
-        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
+        l_18 = (uintptr_t)((struct o_100030c0_v14 **)eax);
+        *out_eax = (uintptr_t)((struct o_100030c0_v14 **)eax);
         *out_edx = in_edx;
-        t2 = XI_CALL_AT(-20, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t2 = XI_CALL_AT(-20, (uintptr_t)(*((struct o_100030c0_v14 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v14 **)eax)), (uintptr_t)((struct o_100030c0_v14 **)eax));
         t3 = (uint32_t)(*out_edx);
         self->f_14 = 0;
         eax = t2;

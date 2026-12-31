@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10063120.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "LockConstrainDriveTaskSubA_deleting_dtor_10063120.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster_10061db0.h"
 
 uint32_t LockConstrainDriveTaskSubA_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t esi = 0u;
@@ -35,7 +37,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
 
         if (bl & 1u)
         {
-            pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
+            Mem_FreeBlockMergeNeighbours(0u, pnx_esp, ebp, &pnx_callee_edx);
         }
 
         *out_edx = (*out_edx); /* edx unchanged from entry */
@@ -47,7 +49,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
 
         if (bl & 1u)
         {
-            pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+            Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
         }
 
         *out_edx = (*out_edx); /* edx unchanged from entry */

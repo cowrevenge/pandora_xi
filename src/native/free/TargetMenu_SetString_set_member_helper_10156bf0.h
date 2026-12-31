@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void TargetMenu_SetString_set_member_helper(struct o_10019030_0 *param_1, uintptr_t param_2, uintptr_t *out_eax);
+void TargetMenu_SetString_set_member_helper(struct o_1010b4a0_v220 *param_1, uintptr_t param_2, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TargetMenu_SetString_set_member_helper(a0, a1, a2) TargetMenu_SetString_set_member_helper((struct o_10019030_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define TargetMenu_SetString_set_member_helper(a0, a1, a2) TargetMenu_SetString_set_member_helper((struct o_1010b4a0_v220 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

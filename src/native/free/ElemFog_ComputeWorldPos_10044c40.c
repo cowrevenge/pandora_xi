@@ -67,7 +67,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
             xi_stf32(pnx_sp0 + (-4), (float)((float)d13));
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
             t14 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
-    t15 = (uint32_t)(uintptr_t)(YmGenerater_MakeRefMatrix((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)));
+    t15 = (uint32_t)(uintptr_t)(YmGenerater_MakeRefMatrix(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)));
             t16 = (*out_edx);
             xi_st32(pnx_sp0 + (-28), (uint32_t)(t15));
             xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));

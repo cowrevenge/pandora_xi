@@ -40,7 +40,7 @@ uint32_t free_nh_malloc_10312fe8(void *self, uintptr_t arg1, uintptr_t arg2, uin
     edx = in_edx;
 L_10312fef:;
     *out_eax = eax;
-    t1 = (free_heap_alloc_10313014(-8, ecx, arg1, 0u, 0u, edx, 0u, 0u, arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    t1 = (uint32_t)(free_heap_alloc_10313014(-8, ecx, arg1, 0u, 0u, edx, 0u, 0u, arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     t2 = (uint32_t)(*out_edx);
     if (t1 != 0u)
     {

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10190c70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsCSKLogic_onInternalCommand_10190c70.h"
+#include "FsCSKLogic_FsCSKLogic_touch_globals_for_onInternalCommand_10191190.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_IsDrawWindow_1015ec50.h"
@@ -18,6 +19,7 @@
 
 void FsCSKLogic_onInternalCommand(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
 
     uint32_t pnx_callee_ebx = 0u;
@@ -227,29 +229,28 @@ E_10190c82:
     if (arg_0x4 > 0x12u) goto L_10191106;
     eax = arg_0x4;
 E_10190c8f:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1019110cu + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x10190c96u: goto L_10190c96;
-    case 0x10190ca8u: goto L_10190ca8;
-    case 0x10190da4u: goto L_10190da4;
-    case 0x10190e5du: goto L_10190e5d;
-    case 0x10190e68u: goto L_10190e68;
-    case 0x10190e93u: goto L_10190e93;
-    case 0x10190ebdu: goto L_10190ebd;
-    case 0x10190eccu: goto L_10190ecc;
-    case 0x10190eecu: goto L_10190eec;
-    case 0x10190f25u: goto L_10190f25;
-    case 0x10190fe5u: goto L_10190fe5;
-    case 0x1019101bu: goto L_1019101b;
-    case 0x10191035u: goto L_10191035;
-    case 0x10191045u: goto L_10191045;
-    case 0x1019105au: goto L_1019105a;
-    case 0x1019107cu: goto L_1019107c;
-    case 0x101910e6u: goto L_101910e6;
-    case 0x101910f9u: edx = in_edx; goto L_101910f9;
-    case 0x10191106u: goto L_10191106;
-    default: XI_TRAP(0x10190c8fu, "switch");
+    case 15: goto L_10190c96;
+    case 0: goto L_10190ca8;
+    case 1: goto L_10190da4;
+    case 2: goto L_10190e5d;
+    case 4: goto L_10190e68;
+    case 5: goto L_10190e93;
+    case 6: goto L_10190ebd;
+    case 7: goto L_10190ecc;
+    case 8: goto L_10190eec;
+    case 9: goto L_10190f25;
+    case 10: goto L_10190fe5;
+    case 11: goto L_1019101b;
+    case 12: goto L_10191035;
+    case 13: goto L_10191045;
+    case 14: goto L_1019105a;
+    case 16: goto L_1019107c;
+    case 17: goto L_101910e6;
+    case 18: edx = in_edx; goto L_101910f9;
+    case 3: goto L_10191106;
+    default: XI_TRAP(0x190c8fu, "switch");
     }
     return;
 L_10190c96: ;
@@ -293,7 +294,7 @@ E_10190cd3:
     case 0x10190ce2u: goto L_10190ce2;
     case 0x10190d04u: goto L_10190d04;
     case 0x10190d2eu: goto L_10190d2e;
-    default: XI_TRAP(0x10190cdbu, "switch");
+    default: XI_TRAP(0x190cdbu, "switch");
     }
     return;
 L_10190ce2: ;
@@ -430,7 +431,7 @@ E_101910cf:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t49 = pnx_gcall_at(pnx_esp, 0x10191190u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+    t49 = (FsCSKLogic_FsCSKLogic_touch_globals_for_onInternalCommand(&pnx_callee_eax), pnx_callee_eax);
     t50 = (*out_edx);
     eax = t49;
     edx = t50;
@@ -658,14 +659,13 @@ E_10190f25:
     if (arg_0x8 - 1u > 3u) goto L_10191106;
     eax = arg_0x8 - 1u;
 E_10190f33:
-    t13 = xi_ld32(XI_PTR(unsigned char *, 0x10191174u + eax * 4u));
-    switch (t13 - XI_RD)
+    switch (eax)
     {
-    case 0x10190f3au: goto L_10190f3a;
-    case 0x10190f4du: goto L_10190f4d;
-    case 0x10190f60u: goto L_10190f60;
-    case 0x10190faau: goto L_10190faa;
-    default: XI_TRAP(0x10190f33u, "switch");
+    case 1: goto L_10190f3a;
+    case 0: goto L_10190f4d;
+    case 3: goto L_10190f60;
+    case 2: goto L_10190faa;
+    default: XI_TRAP(0x190f33u, "switch");
     }
     return;
 L_10190f3a: ;
@@ -878,7 +878,7 @@ E_101910bd:
     *out_ebx = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x103798a4u, 1u, 0u, edi, in_esi, in_zf, in_ebx, edi, in_esi, (pnx_esp - 0x10u), 0x103798a4u, 1u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    XI_TRAP(0x101910cau, "no way on");
+    XI_TRAP(0x1910cau, "no way on");
 L_101910e6: ;
 E_101910e6:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);

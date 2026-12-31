@@ -1,58 +1,70 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102102b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102102b0 */
+#define XI_TYPED
 #include "YkWndShopSellCtrl_OnOK_102102b0.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
-#include "gcShopSellReq_100f89d0.h"
 #include "gcShopSellSet_100f8a40.h"
 
-uint32_t YkWndShopSellCtrl_OnOK(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: gcShopSellReq */
+#ifdef XI_JUDGE32
+#include "gcShopSellReq_100f89d0.h"
+#ifdef XI_STACK
+#define gcShopSellReq(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(gcShopSellReq)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define gcShopSellReq(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(gcShopSellReq)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t gcShopSellReq(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define gcShopSellReq(sp, ...) (gcShopSellReq)(__VA_ARGS__)
+#endif
+uintptr_t YkWndShopSellCtrl_OnOK(struct o_102102b0_0 *arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    if ((uint8_t)arg2 != 0u)
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    if (((uint8_t)arg2) != 0u)
     {
-        if ((int32_t)(XI_GLOBAL(uint32_t, 0x10664504u)) >= 0)
+        if (((int32_t)g_10664504) >= 0)
         {
-            eax = (XI_GLOBAL(uint32_t, 0x10664504u));
-            if (eax <= xi_ld32(XI_PTR(unsigned char *, arg1) + (4)))
+            eax = g_10664504;
+            if (eax <= arg1->f_4)
             {
-                t1 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
+                t1 = (eax & 0xffffff00u) | arg1->f_2;
                 *out_eax = t1;
-                *out_ecx = arg1;
+                *out_ecx = (uintptr_t)arg1;
                 *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t2 = gcShopSellReq(t1, eax, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
+                t2 = ((uint32_t)gcShopSellReq(-12, t1, eax, out_eax, out_ecx));
                 t3 = (*out_ecx);
-                t4 = (*out_edx);
-                if ((uint8_t)t2 != 0u)
+                t4 = (uint32_t)(*out_edx);
+                if (((uint8_t)t2) != 0u)
                 {
                     eax = t2;
                     ecx = t3;
                     edx = t4;
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                    (gcShopSellSet((pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                    (gcShopSellSet(out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
                 }
             }
         }
     }
-    xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066451cu))) + (16), (uint8_t)(0u));
-    t5 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664508u))) + (8));
+    g_1066451c->f_10 = (uint8_t)0u;
+    t5 = ((struct o_10134760_v16 *)g_10664508)->f_8;
     *out_eax = t5;
-    t6 = (XI_GLOBAL(uint32_t, 0x10664508u));
-    pnx_esp = pnx_sp0_src - 0x0u;
-    t7 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t5, 0u, t6, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = g_10664508;
+    t7 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t5, 0u, t6, out_edx);
     t8 = (*out_edx);
     *out_edx = t8;
     return t7;
 }
+
+#undef gcShopSellReq
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndShopSellCtrl_OnOK(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndShopSellCtrl_OnOK((struct o_102102b0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

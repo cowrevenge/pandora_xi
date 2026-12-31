@@ -4,7 +4,7 @@
 
 void CTkDrawMessageWindow_CTkDrawMessageWindow_set_cfgIsVariable(struct o_10163070_0 *param_1, uintptr_t param_2)
 {
-    param_1->f_56 = (uint16_t)param_2;
+    param_1->f_56_2 = (uint16_t)param_2;
     return;
 }
 

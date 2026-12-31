@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "inflate_codes_new_102c8d8b.h"
 
-void inflate_codes_new(uint32_t pnx_entry, void *self, uint32_t arg4, struct o_1026a360_0 *arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx)
+void inflate_codes_new(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c8d8b_3 *arg5, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -11,21 +11,21 @@ void inflate_codes_new(uint32_t pnx_entry, void *self, uint32_t arg4, struct o_1
     uint32_t l_4;
 #endif
     uintptr_t eax;
-    uint32_t ecx;
-    uint32_t t1;
-    struct o_1000b3f0_v38 *t2;
-    uint32_t t3;
+    uintptr_t ecx;
+    uintptr_t t1;
+    struct o_102bca45_v45 *t2;
+    uintptr_t t3;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_1000b3f0_v38 *)(*out_eax));
-            ecx = (uint32_t)(*out_ecx);
+            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
+            ecx = (*out_ecx);
             in_ebp = l_4;
             *out_ebp = l_4;
             goto E_102c8da2;
         case 2:
-            eax = (uintptr_t)((struct o_1000b3f0_v38 *)(*out_eax));
-            ecx = (uint32_t)(*out_ecx);
+            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
+            ecx = (*out_ecx);
             in_ebp = l_4;
             *out_ebp = l_4;
             goto E_102c8dbd;
@@ -35,16 +35,16 @@ void inflate_codes_new(uint32_t pnx_entry, void *self, uint32_t arg4, struct o_1
 E_102c8d8b:;
     t1 = arg5->f_28;
     *out_eax = (uintptr_t)arg5;
-    t2 = (struct o_1000b3f0_v38 *)((struct o_1000b3f0_v38 *)(XI_CALL_AT(-4, (uintptr_t)arg5->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0x1cu)));
-    t3 = (uint32_t)(*out_ecx);
+    t2 = (struct o_102bca45_v45 *)((struct o_102bca45_v45 *)(XI_CALL_AT(-4, (uintptr_t)arg5->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0x1cu)));
+    t3 = (*out_ecx);
     if (t2 != 0)
     {
         eax = (uintptr_t)t2;
         ecx = t3;
     E_102c8da2:;
         ((struct o_102c8d8b_v11 *)eax)->f_0 = 0u;
-        ((struct o_102c8d8b_v11 *)eax)->f_10 = (uint8_t)((uint8_t)arg1);
-        ((struct o_102c8d8b_v11 *)eax)->f_11 = (uint8_t)((uint8_t)arg2);
+        ((struct o_102c8d8b_v11 *)eax)->f_10_1 = (uint8_t)((uint8_t)arg1);
+        ((struct o_102c8d8b_v11 *)eax)->f_11_1 = (uint8_t)((uint8_t)arg2);
         ((struct o_102c8d8b_v11 *)eax)->f_14 = arg3;
         ((struct o_102c8d8b_v11 *)eax)->f_18 = arg4;
     }
@@ -56,4 +56,4 @@ E_102c8dbd:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define inflate_codes_new(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) inflate_codes_new(((a0) == 0x102c8da2u ? 1u : (a0) == 0x102c8dbdu ? 2u : 0u), (void *)(uintptr_t)(a1), (a2), (struct o_1026a360_0 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define inflate_codes_new(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) inflate_codes_new(((a0) == 0x102c8da2u ? 1u : (a0) == 0x102c8dbdu ? 2u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_102c8d8b_3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

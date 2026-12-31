@@ -3,7 +3,7 @@
 #include "DllMain_1000f5a0.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t DllMain(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -18,14 +18,14 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
     uint32_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     struct o_1000f5a0_v133 *t11;
     uintptr_t t12;
     uintptr_t t13;
-    uint32_t t14;
+    uintptr_t t14;
     uint32_t t15;
     uint32_t t16;
     uint32_t t17;
@@ -33,43 +33,43 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
     uintptr_t t19;
     uintptr_t t2;
     uintptr_t t20;
-    uint32_t t21;
+    uintptr_t t21;
     uintptr_t t22;
     uintptr_t t23;
-    uint32_t t24;
+    uintptr_t t24;
     uint32_t t25;
     uintptr_t t26;
     uintptr_t t27;
-    uint32_t t28;
+    uintptr_t t28;
     uintptr_t t29;
     void *t3;
     uintptr_t t30;
-    uint32_t t31;
+    uintptr_t t31;
     uintptr_t t32;
     uintptr_t t33;
-    uint32_t t34;
-    uint32_t t35;
+    uintptr_t t34;
+    uintptr_t t35;
     uintptr_t t36;
     uintptr_t t37;
-    uint32_t t38;
+    uintptr_t t38;
     struct o_1000f5a0_v229 *t39;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t40;
-    uint32_t t41;
-    uint32_t t42;
+    uintptr_t t41;
+    uintptr_t t42;
     uint32_t t43;
     uintptr_t t44;
-    uint32_t t45;
+    uintptr_t t45;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
             self = ((void *)(*out_ecx));
-            in_edx = (uint32_t)(*out_edx);
+            in_edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -82,7 +82,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 2:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             in_edi = l_c;
             in_esi = l_8;
@@ -94,7 +94,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 3:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             in_edi = l_c;
             in_esi = l_8;
@@ -106,7 +106,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 4:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             in_edi = l_c;
             in_esi = l_8;
@@ -118,7 +118,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 5:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             in_edi = l_c;
             in_esi = l_8;
@@ -130,7 +130,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 6:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             in_edi = l_c;
             in_esi = l_8;
@@ -142,7 +142,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 7:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             in_edi = l_c;
             in_esi = l_8;
@@ -153,7 +153,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
             goto E_1000f66e;
         case 8:
             self = ((void *)(*out_ecx));
-            in_edx = (uint32_t)(*out_edx);
+            in_edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -165,7 +165,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
             goto E_1000f6ac;
         case 9:
             self = ((void *)(*out_ecx));
-            in_edx = (uint32_t)(*out_edx);
+            in_edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -177,7 +177,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
             goto E_1000f6b4;
         case 10:
             self = ((void *)(*out_ecx));
-            in_edx = (uint32_t)(*out_edx);
+            in_edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -190,7 +190,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 11:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -203,7 +203,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 12:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -216,7 +216,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 13:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -229,7 +229,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 14:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -242,7 +242,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 15:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -255,7 +255,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 16:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -268,7 +268,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 17:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -281,7 +281,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 18:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -294,7 +294,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 19:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -307,7 +307,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 20:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -320,7 +320,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 21:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -333,7 +333,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 22:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -346,7 +346,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 23:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -359,7 +359,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 24:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -372,7 +372,7 @@ uint32_t DllMain(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, u
         case 25:
             eax = (uintptr_t)((struct o_1000f5a0_v174 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_c;
@@ -396,7 +396,7 @@ E_1000f5b2:;
     g_103d3c80 = (uintptr_t)(&g_104566f0);
     g_104566f0 = 0x84u;
     g_10456754 = 0x300u;
-    g_10456700 = (struct o_1000f5a0_v133 *)(&g_10350000);
+    g_10456700 = (struct o_1000f5a0_v133 *)(((struct o_10350000 *)&g_1034f7e0.f_820));
     g_104566f8 = arg1;
     g_104566fc = arg1;
     g_104566f4 = arg1;
@@ -406,15 +406,15 @@ E_1000f5b2:;
     *out_edx = in_edx;
     t2 = XI_CALL_AT(-12, (uintptr_t)t1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&g_1045670c));
     t3 = ((void *)(*out_ecx));
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     *out_edx = t4;
     t5 = XI_CALL_AT(-12, (uintptr_t)t1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t3, (uintptr_t)(&g_10456724));
     t6 = (uintptr_t)((void *)(*out_ecx));
-    t7 = (uint32_t)(*out_edx);
+    t7 = (*out_edx);
     *out_edx = t7;
     t8 = XI_CALL_AT(-12, (uintptr_t)t1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t6, (uintptr_t)(&g_1045673c));
     t9 = (uintptr_t)((void *)(*out_ecx));
-    t10 = (uint32_t)(*out_edx);
+    t10 = (*out_edx);
     t11 = g_10456700;
     g_10456758 = 0u;
     g_1045675c = (uint8_t)1u;
@@ -437,9 +437,9 @@ E_1000f5b2:;
     E_1000f654:;
         *out_eax = eax;
         *out_edx = edx;
-        t12 = XI_CALL_AT(-12, (uintptr_t)((struct o_1000f5a0_v141 *)esi)->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t12 = XI_CALL_AT(-12, (uintptr_t)((struct o_1000f5a0_v141 *)esi)->a_18[0].f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t13 = (uintptr_t)((void *)(*out_ecx));
-        t14 = (uint32_t)(*out_edx);
+        t14 = (*out_edx);
         if (g_104566f0 != 0x64u)
         {
             eax = t12;
@@ -478,7 +478,7 @@ E_1000f66e:;
     return 1u;
 L_1000f6ac:;
 E_1000f6ac:;
-    if (arg2 == 0u)
+    if (arg2 == 0)
     {
     E_1000f6b4:;
         if (g_10456700 == 0)
@@ -515,7 +515,7 @@ E_1000f6ac:;
                 t18 = *((struct o_1000f5a0_v174 **)eax);
                 t19 = XI_CALL_AT(-12, (uintptr_t)t18->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t18, (uintptr_t)((struct o_1000f5a0_v174 **)eax));
                 t20 = (uintptr_t)((void *)(*out_ecx));
-                t21 = (uint32_t)(*out_edx);
+                t21 = (*out_edx);
                 eax = t19;
                 ecx = t20;
                 edx = t21;
@@ -524,9 +524,9 @@ E_1000f6ac:;
             ((struct o_1000f5a0_v182 *)esi)->f_10 = 0u;
             *out_eax = eax;
             *out_edx = edx;
-            t22 = XI_CALL_AT(-12, (uintptr_t)((struct o_1000f5a0_v182 *)esi)->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)0u);
+            t22 = XI_CALL_AT(-12, (uintptr_t)((struct o_1000f5a0_v182 *)esi)->a_18[0].f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)0u);
             t23 = (uintptr_t)((void *)(*out_ecx));
-            t24 = (uint32_t)(*out_edx);
+            t24 = (*out_edx);
             if (g_104566f0 != 0x64u)
             {
                 eax = t22;
@@ -557,15 +557,15 @@ E_1000f6ac:;
         t25 = g_103292f4;
         t26 = XI_CALL_AT(-12, (uintptr_t)t25, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_1045670c));
         t27 = (*out_ecx);
-        t28 = (uint32_t)(*out_edx);
+        t28 = (*out_edx);
         *out_edx = t28;
         t29 = XI_CALL_AT(-12, (uintptr_t)t25, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t27, (uintptr_t)(&g_10456724));
         t30 = (*out_ecx);
-        t31 = (uint32_t)(*out_edx);
+        t31 = (*out_edx);
         *out_edx = t31;
         t32 = XI_CALL_AT(-12, (uintptr_t)t25, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t30, (uintptr_t)(&g_1045673c));
         t33 = (*out_ecx);
-        t34 = (uint32_t)(*out_edx);
+        t34 = (*out_edx);
         if (g_10456770 == 0)
         {
             ecx = t33;
@@ -582,11 +582,11 @@ E_1000f6ac:;
         *out_edx = t35;
         t36 = XI_CALL_AT(-12, (uintptr_t)((struct o_1000f5a0_v217 *)esi)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)t35);
         t37 = (*out_ecx);
-        t38 = (uint32_t)(*out_edx);
+        t38 = (*out_edx);
         t39 = ((struct o_1000f5a0_v217 *)esi)->f_8;
         t40 = (uint32_t)(XI_AT(-20) operator_delete((uintptr_t)((struct o_1000f5a0_v217 *)esi), out_eax, out_ecx));
-        t41 = (uint32_t)(*out_ecx);
-        t42 = (uint32_t)(*out_edx);
+        t41 = (*out_ecx);
+        t42 = (*out_edx);
         if (t39 != 0)
         {
             eax = t40;
@@ -620,7 +620,7 @@ E_1000f6ac:;
                     *out_edx = edx;
                     *out_eax = XI_CALL_AT(-12, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t43, (uintptr_t)t43);
                     t44 = (*out_ecx);
-                    t45 = (uint32_t)(*out_edx);
+                    t45 = (*out_edx);
                     if (((uint32_t)esi + 1u) <= g_10456764)
                     {
                         edx = t45;
@@ -640,7 +640,7 @@ E_1000f767:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef l_4
@@ -648,4 +648,4 @@ E_1000f767:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DllMain(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a10) DllMain(((a0) == 0x1000f5b2u ? 1u : (a0) == 0x1000f650u ? 2u : (a0) == 0x1000f654u ? 3u : (a0) == 0x1000f662u ? 4u : (a0) == 0x1000f667u ? 5u : (a0) == 0x1000f66au ? 6u : (a0) == 0x1000f66eu ? 7u : (a0) == 0x1000f6acu ? 8u : (a0) == 0x1000f6b4u ? 9u : (a0) == 0x1000f6beu ? 10u : (a0) == 0x1000f6c2u ? 11u : (a0) == 0x1000f6c9u ? 12u : (a0) == 0x1000f6cfu ? 13u : (a0) == 0x1000f6dfu ? 14u : (a0) == 0x1000f6e4u ? 15u : (a0) == 0x1000f6e7u ? 16u : (a0) == 0x1000f6ebu ? 17u : (a0) == 0x1000f710u ? 18u : (a0) == 0x1000f728u ? 19u : (a0) == 0x1000f730u ? 20u : (a0) == 0x1000f738u ? 21u : (a0) == 0x1000f747u ? 22u : (a0) == 0x1000f749u ? 23u : (a0) == 0x1000f75eu ? 24u : (a0) == 0x1000f767u ? 25u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))
+#define DllMain(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a10) DllMain(((a0) == 0x1000f5b2u ? 1u : (a0) == 0x1000f650u ? 2u : (a0) == 0x1000f654u ? 3u : (a0) == 0x1000f662u ? 4u : (a0) == 0x1000f667u ? 5u : (a0) == 0x1000f66au ? 6u : (a0) == 0x1000f66eu ? 7u : (a0) == 0x1000f6acu ? 8u : (a0) == 0x1000f6b4u ? 9u : (a0) == 0x1000f6beu ? 10u : (a0) == 0x1000f6c2u ? 11u : (a0) == 0x1000f6c9u ? 12u : (a0) == 0x1000f6cfu ? 13u : (a0) == 0x1000f6dfu ? 14u : (a0) == 0x1000f6e4u ? 15u : (a0) == 0x1000f6e7u ? 16u : (a0) == 0x1000f6ebu ? 17u : (a0) == 0x1000f710u ? 18u : (a0) == 0x1000f728u ? 19u : (a0) == 0x1000f730u ? 20u : (a0) == 0x1000f738u ? 21u : (a0) == 0x1000f747u ? 22u : (a0) == 0x1000f749u ? 23u : (a0) == 0x1000f75eu ? 24u : (a0) == 0x1000f767u ? 25u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))

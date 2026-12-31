@@ -362,7 +362,7 @@ E_101679a0:;
         ebx = (uintptr_t)((struct o_101679a0_13 *)arg_0x4);
         loc_4 = t1;
     E_101679bb:;
-        t2 = ((struct o_100030c0_v5 *)ebx)->f_8 + ((struct o_101679a0_v111 *)ecx)->f_c;
+        t2 = ((struct o_100030c0_v14 *)ebx)->f_8 + ((struct o_101679a0_v111 *)ecx)->f_c;
         t3 = ((struct o_101679a0_v111 *)ecx)->f_8;
         arg_0x4 = t2;
         if (((int32_t)t3) <= 0)
@@ -431,7 +431,7 @@ E_101679a0:;
         E_10167a9d:;
             t19 = ((loc_8 * 8u) + (uint32_t)arg_0x4) + 8u;
             arg_0x4 = t19;
-            if (((int32_t)(loc_c + 1u)) < ((int32_t)((struct o_10033a70_1 *)loc_4)->f_8))
+            if (((int32_t)(loc_c + 1u)) < ((int32_t)((struct o_10038e10_v579 *)loc_4)->f_8))
             {
                 loc_c = loc_c + 1u;
                 goto L_101679dd;

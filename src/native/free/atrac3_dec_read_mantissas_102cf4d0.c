@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102cf4d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_dec_read_mantissas_102cf4d0.h"
+#include "atrac3_dec_peek_bits_102cf280.h"
 
 void atrac3_dec_read_mantissas(uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d10;
@@ -124,7 +128,7 @@ L_102cf690: ;
     t23 = xi_ld32(XI_PTR(unsigned char *, arg1) + (60));
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t24 = pnx_gcall_at(pnx_esp, 0x102cf280u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t23), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t24 = (atrac3_dec_peek_bits(t23, edi, ebx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, ebp + t24)) < 0) goto L_102cf6db;
     eax = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, ebp + t24));
     t25 = arg_0x8;

@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10122250 */
 #define XI_TYPED
 #include "Cell_global_state_small_d_10122250.h"
-
-/* not converted yet: Cell_switch_routine */
-#ifdef XI_JUDGE32
 #include "Cell_switch_routine_10120e60.h"
-#define Cell_switch_routine(a0, a1) ((uintptr_t)(uint32_t)(Cell_switch_routine)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t Cell_switch_routine(uintptr_t, uintptr_t);
-#endif
+
 uint32_t Cell_global_state_small_d(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     uint32_t eax;
@@ -16,7 +10,7 @@ uint32_t Cell_global_state_small_d(uint32_t in_edx, double *pnx_st, unsigned *pn
     uint32_t t1;
     uint32_t t2;
     *out_edx = in_edx;
-    t1 = ((uint32_t)Cell_switch_routine(4u, eax));
+    t1 = Cell_switch_routine(4u, eax);
     t2 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) == 0u)
     {
@@ -35,8 +29,6 @@ L_10122265:;
     return eax;
     return eax;
 }
-
-#undef Cell_switch_routine
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define Cell_global_state_small_d(a0, a1, a2, a3, a4) Cell_global_state_small_d((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

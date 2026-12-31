@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003d030.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmCameraTask_dtor_1003d030.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "CMoTask_Destructor_100747c0.h"
 #include "YmFreeMem_prefixed_10028700.h"
@@ -9,6 +10,7 @@
 
 void YmCameraTask_dtor(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -66,7 +68,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t11 = (*out_edx);
         *out_ecx = t10;
         *out_edx = t11;
-        pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
+        Mem_FreeBlockMergeNeighbours(0u, pnx_esp, edi, &pnx_callee_edx);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         ecx = t12;

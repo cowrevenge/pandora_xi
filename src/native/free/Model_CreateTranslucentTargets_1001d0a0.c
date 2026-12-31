@@ -30,12 +30,12 @@ uintptr_t Model_CreateTranslucentTargets(void *self, uintptr_t in_edx, uintptr_t
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
-    struct o_100030c0_v5 **t13;
+    struct o_100030c0_v14 **t13;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
-    struct o_n16255 **t6;
+    struct o_n17337 **t6;
     uint32_t t7;
     uint32_t t8;
     uintptr_t t9;
@@ -48,16 +48,16 @@ uintptr_t Model_CreateTranslucentTargets(void *self, uintptr_t in_edx, uintptr_t
     t4 = (uint32_t)(app_get_bg_width(out_eax), (*out_eax));
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = ((struct o_n16255 **)KO_MapLocation_fn_1000a6e0(-24, g_1045666c, 1u, 0u, t4, t1, (uintptr_t)(&g_10456d58), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t4, t1, (uintptr_t)(&g_10456d58), 1u, 0u));
+    t6 = ((struct o_n17337 **)KO_MapLocation_fn_1000a6e0(-24, g_1045666c, 1u, 0u, t4, t1, (uintptr_t)(&g_10456d58), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t4, t1, (uintptr_t)(&g_10456d58), 1u, 0u));
     t7 = (uint32_t)(*out_edx);
     g_10456d50.f_0 = (uintptr_t)t6;
-    if (((struct o_1000bb90_v17 *)g_104566e8)->f_18 == 0)
+    if (((struct o_1000bb90_v17 *)g_104566e8)->a_0_148[0].f_18 == 0)
     {
         eax = g_104566e8;
         goto L_1001d0f7;
     }
     eax = g_104566e8;
-    ecx = ((struct o_1000bb90_v17 *)g_104566e8)->f_18;
+    ecx = ((struct o_1000bb90_v17 *)g_104566e8)->a_0_148[0].f_18;
     edx = t7;
     *out_eax = eax;
     *out_ecx = ecx;
@@ -68,7 +68,7 @@ uintptr_t Model_CreateTranslucentTargets(void *self, uintptr_t in_edx, uintptr_t
     *out_edx = t10;
     t11 = (uint32_t)(app_get_bg_width(out_eax), (*out_eax));
     t12 = (uint32_t)(*out_edx);
-    t13 = ((struct o_100030c0_v5 **)KO_MapLocation_fn_1000a6e0(-24, g_1045666c, 1u, 0u, t11, t8, (uintptr_t)(&g_10456d5c), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t11, t8, (uintptr_t)(&g_10456d5c), 1u, 0u));
+    t13 = ((struct o_100030c0_v14 **)KO_MapLocation_fn_1000a6e0(-24, g_1045666c, 1u, 0u, t11, t8, (uintptr_t)(&g_10456d5c), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t11, t8, (uintptr_t)(&g_10456d5c), 1u, 0u));
     g_10456d54 = t13;
     return (uintptr_t)t13;
 L_1001d0f7:;

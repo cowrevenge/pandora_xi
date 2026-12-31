@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "RecvPendingNum_100a00c0.h"
 
-uint32_t RecvPendingNum(struct o_10065320_v2171 *arg3, uintptr_t *out_edx)
+uint32_t RecvPendingNum(struct o_10065320_v2170 *arg3, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -16,4 +16,4 @@ uint32_t RecvPendingNum(struct o_10065320_v2171 *arg3, uintptr_t *out_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvPendingNum(a0, a1) RecvPendingNum((struct o_10065320_v2171 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define RecvPendingNum(a0, a1) RecvPendingNum((struct o_10065320_v2170 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

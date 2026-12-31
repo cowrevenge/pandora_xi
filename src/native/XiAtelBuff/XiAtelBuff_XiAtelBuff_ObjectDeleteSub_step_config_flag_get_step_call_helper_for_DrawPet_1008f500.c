@@ -215,18 +215,17 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     ebx = (ebx & 0xffffff00u) | (uint8_t)t21;
     edi = t20;
 E_1008f5f4:
-    t25 = xi_ld32(XI_PTR(unsigned char *, 0x1008f71cu + ecx * 4u));
-    switch (t25 - XI_RD)
+    switch (ecx)
     {
-    case 0x1008f5fbu: goto L_1008f5fb;
-    case 0x1008f62au: goto L_1008f62a;
-    case 0x1008f642u: goto L_1008f642;
-    case 0x1008f677u: goto L_1008f677;
-    case 0x1008f6a7u: goto L_1008f6a7;
-    case 0x1008f6d7u: goto L_1008f6d7;
-    case 0x1008f6fcu: goto L_1008f6fc;
-    case 0x1008f710u: goto L_1008f710;
-    default: XI_TRAP(0x1008f5f4u, "switch");
+    case 0: goto L_1008f5fb;
+    case 3: goto L_1008f62a;
+    case 1: goto L_1008f642;
+    case 4: goto L_1008f677;
+    case 7: goto L_1008f6a7;
+    case 6: goto L_1008f6d7;
+    case 5: goto L_1008f6fc;
+    case 2: goto L_1008f710;
+    default: XI_TRAP(0x08f5f4u, "switch");
     }
     return 0;
 L_1008f567: ;

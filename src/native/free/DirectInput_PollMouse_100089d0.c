@@ -37,7 +37,7 @@ void DirectInput_PollMouse(struct o_100089d0_0 *self, uintptr_t in_df, uint32_t 
         goto L_10008a99;
     }
     eax = (uintptr_t)self->f_8c;
-    if (g_1034f92c == 0u)
+    if (((struct o_1034f92c *)&g_1034f7e0.f_14c)->f_0_1 == 0u)
     {
         goto L_10008a99;
     }

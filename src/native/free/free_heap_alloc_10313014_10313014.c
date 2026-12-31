@@ -72,7 +72,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(esi));
     *out_esi = esi;
     *out_edx = t3;
-    t4 = free_sbh_alloc_block_1031bb89(esi, in_edi, in_esi, 0u, esi, 0u, 0u, 0u, 0u, 0u, 0u, esi, (pnx_sp0_src - 0x34u), esi, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = free_sbh_alloc_block_1031bb89(0u, in_edi, in_esi, 0u, esi, 0u, 0u, 0u, 0u, 0u, 0u, esi, (pnx_sp0_src - 0x34u), esi, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));

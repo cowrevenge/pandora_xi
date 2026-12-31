@@ -21,9 +21,9 @@ void YkWndAuctionMain_fn_101da730(struct o_10026990_v90 **param_1, uint32_t para
     uintptr_t pnx_callee_ecx = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    *out_eax = g_10663428;
+    *out_eax = ((struct o_10663428 *)&g_10662e98.f_590)->f_0;
     char cVar1;
-    if ((g_10663428 == 0) || (param_2 == 5))
+    if ((((struct o_10663428 *)&g_10662e98.f_590)->f_0 == 0) || (param_2 == 5))
     {
         cVar1 = (YkWndAuctionMain_fn_1020a410(out_eax), (uint32_t)(*out_eax));
         if (cVar1 != '\0')

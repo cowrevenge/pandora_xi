@@ -8,7 +8,7 @@
 #include "DmsgText_LinkNode_1025b120.h"
 #include "KaBuffData_ctor_1018d2b0.h"
 
-uintptr_t XiAtelMess_MesDecode_step_ctor_step_ctor(struct o_10259820_0 *self, struct o_10017d90_16 *arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
+uintptr_t XiAtelMess_MesDecode_step_ctor_step_ctor(struct o_1025a250_1 *self, struct o_10040220_v615 *arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -58,17 +58,17 @@ uintptr_t XiAtelMess_MesDecode_step_ctor_step_ctor(struct o_10259820_0 *self, st
     t9 = (uint32_t)(*out_edx);
     esi->f_14 = t8;
     *out_edx = t9;
-    (DmsgText_LinkNode((struct o_10259340_1 *)self, (struct o_1001b0f0_6 *)esi, edx, &pnx_callee_ecx, out_edx), 0u);
+    (DmsgText_LinkNode((struct o_1025a0e0_1 *)self, (struct o_10018310_3 *)esi, edx, &pnx_callee_ecx, out_edx), 0u);
     t10 = (*out_edx);
     *out_edx = t10;
     return (uint32_t)eax;
 L_1025b1ea:;
     *out_edx = edx;
-    (DmsgText_LinkNode((struct o_10259340_1 *)self, 0, edx, &pnx_callee_ecx, out_edx), 0u);
+    (DmsgText_LinkNode((struct o_1025a0e0_1 *)self, 0, edx, &pnx_callee_ecx, out_edx), 0u);
     t11 = (*out_edx);
     *out_edx = t11;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_MesDecode_step_ctor_step_ctor(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a6) XiAtelMess_MesDecode_step_ctor_step_ctor((struct o_10259820_0 *)(uintptr_t)(a0), (struct o_10017d90_16 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7))))
+#define XiAtelMess_MesDecode_step_ctor_step_ctor(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a6) XiAtelMess_MesDecode_step_ctor_step_ctor((struct o_1025a250_1 *)(uintptr_t)(a0), (struct o_10040220_v615 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7))))

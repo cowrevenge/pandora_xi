@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e9300.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcGroupChangeSet_100e9300.h"
+#include "enQueSet_100ddd20.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
 uint32_t gcGroupChangeSet(uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -78,7 +80,7 @@ L_100e931e: ;
     *out_eax = eax;
     *out_edx = (esi * 0x70u & 0xffffff00u) | (uint8_t)arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0xcu, 0u);
+    t6 = enQueSet(eax, 0xcu, 0u, &pnx_callee_edx);
     t7 = (*out_edx);
     *out_edx = t7;
     return (t6 & 0xffffff00u) | 1u;

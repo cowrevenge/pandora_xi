@@ -13,7 +13,7 @@ uint32_t FsTextInput_changeLanguage(struct o_101b7220_0 *self, uint32_t eax, uin
         val = 1u;
     }
     *out_eax = val;
-    *out_eax = (uint32_t)((uint32_t)((XI_AT(-8) FsWordCompletion_setLanguage((struct o_101bb050_0 *)(&self->p_4), val, 0u, 0u, 0u, 0u, &pnx_callee_edx)), 0u));
+    *out_eax = (uint32_t)((uint32_t)((XI_AT(-8) FsWordCompletion_setLanguage((struct o_101bb050_0 *)(&self->f_4), val, 0u, 0u, 0u, 0u, &pnx_callee_edx)), 0u));
     return (uint32_t)(*out_eax);
     return eax;
 }

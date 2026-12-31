@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100aa940.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SetBlowBack_14XiControlActorFP7XiActorUifff_native_100aa940.h"
+#include "vec3_normalize_copy_10027510.h"
 #include "XiActor_AddLockStatus_10083300.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "XiActor_fn_10084350_10084350.h"
@@ -9,6 +10,8 @@
 
 void SetBlowBack_14XiControlActorFP7XiActorUifff_native(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
@@ -72,12 +75,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     }
     eax = t1 - 2u;
     edx = t2;
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x100aaae0u + xi_ld8(XI_PTR(unsigned char *, 0x100aaae8u + eax)) * 4u));
-    switch (t3 - XI_RD)
+    switch (eax)
     {
-    case 0x100aa96fu: goto L_100aa96f;
-    case 0x100aaad5u: goto L_100aaad5;
-    default: XI_TRAP(0x100aa968u, "switch");
+    case 0: case 1: case 4: case 36: case 37: case 38: case 39: case 40: case 41: case 48: case 49: case 50: case 51: case 54: case 55: case 56: case 57: case 58: case 59: case 60: goto L_100aaad5;
+    case 2: case 3: case 5: case 6: case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: case 16: case 17: case 18: case 19: case 20: case 21: case 22: case 23: case 24: case 25: case 26: case 27: case 28: case 29: case 30: case 31: case 32: case 33: case 34: case 35: case 42: case 43: case 44: case 45: case 46: case 47: case 52: case 53: goto L_100aa96f;
+    default: XI_TRAP(0x0aa968u, "switch");
     }
     return;
 L_100aa96f: ;
@@ -151,7 +153,7 @@ L_100aa96f: ;
             d36 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, t32) + (8)) - (double)xi_ldf32(XI_PTR(unsigned char *, t35) + (8)));
             xi_stf32(pnx_sp0 + (-8), (float)((float)d36));
             pnx_esp = pnx_sp0_src - 0x1cu;
-            pnx_gcall_at(pnx_esp, 0x10027510u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(uintptr_t)(in_ebx));
+            vec3_normalize_copy((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, in_esi, in_esi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_esi);
             xi_st32(pnx_sp0 + (-40), (uint32_t)(arg3));
             xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u));

@@ -440,7 +440,7 @@ E_10046877:
     case 0x1004694fu: goto L_1004694f;
     case 0x10046986u: goto L_10046986;
     case 0x100469b6u: goto L_100469b6;
-    default: XI_TRAP(0x1004687fu, "switch");
+    default: XI_TRAP(0x04687fu, "switch");
     }
     return 0;
 L_10046886: ;
@@ -1034,7 +1034,7 @@ E_10046ed3:
         xi_stf32(pnx_sp0 + (-248), (float)((float)d129));
         xi_st32(pnx_sp0 + (-252), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-208))));
         pnx_esp = pnx_sp0_src - 0xe8u;
-        D3DXMatrixPerspectiveFovRH((uint32_t)(pnx_sp0_src + (uint32_t)(-208)), cow_f2bits(d129), cow_f2bits((double)(float)d127), cow_f2bits((double)(float)d126), cow_f2bits((double)(float)d125), cow_f2bits((double)(float)d125), pnx_st, pnx_top, 0u);
+        D3DXMatrixPerspectiveFovRH((uint32_t)(pnx_sp0_src + (uint32_t)(-208)), cow_f2bits(d129), cow_f2bits(d129), cow_f2bits((double)(float)d127), cow_f2bits((double)(float)d126), cow_f2bits((double)(float)d125), pnx_st, pnx_top, 0u);
 E_10046f4d:
         xi_st32(pnx_sp0 + (-236), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-208))));
         xi_st32(pnx_sp0 + (-240), (uint32_t)(3u));

@@ -7,8 +7,8 @@ void FsTextInput_Init(struct o_101abb40_0 *param_1, uintptr_t param_2)
     uint32_t iVar1;
     uintptr_t puVar2;
     param_1->f_3c = param_2;
-    param_1->f_0 = (uint8_t)0;
-    puVar2 = (uintptr_t)(&param_1->a_240[2].p_a4);
+    param_1->f_0_1 = (uint8_t)0;
+    puVar2 = (uintptr_t)(&param_1->p_6c4);
     for (iVar1 = 0x70; iVar1 != 0; iVar1 = iVar1 + (-1))
     {
         ((struct o_101abb40_v6 *)puVar2)->f_0_4 = 0;

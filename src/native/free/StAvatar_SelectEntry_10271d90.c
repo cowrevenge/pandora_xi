@@ -48,9 +48,9 @@ void StAvatar_SelectEntry(uintptr_t arg1, uintptr_t *out_eax, uintptr_t *out_ecx
     (StAvatar_StoreParams(t9, t8, t7, t6, t5, t4, t3, t2, t1), 0u);
     t10 = (uint32_t)(*out_ecx);
     t11 = (uint32_t)(*out_edx);
-    if ((((uint32_t)g_1099b0d8.f_0 >> 8u) & 2u) != 0u)
+    if ((((uint32_t)g_1099b0d8.f_0_4 >> 8u) & 2u) != 0u)
     {
-        eax = g_1099b0d8.f_0;
+        eax = g_1099b0d8.f_0_4;
         ecx = t10;
         edx = t11;
         *out_eax = eax;

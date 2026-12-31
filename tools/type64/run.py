@@ -30,23 +30,31 @@ for e in es:                                                     # a method's ob
             m=re.match(r'^struct (\w+) ?\*$',ty)
             if m and not pn.startswith(('pnx_','out_')): C.CLSP.append((m.group(1),e,pn))
 BAN={}
+LASTW={}
 WHY={}                                                       # the reasons of every round: a later round only sees what is left
 def write_all():
     global live,no,out,why,GE
     Gn.HINT.clear(); Gn.LAY.clear(); C.EXT.clear(); Gn.SIM.clear(); Gn.CYC.clear(); Gn.ALI.clear(); Gn.MARK.clear(); Gn.SAME.clear(); Gn.PT.clear(); Gn.PTS.clear(); Gn.GRC.clear(); Gn.INNER.clear(); Gn.CONF.clear(); Gn.hints(live); why={}; live=set(live)-set(BAN)
-    n=Gn.taint(); print('  %d views left out'%n,flush=True)
     def one(e):
         if e in Gn.BLAME: raise No('seen in two ways that do not agree')
         if any(C.isout(UN[e],i) and '*'+pn not in UN[e].track for i,(pn,_t) in enumerate(UN[e].params)): raise No('an out cell it hands on')
         g=Gn.Gen(UN[e]); b=g.body(); sg=Gn.sig(UN[e]); return sg[0],b,Gn.door(UN[e]),sorted(g.calls),g
-    t=time.time(); out={}
-    for e in sorted(live):                                   # what one unit becomes does not depend on the others
-        try: out[e]=one(e)
-        except No as x: why[e]=str(x)
-        except (KeyError,AttributeError,TypeError,IndexError,ValueError,RecursionError) as x:
-            why[e]='bug %s %s'%(type(x).__name__,str(x)[:60])
-            if 'TB' in globals() and why[e] not in TB: import traceback; TB[why[e]]=e+' '+traceback.format_exc()[-900:]
-    print('  could be written: %d of %d (%.0f s)'%(len(out),len(live),time.time()-t),flush=True)
+    Gn.agree()
+    for pass_ in (0,1):
+        n=Gn.taint(); print('  %d views left out'%n,flush=True); why.clear()
+        t=time.time(); out={}
+        for e in sorted(live):                                   # what one unit becomes does not depend on the others
+            try: out[e]=one(e)
+            except No as x: why[e]=str(x); LASTW[e]=(str(x),list(Gn.LAST)); Gn.LAST[:]=[]
+            except (KeyError,AttributeError,TypeError,IndexError,ValueError,RecursionError) as x:
+                why[e]='bug %s %s'%(type(x).__name__,str(x)[:60])
+                if 'TB' in globals() and why[e] not in TB: import traceback; TB[why[e]]=e+' '+traceback.format_exc()[-900:]
+        print('  could be written: %d of %d (%.0f s)'%(len(out),len(live),time.time()-t),flush=True)
+        if pass_ or Gn.SLOT: break
+        if not os.path.exists('/tmp/noslot'): Gn.same_slots()
+        else: break
+        Gn.STR.clear(); Gn.GL.clear(); Gn.CODE.clear(); Gn.OPQ.clear()
+    GE_OLD=set(out)
     while 1:                                                 # a call goes to the converted callee or to the unit as it is now
         Gn.STR.clear(); Gn.GL.clear(); Gn.CODE.clear(); Gn.OPQ.clear(); Gn.MARK.clear(); GE={}; todo=sorted(out); n=len(out)
         while todo:
@@ -56,6 +64,7 @@ def write_all():
                 try: r_=one(e); out[e]=r_[:4]; GE[e]=r_[4]
                 except No as x: why[e]=str(x); del out[e]; GE.pop(e,None); gone.add(e)
             todo=sorted(e for e in out if e not in GE or gone & set(GE[e].calls)) if gone else []
+        print('    pass over %d units, %d left out %s'%(n,n-len(out),[(e_,why.get(e_)) for e_ in set(GE_OLD)-set(out)][:3]),flush=True); GE_OLD=set(out)
         if len(out)==n: break
     Gn.TYPED=None
     live=set(out)

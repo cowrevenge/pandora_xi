@@ -15,16 +15,16 @@ uintptr_t YkWndConquestPow_OnInitialUpdatePrimitive_a(struct o_101e9580_0 *self,
     uintptr_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_n16547 **t1;
+    struct o_n17332 **t1;
     uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t **t5;
     uint32_t t6;
     uint32_t t7;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n16547 **)pnx_callee_eax));
+    t1 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n17332 **)pnx_callee_eax));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (t1 == 0)
@@ -36,7 +36,7 @@ uintptr_t YkWndConquestPow_OnInitialUpdatePrimitive_a(struct o_101e9580_0 *self,
     {
         eax = (uintptr_t)t1;
         edx = t3;
-        t4 = (*((struct o_n16547 **)eax))->f_1dc;
+        t4 = (*((struct o_n17332 **)eax))->f_1dc;
         self->f_14 = t4;
         ecx = t4;
     }

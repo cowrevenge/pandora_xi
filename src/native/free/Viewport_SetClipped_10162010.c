@@ -1,7 +1,6 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10162010 */
 #define XI_TYPED
 #include "Viewport_SetClipped_10162010.h"
-#include "CAcc_fn_10009e00_10009e00.h"
 
 /* not converted yet: KO_MapLocation_fn_10009dc0 */
 #ifdef XI_JUDGE32
@@ -14,6 +13,13 @@
 #else
 extern uintptr_t KO_MapLocation_fn_10009dc0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define KO_MapLocation_fn_10009dc0(sp, ...) (KO_MapLocation_fn_10009dc0)(__VA_ARGS__)
+#endif
+/* not converted yet: CAcc_fn_10009e00 */
+#ifdef XI_JUDGE32
+#include "CAcc_fn_10009e00_10009e00.h"
+#define CAcc_fn_10009e00(a0, a1) (CAcc_fn_10009e00)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void CAcc_fn_10009e00(uintptr_t, uintptr_t *);
 #endif
 uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -161,7 +167,7 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             break;
     }
 E_10162010:;
-    t1 = (CAcc_fn_10009e00((struct o_10009e00_0 *)g_1045666c, &pnx_callee_eax), ((struct o_1000aea0_v291 *)pnx_callee_eax));
+    t1 = (CAcc_fn_10009e00(g_1045666c, &pnx_callee_eax), ((struct o_1000aea0_v291 *)pnx_callee_eax));
     eax = (uintptr_t)t1;
 E_1016201d:;
     esi = (uintptr_t)((struct o_1000aea0_v291 *)eax);
@@ -245,6 +251,7 @@ E_101620ac:;
 }
 
 #undef KO_MapLocation_fn_10009dc0
+#undef CAcc_fn_10009e00
 #undef l_4
 #undef l_8
 

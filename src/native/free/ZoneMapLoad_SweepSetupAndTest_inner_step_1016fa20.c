@@ -13,7 +13,7 @@ void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e6d0_1 *arg4, struct 
 #define l_54 (*(float *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(float *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(float *)(uintptr_t)(xi_my + (-76)))
-#define l_40 (*(struct o_n16953 *)(uintptr_t)(xi_my + (-64)))
+#define l_40 (*(struct o_n18309 *)(uintptr_t)(xi_my + (-64)))
 #else
     uintptr_t l_60;
     uintptr_t l_5c;
@@ -21,7 +21,7 @@ void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e6d0_1 *arg4, struct 
     float l_54;
     float l_50;
     float l_4c;
-    struct o_n16953 l_40;
+    struct o_n18309 l_40;
 #endif
     double d1;
     double d10;
@@ -55,7 +55,8 @@ void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e6d0_1 *arg4, struct 
     t4 = ((struct o_1001e6d0_1 *)arg_0xc);
     d5 = xi_fr(pnx_fcw, ((double)g_1032961c) / xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_4) * ((double)arg4->f_0)) - xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_0) * ((double)arg4->f_4))) * d1) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3)))));
     d6 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_4) * ((double)arg4->f_0)) - xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_0) * ((double)arg4->f_4))) * d1) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3))));
-    d7 = (double)((float)xi_fr(pnx_fcw, ((double)((float)d5)) * d3));
+    arg_0xc = (float)((float)d5);
+    d7 = (double)((float)xi_fr(pnx_fcw, ((double)((uint32_t)arg_0xc)) * d3));
     l_4c = (float)((float)d7);
     d8 = (double)t4->f_4;
     d9 = (double)t4->f_8;
@@ -65,9 +66,9 @@ void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e6d0_1 *arg4, struct 
     *((uint32_t *)&l_40.p_20) = (uint32_t)cow_f2bits(d11);
     d12 = (double)((float)xi_fr(pnx_fcw, d10 * ((double)t4->f_4)));
     l_54 = (float)((float)d12);
-    d13 = xi_fr(pnx_fcw, ((double)((float)d5)) * d2);
+    d13 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0xc)) * d2);
     *((float *)&l_40.p_4) = (float)((float)((double)((float)d13)));
-    d14 = xi_fr(pnx_fcw, ((double)((float)d5)) * d1);
+    d14 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0xc)) * d1);
     l_40.f_0 = (uint32_t)cow_f2bits(d7);
     *((float *)&l_40.p_8) = (float)((float)((double)((float)d14)));
     *((uint32_t *)&l_40.p_24) = (uint32_t)cow_f2bits(d12);

@@ -1,19 +1,22 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10201670 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10201670.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndNetStat_YkWndNetStat_OnZoneChange_10201670.h"
 
-uint32_t YkWndNetStat_YkWndNetStat_OnZoneChange(struct o_10201670_0 *self, uint32_t arg_0x8, uintptr_t *out_edx)
+uint32_t YkWndNetStat_YkWndNetStat_OnZoneChange(struct YkWndNetStat *self, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx)
 {
-    uint32_t byte_arg = arg_0x8 & 0xFFu;
-    *out_edx = (((uint32_t)(*out_edx)) & 0xFFFFFF00u) | byte_arg;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+const uint32_t byte_arg = arg_0x8 & 0xFFu;
+
+    *out_edx = ((*out_edx) & 0xFFFFFF00u) | byte_arg;
+
     if (byte_arg != 0u)
     {
-        self->a_0[0].f_24 = 0u;
-        self->a_0[0].f_28 = 0u;
+        self->field_0x24 = (uint32_t)(0u);
+;
+        self->field_0x28 = (uint32_t)(0u);
+;
     }
+
     return 0u;
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndNetStat_YkWndNetStat_OnZoneChange(a0, a1, a2, a3) YkWndNetStat_YkWndNetStat_OnZoneChange((struct o_10201670_0 *)(uintptr_t)(a0), (a2), (uintptr_t *)(uintptr_t)(a3))

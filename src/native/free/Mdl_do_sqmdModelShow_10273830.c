@@ -91,7 +91,7 @@ L_10273853:;
 E_10273853:;
     arg_0x8 = (uintptr_t)(&g_1099b13c);
     *out_esi = in_esi;
-    (XI_AT(0) sqmdModelHide(self, 0u, in_edx, (uintptr_t)arg_0x4, arg_0x8, out_eax, out_ecx, out_edx));
+    (XI_AT(0) sqmdModelHide(self, 0u, in_edx, (uintptr_t)arg_0x4, (uintptr_t)((struct o_1099b13c *)arg_0x8), out_eax, out_ecx, out_edx));
     return;
     return;
 }

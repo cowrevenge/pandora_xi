@@ -1,7 +1,6 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007f8b0 */
 #define XI_TYPED
 #include "cmd_lockstyleset_1007f8b0.h"
-#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "fn_103128b2_103128b2.h"
 
 /* not converted yet: EquipSetMenuSubA_do_player_can_use_item_gate */
@@ -27,6 +26,18 @@ extern uintptr_t EquipSetMenuSubA_do_player_can_use_item_gate(uint32_t, uintptr_
 #else
 extern uintptr_t lockstyle_send_or_error(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define lockstyle_send_or_error(sp, ...) (lockstyle_send_or_error)(__VA_ARGS__)
+#endif
+/* not converted yet: YkMyroom_fn_101cc0d0 */
+#ifdef XI_JUDGE32
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
+#ifdef XI_STACK
+#define YkMyroom_fn_101cc0d0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkMyroom_fn_101cc0d0)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+#define YkMyroom_fn_101cc0d0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkMyroom_fn_101cc0d0)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#endif
+#else
+extern uintptr_t YkMyroom_fn_101cc0d0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YkMyroom_fn_101cc0d0(sp, ...) (YkMyroom_fn_101cc0d0)(__VA_ARGS__)
 #endif
 uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -362,7 +373,7 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
     }
 E_1007f8b0:;
     *out_ecx = (uintptr_t)self;
-    t1 = (XI_AT(-20) YkMyroom_fn_101cc0d0(((void *)(*out_ecx)), 0x46u, 0u, in_eax, in_ebx, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
+    t1 = YkMyroom_fn_101cc0d0(-20, (uintptr_t)((void *)(*out_ecx)), 0x46u, 0u, in_eax, in_ebx, in_edx, &pnx_callee_ebx, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -562,6 +573,7 @@ E_1007f988:;
 
 #undef EquipSetMenuSubA_do_player_can_use_item_gate
 #undef lockstyle_send_or_error
+#undef YkMyroom_fn_101cc0d0
 #undef l_4
 #undef l_8
 

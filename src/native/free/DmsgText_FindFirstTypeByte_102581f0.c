@@ -4,7 +4,7 @@
 #include "DmsgText_IsTypeRange_10258010.h"
 #include "char_is_double_byte_lead_1011da80.h"
 
-uint32_t DmsgText_FindFirstTypeByte(uint8_t *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t DmsgText_FindFirstTypeByte(uint8_t *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t ecx;
@@ -57,4 +57,4 @@ L_10258226:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_FindFirstTypeByte(a0, a1, a2, a3, a4) DmsgText_FindFirstTypeByte((uint8_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define DmsgText_FindFirstTypeByte(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)DmsgText_FindFirstTypeByte((uint8_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

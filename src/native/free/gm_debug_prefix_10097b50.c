@@ -1,40 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10097b50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10097b50 */
+#define XI_TYPED
 #include "gm_debug_prefix_10097b50.h"
 
-void gm_debug_prefix(uint32_t *out_eax)
+void gm_debug_prefix(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     uint16_t uVar1;
     uint16_t uVar2;
-    uint32_t psVar3;
-    int iVar4;
-    int iVar5;
-    uint32_t psVar6;
-    if ((((XI_GLOBAL(uint32_t, 0x10485824u)) & 1) != 0) && ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0)) {
-        uVar1 = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (265596));
+    uintptr_t psVar3;
+    uint32_t iVar4;
+    uint32_t iVar5;
+    uintptr_t psVar6;
+    if (((g_10485824.f_0_4 & 1) != 0) && (g_104dfd98 != 0))
+    {
+        uVar1 = ((struct o_10014220_v6 *)g_104dfd98)->f_40d7c;
         iVar5 = 0;
-        psVar6 = 0x1035b680u;
-        do {
-          iVar4 = 0;
-          psVar3 = psVar6;
-          do {
-            uVar2 = uVar1;
-            if (699 < uVar1) {
-              uVar2 = uVar1 - 0x1bc;
+        psVar6 = (uintptr_t)(&g_1035b680);
+        do
+        {
+            iVar4 = 0;
+            psVar3 = (uintptr_t)((struct o_10097b50_v0 *)psVar6);
+            do
+            {
+                uVar2 = uVar1;
+                if (699 < uVar1)
+                {
+                    uVar2 = uVar1 - 0x1bc;
+                }
+                if (((uint32_t)uVar2) == ((int)(*((uint16_t *)psVar3))))
+                {
+                    *out_eax = (uintptr_t)(&g_1035b630.a_0[(int32_t)iVar5]);
+                    return;
+                }
+                iVar4 = iVar4 + 1;
+                psVar3 = (uintptr_t)(((uint16_t *)psVar3) + (1));
             }
-            if ((uint32_t)uVar2 == (int)xi_ld16(XI_PTR(unsigned char *, psVar3) + (0))) {
-              *out_eax = (uint32_t)(iVar5 * 8 + 0x1035b630); return;
-            }
-            iVar4 = iVar4 + 1;
-            psVar3 = psVar3 + 2u * (uint32_t)(1);
-          } while (iVar4 < 4);
-          psVar6 = psVar6 + 2u * (uint32_t)(4);
-          iVar5 = iVar5 + 1;
-        } while ((int)psVar6 < 0x1035b6d0);
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+            while (iVar4 < 4);
+            psVar6 = (uintptr_t)((((struct o_10097b50_v0 *)psVar6) + (1)));
+            iVar5 = iVar5 + 1;
+        }
+        while (psVar6 < (uintptr_t)(&g_1035b6d0));
+    }
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gm_debug_prefix(a0) gm_debug_prefix((uintptr_t *)(uintptr_t)(a0))

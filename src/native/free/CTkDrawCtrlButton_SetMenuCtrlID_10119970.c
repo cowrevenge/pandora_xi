@@ -25,7 +25,7 @@ uint32_t edx;
     case 0x101199e3u: goto L_101199e3;
     case 0x101199f7u: goto L_101199f7;
     case 0x10119a0bu: goto L_10119a0b;
-    default: XI_TRAP(0x10119985u, "switch");
+    default: XI_TRAP(0x119985u, "switch");
     }
     return 0;
 L_1011998c: ;

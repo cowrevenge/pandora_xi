@@ -26,7 +26,7 @@ uint32_t CTkTarget_get_name_color_step_GetPositionIfValid(uint32_t arg6, uint32_
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100764c0_v11 *)(uintptr_t)(xi_my + (-16)))
-#define a_14 (*(struct o_10004dd0_v16 *)(uintptr_t)(xi_my + (20)))
+#define a_14 (*(struct o_10067bf0_v13 *)(uintptr_t)(xi_my + (20)))
 #else
     uintptr_t l_54;
     uintptr_t l_50;
@@ -46,7 +46,7 @@ uint32_t CTkTarget_get_name_color_step_GetPositionIfValid(uint32_t arg6, uint32_
     uint32_t l_18;
     uint32_t l_14;
     struct o_100764c0_v11 l_10;
-    struct o_10004dd0_v16 a_14;
+    struct o_10067bf0_v13 a_14;
     *(uint32_t *)((unsigned char *)&a_14 + 0) = arg_0x14;
 #endif
     uintptr_t pnx_callee_edx = 0u;

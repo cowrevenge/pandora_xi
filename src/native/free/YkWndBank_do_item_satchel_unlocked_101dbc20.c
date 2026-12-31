@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dbc20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBank_do_item_satchel_unlocked_101dbc20.h"
+#include "mog_locker_lease_valid_101cc470.h"
 #include "gcItemMaxSpaceGet_100eb940.h"
 #include "menu_itmstora_fn_100ec470_100ec470.h"
 #include "menu_roomlist_fn_100f97a0_100f97a0.h"
 
 uint32_t YkWndBank_do_item_satchel_unlocked(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
@@ -133,12 +137,11 @@ E_101dbc67:
 E_101dbc73:
     if (arg1 - 1u > 8u) goto L_101dbc9b;
 E_101dbc7b:
-    t12 = xi_ld32(XI_PTR(unsigned char *, 0x101dbd34u + xi_ld8(XI_PTR(unsigned char *, 0x101dbd3cu + arg1 - 1u)) * 4u));
-    switch (t12 - XI_RD)
+    switch (arg1 - 1u)
     {
-    case 0x101dbc9bu: ecx = xi_ld8(XI_PTR(unsigned char *, 0x101dbd3cu + arg1 - 1u)); goto L_101dbc9b;
-    case 0x101dbd24u: eax = arg1 - 1u; goto L_101dbd24;
-    default: XI_TRAP(0x101dbc83u, "switch");
+    case 0: case 1: case 3: case 8: eax = arg1 - 1u; goto L_101dbd24;
+    case 2: case 4: case 5: case 6: case 7: ecx = 1u; goto L_101dbc9b;
+    default: XI_TRAP(0x1dbc83u, "switch");
     }
     return 0;
 L_101dbc8a: ;
@@ -158,22 +161,21 @@ E_101dbc9b:
         goto L_101dbd2b;
     }
 E_101dbca7:
-    t13 = xi_ld32(XI_PTR(unsigned char *, 0x101dbd48u + arg1 * 4u - 0x10u));
-    switch (t13 - XI_RD)
+    switch (arg1 - 4u)
     {
-    case 0x101dbcaeu: goto L_101dbcae;
-    case 0x101dbcb5u: goto L_101dbcb5;
-    case 0x101dbcbfu: goto L_101dbcbf;
-    case 0x101dbcd1u: goto L_101dbcd1;
-    case 0x101dbcdau: goto L_101dbcda;
-    case 0x101dbce1u: goto L_101dbce1;
-    case 0x101dbcebu: goto L_101dbceb;
-    case 0x101dbcf5u: goto L_101dbcf5;
-    case 0x101dbcfcu: goto L_101dbcfc;
-    case 0x101dbd06u: goto L_101dbd06;
-    case 0x101dbd10u: goto L_101dbd10;
-    case 0x101dbd2bu: eax = arg1 - 4u; goto L_101dbd2b;
-    default: XI_TRAP(0x101dbca7u, "switch");
+    case 1: goto L_101dbcae;
+    case 2: goto L_101dbcb5;
+    case 5: goto L_101dbcbf;
+    case 0: goto L_101dbcd1;
+    case 6: goto L_101dbcda;
+    case 7: goto L_101dbce1;
+    case 8: goto L_101dbceb;
+    case 9: goto L_101dbcf5;
+    case 10: goto L_101dbcfc;
+    case 11: goto L_101dbd06;
+    case 12: goto L_101dbd10;
+    case 3: case 4: eax = arg1 - 4u; goto L_101dbd2b;
+    default: XI_TRAP(0x1dbca7u, "switch");
     }
     return 0;
 L_101dbcae: ;
@@ -221,7 +223,7 @@ L_101dbcd1: ;
 E_101dbcd1:
     *out_eax = arg1 - 4u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t18 = pnx_gcall_at(pnx_esp, 0x101cc470u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+    t18 = (mog_locker_lease_valid(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     eax = t18;
     goto L_101dbd1d;
 L_101dbcda: ;

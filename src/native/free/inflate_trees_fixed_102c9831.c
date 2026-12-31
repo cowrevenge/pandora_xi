@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "inflate_trees_fixed_102c9831.h"
 
-void inflate_trees_fixed(uint32_t *param_1, uint32_t *param_2, uintptr_t *param_3, uintptr_t *param_4, uintptr_t *out_eax)
+void inflate_trees_fixed(uint32_t *param_1, uintptr_t *param_2, uintptr_t *param_3, uintptr_t *param_4, uintptr_t *out_eax)
 {
     *param_1 = g_103c9a50;
     *param_2 = g_103c9a54;
@@ -13,4 +13,4 @@ void inflate_trees_fixed(uint32_t *param_1, uint32_t *param_2, uintptr_t *param_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define inflate_trees_fixed(a0, a1, a2, a3, a4) inflate_trees_fixed((a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define inflate_trees_fixed(a0, a1, a2, a3, a4) inflate_trees_fixed((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -41,12 +41,12 @@ uint32_t CBaseAllocator_SetNotify(uint32_t pnx_entry, void *self, struct o_1000b
     struct o_1000be50_v51 *t5;
     uintptr_t t6;
     uint32_t t7;
-    struct o_100030c0_v5 *t8;
+    struct o_100030c0_v14 *t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -60,7 +60,7 @@ uint32_t CBaseAllocator_SetNotify(uint32_t pnx_entry, void *self, struct o_1000b
             *out_esi = l_14;
             goto E_10265033;
         case 2:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -74,7 +74,7 @@ uint32_t CBaseAllocator_SetNotify(uint32_t pnx_entry, void *self, struct o_1000b
             *out_esi = l_14;
             goto E_10265038;
         case 3:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -88,28 +88,28 @@ uint32_t CBaseAllocator_SetNotify(uint32_t pnx_entry, void *self, struct o_1000b
             *out_esi = l_14;
             goto E_1026503a;
         case 4:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_10265055;
         case 5:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1026505b;
         case 6:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_10265062;
         case 7:
-            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            eax = (uintptr_t)((struct o_100030c0_v14 **)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -181,11 +181,11 @@ E_1026505b:;
     {
         eax = (uintptr_t)((struct o_10265010_v70 *)edi)->f_4c;
     E_10265062:;
-        l_1c = (uintptr_t)((struct o_100030c0_v5 **)eax);
-        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
-        *out_edx = (uintptr_t)(*((struct o_100030c0_v5 **)eax));
-        t8 = *((struct o_100030c0_v5 **)eax);
-        t9 = XI_CALL_AT(-24, (uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        l_1c = (uintptr_t)((struct o_100030c0_v14 **)eax);
+        *out_eax = (uintptr_t)((struct o_100030c0_v14 **)eax);
+        *out_edx = (uintptr_t)(*((struct o_100030c0_v14 **)eax));
+        t8 = *((struct o_100030c0_v14 **)eax);
+        t9 = XI_CALL_AT(-24, (uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v14 **)eax));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         eax = t9;

@@ -16,7 +16,7 @@ void macro_do_system_message_show_formatted_inner_step(uintptr_t param_1, uintpt
     }
     if (param_1 == 10)
     {
-        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
+        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
         return;
     }
     if (param_1 == 0xb)
@@ -26,7 +26,7 @@ void macro_do_system_message_show_formatted_inner_step(uintptr_t param_1, uintpt
     }
     if (param_1 == 0xc)
     {
-        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
+        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
         return;
     }
     if (param_1 == 0xd)
@@ -36,7 +36,7 @@ void macro_do_system_message_show_formatted_inner_step(uintptr_t param_1, uintpt
     }
     if (param_1 == 0xe)
     {
-        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
+        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
         return;
     }
     if (param_1 == 0xf)
@@ -44,7 +44,7 @@ void macro_do_system_message_show_formatted_inner_step(uintptr_t param_1, uintpt
         *out_eax = 1;
         return;
     }
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(param_1 == 0x10)) & 0xffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(param_1 == 0x10)) & 0xffu));
     return;
 }
 

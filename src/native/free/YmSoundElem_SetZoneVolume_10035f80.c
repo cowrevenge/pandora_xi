@@ -10,7 +10,7 @@ uintptr_t YmSoundElem_SetZoneVolume(uintptr_t in_eax, void *in_edx, uintptr_t ar
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
-    struct o_10035a00_v10 *ecx;
+    struct o_10035a00_v9 *ecx;
     void *edx;
     struct o_10001cc0_1 *t1;
     uintptr_t t2;
@@ -36,7 +36,7 @@ uintptr_t YmSoundElem_SetZoneVolume(uintptr_t in_eax, void *in_edx, uintptr_t ar
     t4 = arg_0x4;
     arg_0x4 = t4;
     *out_edx = (uintptr_t)edx;
-    return YmSoundElem__SetZoneVolume(edx, t4, 0u, arg_0x4, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx);
+    return (XI_AT(0) YmSoundElem__SetZoneVolume(edx, t4, 0u, arg_0x4, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

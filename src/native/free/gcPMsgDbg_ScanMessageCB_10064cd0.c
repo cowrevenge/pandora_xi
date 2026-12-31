@@ -54,16 +54,16 @@ uint32_t gcPMsgDbg_ScanMessageCB(uint32_t pnx_entry, struct o_10064c30_1 *self, 
 #define l_61c (*(uintptr_t *)(uintptr_t)(xi_my + (-1564)))
 #define l_618 (*(uintptr_t *)(uintptr_t)(xi_my + (-1560)))
 #define l_614 (*(uintptr_t *)(uintptr_t)(xi_my + (-1556)))
-#define l_610 (*(struct o_n16752 *)(uintptr_t)(xi_my + (-1552)))
-#define l_604 (*(struct o_n16753 *)(uintptr_t)(xi_my + (-1540)))
+#define l_610 (*(struct o_n18076 *)(uintptr_t)(xi_my + (-1552)))
+#define l_604 (*(struct o_n18077 *)(uintptr_t)(xi_my + (-1540)))
 #else
     uintptr_t l_624;
     uintptr_t l_620;
     uintptr_t l_61c;
     uintptr_t l_618;
     uintptr_t l_614;
-    struct o_n16752 l_610;
-    struct o_n16753 l_604;
+    struct o_n18076 l_610;
+    struct o_n18077 l_604;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;

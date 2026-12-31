@@ -17,6 +17,18 @@
 extern void XiEvent_ResetActersAndGlobals(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define XiEvent_ResetActersAndGlobals(sp, ...) (XiEvent_ResetActersAndGlobals)(__VA_ARGS__)
 #endif
+/* not converted yet: SetViewMode */
+#ifdef XI_JUDGE32
+#include "SetViewMode_100ae9b0.h"
+#ifdef XI_STACK
+#define SetViewMode(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(SetViewMode)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+#define SetViewMode(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(SetViewMode)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
+#endif
+#else
+extern uintptr_t SetViewMode(uintptr_t, uintptr_t *, uintptr_t *);
+#define SetViewMode(sp, ...) (SetViewMode)(__VA_ARGS__)
+#endif
 /* not converted yet: KaListBox_EnableDraw */
 #ifdef XI_JUDGE32
 #include "KaListBox_EnableDraw_10221c70.h"
@@ -32,6 +44,8 @@ extern void KaListBox_EnableDraw(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *)
 void EndEvent(void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -41,20 +55,20 @@ void EndEvent(void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_100ae960_v34 *t10;
+    struct o_100ae960_v35 *t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    struct o_100ae960_v47 *t16;
+    struct o_100ae960_v48 *t16;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
-    uintptr_t t8;
+    uint32_t t8;
     uintptr_t t9;
     if (g_10487e48 == 0u)
     {
@@ -64,7 +78,7 @@ void EndEvent(void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax
     *out_eax = (uint32_t)eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (XI_AT(-4) send_0x05B_eventend_b(out_eax, out_ecx, out_edx));
+    t1 = send_0x05B_eventend_b(out_eax, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) != 1u)
@@ -91,7 +105,7 @@ void EndEvent(void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax
     t7 = ((uint32_t)eax & 0xffffff00u) | g_1035cfa0;
     *out_eax = t7;
     *out_edx = edx;
-    t8 = XI_CALL_AT(0, (uintptr_t)c_100ae9b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t7);
+    t8 = ((uint32_t)SetViewMode(0, 0u, &pnx_callee_ecx, &pnx_callee_edx));
     t9 = (*out_edx);
     t10 = *(&g_106671a4.f_14);
     t11 = (KaListBox_EnableDraw(-4, (uintptr_t)t10, t9, out_eax, out_edx), (*out_eax));
@@ -109,7 +123,7 @@ void EndEvent(void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax
     ecx = (uintptr_t)t16;
     edx = t15;
     *out_edx = edx;
-    (XI_AT(0) CodeOPENPASSWIN_do_ZeroDwords((struct o_101630b0_0 *)((struct o_100ae960_v47 *)ecx), 0u, edx, 0u, out_eax, out_edx));
+    (XI_AT(0) CodeOPENPASSWIN_do_ZeroDwords((struct o_101630b0_0 *)((struct o_100ae960_v48 *)ecx), 0u, edx, 0u, out_eax, out_edx));
     return;
     return;
 L_100ae9ab:;
@@ -117,6 +131,7 @@ L_100ae9ab:;
 }
 
 #undef XiEvent_ResetActersAndGlobals
+#undef SetViewMode
 #undef KaListBox_EnableDraw
 
 /* the judge's shim includes this file and calls it with 32-bit words */

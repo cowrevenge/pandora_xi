@@ -17,10 +17,10 @@ uintptr_t CMoResource_ReleaseChain(uint32_t pnx_entry, struct o_10071ec0_1 *self
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_1002d8f0_v51 *t1;
+    struct o_10044970_v272 *t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_1002d8f0_v51 *t4;
+    struct o_10044970_v272 *t4;
     uintptr_t t5;
     uintptr_t t6;
     switch (pnx_entry)

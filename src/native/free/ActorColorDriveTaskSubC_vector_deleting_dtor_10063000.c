@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10063000.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ActorColorDriveTaskSubC_vector_deleting_dtor_10063000.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530_10061530.h"
 
 uint32_t ActorColorDriveTaskSubC_vector_deleting_dtor(uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st[8] = {0.0};
@@ -44,7 +46,7 @@ uint32_t self = (*out_ecx) - 0x34u;
         if (bl_val & 1)
         {
             /* call 0x1002c8e0 with stack arg ebp */
-            *out_eax = pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
+            *out_eax = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, ebp, &pnx_callee_edx);
         }
         
         *out_edx = (*out_edx); /* edx is not modified in this path explicitly by instructions shown, but let's check. 
@@ -71,7 +73,7 @@ uint32_t self = (*out_ecx) - 0x34u;
         if (bl_val & 1)
         {
             /* call 0x10028710 with stack arg self */
-            *out_eax = pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(self));
+            *out_eax = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, self, &pnx_callee_edx);
         }
         
         /* Return eax = esi (which is self) */

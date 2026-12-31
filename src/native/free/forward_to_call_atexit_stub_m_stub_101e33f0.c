@@ -1,19 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e33f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e33f0 */
+#define XI_TYPED
 #include "forward_to_call_atexit_stub_m_stub_101e33f0.h"
 #include "call_atexit_stub_m_101e3410.h"
 #include "forward_to_call_atexit_stub_m_stub_forward_helper_101e3400.h"
 
-void forward_to_call_atexit_stub_m_stub(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void forward_to_call_atexit_stub_m_stub(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (forward_to_call_atexit_stub_m_stub_forward_helper((*out_eax), out_edx), 0u);
-    pnx_tail_101e3410_101e33f0((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(out_edx));
+    XI_ENTER
+    *out_eax = (forward_to_call_atexit_stub_m_stub_forward_helper((uint32_t)(*out_eax), out_edx), 0u);
+    (XI_AT(0) call_atexit_stub_m((uint32_t)(*out_ecx), (uint32_t)(*out_eax), out_edx));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define forward_to_call_atexit_stub_m_stub(a0, a1, a2, a3) (XI_SP(a0) forward_to_call_atexit_stub_m_stub((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

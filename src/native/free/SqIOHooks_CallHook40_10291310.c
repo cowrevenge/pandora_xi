@@ -5,9 +5,9 @@
 void SqIOHooks_CallHook40(uintptr_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
-    if (((struct o_10291310_2 *)arg_0x4)->f_40 == 0u)
+    if (((struct o_10291310_2 *)arg_0x4)->f_40 == 0)
     {
         goto L_10291321;
     }

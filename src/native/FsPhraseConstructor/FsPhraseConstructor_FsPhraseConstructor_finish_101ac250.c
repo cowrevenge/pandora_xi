@@ -14,7 +14,7 @@ void FsPhraseConstructor_FsPhraseConstructor_finish(struct o_101ac250_0 *param_1
     uintptr_t pnx_callee_eax = 0u;
     uint32_t iVar1;
     uintptr_t puVar2;
-    (FsHistory_reset((uintptr_t)(&param_1->p_a8), &pnx_callee_eax), 0u);
+    (FsHistory_reset((uintptr_t)(&param_1->f_a8), &pnx_callee_eax), 0u);
     param_1->f_0 = (uint8_t)0;
     param_1->f_38 = 0;
     param_1->f_a4 = 0;

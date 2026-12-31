@@ -4,10 +4,10 @@
 
 void forward_to_call_atexit_stub_m_stub_forward_helper_inner_step(struct o_101e3320_0 *param_1)
 {
-    param_1->f_4 = (uint8_t)0;
+    param_1->f_4_1 = (uint8_t)0;
     param_1->f_8 = 0;
-    param_1->f_c = (uint8_t)0;
-    param_1->f_d = (uint8_t)0;
+    param_1->f_c_1 = (uint8_t)0;
+    param_1->f_d_1 = (uint8_t)0;
     param_1->f_0 = (uintptr_t)c_10339350;
     return;
 }

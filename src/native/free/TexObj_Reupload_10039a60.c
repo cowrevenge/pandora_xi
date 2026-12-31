@@ -30,7 +30,7 @@ void TexObj_Reupload(struct o_10039a60_0 *param_1, uintptr_t in_ebp, uintptr_t i
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
-    param_1->f_3c = 3;
+    param_1->a_0[0].f_3c = 3;
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
     return;
 }

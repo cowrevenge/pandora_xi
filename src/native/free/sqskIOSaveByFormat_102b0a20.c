@@ -117,7 +117,7 @@ uintptr_t sqskIOSaveByFormat(uint32_t pnx_entry, void *self, uintptr_t arg1, str
     }
 E_102b0a20:;
     *out_edx = in_edx;
-    t1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)arg2, (uintptr_t)(&g_103b9930), in_df, in_ebx, &pnx_callee_ebx));
+    t1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)arg2, (uintptr_t)(((struct o_103b9930 *)&g_103b9924.a_0[0].f_c)), in_df, in_ebx, &pnx_callee_ebx));
     t2 = ((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     eax = t1;
@@ -131,7 +131,7 @@ E_102b0a30:;
 E_102b0a37:;
     *out_eax = (uint32_t)eax;
     *out_edx = (uint32_t)edx;
-    t4 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)arg2, (uintptr_t)(&g_103b992c), in_df, in_ebx, &pnx_callee_ebx));
+    t4 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)arg2, (uintptr_t)(((struct o_103b992c *)&g_103b9924.a_0[0].f_8)), in_df, in_ebx, &pnx_callee_ebx));
     t5 = ((void *)(*out_ecx));
     t6 = (uint32_t)(*out_edx);
     eax = t4;

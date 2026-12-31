@@ -28,7 +28,7 @@ void StAvatar_SetEntryPosition(uintptr_t arg1, struct x_FsWordEntry *arg2, uint3
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_101d5140_v274 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_101d5140_v275 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_2c;
     uint32_t l_28;
@@ -38,7 +38,7 @@ void StAvatar_SetEntryPosition(uintptr_t arg1, struct x_FsWordEntry *arg2, uint3
     uintptr_t l_18;
     uintptr_t l_14;
     uint32_t l_10;
-    struct o_101d5140_v274 l_c;
+    struct o_101d5140_v275 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;

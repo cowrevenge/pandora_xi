@@ -7,8 +7,8 @@ uint32_t fs_free_owned_pointer_thunk_on_static_object_d(uint32_t edx_arg, uintpt
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    struct o_10578658 *ecx_arg = &g_10578658;
-    *out_eax = ((XI_AT(-4) fs_free_owned_pointer((uintptr_t *)ecx_arg, (*out_eax), &pnx_callee_edx)), 0u);
+    struct o_10578658 *ecx_arg = ((struct o_10578658 *)&g_105785c8.a_5c[0].f_34);
+    *out_eax = ((XI_AT(-4) fs_free_owned_pointer((struct o_100108b0_v497 *)ecx_arg, (*out_eax), &pnx_callee_edx)), 0u);
     return (uint32_t)(*out_eax);
     return 0u;
 }

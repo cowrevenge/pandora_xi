@@ -28,7 +28,7 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_SaveCursolInfo(struct o_10118830_0 *se
     else
     {
         eax = self->f_4;
-        t1 = ((uint32_t)eax & 0xffff0000u) | self->f_4c;
+        t1 = ((uint32_t)eax & 0xffff0000u) | self->f_4c_2;
         *out_edx = in_edx;
         t2 = (uintptr_t)(XI_AT(-12) CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton((struct o_101181d0_0 *)self, t1, eax, 0u, edx, 0u, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t3 = (*out_ecx);
@@ -47,9 +47,9 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_SaveCursolInfo(struct o_10118830_0 *se
             {
                 if (((struct o_10118830_v13 *)eax)->f_18 != 0xfu)
                 {
-                    t5 = ((uint32_t)ecx & 0xffff0000u) | self->f_4e;
-                    t6 = ((uint32_t)edx & 0xffff0000u) | self->f_4c;
-                    t7 = CTkMenuData_SetLastCursol((struct o_10117520_v538 *)self->f_4, t6, t5, eax, t6, out_edx);
+                    t5 = ((uint32_t)ecx & 0xffff0000u) | self->f_4e_2;
+                    t6 = ((uint32_t)edx & 0xffff0000u) | self->f_4c_2;
+                    t7 = CTkMenuData_SetLastCursol((struct o_1011b360_0 *)self->f_4, t6, t5, eax, t6, out_edx);
                     t8 = (*out_edx);
                     eax = t7;
                     edx = t8;

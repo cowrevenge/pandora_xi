@@ -169,7 +169,7 @@ E_1022726b:
                 *out_ebx = ebx;
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t24 = (uint32_t)(uintptr_t)(DmsgText_Bind((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, ebx), ebp, cf, ebp, ebx, 0u, edx, esi, ebx, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t24 = (uint32_t)(uintptr_t)(DmsgText_Bind(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), ebx, cf, ebp, ebx, 0u, edx, esi, ebx, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
                 eax = t24;
             }
         }

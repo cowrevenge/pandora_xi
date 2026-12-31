@@ -306,7 +306,7 @@ E_10315679: ;
     }
 E_103156c4:
     sp2 = ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x103156c6u, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x3156c6u, "returns from another frame");
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-1308));
     *out_edi = edi;

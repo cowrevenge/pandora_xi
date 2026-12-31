@@ -1,50 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10164760.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10164760 */
+#define XI_TYPED
 #include "CIwVerUpMenu_OnUpdatePrimitive_10164760.h"
+
+/* not converted yet: CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol */
+#ifdef XI_JUDGE32
 #include "CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol_10118170.h"
-
-uint32_t CIwVerUpMenu_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, ...) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol)((a0), (struct CTkMenuCtrlData *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
+#else
+#define CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, ...) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol)((a0), (struct CTkMenuCtrlData *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
+#endif
+#else
+extern uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(sp, ...) (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol)(__VA_ARGS__)
+#endif
+uintptr_t CIwVerUpMenu_OnUpdatePrimitive(struct o_10164760_0 *self, uintptr_t eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t ecx = 0u;
-ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
-    uint32_t edx;
-
-    /* mov ax, word ptr [ecx + 0x1c] */
-    eax = (eax & 0xFFFF0000u) | (uint32_t)xi_ld16(XI_PTR(unsigned char *, ecx) + (28));
-
-    /* mov edx, dword ptr [ecx + 8] */
-    edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (8));
-
-    /* inc ax */
+    XI_ENTER
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t ecx = 0u;
+    ecx = (uintptr_t)self;
+    uintptr_t edx;
+    eax = (((uint32_t)eax) & 0xFFFF0000u) | ((uint32_t)((struct o_10164760_0 *)ecx)->f_1c_2);
+    edx = ((struct o_10164760_0 *)ecx)->a_0_148[0].f_8;
     {
-        uint16_t a = (uint16_t)eax;
+        uint16_t a = (uint16_t)((uint32_t)eax);
         uint16_t r = (uint16_t)(a + 1u);
-        eax = (eax & 0xFFFF0000u) | (uint32_t)r;
+        eax = (((uint32_t)eax) & 0xFFFF0000u) | ((uint32_t)r);
     }
-
-    /* mov word ptr [edx + 0x4c], ax */
-    xi_st16(XI_PTR(unsigned char *, edx) + (76), (uint16_t)((uint16_t)eax));
-
-    /* mov ecx, dword ptr [ecx + 8] */
-    ecx = xi_ld32(self + (8));
-
-    /* mov ax, word ptr [ecx + 0x4c] */
-    eax = (eax & 0xFFFF0000u) | (uint32_t)xi_ld16(XI_PTR(unsigned char *, ecx) + (76));
-
-    /* Prepare registers exactly as the original has them at the call. */
+    ((struct o_10118980_0 *)edx)->f_4c = (uint16_t)((uint16_t)((uint32_t)eax));
+    ecx = self->a_0_148[0].f_8;
+    eax = (((uint32_t)eax) & 0xFFFF0000u) | ((uint32_t)((struct o_10118980_0 *)ecx)->f_4c);
     *out_eax = eax;
     *out_edx = edx;
     *out_ecx = ecx;
-
-    /* push eax; call 0x10118170 */
-    *out_eax = CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, ecx), eax, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-
-    /* ret: return whatever the callee left in eax; edx is already in (*out_edx). */
+    *out_eax = CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(-8, 0x0u, ecx, eax, in_edi, edx, in_esi, in_edi, in_esi, eax, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, eax);
     return (*out_eax);
     return eax;
 }
+
+#undef CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwVerUpMenu_OnUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) CIwVerUpMenu_OnUpdatePrimitive((struct o_10164760_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

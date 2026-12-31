@@ -1,52 +1,39 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028f300 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028f300.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqsnSceneAddLight_1028f300.h"
-
-/* not converted yet: sq_debug_printf */
-#ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
-#ifdef XI_STACK
-#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
-#endif
-void sqsnSceneAddLight(struct o_102789b0_3 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void sqsnSceneAddLight(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t eax;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
     uint32_t ecx;
-    uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
     uint32_t t4;
-    if (((int32_t)arg1->f_48->a_28[(int32_t)(((int32_t)arg2) >> 0x10u)].f_0->a_0[(int32_t)(arg2 & 0x7fffu)].f_20) < 8)
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (arg2 & 0x7fffu) * 0x90u + xi_ld32(XI_PTR(unsigned char *, ((int32_t)arg2 >> 0x10u) * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) + 0x28u)) + 0x20u)) < 8)
     {
-        eax = (uintptr_t)(&arg1->f_48->a_28[(int32_t)(((int32_t)arg2) >> 0x10u)].f_0->a_0[(int32_t)(arg2 & 0x7fffu)]);
-        ecx = arg1->f_48->a_28[(int32_t)(((int32_t)arg2) >> 0x10u)].f_0->a_0[(int32_t)(arg2 & 0x7fffu)].f_20;
+        eax = (arg2 & 0x7fffu) * 0x90u + xi_ld32(XI_PTR(unsigned char *, ((int32_t)arg2 >> 0x10u) * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) + 0x28u));
+        ecx = xi_ld32(XI_PTR(unsigned char *, (arg2 & 0x7fffu) * 0x90u + xi_ld32(XI_PTR(unsigned char *, ((int32_t)arg2 >> 0x10u) * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) + 0x28u)) + 0x20u));
         goto L_1028f354;
     }
-    eax = (uintptr_t)(&arg1->f_48->a_28[(int32_t)(((int32_t)arg2) >> 0x10u)].f_0->a_0[(int32_t)(arg2 & 0x7fffu)]);
-    ecx = arg1->f_48->a_28[(int32_t)(((int32_t)arg2) >> 0x10u)].f_0->a_0[(int32_t)(arg2 & 0x7fffu)].f_20;
+    eax = (arg2 & 0x7fffu) * 0x90u + xi_ld32(XI_PTR(unsigned char *, ((int32_t)arg2 >> 0x10u) * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) + 0x28u));
+    ecx = xi_ld32(XI_PTR(unsigned char *, (arg2 & 0x7fffu) * 0x90u + xi_ld32(XI_PTR(unsigned char *, ((int32_t)arg2 >> 0x10u) * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) + 0x28u)) + 0x20u));
     *out_eax = eax;
     *out_ecx = ecx;
-    *out_edx = ((uint32_t)(((int32_t)arg2) >> 0x10u)) * 0xbu;
-    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    *out_edx = (uint32_t)((int32_t)arg2 >> 0x10u) * 0xbu;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = sq_debug_printf(0x103b379cu, (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    sq_debug_printf(-20, (uintptr_t)(&g_103ba94c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103ba94c));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    sq_debug_printf(0x103ba94cu, (pnx_sp0_src - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
-L_1028f354:;
-    ((struct o_1028f300_v26 *)eax)->a_24[(int32_t)ecx] = arg3;
-    t4 = ((struct o_1028f300_v26 *)eax)->f_20 + 1u;
-    ((struct o_1028f300_v26 *)eax)->f_20 = t4;
+L_1028f354: ;
+    xi_st32(XI_PTR(unsigned char *, eax + ecx * 4u + 0x24u), (uint32_t)(arg3));
+    t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (32)) + 1u;
+    xi_st32(XI_PTR(unsigned char *, eax) + (32), (uint32_t)(t4));
     return;
 }
-
-#undef sq_debug_printf
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define sqsnSceneAddLight(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) sqsnSceneAddLight((struct o_102789b0_3 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

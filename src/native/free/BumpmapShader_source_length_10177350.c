@@ -9,7 +9,7 @@ uint32_t BumpmapShader_source_length(struct o_10177350_0 *self, uint32_t in_df)
     uint32_t df = in_df;
     while (ecx != 0u)
     {
-        uint8_t b = *((uint8_t *)edi);
+        uint8_t b = ((struct o_10177350_v2 *)edi)->f_0_1;
         if (df)
         {
             edi = (uint32_t)edi - (1u);

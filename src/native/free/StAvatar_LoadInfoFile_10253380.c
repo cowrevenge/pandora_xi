@@ -157,7 +157,7 @@ E_1025341b:
     *out_eax = eax;
     *out_edx = t11;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t13 = (TextInputFiles_FileMngSubmitPath3F4Kind1((XI_GLOBAL(uint32_t, 0x10662dccu)), t12, t12, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (TextInputFiles_FileMngSubmitPath3F4Kind1(eax, t12, t12, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_edx);
     if ((int32_t)t13 < 0)
     {

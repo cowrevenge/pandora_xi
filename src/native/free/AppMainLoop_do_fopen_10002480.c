@@ -6,23 +6,23 @@
 #include "fn_1031201e_1031201e.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t AppMainLoop_do_fopen(uint32_t pnx_entry, void *self, uintptr_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t AppMainLoop_do_fopen(uint32_t pnx_entry, void *self, uintptr_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_c;
     uint32_t l_8;
-    uint32_t l_4;
+    uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t af;
     uint32_t cf;
     uintptr_t eax;
-    uint32_t ebx;
+    uintptr_t ebx;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
@@ -50,7 +50,7 @@ uint32_t AppMainLoop_do_fopen(uint32_t pnx_entry, void *self, uintptr_t in_af, u
         case 1:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             cf = in_cf;
@@ -69,7 +69,7 @@ uint32_t AppMainLoop_do_fopen(uint32_t pnx_entry, void *self, uintptr_t in_af, u
         case 2:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -89,7 +89,7 @@ uint32_t AppMainLoop_do_fopen(uint32_t pnx_entry, void *self, uintptr_t in_af, u
         case 3:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -109,7 +109,7 @@ uint32_t AppMainLoop_do_fopen(uint32_t pnx_entry, void *self, uintptr_t in_af, u
         case 4:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -182,7 +182,7 @@ E_10002480:;
         eax = t8;
         ecx = t9;
         edx = t10;
-        ebx = in_ebx & 0xffffff00u;
+        ebx = (uint32_t)in_ebx & 0xffffff00u;
         esi = (uintptr_t)t1;
     }
     else
@@ -202,7 +202,7 @@ E_10002480:;
         eax = t11;
         ecx = t12;
         edx = t13;
-        ebx = (in_ebx & 0xffffff00u) | 1u;
+        ebx = ((uint32_t)in_ebx & 0xffffff00u) | 1u;
     }
 E_100024d7:;
     if (esi != 0)
@@ -225,4 +225,4 @@ E_100024e4:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AppMainLoop_do_fopen(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a16) AppMainLoop_do_fopen(((a0) == 0x100024ccu ? 1u : (a0) == 0x100024d7u ? 2u : (a0) == 0x100024dbu ? 3u : (a0) == 0x100024e4u ? 4u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))
+#define AppMainLoop_do_fopen(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a16) AppMainLoop_do_fopen(((a0) == 0x100024ccu ? 1u : (a0) == 0x100024d7u ? 2u : (a0) == 0x100024dbu ? 3u : (a0) == 0x100024e4u ? 4u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))

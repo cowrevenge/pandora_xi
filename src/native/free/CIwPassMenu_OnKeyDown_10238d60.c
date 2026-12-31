@@ -49,14 +49,13 @@ double d15;
         edx = in_edx;
         goto L_10238e04;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10238e0cu + (uint32_t)(int16_t)arg1 * 4u - 0xcu));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)(int16_t)arg1 - 3u)
     {
-    case 0x10238d8au: goto L_10238d8a;
-    case 0x10238da5u: goto L_10238da5;
-    case 0x10238de5u: goto L_10238de5;
-    case 0x10238df7u: goto L_10238df7;
-    default: XI_TRAP(0x10238d83u, "switch");
+    case 2: goto L_10238d8a;
+    case 3: goto L_10238da5;
+    case 0: goto L_10238de5;
+    case 1: goto L_10238df7;
+    default: XI_TRAP(0x238d83u, "switch");
     }
     return (uint32_t)(eax);
 L_10238d8a: ;

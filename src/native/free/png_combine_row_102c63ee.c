@@ -2,6 +2,18 @@
 #define XI_TYPED
 #include "png_combine_row_102c63ee.h"
 
+/* not converted yet: fn_103169e0 */
+#ifdef XI_JUDGE32
+#include "fn_103169e0_103169e0.h"
+#ifdef XI_STACK
+#define fn_103169e0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(fn_103169e0)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
+#else
+#define fn_103169e0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(fn_103169e0)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
+#endif
+#else
+extern uintptr_t fn_103169e0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define fn_103169e0(sp, ...) (fn_103169e0)(__VA_ARGS__)
+#endif
 void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, struct x_menu_conf1 *machine_edi, struct x_menu_conf1 *machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uint32_t arg_0xb, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -22,8 +34,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
     uintptr_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_df = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uint32_t ebx;
+    uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
@@ -33,7 +50,7 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
     uint32_t loc_c;
     uint32_t pf;
     uint32_t sf;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t10;
     uintptr_t t11;
     uint32_t t12;
@@ -44,7 +61,7 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
     uint32_t t17;
     uintptr_t t18;
     uintptr_t t19;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t20;
     uintptr_t t21;
     uintptr_t t22;
@@ -1528,7 +1545,7 @@ E_102c63ee:;
                             *out_eax = eax;
                             *out_ecx = ecx;
                             *out_edx = edx;
-                            t6 = XI_CALL_AT(-20, (uintptr_t)c_103169e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)edi, (uintptr_t)esi, (uintptr_t)ebx, (uintptr_t)in_edi, (uintptr_t)in_esi);
+                            t6 = fn_103169e0(-20, 0x0u, edi, esi, ebx, 0u, 0u, 0u, (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                             t7 = (*out_ecx);
                             t8 = (*out_edx);
                             eax = t6;
@@ -1540,16 +1557,16 @@ E_102c63ee:;
                         t9 = arg_0xb;
                         if (((uint8_t)t9) != 1u)
                         {
-                            esi = ebx + (uint32_t)esi;
-                            edi = ebx + (uint32_t)edi;
+                            esi = (uint32_t)ebx + (uint32_t)esi;
+                            edi = (uint32_t)ebx + (uint32_t)edi;
                         E_102c648b:;
                             t10 = arg_0xb;
                             arg_0xb = (uint32_t)(((uint8_t)t10) >> 1u);
                         }
                         else
                         {
-                            esi = ebx + (uint32_t)esi;
-                            edi = ebx + (uint32_t)edi;
+                            esi = (uint32_t)ebx + (uint32_t)esi;
+                            edi = (uint32_t)ebx + (uint32_t)edi;
                         E_102c6485:;
                             arg_0xb = 0x80u;
                         }
@@ -1571,10 +1588,10 @@ E_102c63ee:;
         eax = (uintptr_t)((struct o_102c63ee_12 *)arg_0x4);
         ecx = ((struct o_102c63ee_12 *)arg_0x4)->f_10b;
     E_102c640a:;
-        t1 = (((uint32_t)ecx * (uint32_t)((struct o_102c63ee_v718 *)eax)->f_c8) + 7u) >> 3u;
-        t2 = ((struct o_102c63ee_v718 *)eax)->f_ec + 1u;
+        t1 = (((uint32_t)ecx * (uint32_t)((struct o_102c63ee_v723 *)eax)->f_c8) + 7u) >> 3u;
+        t2 = ((struct o_102c63ee_v723 *)eax)->f_ec + 1u;
         t3 = arg_0x8;
-        XI_CALL_AT(-20, (uintptr_t)c_103169e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)in_edi, (uintptr_t)in_esi);
+        ((uint32_t)fn_103169e0(-20, 0x0u, t3, t2, t1, 0u, 0u, 0u, (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     E_102c6428:;
     }
 E_102c6655:;
@@ -1584,6 +1601,7 @@ E_102c6655:;
     return;
 }
 
+#undef fn_103169e0
 #undef l_10
 #undef l_14
 #undef l_18

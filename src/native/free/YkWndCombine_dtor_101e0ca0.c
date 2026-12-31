@@ -27,44 +27,44 @@ void YkWndCombine_dtor(struct o_101e0ca0_0 *self, uint32_t in_eax, uint32_t in_e
     uint32_t t8;
     uintptr_t t9;
     self->a_0[0].f_0 = (uintptr_t)c_10339250;
-    if (g_106634b0 == 0)
+    if ((*(&g_10662e98.f_618)) == 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = (uintptr_t)g_106634b0;
+        ecx = (uintptr_t)(*(&g_10662e98.f_618));
         *out_eax = (uintptr_t)(*((uint32_t **)ecx));
         *out_edx = in_edx;
         t1 = *((uint32_t **)ecx);
         t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
-        g_106634b0 = 0;
+        *(&g_10662e98.f_618) = 0;
         eax = t2;
         edx = t3;
     }
-    if (g_106634b4 == 0)
+    if (((struct o_106634b4 *)&g_10662e98.f_61c)->f_0 == 0)
     {
-        ecx = (uintptr_t)g_106634b4;
+        ecx = (uintptr_t)((struct o_106634b4 *)&g_10662e98.f_61c)->f_0;
     }
     else
     {
-        ecx = (uintptr_t)g_106634b4;
+        ecx = (uintptr_t)((struct o_106634b4 *)&g_10662e98.f_61c)->f_0;
         *out_eax = eax;
         *out_edx = (uintptr_t)(*((uint32_t **)ecx));
         t4 = *((uint32_t **)ecx);
         t5 = XI_CALL_AT(-8, (uintptr_t)(*t4), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
         t6 = (uint32_t)(*out_ecx);
         t7 = (*out_edx);
-        g_106634b4 = 0;
+        ((struct o_106634b4 *)&g_10662e98.f_61c)->f_0 = 0;
         eax = t5;
         ecx = t6;
         edx = t7;
     }
-    if (g_106634b8 != 0)
+    if ((*(&g_10662e98.f_620)) != 0)
     {
-        esi = (uintptr_t)g_106634b8;
+        esi = (uintptr_t)(*(&g_10662e98.f_620));
         *out_eax = eax;
         *out_ecx = esi;
         *out_edx = edx;
@@ -74,21 +74,21 @@ void YkWndCombine_dtor(struct o_101e0ca0_0 *self, uint32_t in_eax, uint32_t in_e
         *out_eax = (XI_AT(-16) operator_delete(esi, out_eax, out_ecx));
         t11 = (uint32_t)(*out_ecx);
         t12 = (*out_edx);
-        g_106634b8 = 0;
+        *(&g_10662e98.f_620) = 0;
         ecx = t11;
         edx = t12;
     }
-    if (g_106634d0 == 0)
+    if ((*(&g_10662e98.f_638)) == 0)
     {
-        eax = g_106634d0;
+        eax = *(&g_10662e98.f_638);
     }
     else
     {
-        eax = g_106634d0;
+        eax = *(&g_10662e98.f_638);
         *out_eax = eax;
         t13 = (uint32_t)(XI_AT(-20) operator_delete(eax, out_eax, out_ecx));
         t14 = (*out_edx);
-        g_106634d0 = 0u;
+        *(&g_10662e98.f_638) = 0u;
         eax = t13;
         edx = t14;
     }

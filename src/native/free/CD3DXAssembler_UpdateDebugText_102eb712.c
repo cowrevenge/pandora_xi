@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102eb712 */
 #define XI_TYPED
 #include "CD3DXAssembler_UpdateDebugText_102eb712.h"
-
-/* not converted yet: CD3DXDwStack_Push */
-#ifdef XI_JUDGE32
 #include "CD3DXDwStack_Push_102f5233.h"
-#ifdef XI_STACK
-#define CD3DXDwStack_Push(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(CD3DXDwStack_Push)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define CD3DXDwStack_Push(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(CD3DXDwStack_Push)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t CD3DXDwStack_Push(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CD3DXDwStack_Push(sp, ...) (CD3DXDwStack_Push)(__VA_ARGS__)
-#endif
+
 void CD3DXAssembler_UpdateDebugText(uint32_t pnx_entry, struct o_102eb712_1 *self, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_102eb712_1 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -222,7 +211,7 @@ E_102eb712:;
         *out_eax = t2;
         *out_edx = in_edx;
         t4 = (uint32_t)self->f_b8;
-        t5 = ((uint32_t)CD3DXDwStack_Push(-32, (uintptr_t)(&self->f_74), t2, in_df, 0u, 0u, edx, out_eax, out_edx));
+        t5 = (XI_AT(-32) CD3DXDwStack_Push((struct o_102f5233_0 *)(&self->f_74), t2, in_df, 0u, 0u, edx, out_eax, out_edx));
         t6 = (uint32_t)(*out_edx);
         eax = t5;
         edx = t6;
@@ -232,7 +221,7 @@ E_102eb712:;
         l_1c = 0x54584554u;
         *out_eax = eax;
         *out_edx = edx;
-        t7 = ((uint32_t)CD3DXDwStack_Push(-32, (uintptr_t)(&self->f_74), 0x54584554u, in_df, 0u, 0u, edx, out_eax, out_edx));
+        t7 = (XI_AT(-32) CD3DXDwStack_Push((struct o_102f5233_0 *)(&self->f_74), 0x54584554u, in_df, 0u, 0u, edx, out_eax, out_edx));
         t8 = (uint32_t)(*out_edx);
         eax = t7;
         edx = t8;
@@ -255,7 +244,7 @@ E_102eb712:;
             l_1c = *((uintptr_t *)esi);
             *out_eax = eax;
             *out_edx = edx;
-            t10 = ((uint32_t)CD3DXDwStack_Push(-32, (uintptr_t)(&self->f_74), *((uintptr_t *)esi), in_df, 0u, 0u, edx, out_eax, out_edx));
+            t10 = (XI_AT(-32) CD3DXDwStack_Push((struct o_102f5233_0 *)(&self->f_74), *((uintptr_t *)esi), in_df, 0u, 0u, edx, out_eax, out_edx));
             t11 = (uint32_t)(*out_edx);
             eax = t10;
             edx = t11;
@@ -305,7 +294,7 @@ E_102eb712:;
             l_1c = t15;
             *out_eax = t14;
             *out_edx = edx;
-            t16 = ((uint32_t)CD3DXDwStack_Push(-32, (uintptr_t)(&self->f_74), t15, in_df, 0u, 0u, edx, out_eax, out_edx));
+            t16 = (XI_AT(-32) CD3DXDwStack_Push((struct o_102f5233_0 *)(&self->f_74), t15, in_df, 0u, 0u, edx, out_eax, out_edx));
             t17 = (uint32_t)(*out_edx);
             eax = t16;
             edx = t17;
@@ -328,7 +317,7 @@ E_102eb712:;
             edi = l_18;
         E_102eb7d4:;
             l_14 = 0u;
-            ((uint32_t)CD3DXDwStack_Push(-24, (uintptr_t)(&self->f_74), 0u, in_df, 0u, 0u, edx, out_eax, out_edx));
+            (XI_AT(-24) CD3DXDwStack_Push((struct o_102f5233_0 *)(&self->f_74), 0u, in_df, 0u, 0u, edx, out_eax, out_edx));
         E_102eb7de:;
             t19 = self->f_a0;
             self->f_a0 = (uint32_t)(t19 + 4u);
@@ -344,7 +333,6 @@ E_102eb7e5:;
     return;
 }
 
-#undef CD3DXDwStack_Push
 #undef l_10
 #undef l_14
 #undef l_18

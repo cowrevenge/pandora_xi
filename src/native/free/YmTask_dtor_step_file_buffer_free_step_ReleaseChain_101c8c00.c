@@ -14,9 +14,9 @@ void YmTask_dtor_step_file_buffer_free_step_ReleaseChain(uintptr_t in_edi, uintp
     uintptr_t ecx;
     uintptr_t t1;
     uintptr_t t2;
-    if (g_10662f18.f_0 != 0)
+    if (((struct o_10662f18 *)&g_10662e98.f_80)->f_0 != 0)
     {
-        eax = g_10662f18.f_0;
+        eax = ((struct o_10662f18 *)&g_10662e98.f_80)->f_0;
         if (eax->f_0 != 0)
         {
             ecx = eax->f_0;
@@ -25,7 +25,7 @@ void YmTask_dtor_step_file_buffer_free_step_ReleaseChain(uintptr_t in_edi, uintp
             t1 = (XI_AT(-4) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)ecx, in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t2 = (*out_edx);
             ((XI_AT(-4) YmResource_fn_10071050((uintptr_t)eax, 0u, 0u, &pnx_callee_ecx, out_edx)), 0u);
-            g_10662f18.f_0 = 0;
+            ((struct o_10662f18 *)&g_10662e98.f_80)->f_0 = 0;
         }
     }
     return;

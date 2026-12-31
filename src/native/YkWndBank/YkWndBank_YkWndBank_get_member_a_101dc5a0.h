@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkWndBank_YkWndBank_get_member_a(struct o_10019240_0 *param_1, uintptr_t *out_eax);
+void YkWndBank_YkWndBank_get_member_a(struct o_1003b4e0_v34 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndBank_YkWndBank_get_member_a(a0, a1) YkWndBank_YkWndBank_get_member_a((struct o_10019240_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define YkWndBank_YkWndBank_get_member_a(a0, a1) YkWndBank_YkWndBank_get_member_a((struct o_1003b4e0_v34 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

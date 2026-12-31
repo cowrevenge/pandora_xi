@@ -14,7 +14,7 @@
 extern uintptr_t getKeyboard(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define getKeyboard(sp, ...) (getKeyboard)(__VA_ARGS__)
 #endif
-void call_getKeyboard_stub_b(void *param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uintptr_t *out_edx)
+void call_getKeyboard_stub_b(struct x_FsPs2TextInput *param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,11 +24,11 @@ void call_getKeyboard_stub_b(void *param_1, uint32_t in_eax, uint32_t in_ebx, ui
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    ((uint32_t)getKeyboard(-8, 0x0u, (uintptr_t)param_1, in_ebx, 7u, (*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, 7u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    getKeyboard(-8, 0x0u, (uintptr_t)param_1, in_ebx, 7u, (*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, 7u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return;
 }
 
 #undef getKeyboard
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define call_getKeyboard_stub_b(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) call_getKeyboard_stub_b((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7)))
+#define call_getKeyboard_stub_b(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) call_getKeyboard_stub_b((struct x_FsPs2TextInput *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7)))

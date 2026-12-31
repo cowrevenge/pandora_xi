@@ -232,7 +232,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t16 = (*out_edx);
     *out_edx = t16;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t17 = MemBlock_AllocFromBack(t14, ecx, arg2, edi, esi, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t17 = MemBlock_AllocFromBack(0u, t14, arg2, edi, esi, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t18 = (*out_edx);
     if (t17 == 0u) goto L_10028e47;
     eax = t17;

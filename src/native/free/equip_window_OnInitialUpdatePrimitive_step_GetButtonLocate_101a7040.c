@@ -1,23 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a7040.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a7040 */
+#define XI_TYPED
 #include "equip_window_OnInitialUpdatePrimitive_step_GetButtonLocate_101a7040.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 
-void equip_window_OnInitialUpdatePrimitive_step_GetButtonLocate(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src)
+void equip_window_OnInitialUpdatePrimitive_step_GetButtonLocate(struct o_101a7040_0 *self, struct o_1006b7a0_0 *arg1)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t t1;
-;
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(1u));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(1u));
-    t1 = xi_ld32(self + (32)) + 1u;
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(t1));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t1, 1u, 0u, 0u, 0u, (pnx_sp0_src - 0x1cu), &pnx_callee_edx), 0u);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(0u));
+    XI_ENTER
+#ifdef XI_STACK
+#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-8)))
+#else
+    uintptr_t l_18;
+    uintptr_t l_14;
+    uint32_t l_10;
+    uint32_t l_c;
+    struct x_YmMcb l_8;
+#endif
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t t1;
+    l_c = 1u;
+    l_10 = 1u;
+    t1 = self->f_20 + 1u;
+    l_14 = t1;
+    l_18 = (uintptr_t)(&l_8);
+    ((XI_AT(-28) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, 1u, (struct o_1003e450_2 *)(&l_8), t1, 1u, 0u, 0u, 0u, &pnx_callee_edx)), 0u);
+    arg1->f_0 = 0u;
+    arg1->f_4 = 0u;
     return;
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define equip_window_OnInitialUpdatePrimitive_step_GetButtonLocate(a0, a1, a2) (XI_SP(a2) equip_window_OnInitialUpdatePrimitive_step_GetButtonLocate((struct o_101a7040_0 *)(uintptr_t)(a0), (struct o_1006b7a0_0 *)(uintptr_t)(a1)))

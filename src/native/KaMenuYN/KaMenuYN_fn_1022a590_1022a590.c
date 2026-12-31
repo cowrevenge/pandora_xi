@@ -59,7 +59,7 @@ L_1022a5b6:;
         t3 = (OnKeyDown_OnCreate_return_constant_helper((uintptr_t)((struct o_1008cd90_v762 *)ecx), &pnx_callee_eax), ((struct o_1008cd90_v762 *)pnx_callee_eax));
         t4 = (uint32_t)(*out_ecx);
         t5 = (uint32_t)(*out_edx);
-        if (((int32_t)(t5 + ((uint32_t)((int16_t)t3->f_2)))) >= ((int16_t)(self->f_82 - self->f_7e)))
+        if (((int32_t)(t5 + ((uint32_t)((int16_t)t3->f_2)))) >= ((int16_t)(self->f_82_2 - self->f_7e_2)))
         {
             edx = t5 + ((uint32_t)((int16_t)t3->f_2));
             goto L_1022a600;
@@ -69,11 +69,11 @@ L_1022a5b6:;
         if (((int32_t)((arg1 + edi) + 1u)) < ((int32_t)ebx))
         {
             ecx = ((uint32_t)ecx) + 8u;
-            edx = edx + self->f_84;
+            edx = edx + (uint32_t)self->f_84;
             edi = edi + 1u;
             goto L_1022a5cb;
         }
-        edx = edx + self->f_84;
+        edx = edx + (uint32_t)self->f_84;
         edi = edi + 1u;
     }
 L_1022a600:;

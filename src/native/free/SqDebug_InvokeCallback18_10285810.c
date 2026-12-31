@@ -4,8 +4,8 @@
 
 void SqDebug_InvokeCallback18(struct o_10285810_0 *self, uintptr_t eax, uintptr_t ecx)
 {
-    uint32_t target = self->f_18;
-    if (target == 0u)
+    uintptr_t target = self->f_18;
+    if (target == 0)
     {
         return;
     }

@@ -14,7 +14,7 @@
 extern uintptr_t CTkMenuCtrlData_GetDrawCtrlFrame(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_GetDrawCtrlFrame(sp, ...) (CTkMenuCtrlData_GetDrawCtrlFrame)(__VA_ARGS__)
 #endif
-uintptr_t CTkSpoolMsg_IsActive(struct o_100030c0_v5 *self, uintptr_t in_eax)
+uintptr_t CTkSpoolMsg_IsActive(struct o_100030c0_v14 *self, uintptr_t in_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -37,12 +37,12 @@ uintptr_t CTkSpoolMsg_IsActive(struct o_100030c0_v5 *self, uintptr_t in_eax)
         goto L_1013756e;
     }
     eax = t1;
-    if (((struct o_1011ae80_v8 *)eax)->f_44 == 2u)
+    if (((struct o_101177d0_v1050 *)eax)->f_44 == 2u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1011ae80_v8 *)eax)->f_44;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_101177d0_v1050 *)eax)->f_44;
         goto L_1013756e;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1011ae80_v8 *)eax)->f_44;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_101177d0_v1050 *)eax)->f_44;
     if (((uint8_t)eax) == 1u)
     {
         goto L_1013756e;
@@ -56,4 +56,4 @@ L_1013756e:;
 #undef CTkMenuCtrlData_GetDrawCtrlFrame
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkSpoolMsg_IsActive(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkSpoolMsg_IsActive((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))))
+#define CTkSpoolMsg_IsActive(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkSpoolMsg_IsActive((struct o_100030c0_v14 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))))

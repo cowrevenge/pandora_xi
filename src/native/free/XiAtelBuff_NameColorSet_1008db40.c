@@ -290,15 +290,14 @@ E_1008dc22:
     }
     eax = edx - 1u;
 E_1008dc2e:
-    t13 = xi_ld32(XI_PTR(unsigned char *, 0x1008e0ccu + eax * 4u));
-    switch (t13 - XI_RD)
+    switch (eax)
     {
-    case 0x1008dc35u: goto L_1008dc35;
-    case 0x1008dc3cu: goto L_1008dc3c;
-    case 0x1008dc43u: goto L_1008dc43;
-    case 0x1008dc93u: goto L_1008dc93;
-    case 0x1008dc9au: goto L_1008dc9a;
-    default: XI_TRAP(0x1008dc2eu, "switch");
+    case 2: goto L_1008dc35;
+    case 3: case 5: goto L_1008dc3c;
+    case 4: case 6: goto L_1008dc43;
+    case 0: goto L_1008dc93;
+    case 1: goto L_1008dc9a;
+    default: XI_TRAP(0x08dc2eu, "switch");
     }
     return;
 L_1008dc35: ;
@@ -356,17 +355,16 @@ E_1008dc4a:
     edx = (uint8_t)ecx - 2u;
     ecx = (uint8_t)ecx;
 E_1008dc58:
-    t14 = xi_ld32(XI_PTR(unsigned char *, 0x1008e0e8u + edx * 4u));
-    switch (t14 - XI_RD)
+    switch (edx)
     {
-    case 0x1008dc5fu: goto L_1008dc5f;
-    case 0x1008dc66u: goto L_1008dc66;
-    case 0x1008dc6du: goto L_1008dc6d;
-    case 0x1008dc74u: goto L_1008dc74;
-    case 0x1008dc7bu: goto L_1008dc7b;
-    case 0x1008dc82u: goto L_1008dc82;
-    case 0x1008dc84u: eax = 9u; goto L_1008dc84;
-    default: XI_TRAP(0x1008dc58u, "switch");
+    case 0: goto L_1008dc5f;
+    case 1: goto L_1008dc66;
+    case 2: goto L_1008dc6d;
+    case 3: goto L_1008dc74;
+    case 4: goto L_1008dc7b;
+    case 6: case 7: goto L_1008dc82;
+    case 5: eax = 9u; goto L_1008dc84;
+    default: XI_TRAP(0x08dc58u, "switch");
     }
     return;
 L_1008dc5f: ;
@@ -377,12 +375,11 @@ E_1008dc84:
     if (ecx - 0x20u > 7u) goto L_1008dca1;
     ecx = ecx - 0x20u;
 E_1008dc8c:
-    t15 = xi_ld32(XI_PTR(unsigned char *, 0x1008e108u + ecx * 4u));
-    switch (t15 - XI_RD)
+    switch (ecx)
     {
-    case 0x1008dc93u: goto L_1008dc93;
-    case 0x1008dc9au: goto L_1008dc9a;
-    default: XI_TRAP(0x1008dc8cu, "switch");
+    case 0: case 2: case 4: case 6: goto L_1008dc93;
+    case 1: case 3: case 5: case 7: goto L_1008dc9a;
+    default: XI_TRAP(0x08dc8cu, "switch");
     }
     return;
 L_1008dc66: ;

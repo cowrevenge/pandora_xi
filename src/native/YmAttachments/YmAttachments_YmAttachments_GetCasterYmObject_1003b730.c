@@ -17,8 +17,8 @@ extern uintptr_t YmAttachments_YmAttachments_GetCaster(uintptr_t, uintptr_t, uin
 void YmAttachments_YmAttachments_GetCasterYmObject(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_1003b730_v3 *iVar1;
-    iVar1 = ((struct o_1003b730_v3 *)YmAttachments_YmAttachments_GetCaster(-4, (*out_ecx), (*out_edx), out_edx));
+    struct o_1002c990_v204 *iVar1;
+    iVar1 = ((struct o_1002c990_v204 *)YmAttachments_YmAttachments_GetCaster(-4, (*out_ecx), (*out_edx), out_edx));
     if (iVar1 == 0)
     {
         *out_eax = 0;

@@ -14,7 +14,7 @@
 extern uintptr_t YkWndBank_do_item_satchel_unlocked(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkWndBank_do_item_satchel_unlocked(sp, ...) (YkWndBank_do_item_satchel_unlocked)(__VA_ARGS__)
 #endif
-uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v58 **self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, struct o_101dbb20_v58 **machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_1 *self, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_zf, struct o_101dbb20_1 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -30,20 +30,20 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uint32_t edi;
+    uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
     struct o_101dbb20_v58 *t1;
-    struct o_101dbb20_11 *t2;
-    uint32_t t3;
+    struct x_menu_album *t2;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
             in_edi = machine_edi;
@@ -53,8 +53,8 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
             *out_esi = l_c;
             goto E_101dbb2f;
         case 2:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
             in_edi = machine_edi;
@@ -64,8 +64,8 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
             *out_esi = l_c;
             goto E_101dbb3f;
         case 3:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
             in_esi = l_c;
@@ -74,8 +74,8 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
             *out_esi = l_c;
             goto E_101dbb45;
         case 4:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
             in_edi = machine_edi;
@@ -85,8 +85,8 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
             *out_esi = l_c;
             goto E_101dbb50;
         case 5:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
             in_esi = l_c;
@@ -95,8 +95,8 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
             *out_esi = l_c;
             goto E_101dbb55;
         case 6:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
             in_edi = machine_edi;
@@ -106,8 +106,8 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
             *out_esi = l_c;
             goto E_101dbb60;
         case 7:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -119,8 +119,8 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
             *out_esi = l_c;
             goto E_101dbb64;
         case 8:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -132,8 +132,8 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
             *out_esi = l_c;
             goto E_101dbb69;
         case 9:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -145,8 +145,8 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
             *out_esi = l_c;
             goto E_101dbb6b;
         case 10:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -158,8 +158,8 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
             *out_esi = l_c;
             goto E_101dbb7e;
         case 11:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_10;
@@ -170,8 +170,8 @@ uintptr_t YkWndBank_on_key_inner_step_a(uint32_t pnx_entry, struct o_101dbb20_v5
             *out_esi = l_c;
             goto E_101dbb85;
         case 12:
-            eax = (uintptr_t)((struct o_101dbb20_11 *)(*out_eax));
-            edx = (uint32_t)(*out_edx);
+            eax = (uintptr_t)((struct x_menu_album *)(*out_eax));
+            edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
             in_edi = l_10;
@@ -189,11 +189,11 @@ E_101dbb20:;
     esi = 0u;
 L_101dbb2f:;
 E_101dbb2f:;
-    *out_eax = (uintptr_t)(*self);
-    *out_edx = (uint32_t)edx;
-    t1 = *self;
-    t2 = (struct o_101dbb20_11 *)((struct o_101dbb20_11 *)(XI_CALL_AT(-12, (uintptr_t)t1->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self)));
-    t3 = (uint32_t)(*out_edx);
+    *out_eax = (uintptr_t)self->f_0;
+    *out_edx = edx;
+    t1 = self->f_0;
+    t2 = (struct x_menu_album *)((struct x_menu_album *)(XI_CALL_AT(-12, (uintptr_t)t1->a_0[0].f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self)));
+    t3 = (*out_edx);
     if (g_1037ef98[(int32_t)((uint32_t)esi)] == (uintptr_t)t2)
     {
         eax = (uintptr_t)t2;
@@ -236,7 +236,7 @@ E_101dbb64:;
     }
 E_101dbb6b:;
     t4 = g_1037ef98[(int32_t)((uint32_t)esi)];
-    *out_eax = (uintptr_t)((struct o_101dbb20_11 *)eax);
+    *out_eax = (uintptr_t)((struct o_101dbb20_v75 *)eax);
     t5 = YkWndBank_do_item_satchel_unlocked(-24, 0x0u, (uintptr_t)self, t4, edi, esi, in_zf, esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t6 = (*out_edx);
     if (((uint8_t)t5) != 0u)
@@ -246,10 +246,10 @@ E_101dbb6b:;
     eax = t5;
     edx = t6;
 E_101dbb7e:;
-    if (((int32_t)(edi + 1u)) < 16)
+    if (((int32_t)((uint32_t)edi + 1u)) < 16)
     {
         esi = (uint32_t)esi + 1u;
-        edi = edi + 1u;
+        edi = (uint32_t)edi + 1u;
         goto L_101dbb64;
     }
 E_101dbb85:;
@@ -272,4 +272,4 @@ E_101dbb90:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndBank_on_key_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) YkWndBank_on_key_inner_step_a(((a0) == 0x101dbb2fu ? 1u : (a0) == 0x101dbb3fu ? 2u : (a0) == 0x101dbb45u ? 3u : (a0) == 0x101dbb50u ? 4u : (a0) == 0x101dbb55u ? 5u : (a0) == 0x101dbb60u ? 6u : (a0) == 0x101dbb64u ? 7u : (a0) == 0x101dbb69u ? 8u : (a0) == 0x101dbb6bu ? 9u : (a0) == 0x101dbb7eu ? 10u : (a0) == 0x101dbb85u ? 11u : (a0) == 0x101dbb90u ? 12u : 0u), (struct o_101dbb20_v58 **)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (struct o_101dbb20_v58 **)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define YkWndBank_on_key_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) YkWndBank_on_key_inner_step_a(((a0) == 0x101dbb2fu ? 1u : (a0) == 0x101dbb3fu ? 2u : (a0) == 0x101dbb45u ? 3u : (a0) == 0x101dbb50u ? 4u : (a0) == 0x101dbb55u ? 5u : (a0) == 0x101dbb60u ? 6u : (a0) == 0x101dbb64u ? 7u : (a0) == 0x101dbb69u ? 8u : (a0) == 0x101dbb6bu ? 9u : (a0) == 0x101dbb7eu ? 10u : (a0) == 0x101dbb85u ? 11u : (a0) == 0x101dbb90u ? 12u : 0u), (struct o_101dbb20_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (struct o_101dbb20_1 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

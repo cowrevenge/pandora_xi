@@ -261,12 +261,11 @@ E_101ce86b:
     if ((uint32_t)(int8_t)xi_ld8(self + (4)) - 1u > 3u) goto L_101ce893;
     eax = (uint32_t)(int8_t)xi_ld8(self + (4)) - 1u;
 E_101ce875:
-    t33 = xi_ld32(XI_PTR(unsigned char *, 0x101ce8ecu + eax * 4u));
-    switch (t33 - XI_RD)
+    switch (eax)
     {
-    case 0x101ce87cu: goto L_101ce87c;
-    case 0x101ce883u: goto L_101ce883;
-    default: XI_TRAP(0x101ce875u, "switch");
+    case 0: case 1: goto L_101ce87c;
+    case 2: case 3: goto L_101ce883;
+    default: XI_TRAP(0x1ce875u, "switch");
     }
     return 0;
 L_101ce87c: ;

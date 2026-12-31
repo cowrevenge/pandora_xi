@@ -24,10 +24,10 @@ uintptr_t CTkMenuCtrlData_DisableDrawButton(void *self, uintptr_t arg1, uint32_t
     {
         eax = t1;
         edx = t2;
-        ((struct o_101192b0_v10 *)eax)->f_3c = (uint8_t)0u;
+        ((struct o_101192b0_v10 *)eax)->f_3c_1 = (uint8_t)0u;
         if (((uint8_t)arg2) == 0u)
         {
-            ((struct o_101192b0_v10 *)eax)->f_4a = (uint8_t)0u;
+            ((struct o_101192b0_v10 *)eax)->f_4a_1 = (uint8_t)0u;
         }
     }
     return eax;

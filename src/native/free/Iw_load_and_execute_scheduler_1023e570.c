@@ -14,7 +14,7 @@ void Iw_load_and_execute_scheduler(uint32_t pnx_sp0_src, uint32_t *out_eax, uint
 
     *out_eax = YmScheduler_LoadAndExecute(0u, 0u, 33193u, 1953457779u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x18u), out_eax, out_edx);
       *out_eax = YmScheduler_LoadAndExecute(0u, 0u, 33193u, 1953457766u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_sp0_src - 0x2cu), out_eax, out_edx);
-    pnx_tail_1023e5b0_1023e570((uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(out_edx));
+    Iw_wraps_WaitForState1((*out_eax), pnx_esp, &pnx_callee_ecx, out_edx);
     return;
       return;
 /* COW_LIFTED END */

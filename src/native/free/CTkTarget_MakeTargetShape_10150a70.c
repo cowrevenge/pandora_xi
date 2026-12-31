@@ -16,8 +16,8 @@ uintptr_t CTkTarget_MakeTargetShape(struct o_10150a70_0 *self)
     uint32_t ecx;
     uint32_t edx;
     uintptr_t esi;
-    struct o_n16916 **t1;
-    t1 = (get_font_by_index(6u, &pnx_callee_eax), ((struct o_n16916 **)pnx_callee_eax));
+    struct o_n18273 **t1;
+    t1 = (get_font_by_index(6u, &pnx_callee_eax), ((struct o_n18273 **)pnx_callee_eax));
     if ((*t1)->f_0 == 0u)
     {
         edx = 0u;
@@ -30,9 +30,9 @@ uintptr_t CTkTarget_MakeTargetShape(struct o_10150a70_0 *self)
         esi = (uintptr_t)(&self->a_78[0]);
     L_10150a8b:;
         *((uint32_t *)esi) = ecx;
-        if ((*((struct o_n16916 **)eax))->a_4[(int32_t)edx] != 0u)
+        if ((*((struct o_n18273 **)eax))->a_4[(int32_t)edx] != 0u)
         {
-            ecx = (*((struct o_n16916 **)eax))->a_4[(int32_t)edx];
+            ecx = (*((struct o_n18273 **)eax))->a_4[(int32_t)edx];
             edx = edx + 1u;
             esi = (uintptr_t)(((uint32_t *)esi) + (1));
             goto L_10150a8b;

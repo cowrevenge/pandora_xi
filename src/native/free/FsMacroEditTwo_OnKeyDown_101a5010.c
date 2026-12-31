@@ -82,16 +82,15 @@ E_101a5010:
     ebx = (in_ebx & 0xffffff00u) | (uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76)) - 1u);
     loc_4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76)) - 1u));
 E_101a5030:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x101a5124u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x101a5037u: goto L_101a5037;
-    case 0x101a5067u: goto L_101a5067;
-    case 0x101a508fu: goto L_101a508f;
-    case 0x101a50a2u: goto L_101a50a2;
-    case 0x101a50dcu: goto L_101a50dc;
-    case 0x101a510eu: goto L_101a510e;
-    default: XI_TRAP(0x101a5030u, "switch");
+    case 4: goto L_101a5037;
+    case 5: goto L_101a5067;
+    case 1: goto L_101a508f;
+    case 0: goto L_101a50a2;
+    case 7: goto L_101a50dc;
+    case 2: case 3: case 6: goto L_101a510e;
+    default: XI_TRAP(0x1a5030u, "switch");
     }
     return 0;
 L_101a5037: ;

@@ -4,7 +4,7 @@
 
 uintptr_t gcFriendValidCheck(uintptr_t param_1)
 {
-    uint32_t eax = ((uint32_t)param_1 & 0xFFFFFF00u) | ((struct o_100e75f0_0 *)param_1)->f_98;
+    uint32_t eax = ((uint32_t)param_1 & 0xFFFFFF00u) | ((struct o_100e75f0_0 *)param_1)->f_98_1;
     eax = (eax & 0xFFFFFF00u) | (((uint8_t)eax) & 1u);
     return eax;
     return eax;

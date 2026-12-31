@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1024a370 */
 #define XI_TYPED
 #include "se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_1024a370.h"
+#include "se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step_a_1024a260.h"
 
 /* not converted yet: se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step */
 #ifdef XI_JUDGE32
@@ -14,9 +15,10 @@
 extern uintptr_t se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step(sp, ...) (se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step)(__VA_ARGS__)
 #endif
-struct o_1024a370_v47 *se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step(void *self, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+struct o_1024a370_v48 *se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step(void *self, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -25,7 +27,7 @@ struct o_1024a370_v47 *se_wave_check_magic_step_bgm_stream_open_wave_file_shared
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -39,10 +41,10 @@ struct o_1024a370_v47 *se_wave_check_magic_step_bgm_stream_open_wave_file_shared
     }
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(0, (uintptr_t)c_1024a260, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)in_edi);
+    t1 = (se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step_a(arg2, arg3, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (t1 == 0)
+    if (t1 == 0u)
     {
         goto L_1024a3ea;
     }
@@ -59,17 +61,17 @@ L_1024a3a0:;
         goto L_1024a3bb;
     }
     esi = (uint32_t)esi - 0xf4u;
-    if (((struct o_1024a370_v14 *)esi)->f_c0 == 0u)
+    if (((struct o_1024a370_v15 *)esi)->f_c0 == 0u)
     {
-        ecx = ((struct o_1024a370_v14 *)esi)->f_c0;
+        ecx = ((struct o_1024a370_v15 *)esi)->f_c0;
         goto L_1024a3bb;
     }
-    if (((struct o_1024a370_v14 *)esi)->f_48 != 0u)
+    if (((struct o_1024a370_v15 *)esi)->f_48 != 0u)
     {
-        ecx = ((struct o_1024a370_v14 *)esi)->f_48;
+        ecx = ((struct o_1024a370_v15 *)esi)->f_48;
         goto L_1024a3bf;
     }
-    ecx = ((struct o_1024a370_v14 *)esi)->f_48;
+    ecx = ((struct o_1024a370_v15 *)esi)->f_48;
 L_1024a3bb:;
     if (arg1 == 1u)
     {
@@ -87,7 +89,7 @@ L_1024a3c9:;
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step(-20, 0x0u, arg2, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t4 = se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step(-24, 0x0u, arg2, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0)
@@ -103,7 +105,7 @@ L_1024a3df:;
         goto L_1024a3ea;
     }
 L_1024a3e3:;
-    return (struct o_1024a370_v47 *)esi;
+    return (struct o_1024a370_v48 *)esi;
 L_1024a3c5:;
     if ((uint32_t)esi >= (uint32_t)eax)
     {
@@ -112,7 +114,7 @@ L_1024a3c5:;
     goto L_1024a3c9;
 L_1024a3ea:;
     return 0;
-    return ((struct o_1024a370_v47 *)eax);
+    return ((struct o_1024a370_v48 *)eax);
 }
 
 #undef se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step

@@ -1,15 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010f340.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010f340 */
+#define XI_TYPED
 #include "FDtHistIter_dtor_1010f340.h"
 #include "FDtNodeSlotIter_dtor_101122b0.h"
 
-void FDtHistIter_dtor(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FDtHistIter_dtor(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_101122b0_1010f340((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, (*out_ecx))));
+    FDtNodeSlotIter_dtor((struct o_101122b0_0 *)((struct o_1010f340_1 *)(*out_ecx)));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtHistIter_dtor(a0, a1, a2) FDtHistIter_dtor((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -189,7 +189,7 @@ L_1009cfcc: ;
                     t26 = xi_ld8(XI_PTR(unsigned char *, arg3) + (39)) & 1u;
                     *out_edx = t25;
                     pnx_esp = pnx_sp0_src - 0x24u;
-                    (recv_0x067_pet_sync_inner_step_b(t24, arg1, t26), 0u);
+                    (recv_0x067_pet_sync_inner_step_b(arg1, arg1, t26), 0u);
                     t27 = (*out_edx);
                     edx = t27;
                 }

@@ -15,6 +15,9 @@
 
 void MenuPanels_DrawStrongholdPanel(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -183,7 +186,7 @@ L_1021fec5: ;
             *out_ecx = ebp + 0x10u;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
             pnx_esp = pnx_sp0_src - 0x30u;
-            pnx_gcall_at(pnx_esp, 0x101c9780u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(ebp + 0x10u), (uint32_t)(uintptr_t)(edi - 8u), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))), 0x80808080u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-64))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-60))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))), 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))));
+            draw_string(ebp + 0x10u, edi - 8u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t15 = (*out_ecx);
             t16 = (*out_edx);
             ecx = t15;
@@ -267,7 +270,7 @@ L_1021ff92: ;
             xi_st8(pnx_sp0 + (-4), (uint8_t)(0u));
             *out_ecx = ebp + 0x10u;
             pnx_esp = pnx_sp0_src - 0x34u;
-            pnx_gcall_at(pnx_esp, 0x101c9780u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(ebp + 0x10u), (uint32_t)(uintptr_t)(esi - 8u), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))), 0x80808080u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(loc_24));
+            draw_string(ebp + 0x10u, esi - 8u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t26 = (*out_ecx);
             xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (0))));
             if ((int32_t)xi_ld32(XI_PTR(unsigned char *, edi) + (0)) >= 0)

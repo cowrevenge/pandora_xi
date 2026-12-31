@@ -27,7 +27,7 @@ void YmExMcb_CreateMcb(uintptr_t param_1, uintptr_t param_2, uintptr_t in_ebp, u
     iVar1 = 0;
     for (; ((struct o_10029450_v1 *)param_1) != 0; param_1 = (uintptr_t)((struct o_10029450_v1 *)param_1)->f_8)
     {
-        if ((((((int32_t)((struct o_10029450_v1 *)param_1)->f_4) == 1) && (((struct o_10029450_v1 *)param_1)->f_8 != 0)) && (((int32_t)((struct o_10029450_v1 *)param_1)->f_1c) != 0)) && (((int32_t)((struct o_10029450_v1 *)param_1)->f_1c) != g_104570e0))
+        if ((((((int32_t)((struct o_10029450_v1 *)param_1)->f_4) == 1) && (((struct o_10029450_v1 *)param_1)->f_8 != 0)) && (((int32_t)((struct o_10029450_v1 *)param_1)->f_1c) != 0)) && ((int32_t)((struct o_10029450_v1 *)param_1)->f_1c != g_104570e0))
         {
             iVar1 = iVar1 + 1;
         }

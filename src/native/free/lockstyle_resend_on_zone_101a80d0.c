@@ -6,7 +6,6 @@
 
 void lockstyle_resend_on_zone(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
@@ -26,12 +25,12 @@ void lockstyle_resend_on_zone(void *self, uint32_t in_eax, uint32_t in_edx, uint
     }
     ecx = t2;
     edx = t3;
-    (XI_AT(-12) send_0x053_lockstyle_b(((void *)(*out_ecx)), 1u, 0u, edx, &pnx_callee_eax, out_ecx, out_edx));
+    send_0x053_lockstyle_b(((void *)(*out_ecx)), 1u, 0u, edx, &pnx_callee_eax, out_ecx, out_edx);
     return;
 L_101a80ee:;
-    (XI_AT(-12) send_0x053_lockstyle_b(((void *)(*out_ecx)), 0u, 0u, edx, &pnx_callee_eax, out_ecx, out_edx));
+    send_0x053_lockstyle_b(((void *)(*out_ecx)), 0u, 0u, edx, &pnx_callee_eax, out_ecx, out_edx);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define lockstyle_resend_on_zone(a0, a1, a2, a3, a4, a5) (XI_SP(a3) lockstyle_resend_on_zone((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define lockstyle_resend_on_zone(a0, a1, a2, a3, a4, a5) lockstyle_resend_on_zone((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

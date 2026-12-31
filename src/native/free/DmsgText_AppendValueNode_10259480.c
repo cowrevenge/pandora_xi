@@ -291,7 +291,7 @@ E_10259480:;
 E_102594fc:;
     *out_eax = eax;
     *out_edx = edx;
-    t10 = DmsgText_Append((struct o_10259120_0 *)self, ((struct o_1001b0f0_6 *)esi), out_edx);
+    t10 = DmsgText_Append((struct o_10259120_0 *)self, ((struct o_10259120_1 *)esi), out_edx);
     t11 = (*out_edx);
     if (self->f_0 != 1u)
     {
@@ -313,9 +313,9 @@ E_102594fc:;
             edx = (uintptr_t)arg1;
         L_10259514:;
         E_10259514:;
-            if (((struct o_1010beb0_v143 *)eax)->f_8 != 2u)
+            if (((struct o_1010beb0_v221 *)eax)->f_8 != 2u)
             {
-                ecx = ((struct o_1010beb0_v143 *)eax)->f_8;
+                ecx = ((struct o_1010beb0_v221 *)eax)->f_8;
                 goto L_10259524;
             }
         E_1025951c:;

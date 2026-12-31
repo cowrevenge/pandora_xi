@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10326b7e.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_crtsetenv_10326b7e_10326b7e.h"
+#include "fn_10312fd6_10312fd6.h"
 #include "findenv_10326d05.h"
 #include "fn_10312eed_10312eed.h"
 #include "fn_10313110_10313110.h"
@@ -11,6 +12,7 @@
 
 uint32_t free_crtsetenv_10326b7e(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -122,7 +124,7 @@ L_10326bea: ;
     if (ebx != 0u) goto L_10326cfe;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t8 = pnx_gcall_at(pnx_esp, 0x10312fd6u, 0x0u, 0u, 0u, 0u, 3u, 4u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t8 = fn_10312fd6(4u, pnx_esp, &pnx_callee_ecx);
     t9 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x109b26e4u) = (uint32_t)(t8);
 ;
@@ -142,7 +144,7 @@ L_10326bea: ;
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t10 = pnx_gcall_at(pnx_esp, 0x10312fd6u, 0x0u, 0u, 0u, 0u, 3u, 4u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t10 = fn_10312fd6(4u, pnx_esp, &pnx_callee_ecx);
     t11 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x109b26ecu) = (uint32_t)(t10);
 ;
@@ -194,7 +196,7 @@ L_10326c52: ;
     goto L_10326c52;
 L_10326c62: ;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t18 = fn_10313110(ecx, XI_CAST(unsigned char *, loc_8), esi << 2u, in_edi, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, ebx, edi, esi, (pnx_sp0_src - 0x24u), esi << 2u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t18 = fn_10313110(0u, XI_CAST(unsigned char *, ecx), loc_8, in_edi, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, ebx, edi, esi, (pnx_sp0_src - 0x24u), esi << 2u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t19 = (*out_edx);
     if (t18 == 0u)
     {
@@ -220,7 +222,7 @@ L_10326cb2: ;
         t25 = (*out_edx);
         *out_edx = t25;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t26 = pnx_gcall_at(pnx_esp, 0x10312fd6u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t23 + 2u), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_edi));
+        t26 = fn_10312fd6(t23 + 2u, pnx_esp, &pnx_callee_ecx);
         t27 = (*out_edx);
         if (t26 == 0u)
         {
@@ -263,7 +265,7 @@ L_10326c80: ;
     }
     t20 = esi * 4u + 8u;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t21 = fn_10313110(ecx, XI_CAST(unsigned char *, edi), t20, in_edi, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, ebx, edi, esi, (pnx_sp0_src - 0x24u), t20, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t21 = fn_10313110(0u, XI_CAST(unsigned char *, ecx), edi, in_edi, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, ebx, edi, esi, (pnx_sp0_src - 0x24u), t20, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t22 = (*out_edx);
     if (t21 == 0u)
     {

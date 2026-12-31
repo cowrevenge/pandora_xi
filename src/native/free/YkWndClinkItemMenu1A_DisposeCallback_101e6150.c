@@ -1,74 +1,75 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e6150.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e6150 */
+#define XI_TYPED
 #include "YkWndClinkItemMenu1A_DisposeCallback_101e6150.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
-#include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
 #include "gcItemDumpSet_100eb6c0.h"
 
-uint32_t YkWndClinkItemMenu1A_DisposeCallback(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YkWndClinkItem_fn_101e34d0 */
+#ifdef XI_JUDGE32
+#include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
+#define YkWndClinkItem_fn_101e34d0(a0, a1, a2) (YkWndClinkItem_fn_101e34d0)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void YkWndClinkItem_fn_101e34d0(uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+uintptr_t YkWndClinkItemMenu1A_DisposeCallback(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx = in_edx;
-    uint32_t t1;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx = in_edx;
+    struct o_1003e640_0 *t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if ((uint8_t)arg2 == 0u)
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (((uint8_t)arg2) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (uint8_t)arg2;
+        eax = (in_eax & 0xffffff00u) | ((uint8_t)arg2);
         edx = in_edx;
     }
     else
     {
-        *out_eax = (in_eax & 0xffffff00u) | (uint8_t)arg2;
+        *out_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg2);
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (YkWndClinkItem_fn_101e34d0((XI_GLOBAL(uint32_t, 0x10663520u)), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-        t2 = (*out_edx);
-        if (t1 == 0u)
+        t1 = (YkWndClinkItem_fn_101e34d0(*(&g_10662e98.f_688), out_eax, out_edx), ((struct o_1003e640_0 *)(*out_eax)));
+        t2 = (uint32_t)(*out_edx);
+        if (t1 == 0)
         {
-            eax = t1;
+            eax = (uintptr_t)t1;
             edx = t2;
         }
         else
         {
-            eax = t1;
-            t3 = xi_ld8(XI_PTR(unsigned char *, eax) + (1));
-            *out_eax = eax;
+            eax = (uintptr_t)t1;
+            t3 = ((struct o_1003e640_0 *)eax)->f_1;
+            *out_eax = (uintptr_t)((struct o_1003e640_0 *)eax);
             *out_ecx = (uint8_t)arg1;
             *out_edx = t3;
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t4 = gcItemDumpSet(XI_CAST(unsigned char *, (*out_ecx)), t3, (uint8_t)arg1, 1u, edx, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t4 = gcItemDumpSet(((void *)(*out_ecx)), t3, (uint8_t)arg1, 1u, edx, out_eax, out_ecx, out_edx);
             t5 = (*out_ecx);
             t6 = (*out_edx);
-            if ((uint8_t)t4 == 0u)
+            if (((uint8_t)t4) == 0u)
             {
-                eax = (XI_GLOBAL(uint32_t, 0x10663520u));
+                eax = *(&g_10662e98.f_688);
                 edx = t6;
             }
             else
             {
-                eax = (XI_GLOBAL(uint32_t, 0x10663520u));
+                eax = *(&g_10662e98.f_688);
                 ecx = t5;
                 edx = t6;
-                if (eax != 0u)
+                if (eax != 0)
                 {
-                    xi_st8(XI_PTR(unsigned char *, eax) + (101), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (101)) | 2u));
-                    eax = (XI_GLOBAL(uint32_t, 0x10663520u));
+                    ((struct o_101d1e90_v156 *)eax)->f_65 = (uint8_t)(((struct o_101d1e90_v156 *)eax)->f_65 | 2u);
+                    eax = *(&g_10662e98.f_688);
                 }
             }
-            t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
+            t7 = ((struct o_101e6150_v34 *)eax)->f_8;
             *out_eax = t7;
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t8 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t7, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
+            t8 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t7, 0u, edx, out_edx);
             t9 = (*out_edx);
             eax = t8;
             edx = t9;
@@ -77,3 +78,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return eax;
 }
+
+#undef YkWndClinkItem_fn_101e34d0
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndClinkItemMenu1A_DisposeCallback(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)YkWndClinkItemMenu1A_DisposeCallback((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

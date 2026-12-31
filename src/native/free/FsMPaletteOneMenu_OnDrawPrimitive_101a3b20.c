@@ -262,7 +262,7 @@ E_101a3ca4:
                             xi_st32(pnx_sp0 + (-68), (uint32_t)(t25));
                             *out_edx = t23;
                             pnx_esp = pnx_sp0_src - 0x2cu;
-                            draw_string_with_gaiji_shapes(t25, t25, t24, ebp, t23, esi, 1u, edx, esi, of, pf, sf, zf, ebp, 0u, edi, esi, (pnx_esp - 0x1cu), t25, t24, ebp, t23, esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                            draw_string_with_gaiji_shapes(0u, t25, t24, ebp, ebp, esi, 1u, edx, esi, of, pf, sf, zf, ebp, 0u, edi, esi, (pnx_esp - 0x1cu), t25, t24, ebp, t23, esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                             t26 = (*out_edx);
                             edx = t26;
                         }

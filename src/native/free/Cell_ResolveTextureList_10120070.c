@@ -2,8 +2,19 @@
 #define XI_TYPED
 #include "Cell_ResolveTextureList_10120070.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
-#include "SjisFontDrawInRectHSpace_1011e6d0.h"
 
+/* not converted yet: SjisFontDrawInRectHSpace */
+#ifdef XI_JUDGE32
+#include "SjisFontDrawInRectHSpace_1011e6d0.h"
+#ifdef XI_STACK
+#define SjisFontDrawInRectHSpace(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(SjisFontDrawInRectHSpace)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+#define SjisFontDrawInRectHSpace(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(SjisFontDrawInRectHSpace)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#endif
+#else
+extern uintptr_t SjisFontDrawInRectHSpace(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#define SjisFontDrawInRectHSpace(sp, ...) (SjisFontDrawInRectHSpace)(__VA_ARGS__)
+#endif
 /* not converted yet: CTkObList_GetNext */
 #ifdef XI_JUDGE32
 #include "CTkObList_GetNext_10126520.h"
@@ -76,7 +87,7 @@ L_10120088:;
         eax = (uintptr_t)t4;
         edx = t5;
         *out_eax = (uintptr_t)((struct o_10120070_v18 *)eax);
-        t6 = (XI_AT(-16) SjisFontDrawInRectHSpace((struct o_1011e6d0_0 *)((struct o_10120070_v18 *)eax), 0u, 0u, edi, edx, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_edx));
+        t6 = ((uint32_t)SjisFontDrawInRectHSpace(-16, (uintptr_t)((struct o_10120070_v18 *)eax), 0u, 0u, edi, edx, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_edx));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -98,6 +109,7 @@ L_101200a2:;
     return eax;
 }
 
+#undef SjisFontDrawInRectHSpace
 #undef CTkObList_GetNext
 #undef l_10
 #undef l_4

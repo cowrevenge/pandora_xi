@@ -21,7 +21,7 @@ void cmdf_COM_CHECK(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = SeekIdByString(0u, (*out_ecx), 0u, (*out_ecx), 1, 0, 0, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    iVar1 = SeekIdByString(0u, (unsigned char *)(uintptr_t)((*out_ecx)), 0u, 0u, 1, 0, 0, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       if (iVar1 != 0) {
     L_1007d035:
         (CTkInspect_BeginInspect(0u, xi_ld32(XI_PTR(unsigned char *, iVar1) + (4)), 0u, 1, 0, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x10u), 1, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));

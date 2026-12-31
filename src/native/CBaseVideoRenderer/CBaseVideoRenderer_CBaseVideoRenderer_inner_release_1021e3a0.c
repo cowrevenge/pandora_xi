@@ -6,7 +6,7 @@ void CBaseVideoRenderer_CBaseVideoRenderer_inner_release(uint32_t pnx_entry, uin
 {
     XI_ENTER
     uintptr_t t1;
-    struct o_100030c0_v5 **t2;
+    struct o_100030c0_v14 **t2;
     switch (pnx_entry)
     {
         case 1:
@@ -19,7 +19,7 @@ E_1021e3a0:;
     t1 = arg_0x4;
     arg_0x4 = (uint32_t)((uint32_t)t1 - 0xd8u);
 E_1021df60:;
-    t2 = ((struct o_100030c0_v5 ***)arg_0x4)[-2];
+    t2 = ((struct o_100030c0_v14 ***)arg_0x4)[-2];
     arg_0x4 = (uintptr_t)t2;
     (void)XI_CALL_AT(0, (uintptr_t)(*t2)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)(*t2), (uintptr_t)in_edx);
     return;

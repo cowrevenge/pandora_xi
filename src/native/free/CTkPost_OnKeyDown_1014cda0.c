@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014cda0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPost_OnKeyDown_1014cda0.h"
+#include "CTkPost_wraps_strncmp_1014ca20.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
@@ -117,7 +118,7 @@ E_1014ce10:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t3 = pnx_gcall_at(pnx_esp, 0x1014ca10u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
+    t3 = CTkPost_wraps_strncmp(ecx, pnx_esp);
     t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {

@@ -4,7 +4,7 @@
 #include "CYyMotionQue_AppendSync_1001acb0.h"
 #include "YmResourceFile_YmResourceFile_AddTexture_10073ba0.h"
 
-uintptr_t KzMotionQueList_KzMotionQueList_append_synced(uint32_t pnx_entry, struct o_1001ac50_1 *self, uintptr_t in_ecx, uint32_t in_edx, uint32_t in_esi, struct o_1001ac50_1 *machine_esi, struct o_n16035 **arg_0x4, uint32_t arg_0x8, uintptr_t arg_0xc, uintptr_t arg_0x10, uint32_t arg_0x14, uintptr_t arg_0x18, uint32_t arg_0x1c, uintptr_t arg_0x20, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t KzMotionQueList_KzMotionQueList_append_synced(uint32_t pnx_entry, struct o_1001ac50_1 *self, uintptr_t in_ecx, uint32_t in_edx, uint32_t in_esi, struct o_1001ac50_1 *machine_esi, struct o_n17295 **arg_0x4, uint32_t arg_0x8, uintptr_t arg_0xc, uintptr_t arg_0x10, uint32_t arg_0x14, uintptr_t arg_0x18, uint32_t arg_0x1c, uintptr_t arg_0x20, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -31,7 +31,7 @@ uintptr_t KzMotionQueList_KzMotionQueList_append_synced(uint32_t pnx_entry, stru
     uintptr_t a_4;
     a_4 = (uintptr_t)arg_0x4;
 #endif
-    uintptr_t eax = (uintptr_t)((struct o_n16035 **)(*out_eax));
+    uintptr_t eax = (uintptr_t)((struct o_n17295 **)(*out_eax));
     uint32_t edx;
     uintptr_t t1;
     uintptr_t t10;
@@ -47,21 +47,21 @@ uintptr_t KzMotionQueList_KzMotionQueList_append_synced(uint32_t pnx_entry, stru
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_n16035 **)(*out_eax));
+            eax = (uintptr_t)((struct o_n17295 **)(*out_eax));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
             goto E_1001ac6a;
         case 2:
-            eax = (uintptr_t)((struct o_n16035 **)(*out_eax));
+            eax = (uintptr_t)((struct o_n17295 **)(*out_eax));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
             goto E_1001ac72;
         case 3:
-            eax = (uintptr_t)((struct o_n16035 **)(*out_eax));
+            eax = (uintptr_t)((struct o_n17295 **)(*out_eax));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
@@ -80,13 +80,13 @@ E_1001ac50:;
     t2 = (uint32_t)(*out_edx);
     edx = t2;
 E_1001ac6a:;
-    if (a_4 == 0)
+    if (arg_0x4 == 0)
     {
-        eax = a_4;
+        eax = (uintptr_t)arg_0x4;
     }
     else
     {
-        eax = a_4;
+        eax = (uintptr_t)arg_0x4;
     E_1001ac72:;
         t3 = arg_0x20;
         l_8 = t3;
@@ -102,10 +102,10 @@ E_1001ac6a:;
         l_1c = (uint32_t)t8;
         t9 = arg_0x8;
         l_20 = t9;
-        l_24 = (uintptr_t)((struct o_n16035 **)eax);
-        *out_eax = (uintptr_t)((struct o_n16035 **)eax);
+        l_24 = (uintptr_t)((struct o_n17295 **)eax);
+        *out_eax = (uintptr_t)((struct o_n17295 **)eax);
         *out_edx = t9;
-        t10 = (XI_AT(-40) CYyMotionQue_AppendSync(self, t7, t6, t5, t4, t3, ((struct o_n16035 **)eax), t9, t8, 0u, 0u, out_edx));
+        t10 = (XI_AT(-40) CYyMotionQue_AppendSync(self, t7, t6, t5, t4, t3, ((struct o_n17295 **)eax), t9, t8, 0u, 0u, out_edx));
         t11 = (uint32_t)(*out_edx);
         eax = t10;
         edx = t11;
@@ -128,4 +128,4 @@ E_1001ac9d:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzMotionQueList_KzMotionQueList_append_synced(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a6) KzMotionQueList_KzMotionQueList_append_synced(((a0) == 0x1001ac6au ? 1u : (a0) == 0x1001ac72u ? 2u : (a0) == 0x1001ac9du ? 3u : 0u), (struct o_1001ac50_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (struct o_1001ac50_1 *)(uintptr_t)(a5), (struct o_n16035 **)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))
+#define KzMotionQueList_KzMotionQueList_append_synced(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a6) KzMotionQueList_KzMotionQueList_append_synced(((a0) == 0x1001ac6au ? 1u : (a0) == 0x1001ac72u ? 2u : (a0) == 0x1001ac9du ? 3u : 0u), (struct o_1001ac50_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (struct o_1001ac50_1 *)(uintptr_t)(a5), (struct o_n17295 **)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

@@ -14,6 +14,18 @@
 extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
 #endif
+/* not converted yet: StringPageDestroyAll */
+#ifdef XI_JUDGE32
+#include "StringPageDestroyAll_10152f20.h"
+#ifdef XI_STACK
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
+#endif
 /* not converted yet: get_font_by_index */
 #ifdef XI_JUDGE32
 #include "get_font_by_index_101c8c30.h"
@@ -53,6 +65,9 @@ void YkWndAuctionItem_Open(uint32_t pnx_entry, struct o_101d8140_1 *self, uint32
 #else
     uintptr_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -163,11 +178,11 @@ E_101d8159:;
         goto L_101d822f;
     }
 E_101d8160:;
-    if (g_10663400->f_8 == 0)
+    if ((*(&g_10662e98.f_568))->f_8 == 0)
     {
         goto L_101d822f;
     }
-    eax = (uintptr_t)g_10663400->f_8;
+    eax = (uintptr_t)(*(&g_10662e98.f_568))->f_8;
 E_101d8170:;
     if (((struct o_101d8140_v36 *)eax)->f_6e != 0u)
     {
@@ -208,7 +223,7 @@ E_101d817b:;
 E_101d81cf:;
     *out_eax = eax;
     *out_edx = edx;
-    t9 = XI_CALL_AT(-8, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0xdu, (uintptr_t)0x12u);
+    t9 = StringPageDestroyAll(-8, 0u, 0x12u, 0u, 0xdu, 0x12u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t10 = (*out_edx);
     *out_edx = t10;
     t11 = TargetMenu_SetText(-16, g_1057847c, t9, 2u, eax, edx, 0u, out_edx);
@@ -237,6 +252,7 @@ E_101d822f:;
 }
 
 #undef TargetMenu_SetText
+#undef StringPageDestroyAll
 #undef get_font_by_index
 #undef YkWndAuctionItem_MakeListOwn
 #undef YkWndSearchList_OpenSearch

@@ -2,8 +2,14 @@
 #define XI_TYPED
 #include "YmCameraManager_YmCameraManager_apply_to_current_camera_1001e410.h"
 #include "Camera_SetPosition_1001e760.h"
-#include "camera_manager_get_current_camera_10015250.h"
 
+/* not converted yet: camera_manager_get_current_camera */
+#ifdef XI_JUDGE32
+#include "camera_manager_get_current_camera_10015250.h"
+#define camera_manager_get_current_camera(a0) (camera_manager_get_current_camera)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void camera_manager_get_current_camera(uintptr_t *);
+#endif
 /* not converted yet: Camera_SetTargetIfMoved */
 #ifdef XI_JUDGE32
 #include "Camera_SetTargetIfMoved_1001e780.h"
@@ -37,14 +43,14 @@ uintptr_t YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4,
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10014200_0 *esi;
-    struct o_10014200_0 *t1;
+    struct o_1001e410_v3 *esi;
+    struct o_1001e410_v3 *t1;
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     l_10 = in_esi;
     *out_edx = in_edx;
-    t1 = (camera_manager_get_current_camera(out_eax), ((struct o_10014200_0 *)(*out_eax)));
+    t1 = (camera_manager_get_current_camera(out_eax), ((struct o_1001e410_v3 *)(*out_eax)));
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -74,6 +80,7 @@ uintptr_t YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4,
     return eax;
 }
 
+#undef camera_manager_get_current_camera
 #undef Camera_SetTargetIfMoved
 #undef l_10
 #undef l_14

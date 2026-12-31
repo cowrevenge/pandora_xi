@@ -206,7 +206,7 @@ E_1024e08c:
                     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-124));
                     *out_edx = t13;
                     pnx_esp = pnx_sp0_src - 0x94u;
-                    (SqBoneTransform_TransformOrigin(0u, esi, t13, (uint32_t)(pnx_sp0_src + (uint32_t)(-124)), (uint32_t)(pnx_sp0_src + (uint32_t)(-124))), 0u);
+                    (SqBoneTransform_TransformOrigin(0u, esi, esi, t13, (uint32_t)(pnx_sp0_src + (uint32_t)(-124))), 0u);
                     t14 = (*out_ecx);
                     t15 = (*out_edx);
                     if (t12 == 0u)

@@ -9,7 +9,7 @@ void YmTask_ctor_step_release_owned_object_inner_step_a(struct o_1006b0e0_0 *sel
     uintptr_t edi;
     uintptr_t edx;
     uint32_t esi;
-    struct o_100030c0_v5 **t1;
+    struct o_100030c0_v14 **t1;
     uintptr_t t2;
     uintptr_t t3;
     self->f_0 = (uintptr_t)c_1032c128;

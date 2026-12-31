@@ -18,15 +18,15 @@ uintptr_t sqObjectPrint(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t ar
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax = 0u;
+    uintptr_t eax = 0u;
     uintptr_t t1;
     uintptr_t t2;
-    if (((struct o_1000c050_v3 *)arg1)->f_10 == 0u)
+    if (((struct o_102857a0_1 *)arg1)->f_10 == 0)
     {
-        eax = ((struct o_1000c050_v3 *)arg1)->f_10;
+        eax = ((struct o_102857a0_1 *)arg1)->f_10;
         goto L_102857be;
     }
-    eax = ((struct o_1000c050_v3 *)arg1)->f_10;
+    eax = ((struct o_102857a0_1 *)arg1)->f_10;
     return XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg3, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
 L_102857be:;
     *out_ecx = (uintptr_t)self;

@@ -22,7 +22,7 @@ extern uintptr_t SoundVolume_ComputeDistanceVolumeAndPan(uint32_t, uintptr_t, ui
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void YmSepRes_PlayHere(struct o_100363b0_v12 *self, uint32_t arg4, uint32_t arg6, struct o_10023290_v29 *arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YmSepRes_PlayHere(struct o_100363b0_v12 *self, uint32_t arg4, uint32_t arg6, struct o_10003640_1 *arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -90,7 +90,7 @@ void YmSepRes_PlayHere(struct o_100363b0_v12 *self, uint32_t arg4, uint32_t arg6
     l_4 = 0u;
     *out_ecx = (uintptr_t)arg1;
     *out_edx = (uintptr_t)(&a_18);
-    t3 = SoundVolume_ComputeDistanceVolumeAndPan(-56, 0x0u, (uintptr_t)((struct o_10023290_v29 *)(*out_ecx)), (uintptr_t)(&l_10), (uintptr_t)(&a_18), (uintptr_t)arg1, arg2, arg3, arg4, 0u, 0u, (uintptr_t)(&l_10), (uintptr_t)(&a_18), (uintptr_t)arg1, arg2, arg3, arg4, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t3 = SoundVolume_ComputeDistanceVolumeAndPan(-56, 0x0u, (uintptr_t)((struct o_10003640_1 *)(*out_ecx)), (uintptr_t)(&l_10), (uintptr_t)(&a_18), (uintptr_t)arg1, arg2, arg3, arg4, 0u, 0u, (uintptr_t)(&l_10), (uintptr_t)(&a_18), (uintptr_t)arg1, arg2, arg3, arg4, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != 0)
@@ -128,4 +128,4 @@ void YmSepRes_PlayHere(struct o_100363b0_v12 *self, uint32_t arg4, uint32_t arg6
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSepRes_PlayHere(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) YmSepRes_PlayHere((struct o_100363b0_v12 *)(uintptr_t)(a0), (a1), (a2), (struct o_10023290_v29 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define YmSepRes_PlayHere(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) YmSepRes_PlayHere((struct o_100363b0_v12 *)(uintptr_t)(a0), (a1), (a2), (struct o_10003640_1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

@@ -616,7 +616,7 @@ E_10022e9b:
                             *out_eax = ebx + 4u;
                             t194 = xi_ld32(pnx_sp0 + (-8));
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                            t195 = CYyModelDt_PrepareRenderState_inner_step(t194, t193, ebx + 4u, ebx + 4u, t192, (uint32_t *)(uintptr_t)(out_edx));
+                            t195 = CYyModelDt_PrepareRenderState_inner_step(t193, t193, ebx + 4u, ebx + 4u, t192, (uint32_t *)(uintptr_t)(out_edx));
                             t196 = (*out_ecx);
                             arg_0x4 = (uint32_t)((uint16_t)t195);
                             xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-36), (uint32_t)((XI_GLOBAL(uint32_t, 0x10457154u))));

@@ -1,23 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b7a20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b7a20 */
+#define XI_TYPED
 #include "XiEvent_CodeShowHud_100b7a20.h"
 #include "CTkSpoolMsgBase_PresetEventMessageMode_10136870.h"
 
-void XiEvent_CodeShowHud(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void XiEvent_CodeShowHud(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    struct o_10014ad0_v52 *t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     *out_edx = in_edx;
-    t1 = (XI_GLOBAL(uint32_t, 0x104e2150u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (48))), 0u, 0u, 0u), 0u);
+    t1 = *((struct o_10014ad0_v52 **)&g_104e1958.a_0[0].f_7f8);
+    t2 = (CTkSpoolMsgBase_PresetEventMessageMode((struct o_10136870_0 *)t1->f_30, 0u, 0u, 0u), 0u);
     t3 = (*out_edx);
-    (CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e2154u))) + (48))), 0u, 0u, 0u), 0u);
-    XI_GLOBAL(uint8_t, 0x10487fc9u) = (uint8_t)(0u);
-;
-    xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 1u)));
+    (CTkSpoolMsgBase_PresetEventMessageMode((struct o_10136870_0 *)((struct o_10014ad0_v52 *)(*(&g_104e1958.a_0[0].f_7fc)))->f_30, 0u, 0u, 0u), 0u);
+    g_10487fc9 = (uint8_t)0u;
+    self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 1u));
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeShowHud(a0, a1, a2, a3) XiEvent_CodeShowHud((struct o_100afcf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))

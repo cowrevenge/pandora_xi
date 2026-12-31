@@ -1,55 +1,50 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10221dc0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10221dc0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBox_KaListBox_SetDrawIdx_inner_step_10221dc0.h"
 
-uintptr_t KaListBox_KaListBox_SetDrawIdx_inner_step(struct o_10221dc0_0 *self, uint32_t arg1, uintptr_t *out_edx)
+uint32_t KaListBox_KaListBox_SetDrawIdx_inner_step(struct KaListBox *self, uint32_t arg1, uint32_t *out_edx)
 {
-    uint32_t eax;
-    uintptr_t ecx;
-    uintptr_t edx;
-    struct o_10001e70_v183 *esi;
-    if (self->f_50 != 0)
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+
+    if ((self->field_0x50) != 0u)
     {
-        esi = self->f_50;
+        esi = (self->field_0x50);
         goto L_10221de2;
     }
-    if (((int32_t)arg1) >= ((int32_t)self->f_48))
+    if ((int32_t)arg1 >= (int32_t)((uint32_t)(uintptr_t)self->field_0x48))
     {
-        ecx = self->f_48;
+        ecx = ((uint32_t)(uintptr_t)self->field_0x48);
         goto L_10221ddb;
     }
     return 0u;
-L_10221ddb:;
-    return arg1 - (uint32_t)ecx;
-L_10221de2:;
-    if (((int32_t)self->f_3c) <= 0)
+L_10221ddb: ;
+    return arg1 - ecx;
+L_10221de2: ;
+    if ((int32_t)(uintptr_t)(self->field_0x3c) <= 0)
     {
         eax = 0u;
-        edx = self->f_3c;
+        edx = (self->field_0x3c);
     }
     else
     {
-        edx = self->f_3c;
+        edx = (self->field_0x3c);
         eax = 0u;
-        ecx = (uintptr_t)esi;
-    L_10221df1:;
-        if (((int32_t)(eax + (*((uint32_t *)ecx)))) >= ((int32_t)arg1))
-        {
-            goto L_10221e01;
-        }
-        if (((int32_t)(eax + 1u)) < ((int32_t)edx))
+        ecx = esi;
+L_10221df1: ;
+        if ((int32_t)(eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) >= (int32_t)arg1) goto L_10221e01;
+        if ((int32_t)(eax + 1u) < (int32_t)edx)
         {
             eax = eax + 1u;
-            ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
+            ecx = ecx + 4u;
             goto L_10221df1;
         }
         eax = eax + 1u;
     }
-L_10221e01:;
+L_10221e01: ;
     *out_edx = edx;
     return eax;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define KaListBox_KaListBox_SetDrawIdx_inner_step(a0, a1, a2) ((uint32_t)(uintptr_t)KaListBox_KaListBox_SetDrawIdx_inner_step((struct o_10221dc0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2)))

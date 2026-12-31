@@ -267,12 +267,11 @@ L_100c154b: ;
 L_100c15b2: ;
     ecx = 1u;
 L_100c15bb: ;
-    t86 = xi_ld32(XI_PTR(unsigned char *, 0x100c1600u + ecx * 4u));
-    switch (t86 - XI_RD)
+    switch (ecx)
     {
-    case 0x100c15c2u: goto L_100c15c2;
-    case 0x100c15e2u: goto L_100c15e2;
-    default: XI_TRAP(0x100c15bbu, "switch");
+    case 2: goto L_100c15c2;
+    case 0: case 1: case 3: goto L_100c15e2;
+    default: XI_TRAP(0x0c15bbu, "switch");
     }
     return 0;
 L_100c12c8: ;

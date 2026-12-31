@@ -3,13 +3,13 @@
 #include "YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_100a3540.h"
 #include "YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step_100a35a0.h"
 
-uint32_t YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step(uint32_t arg1, uint32_t *arg2, uintptr_t *out_eax)
+uintptr_t YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step(uintptr_t arg1, uint32_t *arg2, uintptr_t *out_eax)
 {
-    uint32_t eax;
-    uint32_t t1;
+    uintptr_t eax;
+    uintptr_t t1;
     uint32_t t2;
     *out_eax = arg1;
-    t1 = YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step(arg1, arg2, eax);
+    t1 = YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step(arg1, arg2, (uint32_t)eax);
     if (((uint8_t)t1) != 0u)
     {
         goto L_100a3559;
@@ -24,4 +24,4 @@ L_100a3559:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step(a0, a1, a2, a3) YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step((a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))
+#define YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step((uintptr_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

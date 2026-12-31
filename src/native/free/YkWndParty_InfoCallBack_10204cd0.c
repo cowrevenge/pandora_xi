@@ -1,9 +1,6 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10204cd0 */
 #define XI_TYPED
 #include "YkWndParty_InfoCallBack_10204cd0.h"
-#include "FFWCaInitQueryGroupInfo_10103f60.h"
-#include "FFWCaSetAllianceID_10107650.h"
-#include "FFWCaSetPartyID_10107640.h"
 
 /* not converted yet: gcCacheGetQueryGrpInfoArea */
 #ifdef XI_JUDGE32
@@ -11,6 +8,27 @@
 #define gcCacheGetQueryGrpInfoArea(a0, a1, a2) (gcCacheGetQueryGrpInfoArea)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
 #else
 extern void gcCacheGetQueryGrpInfoArea(uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: FFWCaInitQueryGroupInfo */
+#ifdef XI_JUDGE32
+#include "FFWCaInitQueryGroupInfo_10103f60.h"
+#define FFWCaInitQueryGroupInfo(a0) (FFWCaInitQueryGroupInfo)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void FFWCaInitQueryGroupInfo(uintptr_t);
+#endif
+/* not converted yet: FFWCaSetPartyID */
+#ifdef XI_JUDGE32
+#include "FFWCaSetPartyID_10107640.h"
+#define FFWCaSetPartyID(a0, a1) (FFWCaSetPartyID)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1))
+#else
+extern void FFWCaSetPartyID(uintptr_t, uintptr_t);
+#endif
+/* not converted yet: FFWCaSetAllianceID */
+#ifdef XI_JUDGE32
+#include "FFWCaSetAllianceID_10107650.h"
+#define FFWCaSetAllianceID(a0, a1, a2, a3) (FFWCaSetAllianceID)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void FFWCaSetAllianceID(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #endif
 /* not converted yet: TargetMenu_SetText */
 #ifdef XI_JUDGE32
@@ -23,6 +41,18 @@ extern void gcCacheGetQueryGrpInfoArea(uintptr_t *, uintptr_t *, uintptr_t *);
 #else
 extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
+#endif
+/* not converted yet: StringPageDestroyAll */
+#ifdef XI_JUDGE32
+#include "StringPageDestroyAll_10152f20.h"
+#ifdef XI_STACK
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
 #endif
 /* not converted yet: YkWndSearchList_OpenSearch */
 #ifdef XI_JUDGE32
@@ -44,6 +74,9 @@ uintptr_t YkWndParty_InfoCallBack(uint32_t pnx_entry, void *self, uint32_t arg1,
 #else
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -51,7 +84,7 @@ uintptr_t YkWndParty_InfoCallBack(uint32_t pnx_entry, void *self, uint32_t arg1,
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_100e19c0_v22 *t1;
+    struct o_101e5c50_v52 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -135,7 +168,7 @@ E_10204cd0:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        t1 = (gcCacheGetQueryGrpInfoArea(out_eax, out_ecx, out_edx), ((struct o_100e19c0_v22 *)(*out_eax)));
+        t1 = (gcCacheGetQueryGrpInfoArea(out_eax, out_ecx, out_edx), ((struct o_101e5c50_v52 *)(*out_eax)));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (t1 == 0)
@@ -153,7 +186,7 @@ E_10204cd0:;
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t4 = (FFWCaInitQueryGroupInfo((struct o_10103f60_0 *)((struct o_100e19c0_v22 *)esi)), 0u);
+            t4 = (FFWCaInitQueryGroupInfo((uintptr_t)((struct o_101e5c50_v52 *)esi)), 0u);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             if (((uint8_t)arg1) != 5u)
@@ -163,7 +196,7 @@ E_10204cd0:;
             E_10204d03:;
                 *out_eax = eax;
                 *out_edx = edx;
-                t9 = (FFWCaSetPartyID(((uintptr_t *)esi), arg2), 0u);
+                t9 = (FFWCaSetPartyID((uintptr_t)((struct o_10204cd0_v50 *)esi), arg2), 0u);
                 t10 = (*out_edx);
                 eax = t9;
                 edx = t10;
@@ -175,7 +208,7 @@ E_10204cd0:;
             E_10204cf6:;
                 *out_eax = arg2;
                 *out_edx = edx;
-                t7 = (FFWCaSetAllianceID((struct o_10019030_0 *)((struct o_1003b210_v339 *)esi), arg2, out_eax, out_ecx), (*out_eax));
+                t7 = (FFWCaSetAllianceID((uintptr_t)((struct o_10204cd0_v59 *)esi), arg2, out_eax, out_ecx), (*out_eax));
                 t8 = (*out_edx);
                 eax = t7;
                 edx = t8;
@@ -187,7 +220,7 @@ E_10204cd0:;
             t13 = (*out_ecx);
             t14 = (*out_edx);
             *out_edx = t14;
-            t15 = XI_CALL_AT(-8, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0xdu, (uintptr_t)0x13u);
+            t15 = StringPageDestroyAll(-8, 0u, 0x13u, 0u, 0xdu, 0x13u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t16 = (*out_edx);
             *out_edx = t16;
             t17 = TargetMenu_SetText(-16, g_1057847c, t15, 2u, eax, edx, esi, out_edx);
@@ -203,7 +236,11 @@ E_10204d41:;
 }
 
 #undef gcCacheGetQueryGrpInfoArea
+#undef FFWCaInitQueryGroupInfo
+#undef FFWCaSetPartyID
+#undef FFWCaSetAllianceID
 #undef TargetMenu_SetText
+#undef StringPageDestroyAll
 #undef YkWndSearchList_OpenSearch
 #undef l_4
 

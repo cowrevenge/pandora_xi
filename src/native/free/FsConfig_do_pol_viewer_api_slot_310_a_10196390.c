@@ -125,7 +125,7 @@ E_1019639a:;
     t1 = self->f_8;
     *out_eax = t1;
     *out_edx = in_edx;
-    t2 = (pol_viewer_api_slot_310((void *)((struct o_10196330_1 *)(*out_ecx)), (uint32_t)edx), 0u);
+    t2 = (pol_viewer_api_slot_310((void *)((struct o_10196330_1 *)(*out_ecx)), edx), 0u);
     t3 = (uint32_t)(*out_edx);
     if (((int32_t)t2) <= 0)
     {

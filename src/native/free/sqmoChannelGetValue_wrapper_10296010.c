@@ -11,7 +11,7 @@ uintptr_t sqmoChannelGetValue_wrapper(uintptr_t in_esi, uintptr_t arg_0x4, uintp
     uintptr_t pnx_callee_esi = 0u;
     double d3;
     double d4;
-    struct o_10062e80_v20 *t1;
+    struct o_10062ed0_v41 *t1;
     struct o_10296010_2 *t2;
     void *t5;
     t1 = ((struct o_10296010_2 *)arg_0x4)->f_28;
@@ -23,7 +23,7 @@ uintptr_t sqmoChannelGetValue_wrapper(uintptr_t in_esi, uintptr_t arg_0x4, uintp
     t5 = ((void *)arg_0x8);
     arg_0x8 = (uintptr_t)t5;
     *out_edx = (uintptr_t)t1;
-    return (XI_AT(0) sqmoChannelGetValue(0u, t5, (struct o_10056ef0_0 *)((struct o_10062e80_v20 *)arg_0x4), arg_0x8, (uintptr_t)t1, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    return (uintptr_t)(XI_AT(0) sqmoChannelGetValue(0u, t5, (struct o_10056ef0_0 *)((struct o_10062ed0_v41 *)arg_0x4), arg_0x8, (uintptr_t)t1, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

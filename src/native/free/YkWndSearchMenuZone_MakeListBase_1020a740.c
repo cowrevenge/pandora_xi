@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020a740.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMenuZone_MakeListBase_1020a740.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndSearchMain_YkWndSearchMain_read_members_for_YkWndSearchMenuZone_MakeListBase_1020b4a0.h"
 #include "YkWndSearchMain_fn_1020b4b0_1020b4b0.h"
@@ -8,6 +9,9 @@
 
 uint32_t YkWndSearchMenuZone_MakeListBase(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -302,7 +306,7 @@ L_1020a8c8: ;
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t30 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x259u);
+        t30 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x259u, 0u, pnx_esp, 0xeu, 0x259u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t31 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, arg1) + (76), (uint32_t)(t30));
         eax = t30;

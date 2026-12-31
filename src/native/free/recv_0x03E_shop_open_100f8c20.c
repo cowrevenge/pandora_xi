@@ -1,23 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f8c20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f8c20 */
+#define XI_TYPED
 #include "recv_0x03E_shop_open_100f8c20.h"
 
-uint32_t recv_0x03E_shop_open(uint32_t in_df, uint32_t *out_edx)
+uint32_t recv_0x03E_shop_open(uint32_t in_df, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t t1;
-    uint32_t t2;
-
-    t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    edi = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x464cu;
+    uintptr_t edi;
+    uintptr_t t1;
+    uintptr_t t2;
+    t1 = g_104dfd98;
+    edi = g_104dfd98 + 0x464cu;
     eax = 0u;
     ecx = 0x463u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    t2 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(XI_PTR(unsigned char *, t2) + (22476), (uint32_t)(3u));
+    while (ecx)
+    {
+        *((uint32_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    t2 = g_104dfd98;
+    ((struct o_10014220_v6 *)t2)->f_57cc = 3u;
     *out_edx = t1;
-    return (t2 & 0xffffff00u) | 1u;
+    return ((uint32_t)t2 & 0xffffff00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x03E_shop_open(a0, a1) recv_0x03E_shop_open((a0), (uintptr_t *)(uintptr_t)(a1))

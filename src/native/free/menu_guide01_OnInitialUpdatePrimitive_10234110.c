@@ -35,7 +35,7 @@ uintptr_t menu_guide01_OnInitialUpdatePrimitive(uint32_t pnx_entry, struct o_102
     {
         case 1:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
@@ -43,7 +43,7 @@ uintptr_t menu_guide01_OnInitialUpdatePrimitive(uint32_t pnx_entry, struct o_102
             goto E_10234118;
         case 2:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
@@ -51,7 +51,7 @@ uintptr_t menu_guide01_OnInitialUpdatePrimitive(uint32_t pnx_entry, struct o_102
             goto E_10234129;
         case 3:
             eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;

@@ -4,12 +4,12 @@
 
 uintptr_t CTkMenuCtrlData_DestroyPrimitive(struct o_10118f30_0 *self, uintptr_t in_eax)
 {
-    struct o_100030c0_v5 **ecx = self->f_c;
+    struct o_100030c0_v14 **ecx = self->f_c;
     if (ecx == 0)
     {
         return in_eax;
     }
-    struct o_100030c0_v5 *eax = *ecx;
+    struct o_100030c0_v14 *eax = *ecx;
     uint32_t target = eax->f_8;
     XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     return in_eax;

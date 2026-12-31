@@ -47,7 +47,7 @@ L_101a06b2: ;
     *out_eax = arg69;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (XiFileBase_write(t3, arg68, arg69, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (XiFileBase_write(t3, arg68, arg69, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)((pnx_esp - 0x10u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     if ((int32_t)t4 >= 0)
     {

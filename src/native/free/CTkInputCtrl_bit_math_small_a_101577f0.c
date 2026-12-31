@@ -13,7 +13,7 @@ uint32_t CTkInputCtrl_bit_math_small_a(struct o_101577f0_0 *self, uint32_t index
     else
     {
         addr = (uintptr_t)(&self->a_6d[(int32_t)eax]);
-        eax = (eax & 0xFFFFFF00u) | ((uint32_t)((struct o_10004dd0_v16 *)addr)->f_0);
+        eax = (eax & 0xFFFFFF00u) | ((uint32_t)((struct o_10067bf0_v13 *)addr)->f_0);
     }
     *out_edx = (uint32_t)(*out_edx);
     return eax;

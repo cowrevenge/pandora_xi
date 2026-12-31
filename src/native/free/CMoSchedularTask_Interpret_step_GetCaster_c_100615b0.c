@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100615b0 */
 #define XI_TYPED
 #include "CMoSchedularTask_Interpret_step_GetCaster_c_100615b0.h"
+#include "YmSchedulerTask_GetCaster_c_10061520.h"
 
 /* not converted yet: CMoSchedularTask_do_ctor_P12YmParentTask */
 #ifdef XI_JUDGE32
@@ -13,18 +14,6 @@
 #else
 extern uintptr_t CMoSchedularTask_do_ctor_P12YmParentTask(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define CMoSchedularTask_do_ctor_P12YmParentTask(sp, ...) (CMoSchedularTask_do_ctor_P12YmParentTask)(__VA_ARGS__)
-#endif
-/* not converted yet: YmSchedulerTask_GetCaster_c */
-#ifdef XI_JUDGE32
-#include "YmSchedulerTask_GetCaster_c_10061520.h"
-#ifdef XI_STACK
-#define YmSchedulerTask_GetCaster_c(sp, a0, a2, a3) (YmSchedulerTask_GetCaster_c)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-#define YmSchedulerTask_GetCaster_c(sp, a0, a2, a3) (YmSchedulerTask_GetCaster_c)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#endif
-#else
-extern void YmSchedulerTask_GetCaster_c(uintptr_t, uintptr_t *, uintptr_t *);
-#define YmSchedulerTask_GetCaster_c(sp, ...) (YmSchedulerTask_GetCaster_c)(__VA_ARGS__)
 #endif
 uintptr_t CMoSchedularTask_Interpret_step_GetCaster_c(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uint32_t arg5, struct o_100439c0_3 *arg1, struct o_1003b7b0_1 *arg2, uint32_t arg3, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -40,8 +29,8 @@ uintptr_t CMoSchedularTask_Interpret_step_GetCaster_c(uint32_t pnx_entry, uintpt
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_n16746 **t3;
-    struct o_n16747 **t5;
+    struct o_n18069 **t3;
+    struct o_n18070 **t5;
     switch (pnx_entry)
     {
         case 1:
@@ -80,7 +69,7 @@ E_100615b0:;
     edx = t2;
 E_100615f7:;
     *out_eax = eax;
-    t3 = (YmSchedulerTask_GetCaster_c(-8, eax, out_ecx, out_edx), (struct o_n16746 **)0);
+    t3 = ((XI_AT(-8) YmSchedulerTask_GetCaster_c(eax, out_ecx, out_edx)), (struct o_n18069 **)0);
     XI_CALL_AT(-4, (uintptr_t)(*t3)->f_41c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t3);
     d4 = xi_fpop(pnx_st, pnx_top);
     ((struct o_100615b0_1 *)self)->f_78 = (float)((float)d4);
@@ -89,7 +78,7 @@ E_100615f7:;
 L_1006160f:;
 E_1006160f:;
     *out_eax = eax;
-    t5 = (YmSchedulerTask_GetCaster_c(-8, eax, out_ecx, out_edx), (struct o_n16747 **)0);
+    t5 = ((XI_AT(-8) YmSchedulerTask_GetCaster_c(eax, out_ecx, out_edx)), (struct o_n18070 **)0);
     XI_CALL_AT(-4, (uintptr_t)(*t5)->f_414, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t5);
     d6 = xi_fpop(pnx_st, pnx_top);
     ((struct o_100615b0_1 *)self)->f_78 = (float)((float)d6);
@@ -99,7 +88,6 @@ E_1006160f:;
 }
 
 #undef CMoSchedularTask_do_ctor_P12YmParentTask
-#undef YmSchedulerTask_GetCaster_c
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

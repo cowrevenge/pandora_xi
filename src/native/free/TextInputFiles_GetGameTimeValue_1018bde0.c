@@ -39,13 +39,13 @@ uint32_t TextInputFiles_GetGameTimeValue(uintptr_t self, uint32_t in_edx, uintpt
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    if (((struct o_10014cf0_v5 *)g_104568fc)->f_9 == 0u)
+    if (((struct o_10014cf0_v5 *)g_104568fc)->f_9_1 == 0u)
     {
         eax = g_104568fc;
         goto L_1018be0a;
     }
     eax = g_104568fc;
-    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_10014cf0_v5 *)g_104568fc)->f_9));
+    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_10014cf0_v5 *)g_104568fc)->f_9_1));
     if (g_1065cb20 != 0u)
     {
         eax = ((uint32_t)eax & 0xffffff00u) | g_1065cb20;

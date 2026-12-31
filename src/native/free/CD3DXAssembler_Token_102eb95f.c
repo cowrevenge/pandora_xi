@@ -2,7 +2,23 @@
 #define XI_TYPED
 #include "CD3DXAssembler_Token_102eb95f.h"
 #include "fn_103128b2_103128b2.h"
+#include "fn_1031471e_1031471e.h"
+#include "fn_1031479c_1031479c.h"
+#include "fn_103147f1_103147f1.h"
+#include "fn_10314841_10314841.h"
 
+/* not converted yet: CD3DXAssembler_Error */
+#ifdef XI_JUDGE32
+#include "CD3DXAssembler_Error_102ea931.h"
+#ifdef XI_STACK
+#define CD3DXAssembler_Error(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22, a23, ...) ((uintptr_t)(uint32_t)(CD3DXAssembler_Error)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
+#else
+#define CD3DXAssembler_Error(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22, a23, ...) ((uintptr_t)(uint32_t)(CD3DXAssembler_Error)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
+#endif
+#else
+extern uintptr_t CD3DXAssembler_Error(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define CD3DXAssembler_Error(sp, ...) (CD3DXAssembler_Error)(__VA_ARGS__)
+#endif
 /* not converted yet: CD3DXAssembler_DecodeOpcode */
 #ifdef XI_JUDGE32
 #include "CD3DXAssembler_DecodeOpcode_102eaa67.h"
@@ -15,54 +31,6 @@
 extern uintptr_t CD3DXAssembler_DecodeOpcode(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CD3DXAssembler_DecodeOpcode(sp, ...) (CD3DXAssembler_DecodeOpcode)(__VA_ARGS__)
 #endif
-/* not converted yet: fn_1031471e */
-#ifdef XI_JUDGE32
-#include "fn_1031471e_1031471e.h"
-#ifdef XI_STACK
-#define fn_1031471e(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(fn_1031471e)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define fn_1031471e(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(fn_1031471e)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t fn_1031471e(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define fn_1031471e(sp, ...) (fn_1031471e)(__VA_ARGS__)
-#endif
-/* not converted yet: fn_1031479c */
-#ifdef XI_JUDGE32
-#include "fn_1031479c_1031479c.h"
-#ifdef XI_STACK
-#define fn_1031479c(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(fn_1031479c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define fn_1031479c(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(fn_1031479c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t fn_1031479c(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define fn_1031479c(sp, ...) (fn_1031479c)(__VA_ARGS__)
-#endif
-/* not converted yet: fn_103147f1 */
-#ifdef XI_JUDGE32
-#include "fn_103147f1_103147f1.h"
-#ifdef XI_STACK
-#define fn_103147f1(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(fn_103147f1)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define fn_103147f1(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(fn_103147f1)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t fn_103147f1(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define fn_103147f1(sp, ...) (fn_103147f1)(__VA_ARGS__)
-#endif
-/* not converted yet: fn_10314841 */
-#ifdef XI_JUDGE32
-#include "fn_10314841_10314841.h"
-#ifdef XI_STACK
-#define fn_10314841(sp, a0, a1) ((uintptr_t)(uint32_t)(fn_10314841)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define fn_10314841(sp, a0, a1) ((uintptr_t)(uint32_t)(fn_10314841)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t fn_10314841(uintptr_t, uintptr_t);
-#define fn_10314841(sp, ...) (fn_10314841)(__VA_ARGS__)
-#endif
 uintptr_t CD3DXAssembler_Token(uint32_t pnx_entry, uintptr_t self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -72,7 +40,7 @@ uintptr_t CD3DXAssembler_Token(uint32_t pnx_entry, uintptr_t self, uint32_t in_a
 #define l_120 (*(uint32_t *)(uintptr_t)(xi_my + (-288)))
 #define l_11c (*(uint32_t *)(uintptr_t)(xi_my + (-284)))
 #define l_118 (*(uint32_t *)(uintptr_t)(xi_my + (-280)))
-#define l_114 (*(struct o_10109000_v21 *)(uintptr_t)(xi_my + (-276)))
+#define l_114 (*(struct o_10109340_t3 *)(uintptr_t)(xi_my + (-276)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_d (*(uint8_t *)(uintptr_t)(xi_my + (-13)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
@@ -84,13 +52,15 @@ uintptr_t CD3DXAssembler_Token(uint32_t pnx_entry, uintptr_t self, uint32_t in_a
     uint32_t l_120;
     uint32_t l_11c;
     uint32_t l_118;
-    struct o_10109000_v21 l_114;
+    struct o_10109340_t3 l_114;
     uintptr_t l_14;
     uint8_t l_d;
     uintptr_t l_c;
     uintptr_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -1852,7 +1822,7 @@ E_102eb9a1:;
     l_124 = (uint32_t)((uint32_t)((int8_t)ecx));
     *out_eax = (uint32_t)((int8_t)ecx);
     *out_edx = edx;
-    t3 = ((uint32_t)fn_103147f1(-296, ecx, (uint32_t)((int8_t)ecx), edx, out_edx));
+    t3 = (uint32_t)(XI_AT(-296) fn_103147f1((void *)ecx, (uint32_t)((int8_t)ecx), edx, out_edx));
     t4 = (*out_edx);
     if (t3 == 0u)
     {
@@ -1968,7 +1938,7 @@ E_102eba28:;
     *out_eax = (uint32_t)((int8_t)(*((uint8_t *)loc_8)));
     *out_edx = edx;
     t6 = *((uint8_t *)loc_8);
-    t7 = ((uint32_t)fn_103147f1(-296, ecx, (uint32_t)((int8_t)t6), edx, out_edx));
+    t7 = (uint32_t)(XI_AT(-296) fn_103147f1((void *)ecx, (uint32_t)((int8_t)t6), edx, out_edx));
     t8 = (uint32_t)(*out_edx);
     if (t7 != 0u)
     {
@@ -2154,7 +2124,7 @@ E_102eba49:;
     *out_eax = (uint32_t)((int8_t)(*((uint8_t *)loc_8)));
     *out_edx = edx;
     t10 = *((uint8_t *)loc_8);
-    t11 = ((uint32_t)fn_103147f1(-296, ecx, (uint32_t)((int8_t)t10), edx, out_edx));
+    t11 = (uint32_t)(XI_AT(-296) fn_103147f1((void *)ecx, (uint32_t)((int8_t)t10), edx, out_edx));
     t12 = (uint32_t)(*out_edx);
     if (t11 == 0u)
     {
@@ -2176,7 +2146,7 @@ E_102eba6f:;
     *out_eax = (uint32_t)((int8_t)(*((uint8_t *)loc_8)));
     *out_edx = edx;
     t14 = *((uint8_t *)loc_8);
-    t15 = ((uint32_t)fn_103147f1(-296, ecx, (uint32_t)((int8_t)t14), edx, out_edx));
+    t15 = (uint32_t)(XI_AT(-296) fn_103147f1((void *)ecx, (uint32_t)((int8_t)t14), edx, out_edx));
     t16 = (uint32_t)(*out_edx);
     if (t15 != 0u)
     {
@@ -2227,7 +2197,7 @@ E_102ebbf0:;
     l_128 = self;
     *out_ebx = self;
     *out_edx = edx;
-    XI_CALL_AT(-276, (uintptr_t)c_102ea931, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)self, (uintptr_t)loc_124, (uintptr_t)l_120, (uintptr_t)l_11c, (uintptr_t)l_118);
+    ((uint32_t)CD3DXAssembler_Error(-276, 0x0u, self, loc_124, in_af, in_cf, in_df, 0u, (uint32_t)(*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_edi), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, self, loc_124));
     t21 = (*out_edx);
     ecx = l_124;
     edx = t21;
@@ -2371,7 +2341,7 @@ E_102ebc66:;
     l_124 = (uint32_t)((uint32_t)((int8_t)edx));
     *out_eax = eax;
     *out_edx = edx;
-    t22 = ((uint32_t)fn_1031471e(-296, ecx, (uint32_t)((int8_t)edx), edx, out_edx));
+    t22 = (XI_AT(-296) fn_1031471e((void *)ecx, (uint32_t)((int8_t)edx), edx, out_edx));
     t23 = (*out_edx);
     if (t22 == 0u)
     {
@@ -2383,7 +2353,7 @@ E_102ebc66:;
         l_124 = esi;
         *out_eax = eax;
         *out_edx = edx;
-        t32 = ((uint32_t)fn_1031479c(-296, ecx, esi, edx, out_edx));
+        t32 = (uint32_t)(XI_AT(-296) fn_1031479c((void *)ecx, esi, edx, out_edx));
         t33 = (uint32_t)(*out_edx);
         if (t32 == 0u)
         {
@@ -2426,7 +2396,7 @@ E_102ebc66:;
             *out_eax = (uint32_t)((int8_t)(*((uint8_t *)eax)));
             *out_edx = edx;
             t35 = *((uint8_t *)eax);
-            t36 = ((uint32_t)fn_1031479c(-296, ecx, (uint32_t)((int8_t)t35), edx, out_edx));
+            t36 = (uint32_t)(XI_AT(-296) fn_1031479c((void *)ecx, (uint32_t)((int8_t)t35), edx, out_edx));
             t37 = (uint32_t)(*out_edx);
             if (t36 != 0u)
             {
@@ -2565,7 +2535,7 @@ E_102ebc66:;
         *out_eax = (uint32_t)((int8_t)(*((uint8_t *)eax)));
         *out_edx = edx;
         t27 = *((uint8_t *)eax);
-        t28 = ((uint32_t)fn_10314841(-296, ecx, (uint32_t)((int8_t)t27)));
+        t28 = (XI_AT(-296) fn_10314841((void *)ecx, (uint32_t)((int8_t)t27)));
         t29 = (*out_edx);
         if (t28 != 0u)
         {
@@ -2776,11 +2746,8 @@ E_102ebc66:;
     return eax;
 }
 
+#undef CD3DXAssembler_Error
 #undef CD3DXAssembler_DecodeOpcode
-#undef fn_1031471e
-#undef fn_1031479c
-#undef fn_103147f1
-#undef fn_10314841
 #undef l_114
 #undef l_118
 #undef l_11c

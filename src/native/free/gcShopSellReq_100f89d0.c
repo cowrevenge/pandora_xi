@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f89d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcShopSellReq_100f89d0.h"
+#include "enQueSet_100ddd20.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
 uint32_t gcShopSellReq(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
@@ -38,7 +39,7 @@ L_100f89ff: ;
     xi_st16(XI_PTR(unsigned char *, eax) + (8), (uint16_t)((uint16_t)t3));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0xcu, 0u);
+    t4 = enQueSet(eax, 0xcu, 0u, &pnx_callee_edx);
     return (t4 & 0xffffff00u) | 1u;
     return eax;
 }

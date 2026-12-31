@@ -349,14 +349,13 @@ L_10075d95: ;
 E_10075d95:
     if (esi > 3u) goto L_10075e66;
 E_10075d9e:
-    t31 = xi_ld32(XI_PTR(unsigned char *, 0x10075f7cu + esi * 4u));
-    switch (t31 - XI_RD)
+    switch (esi)
     {
-    case 0x10075da5u: goto L_10075da5;
-    case 0x10075dd1u: goto L_10075dd1;
-    case 0x10075e08u: goto L_10075e08;
-    case 0x10075e3eu: goto L_10075e3e;
-    default: XI_TRAP(0x10075d9eu, "switch");
+    case 0: goto L_10075da5;
+    case 1: goto L_10075dd1;
+    case 2: goto L_10075e08;
+    case 3: goto L_10075e3e;
+    default: XI_TRAP(0x075d9eu, "switch");
     }
     return 0;
 L_10075c78: ;

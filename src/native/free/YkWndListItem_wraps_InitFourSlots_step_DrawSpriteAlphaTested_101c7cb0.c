@@ -30,7 +30,7 @@ uintptr_t YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(struct o_
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n17034 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n18407 *)(uintptr_t)(xi_my + (-16)))
 #else
     uint32_t l_3c;
     uintptr_t l_38;
@@ -43,7 +43,7 @@ uintptr_t YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(struct o_
     uint32_t l_1c;
     uint32_t l_18;
     uintptr_t l_14;
-    struct o_n17034 l_10;
+    struct o_n18407 l_10;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;

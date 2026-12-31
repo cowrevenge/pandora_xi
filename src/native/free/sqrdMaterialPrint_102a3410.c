@@ -15,7 +15,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1, uintptr_t arg3, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1, uintptr_t arg3, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -87,7 +87,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 1:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -96,7 +96,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -105,7 +105,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -114,7 +114,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 4:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -123,7 +123,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -132,7 +132,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -141,7 +141,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 7:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -150,7 +150,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 8:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -159,7 +159,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 9:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -168,7 +168,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 10:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -177,7 +177,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 11:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -186,7 +186,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 12:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -195,7 +195,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 13:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -204,7 +204,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 14:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -213,7 +213,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 15:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -222,7 +222,7 @@ void sqrdMaterialPrint(uint32_t pnx_entry, void *self, struct o_1028cb50_2 *arg1
         case 16:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -400,4 +400,4 @@ E_102a34e4:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqrdMaterialPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) sqrdMaterialPrint(((a0) == 0x102a341cu ? 1u : (a0) == 0x102a342bu ? 2u : (a0) == 0x102a3431u ? 3u : (a0) == 0x102a3451u ? 4u : (a0) == 0x102a3457u ? 5u : (a0) == 0x102a346au ? 6u : (a0) == 0x102a3470u ? 7u : (a0) == 0x102a3483u ? 8u : (a0) == 0x102a3489u ? 9u : (a0) == 0x102a349cu ? 10u : (a0) == 0x102a34a2u ? 11u : (a0) == 0x102a34b5u ? 12u : (a0) == 0x102a34bbu ? 13u : (a0) == 0x102a34cbu ? 14u : (a0) == 0x102a34d1u ? 15u : (a0) == 0x102a34e4u ? 16u : 0u), (void *)(uintptr_t)(a1), (struct o_1028cb50_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define sqrdMaterialPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) sqrdMaterialPrint(((a0) == 0x102a341cu ? 1u : (a0) == 0x102a342bu ? 2u : (a0) == 0x102a3431u ? 3u : (a0) == 0x102a3451u ? 4u : (a0) == 0x102a3457u ? 5u : (a0) == 0x102a346au ? 6u : (a0) == 0x102a3470u ? 7u : (a0) == 0x102a3483u ? 8u : (a0) == 0x102a3489u ? 9u : (a0) == 0x102a349cu ? 10u : (a0) == 0x102a34a2u ? 11u : (a0) == 0x102a34b5u ? 12u : (a0) == 0x102a34bbu ? 13u : (a0) == 0x102a34cbu ? 14u : (a0) == 0x102a34d1u ? 15u : (a0) == 0x102a34e4u ? 16u : 0u), (void *)(uintptr_t)(a1), (struct o_1028cb50_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

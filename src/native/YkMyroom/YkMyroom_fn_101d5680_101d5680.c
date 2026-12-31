@@ -30,11 +30,11 @@ void YkMyroom_fn_101d5680(struct o_101d5680_0 *param_1, uint32_t in_eax, uintptr
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    struct o_10082180_2 **uVar1;
-    if (param_1->f_1c == 1)
+    struct o_10014390_v526 **uVar1;
+    if (param_1->f_1c_2 == 1)
     {
-        uVar1 = (YkMyroom_SetFurnitureInitedFlag((uintptr_t)param_1, &pnx_callee_eax), (struct o_10082180_2 **)0);
-        (YkMyroom_YkMyroom_DrawCursor(-8, 0x0u, 0u, (*out_ecx), (uintptr_t)uVar1, in_edi, in_esi, in_fswx, in_esi, (uintptr_t)uVar1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)uVar1), 0u);
+        uVar1 = (YkMyroom_SetFurnitureInitedFlag((uintptr_t)param_1, &pnx_callee_eax), (struct o_10014390_v526 **)0);
+        (YkMyroom_YkMyroom_DrawCursor(-8, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((void *)(*out_ecx)), (uintptr_t)uVar1, in_edi, in_esi, in_fswx, in_esi, (uintptr_t)uVar1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)uVar1), 0u);
     }
     return;
 }

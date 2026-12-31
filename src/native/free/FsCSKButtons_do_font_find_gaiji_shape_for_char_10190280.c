@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10190280.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsCSKButtons_do_font_find_gaiji_shape_for_char_10190280.h"
+#include "Text_CountChars_wrapper_10190680.h"
 #include "font_find_gaiji_shape_for_char_10190830.h"
 #include "font_usgaiji_shape_find_1011cec0.h"
 #include "menu_cnqframe_fn_1011c900_1011c900.h"
 
 uint32_t FsCSKButtons_do_font_find_gaiji_shape_for_char(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x448u;
@@ -634,7 +637,7 @@ E_101905b0:
         *out_eax = eax;
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1052));
         pnx_esp = pnx_sp0_src - 0x430u;
-        t38 = pnx_gcall_at(pnx_esp, 0x10190680u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1052))), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1084))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1080))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1076))));
+        t38 = Text_CountChars_wrapper(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1052)), ebp, 0u, (*out_edi), (*out_esi), pnx_esp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
         t39 = (*out_ecx);
         eax = t38;
         ecx = t39;

@@ -26,7 +26,7 @@ uintptr_t ZoneMap_FindDbgBoxHitBySegment(void *self, struct o_1016cc50_5 *arg1, 
 #define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(uintptr_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_101d5140_v274 *)(uintptr_t)(xi_my + (-60)))
+#define l_3c (*(struct o_101d5140_v275 *)(uintptr_t)(xi_my + (-60)))
 #define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
@@ -44,7 +44,7 @@ uintptr_t ZoneMap_FindDbgBoxHitBySegment(void *self, struct o_1016cc50_5 *arg1, 
     uint32_t l_48;
     uint32_t l_44;
     uintptr_t l_40;
-    struct o_101d5140_v274 l_3c;
+    struct o_101d5140_v275 l_3c;
     uint32_t l_30;
     uint32_t l_2c;
     uint32_t l_28;

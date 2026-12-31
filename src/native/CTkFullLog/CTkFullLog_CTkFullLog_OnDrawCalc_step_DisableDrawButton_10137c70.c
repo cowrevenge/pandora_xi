@@ -360,7 +360,7 @@ E_10137e74:
     case 0x10137e83u: goto L_10137e83;
     case 0x10137e89u: goto L_10137e89;
     case 0x10137eaeu: goto L_10137eae;
-    default: XI_TRAP(0x10137e7cu, "switch");
+    default: XI_TRAP(0x137e7cu, "switch");
     }
     return;
 L_10137e83: ;

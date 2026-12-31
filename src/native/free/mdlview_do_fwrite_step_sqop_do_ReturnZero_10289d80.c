@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10289d80 */
 #define XI_TYPED
 #include "mdlview_do_fwrite_step_sqop_do_ReturnZero_10289d80.h"
+#include "sqop_do_ReturnZero_wrapper_1029b550.h"
 
 /* not converted yet: sqop_do_ReturnZero */
 #ifdef XI_JUDGE32
@@ -17,10 +18,12 @@ extern uintptr_t sqop_do_ReturnZero(uintptr_t, uintptr_t, uintptr_t, uintptr_t, 
 uint32_t mdlview_do_fwrite_step_sqop_do_ReturnZero(struct o_10289d80_0 *arg1, uintptr_t arg2, uint32_t in_ebp, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_eax = 0u;
     uint32_t ebx;
     uintptr_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
@@ -43,11 +46,11 @@ uint32_t mdlview_do_fwrite_step_sqop_do_ReturnZero(struct o_10289d80_0 *arg1, ui
     ((uint32_t)sqop_do_ReturnZero(-44, (uintptr_t)((void *)(*out_ecx)), arg2, arg2, t4, &pnx_callee_eax, out_ecx, out_edx, t4, arg2));
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    if (arg1->f_c != 0u)
+    if (arg1->f_c != 0)
     {
         ecx = t5;
         edx = t6;
-        edi = arg1->f_c;
+        edi = (uintptr_t)arg1->f_c;
         if (((int32_t)arg1->f_4) <= 0)
         {
             goto L_10289dd1;
@@ -56,7 +59,7 @@ uint32_t mdlview_do_fwrite_step_sqop_do_ReturnZero(struct o_10289d80_0 *arg1, ui
     L_10289dbc:;
         *out_ecx = ecx;
         *out_edx = edx;
-        XI_CALL_AT(-32, (uintptr_t)c_1029b550, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)edi, (uintptr_t)arg2, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_ebp);
+        (XI_AT(-32) sqop_do_ReturnZero_wrapper((uintptr_t)((struct o_10289d80_v37 *)edi), arg2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         if (((int32_t)(ebx + 1u)) < ((int32_t)arg1->f_4))
@@ -64,7 +67,7 @@ uint32_t mdlview_do_fwrite_step_sqop_do_ReturnZero(struct o_10289d80_0 *arg1, ui
             ecx = t7;
             edx = t8;
             ebx = ebx + 1u;
-            edi = edi + 0xcu;
+            edi = (uintptr_t)((((struct o_10289d80_v37 *)edi) + (1)));
             goto L_10289dbc;
         }
     }

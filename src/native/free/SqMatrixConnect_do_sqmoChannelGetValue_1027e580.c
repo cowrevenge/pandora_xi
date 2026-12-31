@@ -152,7 +152,7 @@ E_1027e5d3:
     *out_eax = t7;
     *out_ecx = t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x50u);
-    t10 = sqmoChannelGetValue((*out_ecx), XI_CAST(unsigned char *, edx), t9, in_edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = sqmoChannelGetValue(0u, (unsigned char *)(uintptr_t)((*out_ecx)), edx, t9, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t11 = (*out_ecx);
     eax = t10;
     ecx = t11;

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiDancerActor_fn_100ab550(struct o_100ab550_0 *arg1, struct o_10093b70_v247 *in_edx, uintptr_t *out_ecx, uintptr_t *out_edx);
+void XiDancerActor_fn_100ab550(struct o_100ab550_0 *arg1, struct o_10093b70_v248 *in_edx, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiDancerActor_fn_100ab550(a0, a1, a2, a3, a4) (XI_SP(a2) XiDancerActor_fn_100ab550((struct o_100ab550_0 *)(uintptr_t)(a0), (struct o_10093b70_v247 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define XiDancerActor_fn_100ab550(a0, a1, a2, a3, a4) (XI_SP(a2) XiDancerActor_fn_100ab550((struct o_100ab550_0 *)(uintptr_t)(a0), (struct o_10093b70_v248 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
 #endif

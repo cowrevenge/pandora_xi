@@ -1,31 +1,13 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cf0a0 */
 #define XI_TYPED
 #include "FurnitureLocatedInfo_DispAvailableGrid_101cf0a0.h"
+#include "YkFurniture_CanHang_101cebe0.h"
+#include "YkFurniture_GetXSize_101ceaf0.h"
 #include "YkFurniture_GetX_101ceac0.h"
 #include "YkFurniture_GetY_101cead0.h"
+#include "YkFurniture_GetZSize_101ceb40.h"
 #include "YkFurniture_GetZ_101ceae0.h"
 
-/* not converted yet: YkFurniture_GetXSize */
-#ifdef XI_JUDGE32
-#include "YkFurniture_GetXSize_101ceaf0.h"
-#define YkFurniture_GetXSize(a0, a1) (YkFurniture_GetXSize)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void YkFurniture_GetXSize(uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: YkFurniture_GetZSize */
-#ifdef XI_JUDGE32
-#include "YkFurniture_GetZSize_101ceb40.h"
-#define YkFurniture_GetZSize(a0, a1) (YkFurniture_GetZSize)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void YkFurniture_GetZSize(uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: YkFurniture_CanHang */
-#ifdef XI_JUDGE32
-#include "YkFurniture_CanHang_101cebe0.h"
-#define YkFurniture_CanHang(a0) ((uintptr_t)(uint32_t)(YkFurniture_CanHang)((unsigned char *)(uintptr_t)(a0)))
-#else
-extern uintptr_t YkFurniture_CanHang(uintptr_t);
-#endif
 /* not converted yet: FurnitureLocatedInfo_DispAvailableGrid_shared_step */
 #ifdef XI_JUDGE32
 #include "FurnitureLocatedInfo_DispAvailableGrid_shared_step_101cefd0.h"
@@ -66,7 +48,7 @@ uint32_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, struc
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
-    t1 = ((uint32_t)YkFurniture_CanHang((uintptr_t)arg1));
+    t1 = (uint32_t)YkFurniture_CanHang(arg1);
     t2 = ((struct o_101cf0a0_6 *)(*out_ecx));
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -94,10 +76,10 @@ L_101cf0d3:;
         loc_c = 1u;
     }
     *out_edx = edx;
-    t7 = (YkFurniture_GetZSize((uintptr_t)arg1, &pnx_callee_eax), pnx_callee_eax);
+    t7 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)arg1, &pnx_callee_eax), pnx_callee_eax);
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = (YkFurniture_GetXSize((uintptr_t)arg1, &pnx_callee_eax), pnx_callee_eax);
+    t9 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)arg1, &pnx_callee_eax), pnx_callee_eax);
     t10 = (*out_edx);
     *out_edx = t10;
     t11 = (YkFurniture_GetZ((struct o_101ceae0_0 *)arg1, &pnx_callee_eax), pnx_callee_eax);
@@ -111,9 +93,6 @@ L_101cf0d3:;
     return 0u;
 }
 
-#undef YkFurniture_GetXSize
-#undef YkFurniture_GetZSize
-#undef YkFurniture_CanHang
 #undef FurnitureLocatedInfo_DispAvailableGrid_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */

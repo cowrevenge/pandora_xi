@@ -42,12 +42,12 @@ void cmdf_COM_ATTACKCHANGE(uint32_t param_1, uint32_t param_2, uint32_t param_3,
     uintptr_t iVar2;
     struct o_1007a150_v29 *piVar3;
     uintptr_t iVar4;
-    piVar3 = ((struct o_1007a150_v29 *)SeekIdByString(-28, 0x0u, (uintptr_t)((struct x_CTkInputCtrl *)(*out_ecx)), 0u, (uintptr_t)((struct x_CTkInputCtrl *)(*out_ecx)), 1, 0, 0, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)((struct x_CTkInputCtrl *)(*out_ecx)), 1, 0, 0u));
+    piVar3 = ((struct o_1007a150_v29 *)SeekIdByString(-28, 0x0u, (uintptr_t)((struct x_CTkInputCtrl *)(*out_ecx)), 0u, 0u, 1, 0, 0, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, 1, 0, 0u));
     if (piVar3 != 0)
     {
         iVar1 = piVar3->f_4;
         iVar2 = piVar3->f_0;
-        iVar4 = ((XI_AT(-32) send_0x01A_action_wrapper(iVar2, iVar1, 0xf, 0, 0, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+        iVar4 = (send_0x01A_action_wrapper(iVar2, iVar1, 0xf, 0, 0, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         if (((iVar4 == 0) && (g_1057876c != 0)) && (iVar2 != 0))
         {
             CKaTarget_CheckValidChar(-28, (uintptr_t)((struct x_CTkInputCtrl *)(*out_ecx)), 0, iVar2, 0, 0u, iVar2, 0u, 0, 0);

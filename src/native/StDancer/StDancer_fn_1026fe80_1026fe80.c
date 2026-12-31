@@ -1,42 +1,37 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026fe80 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026fe80.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StDancer_fn_1026fe80_1026fe80.h"
 
-void StDancer_fn_1026fe80(uint32_t *arg1)
+void StDancer_fn_1026fe80(uint32_t arg1)
 {
-    uintptr_t eax;
-    uintptr_t ecx;
+uint32_t eax;
+    uint32_t ecx;
     uint32_t edx;
-    if (g_1099aed0 == 0)
+
+    if ((XI_GLOBAL(uint32_t, 0x1099aed0u)) == 0u)
     {
         edx = 0u;
         goto L_1026fea3;
     }
-    eax = g_1099aed0;
-    if (((int32_t)g_1099aecc) <= 0)
-    {
-        goto L_1026feaa;
-    }
-    ecx = g_1099aecc;
+    eax = (XI_GLOBAL(uint32_t, 0x1099aed0u));
+    if ((int32_t)(XI_GLOBAL(uint32_t, 0x1099aeccu)) <= 0) goto L_1026feaa;
+    ecx = (XI_GLOBAL(uint32_t, 0x1099aeccu));
     edx = 0u;
-L_1026fe95:;
-    if ((((struct o_1026fe80_v0 *)eax)->f_0 & 0x40u) != 0u)
+L_1026fe95: ;
+    if ((xi_ld8(XI_PTR(unsigned char *, eax) + (0)) & 0x40u) != 0u)
     {
         edx = edx + 1u;
     }
     if (ecx != 1u)
     {
-        eax = (uintptr_t)((((struct o_1026fe80_v0 *)eax) + (1)));
-        ecx = (uint32_t)ecx - 1u;
+        eax = eax + 0xacu;
+        ecx = ecx - 1u;
         goto L_1026fe95;
     }
-L_1026fea3:;
-    *arg1 = edx;
+L_1026fea3: ;
+    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(edx));
     return;
-L_1026feaa:;
-    *arg1 = 0u;
+L_1026feaa: ;
+    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define StDancer_fn_1026fe80(a0) StDancer_fn_1026fe80((uint32_t *)(uintptr_t)(a0))

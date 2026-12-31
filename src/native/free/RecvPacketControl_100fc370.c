@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "RecvPacketControl_100fc370.h"
 
-uint32_t RecvPacketControl(uint32_t arg1, uintptr_t arg2, uint32_t in_eax)
+uintptr_t RecvPacketControl(uintptr_t arg1, uintptr_t arg2, uintptr_t in_eax)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     if (g_104dfd94 == 0)
     {
@@ -18,12 +18,12 @@ uint32_t RecvPacketControl(uint32_t arg1, uintptr_t arg2, uint32_t in_eax)
     }
     eax = arg1;
 L_100fc385:;
-    return eax & 0xffffff00u;
+    return (uint32_t)eax & 0xffffff00u;
 L_100fc388:;
-    ((struct o_100f9ca0_v1 *)ecx)->a_44730[(int32_t)arg1] = arg2;
-    return (arg1 & 0xffffff00u) | 1u;
+    ((struct o_100f9ca0_v1 *)ecx)->a_44730[(int32_t)((uint32_t)arg1)] = arg2;
+    return ((uint32_t)arg1 & 0xffffff00u) | 1u;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvPacketControl(a0, a1, a2) RecvPacketControl((a0), (uintptr_t)(uintptr_t)(a1), (a2))
+#define RecvPacketControl(a0, a1, a2) ((uint32_t)(uintptr_t)RecvPacketControl((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

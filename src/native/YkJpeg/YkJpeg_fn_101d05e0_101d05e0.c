@@ -22,8 +22,8 @@ void YkJpeg_fn_101d05e0(uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = ((XI_AT(-4) YkGetYear(out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
-    *out_eax = ((uint32_t)fn_10312031(-12, 0x0u, (*out_ecx), (uintptr_t)(&g_10662f78), (uintptr_t)(&g_1037e878), (uintptr_t)(&g_1037e878), (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10662f78), (uintptr_t)(&g_1037e878)));
-    *out_eax = (uintptr_t)(&g_10662f78);
+    *out_eax = ((uint32_t)fn_10312031(-12, 0x0u, (*out_ecx), (uintptr_t)((&g_10662e98.f_e0)), (uintptr_t)(&g_1037e878), (uintptr_t)(&g_1037e878), (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)((&g_10662e98.f_e0)), (uintptr_t)(&g_1037e878)));
+    *out_eax = (uintptr_t)((&g_10662e98.f_e0));
     return;
 }
 

@@ -17,7 +17,7 @@
 extern uintptr_t CD3DXSprite_Initialize(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define CD3DXSprite_Initialize(sp, ...) (CD3DXSprite_Initialize)(__VA_ARGS__)
 #endif
-uint32_t D3DXCreateSprite(void *self, struct o_n16218 **arg1, uintptr_t *arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t D3DXCreateSprite(void *self, struct o_n17804 **arg1, uintptr_t *arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -93,4 +93,4 @@ uint32_t D3DXCreateSprite(void *self, struct o_n16218 **arg1, uintptr_t *arg2, u
 #undef CD3DXSprite_Initialize
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXCreateSprite(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) D3DXCreateSprite((void *)(uintptr_t)(a0), (struct o_n16218 **)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define D3DXCreateSprite(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) D3DXCreateSprite((void *)(uintptr_t)(a0), (struct o_n17804 **)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

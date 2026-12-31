@@ -47,7 +47,7 @@ uintptr_t sqmoChannelMotionPrint(void *self, struct o_10295f50_1 *arg1, uintptr_
     uintptr_t t29;
     uintptr_t t3;
     uintptr_t t30;
-    struct o_10017d90_16 *t31;
+    struct o_10250f30_9 *t31;
     uintptr_t t32;
     uintptr_t t33;
     uintptr_t t34;

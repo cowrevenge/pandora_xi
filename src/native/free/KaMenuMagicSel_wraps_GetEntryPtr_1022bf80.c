@@ -18,7 +18,7 @@ void KaMenuMagicSel_wraps_GetEntryPtr(uintptr_t param_1, uintptr_t param_2, uint
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
-    struct o_10154460_0 *iVar1;
+    struct o_101540a0_2 *iVar1;
     iVar1 = (XI_AT(-8) DmsgText_do_GetRowInfo(0u, (struct o_101c8150_1 *)((struct o_10223b80_7 *)(*out_ecx)), (uintptr_t)((struct o_10223b80_7 *)(*out_ecx)), in_ebx, in_edi, (*out_edx), in_esi, in_ebx, (struct o_101c8150_1 *)in_esi, (*out_eax), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (iVar1 == 0)
     {

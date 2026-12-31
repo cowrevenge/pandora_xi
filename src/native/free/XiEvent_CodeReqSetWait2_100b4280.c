@@ -1,12 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b4280.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeReqSetWait2_100b4280.h"
+#include "SearchUniqueID_100b3660.h"
 #include "XiEvent_GetActorIndex_100afb00.h"
 #include "XiEvent_GetReqLevel_100b3690.h"
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
 
 void XiEvent_CodeReqSetWait2(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -48,13 +50,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
     *out_ecx = ecx;
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t6 = pnx_gcall_at(pnx_esp, 0x100b3660u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-4))));
+    t6 = SearchUniqueID(t5, 0u, pnx_esp, &pnx_callee_edx);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     t9 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t9));
     pnx_esp = pnx_sp0_src - 0x0u;
-    t10 = pnx_gcall_at(pnx_esp, 0x100b3660u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))));
+    t10 = SearchUniqueID(t9, 0u, pnx_esp, &pnx_callee_edx);
     if (t6 == 0u) goto L_100b433a;
     eax = t10;
     edi = t6;

@@ -3,7 +3,7 @@
 #include "XiFileImpl_wraps_ByteSwap32_102445f0.h"
 #include "ByteSwap_ByteSwap32_1000d150.h"
 
-void XiFileImpl_wraps_ByteSwap32(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void XiFileImpl_wraps_ByteSwap32(uintptr_t arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -16,7 +16,7 @@ void XiFileImpl_wraps_ByteSwap32(uint32_t arg1, uint32_t arg2, uint32_t in_edx, 
     {
         eax = (uint32_t)(((int32_t)arg2) >> 2u);
         edx = in_edx;
-        esi = arg1 + 4u;
+        esi = (uint32_t)arg1 + 4u;
         edi = ((uint32_t)(((int32_t)arg2) >> 2u)) - 1u;
     L_10244608:;
         *out_eax = eax;
@@ -37,4 +37,4 @@ void XiFileImpl_wraps_ByteSwap32(uint32_t arg1, uint32_t arg2, uint32_t in_edx, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileImpl_wraps_ByteSwap32(a0, a1, a2, a3, a4, a5) XiFileImpl_wraps_ByteSwap32((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define XiFileImpl_wraps_ByteSwap32(a0, a1, a2, a3, a4, a5) XiFileImpl_wraps_ByteSwap32((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -1,7 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c5ba3 */
 #define XI_TYPED
 #include "png_handle_oFFs_102c5ba3.h"
-#include "png_crc_read_102c4595.h"
+#include "png_get_int_32_102c455f.h"
 #include "png_set_oFFs_102c828e.h"
 
 /* not converted yet: png_error */
@@ -28,12 +28,17 @@ extern void png_error(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uint
 extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define png_warning(sp, ...) (png_warning)(__VA_ARGS__)
 #endif
-/* not converted yet: png_get_int_32 */
+/* not converted yet: png_crc_read */
 #ifdef XI_JUDGE32
-#include "png_get_int_32_102c455f.h"
-#define png_get_int_32(a0) ((uintptr_t)(uint32_t)(png_get_int_32)((uint32_t)(uintptr_t)(a0)))
+#include "png_crc_read_102c4595.h"
+#ifdef XI_STACK
+#define png_crc_read(sp, a0, a1, a2, a3, a4, a6, a7, a8) (png_crc_read)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
 #else
-extern uintptr_t png_get_int_32(uintptr_t);
+#define png_crc_read(sp, a0, a1, a2, a3, a4, a6, a7, a8) (png_crc_read)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
+#else
+extern void png_crc_read(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define png_crc_read(sp, ...) (png_crc_read)(__VA_ARGS__)
 #endif
 /* not converted yet: png_crc_finish */
 #ifdef XI_JUDGE32
@@ -58,8 +63,8 @@ void png_handle_oFFs(uint32_t pnx_entry, void *self, struct o_102c4c1a_2 *arg1, 
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_102c3647_v1 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_102c3647_v1 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint8_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
@@ -70,8 +75,8 @@ void png_handle_oFFs(uint32_t pnx_entry, void *self, struct o_102c4c1a_2 *arg1, 
     uintptr_t l_1c;
     uintptr_t l_18;
     uintptr_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
+    struct o_102c3647_v1 l_10;
+    struct o_102c3647_v1 l_c;
     uint8_t l_8;
     uint32_t l_4;
 #endif
@@ -264,7 +269,7 @@ E_102c5bd0:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t3 = png_warning(-36, 0x0u, (uintptr_t)arg1, (uintptr_t)((uintptr_t *)loc_1c), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
+    t3 = png_warning(-36, 0x0u, (uintptr_t)arg1, (uintptr_t)((struct o_102c365f_2 *)loc_1c), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
     t4 = (uintptr_t)((void *)(*out_ecx));
     t5 = (*out_edx);
     l_24 = arg3;
@@ -316,7 +321,7 @@ E_102c5c00:;
     l_24 = (uintptr_t)arg1;
     *out_eax = (uintptr_t)(&l_10);
     *out_ecx = (uintptr_t)((void *)ecx);
-    t6 = ((XI_AT(-40) png_crc_read((struct o_102c4595_0 *)arg1, &l_10, 9u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    t6 = (png_crc_read(-40, (uintptr_t)arg1, (uintptr_t)(&l_10), 9u, 0u, 0u, out_eax, out_ecx, out_edx), (*out_eax));
     t7 = ((void *)(*out_ecx));
     t8 = (*out_edx);
     l_28 = 0u;
@@ -335,13 +340,13 @@ E_102c5c00:;
         l_20 = (uintptr_t)(&l_c);
         *out_eax = (uintptr_t)(&l_c);
         *out_edx = edx;
-        t13 = ((uint32_t)png_get_int_32((uintptr_t)(&l_c)));
+        t13 = png_get_int_32((struct o_102c453c_0 *)(&l_c));
         t14 = (*out_edx);
         l_20 = t13;
         l_24 = (uintptr_t)(&l_10);
         *out_eax = (uintptr_t)(&l_10);
         *out_edx = t14;
-        t15 = ((uint32_t)png_get_int_32((uintptr_t)(&l_10)));
+        t15 = png_get_int_32((struct o_102c453c_0 *)(&l_10));
         t16 = (*out_edx);
         l_24 = t15;
         l_28 = (uintptr_t)arg2;
@@ -353,7 +358,7 @@ E_102c5c00:;
 
 #undef png_error
 #undef png_warning
-#undef png_get_int_32
+#undef png_crc_read
 #undef png_crc_finish
 #undef l_10
 #undef l_14

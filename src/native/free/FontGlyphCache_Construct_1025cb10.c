@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025cb10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FontGlyphCache_Construct_1025cb10.h"
+#include "FontGlyphCache_Construct_touch_globals_helper_1025cb00.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "FontGlyphCache_CreateTexture_1025d780.h"
 #include "FontGlyphCache_init_tiles_1025c1d0.h"
@@ -8,6 +9,7 @@
 
 uint32_t FontGlyphCache_Construct(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
@@ -110,7 +112,7 @@ E_1025cb29:
     *out_ecx = arg2;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t6 = pnx_gcall_at(pnx_esp, 0x1025cb00u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    t6 = FontGlyphCache_Construct_touch_globals_helper(&pnx_callee_eax);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     eax = t6;

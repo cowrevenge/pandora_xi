@@ -1,86 +1,57 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10281c10 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10281c10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxTextureGetSurface_10281c10.h"
-
-/* not converted yet: sq_debug_printf */
-#ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
-#ifdef XI_STACK
-#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
-#endif
-uintptr_t sqgxTextureGetSurface(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+uint32_t sqgxTextureGetSurface(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t eax;
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
     uint32_t ecx;
-    uintptr_t edx;
-    uintptr_t t1;
-    struct o_10281a90_v8 *t2;
-    uintptr_t t3;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    uintptr_t t6;
-    uintptr_t t7;
+    uint32_t t6;
+    uint32_t t7;
+    ;
     switch (pnx_entry)
     {
-        case 1:
-            eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
-            goto E_10281c2b;
-        case 2:
-            eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
-            goto E_10281c2f;
-        case 3:
-            eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
-            goto E_10281c39;
-        case 4:
-            eax = (uint32_t)(*out_eax);
-            ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
-            goto E_10281c3a;
-        default:
-            break;
+    case 0x10281c2bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10281c2b;
+    case 0x10281c2fu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10281c2f;
+    case 0x10281c39u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10281c39;
+    case 0x10281c3au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10281c3a;
+    default: break;
     }
-E_10281c10:;
-    t1 = ((struct o_1099d638 *)&g_1099d608.a_30[0])->a_0[(int32_t)arg1].f_0;
+E_10281c10:
+    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1099d638u + arg1 * 0x28u));
     *out_eax = t1;
     *out_edx = arg2;
-    t2 = *((struct o_10281a90_v8 **)t1);
-    t3 = XI_CALL_AT(0, (uintptr_t)t2->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)arg2);
-    t4 = (uint32_t)(*out_ecx);
-    t5 = (uint32_t)(*out_edx);
+    t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
+
+    t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (60))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), 0u, (uint32_t)(uintptr_t)(arg2));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     eax = t3;
     ecx = t4;
     edx = t5;
-E_10281c2b:;
-    if (eax != 0)
+E_10281c2b:
+    if (eax != 0u)
     {
-    E_10281c2f:;
+E_10281c2f:
         *out_eax = eax;
-        *out_edx = (uint32_t)edx;
-        t6 = sq_debug_printf(-8, (uintptr_t)(&g_103b48ec), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b48ec));
+        *out_edx = edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+
+        t6 = sq_debug_printf(0x103b48ecu, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
-    E_10281c39:;
+E_10281c39: ;
     }
-E_10281c3a:;
+E_10281c3a:
     *out_edx = edx;
     return eax;
 }
-
-#undef sq_debug_printf
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define sqgxTextureGetSurface(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) sqgxTextureGetSurface(((a0) == 0x10281c2bu ? 1u : (a0) == 0x10281c2fu ? 2u : (a0) == 0x10281c39u ? 3u : (a0) == 0x10281c3au ? 4u : 0u), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

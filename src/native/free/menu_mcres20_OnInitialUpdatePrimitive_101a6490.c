@@ -2,15 +2,9 @@
 #define XI_TYPED
 #include "menu_mcres20_OnInitialUpdatePrimitive_101a6490.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
-
-/* not converted yet: player_can_use_item_gate */
-#ifdef XI_JUDGE32
 #include "player_can_use_item_gate_10097d50.h"
-#define player_can_use_item_gate() ((uintptr_t)(uint32_t)(player_can_use_item_gate)())
-#else
-extern uintptr_t player_can_use_item_gate(void);
-#endif
-uintptr_t menu_mcres20_OnInitialUpdatePrimitive(struct o_10145810_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+
+uintptr_t menu_mcres20_OnInitialUpdatePrimitive(struct o_1003b4e0_v34 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -45,7 +39,5 @@ uintptr_t menu_mcres20_OnInitialUpdatePrimitive(struct o_10145810_0 *self, uintp
     return eax;
 }
 
-#undef player_can_use_item_gate
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_mcres20_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) menu_mcres20_OnInitialUpdatePrimitive((struct o_10145810_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))
+#define menu_mcres20_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) menu_mcres20_OnInitialUpdatePrimitive((struct o_1003b4e0_v34 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

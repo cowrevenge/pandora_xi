@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1029abf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqinSkinBuildBinary_1029abf0.h"
+#include "SqinSkin_ResizeItemArray_1029a350.h"
 #include "SqScriptRead_ReadBlock_1028a110.h"
 #include "SqinSkinAppend_Append_1029a3a0.h"
 #include "sqMemPoolAlloc_10275da0.h"
@@ -170,7 +171,7 @@ E_1029ac87:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
     *out_ecx = arg1;
     pnx_esp = pnx_sp0_src - 0x18u;
-    pnx_gcall_at(pnx_esp, 0x1029a350u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))));
+    SqinSkin_ResizeItemArray(arg1, arg4, 0u, (*out_ebp), (*out_ebx), (*out_edi), 0u, (*out_esi), pnx_esp);
     t7 = (*out_ecx);
     arg_0xc = (uint32_t)(0u);
     if ((int32_t)arg4 <= 0) goto L_1029ae04;

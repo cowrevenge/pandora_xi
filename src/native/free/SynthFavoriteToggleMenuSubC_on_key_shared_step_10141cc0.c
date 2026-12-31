@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10141cc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SynthFavoriteToggleMenuSubC_on_key_shared_step_10141cc0.h"
+#include "CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_100fd4a0.h"
 #include "SynthFavoriteToggleMenuSubC_on_key_shared_step_step_on_key_step_assign_next_row_index_shared_step_10141c50.h"
 #include "YkWndListItem_DrawColor_inner_step_a_shared_step_a_100fda60.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
@@ -149,7 +150,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
     *out_ecx = t12;
     *out_edx = t13;
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t14 = pnx_gcall_at(pnx_esp, 0x10141c40u, 0x0u, 0u, 0u, 0u, 0u);
+    t14 = CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step();
     t15 = (*out_ecx);
     t16 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t14));

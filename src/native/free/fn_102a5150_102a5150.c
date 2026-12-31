@@ -10,7 +10,7 @@ void fn_102a5150(void *self, struct o_102a5150_1 *arg1, uint32_t *arg2, uint32_t
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
     *out_ecx = (uintptr_t)self;

@@ -23,10 +23,10 @@ void XiZone_DrawScene(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax,
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (448)) != 0) {
           puVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (448))) + (32));
           if (puVar1 != (uint32_t)0x0) {
-            (XiZone_SetCurrentSound((*out_ecx), xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)), (XI_GLOBAL(uint32_t, 0x1065cb04u)), (pnx_esp - 0x8u), out_edx), 0u);
+            (XiZone_SetCurrentSound((*out_ecx), (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)((uint32_t)puVar1))), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)((pnx_esp - 0x8u)), out_edx), 0u);
             return;
           }
-          (XiZone_SetCurrentSound((*out_ecx), 0u, (XI_GLOBAL(uint32_t, 0x1065cb04u)), (pnx_esp - 0x8u), out_edx), 0u);
+          (XiZone_SetCurrentSound((*out_ecx), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)((pnx_esp - 0x8u)), out_edx), 0u);
         }
       }
       return;

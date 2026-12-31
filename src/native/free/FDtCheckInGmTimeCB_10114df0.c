@@ -77,8 +77,8 @@ E_10114df0:;
     }
     eax = t4;
 E_10114e02:;
-    t6 = xi_divs(((struct o_100493f0_v7 *)eax)->f_4, 0xau);
-    t7 = xi_mods(((struct o_100493f0_v7 *)eax)->f_4, 0xau);
+    t6 = xi_divs(((struct o_10028cd0_v172 *)eax)->f_4, 0xau);
+    t7 = xi_mods(((struct o_10028cd0_v172 *)eax)->f_4, 0xau);
     if (((int32_t)t7) >= 5)
     {
         eax = t6;
@@ -96,7 +96,7 @@ E_10114e12:;
 L_10114e21:;
 E_10114e21:;
     *out_edx = edx;
-    t10 = GNString__copyData(-8, arg4, (uintptr_t)(g_10353b90), 0u, eax, 0u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
+    t10 = GNString__copyData(-8, arg4, (uintptr_t)(&g_10353b90), 0u, eax, 0u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
     t11 = (*out_edx);
     *out_edx = t11;
     return t10;

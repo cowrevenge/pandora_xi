@@ -251,7 +251,7 @@ E_10321725:
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t56));
     sp2_10321732 = sp2;
     sp2 = ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x10321733u, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x321733u, "returns from another frame");
     *out_ebx = xi_ld32(XI_PTR(unsigned char *, sp2_10321732) + (8));
     *out_esi = xi_ld32(XI_PTR(unsigned char *, sp2_10321732) + (4));
     *out_edi = xi_ld32(XI_PTR(unsigned char *, sp2_10321732) + (0));

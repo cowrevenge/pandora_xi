@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10094190.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneSetUp_10094190.h"
+#include "XiControlActor_IsFirstPersonView_100a8cc0.h"
+#include "ZoneSetUp_inner_step_10095590.h"
+#include "ZoneSetUp_read_zone_file_alt_10095380.h"
 #include "Acter_CopySixDwordsTo7C_10093430.h"
 #include "Acter_UpdateFrame_shared_step_1008b170.h"
 #include "Allocator_Generic_10311bfb.h"
@@ -57,6 +60,8 @@
 
 uint32_t ZoneSetUp(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ecx = 0u;
 
     uint32_t pnx_callee_ebp = 0u;
@@ -783,7 +788,7 @@ E_1009423d:
                 *out_ecx = ecx;
                 *out_edx = t11;
                 pnx_esp = pnx_sp0_src - 0x2cu;
-                *out_eax = ZoneSetUp_step_ntGameTimeGet(esi, edi, t11, xi_ld32(pnx_sp0 + (-52)), XI_CAST(double *, xi_ld32(pnx_sp0 + (-48))), pnx_top, 0u);
+                *out_eax = ZoneSetUp_step_ntGameTimeGet(esi, edi, t11, t11, XI_CAST(double *, xi_ld32(pnx_sp0 + (-48))), pnx_top, 0u);
                 t12 = (*out_ecx);
                 t13 = (*out_edx);
                 ecx = t12;
@@ -799,7 +804,7 @@ E_1009422b:
                 *out_ecx = t8;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x2cu;
-                *out_eax = ZoneSetUp_step_ntGameTimeGet_a(esi, edi, t8, xi_ld32(pnx_sp0 + (-52)), XI_CAST(double *, xi_ld32(pnx_sp0 + (-48))), pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax));
+                *out_eax = ZoneSetUp_step_ntGameTimeGet_a(esi, edi, t8, t8, XI_CAST(double *, xi_ld32(pnx_sp0 + (-48))), pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax));
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
                 ecx = t9;
@@ -930,7 +935,7 @@ E_10094401:
                 *out_edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
                 t62 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
                 t63 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-                t64 = (XiZone_OpenIndoorWait(t61, eax, 0u, 0u, edi, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t64 = (XiZone_OpenIndoorWait(t61, eax, 0u, 0u, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)((pnx_esp - 0x8u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t65 = (*out_ecx);
                 t66 = (*out_edx);
                 eax = t64;
@@ -2113,7 +2118,7 @@ E_10095076:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x2cu;
-            t466 = pnx_gcall_at(pnx_esp, 0x100a8cc0u, 0x0u, 0u, 0u, 0u, 3u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))));
+            t466 = XiControlActor_IsFirstPersonView(0u, pnx_esp, &pnx_callee_ecx);
             t467 = (*out_ecx);
             t468 = (*out_edx);
             eax = t466;
@@ -2153,7 +2158,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
     *out_edx = t478;
     t479 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t480 = pnx_gcall_at(pnx_esp, 0x10095380u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t478), (uint32_t)(uintptr_t)(t477), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-64))));
+    t480 = ZoneSetUp_read_zone_file_alt(0u, t478, t477, 0u, (*out_ebx), (*out_edi), 0u, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t481 = (*out_ecx);
     t482 = (*out_edx);
     *out_ecx = t481;
@@ -2169,7 +2174,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
     *out_ecx = t485;
     *out_edx = t486;
     t487 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    t488 = pnx_gcall_at(pnx_esp, 0x10095590u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t486), (uint32_t)(uintptr_t)(t485));
+    t488 = ZoneSetUp_inner_step();
     t489 = (*out_ecx);
     t490 = (*out_edx);
     xi_st32(pnx_sp0 + (-88), (uint32_t)(0xcu));
@@ -2405,7 +2410,7 @@ E_100952fa:
             *out_ecx = t544;
             *out_edx = t545;
             pnx_esp = pnx_sp0_src - 0x2cu;
-            t546 = pnx_gcall_at(pnx_esp, 0x100a8cc0u, 0x0u, 0u, 0u, 0u, 3u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))));
+            t546 = XiControlActor_IsFirstPersonView(0u, pnx_esp, &pnx_callee_ecx);
             t547 = (*out_ecx);
             t548 = (*out_edx);
             eax = t546;

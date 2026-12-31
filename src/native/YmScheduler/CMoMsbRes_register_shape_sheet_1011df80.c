@@ -1,19 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011df80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011df80 */
+#define XI_TYPED
 #include "CMoMsbRes_register_shape_sheet_1011df80.h"
 #include "menu_shape_sheet_add_10120290.h"
 
-uint32_t CMoMsbRes_register_shape_sheet(struct YmScheduler *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t CMoMsbRes_register_shape_sheet(struct o_10056270_0 *self, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-const unsigned char *buf = pnx_sp0 - (4);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));
-
-    *out_eax = (menu_shape_sheet_add(XI_CAST(unsigned char *, 0x104e1bf8u), (uint32_t)(uintptr_t)(buf), 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edx), 0u);
-
-    *out_ecx = (uint32_t)(uintptr_t)(buf);
-    return (*out_eax);
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_4;
+#endif
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t *buf = &l_4;
+    l_4 = (uintptr_t)(&self->p_30);
+    *out_eax = ((XI_AT(-12) menu_shape_sheet_add((struct o_10120290_0 *)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].f_2a0)), (uintptr_t)buf, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edx)), 0u);
+    *out_ecx = (uintptr_t)buf;
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoMsbRes_register_shape_sheet(a0, a1, a2, a3) (XI_SP(a1) CMoMsbRes_register_shape_sheet((struct o_10056270_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

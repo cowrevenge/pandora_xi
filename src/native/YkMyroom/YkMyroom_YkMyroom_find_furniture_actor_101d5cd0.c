@@ -1,21 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d5cd0 */
 #define XI_TYPED
 #include "YkMyroom_YkMyroom_find_furniture_actor_101d5cd0.h"
-
-/* not converted yet: XiActor_GetHead */
-#ifdef XI_JUDGE32
 #include "XiActor_GetHead_10085240.h"
-#define XiActor_GetHead(a0, a1, a2, a3) (XiActor_GetHead)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void XiActor_GetHead(uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: XiActor_GetNext */
-#ifdef XI_JUDGE32
 #include "XiActor_GetNext_10085270.h"
-#define XiActor_GetNext(a0, a1, a2, a3) (XiActor_GetNext)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void XiActor_GetNext(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
+
 /* not converted yet: YkFurniture_YkFurniture_get_third_actor_model */
 #ifdef XI_JUDGE32
 #include "YkFurniture_YkFurniture_get_third_actor_model_101cd9a0.h"
@@ -23,7 +11,7 @@ extern void XiActor_GetNext(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #else
 extern void YkFurniture_YkFurniture_get_third_actor_model(uintptr_t, uintptr_t *);
 #endif
-uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101d5cd0_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101d5cd0_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -70,7 +58,7 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    struct o_10014390_v523 *t13;
+    struct o_10014390_v526 *t13;
     uintptr_t t15;
     uintptr_t t16;
     uint32_t t2;
@@ -425,7 +413,7 @@ E_101d5d04:;
             }
         E_101d5d22:;
             *out_eax = eax;
-            t8 = (XiActor_GetNext(eax, out_eax, out_ecx, out_edx), (*out_eax));
+            t8 = (XiActor_GetNext((struct o_10085270_0 *)eax, out_eax, out_ecx, out_edx), (*out_eax));
             t9 = (*out_edx);
             eax = t8;
             edx = t9;
@@ -470,12 +458,12 @@ E_101d5d8e:;
         goto L_101d5da7;
     }
 E_101d5d92:;
-    if (((struct o_101d5710_v912 *)ebp)->f_70 == 0)
+    if (((struct o_101d5710_v911 *)ebp)->f_70 == 0)
     {
-        eax = ((struct o_101d5710_v912 *)ebp)->f_70;
+        eax = ((struct o_101d5710_v911 *)ebp)->f_70;
         goto L_101d5da7;
     }
-    eax = ((struct o_101d5710_v912 *)ebp)->f_70;
+    eax = ((struct o_101d5710_v911 *)ebp)->f_70;
 E_101d5d99:;
     *out_ebx = loc_14;
     *out_esi = loc_1c;
@@ -487,17 +475,17 @@ E_101d5d2f:;
     *out_eax = eax;
     *out_edx = *((uintptr_t *)esi);
     t10 = *((uintptr_t *)esi);
-    t11 = XI_CALL_AT(-32, (uintptr_t)((struct o_10014390_v523 *)t10)->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uintptr_t *)esi));
+    t11 = XI_CALL_AT(-32, (uintptr_t)((struct o_10014390_v526 *)t10)->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uintptr_t *)esi));
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
 E_101d5d39:;
-    t13 = *((struct o_10014390_v523 **)esi);
+    t13 = *((struct o_10014390_v526 **)esi);
     d14 = xi_fr(pnx_fcw, ((double)(*((float *)eax))) - ((double)l_8));
     arg_0x4 = (float)((float)d14);
     *out_eax = (uintptr_t)t13;
     *out_edx = edx;
-    t15 = XI_CALL_AT(-32, (uintptr_t)t13->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014390_v523 **)esi));
+    t15 = XI_CALL_AT(-32, (uintptr_t)t13->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014390_v526 **)esi));
     t16 = (*out_edx);
     eax = t15;
     edx = t16;
@@ -508,7 +496,7 @@ E_101d5d4d:;
     d20 = (double)l_10;
     if (!(d19 < d20))
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d19, d20, (*pnx_top), 1u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d19, d20, (*pnx_top), 1u, (uint32_t)in_fswx));
         x0 = d19;
     E_101d5d75:;
         loc_14 = l_14;
@@ -521,7 +509,7 @@ E_101d5d4d:;
     }
     else
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d19, d20, (*pnx_top), 1u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d19, d20, (*pnx_top), 1u, (uint32_t)in_fswx));
         x0 = d19;
     E_101d5d6d:;
         l_10 = (float)((float)((double)((float)x0)));
@@ -545,8 +533,6 @@ E_101d5da7:;
     return (uint32_t)eax;
 }
 
-#undef XiActor_GetHead
-#undef XiActor_GetNext
 #undef YkFurniture_YkFurniture_get_third_actor_model
 #undef l_10
 #undef l_14
@@ -558,4 +544,4 @@ E_101d5da7:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkMyroom_YkMyroom_find_furniture_actor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a11) YkMyroom_YkMyroom_find_furniture_actor(((a0) == 0x101d5cfdu ? 1u : (a0) == 0x101d5d04u ? 2u : (a0) == 0x101d5d0au ? 3u : (a0) == 0x101d5d0fu ? 4u : (a0) == 0x101d5d15u ? 5u : (a0) == 0x101d5d1au ? 6u : (a0) == 0x101d5d1eu ? 7u : (a0) == 0x101d5d22u ? 8u : (a0) == 0x101d5d29u ? 9u : (a0) == 0x101d5d2du ? 10u : (a0) == 0x101d5d2fu ? 11u : (a0) == 0x101d5d39u ? 12u : (a0) == 0x101d5d4du ? 13u : (a0) == 0x101d5d6du ? 14u : (a0) == 0x101d5d75u ? 15u : (a0) == 0x101d5d77u ? 16u : (a0) == 0x101d5d7du ? 17u : (a0) == 0x101d5d8eu ? 18u : (a0) == 0x101d5d92u ? 19u : (a0) == 0x101d5d99u ? 20u : (a0) == 0x101d5da7u ? 21u : 0u), (struct o_101d5cd0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))
+#define YkMyroom_YkMyroom_find_furniture_actor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a11) YkMyroom_YkMyroom_find_furniture_actor(((a0) == 0x101d5cfdu ? 1u : (a0) == 0x101d5d04u ? 2u : (a0) == 0x101d5d0au ? 3u : (a0) == 0x101d5d0fu ? 4u : (a0) == 0x101d5d15u ? 5u : (a0) == 0x101d5d1au ? 6u : (a0) == 0x101d5d1eu ? 7u : (a0) == 0x101d5d22u ? 8u : (a0) == 0x101d5d29u ? 9u : (a0) == 0x101d5d2du ? 10u : (a0) == 0x101d5d2fu ? 11u : (a0) == 0x101d5d39u ? 12u : (a0) == 0x101d5d4du ? 13u : (a0) == 0x101d5d6du ? 14u : (a0) == 0x101d5d75u ? 15u : (a0) == 0x101d5d77u ? 16u : (a0) == 0x101d5d7du ? 17u : (a0) == 0x101d5d8eu ? 18u : (a0) == 0x101d5d92u ? 19u : (a0) == 0x101d5d99u ? 20u : (a0) == 0x101d5da7u ? 21u : 0u), (struct o_101d5cd0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))

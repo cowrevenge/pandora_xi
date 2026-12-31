@@ -547,15 +547,14 @@ E_10213b24:
     if (xi_ld32(self + (296)) > 4u) goto L_10213ba4;
     ebp = xi_ld32(self + (296));
 E_10213b2f:
-    t72 = xi_ld32(XI_PTR(unsigned char *, 0x10213bb8u + ebp * 4u));
-    switch (t72 - XI_RD)
+    switch (ebp)
     {
-    case 0x10213b36u: goto L_10213b36;
-    case 0x10213b4cu: goto L_10213b4c;
-    case 0x10213b62u: goto L_10213b62;
-    case 0x10213b78u: goto L_10213b78;
-    case 0x10213b8eu: goto L_10213b8e;
-    default: XI_TRAP(0x10213b2fu, "switch");
+    case 0: goto L_10213b36;
+    case 1: goto L_10213b4c;
+    case 2: goto L_10213b62;
+    case 3: goto L_10213b78;
+    case 4: goto L_10213b8e;
+    default: XI_TRAP(0x213b2fu, "switch");
     }
     return;
 L_10213b36: ;

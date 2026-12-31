@@ -17,8 +17,8 @@ void format_level_range_shared_step(uintptr_t param_1, uintptr_t *out_eax)
             *out_eax = (uintptr_t)(&g_1033b430.a_0[(int32_t)iVar3]);
             return;
         }
-        sVar1 = ((struct o_1015ade0_v65 *)puVar2)[1].f_0;
-        puVar2 = (uintptr_t)((((struct o_1015ade0_v65 *)puVar2) + (1)));
+        sVar1 = ((struct o_1015ade0_v107 *)puVar2)[1].f_0;
+        puVar2 = (uintptr_t)((((struct o_1015ade0_v107 *)puVar2) + (1)));
         iVar3 = iVar3 + 1;
     }
     while (0 < sVar1);

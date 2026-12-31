@@ -23,7 +23,7 @@ uint32_t CMediaSample_SetProperties(void *self, struct o_10263f40_1 *arg1, uint3
     uintptr_t ecx;
     uint32_t edx;
     uintptr_t loc_4;
-    struct o_10262cd0_8 *t1;
+    struct o_10262a10_4 *t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
@@ -156,7 +156,7 @@ L_1026400d:;
     }
     return 0x80004003u;
 L_1026402b:;
-    t1 = (XI_AT(-24) CreateMediaType(0u, self, (struct o_102648a0_5 *)((struct o_10263de0_v3 *)eax), in_edx, in_esi, in_pf, in_sf, in_zf, (struct o_10262cd0_8 *)in_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
+    t1 = (XI_AT(-24) CreateMediaType(0u, self, (struct o_1025fd40_8 *)((struct o_10263de0_v3 *)eax), in_edx, in_esi, in_pf, in_sf, in_zf, (struct o_10262a10_4 *)in_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (t1 != 0)
@@ -223,11 +223,11 @@ L_10264045:;
             if (arg1->f_3c != 0)
             {
                 eax = (uintptr_t)arg1->f_3c;
-                ((XI_AT(-24) DeleteMediaType(((struct o_10262cd0_8 *)eax), ebp, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &pnx_callee_esi)), 0u);
+                ((XI_AT(-24) DeleteMediaType(((struct o_10262a10_4 *)eax), ebp, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &pnx_callee_esi)), 0u);
                 t13 = (uint32_t)(*out_edx);
                 edx = t13;
             }
-            arg1->f_3c = ((struct o_10262cd0_8 *)loc_4);
+            arg1->f_3c = ((struct o_10262a10_4 *)loc_4);
         }
     }
     if (arg1->f_3c == 0)

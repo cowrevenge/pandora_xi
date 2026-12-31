@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a0370.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdScriptCmd_skeleton_shape_102a0370.h"
+#include "sqmdModel_ptr_list_find_10279a80.h"
+#include "sqsdCartoon_BakeOntoShape_Stub_10299860.h"
+#include "sqskSkeletonGetNode_1027c9a0.h"
 #include "SqmdModel_AppendPairFlagged_1027a240.h"
 #include "SqmdModel_ItemKindName_1027a1e0.h"
 #include "SqmdModel_LookupKind2_10279d70.h"
@@ -23,6 +26,9 @@
 
 uint32_t sqmdScriptCmd_skeleton_shape(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st[8] = {0.0};
@@ -355,7 +361,7 @@ E_102a03d8:
     *out_ecx = t9;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x218u;
-    t10 = pnx_gcall_at(pnx_esp, 0x10279a80u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t9), 3u, (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-552))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-548))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-544))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-540))));
+    t10 = (sqmdModel_ptr_list_find(arg1, t9, 3u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if ((uint8_t)t10 == 0u)
@@ -445,7 +451,7 @@ E_102a046b:
     *out_ecx = t26;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x218u;
-    t27 = pnx_gcall_at(pnx_esp, 0x10279a80u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t26), 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-560))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-556))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-552))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-548))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-544))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-540))));
+    t27 = (sqmdModel_ptr_list_find(arg1, t26, 1u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     t28 = (*out_ecx);
     t29 = (*out_edx);
     if ((uint8_t)t27 != 0u)
@@ -548,7 +554,7 @@ E_102a04e1:
     *out_ecx = t41;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x218u;
-    t42 = pnx_gcall_at(pnx_esp, 0x10279a80u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t41), 2u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-560))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-556))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-552))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-548))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-544))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-540))));
+    t42 = (sqmdModel_ptr_list_find(arg1, t41, 2u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     t43 = (*out_ecx);
     t44 = (*out_edx);
     if ((uint8_t)t42 != 0u)
@@ -803,7 +809,7 @@ E_102a07a2:
     xi_st32(pnx_sp0 + (-600), (uint32_t)(t145));
     *out_ecx = t147;
     *out_edx = t146;
-    t148 = pnx_gcall_at(pnx_esp, 0x1027c9a0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t145), (uint32_t)(uintptr_t)(t147), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-588))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-516))));
+    t148 = (sqskSkeletonGetNode(XI_CAST(uint32_t *, t145), t147, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t149 = (*out_ecx);
     t150 = (*out_edx);
     if (xi_ld8(pnx_sp0 + (-550)) == 0u)
@@ -832,15 +838,14 @@ E_102a07ea:
     }
     eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0)) - 0xf0001u;
 E_102a07f6:
-    t151 = xi_ld32(XI_PTR(unsigned char *, 0x102a095cu + eax * 4u));
-    switch (t151 - XI_RD)
+    switch (eax)
     {
-    case 0x102a082eu: goto L_102a082e;
-    case 0x102a0837u: goto L_102a0837;
-    case 0x102a0840u: goto L_102a0840;
-    case 0x102a0849u: goto L_102a0849;
-    case 0x102a0852u: goto L_102a0852;
-    default: XI_TRAP(0x102a07f6u, "switch");
+    case 1: goto L_102a082e;
+    case 4: goto L_102a0837;
+    case 0: goto L_102a0840;
+    case 2: goto L_102a0849;
+    case 3: goto L_102a0852;
+    default: XI_TRAP(0x2a07f6u, "switch");
     }
     return 0;
 L_102a05ed: ;
@@ -1302,7 +1307,7 @@ E_102a0852:
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x238u;
-    t152 = pnx_gcall_at(pnx_esp, 0x10299860u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(ebp));
+    t152 = (sqsdCartoon_BakeOntoShape_Stub(pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t153 = (*out_ecx);
     eax = t152;
     ecx = t153;

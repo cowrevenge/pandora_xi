@@ -1,20 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102469b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102469b0 */
+#define XI_TYPED
 #include "LobbyThread_forward_indirect_a_102469b0.h"
 #include "LobbyThread_forward_indirect_a_shared_step_102469c0.h"
 
-void LobbyThread_forward_indirect_a(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void LobbyThread_forward_indirect_a(uintptr_t *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033cc88u);
-;
-    pnx_tail_102469c0_102469b0((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(out_edx));
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    *param_1 = (uintptr_t)c_1033cc88;
+    (XI_AT(0) LobbyThread_forward_indirect_a_shared_step((struct o_1010c990_v323 *)((struct x_KzFQuat *)(*out_ecx)), (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LobbyThread_forward_indirect_a(a0, a1, a2, a3, a4) (XI_SP(a2) LobbyThread_forward_indirect_a((uintptr_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

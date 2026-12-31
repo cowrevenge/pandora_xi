@@ -1,75 +1,127 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e7670.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102e7670 */
+#define XI_TYPED
 #include "D3DXCpuOptimizations_102e7670.h"
-#include "D3DXIsProcessorFeaturePresent_102e75bc.h"
-#include "GetD3DRegValue_102e73c5.h"
 #include "sse2_D3DXInitFastTable_102f3ee0.h"
 #include "sse_D3DXInitFastTable_102f3dd0.h"
-#include "x3d_D3DXInitFastTable_102f40c5.h"
 #include "x86_D3DXInitFastTable_102f478c.h"
 
-uint32_t D3DXCpuOptimizations(uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: GetD3DRegValue */
+#ifdef XI_JUDGE32
+#include "GetD3DRegValue_102e73c5.h"
+#ifdef XI_STACK
+#define GetD3DRegValue(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, ...) ((uintptr_t)(uint32_t)(GetD3DRegValue)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
+#else
+#define GetD3DRegValue(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, ...) ((uintptr_t)(uint32_t)(GetD3DRegValue)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
+#endif
+#else
+extern uintptr_t GetD3DRegValue(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define GetD3DRegValue(sp, ...) (GetD3DRegValue)(__VA_ARGS__)
+#endif
+/* not converted yet: D3DXIsProcessorFeaturePresent */
+#ifdef XI_JUDGE32
+#include "D3DXIsProcessorFeaturePresent_102e75bc.h"
+#ifdef XI_STACK
+#define D3DXIsProcessorFeaturePresent(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(D3DXIsProcessorFeaturePresent)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#else
+#define D3DXIsProcessorFeaturePresent(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(D3DXIsProcessorFeaturePresent)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#endif
+#else
+extern uintptr_t D3DXIsProcessorFeaturePresent(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define D3DXIsProcessorFeaturePresent(sp, ...) (D3DXIsProcessorFeaturePresent)(__VA_ARGS__)
+#endif
+/* not converted yet: x3d_D3DXInitFastTable */
+#ifdef XI_JUDGE32
+#include "x3d_D3DXInitFastTable_102f40c5.h"
+#define x3d_D3DXInitFastTable(a0) ((uintptr_t)(uint32_t)(x3d_D3DXInitFastTable)((uint32_t)(uintptr_t)(a0)))
+#else
+extern uintptr_t x3d_D3DXInitFastTable(uintptr_t);
+#endif
+uint32_t D3DXCpuOptimizations(uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define a_4 (*(struct o_10001e70_v183 *)(uintptr_t)(xi_my + (4)))
+#else
+    uint32_t l_24;
+    uintptr_t l_20;
+    uintptr_t l_1c;
+    uint32_t l_18;
+    uintptr_t l_14;
+    uint32_t l_10;
+    uint32_t l_c;
+    uint32_t l_8;
+    uint32_t l_4;
+    struct o_10001e70_v183 a_4;
+    *(uint32_t *)((unsigned char *)&a_4 + 0) = arg_0x4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t eax;
     uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
+    l_4 = in_ebp;
+    l_8 = in_esi;
+    l_c = in_edi;
     if (arg_0x4 != 0u)
     {
-        if ((XI_GLOBAL(uint32_t, 0x103ccc54u)) != 0xffffu)
+        if (g_103ccc54 != 0xffffu)
         {
             ebx = in_ebx;
         }
         else
         {
-            XI_GLOBAL(uint32_t, 0x103ccc54u) = (uint32_t)(0u);
-;
-            xi_st32(pnx_sp0 + (-16), (uint32_t)(in_ebx));
-            xi_st32(pnx_sp0 + (-20), (uint32_t)(0x39u));
-            xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103cc410u));
-            esi = 0x103cc4f8u;
-            edi = 0x103cc410u;
+            g_103ccc54 = 0u;
+            l_10 = in_ebx;
+            l_14 = 0x39u;
+            l_14 = (uintptr_t)(&g_103cc410);
+            esi = (uintptr_t)(&g_103cc4f8);
+            edi = (uintptr_t)(&g_103cc410);
             ecx = 0x39u;
-            while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+            while (ecx)
+            {
+                *((uintptr_t *)edi) = *((uintptr_t *)esi);
+                esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+                edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+                ecx--;
+            }
             *out_ecx = ecx;
             *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-            *out_eax = (x86_D3DXInitFastTable(XI_CAST(uint32_t *, 0x103cc410u)), 0u);
+            *out_eax = (x86_D3DXInitFastTable((struct o_102f478c_0 *)(&g_103cc410)), 0u);
             t1 = (*out_ecx);
-            t2 = (*out_edx);
-            xi_st32(pnx_sp0 + (-24), (uint32_t)(4u));
-            xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
-            xi_st32(pnx_sp0 + (-32), (uint32_t)(0x10346458u));
-            xi_st32(pnx_sp0 + (-36), (uint32_t)(4u));
-            pnx_esp = pnx_sp0_src - 0x10u;
-            t3 = GetD3DRegValue(0u, XI_CAST(unsigned char *, t1), 4u, 0x10346458u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), in_ebp, t2, esi, esi, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t2 = (uint32_t)(*out_edx);
+            l_18 = 4u;
+            l_1c = (uintptr_t)(&a_4);
+            l_20 = (uintptr_t)(&g_10346458);
+            l_24 = 4u;
+            t3 = ((uint32_t)GetD3DRegValue(-40, 0x0u, t1, 4u, (uintptr_t)(&g_10346458), (uintptr_t)(&a_4), in_ebp, t2, esi, esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, 4u, (uintptr_t)(&g_10346458), (uintptr_t)(&a_4)));
             t4 = (*out_ecx);
-            t5 = (*out_edx);
+            t5 = (uint32_t)(*out_edx);
             if (t3 != 0u)
             {
                 ecx = t4;
@@ -84,12 +136,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
             }
             if (arg_0x4 != 1u)
             {
-                xi_st32(pnx_sp0 + (-20), (uint32_t)(7u));
-                *out_ebx = 0x103cc410u;
+                l_14 = 7u;
+                *out_ebx = (uintptr_t)(&g_103cc410);
                 *out_esi = 1u;
-                pnx_esp = pnx_sp0_src - 0x14u;
-                t6 = D3DXIsProcessorFeaturePresent(0u, 7u, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-                t7 = (*out_edx);
+                t6 = ((uint32_t)D3DXIsProcessorFeaturePresent(-24, 0x0u, 7u, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                t7 = (uint32_t)(*out_edx);
                 if (t6 == 0u)
                 {
                     edx = t7;
@@ -97,38 +148,40 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
                 }
                 eax = t6;
                 edx = t7;
-                xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103cc410u));
-                pnx_esp = pnx_sp0_src - 0x10u;
-                *out_eax = x3d_D3DXInitFastTable(0x103cc410u);
-                XI_GLOBAL(uint32_t, 0x103ccc54u) = (uint32_t)(1u);
-;
-L_102e7740: ;
+                l_14 = (uintptr_t)(&g_103cc410);
+                *out_eax = x3d_D3DXInitFastTable((uintptr_t)(&g_103cc410));
+                g_103ccc54 = 1u;
+            L_102e7740:;
             }
-L_102e7741: ;
-            ebx = xi_ld32(pnx_sp0 + (-16));
+        L_102e7741:;
+            ebx = l_10;
         }
     }
     else
     {
-        xi_st32(pnx_sp0 + (-16), (uint32_t)(0x39u));
-        XI_GLOBAL(uint32_t, 0x103ccc54u) = (uint32_t)(0xffffu);
-;
-        esi = 0x103cc4f8u;
-        edi = 0x103cc410u;
+        l_10 = 0x39u;
+        g_103ccc54 = 0xffffu;
+        esi = (uintptr_t)(&g_103cc4f8);
+        edi = (uintptr_t)(&g_103cc410);
         ecx = 0x39u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+        while ((uint32_t)ecx)
+        {
+            *((uintptr_t *)edi) = *((uintptr_t *)esi);
+            esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
         ebx = in_ebx;
     }
     *out_ebx = ebx;
     *out_esi = in_esi;
-return (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103ccc54u)));
-L_102e7706: ;
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(0xau));
-    *out_ebx = 0x103cc410u;
+    return g_103ccc54;
+L_102e7706:;
+    l_14 = 0xau;
+    *out_ebx = (uintptr_t)(&g_103cc410);
     *out_esi = 1u;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t8 = D3DXIsProcessorFeaturePresent(0u, 0xau, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t9 = (*out_edx);
+    t8 = ((uint32_t)D3DXIsProcessorFeaturePresent(-24, 0x0u, 0xau, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t9 = (uint32_t)(*out_edx);
     if (t8 == 0u)
     {
         edx = t9;
@@ -136,27 +189,42 @@ L_102e7706: ;
     }
     eax = t8;
     edx = t9;
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103cc410u));
-    pnx_esp = pnx_sp0_src - 0x10u;
-    *out_eax = (sse2_D3DXInitFastTable(0x103cc410u, &pnx_callee_eax), 0u);
-    XI_GLOBAL(uint32_t, 0x103ccc54u) = (uint32_t)(2u);
-;
+    l_14 = (uintptr_t)(&g_103cc410);
+    *out_eax = (sse2_D3DXInitFastTable((struct o_102f3ee0_0 *)(&g_103cc410), &pnx_callee_eax), 0u);
+    g_103ccc54 = 2u;
     goto L_102e7740;
-L_102e7724: ;
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(6u));
-    *out_ebx = 0x103cc410u;
+L_102e7724:;
+    l_14 = 6u;
+    *out_ebx = (uintptr_t)(&g_103cc410);
     *out_esi = 1u;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t10 = D3DXIsProcessorFeaturePresent(0u, 6u, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t11 = (*out_edx);
-    if (t10 == 0u) goto L_102e7741;
+    t10 = ((uint32_t)D3DXIsProcessorFeaturePresent(-24, 0x0u, 6u, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t11 = (uint32_t)(*out_edx);
+    if (t10 == 0u)
+    {
+        goto L_102e7741;
+    }
     eax = t10;
     edx = t11;
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103cc410u));
-    pnx_esp = pnx_sp0_src - 0x10u;
-    *out_eax = (sse_D3DXInitFastTable(XI_CAST(uint32_t *, 0x103cc410u)), 0u);
-    XI_GLOBAL(uint32_t, 0x103ccc54u) = (uint32_t)(3u);
-;
+    l_14 = (uintptr_t)(&g_103cc410);
+    *out_eax = (sse_D3DXInitFastTable((struct o_102f3dd0_0 *)(&g_103cc410)), 0u);
+    g_103ccc54 = 3u;
     goto L_102e7740;
     return eax;
 }
+
+#undef GetD3DRegValue
+#undef D3DXIsProcessorFeaturePresent
+#undef x3d_D3DXInitFastTable
+#undef a_4
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_24
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXCpuOptimizations(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) D3DXCpuOptimizations((a0), (a1), (a2), (a3), (a4), (a5), (a6), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

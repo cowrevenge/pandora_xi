@@ -19,13 +19,13 @@ struct o_101a07e0_v61 *FsFileQueue_ctor(uint32_t pnx_entry, struct o_101a1250_1 
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    struct o_101a07e0_v58 *t1;
+    struct o_101a07e0_11 *t1;
     uint32_t t2;
-    struct o_101a07e0_11 *t3;
+    struct o_101a07e0_v145 *t3;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_101a07e0_v58 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101a07e0_11 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
@@ -36,7 +36,7 @@ struct o_101a07e0_v61 *FsFileQueue_ctor(uint32_t pnx_entry, struct o_101a1250_1 
             *out_esi = l_4;
             goto E_101a1288;
         case 2:
-            eax = (uintptr_t)((struct o_101a07e0_v58 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101a07e0_11 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
@@ -64,7 +64,7 @@ E_101a1250:;
     self->f_8c = 0u;
     self->f_84 = 0u;
     *out_eax = (uint32_t)eax;
-    t1 = ((struct o_101a07e0_v58 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(8u), out_eax, out_ecx, out_edx)));
+    t1 = ((struct o_101a07e0_11 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(8u), out_eax, out_ecx, out_edx)));
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -73,8 +73,8 @@ E_101a1250:;
     eax = (uintptr_t)t1;
     edx = t2;
 E_101a1288:;
-    *out_eax = (uintptr_t)((struct o_101a07e0_v58 *)eax);
-    t3 = ((struct o_101a07e0_11 *)(XI_AT(-20) FsSemaphore_ctor(0u, (struct o_1001b4e0_0 *)((struct o_101a07e0_v58 *)eax), 1u, 1u, edx, in_esi, (struct o_1001b4e0_0 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)));
+    *out_eax = (uintptr_t)((struct o_101a07e0_11 *)eax);
+    t3 = ((struct o_101a07e0_v145 *)(XI_AT(-20) FsSemaphore_ctor(0u, (struct o_1001b4e0_0 *)((struct o_101a07e0_11 *)eax), 1u, 1u, edx, in_esi, (struct o_1001b4e0_0 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)));
     self->f_90 = t3;
     *out_esi = in_esi;
     *out_edi = in_edi;

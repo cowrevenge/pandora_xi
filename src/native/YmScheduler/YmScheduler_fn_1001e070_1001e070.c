@@ -1,17 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001e070.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001e070 */
+#define XI_TYPED
 #include "YmScheduler_fn_1001e070_1001e070.h"
 
-void YmScheduler_fn_1001e070(struct YmScheduler *self, uint32_t arg1)
+void YmScheduler_fn_1001e070(struct o_1001e070_0 *self, struct o_1001e070_1 *arg1)
 {
-uint32_t t1;
-    uint32_t t2;
-
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((XI_GLOBAL(uint32_t, 0x1035120cu))));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((XI_GLOBAL(uint32_t, 0x10351210u))));
-    t1 = (self->field_0x48);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t1));
-    t2 = (self->field_0x4c);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(t2));
+    uintptr_t t1;
+    uintptr_t t2;
+    arg1->f_0 = g_1035120c;
+    arg1->f_4 = g_10351210;
+    t1 = self->a_0[18];
+    arg1->f_8 = t1;
+    t2 = self->a_0[19];
+    arg1->f_c = t2;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmScheduler_fn_1001e070(a0, a1) YmScheduler_fn_1001e070((struct o_1001e070_0 *)(uintptr_t)(a0), (struct o_1001e070_1 *)(uintptr_t)(a1))

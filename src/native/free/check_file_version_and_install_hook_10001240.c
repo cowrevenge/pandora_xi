@@ -700,9 +700,9 @@ E_1000132b:;
     else
     {
     E_10001332:;
-        *out_eax = (uintptr_t)((struct x_CEnv *)eax);
+        *out_eax = (uintptr_t)((struct x_menu_album *)eax);
         *out_edx = (uint32_t)edx;
-        t17 = (CEnv_ctor((struct o_1000d380_0 *)((struct x_CEnv *)eax), out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        t17 = (CEnv_ctor((struct o_1000d380_0 *)((struct x_menu_album *)eax), out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         t18 = (uint32_t)(*out_edx);
         eax = t17;
         edx = t18;

@@ -3,15 +3,15 @@
 #include "MenuPanels_DrawStrongholdPanel_test_member_helper_10087760.h"
 #include "Acter_GetMaskedFlagByte_10087660.h"
 
-uintptr_t MenuPanels_DrawStrongholdPanel_test_member_helper(uint32_t eax, uintptr_t *out_eax)
+struct o_10087760_r *MenuPanels_DrawStrongholdPanel_test_member_helper(uint32_t eax, uintptr_t *out_eax)
 {
     Acter_GetMaskedFlagByte(out_eax);
     if (((uint8_t)((uint32_t)(*out_eax))) != 0u)
     {
-        return (uintptr_t)(&g_10480828);
+        return (struct o_10087760_r *)(&g_10480828);
     }
-    return 0u;
-    return 0u;
+    return 0;
+    return 0;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

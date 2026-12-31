@@ -23867,3 +23867,25 @@
 {"e": "10233b20", "model": "nano", "reason": "The first difference occurs inside the unproven KaBuffEntry_dtor call at 0x10233240, so it cannot be fixed in UNIT.", "says": "nochange", "ts": "2026-12-31T20:04:38", "why": "call count"}
 {"e": "102ed12a", "model": "nano", "says": "fix", "ts": "2026-12-31T20:04:39", "why": "call args"}
 {"e": "102ed12a", "model": "nano", "says": "fix", "ts": "2026-12-31T20:05:33", "why": "call args"}
+{"e": "101c93c0", "model": "glimmer", "reason": "The fn_10312031 macro's a0-a7 register slots are mis-mapped in the generated UNIT (the earlier t1/t7/t4 edit only changed the variadic stack slots, not the register slots), and the macro definition itself cannot be changed inside the function body.", "says": "nochange", "ts": "2026-12-31T22:19:53", "why": "memory"}
+{"e": "100fc2b0", "model": "glimmer", "says": "fix", "ts": "2026-12-31T22:19:53", "why": "memory"}
+{"e": "1031b21e", "model": "glimmer", "reason": "The stack memory at esp that REFERENCE reads with rd16/rd32 is not passed into the 64-bit UNIT body — the shim's sp0 source argument is discarded by the macro and no guest-memory pointer is available inside the function, so l_4 cannot be loaded.", "says": "nochange", "ts": "2026-12-31T22:20:24", "why": "fpu control word"}
+{"e": "1019f930", "model": "glimmer", "reason": "The SHIM's cow_lift_1019f930 never copies out_ecx back to g->ecx and provides no out_esp, so the tail call's +8 esp adjustment (and ecx result) cannot be propagated from UNIT.", "says": "nochange", "ts": "2026-12-31T22:21:03", "why": "esp"}
+{"e": "1011dfa0", "model": "nano", "reason": "SHIM does not copy edx back to the guest and UNIT has no out_edx parameter, so the function body cannot propagate the callee's edx result.", "says": "nochange", "ts": "2026-12-31T22:21:11", "why": "edx"}
+{"e": "10221c60", "model": "glimmer", "reason": "The esp difference is the tail-call return-address pop, which only the harness seam (pnx_seam_real_10221c60) performs via g->esp += 4, and the SHIM's cow_lift_10221c60 never adjusts g->esp after calling UNIT, so no change inside the function body can reproduce the original esp.", "says": "nochange", "ts": "2026-12-31T22:21:39", "why": "esp"}
+{"e": "1031b0f6", "model": "nano", "says": "fix", "ts": "2026-12-31T22:21:41", "why": "st0"}
+{"e": "10123040", "model": "nano", "reason": "The first difference is the callee’s x87 st0 state, and SHIM neither supplies nor copies back that state, so no edit inside the function body can correct it.", "says": "nochange", "ts": "2026-12-31T22:21:42", "why": "st0"}
+{"e": "10122e20", "model": "nano", "says": "fix", "ts": "2026-12-31T22:21:42", "why": "st0"}
+{"e": "101230a0", "model": "nano", "says": "fix", "ts": "2026-12-31T22:21:44", "why": "st0"}
+{"e": "10274760", "model": "nano", "says": "fix", "ts": "2026-12-31T22:21:45", "why": "st0"}
+{"e": "10123050", "model": "nano", "says": "fix", "ts": "2026-12-31T22:21:46", "why": "st0"}
+{"e": "10210f10", "model": "nano", "says": "fix", "ts": "2026-12-31T22:21:47", "why": "memory"}
+{"e": "100a0080", "model": "nano", "says": "fix", "ts": "2026-12-31T22:21:48", "why": "eax"}
+{"e": "1031471e", "model": "nano", "says": "fix", "ts": "2026-12-31T22:21:49", "why": "eax"}
+{"e": "103147f1", "model": "nano", "says": "fix", "ts": "2026-12-31T22:21:50", "why": "eax"}
+{"e": "10223360", "model": "nano", "says": "fix", "ts": "2026-12-31T22:21:52", "why": "eax"}
+{"e": "10188a10", "model": "glimmer", "reason": "The recursive call passes 0u for in_ebx, but the SHIM does not copy the callee-saved ebx value back from the recursive call, so the loop's YmCombineWeather_Release call receives the wrong ebx and the call count diverges.", "says": "nochange", "ts": "2026-12-31T22:22:02", "why": "call count"}
+{"e": "10284f70", "model": "nano", "says": "fix", "ts": "2026-12-31T22:22:03", "why": "eax"}
+{"e": "10313922", "model": "nano", "says": "fix", "ts": "2026-12-31T22:22:05", "why": "memory"}
+{"e": "101602f0", "model": "nano", "says": "fix", "ts": "2026-12-31T22:22:06", "why": "memory"}
+{"e": "10129f00", "model": "glimmer", "reason": "The fault is caused by the callee's stack-cleanup convention not being represented in the shim's XI_CALL_AT glue, and no change inside the function body can restore the stack pointer.", "says": "nochange", "ts": "2026-12-31T22:22:45", "why": "fault"}

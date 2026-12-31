@@ -1,12 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024d7b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_StopAndFreeBuffers_1024d7b0.h"
+#include "StAvatar_CheckBuffersReady_10253180.h"
+#include "StChannel_MarkIfLoaded_102511a0.h"
+#include "StModelItem_CheckFileRefs_10252a60.h"
 #include "StAvatar_ResolveItemsAndStart_1024d870.h"
 #include "XiFileManager_XiFileManager_forward_to_XiFileImpl_forward_to_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent_101c4ac0.h"
 #include "XiFileManager_cancelAll_101c4c20.h"
 
 uint32_t StAvatar_StopAndFreeBuffers(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -138,7 +143,7 @@ E_1024d7fc:
         *out_eax = arg1 + 0x240u;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t16 = pnx_gcall_at(pnx_esp, 0x10253180u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1 + 0x240u), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi));
+        t16 = StAvatar_CheckBuffersReady(arg1 + 0x240u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_edx);
         t17 = (*out_edx);
         eax = t16;
         edx = t17;
@@ -146,7 +151,7 @@ E_1024d810:
         *out_eax = eax;
         *out_ecx = arg1 + 0xa8u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t18 = pnx_gcall_at(pnx_esp, 0x10252a60u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1 + 0xa8u), (uint32_t)(uintptr_t)(arg1 + 0x240u), (uint32_t)(uintptr_t)(in_ebx));
+        t18 = StModelItem_CheckFileRefs(0u, arg1 + 0xa8u, (*out_edi), 0u, (*out_esi), (*out_edi), pnx_esp, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t19 = (*out_ecx);
         eax = t18;
         ecx = t19;
@@ -155,7 +160,7 @@ E_1024d81c:
         *out_ecx = ecx;
         *out_edx = arg1 + 0xccu;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t20 = pnx_gcall_at(pnx_esp, 0x10252a60u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1 + 0xccu), (uint32_t)(uintptr_t)(arg1 + 0xa8u), (uint32_t)(uintptr_t)(arg1 + 0x240u));
+        t20 = StModelItem_CheckFileRefs(0u, arg1 + 0xccu, (*out_edi), 0u, (*out_esi), (*out_edi), pnx_esp, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t21 = (*out_ecx);
         t22 = (*out_edx);
         eax = t20;
@@ -170,7 +175,7 @@ E_1024d836:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t23 = pnx_gcall_at(pnx_esp, 0x102511a0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi));
+        t23 = StChannel_MarkIfLoaded(0u, edi, (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_esi);
         t24 = (*out_ecx);
         t25 = (*out_edx);
         eax = t23;
@@ -192,7 +197,7 @@ E_1024d851:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x0u;
-        t26 = pnx_gcall_at(pnx_esp, 0x102511a0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi - 0x70u), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+        t26 = StChannel_MarkIfLoaded(0u, esi - 0x70u, (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_esi);
         t27 = (*out_ecx);
         t28 = (*out_edx);
         eax = t26;
@@ -203,7 +208,7 @@ E_1024d85a:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        pnx_gcall_at(pnx_esp, 0x102511a0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(loc_c), (uint32_t)(uintptr_t)(in_edi));
+        StChannel_MarkIfLoaded(0u, esi, (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_esi);
         t29 = (*out_ecx);
         t30 = (*out_edx);
         ecx = t29;

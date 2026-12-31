@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFWCaAddQueryId_10107610.h"
 
-uint32_t FFWCaAddQueryId(struct o_100e0d50_v601 *arg1, uint32_t arg2, uintptr_t in_eax)
+uint32_t FFWCaAddQueryId(struct o_100e0d50_v600 *arg1, uint32_t arg2, uintptr_t in_eax)
 {
     uint32_t eax;
     if (arg1->f_0 >= 0x14u)
@@ -19,4 +19,4 @@ L_10107633:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaAddQueryId(a0, a1, a2) FFWCaAddQueryId((struct o_100e0d50_v601 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2))
+#define FFWCaAddQueryId(a0, a1, a2) FFWCaAddQueryId((struct o_100e0d50_v600 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2))

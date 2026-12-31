@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c71e6.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "inflate_blocks_102c71e6.h"
+#include "fn_103169e0_103169e0.h"
 #include "inflate_codes_102c8dbf.h"
 #include "inflate_codes_free_102c9315.h"
 #include "inflate_codes_new_102c8d8b.h"
@@ -11,6 +12,8 @@
 
 void inflate_blocks(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_df = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -346,20 +349,19 @@ E_102c7223:
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) > 9u) goto L_102c78f8;
     eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
 E_102c722e:
-    t8 = xi_ld32(XI_PTR(unsigned char *, 0x102c792au + eax * 4u));
-    switch (t8 - XI_RD)
+    switch (eax)
     {
-    case 0x102c7235u: goto L_102c7235;
-    case 0x102c731eu: goto L_102c731e;
-    case 0x102c7386u: goto L_102c7386;
-    case 0x102c7470u: goto L_102c7470;
-    case 0x102c74f2u: goto L_102c74f2;
-    case 0x102c76cbu: goto L_102c76cb;
-    case 0x102c776eu: goto L_102c776e;
-    case 0x102c7802u: goto L_102c7802;
-    case 0x102c78acu: goto L_102c78ac;
-    case 0x102c78f4u: goto L_102c78f4;
-    default: XI_TRAP(0x102c722eu, "switch");
+    case 0: goto L_102c7235;
+    case 1: goto L_102c731e;
+    case 2: goto L_102c7386;
+    case 3: goto L_102c7470;
+    case 4: goto L_102c74f2;
+    case 5: goto L_102c76cb;
+    case 6: goto L_102c776e;
+    case 9: goto L_102c7802;
+    case 7: goto L_102c78ac;
+    case 8: goto L_102c78f4;
+    default: XI_TRAP(0x2c722eu, "switch");
     }
     return;
 L_102c7235: ;
@@ -411,7 +413,7 @@ E_102c791b:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-    *out_eax = inflate_flush(esi, edi, loc_40, loc_3c, edx, esi, ebx, edi, (pnx_esp - 0x14u), edi, loc_40, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    *out_eax = inflate_flush(0u, esi, ebx, edi, edx, esi, ebx, edi, (pnx_esp - 0x14u), edi, loc_40, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 L_102c7925: ;
 E_102c7925:
     *out_ebx = xi_ld32(pnx_sp0 + (-52));
@@ -598,7 +600,7 @@ E_102c73c4:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(esi));
     *out_eax = loc_c;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-    t90 = inflate_flush(esi, edi, t89, loc_3c, edx, esi, ebx, edi, (pnx_esp - 0x14u), edi, t89, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t90 = inflate_flush(0u, esi, ebx, edi, edx, esi, ebx, edi, (pnx_esp - 0x14u), edi, t89, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t91 = xi_ld32(XI_PTR(unsigned char *, esi) + (48));
     arg_0xc = (uint32_t)(t90);
     t92 = xi_ld32(XI_PTR(unsigned char *, esi) + (52));
@@ -698,7 +700,7 @@ E_102c7445:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x34u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(loc_c), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(loc_3c), (uint32_t)(uintptr_t)(loc_38));
+    *out_eax = fn_103169e0(0u, loc_c, ebx, loc_10, 0u, 0u, 0u, (*out_edi), (*out_esi), pnx_esp, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t98 = (*out_ecx);
     t99 = (*out_edx);
     t100 = xi_ld32(pnx_sp0 + (-8)) - xi_ld32(pnx_sp0 + (-16));
@@ -951,7 +953,7 @@ E_102c776e:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-    t46 = (inflate_codes(esi, edi, t42, loc_3c, ebx, edi, esi, (pnx_esp - 0x14u), esi, edi, t42, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t46 = (inflate_codes(0u, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0x14u), esi, edi, t42, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t47 = (*out_ecx);
     t48 = (*out_edx);
     if (t46 != 1u)
@@ -1278,7 +1280,7 @@ E_102c783e:
     t79 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, esi) + (52), (uint32_t)(t79));
     pnx_esp = pnx_sp0_src - 0x40u;
-    *out_eax = inflate_flush(esi, edi, 0xfffffffdu, xi_ld32(pnx_sp0 + (-68)), t74, esi, ebx, edi, (pnx_sp0_src - 0x4cu), edi, 0xfffffffdu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    *out_eax = inflate_flush(0u, esi, 0xfffffffdu, edi, t74, esi, ebx, edi, (pnx_sp0_src - 0x4cu), edi, 0xfffffffdu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     goto L_102c7925;
 L_102c7886: ;
 E_102c7886:
@@ -1311,7 +1313,7 @@ E_102c78ac:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(esi));
     *out_eax = loc_c;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-    t57 = inflate_flush(esi, edi, t56, loc_3c, edx, esi, ebx, edi, (pnx_esp - 0x14u), edi, t56, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t57 = inflate_flush(0u, esi, ebx, edi, edx, esi, ebx, edi, (pnx_esp - 0x14u), edi, t56, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t58 = (*out_edx);
     t59 = xi_ld32(XI_PTR(unsigned char *, esi) + (52));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t59));

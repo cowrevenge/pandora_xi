@@ -49,15 +49,14 @@ uint32_t eax;
         edx = in_edx;
         goto L_1023332a;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1023336cu + arg3 * 4u));
-    switch (t1 - XI_RD)
+    switch (arg3)
     {
-    case 0x102332a6u: goto L_102332a6;
-    case 0x102332bcu: goto L_102332bc;
-    case 0x102332cdu: goto L_102332cd;
-    case 0x102332deu: goto L_102332de;
-    case 0x1023330au: goto L_1023330a;
-    default: XI_TRAP(0x1023329fu, "switch");
+    case 0: goto L_102332a6;
+    case 1: goto L_102332bc;
+    case 2: goto L_102332cd;
+    case 3: goto L_102332de;
+    case 4: goto L_1023330a;
+    default: XI_TRAP(0x23329fu, "switch");
     }
     return;
 L_102332a6: ;
@@ -97,7 +96,7 @@ L_1023332a: ;
         t24 = arg1 + arg2 * 6u + 0x12u;
         *out_ebx = arg1;
         *out_edi = t24;
-        (menu_do_menu_button_rect_get(XI_CAST(unsigned char *, (uint32_t)(xi_ld32(((uint32_t)(uintptr_t)(self))))), t21, 0u, t20, t24, 0u, t22, (pnx_sp0_src - 0x2cu)), 0u);
+        (menu_do_menu_button_rect_get(XI_CAST(unsigned char *, (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(((uint32_t)(uintptr_t)(self)))))), t21, 0u, t20, t24, 0u, t22, (pnx_sp0_src - 0x2cu)), 0u);
     }
     *out_ebx = in_ebx;
     *out_edi = in_edi;

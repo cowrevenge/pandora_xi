@@ -19,12 +19,12 @@ uintptr_t FFwFontSubA_OnKeyDown_inner_step(struct o_10135c00_0 *param_1, uintptr
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    if (param_1->a_0[0].f_1c == 2)
+    if (param_1->a_0[0].f_1c_4 == 2)
     {
         return CTkEquip_do_moveCursor(0, 0x0u, (uintptr_t)((struct o_101322b0_21 *)(*out_ecx)), (uintptr_t)((struct o_101322b0_21 *)(*out_ecx)), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
         return 1;
     }
-    if ((param_1->a_0[0].f_1c == 1) && (param_1->f_20 == 0))
+    if ((param_1->a_0[0].f_1c_4 == 1) && (param_1->f_20 == 0))
     {
         return CTkEquip_do_moveCursor(0, 0x0u, (uintptr_t)((struct o_101322b0_21 *)(*out_ecx)), (uintptr_t)((struct o_101322b0_21 *)(*out_ecx)), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
         return 1;

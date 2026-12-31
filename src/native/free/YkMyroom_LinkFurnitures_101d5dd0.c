@@ -2,8 +2,14 @@
 #define XI_TYPED
 #include "YkMyroom_LinkFurnitures_101d5dd0.h"
 #include "YkMyroom_LinkFurnitures_step_CanHang_101cf110.h"
-#include "YkMyroom_fn_101779c0_101779c0.h"
 
+/* not converted yet: YkMyroom_fn_101779c0 */
+#ifdef XI_JUDGE32
+#include "YkMyroom_fn_101779c0_101779c0.h"
+#define YkMyroom_fn_101779c0(a0, a1, a2) (YkMyroom_fn_101779c0)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void YkMyroom_fn_101779c0(uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
 void YkMyroom_LinkFurnitures(uint32_t pnx_entry, struct o_101d5dd0_1 *self, struct o_101cec00_0 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_101d5dd0_1 *machine_esi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -48,6 +54,7 @@ E_101d5de5:;
     return;
 }
 
+#undef YkMyroom_fn_101779c0
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

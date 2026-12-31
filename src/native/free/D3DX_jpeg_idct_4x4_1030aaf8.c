@@ -14,7 +14,7 @@ uintptr_t D3DX_jpeg_idct_4x4(uint32_t *arg4, uint32_t arg5, uint32_t in_ebp, uin
     uintptr_t l_14;
     uintptr_t l_10;
     uint32_t l_c;
-    struct o_102e5039_v51 l_8;
+    struct o_101a3b20_v349 l_8;
     uint32_t l_4;
     struct o_1002d9a0_2 a_c;
     *(uint32_t *)((unsigned char *)&a_c + 0) = arg_0xc;

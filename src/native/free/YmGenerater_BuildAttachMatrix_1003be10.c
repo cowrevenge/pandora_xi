@@ -286,38 +286,37 @@ E_1003be84:
     ecx = t11;
     edx = t11 & 0xfu;
 E_1003bea0:
-    t12 = xi_ld32(XI_PTR(unsigned char *, 0x1003c650u + eax * 4u));
-    switch (t12 - XI_RD)
+    switch (eax)
     {
-    case 0x1003bea7u: goto L_1003bea7;
-    case 0x1003bea9u: goto L_1003bea9;
-    case 0x1003bf15u: goto L_1003bf15;
-    case 0x1003bf17u: goto L_1003bf17;
-    case 0x1003bf83u: goto L_1003bf83;
-    case 0x1003bff7u: goto L_1003bff7;
-    case 0x1003c06bu: goto L_1003c06b;
-    case 0x1003c0bau: goto L_1003c0ba;
-    case 0x1003c0bcu: goto L_1003c0bc;
-    case 0x1003c12eu: goto L_1003c12e;
-    case 0x1003c130u: goto L_1003c130;
-    case 0x1003c177u: goto L_1003c177;
-    case 0x1003c1b0u: goto L_1003c1b0;
-    case 0x1003c1d6u: goto L_1003c1d6;
-    case 0x1003c1d8u: goto L_1003c1d8;
-    case 0x1003c24bu: goto L_1003c24b;
-    case 0x1003c24du: goto L_1003c24d;
-    case 0x1003c2b4u: goto L_1003c2b4;
-    case 0x1003c31du: goto L_1003c31d;
-    case 0x1003c379u: goto L_1003c379;
-    case 0x1003c3c3u: goto L_1003c3c3;
-    case 0x1003c3efu: goto L_1003c3ef;
-    case 0x1003c497u: goto L_1003c497;
-    case 0x1003c513u: goto L_1003c513;
-    case 0x1003c52au: goto L_1003c52a;
-    case 0x1003c555u: goto L_1003c555;
-    case 0x1003c590u: goto L_1003c590;
-    case 0x1003c5f0u: goto L_1003c5f0;
-    default: XI_TRAP(0x1003bea0u, "switch");
+    case 26: goto L_1003bea7;
+    case 13: goto L_1003bea9;
+    case 27: goto L_1003bf15;
+    case 18: goto L_1003bf17;
+    case 16: goto L_1003bf83;
+    case 17: goto L_1003bff7;
+    case 19: goto L_1003c06b;
+    case 22: goto L_1003c0ba;
+    case 3: goto L_1003c0bc;
+    case 25: goto L_1003c12e;
+    case 6: goto L_1003c130;
+    case 1: goto L_1003c177;
+    case 2: goto L_1003c1b0;
+    case 24: goto L_1003c1d6;
+    case 5: goto L_1003c1d8;
+    case 23: goto L_1003c24b;
+    case 4: goto L_1003c24d;
+    case 7: goto L_1003c2b4;
+    case 8: goto L_1003c31d;
+    case 9: goto L_1003c379;
+    case 10: goto L_1003c3c3;
+    case 11: goto L_1003c3ef;
+    case 12: goto L_1003c497;
+    case 20: goto L_1003c513;
+    case 21: goto L_1003c52a;
+    case 15: goto L_1003c555;
+    case 14: goto L_1003c590;
+    case 0: goto L_1003c5f0;
+    default: XI_TRAP(0x03bea0u, "switch");
     }
     return 0;
 L_1003bea7: ;

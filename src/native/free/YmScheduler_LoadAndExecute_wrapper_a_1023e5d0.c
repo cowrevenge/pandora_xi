@@ -1,20 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023e5d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1023e5d0 */
+#define XI_TYPED
 #include "YmScheduler_LoadAndExecute_wrapper_a_1023e5d0.h"
 #include "YmScheduler_LoadAndExecute_10062e20.h"
 #include "lobby_wait_eight_frames_1023e550.h"
 
-void YmScheduler_LoadAndExecute_wrapper_a(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmScheduler_LoadAndExecute_wrapper_a(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = YmScheduler_LoadAndExecute(0u, 0u, 33193u, 1852401267u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x18u), out_eax, out_edx);
-    pnx_tail_1023e550_1023e5d0((uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(out_edx));
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = (XI_AT(-24) YmScheduler_LoadAndExecute(0u, 0u, 33193u, 1852401267u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, out_edx));
+    (XI_AT(0) lobby_wait_eight_frames((*out_eax), &pnx_callee_ecx, out_edx));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmScheduler_LoadAndExecute_wrapper_a(a0, a1, a2, a3) (XI_SP(a0) YmScheduler_LoadAndExecute_wrapper_a((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

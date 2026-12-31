@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10153310.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TargetMenu_ExpandMessageCodes_10153310.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkItemData_fn_1015bd40_1015bd40.h"
 #include "DmsgText_AppendIdString_1025afd0.h"
 #include "DmsgText_AppendNodeType2_102591a0.h"
@@ -29,6 +30,7 @@
 
 uint32_t TargetMenu_ExpandMessageCodes(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
 
@@ -365,7 +367,7 @@ E_10153310:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x12cu);
 
-    t3 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
+    t3 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t1, 0u, pnx_esp, t2, t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;
@@ -546,24 +548,23 @@ E_101533f1:
     eax = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, ebp + esi + 2u)) + 0x7fu;
     esi = esi + 3u;
 E_10153406:
-    t15 = xi_ld32(XI_PTR(unsigned char *, 0x101539f4u + eax * 4u));
-    switch (t15 - XI_RD)
+    switch (eax)
     {
-    case 0x1015340du: goto L_1015340d;
-    case 0x10153499u: goto L_10153499;
-    case 0x10153517u: goto L_10153517;
-    case 0x1015351du: goto L_1015351d;
-    case 0x10153532u: goto L_10153532;
-    case 0x1015353au: goto L_1015353a;
-    case 0x10153547u: goto L_10153547;
-    case 0x1015355cu: goto L_1015355c;
-    case 0x10153572u: goto L_10153572;
-    case 0x10153588u: goto L_10153588;
-    case 0x101535f1u: goto L_101535f1;
-    case 0x10153604u: goto L_10153604;
-    case 0x1015365au: goto L_1015365a;
-    case 0x101536e1u: goto L_101536e1;
-    default: XI_TRAP(0x10153406u, "switch");
+    case 0: goto L_1015340d;
+    case 2: goto L_10153499;
+    case 4: goto L_10153517;
+    case 5: goto L_1015351d;
+    case 6: goto L_10153532;
+    case 3: goto L_1015353a;
+    case 7: goto L_10153547;
+    case 8: goto L_1015355c;
+    case 9: goto L_10153572;
+    case 1: goto L_10153588;
+    case 12: goto L_101535f1;
+    case 10: goto L_10153604;
+    case 11: goto L_1015365a;
+    case 13: goto L_101536e1;
+    default: XI_TRAP(0x153406u, "switch");
     }
     return 0;
 L_1015340d: ;
@@ -1054,7 +1055,7 @@ E_10153719:
     t25 = (XI_GLOBAL(uint32_t, 0x10621808u));
     pnx_esp = pnx_sp0_src - 0x134u;
 
-    t26 = (CTkItemData_fn_1015bd40(t24, eax, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t26 = (CTkItemData_fn_1015bd40(t24, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)((pnx_esp - 0x8u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t27 = (*out_ecx);
     t28 = (*out_edx);
     ecx = t27;
@@ -1095,14 +1096,13 @@ E_10153752:
     eax = 1u;
 L_10153769: ;
 E_10153769:
-    t29 = xi_ld32(XI_PTR(unsigned char *, 0x10153a2cu + eax * 4u));
-    switch (t29 - XI_RD)
+    switch (eax)
     {
-    case 0x10153770u: goto L_10153770;
-    case 0x1015378fu: goto L_1015378f;
-    case 0x10153816u: goto L_10153816;
-    case 0x1015389du: goto L_1015389d;
-    default: XI_TRAP(0x10153769u, "switch");
+    case 0: goto L_10153770;
+    case 1: goto L_1015378f;
+    case 2: goto L_10153816;
+    case 3: goto L_1015389d;
+    default: XI_TRAP(0x153769u, "switch");
     }
     return 0;
 L_1015375b: ;

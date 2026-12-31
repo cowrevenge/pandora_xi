@@ -4,7 +4,7 @@
 
 void YkWndList_get_global_indirect(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (g_106637a8.f_0_4 & 0xffu));
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | ((uint32_t)((struct o_106637a8 *)&g_10662e98.f_910)->f_0_4 & 0xffu));
     return;
 }
 

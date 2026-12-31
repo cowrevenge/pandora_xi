@@ -3,6 +3,7 @@
 #include "fs_selftest_open_baby_dat_101c5810.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "XiFileManager_ctor_101c4530.h"
+#include "XiFileManager_readFile_101c46d0.h"
 
 /* not converted yet: XiFileManager_fileSystemInit */
 #ifdef XI_JUDGE32
@@ -15,18 +16,6 @@
 #else
 extern uintptr_t XiFileManager_fileSystemInit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define XiFileManager_fileSystemInit(sp, ...) (XiFileManager_fileSystemInit)(__VA_ARGS__)
-#endif
-/* not converted yet: XiFileManager_readFile */
-#ifdef XI_JUDGE32
-#include "XiFileManager_readFile_101c46d0.h"
-#ifdef XI_STACK
-#define XiFileManager_readFile(sp, a0, a2, a3, a4, a5) (XiFileManager_readFile)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define XiFileManager_readFile(sp, a0, a2, a3, a4, a5) (XiFileManager_readFile)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void XiFileManager_readFile(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiFileManager_readFile(sp, ...) (XiFileManager_readFile)(__VA_ARGS__)
 #endif
 uint32_t fs_selftest_open_baby_dat(uint32_t pnx_entry, void *self, uintptr_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -172,9 +161,9 @@ E_101c5810:;
         edx = t8;
         edi = t1;
     E_101c5839:;
-        *out_eax = (uintptr_t)((struct o_10015cb0_v724 *)eax);
+        *out_eax = (uintptr_t)((struct o_10015cb0_v723 *)eax);
         *out_edx = (uint32_t)edx;
-        t9 = (XiFileManager_ctor((struct o_101c4530_0 *)((struct o_10015cb0_v724 *)eax), 0u, 3u), 0u);
+        t9 = (XiFileManager_ctor((struct o_101c4530_0 *)((struct o_10015cb0_v723 *)eax), 0u, 3u), 0u);
         t10 = (uint32_t)(*out_edx);
         eax = t9;
         edx = t10;
@@ -209,7 +198,7 @@ E_101c585f:;
 E_101c5874:;
     *out_eax = eax;
     *out_edx = edx;
-    t15 = (XiFileManager_readFile(-72, esi, 0xf4240u, (uint32_t)edi, out_ecx, out_edx), 0u);
+    t15 = ((XI_AT(-72) XiFileManager_readFile(esi, 0xf4240u, (uint32_t)edi, out_ecx, out_edx)), 0u);
     t16 = (*out_edx);
     if (((int32_t)t15) >= 0)
     {
@@ -222,7 +211,7 @@ E_101c5874:;
 E_101c588c:;
     *out_eax = eax;
     *out_edx = edx;
-    t17 = (XiFileManager_readFile(-72, esi, 1u, (uint32_t)edi, out_ecx, out_edx), 0u);
+    t17 = ((XI_AT(-72) XiFileManager_readFile(esi, 1u, (uint32_t)edi, out_ecx, out_edx)), 0u);
     t18 = (*out_edx);
     if (((int32_t)t17) >= 0)
     {
@@ -246,7 +235,6 @@ E_101c58ac:;
 }
 
 #undef XiFileManager_fileSystemInit
-#undef XiFileManager_readFile
 #undef l_4
 #undef l_8
 

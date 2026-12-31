@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012eff0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDelivery_RequestEnterDeliveryMode_1012eff0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkDelivery_CTkDelivery_CanEnterDeliveryBox_1012f100.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkStringDlg_SetCaptionString_1014f7d0.h"
@@ -10,6 +11,9 @@
 
 uint32_t CTkDelivery_RequestEnterDeliveryMode(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -108,7 +112,7 @@ E_1012f022:
     t15 = (*out_edx);
     *out_edx = t15;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t16 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x2eu);
+    t16 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x2eu, 0u, pnx_esp, 9u, 0x2eu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t17 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
     (CTkStringDlg_SetCaptionString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578470u))), t16, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

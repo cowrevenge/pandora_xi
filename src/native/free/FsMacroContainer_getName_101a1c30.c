@@ -3,7 +3,7 @@
 #include "FsMacroContainer_getName_101a1c30.h"
 #include "FsMacro_getName_101a19a0.h"
 
-struct o_10004f10_18 *FsMacroContainer_getName(struct o_101a1b90_0 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
+struct o_10135920_v18 *FsMacroContainer_getName(struct o_101a1b90_0 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -40,8 +40,8 @@ L_101a1c57:;
     eax = 0u;
 L_101a1c59:;
     *out_edx = edx;
-    return (struct o_10004f10_18 *)eax;
-    return ((struct o_10004f10_18 *)eax);
+    return (struct o_10135920_v18 *)eax;
+    return ((struct o_10135920_v18 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

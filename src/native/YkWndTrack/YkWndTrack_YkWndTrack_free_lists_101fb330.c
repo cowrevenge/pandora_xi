@@ -44,13 +44,13 @@ uintptr_t YkWndTrack_YkWndTrack_free_lists(struct o_101fb330_0 *self, uintptr_t 
         *out_eax = (XI_AT(-16) operator_delete(eax, out_eax, out_ecx));
         self->f_5c = 0u;
     }
-    if (g_10663888 == 0)
+    if ((*(&g_10662e98.f_9f0)) == 0)
     {
-        eax = g_10663888;
+        eax = *(&g_10662e98.f_9f0);
     }
     else
     {
-        eax = g_10663888;
+        eax = *(&g_10662e98.f_9f0);
         ((struct o_100b2550_v1 *)eax)->f_94 = 0u;
         ((struct o_100b2550_v1 *)eax)->f_7a = (uint16_t)0u;
     }

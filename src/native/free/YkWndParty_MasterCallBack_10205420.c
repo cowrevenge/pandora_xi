@@ -1,21 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10205420.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10205420 */
+#define XI_TYPED
 #include "YkWndParty_MasterCallBack_10205420.h"
+
+/* not converted yet: gcGroupChangeSet2 */
+#ifdef XI_JUDGE32
 #include "gcGroupChangeSet2_10203190.h"
-
-void YkWndParty_MasterCallBack(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define gcGroupChangeSet2(a0, a1, a2) (gcGroupChangeSet2)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void gcGroupChangeSet2(uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void YkWndParty_MasterCallBack(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x106643a8u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if ((XI_GLOBAL(uint32_t, 0x106643a8u)) == 0) {
-        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-      }
-      iVar1 = (gcGroupChangeSet2(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      *out_eax = (uint32_t)(iVar1 != 0); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_ecx = ((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0;
+    uintptr_t iVar1;
+    if (((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0 == 0)
+    {
+        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+        return;
+    }
+    iVar1 = (gcGroupChangeSet2(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_eax = (uint32_t)(iVar1 != 0);
+    return;
 }
+
+#undef gcGroupChangeSet2
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndParty_MasterCallBack(a0, a1, a2) YkWndParty_MasterCallBack((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

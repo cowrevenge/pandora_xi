@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "D3DX_consume_markers_102f5da8.h"
 #include "D3DX_initial_setup_102f59ab.h"
-
-/* not converted yet: D3DX_start_input_pass */
-#ifdef XI_JUDGE32
 #include "D3DX_start_input_pass_102f5d6e.h"
-#ifdef XI_STACK
-#define D3DX_start_input_pass(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) (D3DX_start_input_pass)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define D3DX_start_input_pass(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) (D3DX_start_input_pass)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void D3DX_start_input_pass(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define D3DX_start_input_pass(sp, ...) (D3DX_start_input_pass)(__VA_ARGS__)
-#endif
+
 uintptr_t D3DX_consume_markers(void *self, struct o_102f5da8_1 *arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -33,7 +22,7 @@ uintptr_t D3DX_consume_markers(void *self, struct o_102f5da8_1 *arg1, uint32_t i
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    struct o_101f2bb0_v457 *t7;
+    struct o_102f5da8_v53 *t7;
     uintptr_t t8;
     uint32_t t9;
     if (arg1->f_18c->f_11 == 0u)
@@ -116,14 +105,12 @@ L_102f5e19:;
         edx = t9;
     }
     *out_edx = edx;
-    (D3DX_start_input_pass(-40, (uintptr_t)arg1, (uintptr_t)arg1, in_ebx, edx, esi, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+    ((XI_AT(-40) D3DX_start_input_pass((void *)arg1, (struct o_102f5d6e_1 *)arg1, in_ebx, edx, esi, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
     t10 = (uint32_t)(*out_edx);
     edx = t10;
     goto L_102f5e33;
     return eax;
 }
-
-#undef D3DX_start_input_pass
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define D3DX_consume_markers(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) D3DX_consume_markers((void *)(uintptr_t)(a0), (struct o_102f5da8_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

@@ -293,7 +293,7 @@ E_1031bc63:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
 
-    t12 = free_sbh_alloc_new_group_1031bf43(ecx, ebx, ebx, edi, esi, pf, sf, zf, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = free_sbh_alloc_new_group_1031bf43(0u, ebx, ebx, edi, esi, pf, sf, zf, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t13 = (*out_edx);
     eax = t12;
     edx = t13;

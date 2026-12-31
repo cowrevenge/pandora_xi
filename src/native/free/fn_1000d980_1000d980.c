@@ -159,7 +159,7 @@ E_1000da1b:
         xi_st32(self + (8), (uint32_t)(eax * 2u));
         *out_eax = eax * 2u;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t21 = fn_10313110(eax * 8u, XI_CAST(unsigned char *, t20), eax * 8u, in_edi, 0u, ebx, edi, t20, esi, 0u, 0u, 0u, 0u, 0u, ebx, edi, esi, (pnx_esp - 0x10u), eax * 8u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t21 = fn_10313110(0u, (unsigned char *)(uintptr_t)(eax * 8u), t20, in_edi, 0u, ebx, edi, t20, esi, 0u, 0u, 0u, 0u, 0u, ebx, edi, esi, (pnx_esp - 0x10u), eax * 8u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         eax = t21;
 E_1000da31:
         xi_st32(self + (0), (uint32_t)(eax));

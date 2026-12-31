@@ -10,7 +10,7 @@ void YkWndFriendMenuMess_fn_101eacf0(uint32_t param_1, uint32_t *out_eax, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, param_1), (*out_eax), 0u, (*out_edx), &pnx_callee_ecx);
+    iVar1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, param_1), (*out_eax), param_1, (*out_edx), &pnx_callee_ecx);
       if ((((((int32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (80))) < (int32_t)(0))) || (xi_ld32(XI_PTR(unsigned char *, param_1) + (92)) == 0)) || (iVar1 < 0)) ||
          (((int32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (80))) <= (int32_t)(iVar1)))) {
         *out_eax = (uint32_t)(0); return;

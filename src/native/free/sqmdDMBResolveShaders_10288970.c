@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10288970.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdDMBResolveShaders_10288970.h"
+#include "sqmdDMBTextureLink_10288b90.h"
 #include "SqmdDMB_TraceDelta_10288680.h"
 #include "fn_10314d95_10314d95.h"
 #include "sq_debug_printf_102858b0.h"
@@ -8,6 +9,9 @@
 
 uint32_t sqmdDMBResolveShaders(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax = (*out_eax);
@@ -146,13 +150,13 @@ L_102889c5: ;
     xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(0x102993b0u));
     *out_ecx = t11;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t12 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t12 = (sqmdDMBTextureLink(arg1, t11, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t13 = (*out_ecx);
     t14 = xi_ld32(XI_PTR(unsigned char *, esi) + (100));
     xi_st32(XI_PTR(unsigned char *, esi) + (96), (uint32_t)(t12));
     *out_ecx = t13;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t15 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t11));
+    t15 = (sqmdDMBTextureLink(arg1, t14, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t16 = (*out_ecx);
     xi_st32(XI_PTR(unsigned char *, esi) + (100), (uint32_t)(t15));
     if ((XI_GLOBAL(uint32_t, 0x109a2788u)) == 0u)
@@ -196,13 +200,13 @@ L_10288a41: ;
     xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(0x10298fc0u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t23 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t22), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t23 = (sqmdDMBTextureLink(arg1, t22, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t24 = (*out_edx);
     t25 = xi_ld32(XI_PTR(unsigned char *, esi) + (84));
     xi_st32(XI_PTR(unsigned char *, esi) + (80), (uint32_t)(t23));
     *out_ecx = t25;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t26 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t25), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t22));
+    t26 = (sqmdDMBTextureLink(arg1, t25, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t27 = (*out_ecx);
     xi_st32(XI_PTR(unsigned char *, esi) + (84), (uint32_t)(t26));
     if ((XI_GLOBAL(uint32_t, 0x109a2788u)) == 0u)
@@ -239,60 +243,60 @@ L_10288aa1: ;
     *out_ecx = ecx;
     *out_edx = t33;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t34 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t33), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t34 = (sqmdDMBTextureLink(arg1, t33, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t35 = (*out_ecx);
     t36 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (76), (uint32_t)(t34));
     t37 = xi_ld32(XI_PTR(unsigned char *, esi) + (80));
     *out_edx = t36;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t38 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t37), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t33));
+    t38 = (sqmdDMBTextureLink(arg1, t37, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t39 = (*out_edx);
     t40 = xi_ld32(XI_PTR(unsigned char *, esi) + (84));
     xi_st32(XI_PTR(unsigned char *, esi) + (80), (uint32_t)(t38));
     *out_ecx = t40;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t41 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t40), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t37));
+    t41 = (sqmdDMBTextureLink(arg1, t40, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t42 = (*out_ecx);
     t43 = xi_ld32(XI_PTR(unsigned char *, esi) + (88));
     xi_st32(XI_PTR(unsigned char *, esi) + (84), (uint32_t)(t41));
     *out_ecx = t42;
     *out_edx = t43;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t44 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t43), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t40));
+    t44 = (sqmdDMBTextureLink(arg1, t43, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t45 = (*out_ecx);
     t46 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (88), (uint32_t)(t44));
     t47 = xi_ld32(XI_PTR(unsigned char *, esi) + (92));
     *out_edx = t46;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t48 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t47), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t43));
+    t48 = (sqmdDMBTextureLink(arg1, t47, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t49 = (*out_edx);
     t50 = xi_ld32(XI_PTR(unsigned char *, esi) + (96));
     xi_st32(XI_PTR(unsigned char *, esi) + (92), (uint32_t)(t48));
     *out_ecx = t50;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t51 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t50), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t47));
+    t51 = (sqmdDMBTextureLink(arg1, t50, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t52 = (*out_ecx);
     t53 = xi_ld32(XI_PTR(unsigned char *, esi) + (100));
     xi_st32(XI_PTR(unsigned char *, esi) + (96), (uint32_t)(t51));
     *out_ecx = t52;
     *out_edx = t53;
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t54 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t53), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t50));
+    t54 = (sqmdDMBTextureLink(arg1, t53, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t55 = (*out_ecx);
     t56 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (100), (uint32_t)(t54));
     t57 = xi_ld32(XI_PTR(unsigned char *, esi) + (172));
     *out_edx = t56;
     pnx_esp = pnx_sp0_src - 0x34u;
-    t58 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t57), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t53));
+    t58 = (sqmdDMBTextureLink(arg1, t57, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t59 = (*out_edx);
     t60 = xi_ld32(XI_PTR(unsigned char *, esi) + (176));
     xi_st32(XI_PTR(unsigned char *, esi) + (172), (uint32_t)(t58));
     *out_ecx = t60;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t61 = pnx_gcall_at(pnx_esp, 0x10288b90u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t60), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t61 = (sqmdDMBTextureLink(arg1, t60, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t62 = (*out_ecx);
     xi_st32(XI_PTR(unsigned char *, esi) + (176), (uint32_t)(t61));
     if ((XI_GLOBAL(uint32_t, 0x109a2788u)) == 0u)

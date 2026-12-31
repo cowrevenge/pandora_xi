@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9eb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneInit_100f9eb0.h"
+#include "advance_touch_globals_indirect_a_wrapper_100f91c0.h"
+#include "gcZoneInit_inner_step_b_100dda10.h"
+#include "gcZoneSysInit_100fa050.h"
 #include "blowfish_init_key_wrapper_100dd520.h"
 #include "enQueSpecialSet_100dddc0.h"
 #include "fn_10312090_10312090.h"
@@ -146,7 +149,7 @@ E_100f9f17:
     *out_ecx = esi + 0x40u;
     *out_edx = (edx & 0xffff0000u) | (uint16_t)arg4;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = pnx_gcall_at(pnx_esp, 0x100dda10u, 0x0u, 0u, 0u, 0u, 12u, (uint32_t)(uintptr_t)(esi + 0x10u), (uint32_t)(uintptr_t)(esi + 0x40u), 0x1eu, 0xau, (uint32_t)(uintptr_t)(loc_24), (uint32_t)(uintptr_t)(arg7), 0x50u, (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(arg6), 0x10u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t5 = (gcZoneInit_inner_step_b(esi + 0x10u, esi + 0x40u, 0x1eu, 0xau, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), pnx_callee_eax);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;
@@ -223,7 +226,7 @@ E_100f9fd9:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t23 = pnx_gcall_at(pnx_esp, 0x100fa050u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t23 = gcZoneSysInit(XI_CAST(unsigned char *, 0u), esi, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     eax = t23;
@@ -267,7 +270,7 @@ E_100fa00d:
     *out_ecx = ecx;
     *out_edx = esi + 0x4174u;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t31 = pnx_gcall_at(pnx_esp, 0x100f91c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi + 0x4174u), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t31 = (advance_touch_globals_indirect_a_wrapper(esi + 0x4174u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t32 = (*out_ecx);
     t33 = (*out_edx);
     eax = t31;
@@ -279,7 +282,7 @@ E_100fa019:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t34 = pnx_gcall_at(pnx_esp, 0x100f91c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi + 0x4180u), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(in_edi));
+    t34 = (advance_touch_globals_indirect_a_wrapper(esi + 0x4180u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t35 = (*out_ecx);
     t36 = (*out_edx);
     eax = t34;

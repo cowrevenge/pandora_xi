@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "KaComDataBuf_Search_1021dd20.h"
 
-uintptr_t KaComDataBuf_Search(void *self, struct o_n16289 ***arg1, struct o_n16288 **arg2, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t KaComDataBuf_Search(void *self, struct o_n17839 ***arg1, struct o_n17714 **arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_n16289 **eax;
+    struct o_n17839 **eax;
     uintptr_t edx;
     uintptr_t t1;
     if (arg2 == 0)
@@ -24,10 +24,10 @@ uintptr_t KaComDataBuf_Search(void *self, struct o_n16289 ***arg1, struct o_n162
         eax = *arg1;
         XI_CALL_AT(-8, (uintptr_t)(*eax)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
     }
-    *arg1 = (struct o_n16289 **)arg2;
+    *arg1 = (struct o_n17839 **)arg2;
     return (uintptr_t)arg2;
     return (uintptr_t)(eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaComDataBuf_Search(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) KaComDataBuf_Search((void *)(uintptr_t)(a0), (struct o_n16289 ***)(uintptr_t)(a1), (struct o_n16288 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))))
+#define KaComDataBuf_Search(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) KaComDataBuf_Search((void *)(uintptr_t)(a0), (struct o_n17839 ***)(uintptr_t)(a1), (struct o_n17714 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))))

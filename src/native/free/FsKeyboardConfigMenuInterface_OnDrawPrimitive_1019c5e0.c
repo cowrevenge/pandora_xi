@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019c5e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsKeyboardConfigMenuInterface_OnDrawPrimitive_1019c5e0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "FsKeyLayoutMenu_menu_key_topu_shared_step_101afce0.h"
 #include "YmDrawString_wrapper_101907e0.h"
@@ -9,6 +10,9 @@
 
 uint32_t FsKeyboardConfigMenuInterface_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -110,7 +114,7 @@ E_1019c616:
     *out_eax = t1;
     pnx_esp = pnx_sp0_src - 0x4cu;
 
-    t2 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xbu, (uint32_t)(uintptr_t)(t1));
+    t2 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t1, 0u, pnx_esp, 0xbu, t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t2;
 E_1019c62e:
     xi_st32(pnx_sp0 + (-80), (uint32_t)(eax));
@@ -155,17 +159,16 @@ E_1019c68e:
     if ((uint8_t)xi_ld32(pnx_sp0 + (-48)) - 0xf0u > 0xfu) goto L_1019c723;
     eax = (uint8_t)xi_ld32(pnx_sp0 + (-48)) - 0xf0u;
 E_1019c6a8:
-    t10 = xi_ld32(XI_PTR(unsigned char *, 0x1019c7ccu + xi_ld8(XI_PTR(unsigned char *, 0x1019c7e8u + eax)) * 4u));
-    switch (t10 - XI_RD)
+    switch (eax)
     {
-    case 0x1019c6b7u: goto L_1019c6b7;
-    case 0x1019c6c9u: goto L_1019c6c9;
-    case 0x1019c6dbu: goto L_1019c6db;
-    case 0x1019c6edu: goto L_1019c6ed;
-    case 0x1019c6ffu: goto L_1019c6ff;
-    case 0x1019c711u: goto L_1019c711;
-    case 0x1019c723u: goto L_1019c723;
-    default: XI_TRAP(0x1019c6b0u, "switch");
+    case 0: goto L_1019c6c9;
+    case 1: goto L_1019c6db;
+    case 2: goto L_1019c6ed;
+    case 3: goto L_1019c6ff;
+    case 8: goto L_1019c711;
+    case 15: goto L_1019c6b7;
+    case 4: case 5: case 6: case 7: case 9: case 10: case 11: case 12: case 13: case 14: goto L_1019c723;
+    default: XI_TRAP(0x19c6b0u, "switch");
     }
     return 0;
 L_1019c6b7: ;
@@ -182,7 +185,7 @@ E_1019c729:
     *out_ebx = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
 
-    fn_10312031(0u, (*out_ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x1037a7f8u, ebp, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, (unsigned char *)(uintptr_t)((*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x1037a7f8u, ebp, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_1019c744:
     xi_st32(pnx_sp0 + (-88), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));

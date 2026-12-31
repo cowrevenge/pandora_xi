@@ -3,16 +3,16 @@
 #include "menu_abisortw_fn_10225370_10225370.h"
 #include "menu_abisortw_fn_10225330_10225330.h"
 
-void menu_abisortw_fn_10225370(uintptr_t arg1, uint32_t in_edx, uintptr_t *out_edx)
+void menu_abisortw_fn_10225370(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     *out_edx = in_edx;
     t1 = menu_abisortw_fn_10225330();
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     eax = t1;
     ecx = 0u;
     edx = t2;
@@ -27,9 +27,9 @@ L_10225377:;
         goto L_10225377;
     }
     ecx = 0u;
-    edx = (edx & 0xffffff00u) | 0xffu;
+    edx = ((uint32_t)edx & 0xffffff00u) | 0xffu;
 L_1022538a:;
-    if (g_10667034.a_0[(int32_t)ecx].f_0 == ((uint8_t)edx))
+    if (g_10667034.a_0[(int32_t)ecx].f_0 == ((uint8_t)((uint32_t)edx)))
     {
         goto L_102253a6;
     }
@@ -49,4 +49,4 @@ L_102253a6:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_abisortw_fn_10225370(a0, a1, a2) menu_abisortw_fn_10225370((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define menu_abisortw_fn_10225370(a0, a1, a2) menu_abisortw_fn_10225370((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

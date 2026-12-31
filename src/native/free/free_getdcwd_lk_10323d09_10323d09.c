@@ -69,7 +69,7 @@ E_10323d1a:
     xi_st32(pnx_sp0 + (-276), (uint32_t)(ebx));
     *out_eax = in_eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x108u);
-    t1 = (uint32_t)(uintptr_t)(free_validdrive_10323dde(0u, (uint32_t)(uintptr_t)(self), ebx, in_ebx, xi_ld32(pnx_sp0 + (-268)), 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(free_validdrive_10323dde(0u, (uint32_t)(uintptr_t)(self), in_edx, in_ebx, ebx, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     if (t1 != 0u)
     {

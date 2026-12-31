@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100aa1f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiControlActor_BackJumpControl_100aa1f0.h"
+#include "vec3_normalize_copy_10027510.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "fn_10026e90_10026e90.h"
 #include "sceVu0InnerProduct_10027530.h"
 
 uint32_t XiControlActor_BackJumpControl(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 double d13;
@@ -175,7 +178,7 @@ E_100aa31f:
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-32));
     pnx_esp = pnx_sp0_src - 0x28u;
-    t23 = pnx_gcall_at(pnx_esp, 0x10027510u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
+    t23 = vec3_normalize_copy((uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0u, (*out_esi), (*out_esi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_esi);
     eax = t23;
 E_100aa32e:
     d24 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-36)) * (double)xi_ldf32(self + (268)));

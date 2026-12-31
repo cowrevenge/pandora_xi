@@ -36,7 +36,7 @@ void scnFini(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
         (SqObject_Release(-8, (uintptr_t)(&g_1099ccf8), (uintptr_t)(&g_1099ccf8), &pnx_callee_ecx, out_edx), 0u);
     }
     (((uint32_t)SqsnScene_Free(-8, (*out_ecx), (uintptr_t)(&g_1099b13c), (*out_edx), (uintptr_t)(&g_1099b13c), &pnx_callee_ecx, out_edx)), 0u);
-    g_1099b0d8.f_0 = (uint32_t)((uint32_t)g_1099b0d8.f_0 & 0xfffffffe);
+    g_1099b0d8.f_0_4 = (uint32_t)((uint32_t)g_1099b0d8.f_0_4 & 0xfffffffe);
     return;
 }
 

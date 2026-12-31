@@ -24,7 +24,7 @@ uint32_t FsConfig_readDefaultConfigFile(uint32_t pnx_entry, void *self, uint32_t
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uintptr_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
@@ -33,7 +33,7 @@ uint32_t FsConfig_readDefaultConfigFile(uint32_t pnx_entry, void *self, uint32_t
     uint32_t t12;
     uint32_t t13;
     uintptr_t t14;
-    struct o_1000b3f0_v38 *t15;
+    struct o_10071d80_3 *t15;
     uintptr_t t16;
     uintptr_t t17;
     uint32_t t18;
@@ -236,7 +236,7 @@ E_1019657b:;
     *out_edx = (uintptr_t)(&l_8);
     t13 = g_10379a10;
     t14 = (uintptr_t)g_10379a14;
-    t15 = (pol_viewer_api_slot_e40(((void *)(*out_ecx)), (uint32_t)edx), (struct o_1000b3f0_v38 *)0);
+    t15 = (pol_viewer_api_slot_e40(((void *)(*out_ecx)), (uint32_t)edx), (struct o_10071d80_3 *)0);
     t16 = (uintptr_t)((void *)(*out_ecx));
     t17 = (*out_edx);
     eax = (uintptr_t)t15;

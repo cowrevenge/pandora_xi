@@ -4,7 +4,7 @@
 
 void FsBufferedLog_pager_is_loaded(struct o_1018e7f0_0 *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)(param_1->a_4[(int32_t)((uint32_t)param_2)].f_0 != 0);
+    *out_eax = (uint32_t)(param_1->a_4[(int32_t)((uint32_t)param_2)] != 0);
     return;
 }
 

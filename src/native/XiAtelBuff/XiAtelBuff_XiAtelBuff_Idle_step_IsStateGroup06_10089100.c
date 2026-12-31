@@ -375,13 +375,12 @@ E_10089127:
     eax = (self->field_0x170) - 1u;
     ecx = ecx & 0xffffff00u;
 E_1008913b:
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x100897ecu + xi_ld8(XI_PTR(unsigned char *, 0x100897f8u + eax)) * 4u));
-    switch (t3 - XI_RD)
+    switch (eax)
     {
-    case 0x1008914au: goto L_1008914a;
-    case 0x1008914cu: goto L_1008914c;
-    case 0x1008977eu: goto L_1008977e;
-    default: XI_TRAP(0x10089143u, "switch");
+    case 0: case 1: case 2: case 3: goto L_1008914a;
+    case 55: case 56: case 57: case 58: case 59: case 60: case 61: goto L_1008914c;
+    case 4: case 5: case 6: case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: case 16: case 17: case 18: case 19: case 20: case 21: case 22: case 23: case 24: case 25: case 26: case 27: case 28: case 29: case 30: case 31: case 32: case 33: case 34: case 35: case 36: case 37: case 38: case 39: case 40: case 41: case 42: case 43: case 44: case 45: case 46: case 47: case 48: case 49: case 50: case 51: case 52: case 53: case 54: goto L_1008977e;
+    default: XI_TRAP(0x089143u, "switch");
     }
     return;
 L_1008914a: ;
@@ -440,14 +439,13 @@ E_100891a2:
     eax = t7;
     ecx = t7 >> 8u & 7u;
 E_100891b9:
-    t8 = xi_ld32(XI_PTR(unsigned char *, 0x10089838u + ecx * 4u));
-    switch (t8 - XI_RD)
+    switch (ecx)
     {
-    case 0x100891c0u: goto L_100891c0;
-    case 0x100892b8u: goto L_100892b8;
-    case 0x100894bdu: goto L_100894bd;
-    case 0x1008953au: goto L_1008953a;
-    default: XI_TRAP(0x100891b9u, "switch");
+    case 0: goto L_100891c0;
+    case 1: goto L_100892b8;
+    case 2: goto L_100894bd;
+    case 3: goto L_1008953a;
+    default: XI_TRAP(0x0891b9u, "switch");
     }
     return;
 L_100891c0: ;

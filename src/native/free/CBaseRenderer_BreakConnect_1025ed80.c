@@ -26,7 +26,7 @@ uint32_t CBaseRenderer_BreakConnect(struct o_1025ed80_0 *self, uint32_t in_edx, 
     {
         eax = (uintptr_t)self->f_ac;
         *out_edx = in_edx;
-        XI_CALL_AT(0, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        XI_CALL_AT(0, (uintptr_t)(*((struct o_100030c0_v14 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v14 **)eax)), (uintptr_t)((struct o_100030c0_v14 **)eax));
         t1 = (uint32_t)(*out_edx);
         self->f_ac = 0;
         edx = t1;

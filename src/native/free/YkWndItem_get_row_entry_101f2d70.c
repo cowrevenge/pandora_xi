@@ -1,30 +1,26 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f2d70 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f2d70.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItem_get_row_entry_101f2d70.h"
 
-uintptr_t YkWndItem_get_row_entry(struct o_101f2d70_0 *self, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_edx)
+uint32_t YkWndItem_get_row_entry(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
-    XI_ENTER
-    struct o_100611e0_v24 **ecx;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t ecx;
     uint32_t t1;
-    struct o_100611e0_v24 *t2;
+    uint32_t t2;
     uint32_t t3;
-    if (self->f_5c == 0)
-    {
-        goto L_101f2d8c;
-    }
-    ecx = self->f_5c;
+    if (xi_ld32(self + (92)) == 0u) goto L_101f2d8c;
+    ecx = xi_ld32(self + (92));
     t1 = arg_0x8;
-    t2 = *ecx;
-    arg_0x8 = t1;
+    t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+    arg_0x8 = (uint32_t)(t1);
     t3 = arg_0x4;
-    arg_0x4 = t3;
+    arg_0x4 = (uint32_t)(t3);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t3;
-    return XI_CALL_AT(0, (uintptr_t)t2->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)ecx, (uintptr_t)t3);
-L_101f2d8c:;
+    return pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (92))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t3));
+L_101f2d8c: ;
     return in_eax & 0xffffff00u;
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItem_get_row_entry(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) YkWndItem_get_row_entry((struct o_101f2d70_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (uintptr_t *)(uintptr_t)(a5))))

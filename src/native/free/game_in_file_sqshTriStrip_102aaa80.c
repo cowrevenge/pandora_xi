@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102aaa80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshTriStrip_102aaa80.h"
+#include "SqVtx_ClearEntries_102a9f10.h"
 #include "game_in_file_sqshTriStrip_shared_step_102aa260.h"
 #include "sq_debug_printf_102858b0.h"
 
 void game_in_file_sqshTriStrip(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x54u;
 double d10;
@@ -121,7 +124,7 @@ E_102aaa96:
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (20)) == 0u) goto L_102aadd4;
 E_102aaa9f:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
-    pnx_gcall_at(pnx_esp, 0x102a9f10u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    SqVtx_ClearEntries(XI_CAST(unsigned char *, 0u), 0u, 0u, (*out_edi), 0u, (*out_esi), (*out_edi), (*out_esi), pnx_esp, &pnx_callee_edi, &pnx_callee_esi);
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (72))) + (0)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (52))) + (88));

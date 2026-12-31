@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ZoneMap_FindDbgBoxMPosById_10173ae0.h"
 
-uint32_t ZoneMap_FindDbgBoxMPosById(uintptr_t self, struct o_1000d950_0 *arg1, uint32_t arg2)
+uint32_t ZoneMap_FindDbgBoxMPosById(uintptr_t self, struct o_1000d950_0 *arg1, uintptr_t arg2)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -67,4 +67,4 @@ L_10173b28:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMap_FindDbgBoxMPosById(a0, a1, a2) ZoneMap_FindDbgBoxMPosById((uintptr_t)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1), (a2))
+#define ZoneMap_FindDbgBoxMPosById(a0, a1, a2) ZoneMap_FindDbgBoxMPosById((uintptr_t)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

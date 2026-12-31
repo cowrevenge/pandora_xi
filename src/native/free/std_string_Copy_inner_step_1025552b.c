@@ -106,7 +106,7 @@ E_1025559b:
     t4 = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-12));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t4));
     sp2 = in_ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x102555b5u, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x2555b5u, "returns from another frame");
     *out_ebx = arg2;
     *out_esi = arg1;
     *out_edi = arg_0x0;

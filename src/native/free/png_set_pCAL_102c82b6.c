@@ -26,6 +26,18 @@ extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_
 extern void png_malloc_warn(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define png_malloc_warn(sp, ...) (png_malloc_warn)(__VA_ARGS__)
 #endif
+/* not converted yet: fn_103169e0 */
+#ifdef XI_JUDGE32
+#include "fn_103169e0_103169e0.h"
+#ifdef XI_STACK
+#define fn_103169e0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(fn_103169e0)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
+#else
+#define fn_103169e0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(fn_103169e0)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
+#endif
+#else
+extern uintptr_t fn_103169e0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define fn_103169e0(sp, ...) (fn_103169e0)(__VA_ARGS__)
+#endif
 /* not converted yet: fn_10317480 */
 #ifdef XI_JUDGE32
 #include "fn_10317480_10317480.h"
@@ -33,22 +45,26 @@ extern void png_malloc_warn(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_
 #else
 extern uintptr_t fn_10317480(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void png_set_pCAL(uint32_t pnx_entry, void *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uintptr_t arg8, uint32_t *arg9, struct o_10253850_8 *arg1, struct o_102c82b6_9 *arg2, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10001e70_v183 *machine_ebx, uint32_t machine_edi, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void png_set_pCAL(uint32_t pnx_entry, void *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uintptr_t arg8, uintptr_t *arg9, struct o_10253850_8 *arg1, struct o_102c82b6_9 *arg2, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *machine_ebx, uint32_t machine_edi, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uintptr_t **)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_102c3647_v1 **)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t *l_14;
+    struct o_102c3647_v1 *l_14;
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_df = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ebx;
@@ -343,7 +359,7 @@ E_102c82b6:;
             loc_14 = (uintptr_t)(&g_103c9944);
         L_102c83f5:;
         E_102c83f5:;
-            *out_eax = png_warning(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)((uintptr_t *)loc_14), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
+            *out_eax = png_warning(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)((struct o_102c365f_2 *)loc_14), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
         }
     }
 L_102c83eb:;
@@ -358,7 +374,7 @@ E_102c82fc:;
     t8 = arg_0xc;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    *out_eax = XI_CALL_AT(-8, (uintptr_t)c_103169e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)eax, (uintptr_t)t8, (uintptr_t)edi, (uintptr_t)in_edi, (uintptr_t)in_esi);
+    *out_eax = ((uint32_t)fn_103169e0(-8, 0x0u, eax, t8, edi, 0u, 0u, 0u, (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t9 = ((void *)(*out_ecx));
     t10 = (*out_edx);
     arg2->f_a4 = arg4;
@@ -392,7 +408,7 @@ L_102c8355:;
 E_102c8355:;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    *out_eax = XI_CALL_AT(-8, (uintptr_t)c_103169e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)eax, (uintptr_t)arg8, (uintptr_t)edi, (uintptr_t)in_edi, (uintptr_t)in_esi);
+    *out_eax = ((uint32_t)fn_103169e0(-8, 0x0u, eax, arg8, edi, 0u, 0u, 0u, (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t17 = ((void *)(*out_ecx));
     t18 = (*out_edx);
     t19 = (arg7 * 4u) + 4u;
@@ -447,7 +463,7 @@ E_102c838f:;
     edi = t25 + 1u;
 E_102c83c9:;
     *out_edx = edx;
-    *out_eax = XI_CALL_AT(-8, (uintptr_t)c_103169e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)eax, (uintptr_t)(*((uint32_t *)ebx)), (uintptr_t)edi, (uintptr_t)in_edi, (uintptr_t)in_esi);
+    *out_eax = ((uint32_t)fn_103169e0(-8, 0x0u, eax, *((uintptr_t *)ebx), edi, 0u, 0u, 0u, (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t30 = (*out_edx);
     arg_0xc = arg_0xc + 1u;
     if (((int32_t)arg_0xc) < ((int32_t)arg7))
@@ -468,6 +484,7 @@ E_102c83f0:;
 
 #undef png_warning
 #undef png_malloc_warn
+#undef fn_103169e0
 #undef fn_10317480
 #undef l_10
 #undef l_14
@@ -476,4 +493,4 @@ E_102c83f0:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_pCAL(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) (XI_SP(a18) png_set_pCAL(((a0) == 0x102c82c6u ? 1u : (a0) == 0x102c82d1u ? 2u : (a0) == 0x102c82f2u ? 3u : (a0) == 0x102c82fcu ? 4u : (a0) == 0x102c834bu ? 5u : (a0) == 0x102c8355u ? 6u : (a0) == 0x102c837cu ? 7u : (a0) == 0x102c8383u ? 8u : (a0) == 0x102c838fu ? 9u : (a0) == 0x102c83c9u ? 10u : (a0) == 0x102c83e0u ? 11u : (a0) == 0x102c83ebu ? 12u : (a0) == 0x102c83f0u ? 13u : (a0) == 0x102c83f5u ? 14u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (struct o_10253850_8 *)(uintptr_t)(a8), (struct o_102c82b6_9 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (struct o_10001e70_v183 *)(uintptr_t)(a16), (a17), (uintptr_t)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26)))
+#define png_set_pCAL(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) (XI_SP(a18) png_set_pCAL(((a0) == 0x102c82c6u ? 1u : (a0) == 0x102c82d1u ? 2u : (a0) == 0x102c82f2u ? 3u : (a0) == 0x102c82fcu ? 4u : (a0) == 0x102c834bu ? 5u : (a0) == 0x102c8355u ? 6u : (a0) == 0x102c837cu ? 7u : (a0) == 0x102c8383u ? 8u : (a0) == 0x102c838fu ? 9u : (a0) == 0x102c83c9u ? 10u : (a0) == 0x102c83e0u ? 11u : (a0) == 0x102c83ebu ? 12u : (a0) == 0x102c83f0u ? 13u : (a0) == 0x102c83f5u ? 14u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (struct o_10253850_8 *)(uintptr_t)(a8), (struct o_102c82b6_9 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (a17), (uintptr_t)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26)))

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10231360.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "get_do_menu_button_rect_get_a_10231360.h"
+#include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_a_102309d0.h"
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_10230a80.h"
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_b_102308a0.h"
 #include "MenuPanelsSubD_do_GetItemDataMenber_10230930.h"
@@ -126,7 +127,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x90u);
         *out_ecx = ecx;
         *out_edx = arg1;
         pnx_esp = pnx_sp0_src - 0x60u;
-        t8 = pnx_gcall_at(pnx_esp, 0x102309d0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-96))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-92))));
+        t8 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_a(0u, ebp, arg1, 0u, 0u, in_of, in_pf, in_sf, in_zf, 0u, pnx_esp, &pnx_callee_esi);
         t9 = (*out_ecx);
         t10 = (*out_edx);
         if ((uint8_t)t8 != 1u)

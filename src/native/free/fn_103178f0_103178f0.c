@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103178f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_103178f0_103178f0.h"
+#include "fn_10312980_10312980.h"
 #include "fn_10312090_10312090.h"
 #include "fn_10312eed_10312eed.h"
 #include "fn_10317480_10317480.h"
@@ -331,7 +332,7 @@ E_103179ce:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x90u;
-    t19 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ebx) + (0))), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-152))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-148))));
+    t19 = fn_10312980(xi_ld32(XI_PTR(unsigned char *, ebx) + (0)), edi, eax, 0u);
     t20 = (*out_ecx);
     t21 = (*out_edx);
     eax = t19;

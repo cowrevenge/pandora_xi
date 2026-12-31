@@ -454,9 +454,9 @@ E_102ad2e0:;
     }
     eax = (uintptr_t)arg1->f_34;
 E_102ad2f6:;
-    if (((struct o_1002b390_1 *)eax)->f_14 == 0u)
+    if (((struct o_10028cd0_v254 *)eax)->f_14 == 0u)
     {
-        ecx = ((struct o_1002b390_1 *)eax)->f_14;
+        ecx = ((struct o_10028cd0_v254 *)eax)->f_14;
         goto L_102ad456;
     }
 E_102ad301:;

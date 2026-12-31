@@ -77,7 +77,7 @@ L_1012a858: ;
     xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-60))));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x44u;
-    CTkMsgWinData_CTkMsgWinData_parse_log_line_header((uint32_t)(pnx_sp0_src + (uint32_t)(-60)), (uint32_t)(pnx_sp0_src + (uint32_t)(-60)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), eax, 0u, 0u, 0u, 0u, 0u, 0u, of, 0u, sf, zf, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), eax, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    CTkMsgWinData_CTkMsgWinData_parse_log_line_header(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-60)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), eax, 0u, 0u, 0u, 0u, 0u, 0u, of, 0u, sf, zf, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), eax, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_edx);
     if ((int32_t)xi_ld32(pnx_sp0 + (-48)) >= (int32_t)arg1)
     {

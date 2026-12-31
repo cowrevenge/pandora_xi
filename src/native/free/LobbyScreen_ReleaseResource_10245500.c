@@ -38,9 +38,9 @@ void LobbyScreen_ReleaseResource(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t i
     if (g_10669094 != 0)
     {
         eax = (uintptr_t)g_10669094;
-        if ((*((uintptr_t *)eax)) != 0)
+        if (((struct o_10245500_v1 *)eax)->f_0 != 0)
         {
-            eax = *((uintptr_t *)eax);
+            eax = ((struct o_10245500_v1 *)eax)->f_0;
             *out_edx = in_edx;
             (Lobby_release_resources(-8, 0x0u, eax, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_pf, in_sf, in_zf, in_edi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
             t1 = (*out_edx);
@@ -48,11 +48,11 @@ void LobbyScreen_ReleaseResource(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t i
             {
                 eax = (uintptr_t)g_10669094;
                 edx = t1;
-                *out_eax = (uintptr_t)((uintptr_t *)eax);
+                *out_eax = (uintptr_t)((struct o_10245500_v1 *)eax);
                 *out_edx = edx;
-                t2 = (XI_AT(-4) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*((uintptr_t *)eax)), in_edi, edx, in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                t2 = (XI_AT(-4) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)((struct o_10245500_v1 *)eax)->f_0, in_edi, edx, in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t3 = (*out_edx);
-                ((XI_AT(-4) YmResource_fn_10071050((uintptr_t)((uintptr_t *)eax), in_edi, in_esi, &pnx_callee_ecx, out_edx)), 0u);
+                ((XI_AT(-4) YmResource_fn_10071050((uintptr_t)((struct o_10245500_v1 *)eax), in_edi, in_esi, &pnx_callee_ecx, out_edx)), 0u);
                 g_10669094 = 0;
             }
         }

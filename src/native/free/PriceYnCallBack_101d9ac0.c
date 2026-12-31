@@ -38,12 +38,12 @@ uint32_t PriceYnCallBack(uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_
         t1 = (in_edx & 0xffff0000u) | ((struct o_100eafc0_v8 *)arg1)->f_0;
         t2 = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_100eafc0_v8 *)arg1)->f_2;
         *out_edx = t1;
-        t3 = (XI_AT(-20) PriceYnCallBack_step_gcItemIndex((void *)g_10663444, g_10663464, t2, t1, g_1037edd4.f_0, 0u, (uint32_t)edx, out_eax, &pnx_callee_ecx, out_edx));
+        t3 = (XI_AT(-20) PriceYnCallBack_step_gcItemIndex((void *)(*(&g_10662e98.f_5ac)), *(&g_10662e98.f_5cc), t2, t1, g_1037edd4.f_0, 0u, (uint32_t)edx, out_eax, &pnx_callee_ecx, out_edx));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }
-    g_10663440->f_4 = (uint8_t)0u;
+    (*(&g_10662e98.f_5a8))->f_4 = (uint8_t)0u;
     if (g_105781f8 != 0)
     {
         ecx = g_105781f8;

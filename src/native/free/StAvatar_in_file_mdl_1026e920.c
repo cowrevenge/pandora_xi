@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026e920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_in_file_mdl_1026e920.h"
+#include "Chn_ReleaseRefs_1027dba0.h"
 #include "Chn_ReleaseIfSet_1027e0f0.h"
 #include "mdlDestroy_102706b0.h"
 #include "sqMemFree_10276110.h"
@@ -8,6 +9,7 @@
 
 void StAvatar_in_file_mdl(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax = (*out_eax);
@@ -51,7 +53,7 @@ E_1026e920:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    Chn_ReleaseIfSet(XI_CAST(uint32_t *, 0x1099aee0u), (pnx_esp - 0x8u), 0x1099aee0u, 0x1099aee0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    Chn_ReleaseIfSet((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, 0x1099aee0u)), (pnx_esp - 0x8u), 0x1099aee0u, (uint32_t *)(uintptr_t)(0x1099aee0u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x1099aedcu)) == 0u)
@@ -77,7 +79,7 @@ E_1026e94e:
             *out_edx = t3;
             t4 = (XI_GLOBAL(uint32_t, 0x1099aedcu));
             pnx_esp = pnx_sp0_src - 0x4u;
-            t5 = pnx_gcall_at(pnx_esp, 0x1027dba0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+            t5 = Chn_ReleaseRefs(0u, pnx_esp, t3, &pnx_callee_edx);
             t6 = (*out_ecx);
             t7 = (*out_edx);
             if (edi != 1u)

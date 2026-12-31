@@ -15,15 +15,15 @@
 extern uintptr_t free_getptd_1031a04d(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define free_getptd_1031a04d(sp, ...) (free_getptd_1031a04d)(__VA_ARGS__)
 #endif
-uintptr_t CallCatchBlock(void *self, uint32_t arg4, uintptr_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t *arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *in_fs_base, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CallCatchBlock(void *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg1, uint32_t *arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *in_fs_base, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_50 (*(uintptr_t *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(uint32_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(uint32_t *)(uintptr_t)(xi_my + (-64)))
+#define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(uintptr_t *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(uintptr_t *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(uintptr_t *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(uintptr_t *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(uintptr_t *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(uintptr_t *)(uintptr_t)(xi_my + (-52)))
@@ -40,10 +40,10 @@ uintptr_t CallCatchBlock(void *self, uint32_t arg4, uintptr_t arg5, uint32_t arg
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_50;
-    uint32_t l_4c;
-    uint32_t l_48;
-    uint32_t l_44;
-    uint32_t l_40;
+    uintptr_t l_4c;
+    uintptr_t l_48;
+    uintptr_t l_44;
+    uintptr_t l_40;
     uintptr_t l_3c;
     uintptr_t l_38;
     uintptr_t l_34;
@@ -61,10 +61,10 @@ uintptr_t CallCatchBlock(void *self, uint32_t arg4, uintptr_t arg5, uint32_t arg
 #endif
     uintptr_t t1;
     uint32_t t10;
-    struct o_10044d40_v168 *t11;
+    struct o_10321437_v39 *t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_1003b730_v3 *t14;
+    struct o_10321437_v48 *t14;
     uint32_t t15;
     uintptr_t t16;
     uintptr_t t17;
@@ -76,7 +76,7 @@ uintptr_t CallCatchBlock(void *self, uint32_t arg4, uintptr_t arg5, uint32_t arg
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
-    struct o_1003b730_v3 *t7;
+    struct o_1002c990_v204 *t7;
     uintptr_t t8;
     uintptr_t t9;
     l_4 = in_ebp;
@@ -101,24 +101,24 @@ uintptr_t CallCatchBlock(void *self, uint32_t arg4, uintptr_t arg5, uint32_t arg
     t6 = t3->f_6c;
     l_20 = t6;
     *out_eax = t6;
-    t7 = ((struct o_1003b730_v3 *)free_getptd_1031a04d(-64, t4, 0u, in_ebx, 0u, t5, 0u, 0u, out_eax, out_ecx, out_edx));
+    t7 = ((struct o_1002c990_v204 *)free_getptd_1031a04d(-64, t4, 0u, in_ebx, 0u, t5, 0u, 0u, out_eax, out_ecx, out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     t10 = t7->f_70;
     l_24 = t10;
     *out_eax = t10;
-    t11 = ((struct o_10044d40_v168 *)free_getptd_1031a04d(-64, t8, 0u, in_ebx, 0u, t9, 0u, 0u, out_eax, out_ecx, out_edx));
+    t11 = ((struct o_10321437_v39 *)free_getptd_1031a04d(-64, t8, 0u, in_ebx, 0u, t9, 0u, 0u, out_eax, out_ecx, out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     t11->f_6c = arg1;
-    t14 = ((struct o_1003b730_v3 *)free_getptd_1031a04d(-64, t12, 0u, in_ebx, 0u, t13, 0u, 0u, out_eax, out_ecx, out_edx));
+    t14 = ((struct o_10321437_v48 *)free_getptd_1031a04d(-64, t12, 0u, in_ebx, 0u, t13, 0u, 0u, out_eax, out_ecx, out_edx));
     t15 = (uint32_t)(*out_edx);
     t14->f_70 = arg3;
     l_8 = 0u;
     l_8 = 1u;
     l_40 = arg7;
     l_44 = arg6;
-    l_48 = (uint32_t)arg5;
+    l_48 = arg5;
     l_4c = arg4;
     l_50 = (uintptr_t)arg2;
     *out_ecx = arg3;
@@ -165,4 +165,4 @@ uintptr_t CallCatchBlock(void *self, uint32_t arg4, uintptr_t arg5, uint32_t arg
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CallCatchBlock(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a14) CallCatchBlock((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))
+#define CallCatchBlock(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a14) CallCatchBlock((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))

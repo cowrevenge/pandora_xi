@@ -14,7 +14,7 @@
 extern void XiSkeletonActor_HideWeapon(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiSkeletonActor_HideWeapon(sp, ...) (XiSkeletonActor_HideWeapon)(__VA_ARGS__)
 #endif
-uintptr_t XiSkeletonActor_XiSkeletonActor_HideWeapon_wrapper(void *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t XiSkeletonActor_XiSkeletonActor_HideWeapon_wrapper(void *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -46,4 +46,4 @@ L_100d60cb:;
 #undef XiSkeletonActor_HideWeapon
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_XiSkeletonActor_HideWeapon_wrapper(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) XiSkeletonActor_XiSkeletonActor_HideWeapon_wrapper((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define XiSkeletonActor_XiSkeletonActor_HideWeapon_wrapper(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) XiSkeletonActor_XiSkeletonActor_HideWeapon_wrapper((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

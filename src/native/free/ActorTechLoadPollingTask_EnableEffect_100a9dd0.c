@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ActorTechLoadPollingTask_EnableEffect_100a9dd0.h"
 
-uint32_t ActorTechLoadPollingTask_EnableEffect(struct o_10001cc0_1 **self, uintptr_t arg_0x4, uintptr_t *out_edx)
+uint32_t ActorTechLoadPollingTask_EnableEffect(struct o_100a9dd0_0 *self, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t eax = 0u;
@@ -24,7 +24,7 @@ L_100a9de0:;
     {
         goto L_100a9df1;
     }
-    t1 = *self;
+    t1 = self->f_0;
     arg_0x4 = 1u;
     *out_edx = (uintptr_t)t1;
     (void)XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)t1);
@@ -34,4 +34,4 @@ L_100a9df1:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ActorTechLoadPollingTask_EnableEffect(a0, a1, a2, a3) (XI_SP(a1) ActorTechLoadPollingTask_EnableEffect((struct o_10001cc0_1 **)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define ActorTechLoadPollingTask_EnableEffect(a0, a1, a2, a3) (XI_SP(a1) ActorTechLoadPollingTask_EnableEffect((struct o_100a9dd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

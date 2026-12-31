@@ -29,14 +29,14 @@ uintptr_t CTkEquip_fn_101317b0(uint16_t *arg1, uintptr_t arg2, uintptr_t in_edi,
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    struct o_1007ffa0_v195 *t1;
+    struct o_101317b0_v12 *t1;
     uint32_t zf;
     if (arg1 == 0)
     {
         eax = (uintptr_t)arg1;
         goto L_101317f0;
     }
-    t1 = ((struct o_1007ffa0_v195 *)CTkItemData_LoadItemDataNow_NOICON(-12, 0x0u, (uintptr_t)g_10621808, *arg1, in_edi, edx, in_esi, in_edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = ((struct o_101317b0_v12 *)CTkItemData_LoadItemDataNow_NOICON(-12, 0x0u, (uintptr_t)g_10621808, *arg1, in_edi, edx, in_esi, in_edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     if (t1 == 0)
     {
         eax = (uintptr_t)t1;
@@ -44,7 +44,7 @@ uintptr_t CTkEquip_fn_101317b0(uint16_t *arg1, uintptr_t arg2, uintptr_t in_edi,
     }
     eax = (uintptr_t)t1;
     ecx = 0u;
-    edx = ((struct o_1007ffa0_v195 *)eax)->f_14;
+    edx = ((struct o_101317b0_v12 *)eax)->f_14_2;
     eax = arg2;
     cf = 0u;
     pf = PARITY(0u);

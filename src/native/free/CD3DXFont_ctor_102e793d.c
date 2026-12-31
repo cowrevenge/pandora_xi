@@ -4,7 +4,7 @@
 
 void CD3DXFont_ctor(struct o_102e793d_0 *param_1)
 {
-    param_1->f_0 = (struct o_100030c0_v5 *)c_10346468;
+    param_1->f_0 = (struct o_100030c0_v14 *)c_10346468;
     param_1->f_4 = 1;
     param_1->f_8 = 0;
     param_1->f_48 = 0;

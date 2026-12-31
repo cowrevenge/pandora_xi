@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a6b10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsMacroEdit_open_editors_101a6b10.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "FsMacroContainer_setBook_101a2920.h"
@@ -11,6 +12,9 @@
 
 uint32_t FsMacroEdit_open_editors(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -65,15 +69,14 @@ uint32_t eax = in_eax;
     }
     edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (28));
     esi = xi_ld32(XI_PTR(unsigned char *, ecx) + (28)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (108)) * 0x14u;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x101a6bf4u + (uint32_t)(int16_t)arg2 * 4u - 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)(int16_t)arg2 - 1u)
     {
-    case 0x101a6b52u: goto L_101a6b52;
-    case 0x101a6b68u: goto L_101a6b68;
-    case 0x101a6b6fu: goto L_101a6b6f;
-    case 0x101a6b93u: goto L_101a6b93;
-    case 0x101a6bb3u: goto L_101a6bb3;
-    default: XI_TRAP(0x101a6b4bu, "switch");
+    case 0: goto L_101a6b52;
+    case 1: goto L_101a6b68;
+    case 2: goto L_101a6b6f;
+    case 3: goto L_101a6b93;
+    case 4: goto L_101a6bb3;
+    default: XI_TRAP(0x1a6b4bu, "switch");
     }
     return 0;
 L_101a6b52: ;
@@ -135,7 +138,7 @@ L_101a6b93: ;
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xefu);
+    t4 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0xefu, 0u, pnx_esp, 9u, 0xefu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = (*out_edx);
     edx = t5;
     loc_1c = t4;
@@ -153,7 +156,7 @@ L_101a6bb3: ;
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t2 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xf0u);
+    t2 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0xf0u, 0u, pnx_esp, 9u, 0xf0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t3 = (*out_edx);
     edx = t3;
     loc_1c = t2;

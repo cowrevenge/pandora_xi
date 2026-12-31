@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXFont_DrawTextA_102e7874.h"
 
-void CD3DXFont_DrawTextA(struct o_1000f790_v123 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CD3DXFont_DrawTextA(struct o_1003b4e0_v31 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     *out_eax = (uintptr_t)param_1;
@@ -11,4 +11,4 @@ void CD3DXFont_DrawTextA(struct o_1000f790_v123 *param_1, uint32_t param_2, uint
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXFont_DrawTextA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) CD3DXFont_DrawTextA((struct o_1000f790_v123 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define CD3DXFont_DrawTextA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) CD3DXFont_DrawTextA((struct o_1003b4e0_v31 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

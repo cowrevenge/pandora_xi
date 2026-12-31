@@ -8,7 +8,7 @@ uintptr_t gpBazaarGetTax(uintptr_t arg1, uintptr_t arg2, uint32_t in_ebp, uintpt
     uintptr_t l_1c;
     uintptr_t l_18;
     uint32_t l_14;
-    struct o_n16838 l_10;
+    struct o_n18178 l_10;
     uint32_t l_c;
     uint32_t l_8;
     uint32_t l_4;

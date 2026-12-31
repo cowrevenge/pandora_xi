@@ -150,7 +150,7 @@ E_10003ce2:
         t19 = ebp + xi_ld32(self + (20));
         t20 = loc_4 + xi_ld32(self + (16));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        (debug_draw_error_overlay((uint32_t)(uintptr_t)(self), t20, t19, t18, 0u, 0u, 0u, ebp, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, ebp, ebx, 0u, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+        (debug_draw_error_overlay(0u, t20, t19, t18, 0u, 0u, 0u, ebp, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, ebp, ebx, 0u, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     }
 E_10003d00:
     if ((int32_t)(esi + 8u) < 18432)

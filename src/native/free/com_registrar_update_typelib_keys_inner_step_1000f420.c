@@ -237,7 +237,7 @@ L_1000f4eb: ;
     {
     case 0x1000f547u: goto L_1000f547;
     case 0x1000f54au: goto L_1000f54a;
-    default: XI_TRAP(0x1000f500u, "switch");
+    default: XI_TRAP(0x00f500u, "switch");
     }
     return 0;
 L_1000f507: ;

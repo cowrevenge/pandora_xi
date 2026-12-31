@@ -153,24 +153,23 @@ E_102c3ed4:
     eax = xi_ld32(XI_PTR(unsigned char *, esi) + (28));
     ecx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (28))) + (0));
 E_102c3ee1:
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x102c41c7u + ecx * 4u));
-    switch (t2 - XI_RD)
+    switch (ecx)
     {
-    case 0x102c3ee8u: goto L_102c3ee8;
-    case 0x102c3f49u: goto L_102c3f49;
-    case 0x102c3fb4u: goto L_102c3fb4;
-    case 0x102c4019u: goto L_102c4019;
-    case 0x102c4047u: goto L_102c4047;
-    case 0x102c4075u: goto L_102c4075;
-    case 0x102c409fu: goto L_102c409f;
-    case 0x102c40eau: goto L_102c40ea;
-    case 0x102c4114u: goto L_102c4114;
-    case 0x102c413eu: goto L_102c413e;
-    case 0x102c4168u: goto L_102c4168;
-    case 0x102c419au: goto L_102c419a;
-    case 0x102c41beu: goto L_102c41be;
-    case 0x102c41c3u: goto L_102c41c3;
-    default: XI_TRAP(0x102c3ee1u, "switch");
+    case 0: goto L_102c3ee8;
+    case 1: goto L_102c3f49;
+    case 7: goto L_102c3fb4;
+    case 8: goto L_102c4019;
+    case 9: goto L_102c4047;
+    case 10: goto L_102c4075;
+    case 11: goto L_102c409f;
+    case 2: goto L_102c40ea;
+    case 3: goto L_102c4114;
+    case 4: goto L_102c413e;
+    case 5: goto L_102c4168;
+    case 6: goto L_102c419a;
+    case 12: goto L_102c41be;
+    case 13: goto L_102c41c3;
+    default: XI_TRAP(0x2c3ee1u, "switch");
     }
     return 0;
 L_102c3ee8: ;
@@ -258,7 +257,7 @@ E_102c3fb4:
     t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t5 = (inflate_blocks(t4, esi, ebx, in_edi, 0u, edx, esi, 0u, 0u, 0u, 0u, ebx, 0u, esi, (pnx_esp - 0x14u), t4, esi, ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t5 = (inflate_blocks(0u, esi, ebx, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, ebx, 0u, esi, (pnx_esp - 0x14u), t4, esi, ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t6 = (*out_edx);
     if (t5 != 0xfffffffdu)
     {

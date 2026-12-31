@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cf870 */
 #define XI_TYPED
 #include "YkJpeg_MakeHuff_101cf870.h"
+#include "JpegScreenshot_PutFFThenByte_101d0a40.h"
 #include "JpegScreenshot_PutWordBE_101d0a20.h"
 #include "YkJpgBit_WriteByte_101d09c0.h"
 
@@ -17,18 +18,6 @@ extern void YkJpgBit_WriteBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define YkJpeg_YkJpeg_PutBytes(a0, a1, a2) (YkJpeg_YkJpeg_PutBytes)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
 #else
 extern void YkJpeg_YkJpeg_PutBytes(uintptr_t, uintptr_t, uintptr_t);
-#endif
-/* not converted yet: JpegScreenshot_PutFFThenByte */
-#ifdef XI_JUDGE32
-#include "JpegScreenshot_PutFFThenByte_101d0a40.h"
-#ifdef XI_STACK
-#define JpegScreenshot_PutFFThenByte(sp, a0, a2, a3, ...) (JpegScreenshot_PutFFThenByte)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-#define JpegScreenshot_PutFFThenByte(sp, a0, a2, a3, ...) (JpegScreenshot_PutFFThenByte)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#endif
-#else
-extern void JpegScreenshot_PutFFThenByte(uintptr_t, uintptr_t, uintptr_t *, ...);
-#define JpegScreenshot_PutFFThenByte(sp, ...) (JpegScreenshot_PutFFThenByte)(__VA_ARGS__)
 #endif
 void YkJpeg_MakeHuff(struct o_101cf870_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
@@ -88,7 +77,7 @@ void YkJpeg_MakeHuff(struct o_101cf870_0 *self, uintptr_t *out_eax, uintptr_t *o
     t3 = (uint32_t)((uint32_t)(YkJpgBit_WriteBytes((uintptr_t)(&self->p_afc), (uintptr_t)(&self->p_7bc), (uintptr_t)(&g_1037e7c0), (uintptr_t)(&g_1037e7ac)), 0u));
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (JpegScreenshot_PutFFThenByte(-64, (uintptr_t)self->f_8, 0xc4u, &pnx_callee_ecx, 0xc4u), 0u);
+    t5 = ((XI_AT(-64) JpegScreenshot_PutFFThenByte((uintptr_t)self->f_8, 0xc4u, &pnx_callee_ecx)), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
     t7 = (JpegScreenshot_PutWordBE(0x1fu, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), 0u);
@@ -103,7 +92,7 @@ void YkJpeg_MakeHuff(struct o_101cf870_0 *self, uintptr_t *out_eax, uintptr_t *o
     t13 = (YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, (uintptr_t)(&g_1037e6c4), 0xcu), 0u);
     t14 = (*out_edx);
     *out_edx = t14;
-    t15 = (JpegScreenshot_PutFFThenByte(-64, (uintptr_t)self->f_8, 0xc4u, &pnx_callee_ecx, 0xc4u), 0u);
+    t15 = ((XI_AT(-64) JpegScreenshot_PutFFThenByte((uintptr_t)self->f_8, 0xc4u, &pnx_callee_ecx)), 0u);
     t16 = (*out_edx);
     *out_edx = t16;
     t17 = (JpegScreenshot_PutWordBE(0xb5u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), 0u);
@@ -118,7 +107,7 @@ void YkJpeg_MakeHuff(struct o_101cf870_0 *self, uintptr_t *out_eax, uintptr_t *o
     t23 = (YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, (uintptr_t)(&g_1037e708), 0xa2u), 0u);
     t24 = (*out_edx);
     *out_edx = t24;
-    t25 = (JpegScreenshot_PutFFThenByte(-64, (uintptr_t)self->f_8, 0xc4u, &pnx_callee_ecx, 0xc4u), 0u);
+    t25 = ((XI_AT(-64) JpegScreenshot_PutFFThenByte((uintptr_t)self->f_8, 0xc4u, &pnx_callee_ecx)), 0u);
     t26 = (*out_edx);
     *out_edx = t26;
     t27 = (JpegScreenshot_PutWordBE(0x1fu, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), 0u);
@@ -133,7 +122,7 @@ void YkJpeg_MakeHuff(struct o_101cf870_0 *self, uintptr_t *out_eax, uintptr_t *o
     t33 = (YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, (uintptr_t)(&g_1037e6e4), 0xcu), 0u);
     t34 = (*out_edx);
     *out_edx = t34;
-    t35 = (JpegScreenshot_PutFFThenByte(-64, (uintptr_t)self->f_8, 0xc4u, &pnx_callee_ecx, 0xc4u), 0u);
+    t35 = ((XI_AT(-64) JpegScreenshot_PutFFThenByte((uintptr_t)self->f_8, 0xc4u, &pnx_callee_ecx)), 0u);
     t36 = (*out_edx);
     *out_edx = t36;
     t37 = (JpegScreenshot_PutWordBE(0xb5u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), 0u);
@@ -150,7 +139,6 @@ void YkJpeg_MakeHuff(struct o_101cf870_0 *self, uintptr_t *out_eax, uintptr_t *o
 
 #undef YkJpgBit_WriteBytes
 #undef YkJpeg_YkJpeg_PutBytes
-#undef JpegScreenshot_PutFFThenByte
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkJpeg_MakeHuff(a0, a1, a2, a3) (XI_SP(a1) YkJpeg_MakeHuff((struct o_101cf870_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

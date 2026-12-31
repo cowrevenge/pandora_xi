@@ -35,15 +35,15 @@ uintptr_t SqmdModel_FreeItems(uintptr_t in_edi, uint32_t in_esi, uintptr_t arg_0
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_n16192 **)(uintptr_t)(xi_my + (4)))
+#define a_4 (*(struct o_n17465 **)(uintptr_t)(xi_my + (4)))
 #else
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
     uintptr_t l_8;
     uint32_t l_4;
-    struct o_n16192 *a_4;
-    a_4 = (struct o_n16192 *)arg_0x4;
+    struct o_n17465 *a_4;
+    a_4 = (struct o_n17465 *)arg_0x4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;

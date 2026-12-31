@@ -34,7 +34,7 @@ void sqmoStreamCmpntChannelPrint(uint32_t pnx_entry, void *self, struct o_102a3f
 #define l_38 (*(uint32_t *)(uintptr_t)(xi_my + (-56)))
 #define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
 #define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_14 (*(struct o_n17257 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_n18639 *)(uintptr_t)(xi_my + (-20)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
@@ -42,7 +42,7 @@ void sqmoStreamCmpntChannelPrint(uint32_t pnx_entry, void *self, struct o_102a3f
     uint32_t l_38;
     uint32_t l_2c;
     uint32_t l_20;
-    struct o_n17257 l_14;
+    struct o_n18639 l_14;
     uint32_t l_c;
     uintptr_t l_8;
     uint32_t l_4;
@@ -612,7 +612,7 @@ E_102a3f2f:;
         *out_eax = eax;
         *out_ecx = t40;
         *out_edx = edx;
-        t41 = sq_debug_printf(-40, (uintptr_t)(&g_103bd9f0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bd9f0));
+        t41 = sq_debug_printf(-40, (uintptr_t)(((struct o_103bd9f0 *)&g_103bd9e0.f_10)), out_eax, out_ecx, out_edx, (uintptr_t)(((struct o_103bd9f0 *)&g_103bd9e0.f_10)));
         t42 = ((void *)(*out_ecx));
         t43 = (*out_edx);
         eax = t41;
@@ -632,7 +632,7 @@ E_102a3f2f:;
     E_102a3fc1:;
         if (arg1->f_28 != 0u)
         {
-            eax = (uintptr_t)(&g_103bd9e8);
+            eax = (uintptr_t)(((struct o_103bd9e8 *)&g_103bd9e0.a_0[0].f_8));
         }
         else
         {

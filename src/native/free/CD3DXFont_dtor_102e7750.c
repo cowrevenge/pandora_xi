@@ -80,7 +80,7 @@ void CD3DXFont_dtor(uint32_t pnx_entry, struct o_102e7750_1 *self, uint32_t in_e
     }
 E_102e7750:;
     t1 = self->f_48;
-    self->f_0 = (struct o_100030c0_v5 *)c_10346468;
+    self->f_0 = (struct o_100030c0_v14 *)c_10346468;
     if (t1 == 0)
     {
         ecx = (uintptr_t)t1;
@@ -119,7 +119,7 @@ E_102e777b:;
     {
         esi = (uintptr_t)self->f_4c;
     E_102e7782:;
-        XI_CALL_AT(-4, (uintptr_t)(*((struct o_100030c0_v5 **)esi))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)esi));
+        XI_CALL_AT(-4, (uintptr_t)(*((struct o_100030c0_v14 **)esi))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v14 **)esi));
     }
 E_102e7788:;
     *out_esi = in_esi;

@@ -167,7 +167,7 @@ E_1021ebba:
                 t7 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(edi) * 4u + xi_ld32(self + (16))));
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x1cu;
-                t8 = CYyIcon_CYyIcon_ctor(eax, XI_CAST(struct CYyIcon *, t7), t6, t5, ebx, (uint32_t)(uintptr_t)(edi), edx, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t8 = CYyIcon_CYyIcon_ctor(0u, XI_CAST(struct CYyIcon *, eax), t7, t6, ebx, (uint32_t)(uintptr_t)(edi), edx, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(edi) * 4u + xi_ld32(self + (4))), (uint32_t)(t8));
                 xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(edi) + xi_ld32(self + (8))), (uint8_t)(0xffu));
             }

@@ -14,14 +14,14 @@
 extern void Gfx_DrawSolidRect2D(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define Gfx_DrawSolidRect2D(sp, ...) (Gfx_DrawSolidRect2D)(__VA_ARGS__)
 #endif
-void EventTextBlock_DrawBgRect(struct o_100030c0_v5 *param_1, uintptr_t in_eax, uintptr_t *out_edx)
+void EventTextBlock_DrawBgRect(struct o_100030c0_v14 *param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     if (param_1->f_8 != 0)
     {
-        (Gfx_DrawSolidRect2D(-12, (uintptr_t)param_1, in_eax, (uintptr_t)param_1, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        (Gfx_DrawSolidRect2D(-12, in_eax, (uintptr_t)param_1, (uintptr_t)param_1, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
     }
     return;
 }
@@ -29,4 +29,4 @@ void EventTextBlock_DrawBgRect(struct o_100030c0_v5 *param_1, uintptr_t in_eax, 
 #undef Gfx_DrawSolidRect2D
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EventTextBlock_DrawBgRect(a0, a1, a2, a3) (XI_SP(a2) EventTextBlock_DrawBgRect((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define EventTextBlock_DrawBgRect(a0, a1, a2, a3) (XI_SP(a2) EventTextBlock_DrawBgRect((struct o_100030c0_v14 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

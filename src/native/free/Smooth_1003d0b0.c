@@ -1,48 +1,57 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003d0b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003d0b0 */
+#define XI_TYPED
 #include "Smooth_1003d0b0.h"
 
-uint32_t Smooth(uint32_t arg2, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t Smooth(uintptr_t arg2, uintptr_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d2;
+    double d2;
     uint32_t t1;
     double x0;
-    if (arg2 - 1u > 3u) goto L_1003d141;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1003d148u + arg2 * 4u - 4u));
-    switch (t1 - XI_RD)
+    if (((uint32_t)arg2 - 1u) > 3u)
     {
-    case 0x1003d0c5u: goto L_1003d0c5;
-    case 0x1003d0d2u: goto L_1003d0d2;
-    case 0x1003d0e5u: goto L_1003d0e5;
-    case 0x1003d11cu: goto L_1003d11c;
-    default: XI_TRAP(0x1003d0beu, "switch");
+        goto L_1003d141;
+    }
+    switch ((uint32_t)arg2 - 1u)
+    {
+        case 0:
+            goto L_1003d0c5;
+        case 1:
+            goto L_1003d0d2;
+        case 2:
+            goto L_1003d0e5;
+        case 3:
+            goto L_1003d11c;
+        default:
+            XI_TRAP(0x03d0beu, "switch");
     }
     return 0u;
-L_1003d0c5: ;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, sin(xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032ab98u))))));
+L_1003d0c5:;
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, sin(xi_fr(pnx_fcw, ((double)arg_0x4) * ((double)g_1032ab98)))));
     return 0u;
-L_1003d0d2: ;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x1032a100u)) - xi_fr(pnx_fcw, cos(xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032ab98u)))))));
+L_1003d0d2:;
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, g_1032a100 - xi_fr(pnx_fcw, cos(xi_fr(pnx_fcw, ((double)arg_0x4) * ((double)g_1032ab98))))));
     return 0u;
-L_1003d0e5: ;
-    d2 = xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032a3b0u)));
-    if ((xi_fsw(d2, (double)(XI_GLOBAL(float, 0x1032a3b8u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
+L_1003d0e5:;
+    d2 = xi_fr(pnx_fcw, ((double)arg_0x4) * ((double)g_1032a3b0));
+    if ((xi_fsw(d2, (double)g_1032a3b8, (*pnx_top), 1u, (uint32_t)in_fswx) & 0x4100u) != 0u)
     {
-        x0 = xi_fr(pnx_fcw, d2 * (double)(XI_GLOBAL(float, 0x10329a08u)));
+        x0 = xi_fr(pnx_fcw, d2 * ((double)g_10329a08));
         goto L_1003d113;
     }
-    x0 = xi_fr(pnx_fcw, d2 * (double)(XI_GLOBAL(float, 0x10329a08u)));
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x1032a100u)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(x0)) * (XI_GLOBAL(double, 0x1032ab90u)))));
+    x0 = xi_fr(pnx_fcw, d2 * ((double)g_10329a08));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, g_1032a100 - xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(x0)) * g_1032ab90)));
     return 0u;
-L_1003d113: ;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(x0)) * (double)(XI_GLOBAL(float, 0x10329a08u))));
+L_1003d113:;
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(x0)) * ((double)g_10329a08)));
     return 0u;
-L_1003d11c: ;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (XI_GLOBAL(double, 0x1032a100u)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cos(xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032a3b0u))) * (double)(XI_GLOBAL(float, 0x10329a08u))))) * (XI_GLOBAL(double, 0x1032ab90u))) + (XI_GLOBAL(double, 0x1032ab90u)))));
+L_1003d11c:;
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, g_1032a100 - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cos(xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x4) * ((double)g_1032a3b0)) * ((double)g_10329a08)))) * g_1032ab90) + g_1032ab90)));
     return 0u;
-L_1003d141: ;
+L_1003d141:;
     xi_fpush(pnx_st, pnx_top, (double)arg_0x4);
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Smooth(a0, a1, a2, a3, a4, a5, a6) Smooth((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5), (a6))

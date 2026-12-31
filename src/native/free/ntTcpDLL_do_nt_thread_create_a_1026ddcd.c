@@ -40,7 +40,7 @@ uint32_t ntTcpDLL_do_nt_thread_create_a(uint32_t pnx_entry, void *self, uint32_t
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx = in_edx;
-    struct o_1026ddcd_v13 *t1;
+    struct o_1026dc4c_v49 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;

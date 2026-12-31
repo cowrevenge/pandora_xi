@@ -36,7 +36,7 @@ void YmSoundElem_fn_100360c0(uintptr_t in_eax, void *in_edx, uintptr_t arg_0x4, 
     t4 = arg_0x4;
     arg_0x4 = t4;
     *out_edx = (uintptr_t)edx;
-    YmSoundElem_fn_100360f0(edx, t4, (uintptr_t)edx, 0u, arg_0x4, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
+    (XI_AT(0) YmSoundElem_fn_100360f0(edx, t4, (uintptr_t)edx, 0u, arg_0x4, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx));
     return;
     return;
 }

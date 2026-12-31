@@ -1,75 +1,67 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101bb070 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bb070.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsWordCompletion_find_category_101bb070.h"
 
-uintptr_t FsWordCompletion_find_category(struct o_101bb070_0 *self, uintptr_t arg1, uintptr_t *out_edx)
+uint32_t FsWordCompletion_find_category(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
 {
-    uint32_t eax;
+uint32_t eax;
     uint32_t ecx;
-    uintptr_t edx;
-    uintptr_t esi;
-    uintptr_t loc_4;
-    if (((int32_t)self->f_228) <= 0)
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t loc_4;
+
+    if ((int32_t)xi_ld32(self + (552)) <= 0)
     {
         eax = 0u;
-        edx = self->f_228;
-        loc_4 = (uintptr_t)self;
+        edx = xi_ld32(self + (552));
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
-        edx = self->f_228;
+        edx = xi_ld32(self + (552));
         eax = 0u;
-        esi = (uintptr_t)(&self->a_22c[0].a_14[0]);
-    L_101bb08c:;
-        if (((uint8_t)((uint32_t)arg1 >> 0x10u)) == ((uint8_t)(((struct o_101bb070_v1 *)esi)->f_0_4 >> 0x10u)))
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x240u);
+L_101bb08c: ;
+        if ((uint8_t)(arg1 >> 0x10u) == (uint8_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)) >> 0x10u))
         {
-            loc_4 = ((struct o_101bb070_v1 *)esi)->f_0_4;
+            loc_4 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             goto L_101bb0a5;
         }
-        loc_4 = ((struct o_101bb070_v1 *)esi)->f_0_4;
-        if (((int32_t)(eax + 1u)) < ((int32_t)edx))
+        loc_4 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+        if ((int32_t)(eax + 1u) < (int32_t)edx)
         {
             eax = eax + 1u;
-            esi = (uintptr_t)((((struct o_101bb070_v1 *)esi) + (1)));
+            esi = esi + 0x1f0u;
             goto L_101bb08c;
         }
         eax = eax + 1u;
     }
-L_101bb0a5:;
-    if (((int32_t)eax) >= ((int32_t)edx))
+L_101bb0a5: ;
+    if ((int32_t)eax >= (int32_t)edx)
     {
-        if (((int32_t)eax) < ((int32_t)self->f_224))
+        if ((int32_t)eax < (int32_t)xi_ld32(self + (548)))
         {
-            esi = self->f_224;
-            ecx = ((eax * 0x1f0u) & 0xffffff00u) | ((uint8_t)arg1);
-            edx = (uintptr_t)(&self->a_22c[(int32_t)eax].a_14[0]);
-        L_101bb0c8:;
-            if (((uint8_t)ecx) == ((struct o_101bb070_v1 *)edx)->f_0_1)
-            {
-                goto L_101bb0d7;
-            }
-            if (((int32_t)(eax + 1u)) < ((int32_t)esi))
+            esi = xi_ld32(self + (548));
+            ecx = (eax * 0x1f0u & 0xffffff00u) | (uint8_t)arg1;
+    edx = (uint32_t)(uintptr_t)(eax * 0x1f0u + (uint32_t)(uintptr_t)(self) + 0x240u);
+L_101bb0c8: ;
+            if ((uint8_t)ecx == xi_ld8(XI_PTR(unsigned char *, edx) + (0))) goto L_101bb0d7;
+            if ((int32_t)(eax + 1u) < (int32_t)esi)
             {
                 eax = eax + 1u;
-                edx = (uintptr_t)((((struct o_101bb070_v1 *)edx) + (1)));
+                edx = edx + 0x1f0u;
                 goto L_101bb0c8;
             }
             eax = eax + 1u;
-            edx = (uintptr_t)((((struct o_101bb070_v1 *)edx) + (1)));
+            edx = edx + 0x1f0u;
         }
     }
-L_101bb0d7:;
-    if (((int32_t)eax) >= ((int32_t)self->f_224))
-    {
-        goto L_101bb0f7;
-    }
+L_101bb0d7: ;
+    if ((int32_t)eax >= (int32_t)xi_ld32(self + (548))) goto L_101bb0f7;
     *out_edx = eax * 0x1f0u;
-    return (uintptr_t)(&self->a_22c[(int32_t)eax]);
-L_101bb0f7:;
+    return (uint32_t)(uintptr_t)(eax * 0x1f0u + (uint32_t)(uintptr_t)(self) + 0x22cu);
+L_101bb0f7: ;
     *out_edx = edx;
     return 0u;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FsWordCompletion_find_category(a0, a1, a2) ((uint32_t)(uintptr_t)FsWordCompletion_find_category((struct o_101bb070_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

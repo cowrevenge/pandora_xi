@@ -90,15 +90,14 @@ E_10293769:
     if (arg_0x14 > 0xeu) goto L_10293826;
     eax = arg_0x14;
 E_10293776:
-    t5 = xi_ld32(XI_PTR(unsigned char *, 0x1029383cu + xi_ld8(XI_PTR(unsigned char *, 0x10293850u + eax)) * 4u));
-    switch (t5 - XI_RD)
+    switch (eax)
     {
-    case 0x10293785u: goto L_10293785;
-    case 0x102937bcu: goto L_102937bc;
-    case 0x102937efu: edx = xi_ld8(XI_PTR(unsigned char *, 0x10293850u + eax)); goto L_102937ef;
-    case 0x10293804u: edx = xi_ld8(XI_PTR(unsigned char *, 0x10293850u + eax)); goto L_10293804;
-    case 0x10293826u: edx = xi_ld8(XI_PTR(unsigned char *, 0x10293850u + eax)); goto L_10293826;
-    default: XI_TRAP(0x1029377eu, "switch");
+    case 0: goto L_10293785;
+    case 2: goto L_102937bc;
+    case 6: edx = 2u; goto L_102937ef;
+    case 14: edx = 3u; goto L_10293804;
+    case 1: case 3: case 4: case 5: case 7: case 8: case 9: case 10: case 11: case 12: case 13: edx = 4u; goto L_10293826;
+    default: XI_TRAP(0x29377eu, "switch");
     }
     return;
 L_10293785: ;

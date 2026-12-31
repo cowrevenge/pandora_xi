@@ -1,12 +1,13 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10088240 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10088240.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "IsCliRdy_10088240.h"
 
-void IsCliRdy(struct o_10083260_v4 *param_1, uintptr_t *out_eax)
+void IsCliRdy(uint32_t *param_1, uint32_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)param_1->f_13c >> 0x12) & 1)));
-    return;
-}
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define IsCliRdy(a0, a1) IsCliRdy((struct o_10083260_v4 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 316u)) >> 0x12 & 1)); return;
+/* COW_LIFTED END */
+}

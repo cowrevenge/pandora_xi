@@ -117,14 +117,13 @@ E_1022aaba:
     }
     eax = xi_ld32(self + (144));
 E_1022aac9:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1022ac4cu + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x1022aad0u: goto L_1022aad0;
-    case 0x1022ab00u: goto L_1022ab00;
-    case 0x1022ab53u: goto L_1022ab53;
-    case 0x1022abfeu: goto L_1022abfe;
-    default: XI_TRAP(0x1022aac9u, "switch");
+    case 0: goto L_1022aad0;
+    case 1: goto L_1022ab00;
+    case 2: goto L_1022ab53;
+    case 3: goto L_1022abfe;
+    default: XI_TRAP(0x22aac9u, "switch");
     }
     return;
 L_1022aad0: ;
@@ -327,7 +326,7 @@ E_1022ac34:
     *out_eax = arg1;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t42 = (uint32_t)(uintptr_t)(KaMenuEvitem_handle_key((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg2, (uint32_t *)(uintptr_t)(out_edx)));
+    t42 = (uint32_t)(uintptr_t)(KaMenuEvitem_handle_key((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg1, arg2, (uint32_t *)(uintptr_t)(out_edx)));
     t43 = (*out_edx);
     eax = t42;
     edx = t43;

@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100eace0 */
 #define XI_TYPED
 #include "gcGroupSetComlinkMessage_100eace0.h"
+#include "enQueSet_100ddd20.h"
 
 /* not converted yet: gcZoneSendQueSearch */
 #ifdef XI_JUDGE32
@@ -18,7 +19,7 @@ extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 #endif
 uint32_t gcGroupSetComlinkMessage(void *self, uintptr_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -51,19 +52,19 @@ uint32_t gcGroupSetComlinkMessage(void *self, uintptr_t arg4, uint32_t arg1, uin
     ecx = t2;
     edx = t3;
     esi = t1;
-    t4 = ((struct o_100eace0_v14 *)esi)->f_4;
-    ((struct o_100eace0_v14 *)esi)->f_6 = (uint8_t)((uint8_t)arg2);
-    ((struct o_100eace0_v14 *)esi)->f_4 = (uint8_t)((t4 & 0xfu) | 0x40u);
-    ((struct o_100eace0_v14 *)esi)->f_5 = (uint8_t)(((struct o_100eace0_v14 *)esi)->f_5 & 0x3fu);
-    ((struct o_100eace0_v14 *)esi)->f_a = (uint16_t)0u;
-    ((struct o_100eace0_v14 *)esi)->f_7 = (uint8_t)((uint8_t)arg3);
+    t4 = ((struct o_100eace0_v14 *)esi)->f_4_1;
+    ((struct o_100eace0_v14 *)esi)->f_6_1 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100eace0_v14 *)esi)->f_4_1 = (uint8_t)((t4 & 0xfu) | 0x40u);
+    ((struct o_100eace0_v14 *)esi)->f_5_1 = (uint8_t)(((struct o_100eace0_v14 *)esi)->f_5_1 & 0x3fu);
+    ((struct o_100eace0_v14 *)esi)->f_a_2 = (uint16_t)0u;
+    ((struct o_100eace0_v14 *)esi)->f_7_1 = (uint8_t)((uint8_t)arg3);
     *out_ecx = esi + 0x10u;
     *out_edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)arg3);
     t5 = ((uint32_t)fn_10312090(esi + 0x10u, arg4, 0x80u, arg4, (*out_edx), out_edx));
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
-    ((struct o_100eace0_v14 *)esi)->f_8f = (uint8_t)0u;
-    t8 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)0x90u, (uintptr_t)0u);
+    ((struct o_100eace0_v14 *)esi)->f_8f_1 = (uint8_t)0u;
+    t8 = enQueSet((struct o_100ddd20_0 *)esi, 0x90u, 0u, &pnx_callee_edx);
     return ((uint32_t)t8 & 0xffffff00u) | 1u;
 L_100ead54:;
     return (uint32_t)eax & 0xffffff00u;
@@ -74,4 +75,4 @@ L_100ead54:;
 #undef fn_10312090
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcGroupSetComlinkMessage(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) gcGroupSetComlinkMessage((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define gcGroupSetComlinkMessage(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) gcGroupSetComlinkMessage((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

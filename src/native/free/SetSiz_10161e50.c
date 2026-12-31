@@ -1,40 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10161e50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10161e50 */
+#define XI_TYPED
 #include "SetSiz_10161e50.h"
 
-uint32_t SetSiz(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uintptr_t SetSiz(struct o_10161b10_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
     int64_t q3;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t4;
-
-    if ((int16_t)arg1 >= 0) goto L_10161e6a;
-    t1 = (XI_GLOBAL(uint32_t, 0x1062193cu));
-    t2 = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1062193cu))) + (82));
-    xi_st16(self + (82), (uint16_t)((uint16_t)t2));
+    if (((int16_t)arg1) >= 0)
+    {
+        goto L_10161e6a;
+    }
+    t1 = g_1062193c;
+    t2 = ((struct o_1012e030_v23 *)g_1062193c)->f_52;
+    self->f_52_2 = (uint16_t)((uint16_t)t2);
     *out_edx = (in_edx & 0xffff0000u) | t2;
     return t1;
-L_10161e6a: ;
-    q3 = (int64_t)cow_muls(0x51eb851fu, (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u)) - 0x200u) * (uint32_t)(int16_t)arg1);
-    t4 = (uint32_t)((int32_t)cow_qhi(q3) >> 5u);
-    if ((int16_t)(t4 + (t4 >> 0x1fu) + 0x160u) <= (int32_t)((uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u))) - 0xa0u))
+L_10161e6a:;
+    q3 = (int64_t)cow_muls(0x51eb851fu, ((uint32_t)((int16_t)(((uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4) - 0x200u))) * ((uint32_t)((int16_t)arg1)));
+    t4 = (uint32_t)(((int32_t)cow_qhi(q3)) >> 5u);
+    if (((int16_t)((t4 + (t4 >> 0x1fu)) + 0x160u)) <= ((int32_t)(((uint32_t)((int16_t)((uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4))) - 0xa0u)))
     {
-        eax = (XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u));
-        edx = t4 + (t4 >> 0x1fu) + 0x160u;
+        eax = (uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4;
+        edx = (t4 + (t4 >> 0x1fu)) + 0x160u;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u));
+        eax = (uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4;
         edx = eax - 0xa0u;
     }
-    if ((int16_t)edx < 352)
+    if (((int16_t)edx) < 352)
     {
         edx = 0x160u;
     }
-    xi_st16(self + (82), (uint16_t)((uint16_t)edx));
+    self->f_52_2 = (uint16_t)((uint16_t)edx);
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SetSiz(a0, a1, a2, a3) ((uint32_t)(uintptr_t)SetSiz((struct o_10161b10_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))

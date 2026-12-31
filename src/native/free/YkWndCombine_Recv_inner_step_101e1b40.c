@@ -11,7 +11,7 @@ uint32_t YkWndCombine_Recv_inner_step(struct o_101e1b40_0 *self, struct o_101e1b
 #define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_n17069 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_n18442 *)(uintptr_t)(xi_my + (-32)))
 #define l_16 (*(uint32_t *)(uintptr_t)(xi_my + (-22)))
 #define l_12 (*(uint32_t *)(uintptr_t)(xi_my + (-18)))
 #define l_e (*(uint32_t *)(uintptr_t)(xi_my + (-14)))
@@ -21,7 +21,7 @@ uint32_t YkWndCombine_Recv_inner_step(struct o_101e1b40_0 *self, struct o_101e1b
     uint32_t l_2c;
     uintptr_t l_28;
     uintptr_t l_24;
-    struct o_n17069 l_20;
+    struct o_n18442 l_20;
     uint32_t l_16;
     uint32_t l_12;
     uint32_t l_e;
@@ -47,7 +47,7 @@ uint32_t YkWndCombine_Recv_inner_step(struct o_101e1b40_0 *self, struct o_101e1b
     l_24 = in_esi;
     l_28 = in_edi;
     l_20.f_0 = 0u;
-    edi = (uintptr_t)(((struct o_10004dd0_v16 *)&l_20.p_4));
+    edi = (uintptr_t)(((struct o_10067bf0_v13 *)&l_20.p_4));
     eax = 0u;
     ecx = 7u;
     while (ecx)
@@ -63,7 +63,7 @@ uint32_t YkWndCombine_Recv_inner_step(struct o_101e1b40_0 *self, struct o_101e1b
     t4 = arg1->f_8;
     *((uint16_t *)&l_20.p_6) = (uint16_t)((uint16_t)t4);
     t5 = *((uint16_t *)&l_20.p_8);
-    ((struct o_10004dd0_v16 *)&l_20.p_4)->f_0 = (uint8_t)((uint8_t)t3);
+    ((struct o_10067bf0_v13 *)&l_20.p_4)->f_0 = (uint8_t)((uint8_t)t3);
     *((uint16_t *)&l_20.p_8) = (uint16_t)((uint16_t)(t5 ^ ((t2 ^ t5) & 0x7fffu)));
     t6 = arg1->f_24;
     l_16 = t6;

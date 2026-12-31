@@ -1,36 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024a1b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1024a1b0 */
+#define XI_TYPED
 #include "sound_command_set_listener_a_step_se_open_wave_file_inner_step_inner_step_1024a1b0.h"
 
-void sound_command_set_listener_a_step_se_open_wave_file_inner_step_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
+void sound_command_set_listener_a_step_se_open_wave_file_inner_step_inner_step(uint32_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    uint32_t uVar3;
+    uintptr_t iVar1;
+    uintptr_t iVar2;
+    uintptr_t uVar3;
     uint32_t uVar4;
-    iVar1 = xi_ld32(XI_PTR(unsigned char *, 0x103889f0u + 4u * (uint32_t)(param_2 & 0x7f)));
-      uVar4 = 0;
-      uVar3 = (XI_GLOBAL(uint32_t, 0x106690c8u));
-      do {
-        iVar2 = (XI_GLOBAL(uint32_t, 0x103889f4u));
-        if (((int32_t)xi_ld32(XI_PTR(unsigned char *, uVar3) + (192)) != 0) && ((xi_ld8(XI_PTR(unsigned char *, uVar3) + (208)) & 0x40) != 0)) {
-          if ((int32_t)xi_ld32(XI_PTR(unsigned char *, uVar3) + (196)) == param_1) {
-            uVar4 = 1;
-            xi_st32(XI_PTR(unsigned char *, uVar3) + (120), (uint32_t)(0));
-            xi_st32(XI_PTR(unsigned char *, uVar3) + (192), (uint32_t)(param_3));
-            iVar2 = iVar1;
-          }
-          else {
-            xi_st32(XI_PTR(unsigned char *, uVar3) + (120), (uint32_t)(1));
-          }
-          xi_st32(XI_PTR(unsigned char *, uVar3) + (108), (uint32_t)(0x96));
-          xi_st32(XI_PTR(unsigned char *, uVar3) + (116), (uint32_t)((iVar2 * 0x1000 - (int32_t)xi_ld32(XI_PTR(unsigned char *, uVar3) + (112))) / 0x96));
+    iVar1 = g_103889f0.a_0_4[(int32_t)((uint32_t)((uint32_t)param_2 & 0x7f))];
+    uVar4 = 0;
+    uVar3 = g_106690c8;
+    do
+    {
+        iVar2 = g_103889f4;
+        if ((((int32_t)((struct o_10246180_v4 *)uVar3)->f_c0) != 0) && ((((struct o_10246180_v4 *)uVar3)->f_d0_1 & 0x40) != 0))
+        {
+            if (((int32_t)((struct o_10246180_v4 *)uVar3)->f_c4) == param_1)
+            {
+                uVar4 = 1;
+                ((struct o_10246180_v4 *)uVar3)->f_78 = 0;
+                ((struct o_10246180_v4 *)uVar3)->f_c0 = param_3;
+                iVar2 = iVar1;
+            }
+            else
+            {
+                ((struct o_10246180_v4 *)uVar3)->f_78 = 1;
+            }
+            ((struct o_10246180_v4 *)uVar3)->f_6c = 0x96;
+            ((struct o_10246180_v4 *)uVar3)->f_74 = (uint32_t)((((uint32_t)iVar2 * 0x1000) - ((int32_t)((struct o_10246180_v4 *)uVar3)->f_70)) / 0x96);
         }
-        uVar3 = uVar3 + 0xf4;
-      } while (uVar3 < (XI_GLOBAL(uint32_t, 0x106690c8u)) + 0x1310);
-      *out_eax = (uint32_t)(uVar4); return;
-/* COW_LIFTED END */
+        uVar3 = (uintptr_t)((((struct o_10246180_v4 *)uVar3) + (1)));
+    }
+    while ((uint32_t)uVar3 < (uint32_t)(g_106690c8 + 0x1310));
+    *out_eax = uVar4;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sound_command_set_listener_a_step_se_open_wave_file_inner_step_inner_step(a0, a1, a2, a3) sound_command_set_listener_a_step_se_open_wave_file_inner_step_inner_step((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

@@ -1,6 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007df60 */
 #define XI_TYPED
 #include "cmd_autotarget_1007df60.h"
+#include "gcConfFlagGet_100e47c0.h"
+#include "gcConfSet2_100e46a0.h"
 
 /* not converted yet: system_message_show_formatted */
 #ifdef XI_JUDGE32
@@ -13,25 +15,6 @@
 #else
 extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define system_message_show_formatted(sp, ...) (system_message_show_formatted)(__VA_ARGS__)
-#endif
-/* not converted yet: gcConfSet2 */
-#ifdef XI_JUDGE32
-#include "gcConfSet2_100e46a0.h"
-#ifdef XI_STACK
-#define gcConfSet2(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(gcConfSet2)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define gcConfSet2(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(gcConfSet2)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t gcConfSet2(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define gcConfSet2(sp, ...) (gcConfSet2)(__VA_ARGS__)
-#endif
-/* not converted yet: gcConfFlagGet */
-#ifdef XI_JUDGE32
-#include "gcConfFlagGet_100e47c0.h"
-#define gcConfFlagGet(a0) ((uintptr_t)(uint32_t)(gcConfFlagGet)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t gcConfFlagGet(uintptr_t);
 #endif
 uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -388,7 +371,7 @@ E_1007dfef:;
     l_60 = eax;
     l_64 = 5u;
     *out_edx = edx;
-    gcConfSet2(-104, 5u, eax, &pnx_callee_eax, out_ecx);
+    gcConfSet2(5u, eax, &pnx_callee_eax, out_ecx);
     t6 = (*out_edx);
     edi = (uintptr_t)(&l_54);
     eax = 0u;
@@ -458,7 +441,7 @@ E_1007e03d:;
     l_60 = 1u;
     l_64 = 5u;
     *out_edx = edx;
-    gcConfSet2(-104, 5u, 1u, &pnx_callee_eax, out_ecx);
+    gcConfSet2(5u, 1u, &pnx_callee_eax, out_ecx);
     t8 = (*out_edx);
     edi = (uintptr_t)(&l_54);
     eax = 0u;
@@ -488,8 +471,6 @@ E_1007e071:;
 }
 
 #undef system_message_show_formatted
-#undef gcConfSet2
-#undef gcConfFlagGet
 #undef l_54
 #undef l_58
 #undef l_5c

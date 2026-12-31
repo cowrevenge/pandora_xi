@@ -1,23 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101569f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101569f0 */
+#define XI_TYPED
 #include "IsPlayerDead_101569f0.h"
 
-uint32_t IsPlayerDead(unsigned char *self, uint32_t arg4, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
+uintptr_t IsPlayerDead(struct o_101569f0_0 *self, uintptr_t arg4, uintptr_t arg6, uintptr_t arg7, struct o_100a0ef0_v197 *arg8, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_edx)
 {
-if (arg8 == 0u) goto L_10156a06;
-    if (xi_ld8(XI_PTR(unsigned char *, arg8) + (0)) == 0u) goto L_10156a06;
-    xi_st32(self + (4), (uint32_t)(2u));
-L_10156a0d: ;
-    xi_st32(self + (32), (uint32_t)(arg8));
-    xi_st32(self + (8), (uint32_t)(arg1));
-    xi_st32(self + (12), (uint32_t)(arg2));
-    xi_st32(self + (16), (uint32_t)(arg3));
-    xi_st32(self + (20), (uint32_t)(arg4));
-    xi_st32(self + (24), (uint32_t)(arg6));
-    xi_st32(self + (28), (uint32_t)(arg7));
+    if (arg8 == 0)
+    {
+        goto L_10156a06;
+    }
+    if (arg8->f_0_1 == 0u)
+    {
+        goto L_10156a06;
+    }
+    self->f_4 = 2u;
+L_10156a0d:;
+    self->a_8[6] = (uintptr_t)arg8;
+    self->a_8[0] = arg1;
+    self->a_8[1] = arg2;
+    self->a_8[2] = arg3;
+    self->a_8[3] = arg4;
+    self->a_8[4] = arg6;
+    self->a_8[5] = arg7;
     *out_edx = arg7;
-    return arg8;
-L_10156a06: ;
-    xi_st32(self + (4), (uint32_t)(3u));
+    return (uintptr_t)arg8;
+L_10156a06:;
+    self->f_4 = 3u;
     goto L_10156a0d;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define IsPlayerDead(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)IsPlayerDead((struct o_101569f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_100a0ef0_v197 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -5,17 +5,17 @@
 void CYyModel_Destructor_shared_step_b(struct o_1001d1f0_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_100030c0_v5 **eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_100030c0_v5 **t1;
-    struct o_100030c0_v5 *t2;
+    struct o_100030c0_v14 **t1;
+    struct o_100030c0_v14 *t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_100030c0_v5 *t5;
+    uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct o_100030c0_v5 *t8;
+    struct o_100030c0_v14 *t8;
     uintptr_t t9;
     t1 = self->f_8;
     self->f_0 = (uintptr_t)c_1032a340;
@@ -26,10 +26,10 @@ void CYyModel_Destructor_shared_step_b(struct o_1001d1f0_0 *self, uintptr_t in_e
     }
     else
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         *out_edx = in_edx;
-        t2 = *eax;
-        XI_CALL_AT(0, (uintptr_t)t2->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)eax);
+        t2 = *((struct o_100030c0_v14 **)eax);
+        XI_CALL_AT(0, (uintptr_t)t2->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)((struct o_100030c0_v14 **)eax));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         self->f_8 = 0;
@@ -38,10 +38,10 @@ void CYyModel_Destructor_shared_step_b(struct o_1001d1f0_0 *self, uintptr_t in_e
     }
     if (self->f_c != 0)
     {
-        eax = self->f_c;
-        *out_edx = (uintptr_t)(*eax);
-        t5 = *eax;
-        XI_CALL_AT(-8, (uintptr_t)t5->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        eax = (uintptr_t)self->f_c;
+        *out_edx = *((uintptr_t *)eax);
+        t5 = *((uintptr_t *)eax);
+        XI_CALL_AT(-8, (uintptr_t)((struct o_100030c0_v14 *)t5)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((uintptr_t *)eax));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         self->f_c = 0;
@@ -50,17 +50,17 @@ void CYyModel_Destructor_shared_step_b(struct o_1001d1f0_0 *self, uintptr_t in_e
     }
     if (self->f_10 != 0)
     {
-        eax = self->f_10;
-        t8 = *eax;
-        XI_CALL_AT(-8, (uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t8, (uintptr_t)eax);
+        eax = (uintptr_t)self->f_10;
+        t8 = *((struct o_100030c0_v14 **)eax);
+        XI_CALL_AT(-8, (uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t8, (uintptr_t)((struct o_100030c0_v14 **)eax));
         t9 = (*out_ecx);
         self->f_10 = 0;
         ecx = t9;
     }
     if (self->f_14 != 0)
     {
-        eax = self->f_14;
-        XI_CALL_AT(-8, (uintptr_t)(*eax)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        eax = (uintptr_t)self->f_14;
+        XI_CALL_AT(-8, (uintptr_t)(*((struct o_100030c0_v14 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v14 **)eax));
         self->f_14 = 0;
     }
     return;

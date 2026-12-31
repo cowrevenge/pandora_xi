@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1022c030 */
 #define XI_TYPED
 #include "KaMenuMagicSel_merge_spell_lists_1022c030.h"
-
-/* not converted yet: NetCellFont_GetBlock2CF54IfFlag */
-#ifdef XI_JUDGE32
 #include "NetCellFont_GetBlock2CF54IfFlag_100f00a0.h"
-#define NetCellFont_GetBlock2CF54IfFlag() ((uintptr_t)(uint32_t)(NetCellFont_GetBlock2CF54IfFlag)())
-#else
-extern uintptr_t NetCellFont_GetBlock2CF54IfFlag(void);
-#endif
+
 /* not converted yet: KaComMakeIndex */
 #ifdef XI_JUDGE32
 #include "KaComMakeIndex_1021e550.h"
@@ -40,7 +34,6 @@ void KaMenuMagicSel_merge_spell_lists(struct o_1022c030_0 *param_1, uintptr_t in
     return;
 }
 
-#undef NetCellFont_GetBlock2CF54IfFlag
 #undef KaComMakeIndex
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -1,36 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10126200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10126200 */
+#define XI_TYPED
 #include "CTkMouse_GetCameraH_10126200.h"
 
-uint32_t CTkMouse_GetCameraH(unsigned char *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t CTkMouse_GetCameraH(struct o_10126100_0 *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d3;
-    uint32_t eax;
+    double d3;
+    uintptr_t eax;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t2;
     double x0;
-
-    t1 = xi_ld32(self + (4)) - xi_ld32(self + (56));
-    t2 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u)));
-    d3 = xi_fr(pnx_fcw, (double)(int32_t)t1 / xi_fr(pnx_fcw, (double)(int32_t)t2 * (double)(XI_GLOBAL(float, 0x1032a39cu))));
-    if ((xi_fsw(d3, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
+    t1 = (uint32_t)self->f_4 - (uint32_t)self->f_38;
+    t2 = (uint32_t)((int16_t)((uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4));
+    d3 = xi_fr(pnx_fcw, ((double)((int32_t)t1)) / xi_fr(pnx_fcw, ((double)((int32_t)t2)) * ((double)g_1032a39c)));
+    if ((xi_fsw(d3, (double)g_1032961c, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(d3, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 1u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d3, (double)g_1032961c, (*pnx_top), 1u, in_fswx) & 0x4100u;
         loc_4 = t2;
         x0 = d3;
         goto L_1012624a;
     }
     loc_4 = t2;
     x0 = d3;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)g_1032961c);
     return eax;
-L_1012624a: ;
-    if (x0 < (double)(XI_GLOBAL(float, 0x1032a3f0u)))
+L_1012624a:;
+    if (x0 < ((double)g_1032a3f0))
     {
-        x0 = (double)(XI_GLOBAL(float, 0x1032a3f0u));
+        x0 = (double)g_1032a3f0;
     }
     xi_fpush(pnx_st, pnx_top, x0);
-    return eax;
+    return (uint32_t)eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMouse_GetCameraH(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CTkMouse_GetCameraH((struct o_10126100_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4)))

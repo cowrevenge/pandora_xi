@@ -41,7 +41,7 @@ uintptr_t LinkshellItemMenu_OnInitialUpdatePrimitive(struct o_101e6510_0 *self, 
     *out_edx = in_edx;
     t1 = (menu_link4_fn_101e5f90(-8, 0x0u, (uintptr_t)self, in_ebx, in_esi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     t2 = (*out_edx);
-    if (g_10663520 == 0)
+    if ((*(&g_10662e98.f_688)) == 0)
     {
         eax = t1;
         edx = t2;
@@ -49,7 +49,7 @@ uintptr_t LinkshellItemMenu_OnInitialUpdatePrimitive(struct o_101e6510_0 *self, 
     else
     {
         eax = t1;
-        ecx = g_10663520;
+        ecx = *(&g_10662e98.f_688);
         edx = t2;
         *out_eax = eax;
         *out_edx = edx;

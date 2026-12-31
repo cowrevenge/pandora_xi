@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021f480.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_DrawActorPanelFigures_1021f480.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "MenuPanels_GetWindowRect_1021f360.h"
 #include "YmMenuShape_Draw_1011fb60.h"
 #include "draw_string_101c9780.h"
@@ -9,6 +10,9 @@
 
 void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -273,7 +277,7 @@ E_1021f59d:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xb8u;
-        t6 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x63u);
+        t6 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x63u, 0u, pnx_esp, 0xau, 0x63u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         xi_st32(pnx_sp0 + (-188), (uint32_t)(t6));
@@ -289,7 +293,7 @@ E_1021f59d:
         xi_st32(pnx_sp0 + (-208), (uint32_t)(t10));
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
         *out_edx = t10;
-        t11 = pnx_gcall_at(pnx_esp, 0x101c9780u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), 0x80808080u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-188))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-184))), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+        t11 = (draw_string(t10, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_fswx, of, pf, sf, zf, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;

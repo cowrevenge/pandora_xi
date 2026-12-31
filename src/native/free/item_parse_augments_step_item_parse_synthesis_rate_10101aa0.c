@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10101aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_parse_augments_step_item_parse_synthesis_rate_10101aa0.h"
+#include "item_parse_augments_inner_step_d_shared_step_a_100ff920.h"
 #include "item_parse_augments_inner_step_d_shared_step_100ff980.h"
 #include "item_parse_synthesis_rate_10101a00.h"
 
@@ -78,7 +79,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
         xi_st32(pnx_sp0 + (-52), (uint32_t)(arg1));
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
         pnx_esp = pnx_sp0_src - 0x10u;
-        pnx_gcall_at(pnx_esp, 0x100ff920u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 0x79du, 1u, 1u, (uint32_t)(uintptr_t)(arg1));
+        item_parse_augments_inner_step_d_shared_step_a(0x79du, 1u, 1u, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)));
         t7 = (*out_edx);
         xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
         xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
@@ -93,7 +94,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
         xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
         xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x34u;
-        pnx_gcall_at(pnx_esp, 0x100ff920u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))), (uint32_t)(uintptr_t)(t8), 1u, 1u, (uint32_t)(uintptr_t)(arg1));
+        item_parse_augments_inner_step_d_shared_step_a(t8, 1u, 1u, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)));
     }
     t9 = xi_ld16(XI_PTR(unsigned char *, arg2) + (6));
     xi_st32(XI_PTR(unsigned char *, arg1) + (356), (uint32_t)(t9));

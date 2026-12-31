@@ -58,7 +58,7 @@ L_100ddfa1: ;
     xi_st32(pnx_sp0 + (-80), (uint32_t)(arg1 + 8u));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
     pnx_esp = pnx_sp0_src - 0x48u;
-    MD5Final_shared_step(arg1 + 8u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)));
+    MD5Final_shared_step(arg1 + 8u, arg1 + 8u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)));
     t4 = (*out_edx);
     eax = arg1 + 0xau;
     ecx = arg1 + 0x59u;

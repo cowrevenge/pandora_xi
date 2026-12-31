@@ -1,21 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e61d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e61d0 */
+#define XI_TYPED
 #include "MenuPanels_TestBit_wrapper_inner_step_100e61d0.h"
 
-uint32_t MenuPanels_TestBit_wrapper_inner_step()
+uintptr_t MenuPanels_TestBit_wrapper_inner_step(void)
 {
-uint32_t eax = (XI_GLOBAL(uint32_t, 0x104DFD98u));
-    if (eax == 0u)
+    uintptr_t eax = g_104dfd98;
+    if (eax == 0)
     {
         return 0u;
     }
-
-    uint8_t cl = xi_ld8(XI_PTR(unsigned char *, eax) + (184147));
+    uint8_t cl = ((struct o_10014220_v6 *)eax)->f_2cf53;
     if (cl == 0u)
     {
         return 0u;
     }
-
     return eax + 0x2CF4Bu;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_TestBit_wrapper_inner_step() ((uint32_t)(uintptr_t)MenuPanels_TestBit_wrapper_inner_step())

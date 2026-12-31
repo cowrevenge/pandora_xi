@@ -21,7 +21,7 @@ extern void bitset_assign_offset_30(uintptr_t, uintptr_t, uintptr_t, uintptr_t *
 uintptr_t FsChatFilterConfigMenu__cycleNextSetting(struct o_10198080_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
-    struct o_10004dd0_v16 *ebx;
+    struct o_10067bf0_v13 *ebx;
     uintptr_t ecx;
     uint32_t edi;
     uintptr_t edx;
@@ -33,7 +33,7 @@ uintptr_t FsChatFilterConfigMenu__cycleNextSetting(struct o_10198080_0 *self, ui
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_10004dd0_v16 *t14;
+    struct o_10067bf0_v13 *t14;
     uint32_t t15;
     uint32_t t16;
     uint32_t t17;
@@ -53,7 +53,7 @@ uintptr_t FsChatFilterConfigMenu__cycleNextSetting(struct o_10198080_0 *self, ui
     uintptr_t t3;
     uintptr_t t30;
     uint32_t t31;
-    struct o_10004dd0_v16 *t32;
+    struct o_10067bf0_v13 *t32;
     uintptr_t t33;
     uintptr_t t34;
     uint32_t t35;
@@ -183,9 +183,9 @@ L_10198137:;
     t19 = g_10379a28.a_0[(int32_t)edi].f_0;
     (bitset_assign_offset_30(t19, (uintptr_t)(&self->a_1c[5]), 0u, out_ecx, out_edx), 0u);
     t20 = self->a_1c[7];
-    t21 = (uint32_t)((int8_t)((struct o_10004dd0_v16 *)arg_0x4)->f_0);
-    *out_edx = (uintptr_t)((struct o_10004dd0_v16 *)arg_0x4);
-    t22 = (uintptr_t)((struct o_10004dd0_v16 *)arg_0x4);
+    t21 = (uint32_t)((int8_t)((struct o_10067bf0_v13 *)arg_0x4)->f_0);
+    *out_edx = (uintptr_t)((struct o_10067bf0_v13 *)arg_0x4);
+    t22 = (uintptr_t)((struct o_10067bf0_v13 *)arg_0x4);
     t23 = bitfield_set_bit_value(t21, t20, 1u);
     t24 = (*out_edx);
     self->a_1c[7] = t23;
@@ -193,9 +193,9 @@ L_10198137:;
     return t23;
 L_10198199:;
     t25 = self->a_1c[7];
-    t26 = (uint32_t)((int8_t)((struct o_10004dd0_v16 *)arg_0x4)->f_0);
-    *out_edx = (uintptr_t)((struct o_10004dd0_v16 *)arg_0x4);
-    t27 = (uintptr_t)((struct o_10004dd0_v16 *)arg_0x4);
+    t26 = (uint32_t)((int8_t)((struct o_10067bf0_v13 *)arg_0x4)->f_0);
+    *out_edx = (uintptr_t)((struct o_10067bf0_v13 *)arg_0x4);
+    t27 = (uintptr_t)((struct o_10067bf0_v13 *)arg_0x4);
     t28 = config_bit_test(t26, t25);
     t29 = (*out_edx);
     if (((uint8_t)t28) == 0u)
@@ -205,9 +205,9 @@ L_10198199:;
         goto L_101981d0;
     }
     t30 = self->a_1c[7];
-    t31 = (uint32_t)((int8_t)((struct o_10004dd0_v16 *)arg_0x4)->f_0);
-    *out_edx = (uintptr_t)((struct o_10004dd0_v16 *)arg_0x4);
-    t32 = ((struct o_10004dd0_v16 *)arg_0x4);
+    t31 = (uint32_t)((int8_t)((struct o_10067bf0_v13 *)arg_0x4)->f_0);
+    *out_edx = (uintptr_t)((struct o_10067bf0_v13 *)arg_0x4);
+    t32 = ((struct o_10067bf0_v13 *)arg_0x4);
     t33 = bitfield_set_bit_value(t31, t30, 0u);
     t34 = (*out_edx);
     self->a_1c[7] = t33;

@@ -1,28 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc510.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fc510 */
+#define XI_TYPED
 #include "gcZoneCharID_100fc510.h"
 
-uint32_t gcZoneCharID(uint32_t *out_edx)
+uintptr_t gcZoneCharID(uintptr_t *out_edx)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t t1;
-    uint32_t t2;
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
+    uintptr_t t2;
+    if (g_104dfd98 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100fc51a;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+    eax = g_104dfd98;
     return eax;
-L_100fc51a: ;
-    t1 = xi_ld16(XI_PTR(unsigned char *, eax) + (265640));
-    XI_GLOBAL(uint32_t, 0x104df928u) = (uint32_t)(t1);
-;
-    t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (246672));
-    XI_GLOBAL(uint32_t, 0x104df92cu) = (uint32_t)(t2);
-;
+L_100fc51a:;
+    t1 = ((struct o_10014220_v6 *)eax)->f_40da8;
+    g_104df928 = t1;
+    t2 = ((struct o_10014220_v6 *)eax)->f_3c390;
+    g_104df92c = t2;
     *out_edx = t2;
-    return 0x104df928u;
+    return (uintptr_t)(&g_104df928);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcZoneCharID(a0) ((uint32_t)(uintptr_t)gcZoneCharID((uintptr_t *)(uintptr_t)(a0)))

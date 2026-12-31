@@ -1,43 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10071fd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10071fd0 */
+#define XI_TYPED
 #include "YmResource_GetPrev_10071fd0.h"
 
-uint32_t YmResource_GetPrev(unsigned char *self, uint32_t *out_edx)
+uintptr_t YmResource_GetPrev(void *self, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t edx;
-
-    if ((XI_GLOBAL(uint32_t, 0x1047d124u)) == 0u)
+    uintptr_t eax;
+    uintptr_t edx;
+    if (g_1047d124 == 0)
     {
         edx = 0u;
     }
     else
     {
-        edx = (XI_GLOBAL(uint32_t, 0x1047d124u));
-        edx = xi_ld32(XI_PTR(unsigned char *, edx) + (0));
+        edx = (uintptr_t)g_1047d124;
+        edx = (uintptr_t)(*((struct o_n17719 **)edx));
     }
-    if (edx == 0u)
+    if (edx == 0)
     {
         eax = 0u;
         goto L_10071ffd;
     }
     eax = 0u;
-L_10071fe6: ;
-    if (edx == (uint32_t)(uintptr_t)(self)) goto L_10071ffd;
-    if (xi_ld32(XI_PTR(unsigned char *, edx) + (44)) == 0u)
+L_10071fe6:;
+    if ((uintptr_t)((struct o_10071fd0_v2 *)edx) == (uintptr_t)self)
     {
-        eax = edx;
+        goto L_10071ffd;
+    }
+    if (((struct o_10071fd0_v2 *)edx)->f_2c == 0)
+    {
+        eax = (uintptr_t)((struct o_10071fd0_v2 *)edx);
         edx = 0u;
     }
     else
     {
-        eax = edx;
-        edx = xi_ld32(XI_PTR(unsigned char *, edx) + (44));
-        edx = xi_ld32(XI_PTR(unsigned char *, edx) + (0));
+        eax = (uintptr_t)((struct o_10071fd0_v2 *)edx);
+        edx = (uintptr_t)((struct o_10071fd0_v2 *)edx)->f_2c;
+        edx = (uintptr_t)(*((struct o_10072c90_v27 **)edx));
     }
-    if (edx != 0u) goto L_10071fe6;
-L_10071ffd: ;
-    *out_edx = edx;
+    if (edx != 0)
+    {
+        goto L_10071fe6;
+    }
+L_10071ffd:;
+    *out_edx = (uintptr_t)((struct o_10071fd0_v2 *)edx);
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmResource_GetPrev(a0, a1) ((uint32_t)(uintptr_t)YmResource_GetPrev((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

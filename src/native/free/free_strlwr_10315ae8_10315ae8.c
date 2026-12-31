@@ -452,7 +452,7 @@ E_10315b21:
 L_10315c18: ;
 E_10315c18:
     sp2 = ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x10315c1bu, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x315c1bu, "returns from another frame");
     *out_ebx = ebx;
     *out_esi = loc_10;
     *out_edi = loc_14;

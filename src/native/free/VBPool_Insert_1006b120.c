@@ -11,7 +11,7 @@ uint32_t VBPool_Insert(uintptr_t self, uintptr_t *arg1, uint32_t in_df)
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_100030c0_v5 **t1;
+    struct o_100030c0_v14 **t1;
     uint32_t t2;
     uint32_t t3;
     eax = 0u;

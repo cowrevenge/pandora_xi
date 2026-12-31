@@ -53,7 +53,7 @@ E_10315192:
 L_103151f0: ;
 E_103151f0:
     sp2 = ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x103151f4u, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x3151f4u, "returns from another frame");
     *out_ebx = ebx;
     *out_esi = in_esi;
     *out_edi = edi;
@@ -110,7 +110,7 @@ E_103151e3:
     if (eax != 0u) goto L_103151ec;
 E_103151ea:
     sp2 = ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x103151ebu, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x3151ebu, "returns from another frame");
     *out_ebx = ebx;
     *out_esi = in_esi;
     *out_edi = edi;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndItemCtrlAuction_OnKey_shared_step_100feb80.h"
 
-uint32_t YkWndItemCtrlAuction_OnKey_shared_step(uintptr_t arg2)
+uintptr_t YkWndItemCtrlAuction_OnKey_shared_step(uintptr_t arg2)
 {
     uint32_t eax;
     if (arg2 == 0)
@@ -27,4 +27,4 @@ L_100feba2:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlAuction_OnKey_shared_step(a0) YkWndItemCtrlAuction_OnKey_shared_step((uintptr_t)(uintptr_t)(a0))
+#define YkWndItemCtrlAuction_OnKey_shared_step(a0) ((uint32_t)(uintptr_t)YkWndItemCtrlAuction_OnKey_shared_step((uintptr_t)(uintptr_t)(a0)))

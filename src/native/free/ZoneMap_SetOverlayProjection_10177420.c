@@ -48,7 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x6cu);
     d12 = (double)(float)xi_fr(pnx_fcw, d11 + d11);
     xi_stf32(pnx_sp0 + (-100), (float)((float)d12));
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
-    D3DXMatrixPerspectiveFovRH((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), cow_f2bits(d12), cow_f2bits(d10), cow_f2bits(d9), cow_f2bits(d8), cow_f2bits(d8), pnx_st, pnx_top, 0u);
+    D3DXMatrixPerspectiveFovRH((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), cow_f2bits(d12), cow_f2bits(d12), cow_f2bits(d10), cow_f2bits(d9), cow_f2bits(d8), pnx_st, pnx_top, 0u);
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(3u));
     t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));

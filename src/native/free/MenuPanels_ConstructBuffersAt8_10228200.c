@@ -1,49 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10228200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10228200 */
+#define XI_TYPED
 #include "MenuPanels_ConstructBuffersAt8_10228200.h"
 #include "MenuPanels_ClearHeaderFields_102281c0.h"
 #include "MenuPanels_ConstructBuffersAt8_shared_step_10227080.h"
 
-uint32_t MenuPanels_ConstructBuffersAt8(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t MenuPanels_ConstructBuffersAt8(struct o_10228200_0 *self, uint32_t in_df, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
     eax = in_eax;
     edx = in_edx;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
+    esi = (uintptr_t)(&self->a_8[0]);
     edi = 0x20u;
-L_1022820d: ;
+L_1022820d:;
     *out_eax = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = MenuPanels_ConstructBuffersAt8_shared_step(XI_CAST(unsigned char *, esi), eax, edx, (pnx_sp0_src - 0x10u));
+    t1 = (XI_AT(-16) MenuPanels_ConstructBuffersAt8_shared_step((struct o_101eaec0_v166 *)((struct o_102278b0_v9 *)esi), eax, edx));
     t2 = (*out_edx);
-    if (edi != 1u)
+    if (((uint32_t)edi) != 1u)
     {
         eax = t1;
         edx = t2;
-        esi = esi + 0x10u;
-        edi = edi - 1u;
+        esi = (uintptr_t)((((struct o_102278b0_v9 *)esi) + (1)));
+        edi = ((uint32_t)edi) - 1u;
         goto L_1022820d;
     }
     eax = t1;
     edx = t2;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    (MenuPanels_ClearHeaderFields((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x228u)), 0u);
-    xi_st32(self + (0), (uint32_t)(0x1033c284u));
-    xi_st8(self + (4), (uint8_t)(0u));
-    xi_st8(self + (5), (uint8_t)(0xffu));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x208u);
+    (MenuPanels_ClearHeaderFields((struct o_102281c0_0 *)(&self->a_8[34])), 0u);
+    self->f_0 = (uintptr_t)c_1033c284;
+    self->f_4 = (uint8_t)0u;
+    self->f_5 = (uint8_t)0xffu;
+    edi = (uintptr_t)(&self->a_8[32]);
     eax = 0u;
     ecx = 8u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    return (uint32_t)(uintptr_t)(self);
+    while (ecx)
+    {
+        *((uintptr_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    return (uintptr_t)self;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_ConstructBuffersAt8(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) MenuPanels_ConstructBuffersAt8((struct o_10228200_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

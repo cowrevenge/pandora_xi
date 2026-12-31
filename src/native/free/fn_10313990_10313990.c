@@ -146,7 +146,7 @@ E_103139b1:
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
-        t3 = free_isctype_10315180(ecx, XI_CAST(unsigned char *, (uint8_t)ebx), 8u, ebx, 0u, edx, esi, 0u, ebx, 0u, esi, (pnx_esp - 0xcu), (uint8_t)ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t3 = free_isctype_10315180(0u, XI_CAST(unsigned char *, ecx), 8u, ebx, 0u, edx, esi, 0u, ebx, 0u, esi, (pnx_esp - 0xcu), (uint8_t)ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -215,7 +215,7 @@ E_10313a71:
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
-        t10 = free_isctype_10315180(ecx, XI_CAST(unsigned char *, esi), 4u, ebx, 0u, edx, esi, 0u, ebx, 0u, esi, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t10 = free_isctype_10315180(0u, XI_CAST(unsigned char *, ecx), 4u, ebx, 0u, edx, esi, 0u, ebx, 0u, esi, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t11 = (*out_edx);
         eax = t10;
         edx = t11;
@@ -320,7 +320,7 @@ E_10313a9d:
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
-        t13 = free_isctype_10315180(ecx, XI_CAST(unsigned char *, esi), 0x103u, ebx, 0u, edx, esi, 0u, ebx, 0u, esi, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t13 = free_isctype_10315180(0u, XI_CAST(unsigned char *, ecx), 0x103u, ebx, 0u, edx, esi, 0u, ebx, 0u, esi, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t14 = (*out_edx);
         eax = t13;
         edx = t14;

@@ -5,12 +5,12 @@
 void sqskSkeleton_GetNodeByIndex(struct o_1029a440_0 *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
     uintptr_t iVar1;
-    if ((((param_1 == 0) || (iVar1 = (uintptr_t)param_1->f_1c, iVar1 == 0)) || (((int32_t)param_2) < 0)) || (((int32_t)((int32_t)((struct o_1029a440_v4 *)iVar1)->f_28)) <= ((int32_t)param_2)))
+    if ((((param_1 == 0) || (iVar1 = (uintptr_t)param_1->f_1c, iVar1 == 0)) || (((int32_t)param_2) < 0)) || (((int32_t)((int32_t)((struct o_1027c9a0_0 *)iVar1)->f_28)) <= ((int32_t)param_2)))
     {
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)(((int32_t)((struct o_1029a440_v4 *)iVar1)->f_20) + ((uint32_t)param_2 * 0xf8));
+    *out_eax = (uint32_t)(((int32_t)((struct o_1027c9a0_0 *)iVar1)->f_20) + ((uint32_t)param_2 * 0xf8));
     return;
 }
 

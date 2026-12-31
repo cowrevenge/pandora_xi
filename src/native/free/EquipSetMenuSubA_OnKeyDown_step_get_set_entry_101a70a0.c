@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a70a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "EquipSetMenuSubA_OnKeyDown_step_get_set_entry_101a70a0.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "EquipSetMenu_get_set_entry_101a8960.h"
 #include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputContext_ctor_101c5be0.h"
@@ -8,6 +9,9 @@
 
 void EquipSetMenuSubA_OnKeyDown_step_get_set_entry(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
@@ -98,7 +102,7 @@ L_101a70f1: ;
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x14u;
-            t13 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x6b4u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))));
+            t13 = Allocator_Generic(0x6b4u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t14 = (*out_edx);
             if (t13 == 0u)
             {

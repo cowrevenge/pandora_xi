@@ -1,11 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b94a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b94a0 */
+#define XI_TYPED
 #include "FsThread_exitSelf_101b94a0.h"
 
-void FsThread_exitSelf()
+void FsThread_exitSelf(void)
 {
-;
-
-    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291dcu)), 0x10u, 0u, 0u, 0u, 1u, 0x1234u);   /* kernel32.dll!ExitThread */
-    XI_TRAP(0x101b94a5u, "no way on");
+    XI_CALL((uintptr_t)g_103291dc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0x1234u);
+    XI_TRAP(0x1b94a5u, "no way on");
 }

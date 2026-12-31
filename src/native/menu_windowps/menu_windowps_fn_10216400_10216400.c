@@ -8,7 +8,7 @@ void menu_windowps_fn_10216400(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (sqKBSearchUnInit(((void *)(*out_ecx)), (uint32_t)(*out_edx)), 0u);
+    *out_eax = (sqKBSearchUnInit(((void *)(*out_ecx)), (*out_edx)), 0u);
     if (g_1066454c != 0)
     {
         *out_eax = (XI_AT(-8) operator_delete(g_1066454c, out_eax, &pnx_callee_ecx));

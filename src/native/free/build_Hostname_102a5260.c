@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a5260.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "build_Hostname_102a5260.h"
+#include "build_Hostname_step_sqIOWrite_102a52f0.h"
 #include "fn_10312031_10312031.h"
 #include "sqIOWrite_10292200.h"
 #include "sq_debug_printf_102858b0.h"
 
 void build_Hostname(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -71,6 +75,6 @@ L_102a5292: ;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x70u;
-    pnx_gcall_at(pnx_esp, 0x102a52f0u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))), 1u, 0x50u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-116))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))));
+    build_Hostname_step_sqIOWrite(arg1, esi, in_ebp, in_ebx, in_edi, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return;
 }

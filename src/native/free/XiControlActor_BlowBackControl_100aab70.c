@@ -461,7 +461,7 @@ E_100aacfc:;
         eax = ((uint32_t)t32 & 0xffff0000u) | ((uint16_t)xi_fsw(d33, (double)g_1032e83c, (*pnx_top), 0u, in_fswx));
     E_100aad19:;
         t34 = self->f_0;
-        self->f_102 = (uint8_t)0u;
+        self->f_102_1 = (uint8_t)0u;
         *out_eax = eax;
         *out_edx = (uintptr_t)t34;
         t35 = XI_CALL_AT(-28, (uintptr_t)t34->f_164, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);

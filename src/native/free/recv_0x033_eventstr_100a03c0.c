@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a03c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x033_eventstr_100a03c0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "ChatLog_AddMessage_10127c00.h"
 #include "EventLock_10123e60.h"
 #include "InitEvent_100aed00.h"
 
 uint32_t recv_0x033_eventstr(uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t arg_0xd, uint32_t arg_0xe, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -58,7 +62,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(12));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x81u);
+    t1 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x81u, 0u, pnx_esp, 9u, 0x81u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t1));
     *out_ebx = 0u;

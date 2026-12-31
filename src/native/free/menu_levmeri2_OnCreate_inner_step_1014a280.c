@@ -1,19 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014a280.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014a280 */
+#define XI_TYPED
 #include "menu_levmeri2_OnCreate_inner_step_1014a280.h"
 
-uint32_t menu_levmeri2_OnCreate_inner_step()
+uint32_t menu_levmeri2_OnCreate_inner_step(void)
 {
-uint32_t eax;
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
+    uintptr_t eax;
+    if (g_104dfd98 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_1014a28c;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    return eax & 0xffffff00u;
-L_1014a28c: ;
-    return (eax & 0xffffff00u) | (xi_ld8(XI_PTR(unsigned char *, eax) + (265653)) & 1u);
-    return eax;
+    eax = g_104dfd98;
+    return (uint32_t)eax & 0xffffff00u;
+L_1014a28c:;
+    return ((uint32_t)eax & 0xffffff00u) | (((struct o_10014220_v6 *)eax)->f_40db5 & 1u);
+    return (uint32_t)eax;
 }

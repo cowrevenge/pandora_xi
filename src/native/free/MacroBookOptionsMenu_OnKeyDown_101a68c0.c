@@ -45,17 +45,16 @@ uint32_t eax;
         edx = in_edx;
         goto L_101a699b;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x101a69a0u + xi_ld8(XI_PTR(unsigned char *, 0x101a69bcu + (uint32_t)(int16_t)arg1 - 1u)) * 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)((uint32_t)(int16_t)arg1 - 1u))
     {
-    case 0x101a68e1u: goto L_101a68e1;
-    case 0x101a692bu: goto L_101a692b;
-    case 0x101a694eu: goto L_101a694e;
-    case 0x101a6962u: goto L_101a6962;
-    case 0x101a697bu: goto L_101a697b;
-    case 0x101a698du: goto L_101a698d;
-    case 0x101a699bu: eax = (uint32_t)(int16_t)arg1 - 1u; edx = in_edx; goto L_101a699b;
-    default: XI_TRAP(0x101a68dau, "switch");
+    case 0: case 1: goto L_101a6962;
+    case 2: goto L_101a698d;
+    case 3: goto L_101a697b;
+    case 4: goto L_101a68e1;
+    case 5: goto L_101a692b;
+    case 16: goto L_101a694e;
+    case 6: case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: eax = (uint32_t)(int16_t)arg1 - 1u; edx = in_edx; goto L_101a699b;
+    default: XI_TRAP(0x1a68dau, "switch");
     }
     return 0;
 L_101a68e1: ;

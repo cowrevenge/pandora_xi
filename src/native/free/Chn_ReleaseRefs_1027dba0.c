@@ -35,7 +35,7 @@ uintptr_t Chn_ReleaseRefs(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ed
         ecx = (uintptr_t)((struct o_1027dba0_2 *)arg_0x4)->f_bc;
         esi = (uintptr_t)((struct o_1027dba0_2 *)arg_0x4);
         *out_edx = in_edx;
-        (SqObject_Release(-12, (uintptr_t)((struct o_n16192 **)eax), (uintptr_t)((struct o_n16192 **)eax), &pnx_callee_ecx, out_edx), 0u);
+        (SqObject_Release(-12, (uintptr_t)((struct o_n17465 **)eax), (uintptr_t)((struct o_n17465 **)eax), &pnx_callee_ecx, out_edx), 0u);
         t1 = (*out_edx);
         edx = t1;
     }
@@ -44,7 +44,7 @@ uintptr_t Chn_ReleaseRefs(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ed
         eax = (uintptr_t)(&((struct o_1027dba0_v13 *)esi)->f_b8);
         ecx = (uintptr_t)((struct o_1027dba0_v13 *)esi)->f_b8;
         *out_edx = edx;
-        (SqObject_Release(-12, (uintptr_t)((struct o_n16192 **)eax), (uintptr_t)((struct o_n16192 **)eax), &pnx_callee_ecx, out_edx), 0u);
+        (SqObject_Release(-12, (uintptr_t)((struct o_n17465 **)eax), (uintptr_t)((struct o_n17465 **)eax), &pnx_callee_ecx, out_edx), 0u);
         t2 = (*out_edx);
         edx = t2;
     }
@@ -58,14 +58,14 @@ uintptr_t Chn_ReleaseRefs(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ed
         ecx = ((struct o_1027dba0_v13 *)esi)->f_0;
         goto L_1027dbf6;
     }
-    *((struct o_n16192 **)eax) = 0;
+    *((struct o_n17465 **)eax) = 0;
 L_1027dbf4:;
     return eax;
 L_1027dbf6:;
-    arg_0x4 = (uintptr_t)((struct o_n16192 **)eax);
+    arg_0x4 = (uintptr_t)((struct o_n17465 **)eax);
     *out_edx = edx;
-    SqObject_Release(-12, ecx, (uintptr_t)((struct o_n16192 **)arg_0x4), &pnx_callee_ecx, out_edx);
-    return (uintptr_t)((struct o_n16192 **)eax);
+    SqObject_Release(-12, ecx, (uintptr_t)((struct o_n17465 **)arg_0x4), &pnx_callee_ecx, out_edx);
+    return (uintptr_t)((struct o_n17465 **)eax);
     return 0u;
 }
 

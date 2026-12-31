@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10233cf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBoxSubA_OnDrawCalc_10233cf0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuMng_IsCurrentWindow_1015ed80.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
 #include "KaListBoxSubA_OnDrawCalc_step_free_buffers_10233ef0.h"
@@ -14,6 +15,9 @@
 
 uint32_t KaListBoxSubA_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -120,7 +124,7 @@ E_10233d40:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t10 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xc5u);
+            t10 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0xc5u, 0u, pnx_esp, 9u, 0xc5u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t11 = (*out_edx);
             *out_edx = t11;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);

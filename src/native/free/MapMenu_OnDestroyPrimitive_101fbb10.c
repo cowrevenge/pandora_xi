@@ -23,7 +23,7 @@ uintptr_t MapMenu_OnDestroyPrimitive(uint32_t in_edx, uintptr_t *out_edx)
     struct o_101fbb10_v11 **t1;
     uint32_t t2;
     *out_edx = in_edx;
-    t1 = ((struct o_101fbb10_v11 **)YkWndTrack_YkWndTrack_GetCurEntry(-4, g_10663894, &pnx_callee_ecx));
+    t1 = ((struct o_101fbb10_v11 **)YkWndTrack_YkWndTrack_GetCurEntry(-4, *(&g_10662e98.f_9fc), &pnx_callee_ecx));
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {

@@ -19,13 +19,13 @@ uint32_t registry_create_ffxi_key_wrapper_wrapper_inner_step(struct o_10017590_0
     XI_ENTER
 #ifdef XI_STACK
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_14;
-    uint32_t l_10;
+    uintptr_t l_10;
     uint32_t l_c;
     uint32_t l_8;
     uintptr_t l_4;
@@ -49,19 +49,19 @@ uint32_t registry_create_ffxi_key_wrapper_wrapper_inner_step(struct o_10017590_0
     }
     else
     {
-        if (g_10350770.a_0[0].f_0 == 0)
+        if (((struct o_10350770 *)&g_1034f7e0.f_f90)->a_0[0].f_0 == 0)
         {
-            eax = g_10350770.a_0[0].f_0;
+            eax = ((struct o_10350770 *)&g_1034f7e0.f_f90)->a_0[0].f_0;
             edi = in_edi;
         }
         else
         {
             l_c = in_edi;
             edx = in_edx;
-            esi = (uintptr_t)(&g_10350770);
+            esi = (uintptr_t)(((struct o_10350770 *)&g_1034f7e0.f_f90));
         L_100175ab:;
-            t1 = ((struct o_10017590_v5 *)esi)->f_4;
-            l_10 = (uint32_t)t1;
+            t1 = (uintptr_t)((struct o_10017590_v5 *)esi)->f_4;
+            l_10 = t1;
             l_14 = (uintptr_t)(&l_4);
             *out_edx = edx;
             t2 = ((uint32_t)Shader_do__snprintf_a_shared_step(-24, (uintptr_t)(&self->f_c), (uintptr_t)(&l_4), t1, &pnx_callee_eax));

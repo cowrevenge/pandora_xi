@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10293bc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmoChannelReadSQO_in_file_sqmoPlaybackChannel_10293bc0.h"
+#include "game_in_file_sqmoPlaybackChannel_10293e60.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "game_in_file_sqmoPlaybackChannel_c_10293ed0.h"
 #include "sqIOReadItems_10292420.h"
@@ -8,6 +9,8 @@
 
 uint32_t sqmoChannelReadSQO_in_file_sqmoPlaybackChannel(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -261,7 +264,7 @@ E_10293ccd:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(ebx));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    pnx_gcall_at(pnx_esp, 0x10293e60u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
+    game_in_file_sqmoPlaybackChannel(ebx, arg1, 0u, (*out_edi), pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = t25;
     *out_edi = xi_ld32(pnx_sp0 + (-8));
@@ -299,7 +302,7 @@ E_10293d0e:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(ebx));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    pnx_gcall_at(pnx_esp, 0x10293e60u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
+    game_in_file_sqmoPlaybackChannel(ebx, arg1, 0u, (*out_edi), pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = in_esi;
     *out_edi = xi_ld32(pnx_sp0 + (-8));

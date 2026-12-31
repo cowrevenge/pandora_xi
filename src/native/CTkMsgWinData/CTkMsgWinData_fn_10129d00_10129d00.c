@@ -1,35 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10129d00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10129d00 */
+#define XI_TYPED
 #include "CTkMsgWinData_fn_10129d00_10129d00.h"
 
-uint32_t CTkMsgWinData_fn_10129d00(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uintptr_t CTkMsgWinData_fn_10129d00(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
-
-    if ((XI_GLOBAL(uint8_t, 0x1036e6e8u)) == 0u)
+    uintptr_t edx;
+    if (g_1036e6e8.f_0 == 0u)
     {
         edx = in_edx;
         goto L_10129d25;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1036e6e8u));
+    eax = ((uint32_t)in_eax & 0xffffff00u) | g_1036e6e8.f_0;
     ecx = 0u;
-L_10129d10: ;
-    if ((uint8_t)eax == (uint32_t)(int16_t)arg1) goto L_10129d2b;
-    eax = (uint8_t)eax;
-    if (xi_ld8(XI_PTR(unsigned char *, 0x1036e6f0u + ecx * 8u)) != 0u)
+L_10129d10:;
+    if (((uint8_t)eax) == ((uint32_t)((int16_t)arg1)))
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, 0x1036e6f0u + ecx * 8u));
+        goto L_10129d2b;
+    }
+    eax = (uint8_t)eax;
+    if (((struct o_1036e6f0 *)&g_1036e6e8.p_8)->a_0[(int32_t)ecx].f_0 != 0u)
+    {
+        eax = (eax & 0xffffff00u) | ((struct o_1036e6f0 *)&g_1036e6e8.p_8)->a_0[(int32_t)ecx].f_0;
         ecx = ecx + 1u;
         goto L_10129d10;
     }
-    edx = (uint32_t)(int16_t)arg1;
-L_10129d25: ;
+    edx = (uint32_t)((int16_t)arg1);
+L_10129d25:;
     *out_edx = edx;
     return 0x80808080u;
-L_10129d2b: ;
-    *out_edx = (uint32_t)(int16_t)arg1;
-    return xi_ld32(XI_PTR(unsigned char *, 0x1036e6ecu + ecx * 8u));
+L_10129d2b:;
+    *out_edx = (uint32_t)((int16_t)arg1);
+    return ((struct o_1036e6ec *)&g_1036e6e8.f_4)->a_0[(int32_t)ecx].f_0;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMsgWinData_fn_10129d00(a0, a1, a2, a3) ((uint32_t)(uintptr_t)CTkMsgWinData_fn_10129d00((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

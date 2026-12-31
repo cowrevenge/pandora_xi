@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10062ed0 */
 #define XI_TYPED
 #include "YmScheduler_IsLoadedSchedulerMoving_10062ed0.h"
+#include "YmResource_fn_10071060_10071060.h"
 
 /* not converted yet: Scheduler_IsMoving */
 #ifdef XI_JUDGE32
@@ -13,18 +14,6 @@
 #else
 extern uintptr_t Scheduler_IsMoving(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define Scheduler_IsMoving(sp, ...) (Scheduler_IsMoving)(__VA_ARGS__)
-#endif
-/* not converted yet: YmResource_fn_10071060 */
-#ifdef XI_JUDGE32
-#include "YmResource_fn_10071060_10071060.h"
-#ifdef XI_STACK
-#define YmResource_fn_10071060(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(YmResource_fn_10071060)((struct YmResource *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
-#else
-#define YmResource_fn_10071060(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(YmResource_fn_10071060)((struct YmResource *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t YmResource_fn_10071060(uintptr_t, uintptr_t, uintptr_t *);
-#define YmResource_fn_10071060(sp, ...) (YmResource_fn_10071060)(__VA_ARGS__)
 #endif
 /* not converted yet: SqsSePlay */
 #ifdef XI_JUDGE32
@@ -105,7 +94,7 @@ uintptr_t YmScheduler_IsLoadedSchedulerMoving(struct o_10062ed0_0 *self, uintptr
     eax = t4;
     edx = t3;
     *out_eax = eax;
-    t5 = YmResource_fn_10071060(-8, (uintptr_t)(a_4), edx, out_edx);
+    t5 = YmResource_fn_10071060(a_4, edx, out_edx);
     if (((uint8_t)t5) != 0u)
     {
         goto L_10062f03;
@@ -138,7 +127,6 @@ L_10062f39:;
 }
 
 #undef Scheduler_IsMoving
-#undef YmResource_fn_10071060
 #undef SqsSePlay
 #undef ResourceIter_FindOrStartTask
 #undef a_4

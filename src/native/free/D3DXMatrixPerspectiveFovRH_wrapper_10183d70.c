@@ -12,7 +12,7 @@ double d1;
     d1 = (double)(float)xi_fr(pnx_fcw, atan2((double)arg_0x8, (XI_GLOBAL(double, 0x10336790u))));
     *out_eax = arg1;
     *out_edx = arg4;
-    t2 = D3DXMatrixPerspectiveFovRH(arg1, cow_f2bits(d1), arg4, arg9, arg10, arg10, pnx_st, pnx_top, 0u);
+    t2 = D3DXMatrixPerspectiveFovRH(arg1, cow_f2bits(d1), cow_f2bits(d1), arg4, arg9, arg10, pnx_st, pnx_top, 0u);
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;

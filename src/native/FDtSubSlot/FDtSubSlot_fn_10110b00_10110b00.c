@@ -9,7 +9,7 @@ void FDtSubSlot_fn_10110b00(struct o_10110b00_0 *param_1, uintptr_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = param_1->f_54->f_4;
+    *out_eax = param_1->f_54->a_0[1].f_0;
     return;
 }
 

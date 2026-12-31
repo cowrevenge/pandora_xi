@@ -93,7 +93,7 @@ E_1029928e:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
 
-    t4 = (sqgxDlistNew(eax, 0u, 0u, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (sqgxDlistNew(eax, 0u, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)((pnx_esp - 0x4u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

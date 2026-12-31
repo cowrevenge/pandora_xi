@@ -1,7 +1,6 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1029d050 */
 #define XI_TYPED
 #include "R3MA_in_file_sqmdScript_1029d050.h"
-#include "sqMemPoolAlloc_wrapper_10291330.h"
 
 /* not converted yet: sqMemRealloc */
 #ifdef XI_JUDGE32
@@ -27,7 +26,19 @@ extern uintptr_t sqMemRealloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uint32_t R3MA_in_file_sqmdScript(void *self, struct x_menu_conf1 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+/* not converted yet: sqMemPoolAlloc_wrapper */
+#ifdef XI_JUDGE32
+#include "sqMemPoolAlloc_wrapper_10291330.h"
+#ifdef XI_STACK
+#define sqMemPoolAlloc_wrapper(sp, a0, a1, a2, a3, a4, a5, a6, a8) ((uintptr_t)(uint32_t)(sqMemPoolAlloc_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define sqMemPoolAlloc_wrapper(sp, a0, a1, a2, a3, a4, a5, a6, a8) ((uintptr_t)(uint32_t)(sqMemPoolAlloc_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t sqMemPoolAlloc_wrapper(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define sqMemPoolAlloc_wrapper(sp, ...) (sqMemPoolAlloc_wrapper)(__VA_ARGS__)
+#endif
+uint32_t R3MA_in_file_sqmdScript(void *self, struct o_102795c0_v118 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -37,11 +48,11 @@ uint32_t R3MA_in_file_sqmdScript(void *self, struct x_menu_conf1 *arg1, uintptr_
     uintptr_t t1;
     uintptr_t t10;
     uint32_t t11;
-    void **t12;
+    struct o_1024da30_v400 **t12;
     uintptr_t t13;
     uint32_t t14;
-    void *t15;
-    void **t16;
+    struct o_102795c0_v118 *t15;
+    uintptr_t t16;
     uintptr_t t17;
     uintptr_t *t18;
     uint32_t t19;
@@ -84,22 +95,22 @@ L_1029d080:;
 L_1029d0ae:;
     t9 = (g_109a2854 * 4u) + 4u;
     *out_edx = in_edx;
-    t10 = (uintptr_t)g_109a284c;
+    t10 = g_109a284c;
     t11 = g_109a2854;
-    t12 = ((void **)sqMemRealloc(-36, 0x0u, (uintptr_t)self, 0x16du, t9, (uintptr_t)(&g_103bc974), 0x16du, in_eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, t10, t9, (uintptr_t)(&g_103bc974), 0x16du, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t12 = ((struct o_1024da30_v400 **)sqMemRealloc(-36, 0x0u, (uintptr_t)self, 0x16du, t9, (uintptr_t)(&g_103bc974), 0x16du, in_eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, t10, t9, (uintptr_t)(&g_103bc974), 0x16du, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t13 = (*out_ecx);
     t14 = (uint32_t)(*out_edx);
-    g_109a284c = t12;
-    t15 = (XI_AT(-48) sqMemPoolAlloc_wrapper((uintptr_t)arg1, (uintptr_t)(&g_103bc974), 0x16eu, 0u, 0u, 0u, (*out_edx), out_edx));
+    g_109a284c = (uintptr_t)t12;
+    t15 = ((struct o_102795c0_v118 *)sqMemPoolAlloc_wrapper(-48, (uintptr_t)arg1, (uintptr_t)(&g_103bc974), 0x16eu, 0u, 0u, 0u, (*out_edx), out_edx));
     t16 = g_109a284c;
-    t16[(int32_t)t11] = t15;
+    ((struct o_1024da30_v400 **)t16)[(int32_t)t11] = (struct o_1024da30_v400 *)t15;
     *out_edx = (uintptr_t)g_109a2850;
     t17 = (uintptr_t)g_109a2850;
-    t18 = ((uintptr_t *)sqMemRealloc(-64, 0x0u, (uintptr_t)t16, 0x16fu, t9, (uintptr_t)(&g_103bc974), 0x16fu, (uintptr_t)arg1, (uintptr_t)(&g_103bc974), 0x16eu, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, t17, t9, (uintptr_t)(&g_103bc974), 0x16fu, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t18 = ((uintptr_t *)sqMemRealloc(-64, 0x0u, t16, 0x16fu, t9, (uintptr_t)(&g_103bc974), 0x16fu, (uintptr_t)arg1, (uintptr_t)(&g_103bc974), 0x16eu, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, t17, t9, (uintptr_t)(&g_103bc974), 0x16fu, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t19 = (uint32_t)(*out_ecx);
     t20 = (uint32_t)(*out_edx);
     g_109a2850 = t18;
-    t21 = (uintptr_t)(XI_AT(-76) sqMemPoolAlloc_wrapper(arg2, (uintptr_t)(&g_103bc974), 0x170u, 0u, 0u, 0u, (*out_edx), out_edx));
+    t21 = sqMemPoolAlloc_wrapper(-76, arg2, (uintptr_t)(&g_103bc974), 0x170u, 0u, 0u, 0u, (*out_edx), out_edx);
     g_109a2850[(int32_t)t11] = t21;
     t22 = g_109a2854 + 1u;
     g_109a2854 = t22;
@@ -109,6 +120,7 @@ L_1029d0ae:;
 
 #undef sqMemRealloc
 #undef sq_debug_printf
+#undef sqMemPoolAlloc_wrapper
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define R3MA_in_file_sqmdScript(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) R3MA_in_file_sqmdScript((void *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define R3MA_in_file_sqmdScript(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) R3MA_in_file_sqmdScript((void *)(uintptr_t)(a0), (struct o_102795c0_v118 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

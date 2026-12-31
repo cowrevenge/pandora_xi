@@ -31,7 +31,7 @@ uintptr_t FsConfig_do_pol_viewer_api_slot_e2c(uint32_t pnx_entry, void *self, ui
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uintptr_t edx = in_edx;
     uintptr_t esi;
     uintptr_t loc_10;

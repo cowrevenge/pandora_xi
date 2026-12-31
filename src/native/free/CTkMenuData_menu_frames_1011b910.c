@@ -1,18 +1,12 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011b910 */
 #define XI_TYPED
 #include "CTkMenuData_menu_frames_1011b910.h"
+#include "YkMyroom_SetJobChange_1025b5c0.h"
 #include "fn_10312980_10312980.h"
 
-/* not converted yet: YkMyroom_SetJobChange */
-#ifdef XI_JUDGE32
-#include "YkMyroom_SetJobChange_1025b5c0.h"
-#define YkMyroom_SetJobChange(a0) ((uintptr_t)(uint32_t)(YkMyroom_SetJobChange)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t YkMyroom_SetJobChange(uintptr_t);
-#endif
 uint32_t CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax = 0u;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -40,7 +34,7 @@ uint32_t CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 
     uint32_t t3;
     uint32_t t30;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
     struct o_1011b910_v16 *t8;
@@ -55,10 +49,10 @@ uint32_t CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 
     self->f_c = t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = t3;
-    t5 = (uint32_t)fn_10312980((struct x_menu_conf1 *)self, (void *)(&g_1036c1e4), 0xeu, 0u);
+    t5 = fn_10312980((struct x_menu_conf1 *)self, (void *)(&g_1036c1e4), 0xeu, 0u);
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
-    if (t5 != 0u)
+    if (t5 != 0)
     {
         ecx = t6;
         edx = t7;
@@ -156,10 +150,8 @@ uint32_t CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 
     self->f_20 = (uint16_t)arg1->f_2;
     self->f_24 = (uint16_t)((uint16_t)arg2);
     self->f_22 = (uint16_t)((uint16_t)arg3);
-    return eax;
+    return (uint32_t)eax;
 }
-
-#undef YkMyroom_SetJobChange
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkMenuData_menu_frames(a0, a1, a2, a3, a4, a5, a6, a7, a8) CTkMenuData_menu_frames((struct o_1011b910_0 *)(uintptr_t)(a0), (struct o_1011b910_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

@@ -1,32 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102384d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102384d0 */
+#define XI_TYPED
 #include "CIwNameMenu_OnDrawCalc_102384d0.h"
 #include "FsKeyboard_just_10124070.h"
 
-uint32_t CIwNameMenu_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t CIwNameMenu_OnDrawCalc(struct o_101a62e0_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    struct o_10001cc0_1 *t3;
+    uintptr_t t4;
     uint32_t t5;
-    if ((uint8_t)arg1 == 0u)
+    if (((uint8_t)arg1) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (uint8_t)arg1;
+        eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
         edx = in_edx;
     }
     else
     {
-        *out_eax = (in_eax & 0xffffff00u) | (uint8_t)arg1;
+        *out_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (FsKeyboard_just(0x104e1c40u, 0x4eu, out_eax), (*out_eax));
-        t2 = (*out_edx);
-        if ((uint8_t)t1 == 0u)
+        t1 = (FsKeyboard_just((uint8_t *)(((struct o_104e1c40 *)&g_104e1958.a_0[0].p_2e8)), 0x4eu, out_eax), (uint32_t)(*out_eax));
+        t2 = (uint32_t)(*out_edx);
+        if (((uint8_t)t1) == 0u)
         {
             eax = t1;
             edx = t2;
@@ -34,12 +32,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         else
         {
             edx = t2;
-            *out_eax = xi_ld32(self + (0));
+            *out_eax = (uintptr_t)self->f_0;
             *out_edx = edx;
-            t3 = xi_ld32(self + (0));
-            pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xcu, 0u));
-            t5 = (*out_edx);
+            t3 = self->f_0;
+            t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)0xcu, (uintptr_t)0u);
+            t5 = (uint32_t)(*out_edx);
             eax = t4;
             edx = t5;
         }
@@ -47,3 +44,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwNameMenu_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) CIwNameMenu_OnDrawCalc((struct o_101a62e0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

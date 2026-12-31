@@ -97,7 +97,7 @@ E_10314697:
             *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t3 = (uint32_t)(uintptr_t)(free_isctype_10315180((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, ebx), 1u, ebx, 0u, edx, esi, ebp, ebx, 0u, esi, (pnx_esp - 0xcu), ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t3 = (uint32_t)(uintptr_t)(free_isctype_10315180(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), 1u, ebx, 0u, edx, esi, ebp, ebx, 0u, esi, (pnx_esp - 0xcu), ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
             t4 = (*out_edx);
             eax = t3;
             edx = t4;
@@ -152,7 +152,7 @@ E_10314678:
 L_10314719: ;
 E_10314719:
     sp2 = ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x1031471du, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x31471du, "returns from another frame");
     *out_ebx = loc_c;
     *out_esi = loc_10;
     *out_edi = loc_14;

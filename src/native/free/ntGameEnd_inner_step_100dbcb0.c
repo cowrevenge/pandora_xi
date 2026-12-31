@@ -1,63 +1,63 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100dbcb0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dbcb0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntGameEnd_inner_step_100dbcb0.h"
 
-uintptr_t ntGameEnd_inner_step(uintptr_t self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t ntGameEnd_inner_step(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t eax;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uintptr_t edx;
+    uint32_t edx;
     uint32_t esi;
     uint32_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    if (g_10492db4 != 0)
+    if ((XI_GLOBAL(uint32_t, 0x10492db4u)) != 0u)
     {
-        eax = g_10492db4;
+        eax = (XI_GLOBAL(uint32_t, 0x10492db4u));
         goto L_100dbcbc;
     }
-    eax = g_10492db4;
-    return (uint32_t)eax & 0xffffff00u;
-L_100dbcbc:;
-    ((struct o_100dbc70_v6 *)eax)->f_2ee1 = (uint8_t)3u;
-    if (((struct o_100dbc70_v6 *)g_10492db4)->f_2ee0 == 0u)
+    eax = (XI_GLOBAL(uint32_t, 0x10492db4u));
+    return eax & 0xffffff00u;
+L_100dbcbc: ;
+    xi_st8(XI_PTR(unsigned char *, eax) + (12001), (uint8_t)(3u));
+    if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10492db4u))) + (12000)) == 0u)
     {
-        eax = g_10492db4;
+        eax = (XI_GLOBAL(uint32_t, 0x10492db4u));
     }
     else
     {
-        eax = g_10492db4;
-        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_100dbc70_v6 *)g_10492db4)->f_2ee0));
+        eax = (XI_GLOBAL(uint32_t, 0x10492db4u));
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10492db4u))) + (12000)));
         edx = in_edx;
-        ebx = g_10329104;
+        ebx = (XI_GLOBAL(uint32_t, 0x10329104u));
         esi = 0u;
-        edi = g_103291c8;
-    L_100dbce3:;
-        t1 = ((uint32_t *)eax)[(int32_t)esi];
+        edi = (XI_GLOBAL(uint32_t, 0x103291c8u));
+L_100dbce3: ;
+        t1 = xi_ld32(XI_PTR(unsigned char *, eax + esi * 4u));
         *out_eax = t1;
-        t2 = XI_CALL_AT(0, (uintptr_t)edi, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)0x1388u);
-        t3 = ((struct o_100dbc70_v6 *)g_10492db4)->a_0[(int32_t)esi];
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t1), 0x1388u);
+        t3 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (XI_GLOBAL(uint32_t, 0x10492db4u))));
         *out_edx = t3;
-        XI_CALL_AT(0, (uintptr_t)ebx, 0x10u, (uintptr_t)g_10492db4, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t3);
-        t4 = (uint32_t)(*out_edx);
-        if (((int32_t)(esi + 1u)) < ((int32_t)((struct o_100dbc70_v6 *)g_10492db4)->f_2ee0))
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(ebx), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10492db4u))), (uint32_t)(uintptr_t)(t3));
+        t4 = (*out_edx);
+        if ((int32_t)(esi + 1u) < (int32_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10492db4u))) + (12000)))
         {
-            eax = g_10492db4;
-            ecx = ((struct o_100dbc70_v6 *)g_10492db4)->f_2ee0;
+            eax = (XI_GLOBAL(uint32_t, 0x10492db4u));
+            ecx = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10492db4u))) + (12000));
             edx = t4;
             esi = esi + 1u;
             goto L_100dbce3;
         }
-        eax = g_10492db4;
+        eax = (XI_GLOBAL(uint32_t, 0x10492db4u));
     }
-    g_10492db4 = 0u;
-    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    XI_GLOBAL(uint32_t, 0x10492db4u) = (uint32_t)(0u);
+;
+    return (eax & 0xffffff00u) | 1u;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define ntGameEnd_inner_step(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) ntGameEnd_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

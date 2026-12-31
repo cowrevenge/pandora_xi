@@ -39,7 +39,7 @@ double d1;
     d3 = (double)(float)xi_fr(pnx_fcw, (double)arg_0x8 + (double)arg_0x10);
     xi_stf32(pnx_sp0 + (-32), (float)((float)d3));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
-    t4 = (uint32_t)(uintptr_t)(KO_fn_1016a2d0((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), XI_CAST(struct KO *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x3cu), pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t4 = (uint32_t)(uintptr_t)(KO_fn_1016a2d0(0u, XI_CAST(struct KO *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x3cu), pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     if ((uint8_t)t4 == 0u) goto L_10181463;
     t5 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(XI_PTR(unsigned char *, arg5) + (0), (uint32_t)(t5));
@@ -53,7 +53,7 @@ L_10181463: ;
     d7 = (double)(float)xi_fr(pnx_fcw, (double)arg_0x8 - (double)(XI_GLOBAL(float, 0x1033678cu)));
     xi_stf32(pnx_sp0 + (-32), (float)((float)d7));
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t8 = (uint32_t)(uintptr_t)(KO_fn_1016a2d0((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), XI_CAST(struct KO *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t8 = (uint32_t)(uintptr_t)(KO_fn_1016a2d0(0u, XI_CAST(struct KO *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     if ((uint8_t)t8 != 0u)
     {
         t9 = xi_ld32(pnx_sp0 + (-8));

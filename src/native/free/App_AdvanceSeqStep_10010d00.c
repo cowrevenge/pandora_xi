@@ -4,8 +4,8 @@
 
 void App_AdvanceSeqStep(struct o_10010d00_0 *param_1)
 {
-    param_1->f_4 = (uint16_t)((uint32_t)(param_1->f_4 + 1));
-    param_1->f_6 = (uint16_t)0;
+    param_1->f_4_2 = (uint16_t)((uint32_t)(param_1->f_4_2 + 1));
+    param_1->f_6_2 = (uint16_t)0;
     return;
 }
 

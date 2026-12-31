@@ -52,7 +52,7 @@ struct o_1013d760_5 *CTkItemData_CTkItemData_do_BitFilterCalc(uint32_t pnx_entry
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10159fb0_v9 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1007b1c0_12 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_edi = l_8;
@@ -61,7 +61,7 @@ struct o_1013d760_5 *CTkItemData_CTkItemData_do_BitFilterCalc(uint32_t pnx_entry
             *out_esi = l_4;
             goto E_1015bbdc;
         case 2:
-            in_eax = (uintptr_t)((struct o_10159fb0_v9 *)(*out_eax));
+            in_eax = (uintptr_t)((struct o_1007b1c0_12 *)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
             in_edi = l_8;
@@ -70,7 +70,7 @@ struct o_1013d760_5 *CTkItemData_CTkItemData_do_BitFilterCalc(uint32_t pnx_entry
             *out_esi = l_4;
             goto E_1015bbe3;
         case 3:
-            eax = (uintptr_t)((struct o_10159fb0_v9 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1007b1c0_12 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_edi = l_8;
@@ -79,7 +79,7 @@ struct o_1013d760_5 *CTkItemData_CTkItemData_do_BitFilterCalc(uint32_t pnx_entry
             *out_esi = l_4;
             goto E_1015bbf0;
         case 4:
-            eax = (uintptr_t)((struct o_10159fb0_v9 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1007b1c0_12 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             self = machine_edi;
@@ -118,8 +118,8 @@ E_1015bbe3:;
     ecx = t2;
     edx = t3;
 E_1015bbf0:;
-    *out_eax = (uintptr_t)((struct o_10159fb0_v9 *)eax);
-    t4 = ((struct o_1013d760_5 *)CTkEquip_do_ResetState(-16, (uintptr_t)((struct o_10159fb0_v9 *)eax), 0u, edx, 0u, out_eax, out_ecx, out_edx));
+    *out_eax = (uintptr_t)((struct o_1007b1c0_12 *)eax);
+    t4 = ((struct o_1013d760_5 *)CTkEquip_do_ResetState(-16, (uintptr_t)((struct o_1007b1c0_12 *)eax), 0u, edx, 0u, out_eax, out_ecx, out_edx));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return t4;

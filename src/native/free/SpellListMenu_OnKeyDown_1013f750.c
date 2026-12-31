@@ -1,56 +1,66 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013f750.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013f750 */
+#define XI_TYPED
 #include "SpellListMenu_OnKeyDown_1013f750.h"
 #include "KaMenuMagicOpenMenu_1022b220.h"
 #include "player_can_use_item_gate_10097d50.h"
 
-uint32_t SpellListMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t SpellListMenu_OnKeyDown(void *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    if ((uint16_t)arg1 != 5u)
+    if (((uint16_t)arg1) != 5u)
     {
         eax = in_eax;
         edx = in_edx;
         goto L_1013f7c7;
     }
-    if ((uint32_t)(int16_t)arg2 - 1u > 7u) goto L_1013f7a0;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1013f7ccu + (uint32_t)(int16_t)arg2 * 4u - 4u));
-    switch (t1 - XI_RD)
+    if ((((uint32_t)((int16_t)arg2)) - 1u) > 7u)
     {
-    case 0x1013f76fu: goto L_1013f76f;
-    case 0x1013f776u: goto L_1013f776;
-    case 0x1013f77du: goto L_1013f77d;
-    case 0x1013f784u: goto L_1013f784;
-    case 0x1013f78bu: goto L_1013f78b;
-    case 0x1013f792u: goto L_1013f792;
-    case 0x1013f799u: goto L_1013f799;
-    case 0x1013f7a2u: esi = 5u; goto L_1013f7a2;
-    default: XI_TRAP(0x1013f768u, "switch");
+        goto L_1013f7a0;
+    }
+    switch (((uint32_t)((int16_t)arg2)) - 1u)
+    {
+        case 0:
+            goto L_1013f76f;
+        case 1:
+            goto L_1013f776;
+        case 4:
+            goto L_1013f77d;
+        case 3:
+            goto L_1013f784;
+        case 5:
+            goto L_1013f78b;
+        case 6:
+            goto L_1013f792;
+        case 7:
+            goto L_1013f799;
+        case 2:
+            esi = 5u;
+            goto L_1013f7a2;
+        default:
+            XI_TRAP(0x13f768u, "switch");
     }
     return 0;
-L_1013f76f: ;
+L_1013f76f:;
     esi = 1u;
-L_1013f7a2: ;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+L_1013f7a2:;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = player_can_use_item_gate();
     t3 = (*out_ecx);
-    t4 = (*out_edx);
-    if ((uint8_t)t2 != 0u)
+    t4 = (uint32_t)(*out_edx);
+    if (((uint8_t)t2) != 0u)
     {
         eax = t2;
         ecx = t3;
@@ -63,44 +73,45 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_esi = esi;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (KaMenuMagicOpenMenu(esi, 1u, 0u, 0u, 0u, 0u, edx, esi, 0u, (pnx_esp - 0x10u)), 0u);
-    t6 = (*out_edx);
+    t5 = ((XI_AT(-20) KaMenuMagicOpenMenu(esi, 1u, 0u, 0u, 0u, 0u, edx, esi, 0u)), 0u);
+    t6 = (uint32_t)(*out_edx);
     *out_esi = in_esi;
     *out_edx = t6;
     return t5;
-L_1013f776: ;
+L_1013f776:;
     esi = 2u;
     goto L_1013f7a2;
-L_1013f77d: ;
+L_1013f77d:;
     esi = 3u;
     goto L_1013f7a2;
-L_1013f784: ;
+L_1013f784:;
     esi = 4u;
     goto L_1013f7a2;
-L_1013f78b: ;
+L_1013f78b:;
     esi = 6u;
     goto L_1013f7a2;
-L_1013f792: ;
+L_1013f792:;
     esi = 7u;
     goto L_1013f7a2;
-L_1013f799: ;
+L_1013f799:;
     esi = 8u;
     goto L_1013f7a2;
-L_1013f7a0: ;
+L_1013f7a0:;
     esi = 0u;
     goto L_1013f7a2;
-L_1013f7bc: ;
+L_1013f7bc:;
     *out_esi = esi;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = (KaMenuMagicOpenMenu(esi, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u, (pnx_esp - 0x10u)), 0u);
-    t8 = (*out_edx);
+    t7 = ((XI_AT(-20) KaMenuMagicOpenMenu(esi, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u)), 0u);
+    t8 = (uint32_t)(*out_edx);
     eax = t7;
     edx = t8;
-L_1013f7c7: ;
+L_1013f7c7:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SpellListMenu_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) SpellListMenu_OnKeyDown((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

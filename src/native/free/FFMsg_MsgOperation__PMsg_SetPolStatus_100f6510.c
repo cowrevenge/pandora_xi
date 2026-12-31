@@ -54,7 +54,7 @@ void FFMsg_MsgOperation__PMsg_SetPolStatus(struct o_100f5060_0 *param_1, uint32_
         *out_eax = 5;
         return;
     }
-    iVar3 = (pol_viewer_api_slot_310(in_ecx, (uint32_t)(*out_edx)), 0u);
+    iVar3 = (pol_viewer_api_slot_310(in_ecx, (*out_edx)), 0u);
     if (iVar3 == 0)
     {
         *out_eax = 0x16;

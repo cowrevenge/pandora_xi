@@ -1,17 +1,19 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a8b10 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a8b10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsMacroEditOne_deleting_dtor_adjustor_1c_101a8b10.h"
 #include "FsMacroEditOne_deleting_dtor_101a4760.h"
 
-uintptr_t FsMacroEditOne_deleting_dtor_adjustor_1c(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t FsMacroEditOne_deleting_dtor_adjustor_1c(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    return ((XI_AT(0) FsMacroEditOne_deleting_dtor((struct o_101a4760_0 *)((struct o_101a8b00_2 *)(*out_ecx)), (uint32_t)(*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
-    return 0u;
-}
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroEditOne_deleting_dtor_adjustor_1c(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) FsMacroEditOne_deleting_dtor_adjustor_1c((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))
+    return (uint32_t)((FsMacroEditOne_deleting_dtor((*out_ecx), (*out_edx), 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax));
+      return 0u;
+/* COW_LIFTED END */
+}

@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ab6e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnMove_OnMove_deleting_dtor_100ab6e0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "OnMove_dtor_100ab810.h"
 
 void OnMove_OnMove_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_esp = pnx_sp0_src;
 *out_esi = (*out_ecx);
 
@@ -14,7 +16,7 @@ void OnMove_OnMove_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in
 
     *out_eax = (OnMove_dtor(XI_CAST(unsigned char *, param_1), (*out_ecx), 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x8u)), 0u);
       if ((param_2 & 1) != 0) {
-        *out_eax = pnx_gcall_at(pnx_esp, 0x10028710u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
+        *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), pnx_esp, in_esi, &pnx_callee_edx);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

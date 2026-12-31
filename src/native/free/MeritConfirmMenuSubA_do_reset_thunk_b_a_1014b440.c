@@ -49,7 +49,7 @@ L_1014b45f:;
     eax = t4;
     return (uint32_t)eax & 0xffffff00u;
 L_1014b476:;
-    return ((uint32_t)eax & 0xffff0000u) | (((*((uint8_t *)eax)) & 0x3fu) >= ((struct o_1003e660_0 *)esi)->f_3);
+    return ((uint32_t)eax & 0xffff0000u) | (((*((uint8_t *)eax)) & 0x3fu) >= ((struct o_10149130_v11 *)esi)->f_3_1);
     return (uint32_t)eax;
 }
 

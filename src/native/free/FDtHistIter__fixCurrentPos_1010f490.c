@@ -81,7 +81,7 @@ L_1010f4b2: ;
     edx = t6;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t7 = FDtHistIter__fixCurrentPos_shared_step(XI_CAST(unsigned char *, xi_ld32(self + (0))), esi, esi + 0xcu, esi + 0xcu);
+    t7 = FDtHistIter__fixCurrentPos_shared_step(XI_CAST(unsigned char *, (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(((uint32_t)(uintptr_t)(self)))))), esi, esi + 0xcu, esi + 0xcu);
     t8 = (*out_edx);
     *out_edx = t8;
     t9 = FDtCondition_Eval(XI_CAST(unsigned char *, esi), t7, 0u, 0u, edx, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);

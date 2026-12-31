@@ -21,7 +21,7 @@ uint32_t NetCellFont_MeasureTextWidth(uintptr_t self, uintptr_t arg3, uintptr_t 
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    struct o_1011cf70_4 *ebx;
+    struct o_1011d380_4 *ebx;
     uintptr_t ecx;
     uint8_t *edi;
     uintptr_t edx;
@@ -37,9 +37,9 @@ uint32_t NetCellFont_MeasureTextWidth(uintptr_t self, uintptr_t arg3, uintptr_t 
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    if (((struct o_1011cf70_4 *)arg_0x4) != 0)
+    if (((struct o_1011d380_4 *)arg_0x4) != 0)
     {
-        ebx = ((struct o_1011cf70_4 *)arg_0x4);
+        ebx = ((struct o_1011d380_4 *)arg_0x4);
         goto L_1011d394;
     }
     return 0xffffffffu;

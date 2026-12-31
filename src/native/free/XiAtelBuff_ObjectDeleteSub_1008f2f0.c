@@ -14,7 +14,7 @@
 extern uintptr_t XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get(sp, ...) (XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get)(__VA_ARGS__)
 #endif
-uint32_t XiAtelBuff_ObjectDeleteSub(void *self, struct o_10014390_v523 **arg1, uint32_t in_eax, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t XiAtelBuff_ObjectDeleteSub(void *self, struct o_10014390_v526 **arg1, uint32_t in_eax, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -41,15 +41,15 @@ uint32_t XiAtelBuff_ObjectDeleteSub(void *self, struct o_10014390_v523 **arg1, u
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t eax;
-    struct o_10014390_v523 *t1;
+    struct o_10014390_v526 *t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t *t2;
     struct o_1000be50_v51 *t3;
     uint32_t t4;
-    struct o_100030c0_v5 *t5;
+    struct o_100030c0_v14 *t5;
     uint32_t t6;
-    struct o_10014390_v523 *t7;
+    struct o_10014390_v526 *t7;
     struct o_10009710_1 *t8;
     uintptr_t t9;
     l_14 = in_esi;
@@ -68,7 +68,7 @@ uint32_t XiAtelBuff_ObjectDeleteSub(void *self, struct o_10014390_v523 **arg1, u
         t4 = t3->f_4;
         l_c = t4;
         *out_eax = t4;
-        t5 = (struct o_100030c0_v5 *)((struct o_100030c0_v5 *)(XI_CALL_AT(32, (uintptr_t)(*arg1)->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1)));
+        t5 = (struct o_100030c0_v14 *)((struct o_100030c0_v14 *)(XI_CALL_AT(32, (uintptr_t)(*arg1)->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1)));
         t6 = t5->f_8;
         l_8 = t6;
         *out_eax = t6;
@@ -98,4 +98,4 @@ uint32_t XiAtelBuff_ObjectDeleteSub(void *self, struct o_10014390_v523 **arg1, u
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_ObjectDeleteSub(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) XiAtelBuff_ObjectDeleteSub((void *)(uintptr_t)(a0), (struct o_10014390_v523 **)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define XiAtelBuff_ObjectDeleteSub(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) XiAtelBuff_ObjectDeleteSub((void *)(uintptr_t)(a0), (struct o_10014390_v526 **)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

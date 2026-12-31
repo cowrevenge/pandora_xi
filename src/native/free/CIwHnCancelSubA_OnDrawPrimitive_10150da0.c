@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10150da0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwHnCancelSubA_OnDrawPrimitive_10150da0.h"
+#include "draw_string_101c9780.h"
 #include "POL_ActiveHandleNameIdStrGet_100f1ac0.h"
 #include "POL_ActiveHandleNameStrGet_100f1a60.h"
 #include "YkWndFriendMenuMess_fn_101c9d50_101c9d50.h"
 
 uint32_t CIwHnCancelSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -94,7 +98,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
             *out_edx = t11;
             pnx_esp = pnx_sp0_src - 0x34u;
-            t12 = pnx_gcall_at(pnx_esp, 0x101c9780u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))), 0x80808080u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))));
+            t12 = (draw_string(t11, t10, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0x80808080u, in_ebp, in_ebx, in_edi, (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
             t13 = (*out_edx);
             eax = t12;
             edx = t13;

@@ -144,7 +144,7 @@ E_10324b5e:
     t22 = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-20));
     xi_st16(XI_PTR(unsigned char *, t20) + (0), (uint16_t)((uint16_t)edx));
     sp2 = in_ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x10324b78u, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x324b78u, "returns from another frame");
     *out_ebx = arg2;
     *out_esi = arg1;
     *out_edi = t21;

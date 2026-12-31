@@ -87,7 +87,7 @@ L_10109ead:;
         goto L_10109ec3;
     }
     t3 = ((struct o_1002c800_v10 *)eax)->f_4;
-    ((XI_AT(-12) GNString_Decorder((uintptr_t)arg1, (struct o_10004dd0_v16 *)t3, t3, 0u, edx, &pnx_callee_ecx, out_edx)), 0u);
+    ((XI_AT(-12) GNString_Decorder((uintptr_t)arg1, (struct o_10067bf0_v13 *)t3, t3, 0u, edx, &pnx_callee_ecx, out_edx)), 0u);
     return (uintptr_t)self;
 L_10109ec3:;
     ((XI_AT(-12) GNString_Decorder((uintptr_t)arg1, 0, 0u, 0u, edx, &pnx_callee_ecx, out_edx)), 0u);

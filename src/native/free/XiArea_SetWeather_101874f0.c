@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101874f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiArea_SetWeather_101874f0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
 #include "Mem_AllocDefault_1002c890.h"
 #include "XiArea_GetCurrentWeatherID_101880b0.h"
@@ -10,6 +11,7 @@
 
 uint32_t XiArea_SetWeather(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -134,7 +136,7 @@ E_10187551:
                 t6 = (*out_ecx);
                 t7 = (*out_edx);
                 *out_edx = t7;
-                pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+                Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
                 t8 = (*out_edx);
                 if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (8)) != 0u)
                 {
@@ -161,7 +163,7 @@ E_10187572:
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 *out_edx = t11;
-                t12 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+                t12 = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
                 t13 = (*out_edx);
                 eax = t12;
                 edx = t13;

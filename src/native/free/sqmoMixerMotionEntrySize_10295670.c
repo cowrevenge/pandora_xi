@@ -22,7 +22,7 @@ uintptr_t sqmoMixerMotionEntrySize(void *self, void *in_edx, uintptr_t arg_0x4, 
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_1000b3f0_v38 *t4;
+    struct o_10071d80_3 *t4;
     uintptr_t t5;
     if (((int32_t)((struct o_10295670_3 *)arg_0x4)->f_2c->f_1c) >= 1)
     {
@@ -42,7 +42,7 @@ L_102956a1:;
     t4 = *((struct o_10295670_v13 *)eax)->f_20;
     t5 = (uintptr_t)((struct o_10295670_v13 *)eax)->f_20;
     arg_0x4 = (uintptr_t)t4;
-    return ((XI_AT(-8) chnBlendBuild_forward_helper(in_edx, t5, (uintptr_t)((struct o_1000b3f0_v38 *)arg_0x4))), (*out_eax));
+    return ((XI_AT(-8) chnBlendBuild_forward_helper(in_edx, t5, (uintptr_t)((struct o_10071d80_3 *)arg_0x4))), (*out_eax));
     return eax;
 }
 

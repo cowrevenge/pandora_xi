@@ -333,20 +333,19 @@ E_1030b956:
     return;
 L_1030b4fa: ;
 E_1030b4fa:
-    t9 = xi_ld32(XI_PTR(unsigned char *, 0x1030b9f1u + ecx * 4u));
-    switch (t9 - XI_RD)
+    switch (ecx)
     {
-    case 0x1030b501u: goto L_1030b501;
-    case 0x1030b5d7u: goto L_1030b5d7;
-    case 0x1030b687u: goto L_1030b687;
-    case 0x1030b6e2u: goto L_1030b6e2;
-    case 0x1030b76bu: goto L_1030b76b;
-    case 0x1030b791u: goto L_1030b791;
-    case 0x1030b882u: goto L_1030b882;
-    case 0x1030b96bu: goto L_1030b96b;
-    case 0x1030b998u: goto L_1030b998;
-    case 0x1030b9eau: goto L_1030b9ea;
-    default: XI_TRAP(0x1030b4fau, "switch");
+    case 0: goto L_1030b501;
+    case 1: goto L_1030b5d7;
+    case 2: goto L_1030b687;
+    case 3: goto L_1030b6e2;
+    case 4: goto L_1030b76b;
+    case 5: goto L_1030b791;
+    case 6: goto L_1030b882;
+    case 9: goto L_1030b96b;
+    case 7: goto L_1030b998;
+    case 8: goto L_1030b9ea;
+    default: XI_TRAP(0x30b4fau, "switch");
     }
     return;
 L_1030b501: ;

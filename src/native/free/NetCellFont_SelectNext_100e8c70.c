@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e8c70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NetCellFont_SelectNext_100e8c70.h"
+#include "gcGroupListReqSet_100e9550.h"
 
 uint32_t NetCellFont_SelectNext(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -104,7 +108,7 @@ L_100e8d7c: ;
         edx = t3;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        pnx_gcall(0x100e9550u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+        gcGroupListReqSet(XI_CAST(unsigned char *, 0u), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t4 = machine_edx;
         edx = t4;
     }

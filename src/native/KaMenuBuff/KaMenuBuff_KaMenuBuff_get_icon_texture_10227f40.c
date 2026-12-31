@@ -32,7 +32,7 @@ void KaMenuBuff_KaMenuBuff_get_icon_texture(struct o_10227f40_0 *self, uintptr_t
     uint32_t b = self->f_65;
     if (b < 2u)
     {
-        *out_ecx = (uintptr_t)(*((struct o_102277e0_v23 **)&g_106671a4.a_c[0].f_4));
+        *out_ecx = (uintptr_t)(*(&g_106671a4.f_10));
         uintptr_t arg = g_1033c204[(int32_t)b];
         (KaMenuBuff_do_file_request_list_cancel_and_free(-8, (*out_ecx), arg, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
     }

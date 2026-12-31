@@ -12,7 +12,7 @@ void FDtHistAttrIter_IsDone(struct o_1010f600_0 *param_1, struct o_1010f600_1 *p
     param_1->f_14 = 0;
     param_1->f_18 = 0;
     param_1->f_1c = 0;
-    param_1->f_20 = 0;
+    param_1->a_20[0].f_0 = 0;
     return;
 }
 

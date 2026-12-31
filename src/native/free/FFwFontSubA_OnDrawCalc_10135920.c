@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10135920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFwFontSubA_OnDrawCalc_10135920.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkTitle_SetMessageNoUpper_10150cd0.h"
 #include "FFwFontSubA_OnDrawCalc_inner_step_101360c0.h"
 
 uint32_t FFwFontSubA_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -61,7 +65,7 @@ L_10135949: ;
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t4 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 0xacu);
+            t4 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0xacu, 0u, pnx_esp, 0xdu, 0xacu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t5 = (*out_edx);
             *out_edx = t5;
             pnx_esp = pnx_sp0_src - 0x14u;

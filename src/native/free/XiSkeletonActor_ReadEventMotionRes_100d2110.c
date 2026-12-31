@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d2110.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_ReadEventMotionRes_100d2110.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "ActorHandle_Constructor_100814a0.h"
 #include "ActorModelParts_ProcessResidentListEntries_100d1450.h"
 #include "CMoResource_FindOrCreateTask_100730e0.h"
@@ -12,6 +13,9 @@
 
 void XiSkeletonActor_ReadEventMotionRes(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -57,12 +61,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
         goto L_100d21f5;
     }
     eax = t1 - 1u;
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x100d2208u + xi_ld8(XI_PTR(unsigned char *, 0x100d2210u + eax)) * 4u));
-    switch (t2 - XI_RD)
+    switch (eax)
     {
-    case 0x100d213du: goto L_100d213d;
-    case 0x100d21f5u: ebx = in_ebx; loc_8 = 0u; goto L_100d21f5;
-    default: XI_TRAP(0x100d2136u, "switch");
+    case 0: case 1: case 6: case 7: goto L_100d213d;
+    case 2: case 3: case 4: case 5: ebx = in_ebx; loc_8 = 0u; goto L_100d21f5;
+    default: XI_TRAP(0x0d2136u, "switch");
     }
     return;
 L_100d213d: ;
@@ -118,7 +121,7 @@ L_100d219f: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x14u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t14 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x14u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
+    t14 = Allocator_Generic(0x14u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t15 = (*out_edx);
     if (t14 == 0u)
     {

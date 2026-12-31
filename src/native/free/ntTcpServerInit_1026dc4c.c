@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026dc4c */
 #define XI_TYPED
 #include "ntTcpServerInit_1026dc4c.h"
+#include "FontGlyphCache_MarkState3_1026db44.h"
 #include "ntTcpServerInit_step_nt_queue_push_1026d771.h"
 #include "ntTcp_init_socket_state_1026d72c.h"
 #include "perror_fragment_10316dab.h"
@@ -51,6 +52,7 @@ uint32_t ntTcpServerInit(uint32_t pnx_entry, void *self, uintptr_t in_df, uint32
     uintptr_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_af = 0u;
     uintptr_t pnx_callee_cf = 0u;
     uintptr_t pnx_callee_df = 0u;
@@ -76,7 +78,7 @@ uint32_t ntTcpServerInit(uint32_t pnx_entry, void *self, uintptr_t in_df, uint32
     uintptr_t t16;
     uint32_t t17;
     uintptr_t t18;
-    uintptr_t t19;
+    struct o_1026dc4c_v49 *t19;
     uint32_t t2;
     uintptr_t t20;
     uintptr_t t21;
@@ -201,8 +203,8 @@ E_1026dcd3:;
     l_c = (uintptr_t)g_1099aeac;
     *out_ecx = (uintptr_t)g_1099aeac;
     *out_edx = t18;
-    t19 = (uintptr_t)g_1099aeac;
-    *out_eax = XI_CALL_AT(0, (uintptr_t)c_1026db44, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t19, (uintptr_t)l_8, (uintptr_t)l_4);
+    t19 = g_1099aeac;
+    *out_eax = (FontGlyphCache_MarkState3((uintptr_t)t19, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t20 = (*out_ecx);
     t21 = (*out_edx);
     eax = 0u;
@@ -227,7 +229,7 @@ E_1026dd00:;
     return t23;
 L_1026dc6f:;
 E_1026dc6f:;
-    g_1099aeac = (struct o_1026ddcd_v13 *)(&g_1068a328);
+    g_1099aeac = (struct o_1026dc4c_v49 *)(&g_1068a328);
     l_c = 0x1007cu;
     l_10 = (uintptr_t)(&g_103907e8);
     l_14 = (uintptr_t)g_1099aeac;

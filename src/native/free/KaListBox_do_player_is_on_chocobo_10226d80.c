@@ -1,19 +1,13 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10226d80 */
 #define XI_TYPED
 #include "KaListBox_do_player_is_on_chocobo_10226d80.h"
+#include "KmItem_fn_100fc160_100fc160.h"
 #include "YkMyroom_fn_101cbe90_101cbe90.h"
 #include "call_player_actor_status_is_stub_101cbe70.h"
 #include "player_is_on_chocobo_101cbe50.h"
 #include "player_is_on_mount_101cbe60.h"
 #include "player_status_blocks_action_101cbec0.h"
 
-/* not converted yet: KmItem_fn_100fc160 */
-#ifdef XI_JUDGE32
-#include "KmItem_fn_100fc160_100fc160.h"
-#define KmItem_fn_100fc160() ((uintptr_t)(uint32_t)(KmItem_fn_100fc160)())
-#else
-extern uintptr_t KmItem_fn_100fc160(void);
-#endif
 /* not converted yet: menu_abisortw_DrawStr_shared_step */
 #ifdef XI_JUDGE32
 #include "menu_abisortw_DrawStr_shared_step_10226e50.h"
@@ -74,7 +68,6 @@ void KaListBox_do_player_is_on_chocobo(uintptr_t param_1, uintptr_t *out_eax, ui
     return;
 }
 
-#undef KmItem_fn_100fc160
 #undef menu_abisortw_DrawStr_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */

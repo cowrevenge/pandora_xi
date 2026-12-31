@@ -17,7 +17,7 @@
 extern uintptr_t CD3DXText_Initialize(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CD3DXText_Initialize(sp, ...) (CD3DXText_Initialize)(__VA_ARGS__)
 #endif
-uintptr_t CD3DXText_Create(void *self, struct o_n16405 **arg1, uintptr_t *arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CD3DXText_Create(void *self, struct o_n17895 **arg1, uintptr_t *arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -98,4 +98,4 @@ L_102f51d6:;
 #undef CD3DXText_Initialize
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXText_Create(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a9) CD3DXText_Create((void *)(uintptr_t)(a0), (struct o_n16405 **)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define CD3DXText_Create(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a9) CD3DXText_Create((void *)(uintptr_t)(a0), (struct o_n17895 **)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

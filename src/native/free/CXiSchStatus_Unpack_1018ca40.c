@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018ca40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSchStatus_Unpack_1018ca40.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "CMoSchedularTask_Interpret_step_ctor_shared_step_1018d0d0.h"
 #include "CXiMainToCalc_SetResult_1018c550.h"
 #include "CXiMainToCalc_ctor_1018c760.h"
@@ -19,6 +20,7 @@
 
 uint32_t CXiSchStatus_Unpack(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
 
@@ -657,7 +659,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     t113 = (CXiSchStatus_free_buffer(esi, eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t114 = (*out_ecx);
     t115 = (*out_edx);
-    pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+    Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
     xi_st32(self + (12), (uint32_t)(0u));
     xi_st8(self + (2), (uint8_t)(0u));
     *out_ebx = in_ebx;
@@ -738,7 +740,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     t126 = (CXiSchStatus_free_buffer(esi, eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t127 = (*out_ecx);
     t128 = (*out_edx);
-    pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+    Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
     xi_st32(self + (12), (uint32_t)(0u));
     xi_st8(self + (2), (uint8_t)(0u));
     *out_ebx = in_ebx;
@@ -808,7 +810,7 @@ E_1018cd68:
         t135 = (CXiSchStatus_free_buffer(esi, eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t136 = (*out_ecx);
         t137 = (*out_edx);
-        pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
     }
 L_1018cd78: ;
 E_1018cd78:

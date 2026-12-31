@@ -90,7 +90,7 @@ uint32_t menu_do_GetCurData(uint32_t pnx_entry, struct x_menu_album *arg1, uintp
 E_101e68a0:;
     l_c = in_esi;
     *out_edx = in_edx;
-    t1 = YkWndSearchList_GetCurData(-16, (uintptr_t)g_10663524);
+    t1 = YkWndSearchList_GetCurData(-16, (uintptr_t)(*(&g_10662e98.f_68c)));
     t2 = (*out_edx);
     if (t1 == 0)
     {

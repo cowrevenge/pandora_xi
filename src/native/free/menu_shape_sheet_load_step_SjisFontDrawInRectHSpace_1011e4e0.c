@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011e4e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_shape_sheet_load_step_SjisFontDrawInRectHSpace_1011e4e0.h"
+#include "menu_shape_sheet_load_shared_step_1011e4b0.h"
 #include "SjisFontDrawInRectHSpace_1011e6d0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
@@ -184,7 +185,7 @@ E_1011e536:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xau);
     pnx_esp = pnx_sp0_src - 0x10u;
-    pnx_gcall_at(pnx_esp, 0x1011e4b0u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0xau)), (uint32_t)(uintptr_t)(edi), 2u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))), 2u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
+    menu_shape_sheet_load_shared_step((uint32_t)(uintptr_t)(self + 0xau), XI_CAST(uint32_t *, edi), 2u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     ecx = t10;
@@ -218,7 +219,7 @@ E_1011e55a:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1cu);
     pnx_esp = pnx_sp0_src - 0x34u;
-    pnx_gcall_at(pnx_esp, 0x1011e4b0u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x1cu)), (uint32_t)(uintptr_t)(edi), 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-64))), 2u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))));
+    menu_shape_sheet_load_shared_step((uint32_t)(uintptr_t)(self + 0x1cu), XI_CAST(uint32_t *, edi), 1u);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     ecx = t16;
@@ -390,7 +391,7 @@ E_1011e62c:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2eu);
     pnx_esp = pnx_sp0_src - 0x10u;
-    pnx_gcall_at(pnx_esp, 0x1011e4b0u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x2eu)), (uint32_t)(uintptr_t)(edi), 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))), 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
+    menu_shape_sheet_load_shared_step((uint32_t)(uintptr_t)(self + 0x2eu), XI_CAST(uint32_t *, edi), 1u);
     t37 = (*out_ecx);
     t38 = (*out_edx);
     ecx = t37;
@@ -422,7 +423,7 @@ E_1011e650:
     xi_st32(pnx_sp0 + (-76), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x32u));
     pnx_esp = pnx_sp0_src - 0x34u;
-    pnx_gcall_at(pnx_esp, 0x1011e4b0u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x32u)), (uint32_t)(uintptr_t)(edi), 0x10u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-64))), 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))));
+    menu_shape_sheet_load_shared_step((uint32_t)(uintptr_t)(self + 0x32u), XI_CAST(uint32_t *, edi), 0x10u);
 E_1011e65c:
     xi_st32(self + (172), (uint32_t)(0u));
     xi_st32(self + (144), (uint32_t)(0u));

@@ -32,7 +32,7 @@ void XiControlActor_fn_100a9d30(struct o_100a9d30_0 *self, uintptr_t in_eax, uin
     uintptr_t t7;
     uintptr_t t8;
     t1 = self->a_34[18];
-    self->f_0 = (struct o_1000b3f0_v38 *)c_1032e808;
+    self->f_0 = (struct o_10071d80_3 *)c_1032e808;
     self->a_34[0] = (uintptr_t)c_1032e7ec;
     if (t1 == 0)
     {

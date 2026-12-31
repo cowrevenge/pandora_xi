@@ -27,17 +27,17 @@ uintptr_t CTkMenuCtrlData_GetButtonLocate(struct o_10118900_0 *self, uint32_t ar
     else
     {
         eax = t1;
-        if (((struct o_10118900_v12 *)eax)->f_3a != self->f_4c)
+        if (((struct o_10118900_v12 *)eax)->f_3a_2 != self->f_4c)
         {
-            ecx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2a);
-            edx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2c);
-            edi = ((uint32_t)in_edi & 0xffff0000u) | ((struct o_10118900_v12 *)eax)->f_3a;
+            ecx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2a_2);
+            edx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2c_2);
+            edi = ((uint32_t)in_edi & 0xffff0000u) | ((struct o_10118900_v12 *)eax)->f_3a_2;
         }
         else
         {
-            ecx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2a);
-            edx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2c);
-            edi = ((uint32_t)in_edi & 0xffff0000u) | ((struct o_10118900_v12 *)eax)->f_3a;
+            ecx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2a_2);
+            edx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2c_2);
+            edi = ((uint32_t)in_edi & 0xffff0000u) | ((struct o_10118900_v12 *)eax)->f_3a_2;
             if (self->f_63 != 0u)
             {
                 ebx = ((uint32_t)in_ebx & 0xffffff00u) | self->f_63;
@@ -72,8 +72,8 @@ uintptr_t CTkMenuCtrlData_GetButtonLocate(struct o_10118900_0 *self, uint32_t ar
         }
         arg1->f_0 = (uint16_t)((uint16_t)ecx);
         arg1->f_2 = (uint16_t)((uint16_t)edx);
-        arg1->f_4 = (uint16_t)((uint16_t)(((uint16_t)ecx) + ((struct o_10118900_v12 *)eax)->f_2e));
-        arg1->f_6 = (uint16_t)((uint16_t)(((uint16_t)edx) + ((struct o_10118900_v12 *)eax)->f_30));
+        arg1->f_4 = (uint16_t)((uint16_t)(((uint16_t)ecx) + ((struct o_10118900_v12 *)eax)->f_2e_2));
+        arg1->f_6 = (uint16_t)((uint16_t)(((uint16_t)edx) + ((struct o_10118900_v12 *)eax)->f_30_2));
     }
     *out_edx = edx;
     return eax;

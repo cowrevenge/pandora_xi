@@ -343,7 +343,7 @@ E_10072b72:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t23 = (XiFileManager_readFile((XI_GLOBAL(uint32_t, 0x10662dccu)), t22, t22, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t23 = (XiFileManager_readFile(eax, t22, t22, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t24 = (*out_edx);
     if ((int32_t)t23 < 0)
     {

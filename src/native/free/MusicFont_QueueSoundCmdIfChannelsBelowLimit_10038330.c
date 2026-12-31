@@ -48,7 +48,7 @@ uintptr_t MusicFont_QueueSoundCmdIfChannelsBelowLimit(struct o_100382c0_0 *arg1,
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t9;
     if (g_1046393c == 0)
     {
@@ -102,7 +102,7 @@ uintptr_t MusicFont_QueueSoundCmdIfChannelsBelowLimit(struct o_100382c0_0 *arg1,
     t4 = (uintptr_t)g_1046393c;
     t5 = ((uint32_t)LobbyThread_QueryChannels(5u, 0xffffffffu, 0xffffffffu, out_edx));
     t6 = (*out_ecx);
-    t7 = (uint32_t)(*out_edx);
+    t7 = (*out_edx);
     if (((int32_t)t5) >= ((int32_t)edi))
     {
         eax = t5;
@@ -128,7 +128,7 @@ L_1003839c:;
     }
     g_104638f4 = (uint8_t)1u;
 L_100383ac:;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     d8 = (double)(*arg2);
     xi_fpush(pnx_st, pnx_top, d8);
     t9 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
@@ -139,7 +139,7 @@ L_100383ac:;
     *out_edx = t12;
     return t11;
 L_100383c8:;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     return 0u;
 L_100383cd:;
     *out_edx = edx;

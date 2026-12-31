@@ -91,7 +91,7 @@ E_1020e3c1:
     case 0x1020e499u: goto L_1020e499;
     case 0x1020e4aau: goto L_1020e4aa;
     case 0x1020e4b7u: goto L_1020e4b7;
-    default: XI_TRAP(0x1020e3c9u, "switch");
+    default: XI_TRAP(0x20e3c9u, "switch");
     }
     return 0;
 L_1020e3d0: ;

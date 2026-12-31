@@ -151,14 +151,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
         }
     }
     if (arg1 > 3u) goto L_101ce343;
-    t24 = xi_ld32(XI_PTR(unsigned char *, 0x101ce350u + arg1 * 4u));
-    switch (t24 - XI_RD)
+    switch (arg1)
     {
-    case 0x101ce275u: goto L_101ce275;
-    case 0x101ce295u: goto L_101ce295;
-    case 0x101ce2c3u: goto L_101ce2c3;
-    case 0x101ce31fu: goto L_101ce31f;
-    default: XI_TRAP(0x101ce26eu, "switch");
+    case 1: goto L_101ce275;
+    case 0: goto L_101ce295;
+    case 2: goto L_101ce2c3;
+    case 3: goto L_101ce31f;
+    default: XI_TRAP(0x1ce26eu, "switch");
     }
     return (uint32_t)(eax);
 L_101ce275: ;

@@ -3,6 +3,7 @@
 #include "FsChatFilterConfigMenu_OnDrawPrimitive_10197fd0.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "FsChatFilterConfigMenu__getIcon_10198240.h"
+#include "YmDrawString_wrapper_101907e0.h"
 
 /* not converted yet: YmMenuShape_Draw */
 #ifdef XI_JUDGE32
@@ -16,36 +17,53 @@
 extern uintptr_t YmMenuShape_Draw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YmMenuShape_Draw(sp, ...) (YmMenuShape_Draw)(__VA_ARGS__)
 #endif
-uintptr_t FsChatFilterConfigMenu_OnDrawPrimitive(uint32_t pnx_entry, struct o_10197fd0_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_10197fd0_1 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+/* not converted yet: StringPageDestroyAll */
+#ifdef XI_JUDGE32
+#include "StringPageDestroyAll_10152f20.h"
+#ifdef XI_STACK
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
+#endif
+uintptr_t FsChatFilterConfigMenu_OnDrawPrimitive(uint32_t pnx_entry, struct o_10197fd0_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fswx, struct o_10197fd0_1 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
+#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10015cb0_v950 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(uint16_t *)(uintptr_t)(xi_my + (-8)))
+#define l_6 (*(uint16_t *)(uintptr_t)(xi_my + (-6)))
 #define l_4 (*(uint16_t *)(uintptr_t)(xi_my + (-4)))
 #define l_2 (*(uint16_t *)(uintptr_t)(xi_my + (-2)))
 #else
     uintptr_t l_2c;
     uintptr_t l_28;
-    uint32_t l_24;
+    uintptr_t l_24;
     uintptr_t l_20;
     uint32_t l_1c;
     uintptr_t l_18;
     uint32_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
-    struct o_10015cb0_v950 l_8;
+    uint16_t l_8;
+    uint16_t l_6;
     uint16_t l_4;
     uint16_t l_2;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -66,8 +84,8 @@ uintptr_t FsChatFilterConfigMenu_OnDrawPrimitive(uint32_t pnx_entry, struct o_10
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t7;
+    uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -98,8 +116,8 @@ E_10197fd0:;
     l_10 = in_ebp;
     l_14 = in_esi;
     l_18 = in_edi;
-    l_8.f_0_2 = (uint16_t)0u;
-    *((uint16_t *)((unsigned char *)&l_8.f_0_4 + 2)) = (uint16_t)0u;
+    l_8 = (uint16_t)0u;
+    l_6 = (uint16_t)0u;
     l_4 = (uint16_t)0u;
     l_2 = (uint16_t)0u;
     edx = in_edx;
@@ -122,24 +140,24 @@ E_10197fef:;
     l_20 = t5;
     l_24 = 0xbu;
     *out_edx = t5;
-    t6 = XI_CALL_AT(-28, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0xbu, (uintptr_t)t5);
-    t7 = (uint32_t)(*out_edx);
+    t6 = StringPageDestroyAll(-28, 0u, t5, 0u, 0xbu, t5, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t7 = (*out_edx);
     l_20 = t6;
-    t8 = (uint32_t)((int16_t)(*((uint16_t *)((unsigned char *)&l_8.f_0_4 + 2))));
+    t8 = (uint32_t)((int16_t)l_6);
     l_24 = t8;
-    t9 = ((uint32_t)((int16_t)l_8.f_0_2)) + 0x21u;
+    t9 = ((uint32_t)((int16_t)l_8)) + 0x21u;
     l_28 = t9;
     *out_eax = t8;
-    t10 = XI_CALL_AT(-4, (uintptr_t)c_101907e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 9u, (uintptr_t)t9, (uintptr_t)t8, (uintptr_t)t6, (uintptr_t)0x80808080u, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_ebp, (uintptr_t)in_ebx, (uintptr_t)l_8.f_0_4);
+    t10 = ((XI_AT(-4) YmDrawString_wrapper(t9, t8, t6, 0x80808080u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
     t11 = (uint32_t)esi + (uint32_t)self->f_18;
     l_1c = t11;
     t12 = FsChatFilterConfigMenu__getIcon((uintptr_t)self, t11, t10, out_ecx);
     l_1c = 0u;
     l_20 = 0u;
     l_24 = 0x80808080u;
-    t13 = (uint32_t)((int16_t)(*((uint16_t *)((unsigned char *)&l_8.f_0_4 + 2))));
+    t13 = (uint32_t)((int16_t)l_6);
     l_28 = t13;
-    t14 = (uint32_t)((int16_t)l_8.f_0_2);
+    t14 = (uint32_t)((int16_t)l_8);
     l_2c = t14;
     *out_edx = t14;
     t15 = YmMenuShape_Draw(-48, 0x0u, self->a_1c[(int32_t)t12], 0u, t14, t13, 0x80808080u, 0u, in_ebx, in_edi, edx, esi, in_fswx, in_ebp, in_ebx, in_edi, esi, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
@@ -162,6 +180,7 @@ E_10198074:;
 }
 
 #undef YmMenuShape_Draw
+#undef StringPageDestroyAll
 #undef l_10
 #undef l_14
 #undef l_18
@@ -172,8 +191,9 @@ E_10198074:;
 #undef l_28
 #undef l_2c
 #undef l_4
+#undef l_6
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsChatFilterConfigMenu_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a10) FsChatFilterConfigMenu_OnDrawPrimitive(((a0) == 0x10197fefu ? 1u : (a0) == 0x10198074u ? 2u : 0u), (struct o_10197fd0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (struct o_10197fd0_1 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))
+#define FsChatFilterConfigMenu_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a10) FsChatFilterConfigMenu_OnDrawPrimitive(((a0) == 0x10197fefu ? 1u : (a0) == 0x10198074u ? 2u : 0u), (struct o_10197fd0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (struct o_10197fd0_1 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

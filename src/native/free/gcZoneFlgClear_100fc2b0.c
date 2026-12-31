@@ -1,33 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc2b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fc2b0 */
+#define XI_TYPED
 #include "gcZoneFlgClear_100fc2b0.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 
-uint32_t gcZoneFlgClear(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t gcZoneFlgClear(uint32_t arg_0x4, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
+    uintptr_t t2;
+    uintptr_t t3;
+    if (g_104dfd98 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100fc2bc;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    return eax & 0xffffff00u;
-L_100fc2bc: ;
+    eax = g_104dfd98;
+    return (uint32_t)eax & 0xffffff00u;
+L_100fc2bc:;
     t1 = arg_0x4;
-    t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (246620));
-    arg_0x4 = (uint32_t)(0u);
-    t3 = t2 & ~t1;
-    xi_st32(XI_PTR(unsigned char *, eax) + (246620), (uint32_t)(t3));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = ((struct o_10014220_v6 *)eax)->f_3c35c;
+    arg_0x4 = 0u;
+    t3 = (uint32_t)t2 & (~t1);
+    ((struct o_10014220_v6 *)eax)->f_3c35c = t3;
     *out_edx = t3;
-    return gcZoneFlgOrSet(~t1, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
-    return eax;
+    return (XI_AT(0) gcZoneFlgOrSet(~t1, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcZoneFlgClear(a0, a1, a2) (XI_SP(a0) gcZoneFlgClear((a1), (uintptr_t *)(uintptr_t)(a2)))

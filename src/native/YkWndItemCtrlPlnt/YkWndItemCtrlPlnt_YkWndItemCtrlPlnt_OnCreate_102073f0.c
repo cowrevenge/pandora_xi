@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102073f0 */
 #define XI_TYPED
 #include "YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_OnCreate_102073f0.h"
+#include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
 #include "myroom_has_no_located_furniture_101cc1c0.h"
 
 /* not converted yet: system_message_decode_and_put */
@@ -14,13 +15,6 @@
 #else
 extern uintptr_t system_message_decode_and_put(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define system_message_decode_and_put(sp, ...) (system_message_decode_and_put)(__VA_ARGS__)
-#endif
-/* not converted yet: YkMyroom_YkMyroom_IsRent */
-#ifdef XI_JUDGE32
-#include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
-#define YkMyroom_YkMyroom_IsRent(a0) (YkMyroom_YkMyroom_IsRent)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void YkMyroom_YkMyroom_IsRent(uintptr_t *);
 #endif
 /* not converted yet: FaqHelp_Rebuild */
 #ifdef XI_JUDGE32
@@ -80,9 +74,9 @@ uintptr_t YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_OnCreate(struct o_102073f0_0 *self
     *out_edx = (uint32_t)edx;
     t4 = FaqHelp_Rebuild(-24, 0x0u, ecx, 0u, 0u, 3u, 0x12u, in_df, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t5 = (*out_edx);
-    *out_ecx = g_106631d4;
+    *out_ecx = *(&g_10662e98.f_33c);
     *out_edx = t5;
-    t6 = g_106631d4;
+    t6 = *(&g_10662e98.f_33c);
     t7 = (YkMyroom_YkMyroom_IsRent(out_eax), (uint32_t)(*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
@@ -125,7 +119,6 @@ uintptr_t YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_OnCreate(struct o_102073f0_0 *self
 }
 
 #undef system_message_decode_and_put
-#undef YkMyroom_YkMyroom_IsRent
 #undef FaqHelp_Rebuild
 
 /* the judge's shim includes this file and calls it with 32-bit words */

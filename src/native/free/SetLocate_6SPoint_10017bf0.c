@@ -5,8 +5,8 @@
 void SetLocate_6SPoint(struct o_10017bf0_0 *self)
 {
     XI_ENTER
-    struct o_100030c0_v5 **eax;
-    struct o_100030c0_v5 **t1;
+    struct o_100030c0_v14 **eax;
+    struct o_100030c0_v14 **t1;
     t1 = self->f_8;
     self->f_0 = (uintptr_t)c_10329f34;
     if (t1 != 0)

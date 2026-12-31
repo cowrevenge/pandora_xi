@@ -1,62 +1,77 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f5233.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f5233 */
+#define XI_TYPED
 #include "CD3DXDwStack_Push_102f5233.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXDwStack_Push(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CD3DXDwStack_Push(struct o_102f5233_0 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebp;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t eax;
+    uintptr_t *ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t *t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
-    if (xi_ld32(self + (4)) != xi_ld32(self + (8))) goto L_102f528b;
-    eax = xi_ld32(self + (8));
-    t1 = eax * 4u + 0x40u;
+    uintptr_t t5;
+    if (self->f_4 != self->f_8)
+    {
+        goto L_102f528b;
+    }
+    eax = self->f_8;
+    t1 = (eax * 4u) + 0x40u;
     *out_eax = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = Allocator_Generic(t1, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
-    t3 = (*out_edx);
-    if (t2 != 0u)
+    t2 = ((uintptr_t *)(XI_AT(-16) Allocator_Generic(XI_ROOM(t1), out_eax, &pnx_callee_ecx, out_edx)));
+    t3 = (uint32_t)(*out_edx);
+    if (t2 != 0)
     {
         edx = t3;
         ebp = t2;
         goto L_102f525d;
     }
-    xi_st32(self + (12), (uint32_t)(0x8007000eu));
+    self->f_c = 0x8007000eu;
     eax = 0x8007000eu;
-L_102f529c: ;
+L_102f529c:;
     return eax;
-L_102f525d: ;
-    if (xi_ld32(self + (0)) != 0u)
+L_102f525d:;
+    if (self->f_0 != 0)
     {
-        esi = xi_ld32(self + (0));
-        t4 = xi_ld32(self + (4)) << 2u;
-        edi = ebp;
+        esi = (uintptr_t)self->f_0;
+        t4 = self->f_4 << 2u;
+        edi = (uintptr_t)ebp;
         ecx = t4 >> 2u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+        while (ecx)
+        {
+            ((uintptr_t *)edi)[0] = ((uintptr_t *)esi)[0];
+            esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
         ecx = t4 & 3u;
-        while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
-        t5 = xi_ld32(self + (0));
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        operator_delete(t5, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
+        while (ecx)
+        {
+            ((struct o_102f5233_v19 *)edi)->f_0_1 = (uint8_t)((struct o_102f5233_v19 *)esi)->f_0_1;
+            esi = (uint32_t)esi + (in_df ? (-1) : 1u);
+            edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+            ecx--;
+        }
+        t5 = (uintptr_t)self->f_0;
+        (XI_AT(-24) operator_delete(t5, out_eax, &pnx_callee_ecx));
     }
-    xi_st32(self + (8), (uint32_t)(xi_ld32(self + (8)) + 0x10u));
-    xi_st32(self + (0), (uint32_t)(ebp));
-L_102f528b: ;
-    xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (0)) + xi_ld32(self + (4)) * 4u), (uint32_t)(arg1));
-    xi_st32(self + (4), (uint32_t)(xi_ld32(self + (4)) + 1u));
+    self->f_8 = (uint32_t)(self->f_8 + 0x10u);
+    self->f_0 = ebp;
+L_102f528b:;
+    self->f_0[(int32_t)(self->f_4)] = arg1;
+    self->f_4 = (uint32_t)(self->f_4 + 1u);
     eax = 0u;
     goto L_102f529c;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXDwStack_Push(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) CD3DXDwStack_Push((struct o_102f5233_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

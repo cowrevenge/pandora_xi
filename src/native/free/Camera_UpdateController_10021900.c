@@ -566,7 +566,7 @@ E_10021a86:;
     }
 E_10021ab7:;
     l_1c = 0x41200000u;
-    t38 = Rand_SignedUniformTimes(0x41200000u, 0u, 0x41200000u, pnx_st, pnx_top, 0u, out_edx);
+    t38 = (XI_AT(-32) Rand_SignedUniformTimes(0x41200000u, 0u, 0x41200000u, pnx_st, pnx_top, 0u, out_edx));
     d39 = xi_fpop(pnx_st, pnx_top);
     eax = t38;
     x0 = d39;

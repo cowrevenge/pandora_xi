@@ -1,15 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018ba60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018ba60 */
+#define XI_TYPED
 #include "XiZone_IsReadingExtData_1018ba60.h"
 #include "XiDoorActor_apply_door_state_read_members_helper_10178780.h"
 
-void XiZone_IsReadingExtData(uint32_t in_eax, uint32_t *out_edx)
+void XiZone_IsReadingExtData(uintptr_t in_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_10178780_1018ba60((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10631f24u)))), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(0u));
+    XiDoorActor_apply_door_state_read_members_helper((struct o_10178780_0 *)g_10631f24, in_eax, 0u);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiZone_IsReadingExtData(a0, a1) XiZone_IsReadingExtData((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

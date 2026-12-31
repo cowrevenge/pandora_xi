@@ -42,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_1025c12c: ;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = XiAtelMess_fn_1025bfd0(arg1, arg2, arg3, 0u, 0u, edx, 0u, 0u, 0u, (pnx_sp0_src - 0x20u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = XiAtelMess_fn_1025bfd0(0u, arg1, arg3, 0u, 0u, edx, 0u, 0u, 0u, (pnx_sp0_src - 0x20u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_ecx = t5;

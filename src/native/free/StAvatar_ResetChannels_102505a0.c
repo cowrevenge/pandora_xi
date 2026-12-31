@@ -79,7 +79,7 @@ E_102505cb:
     *out_ecx = arg1 + 0x198u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t2 = StAvatar_UpdateFlag2(arg1 + 0x198u, esi, in_esi, (pnx_esp - 0x10u), arg1 + 0x198u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
+    t2 = StAvatar_UpdateFlag2(0u, esi, in_esi, (pnx_esp - 0x10u), arg1 + 0x198u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;
@@ -87,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     edx = t4;
 E_102505d8:
     pnx_esp = pnx_sp0_src - 0xcu;
-    StAvatar_UpdateFlag2(arg1 + 0x208u, esi, arg1 + 0x198u, (pnx_esp - 0x10u), arg1 + 0x208u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
+    StAvatar_UpdateFlag2(0u, esi, esi, (pnx_esp - 0x10u), arg1 + 0x208u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
 E_102505e5:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -123,7 +123,7 @@ E_1025061d:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t8 = StAvatar_UpdateFlag2(ebx, esi, in_ebp, (pnx_esp - 0x10u), ebx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
+    t8 = StAvatar_UpdateFlag2(0u, esi, esi, (pnx_esp - 0x10u), ebx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -140,7 +140,7 @@ E_1025062d:
     *out_ecx = ecx;
     *out_edx = arg1 + 0x160u;
     pnx_esp = pnx_sp0_src - 0xcu;
-    StAvatar_UpdateFlag2(arg1 + 0x160u, esi, in_ebp, (pnx_esp - 0x10u), arg1 + 0x160u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
+    StAvatar_UpdateFlag2(0u, esi, esi, (pnx_esp - 0x10u), arg1 + 0x160u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     ecx = t11;
@@ -149,7 +149,7 @@ E_1025063a:
     t13 = arg_0x8;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t14 = StAvatar_UpdateFlag2(arg1 + 0x198u, t13, arg1 + 0x160u, (pnx_esp - 0x10u), arg1 + 0x198u, t13, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
+    t14 = StAvatar_UpdateFlag2(0u, t13, arg1 + 0x160u, (pnx_esp - 0x10u), arg1 + 0x198u, t13, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
@@ -158,7 +158,7 @@ E_1025064b:
     *out_ecx = arg1 + 0x1d0u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t16 = StAvatar_UpdateFlag2(arg1 + 0x1d0u, esi, arg1 + 0x198u, (pnx_esp - 0x10u), arg1 + 0x1d0u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
+    t16 = StAvatar_UpdateFlag2(0u, esi, esi, (pnx_esp - 0x10u), arg1 + 0x1d0u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     eax = t16;
@@ -166,7 +166,7 @@ E_1025064b:
     edx = t18;
 E_10250658:
     pnx_esp = pnx_sp0_src - 0x24u;
-    StAvatar_UpdateFlag2(arg1 + 0x208u, ebx, arg1 + 0x1d0u, (pnx_esp - 0x10u), arg1 + 0x208u, ebx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
+    StAvatar_UpdateFlag2(0u, ebx, arg1 + 0x1d0u, (pnx_esp - 0x10u), arg1 + 0x208u, ebx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
 E_10250665:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

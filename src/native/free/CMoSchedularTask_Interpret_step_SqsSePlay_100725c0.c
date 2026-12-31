@@ -30,7 +30,7 @@ void CMoSchedularTask_Interpret_step_SqsSePlay(struct x_XiDateTime *param_1, uin
         return;
     }
     g_1047d130 = g_1047d130 + 1;
-    (XI_AT(-32) CMoSchedularTask_do_FindFile(0u, (struct o_10072610_1 *)(*out_ecx), param_4, param_4, 0u, (uintptr_t *)param_1, param_2, (uint32_t)((uint32_t)param_3 & (uint32_t)param_4), 0, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-32) CMoSchedularTask_do_FindFile(0u, (struct o_10072610_1 *)(*out_ecx), param_4, param_2, 0u, (uintptr_t *)param_1, param_2, (uint32_t)((uint32_t)param_3 & (uint32_t)param_4), 0, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     *out_eax = (uintptr_t)param_1;
     return;
 }

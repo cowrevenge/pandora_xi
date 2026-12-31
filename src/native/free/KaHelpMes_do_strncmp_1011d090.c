@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011d090.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaHelpMes_do_strncmp_1011d090.h"
+#include "fn_10312980_10312980.h"
 
 uint32_t KaHelpMes_do_strncmp(uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -92,7 +93,7 @@ L_1011d12d: ;
     *out_ecx = t5;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
-    t6 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1 - t5), (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t6 = fn_10312980(arg1 - t5, edx, t5, in_df);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 == 0u)

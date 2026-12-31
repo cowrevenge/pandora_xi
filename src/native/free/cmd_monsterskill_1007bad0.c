@@ -2,7 +2,6 @@
 #define XI_TYPED
 #include "cmd_monsterskill_1007bad0.h"
 #include "MenuPanels_SetTargetValuesFor_102233e0.h"
-#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
 
 /* not converted yet: SeekIdByString */
@@ -16,6 +15,18 @@
 #else
 extern uintptr_t SeekIdByString(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define SeekIdByString(sp, ...) (SeekIdByString)(__VA_ARGS__)
+#endif
+/* not converted yet: YkMyroom_fn_101cc0d0 */
+#ifdef XI_JUDGE32
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
+#ifdef XI_STACK
+#define YkMyroom_fn_101cc0d0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkMyroom_fn_101cc0d0)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+#define YkMyroom_fn_101cc0d0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkMyroom_fn_101cc0d0)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#endif
+#else
+extern uintptr_t YkMyroom_fn_101cc0d0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YkMyroom_fn_101cc0d0(sp, ...) (YkMyroom_fn_101cc0d0)(__VA_ARGS__)
 #endif
 /* not converted yet: MenuPanels_FindEntryByCallback */
 #ifdef XI_JUDGE32
@@ -193,7 +204,7 @@ uint32_t cmd_monsterskill(uint32_t pnx_entry, uint32_t arg3, uintptr_t in_af, ui
             break;
     }
 E_1007bad0:;
-    t1 = (XI_AT(-20) YkMyroom_fn_101cc0d0(((void *)(*out_ecx)), 0x7fu, 0u, in_eax, in_ebx, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
+    t1 = YkMyroom_fn_101cc0d0(-20, (uintptr_t)((void *)(*out_ecx)), 0x7fu, 0u, in_eax, in_ebx, in_edx, &pnx_callee_ebx, out_ecx, out_edx);
     t2 = (*out_edx);
     if (((uint8_t)t1) != 0u)
     {
@@ -270,7 +281,7 @@ E_1007bb61:;
     t13 = ((struct o_1007b710_v197 *)edi)->f_4;
     *out_edx = ((struct o_1007b710_v197 *)edi)->f_0;
     t14 = ((struct o_1007b710_v197 *)edi)->f_0;
-    ((XI_AT(-32) send_0x01A_action_wrapper(t14, t13, 0x19u, eax, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    (send_0x01A_action_wrapper(t14, t13, 0x19u, eax, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t15 = (uint32_t)(*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -286,6 +297,7 @@ E_1007bb7c:;
 }
 
 #undef SeekIdByString
+#undef YkMyroom_fn_101cc0d0
 #undef MenuPanels_FindEntryByCallback
 #undef l_4
 #undef l_8

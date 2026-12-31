@@ -3,7 +3,7 @@
 #include "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h"
 #include "CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec_1015f980.h"
 
-struct o_1015f790_9 **CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu(struct o_1015f960_0 *self, uint32_t arg, uintptr_t esi, uintptr_t saved_esi, uintptr_t *out_esi)
+struct o_1015f760_v8 *CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu(struct o_1015f960_0 *self, uint32_t arg, uintptr_t esi, uintptr_t saved_esi, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -17,7 +17,7 @@ struct o_1015f790_9 **CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu(struct 
     l_4 = saved_esi;
     uint32_t idx = (CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec(arg, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
     *out_esi = saved_esi;
-    return self->a_8c[(int32_t)idx];
+    return (struct o_1015f760_v8 *)self->a_8c[(int32_t)idx];
     return 0;
 }
 

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f6605.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_access_virt_barray_102f6605.h"
+#include "D3DX_jzero_far_102f595e.h"
 #include "D3DX_do_barray_io_102f645c.h"
 
 uint32_t D3DX_access_virt_barray(unsigned char *self, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
@@ -156,7 +157,7 @@ L_102f66e1: ;
     t13 = xi_ld32(XI_PTR(unsigned char *, ebx * 4u + xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    pnx_gcall_at(pnx_esp, 0x102f595eu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(in_edi));
+    D3DX_jzero_far(t13, edi);
     t14 = (*out_edx);
     ecx = edi;
     edx = t14;

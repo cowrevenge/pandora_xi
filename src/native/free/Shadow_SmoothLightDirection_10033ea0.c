@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10033ea0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Shadow_SmoothLightDirection_10033ea0.h"
+#include "vec3_normalize_copy_10027510.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "Vec3_Set_10026e50.h"
 #include "Vec3_SubInPlace_100270a0.h"
@@ -10,6 +11,8 @@
 
 void Shadow_SmoothLightDirection(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 double d1;
@@ -128,7 +131,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
     *out_edx = t14;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t15 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x10027510u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u))));
+    t15 = (uint32_t)(uintptr_t)(vec3_normalize_copy((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), 0u, (*out_esi), (*out_esi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_esi));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     d18 = (double)xi_ldf32(pnx_sp0 + (-4));

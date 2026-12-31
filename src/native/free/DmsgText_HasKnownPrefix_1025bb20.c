@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025bb20 */
 #define XI_TYPED
 #include "DmsgText_HasKnownPrefix_1025bb20.h"
+#include "fn_10312980_10312980.h"
 
 uint32_t DmsgText_HasKnownPrefix(uint32_t pnx_entry, struct x_menu_conf1 *arg1, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, struct o_10003710_t3 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -24,8 +25,8 @@ uint32_t DmsgText_HasKnownPrefix(uint32_t pnx_entry, struct x_menu_conf1 *arg1, 
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    uint32_t t1;
-    uintptr_t t2;
+    uintptr_t t1;
+    uint32_t t2;
     uint32_t t3;
     uint32_t zf;
     switch (pnx_entry)
@@ -198,9 +199,9 @@ E_1025bb48:;
     *out_eax = *((uint32_t *)eax);
     *out_edx = edx;
     t1 = *((uint32_t *)eax);
-    t2 = XI_CALL_AT(-4, (uintptr_t)c_10312980, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)t1, (uintptr_t)2u, (uintptr_t)in_edi, (uintptr_t)in_esi);
+    t2 = (uint32_t)fn_10312980(arg1, (void *)t1, 2u, in_df);
     t3 = (uint32_t)(*out_edx);
-    if (t2 == 0)
+    if (t2 == 0u)
     {
         edx = t3;
         goto L_1025bb6c;

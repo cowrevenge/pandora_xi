@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "gcZone_global_state_small_100faca0.h"
 
-uint32_t gcZone_global_state_small(struct o_100faca0_0 *arg1, struct o_100255c0_1 *arg3, uintptr_t *out_edx)
+uint32_t gcZone_global_state_small(struct o_100faca0_0 *arg1, struct o_1007a1c0_v615 *arg3, uintptr_t *out_edx)
 {
     uintptr_t t1;
     uintptr_t t2;
@@ -18,4 +18,4 @@ uint32_t gcZone_global_state_small(struct o_100faca0_0 *arg1, struct o_100255c0_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcZone_global_state_small(a0, a1, a2) gcZone_global_state_small((struct o_100faca0_0 *)(uintptr_t)(a0), (struct o_100255c0_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define gcZone_global_state_small(a0, a1, a2) gcZone_global_state_small((struct o_100faca0_0 *)(uintptr_t)(a0), (struct o_1007a1c0_v615 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

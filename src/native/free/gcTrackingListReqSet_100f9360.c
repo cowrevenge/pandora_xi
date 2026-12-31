@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9360.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcTrackingListReqSet_100f9360.h"
+#include "enQueSet_100ddd20.h"
 #include "gcTrackingEndSet_100f9430.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
 uint32_t gcTrackingListReqSet(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
@@ -69,7 +71,7 @@ E_100f939f:
     xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(1u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 8u, 0u);
+    t4 = enQueSet(eax, 8u, 0u, &pnx_callee_edx);
     *out_edi = in_edi;
     return (t4 & 0xffffff00u) | 1u;
     return eax;

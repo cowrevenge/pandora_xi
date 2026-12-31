@@ -1,49 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023ffd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1023ffd0 */
+#define XI_TYPED
 #include "LobbyMenuProc_shared_step_1023ffd0.h"
 
-uint32_t LobbyMenuProc_shared_step(unsigned char *self, uint32_t in_eax)
+uintptr_t LobbyMenuProc_shared_step(struct o_1023ffd0_0 *self, uintptr_t in_eax)
 {
-uint32_t eax = in_eax;
-    uint32_t edx;
+    uintptr_t eax = in_eax;
+    uintptr_t edx;
     uint32_t t1;
-
-    if ((XI_GLOBAL(uint32_t, 0x10669078u)) == 0u)
+    if (g_10669078 == 0)
     {
         eax = in_eax;
         goto L_10240011;
     }
-    edx = (XI_GLOBAL(uint32_t, 0x10669078u));
-    if (xi_ld32(self + (24)) - 1u > 3u)
+    edx = g_10669078;
+    if (((uint32_t)self->f_18 - 1u) > 3u)
     {
-        eax = xi_ld32(self + (24)) - 1u;
+        eax = (uint32_t)self->f_18 - 1u;
         goto L_1024000a;
     }
-    eax = xi_ld32(self + (24)) - 1u;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10240014u + eax * 4u));
-    switch (t1 - XI_RD)
+    eax = (uint32_t)self->f_18 - 1u;
+    switch ((uint32_t)eax)
     {
-    case 0x1023ffeau: goto L_1023ffea;
-    case 0x1023fff2u: goto L_1023fff2;
-    case 0x1023fffau: goto L_1023fffa;
-    case 0x10240002u: goto L_10240002;
-    default: XI_TRAP(0x1023ffe3u, "switch");
+        case 0:
+            goto L_1023ffea;
+        case 1:
+            goto L_1023fff2;
+        case 2:
+            goto L_1023fffa;
+        case 3:
+            goto L_10240002;
+        default:
+            XI_TRAP(0x23ffe3u, "switch");
     }
-    return (uint32_t)(eax);
-L_1023ffea: ;
-    xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(0xdu));
-    return (uint32_t)(eax);
-L_1023fff2: ;
-    xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(0xeu));
-    return (uint32_t)(eax);
-L_1023fffa: ;
-    xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(0xfu));
-    return (uint32_t)(eax);
-L_10240002: ;
-    xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(0x23u));
-    return (uint32_t)(eax);
-L_1024000a: ;
-    xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(0xcu));
-L_10240011: ;
-    return (uint32_t)(eax);
+    return eax;
+L_1023ffea:;
+    ((struct o_10164b80_v185 *)edx)->a_0[0].f_2c = 0xdu;
+    return eax;
+L_1023fff2:;
+    ((struct o_10164b80_v185 *)edx)->a_0[0].f_2c = 0xeu;
+    return eax;
+L_1023fffa:;
+    ((struct o_10164b80_v185 *)edx)->a_0[0].f_2c = 0xfu;
+    return eax;
+L_10240002:;
+    ((struct o_10164b80_v185 *)edx)->a_0[0].f_2c = 0x23u;
+    return eax;
+L_1024000a:;
+    ((struct o_10164b80_v185 *)edx)->a_0[0].f_2c = 0xcu;
+L_10240011:;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LobbyMenuProc_shared_step(a0, a1) ((uint32_t)(uintptr_t)LobbyMenuProc_shared_step((struct o_1023ffd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

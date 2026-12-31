@@ -1,64 +1,72 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10120e60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10120e60 */
+#define XI_TYPED
 #include "Cell_switch_routine_10120e60.h"
 
 uint32_t Cell_switch_routine(uint32_t arg1, uint32_t in_eax)
 {
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-
-    if ((XI_GLOBAL(uint32_t, 0x104e1d44u)) == 0u)
+    if ((*(&g_104e1958.a_0[0].f_3ec)) == 0)
     {
         eax = in_eax;
         goto L_10120f06;
     }
-    ecx = (XI_GLOBAL(uint32_t, 0x104e1d44u));
+    ecx = *(&g_104e1958.a_0[0].f_3ec);
     if (arg1 > 5u)
     {
         eax = arg1;
         goto L_10120f06;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10120f0cu + arg1 * 4u));
-    switch (t1 - XI_RD)
+    switch (arg1)
     {
-    case 0x10120e82u: goto L_10120e82;
-    case 0x10120e8au: goto L_10120e8a;
-    case 0x10120e92u: goto L_10120e92;
-    case 0x10120ec0u: goto L_10120ec0;
-    case 0x10120ee6u: goto L_10120ee6;
-    case 0x10120eeeu: goto L_10120eee;
-    default: XI_TRAP(0x10120e7bu, "switch");
+        case 0:
+            goto L_10120e82;
+        case 1:
+            goto L_10120e8a;
+        case 2:
+            goto L_10120e92;
+        case 3:
+            goto L_10120ec0;
+        case 4:
+            goto L_10120ee6;
+        case 5:
+            goto L_10120eee;
+        default:
+            XI_TRAP(0x120e7bu, "switch");
     }
     return 0;
-L_10120e82: ;
-    ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (568));
-L_10120ef4: ;
-    if (!(ecx & 1u)) goto L_10120f03;
-    return 1u;
-L_10120e8a: ;
-    ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (552));
-    goto L_10120ef4;
-L_10120e92: ;
-    if (!(xi_ld32(XI_PTR(unsigned char *, ecx) + (568)) & 1u))
+L_10120e82:;
+    ecx = ((struct o_10120d70_v1 *)ecx)->f_238;
+L_10120ef4:;
+    if (!(((uint32_t)ecx) & 1u))
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (568)) & 1u;
+        goto L_10120f03;
+    }
+    return 1u;
+L_10120e8a:;
+    ecx = ((struct o_10120d70_v1 *)ecx)->f_228;
+    goto L_10120ef4;
+L_10120e92:;
+    if (!(((struct o_10120d70_v1 *)ecx)->f_238 & 1u))
+    {
+        eax = ((struct o_10120d70_v1 *)ecx)->f_238 & 1u;
         eax = eax & 0xffffff00u;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (568)) & 1u;
+        eax = ((struct o_10120d70_v1 *)ecx)->f_238 & 1u;
         eax = (eax & 0xffffff00u) | 1u;
     }
-    t3 = xi_ld32(XI_PTR(unsigned char *, ecx) + (552)) & 1u;
-    xi_st32(XI_PTR(unsigned char *, ecx) + (552), (uint32_t)(t3));
-    xi_st32(XI_PTR(unsigned char *, ecx) + (556), (uint32_t)(0u));
+    t3 = ((struct o_10120d70_v1 *)ecx)->f_228 & 1u;
+    ((struct o_10120d70_v1 *)ecx)->f_228 = t3;
+    ((struct o_10120d70_v1 *)ecx)->f_22c = 0u;
     return eax;
-L_10120ec0: ;
-    t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (552)) & 1u;
+L_10120ec0:;
+    t2 = ((struct o_10120d70_v1 *)ecx)->f_228 & 1u;
     if (t2 == 0u)
     {
         eax = t2;
@@ -69,22 +77,22 @@ L_10120ec0: ;
     eax = t2;
     edx = ecx + 0x228u;
     ecx = t2;
-    xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)(ecx));
+    ((struct o_100037d0_3 *)edx)->f_4 = 0u;
+    ((struct o_100037d0_3 *)edx)->f_0 = (uint32_t)ecx;
     return (eax & 0xffffff00u) | 1u;
-L_10120edd: ;
-    xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)(ecx));
+L_10120edd:;
+    ((struct o_100037d0_3 *)edx)->f_4 = 0u;
+    ((struct o_100037d0_3 *)edx)->f_0 = (uint32_t)ecx;
     return eax & 0xffffff00u;
-L_10120ee6: ;
-    ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (544));
+L_10120ee6:;
+    ecx = ((struct o_10120d70_v1 *)ecx)->f_220;
     goto L_10120ef4;
-L_10120eee: ;
-    ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (560));
+L_10120eee:;
+    ecx = ((struct o_10120d70_v1 *)ecx)->f_230;
     goto L_10120ef4;
-L_10120f03: ;
+L_10120f03:;
     return 0u;
-L_10120f06: ;
+L_10120f06:;
     return eax & 0xffffff00u;
     return eax;
 }

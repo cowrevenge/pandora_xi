@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10200370.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMessageReply1_OnCreate_10200370.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "gcFriendRegistPossibleCheck_100e68a0.h"
 
 uint32_t YkWndMessageReply1_OnCreate(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -120,14 +124,13 @@ E_102003b9:
     }
     eax = xi_ld32(self + (20)) - 2u;
 E_102003c8:
-    t9 = xi_ld32(XI_PTR(unsigned char *, 0x10200490u + xi_ld8(XI_PTR(unsigned char *, 0x102004a0u + eax)) * 4u));
-    switch (t9 - XI_RD)
+    switch (eax)
     {
-    case 0x102003d7u: goto L_102003d7;
-    case 0x102003e3u: goto L_102003e3;
-    case 0x102003f1u: goto L_102003f1;
-    case 0x10200445u: goto L_10200445;
-    default: XI_TRAP(0x102003d0u, "switch");
+    case 0: case 1: goto L_102003e3;
+    case 2: goto L_102003f1;
+    case 3: case 4: case 5: case 6: case 7: goto L_10200445;
+    case 8: case 9: case 10: goto L_102003d7;
+    default: XI_TRAP(0x2003d0u, "switch");
     }
     return 0;
 L_102003d7: ;
@@ -159,7 +162,7 @@ E_102003f1:
     t28 = (*out_ecx);
     t29 = (*out_edx);
     *out_edx = t29;
-    t30 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x73u);
+    t30 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x73u, 0u, pnx_esp, 7u, 0x73u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t31 = (*out_edx);
     *out_edx = t31;
     t32 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, t30, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
@@ -170,7 +173,7 @@ E_102003f1:
     t36 = (*out_ecx);
     t37 = (*out_edx);
     *out_edx = t37;
-    t38 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x73u);
+    t38 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x73u, 0u, pnx_esp, 7u, 0x73u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t39 = (*out_edx);
     *out_edx = t39;
     t40 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, t38, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
@@ -191,7 +194,7 @@ E_10200445:
     t12 = (*out_ecx);
     t13 = (*out_edx);
     *out_edx = t13;
-    t14 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x73u);
+    t14 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x73u, 0u, pnx_esp, 7u, 0x73u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t15 = (*out_edx);
     *out_edx = t15;
     t16 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, t14, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
@@ -202,7 +205,7 @@ E_10200445:
     t20 = (*out_ecx);
     t21 = (*out_edx);
     *out_edx = t21;
-    t22 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x73u);
+    t22 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x73u, 0u, pnx_esp, 7u, 0x73u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t23 = (*out_edx);
     *out_edx = t23;
     t24 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 1u, t22, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));

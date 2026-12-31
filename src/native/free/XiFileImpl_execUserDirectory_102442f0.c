@@ -1,6 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102442f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiFileImpl_execUserDirectory_102442f0.h"
+#include "XiFileImpl_execUserDirectory_step_ByteSwap32_10244620.h"
+#include "XiFileImpl_swap_header_words_102445a0.h"
+#include "XiFileImpl_wraps_ByteSwap32_102445f0.h"
+#include "XiFileImpl_wraps_ByteSwap32_a_102445c0.h"
 #include "TextInputFiles_FileMngSubmitPathKind3_101c4920.h"
 #include "XiFileImpl_execUserDirectory_step_Checksum_10244680.h"
 #include "XiFileImpl_stamp_md5_into_header_10244540.h"
@@ -10,6 +14,9 @@
 
 uint32_t XiFileImpl_execUserDirectory(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_df = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -95,14 +102,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10669091u));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, 0x102445f0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+        XiFileImpl_wraps_ByteSwap32(arg2, ebp, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_edx);
         t3 = (*out_edx);
         edx = t3;
     }
 L_10244510: ;
     *out_eax = arg4;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t28 = (TextInputFiles_FileMngSubmitPathKind3((XI_GLOBAL(uint32_t, 0x10662dccu)), arg1, arg2, arg2, ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t28 = (TextInputFiles_FileMngSubmitPathKind3((XI_GLOBAL(uint32_t, 0x10662dccu)), arg1, arg1, arg2, ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (t28 & 0xffffff00u) | 1u;
 L_10244358: ;
     esi = arg1;
@@ -125,7 +132,7 @@ L_1024437a: ;
     {
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        pnx_gcall_at(pnx_esp, 0x102445a0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(in_edi));
+        XiFileImpl_swap_header_words(XI_CAST(uint32_t *, arg2), ebp, 0u, &pnx_callee_ecx, &pnx_callee_edx);
         t14 = (*out_edx);
         edx = t14;
     }
@@ -158,7 +165,7 @@ L_1024438f: ;
         t6 = (*out_edx);
         *out_edx = t6;
         pnx_esp = pnx_sp0_src - 0xcu;
-        pnx_gcall_at(pnx_esp, 0x102445c0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(ebp));
+        XiFileImpl_wraps_ByteSwap32_a(arg2, ebp, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_edx);
         t7 = (*out_edx);
         edx = t7;
     }
@@ -184,7 +191,7 @@ L_102443c9: ;
         ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10669091u));
         *out_edx = arg1;
         pnx_esp = pnx_sp0_src - 0x10u;
-        pnx_gcall_at(pnx_esp, 0x102445a0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(in_edi));
+        XiFileImpl_swap_header_words(XI_CAST(uint32_t *, arg2), ebp, 0u, &pnx_callee_ecx, &pnx_callee_edx);
         t8 = (*out_edx);
         edx = t8;
     }
@@ -210,7 +217,7 @@ L_102443fc: ;
         ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10669091u));
         *out_edx = arg1;
         pnx_esp = pnx_sp0_src - 0xcu;
-        pnx_gcall_at(pnx_esp, 0x102445a0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(in_edi));
+        XiFileImpl_swap_header_words(XI_CAST(uint32_t *, arg2), ebp, 0u, &pnx_callee_ecx, &pnx_callee_edx);
         t9 = (*out_edx);
         edx = t9;
     }
@@ -262,7 +269,7 @@ L_10244462: ;
         ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10669091u));
         *out_edx = arg1;
         pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, 0x10244620u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(in_edi));
+        XiFileImpl_execUserDirectory_step_ByteSwap32(arg2, ebp, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t15 = (*out_edx);
         edx = t15;
     }

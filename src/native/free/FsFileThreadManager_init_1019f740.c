@@ -43,7 +43,7 @@ uint32_t FsFileThreadManager_init(uint32_t pnx_entry, struct o_1019f740_1 *self,
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -198,7 +198,7 @@ E_1019f761:;
     self->f_8 = eax;
     *out_eax = eax;
     t7 = (uint32_t)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x18u), out_eax, out_ecx, out_edx));
-    t8 = (uint32_t)(*out_edx);
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
 E_1019f76b:;

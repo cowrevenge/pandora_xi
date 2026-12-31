@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "StAvatar_SetModelItemFlags_10250a60.h"
 
-void StAvatar_SetModelItemFlags(uint32_t *param_1, struct o_10250a60_1 *param_2, uint32_t param_3, uintptr_t *out_edx)
+void StAvatar_SetModelItemFlags(struct o_1024e2a0_v454 *param_1, struct o_10250a60_1 *param_2, uint32_t param_3, uintptr_t *out_edx)
 {
     *out_edx = (uintptr_t)param_2;
     struct o_10250a60_v8 *piVar1;
@@ -17,13 +17,13 @@ void StAvatar_SetModelItemFlags(uint32_t *param_1, struct o_10250a60_1 *param_2,
                 do
                 {
                     piVar1 = param_2->f_2c[(int32_t)iVar2];
-                    if (piVar1->f_0 == 0xf0001)
+                    if ((uintptr_t)piVar1->f_0 == 0xf0001)
                     {
                         piVar1->f_84 = (uint32_t)(piVar1->f_84 | 2);
                     }
                     else
                     {
-                        if (piVar1->f_0 == 0xf0002)
+                        if ((uintptr_t)piVar1->f_0 == 0xf0002)
                         {
                             piVar1->f_164 = (uint32_t)(piVar1->f_164 | 4);
                         }
@@ -32,7 +32,7 @@ void StAvatar_SetModelItemFlags(uint32_t *param_1, struct o_10250a60_1 *param_2,
                 }
                 while (((int32_t)iVar2) < ((int32_t)param_2->f_34));
             }
-            *param_1 = (uint32_t)((uint32_t)((*param_1) | 0x2000));
+            param_1->f_0 = (uint32_t)((uint32_t)((uint32_t)param_1->f_0 | 0x2000));
             return;
         }
         if (((int32_t)0) < ((int32_t)param_2->f_34))
@@ -40,13 +40,13 @@ void StAvatar_SetModelItemFlags(uint32_t *param_1, struct o_10250a60_1 *param_2,
             do
             {
                 piVar1 = param_2->f_2c[(int32_t)iVar2];
-                if (piVar1->f_0 == 0xf0001)
+                if ((uintptr_t)piVar1->f_0 == 0xf0001)
                 {
                     piVar1->f_84 = (uint32_t)(piVar1->f_84 & 0xfffffffd);
                 }
                 else
                 {
-                    if (piVar1->f_0 == 0xf0002)
+                    if ((uintptr_t)piVar1->f_0 == 0xf0002)
                     {
                         piVar1->f_164 = (uint32_t)(piVar1->f_164 & 0xfffffffb);
                     }
@@ -55,10 +55,10 @@ void StAvatar_SetModelItemFlags(uint32_t *param_1, struct o_10250a60_1 *param_2,
             }
             while (((int32_t)iVar2) < ((int32_t)param_2->f_34));
         }
-        *param_1 = (uint32_t)((uint32_t)((*param_1) & 0xffffdfff));
+        param_1->f_0 = (uint32_t)((uint32_t)((uint32_t)param_1->f_0 & 0xffffdfff));
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StAvatar_SetModelItemFlags(a0, a1, a2, a3) StAvatar_SetModelItemFlags((a0), (struct o_10250a60_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define StAvatar_SetModelItemFlags(a0, a1, a2, a3) StAvatar_SetModelItemFlags((struct o_1024e2a0_v454 *)(uintptr_t)(a0), (struct o_10250a60_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

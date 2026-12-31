@@ -1,44 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e4980.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e4980 */
+#define XI_TYPED
 #include "YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index_101e4980.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 
-uint32_t YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(uint32_t arg1, uint32_t pnx_sp0_src)
+uintptr_t YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(uint32_t arg1)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t eax = 0u;
     uint32_t t1;
-    uint32_t t2;
-    if ((XI_GLOBAL(uint32_t, 0x10663520u)) == 0u) goto L_101e49c6;
-    eax = (XI_GLOBAL(uint32_t, 0x10663520u));
-    if ((uint32_t)(int16_t)arg1 - 1u > 3u) goto L_101e49af;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x101e49ccu + (uint32_t)(int16_t)arg1 * 4u - 4u));
-    switch (t1 - XI_RD)
+    uintptr_t t2;
+    if ((*(&g_10662e98.f_688)) == 0)
     {
-    case 0x101e499du: goto L_101e499d;
-    case 0x101e49a3u: goto L_101e49a3;
-    case 0x101e49a9u: goto L_101e49a9;
-    case 0x101e49afu: goto L_101e49af;
-    default: XI_TRAP(0x101e4996u, "switch");
+        goto L_101e49c6;
     }
-    return (uint32_t)(eax);
-L_101e499d: ;
-    xi_st8(XI_PTR(unsigned char *, eax) + (120), (uint8_t)(1u));
-L_101e49b2: ;
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663520u))) + (8));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t2, 0u, 0u, &pnx_callee_edx), 0u);
-L_101e49c6: ;
-    return (uint32_t)(eax);
-L_101e49a3: ;
-    xi_st8(XI_PTR(unsigned char *, eax) + (120), (uint8_t)(2u));
+    eax = *(&g_10662e98.f_688);
+    if ((((uint32_t)((int16_t)arg1)) - 1u) > 3u)
+    {
+        goto L_101e49af;
+    }
+    switch (((uint32_t)((int16_t)arg1)) - 1u)
+    {
+        case 1:
+            goto L_101e499d;
+        case 2:
+            goto L_101e49a3;
+        case 3:
+            goto L_101e49a9;
+        case 0:
+            goto L_101e49af;
+        default:
+            XI_TRAP(0x1e4996u, "switch");
+    }
+    return eax;
+L_101e499d:;
+    ((struct o_101d1e90_v156 *)eax)->f_78 = (uint8_t)1u;
+L_101e49b2:;
+    t2 = ((struct o_101d1e90_v156 *)(*(&g_10662e98.f_688)))->f_8;
+    (CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t2, 0u, 0u, &pnx_callee_edx), 0u);
+L_101e49c6:;
+    return eax;
+L_101e49a3:;
+    ((struct o_101d1e90_v156 *)eax)->f_78 = (uint8_t)2u;
     goto L_101e49b2;
-L_101e49a9: ;
-    xi_st8(XI_PTR(unsigned char *, eax) + (120), (uint8_t)(5u));
+L_101e49a9:;
+    ((struct o_101d1e90_v156 *)eax)->f_78 = (uint8_t)5u;
     goto L_101e49b2;
-L_101e49af: ;
-    xi_st8(XI_PTR(unsigned char *, eax) + (120), (uint8_t)(0u));
+L_101e49af:;
+    ((struct o_101d1e90_v156 *)eax)->f_78 = (uint8_t)0u;
     goto L_101e49b2;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(a0, a1) ((uint32_t)(uintptr_t)YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index((a0)))

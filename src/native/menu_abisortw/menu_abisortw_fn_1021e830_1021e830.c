@@ -27,7 +27,7 @@ L_1021e83d:;
         goto L_1021e83d;
     }
 L_1021e860:;
-    self->f_34 = (uint8_t)0u;
+    self->f_34_1 = (uint8_t)0u;
     return eax;
 }
 

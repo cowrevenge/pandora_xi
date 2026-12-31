@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225f90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuAbilitySel_fn_10225f90_10225f90.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "CTkMouse_IsLockedByMenu_101262e0.h"
@@ -8,6 +9,8 @@
 
 uint32_t KaMenuAbilitySel_fn_10225f90(struct KaMenuAbilitySel *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -55,14 +58,14 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-        t1 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x3a4u);
+        t1 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x3a4u, 0u, pnx_esp, 0xeu, 0x3a4u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
 L_10225ffc: ;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
         pnx_esp = pnx_sp0_src - 0x10u;
-        (CTkHelp_SetHelpString((XI_GLOBAL(uint32_t, 0x105781f8u)), eax, eax, 2u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkHelp_SetHelpString(eax, eax, eax, 2u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_10226008: ;
         if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667144u))) + (8)) == 0u)
         {
@@ -132,7 +135,7 @@ L_10225fc3: ;
     *out_eax = eax;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x3a3u);
+    t3 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x3a3u, 0u, pnx_esp, 0xeu, 0x3a3u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t4 = (*out_edx);
     eax = t3;
     edx = t4;

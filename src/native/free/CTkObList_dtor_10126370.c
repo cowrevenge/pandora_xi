@@ -9,7 +9,7 @@ void CTkObList_dtor(struct o_10126370_0 *param_1, uintptr_t *out_eax, uintptr_t 
     uintptr_t pnx_callee_ecx = 0u;
     *out_edi = (*out_ecx);
     struct o_10126370_v4 *puVar1;
-    struct o_100295a0_0 *iVar2;
+    struct o_1006b090_v0 *iVar2;
     uintptr_t puVar3;
     uintptr_t iVar4;
     puVar3 = (uintptr_t)param_1->f_0;

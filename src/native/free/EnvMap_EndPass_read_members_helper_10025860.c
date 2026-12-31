@@ -4,7 +4,7 @@
 
 void EnvMap_EndPass_read_members_helper(struct o_10025860_0 *param_1, uintptr_t *out_eax)
 {
-    uint32_t iVar1;
+    uintptr_t iVar1;
     iVar1 = param_1->f_40;
     if (iVar1 == 0)
     {

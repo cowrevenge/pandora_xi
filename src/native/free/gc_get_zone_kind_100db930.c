@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100db930.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100db930 */
+#define XI_TYPED
 #include "gc_get_zone_kind_100db930.h"
 
-void gc_get_zone_kind(uint32_t *out_eax)
+void gc_get_zone_kind(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)((((uint32_t)((short)((uint32_t)(XI_GLOBAL(uint32_t, 0x104dfd98u)) >> 0x10)) & 0xffffu) << 16 | ((uint32_t)(xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (265596))) & 0xffffu))); return;
-/* COW_LIFTED END */
+    if (g_104dfd98 == 0)
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)g_104dfd98 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_10014220_v6 *)g_104dfd98)->f_40d7c) & 0xffffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gc_get_zone_kind(a0) gc_get_zone_kind((uintptr_t *)(uintptr_t)(a0))

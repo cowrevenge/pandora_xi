@@ -34,10 +34,10 @@ void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(struct o_1011ad50_0 *param_1, uin
         sVar4 = ((int16_t)iVar1->f_22) - ((int16_t)iVar1->f_20);
         iVar2->f_24 = (uint16_t)sVar3;
         iVar2->f_22 = (uint16_t)sVar4;
-        param_1->f_3a = (uint16_t)iVar2->f_1a;
-        param_1->f_3e = (uint16_t)(((int16_t)iVar2->f_1a) + sVar4);
-        param_1->f_3c = (uint16_t)iVar2->f_1c;
-        param_1->f_40 = (uint16_t)(((int16_t)iVar2->f_1c) + sVar3);
+        param_1->f_3a_2 = (uint16_t)iVar2->f_1a;
+        param_1->f_3e_2 = (uint16_t)(((int16_t)iVar2->f_1a) + sVar4);
+        param_1->f_3c_2 = (uint16_t)iVar2->f_1c;
+        param_1->f_40_2 = (uint16_t)(((int16_t)iVar2->f_1c) + sVar3);
     }
     return;
 }

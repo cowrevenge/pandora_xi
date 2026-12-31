@@ -178,13 +178,13 @@ uint32_t cf;
                 t54 = xi_ld32(XI_PTR(unsigned char *, ebx) + (84));
                 t55 = xi_ld32(XI_PTR(unsigned char *, ebx) + (76));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                VCalibrate2_es_anmo_inner_step_b_shared_step(edi + 0x13cu, arg2, t55, t54, t53, t53, pnx_st, pnx_top, 0u);
+                VCalibrate2_es_anmo_inner_step_b_shared_step(edi + 0x13cu, arg2, t55, t55, t54, t53, pnx_st, pnx_top, 0u);
                 d56 = xi_fpop(pnx_st, pnx_top);
                 t57 = xi_ld32(XI_PTR(unsigned char *, ebx) + (88));
                 t58 = xi_ld32(XI_PTR(unsigned char *, ebx) + (84));
                 t59 = xi_ld32(XI_PTR(unsigned char *, ebx) + (72));
                 pnx_esp = pnx_sp0_src - 0xcu;
-                VCalibrate2_es_anmo_inner_step_b_shared_step(edi + 0x148u, arg2, t59, t58, t57, t57, pnx_st, pnx_top, 0u);
+                VCalibrate2_es_anmo_inner_step_b_shared_step(edi + 0x148u, arg2, t59, t59, t58, t57, pnx_st, pnx_top, 0u);
                 d60 = xi_fpop(pnx_st, pnx_top);
             }
         }

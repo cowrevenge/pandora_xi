@@ -28,7 +28,7 @@ void CBaseAllocator_dtor(struct o_10264c60_0 *self, uint32_t in_edx, uintptr_t i
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
-    struct o_100030c0_v5 *t4;
+    struct o_100030c0_v14 *t4;
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
@@ -64,10 +64,10 @@ void CBaseAllocator_dtor(struct o_10264c60_0 *self, uint32_t in_edx, uintptr_t i
     if (self->f_58 != 0)
     {
         eax = (uintptr_t)self->f_58;
-        l_18 = (uintptr_t)((struct o_100030c0_v5 **)eax);
+        l_18 = (uintptr_t)((struct o_100030c0_v14 **)eax);
         *out_edx = edx;
-        t4 = *((struct o_100030c0_v5 **)eax);
-        XI_CALL_AT(-20, (uintptr_t)t4->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t4 = *((struct o_100030c0_v14 **)eax);
+        XI_CALL_AT(-20, (uintptr_t)t4->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)((struct o_100030c0_v14 **)eax));
         t5 = (*out_ecx);
         t6 = (uint32_t)(*out_edx);
         ecx = t5;

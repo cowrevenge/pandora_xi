@@ -67,7 +67,7 @@ void png_set_cHRM(void *self, struct o_102c3756_1 *arg1, struct o_102c7b2e_2 *ar
     double d8;
     double d9;
     uintptr_t eax;
-    uintptr_t *loc_c;
+    uintptr_t loc_c;
     uint32_t t28;
     uintptr_t t29;
     uint32_t t30;
@@ -303,13 +303,13 @@ L_102c7d5b:;
     return;
 L_102c7d41:;
 L_102c7d43:;
-    loc_c = &g_103c9640;
+    loc_c = (uintptr_t)(&g_103c9640);
 L_102c7d51:;
-    (png_warning(-20, 0x0u, (uintptr_t)arg1, (uintptr_t)loc_c, eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi), 0u);
+    (png_warning(-20, 0x0u, (uintptr_t)arg1, (uintptr_t)((struct o_102c365f_2 *)loc_c), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi), 0u);
     goto L_102c7d5b;
 L_102c7d4a:;
 L_102c7d4c:;
-    loc_c = &g_103c960c;
+    loc_c = (uintptr_t)(&g_103c960c);
     goto L_102c7d51;
 }
 

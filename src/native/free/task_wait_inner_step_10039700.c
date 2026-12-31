@@ -14,9 +14,9 @@ uintptr_t task_wait_inner_step(uint32_t pnx_entry, struct o_10039700_1 *self, ui
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     struct o_10039700_1 *t3;
     uint32_t t4;

@@ -119,7 +119,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     xi_st8(self + (88), (uint8_t)((uint8_t)arg1));
     *out_eax = arg1;
     *out_edx = t15;
-    t16 = (uint32_t)(uintptr_t)((YkWndFriendMain_YkWndFriendMain_rebuild_rows((uint32_t)(uintptr_t)(self), XI_CAST(struct YkWndFriendMain *, arg1), 0u, 0u, ebx, 0u, edx, 0u, 0u, ebx, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t16 = (uint32_t)(uintptr_t)((YkWndFriendMain_YkWndFriendMain_rebuild_rows(0u, XI_CAST(struct YkWndFriendMain *, (uint32_t)(uintptr_t)(self)), 0u, 0u, ebx, 0u, edx, 0u, 0u, ebx, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t17 = (*out_edx);
     *out_ebx = ebx;
     *out_edx = t17;

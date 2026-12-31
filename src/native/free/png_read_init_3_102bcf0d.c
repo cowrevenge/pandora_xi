@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102bcf0d.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_read_init_3_102bcf0d.h"
+#include "fn_103169e0_103169e0.h"
+#include "png_set_read_fn_102c3cd4.h"
 #include "fn_10316dd0_10316dd0.h"
 #include "inflateInit__102c3e87.h"
 #include "png_create_struct_102c4348.h"
@@ -11,6 +13,10 @@
 
 void png_read_init_3(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_df = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -98,7 +104,7 @@ E_102bcf44:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-    t2 = pnx_gcall_at(pnx_esp, 0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-68))), (uint32_t)(uintptr_t)(esi), 0x40u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t2 = fn_103169e0(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-68)), esi, 0x40u, 0u, 0u, 0u, (*out_edi), (*out_esi), pnx_esp, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (arg3 >= 0x260u)
@@ -145,7 +151,7 @@ E_102bcf70:
     *out_ecx = t10;
     *out_edx = t11;
     pnx_esp = pnx_sp0_src - 0x54u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-68))), 0x40u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-92))), 0u);
+    *out_eax = fn_103169e0(0u, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-68)), 0x40u, 0u, 0u, 0u, (*out_edi), (*out_esi), pnx_esp, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-108), (uint32_t)(0x2000u));
@@ -205,7 +211,7 @@ E_102bcff9:
     t22 = xi_ld32(XI_PTR(unsigned char *, esi) + (176));
     xi_st32(XI_PTR(unsigned char *, esi) + (132), (uint32_t)(t22));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-    *out_eax = pnx_gcall_at(pnx_esp, 0x102c3cd4u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-80))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-76))));
+    *out_eax = (png_set_read_fn(esi, 0u, 0u, (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     *out_ebx = xi_ld32(pnx_sp0 + (-72));
     *out_esi = xi_ld32(pnx_sp0 + (-76));
     *out_edi = xi_ld32(pnx_sp0 + (-80));

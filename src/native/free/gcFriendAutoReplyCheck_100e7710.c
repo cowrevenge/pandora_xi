@@ -6,7 +6,7 @@ void gcFriendAutoReplyCheck(struct o_100e7680_0 *param_1, uintptr_t *out_eax, ui
 {
     *out_eax = (uintptr_t)param_1;
     *out_ecx = 0u;
-    if (((uint32_t)param_1->a_0[0].f_8 & 0xe000) == 0x8000)
+    if (((uint32_t)param_1->f_8 & 0xe000) == 0x8000)
     {
         *out_eax = 1;
         return;

@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011dba0 */
 #define XI_TYPED
 #include "Sjis_do_sjis_read_char_1011dba0.h"
-
-/* not converted yet: sjis_read_char */
-#ifdef XI_JUDGE32
 #include "sjis_read_char_1011daa0.h"
-#define sjis_read_char(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(sjis_read_char)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-extern uintptr_t sjis_read_char(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
+
 uint32_t Sjis_do_sjis_read_char(uint32_t pnx_entry, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -87,17 +81,17 @@ E_1011dba0:;
     l_8 = t1;
     *out_eax = (uintptr_t)(&a_4);
     *out_edx = in_edx;
-    t2 = ((uint32_t)sjis_read_char(t1, t1, (uintptr_t)(&a_4), &pnx_callee_ecx, out_edx));
+    t2 = (uint32_t)sjis_read_char(t1, (struct o_100eb1b0_v3 *)t1, (struct o_100af180_3 *)(&a_4), &pnx_callee_ecx, out_edx);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
 E_1011dbaf:;
-    if ((uint32_t)(uint16_t)a_4 < 0x61u)
+    if ((uint32_t)arg_0x4 < 0x61u)
     {
-        eax = (eax & 0xffff0000u) | (uint32_t)(uint16_t)a_4;
+        eax = (eax & 0xffff0000u) | (uint32_t)arg_0x4;
         goto L_1011dbc3;
     }
-    eax = (eax & 0xffff0000u) | (uint32_t)(uint16_t)a_4;
+    eax = (eax & 0xffff0000u) | (uint32_t)arg_0x4;
 E_1011dbbd:;
     if (((uint16_t)eax) <= 0x7au)
     {
@@ -156,7 +150,6 @@ E_1011dbf6:;
     return eax;
 }
 
-#undef sjis_read_char
 #undef a_4
 #undef l_4
 #undef l_8

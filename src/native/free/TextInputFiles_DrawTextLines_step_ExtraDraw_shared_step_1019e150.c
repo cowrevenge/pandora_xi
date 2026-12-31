@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step_1019e150.h"
 
-uint32_t TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step(uintptr_t arg1)
+uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step(uintptr_t arg1)
 {
-    uint32_t t1;
+    uintptr_t t1;
     if (((int8_t)arg1) < 48)
     {
         goto L_1019e162;
@@ -143,4 +143,4 @@ L_1019e24a:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step(a0) TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step((uintptr_t)(uintptr_t)(a0))
+#define TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step(a0) ((uint32_t)(uintptr_t)TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step((uintptr_t)(uintptr_t)(a0)))

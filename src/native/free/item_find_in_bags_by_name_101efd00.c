@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101efd00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_find_in_bags_by_name_101efd00.h"
+#include "CTkEquip_do_ResetState_1015a680.h"
 #include "CTkEquip_IsEquipment_wrapper_101cc3a0.h"
 #include "CTkItemDataMenber_GetKansi_10159f20.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
@@ -12,6 +13,9 @@
 
 uint32_t item_find_in_bags_by_name(uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -149,7 +153,7 @@ L_101efd9f: ;
     *out_eax = (eax & 0xffffff00u) | (uint8_t)(t14 + 1u);
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t15 = pnx_gcall_at(pnx_esp, 0x1015a680u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))));
+    t15 = CTkEquip_do_ResetState(esi, (*out_edi), 0u, (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t16 = (*out_edx);
     *out_edx = t16;
     pnx_esp = pnx_sp0_src - 0x18u;

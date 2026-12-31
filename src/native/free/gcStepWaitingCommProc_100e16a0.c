@@ -1,120 +1,72 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e16a0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e16a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcStepWaitingCommProc_100e16a0.h"
 #include "ntCacheCheckStatus_100d92a0.h"
 
-uint32_t gcStepWaitingCommProc(uint32_t pnx_entry, uintptr_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t gcStepWaitingCommProc(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
 {
-    XI_ENTER
-#ifdef XI_STACK
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
-#define a_c (*(uintptr_t *)(uintptr_t)(xi_my + (12)))
-#else
-    uintptr_t l_8;
-    uintptr_t l_4;
-    uintptr_t a_c;
-    a_c = arg_0xc;
-#endif
-    uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
-    uintptr_t edx;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
+uint32_t eax;
+    uint32_t edx;
     uint32_t sf;
-    struct o_100e16a0_v28 *t1;
-    uintptr_t t2;
-    uintptr_t t3;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    ;
+;
     switch (pnx_entry)
     {
-        case 1:
-            eax = (*out_eax);
-            edx = (*out_edx);
-            sf = in_sf;
-            goto E_100e16a8;
-        case 2:
-            eax = (*out_eax);
-            edx = (*out_edx);
-            sf = in_sf;
-            goto E_100e16b5;
-        case 3:
-            eax = (*out_eax);
-            edx = (*out_edx);
-            sf = in_sf;
-            goto E_100e16bc;
-        case 4:
-            eax = (*out_eax);
-            edx = (*out_edx);
-            sf = in_sf;
-            goto E_100e16c4;
-        case 5:
-            eax = (*out_eax);
-            edx = (*out_edx);
-            sf = in_sf;
-            goto E_100e16ce;
-        case 6:
-            eax = (*out_eax);
-            edx = (*out_edx);
-            sf = in_sf;
-            goto E_100e16d0;
-        case 7:
-            eax = (*out_eax);
-            edx = (*out_edx);
-            sf = in_sf;
-            goto E_100e16d3;
-        default:
-            break;
+    case 0x100e16a8u: eax = (*out_eax); edx = (*out_edx); sf = in_sf; goto E_100e16a8;
+    case 0x100e16b5u: eax = (*out_eax); edx = (*out_edx); sf = in_sf; goto E_100e16b5;
+    case 0x100e16bcu: eax = (*out_eax); edx = (*out_edx); sf = in_sf; goto E_100e16bc;
+    case 0x100e16c4u: eax = (*out_eax); edx = (*out_edx); sf = in_sf; goto E_100e16c4;
+    case 0x100e16ceu: eax = (*out_eax); edx = (*out_edx); sf = in_sf; goto E_100e16ce;
+    case 0x100e16d0u: eax = (*out_eax); edx = (*out_edx); sf = in_sf; goto E_100e16d0;
+    case 0x100e16d3u: eax = (*out_eax); edx = (*out_edx); sf = in_sf; goto E_100e16d3;
+    default: break;
     }
-E_100e16a0:;
-    if (arg_0xc == 0)
+E_100e16a0:
+    if (arg_0xc == 0u)
     {
         eax = arg_0xc;
         edx = in_edx;
         goto L_100e16d3;
     }
     eax = arg_0xc;
-E_100e16a8:;
-    l_4 = (uintptr_t)(&a_c);
-    l_8 = (uintptr_t)(*((struct o_100e16a0_v28 **)eax));
+E_100e16a8:
+    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
     *out_eax = eax;
-    t1 = *((struct o_100e16a0_v28 **)eax);
-    t2 = (XI_AT(-12) ntCacheCheckStatus(0u, (struct o_100d92a0_1 *)t1, &a_c, (uintptr_t)t1, in_esi, out_eax, out_edx, &pnx_callee_esi));
+    t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = ntCacheCheckStatus(0u, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), t1, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
-E_100e16b5:;
-    if (eax != 0)
-    {
-        goto L_100e16d3;
-    }
-E_100e16bc:;
-    if (arg_0xc != 0)
+E_100e16b5:
+    if (eax != 0u) goto L_100e16d3;
+E_100e16bc:
+    if (arg_0xc != 0u)
     {
         eax = arg_0xc;
-        sf = ((int32_t)arg_0xc) < 0;
+        sf = (int32_t)arg_0xc < 0;
         goto L_100e16ce;
     }
-E_100e16c4:;
-    *((uint16_t *)arg1) = (uint16_t)((uint16_t)((*((uint16_t *)arg1)) + 1u));
+E_100e16c4:
+    xi_st16(XI_PTR(unsigned char *, arg1) + (0), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (0)) + 1u)));
     *out_edx = edx;
-    return ((uint32_t)arg1 & 0xffffff00u) | 1u;
-L_100e16ce:;
-E_100e16ce:;
-    if (sf)
-    {
-        goto L_100e16d3;
-    }
-E_100e16d0:;
+    return (arg1 & 0xffffff00u) | 1u;
+L_100e16ce: ;
+E_100e16ce:
+    if (sf) goto L_100e16d3;
+E_100e16d0:
     *out_edx = edx;
-    return ((uint32_t)eax & 0xffffff00u) | 1u;
-L_100e16d3:;
-E_100e16d3:;
+    return (eax & 0xffffff00u) | 1u;
+L_100e16d3: ;
+E_100e16d3:
     *out_edx = edx;
-    return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax & 0xffffff00u;
+    return eax;
 }
-
-#undef a_c
-#undef l_4
-#undef l_8
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define gcStepWaitingCommProc(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) gcStepWaitingCommProc(((a0) == 0x100e16a8u ? 1u : (a0) == 0x100e16b5u ? 2u : (a0) == 0x100e16bcu ? 3u : (a0) == 0x100e16c4u ? 4u : (a0) == 0x100e16ceu ? 5u : (a0) == 0x100e16d0u ? 6u : (a0) == 0x100e16d3u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

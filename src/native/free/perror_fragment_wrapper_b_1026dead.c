@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "perror_fragment_wrapper_b_1026dead.h"
 #include "perror_fragment_10316dab.h"
+#include "perror_fragment_wrapper_b_shared_step_1026db61.h"
 
 uint32_t perror_fragment_wrapper_b(uint32_t arg1, uint32_t in_ebp, uint32_t in_edx, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
@@ -15,8 +16,8 @@ uint32_t perror_fragment_wrapper_b(uint32_t arg1, uint32_t in_ebp, uint32_t in_e
     uint32_t l_8;
     uint32_t l_4;
 #endif
-    uintptr_t t1;
-    uintptr_t t2;
+    struct o_1026dc4c_v49 *t1;
+    uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -27,8 +28,8 @@ uint32_t perror_fragment_wrapper_b(uint32_t arg1, uint32_t in_ebp, uint32_t in_e
     *out_eax = arg1;
     *out_ecx = (uintptr_t)g_1099aeb0;
     *out_edx = in_edx;
-    t1 = (uintptr_t)g_1099aeb0;
-    t2 = XI_CALL_AT(16, (uintptr_t)c_1026db61, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)arg1, (uintptr_t)in_ebp);
+    t1 = g_1099aeb0;
+    t2 = perror_fragment_wrapper_b_shared_step((struct o_1026db61_0 *)t1, arg1);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     *out_cf = 0u;

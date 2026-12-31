@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b1a20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqinIOParseSkinText_102b1a20.h"
+#include "SqinSkin_ResizeItemArray_1029a350.h"
+#include "SqinSkin_in_file_sqinSkin_c_1029a080.h"
+#include "sqinClusterDestroy_102af600.h"
 #include "SqinSkinAppend_Append_1029a3a0.h"
 #include "fn_10311ef0_10311ef0.h"
 #include "fn_103128b2_103128b2.h"
@@ -18,6 +21,9 @@
 
 void sqinIOParseSkinText(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -323,7 +329,7 @@ E_102b1a47:
     xi_st32(pnx_sp0 + (-1100), (uint32_t)(t6));
     *out_eax = t6;
     pnx_esp = pnx_sp0_src - 0x440u;
-    t7 = pnx_gcall_at(pnx_esp, 0x1029a350u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1092))));
+    t7 = SqinSkin_ResizeItemArray(t6, t5, 0u, (*out_ebp), (*out_ebx), (*out_edi), 0u, (*out_esi), pnx_esp);
     eax = t7;
 E_102b1a59:
     t8 = arg_0x8;
@@ -848,7 +854,7 @@ E_102b1d72:
         xi_st32(pnx_sp0 + (-1076), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1056))));
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-1056));
         pnx_esp = pnx_sp0_src - 0x428u;
-        t96 = pnx_gcall_at(pnx_esp, 0x102af600u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1056))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1072))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1068))));
+        t96 = (sqinClusterDestroy(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-1056))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         eax = t96;
 E_102b1d7c: ;
     }
@@ -958,7 +964,7 @@ E_102b1e08:
 E_102b1e15:
     xi_st32(pnx_sp0 + (-1108), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     pnx_esp = pnx_sp0_src - 0x448u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x1029a080u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1104))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1100))));
+    *out_eax = (SqinSkin_in_file_sqinSkin_c(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 E_102b1e22:
     *out_ebx = xi_ld32(pnx_sp0 + (-1060));
     *out_esi = xi_ld32(pnx_sp0 + (-1068));
@@ -1005,7 +1011,7 @@ E_102b1e59:
 E_102b1e66:
     xi_st32(pnx_sp0 + (-1108), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     pnx_esp = pnx_sp0_src - 0x448u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x1029a080u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1104))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1100))));
+    *out_eax = (SqinSkin_in_file_sqinSkin_c(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 E_102b1e73:
     *out_ebx = xi_ld32(pnx_sp0 + (-1060));
     *out_esi = xi_ld32(pnx_sp0 + (-1068));
@@ -1052,7 +1058,7 @@ E_102b1eaa:
 E_102b1eb7:
     xi_st32(pnx_sp0 + (-1108), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     pnx_esp = pnx_sp0_src - 0x448u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x1029a080u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1104))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1100))));
+    *out_eax = (SqinSkin_in_file_sqinSkin_c(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 E_102b1ec4:
     *out_ebx = xi_ld32(pnx_sp0 + (-1060));
     *out_esi = xi_ld32(pnx_sp0 + (-1068));
@@ -1099,7 +1105,7 @@ E_102b1efb:
 E_102b1f08:
     xi_st32(pnx_sp0 + (-1108), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     pnx_esp = pnx_sp0_src - 0x448u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x1029a080u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1104))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1100))));
+    *out_eax = (SqinSkin_in_file_sqinSkin_c(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 E_102b1f15:
     *out_ebx = xi_ld32(pnx_sp0 + (-1060));
     *out_esi = xi_ld32(pnx_sp0 + (-1068));
@@ -1144,7 +1150,7 @@ E_102b1f50:
 E_102b1f5d:
     xi_st32(pnx_sp0 + (-1108), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     pnx_esp = pnx_sp0_src - 0x448u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x1029a080u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1104))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1100))));
+    *out_eax = (SqinSkin_in_file_sqinSkin_c(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 E_102b1f6a:
     *out_ebx = xi_ld32(pnx_sp0 + (-1060));
     *out_esi = xi_ld32(pnx_sp0 + (-1068));
@@ -1190,7 +1196,7 @@ E_102b1fa5:
 E_102b1fb2:
     xi_st32(pnx_sp0 + (-1108), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     pnx_esp = pnx_sp0_src - 0x448u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x1029a080u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1104))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1100))));
+    *out_eax = (SqinSkin_in_file_sqinSkin_c(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 E_102b1fbf:
 L_102b1fc2: ;
 E_102b1fc2:

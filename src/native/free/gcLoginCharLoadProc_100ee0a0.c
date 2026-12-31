@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ee0a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginCharLoadProc_100ee0a0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "gcLoginSetInfoMationString_100f0000.h"
 #include "pol_viewer_api_slot_2bc_1030ffcb.h"
 #include "sqPlayOnlineLoadCharacterListCheck_1030ffd6.h"
 
 uint32_t gcLoginCharLoadProc(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
@@ -59,15 +63,14 @@ E_100ee0b0:
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) > 4u) goto L_100ee101;
     eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
 E_100ee0bb:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x100ee148u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x100ee0c2u: goto L_100ee0c2;
-    case 0x100ee105u: goto L_100ee105;
-    case 0x100ee12bu: goto L_100ee12b;
-    case 0x100ee135u: goto L_100ee135;
-    case 0x100ee13fu: goto L_100ee13f;
-    default: XI_TRAP(0x100ee0bbu, "switch");
+    case 0: goto L_100ee0c2;
+    case 1: goto L_100ee105;
+    case 2: goto L_100ee12b;
+    case 3: goto L_100ee135;
+    case 4: goto L_100ee13f;
+    default: XI_TRAP(0x0ee0bbu, "switch");
     }
     return 0;
 L_100ee0c2: ;
@@ -77,7 +80,7 @@ E_100ee0c2:
     *out_ecx = ecx;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t4 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, 9u);
+    t4 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 9u, 0u, pnx_esp, 8u, 9u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;

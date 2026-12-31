@@ -90,18 +90,17 @@ E_10301d05:
     ebx = arg_0x10;
     edi = arg_0x14;
 E_10301d3b:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10301e38u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x10301d42u: goto L_10301d42;
-    case 0x10301d4eu: goto L_10301d4e;
-    case 0x10301d51u: goto L_10301d51;
-    case 0x10301d54u: goto L_10301d54;
-    case 0x10301d58u: goto L_10301d58;
-    case 0x10301d5bu: goto L_10301d5b;
-    case 0x10301d5eu: goto L_10301d5e;
-    case 0x10301d62u: goto L_10301d62;
-    default: XI_TRAP(0x10301d3bu, "switch");
+    case 0: goto L_10301d42;
+    case 1: goto L_10301d4e;
+    case 2: goto L_10301d51;
+    case 3: goto L_10301d54;
+    case 4: goto L_10301d58;
+    case 5: goto L_10301d5b;
+    case 6: goto L_10301d5e;
+    case 7: goto L_10301d62;
+    default: XI_TRAP(0x301d3bu, "switch");
     }
     return 0;
 L_10301d42: ;

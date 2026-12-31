@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100108b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmTask_YmTask_dtor_100108b0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "CTkMenuMng_DeleteMenuAll_1015d9e0.h"
 #include "CTkMsgWinData_CTkMsgWinData_empty_10127ef0.h"
@@ -29,6 +30,7 @@
 
 void YmTask_YmTask_dtor(struct YmTask *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -304,7 +306,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t24 = (*out_edx);
         *out_ecx = t23;
         *out_edx = t24;
-        t25 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        t25 = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
         t26 = (*out_ecx);
         t27 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106631d4u) = (uint32_t)(0u);

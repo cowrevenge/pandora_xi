@@ -930,7 +930,7 @@ E_1027a51c:;
                     E_1027a5cb:;
                         *out_eax = eax;
                         t22 = ((XI_AT(-44) sqmdModel_GetShaderName((uintptr_t)arg1, ebx, (uintptr_t)((struct o_1027a4d0_v347 *)esi), out_eax, out_ecx, out_edx)), (*out_eax));
-                        if ((*((uint32_t *)edi)) == 0xf0001u)
+                        if (((struct o_10278010_v572 *)edi)->f_0 == 0xf0001u)
                         {
                             eax = (uint8_t)(-(((struct o_1027a4d0_v347 *)esi)->f_5c != 0u));
                             ecx = (uint8_t)(-(((struct o_1027a4d0_v347 *)esi)->f_60 != 0u));
@@ -941,7 +941,7 @@ E_1027a51c:;
                         }
                         eax = (uint8_t)(-(((struct o_1027a4d0_v347 *)esi)->f_5c != 0u));
                         ecx = (uint8_t)(-(((struct o_1027a4d0_v347 *)esi)->f_60 != 0u));
-                        edx = (*((uint32_t *)edi)) - 0xf0001u;
+                        edx = (uint32_t)((struct o_10278010_v572 *)edi)->f_0 - 0xf0001u;
                         ebx = (uint8_t)(-(((struct o_1027a4d0_v347 *)esi)->f_58 != 0u));
                         ebp = t22;
                         loc_c = ((uint32_t)((uint8_t)(-(((struct o_1027a4d0_v347 *)esi)->f_60 != 0u)))) << 0x10u;
@@ -1095,7 +1095,7 @@ E_1027a6ab:;
             *out_ebx = ebx;
             *out_ecx = (uint32_t)ecx;
             *out_edx = loc_4;
-            sq_debug_printf(-48, (uintptr_t)(&g_103b3eec), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b3eec));
+            sq_debug_printf(-48, (uintptr_t)(((struct o_103b3eec *)&g_103b3ec4.f_28)), out_eax, out_ecx, out_edx, (uintptr_t)(((struct o_103b3eec *)&g_103b3ec4.f_28)));
             t29 = (*out_ecx);
             t30 = (*out_edx);
             ecx = t29;

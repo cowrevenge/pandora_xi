@@ -4,7 +4,7 @@
 
 uint32_t XiLiftActor_XiLiftActor_make_schedule_tag(uintptr_t arg2, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7)
 {
-    struct o_n16811 a_4;
+    struct o_n18138 a_4;
     a_4.f_0_4 = arg_0x4;
     *((uint8_t *)((unsigned char *)&a_4.f_0_4 + 3)) = (uint8_t)(arg_0x4 + 0x30u);
     *((uint8_t *)((unsigned char *)&a_4.f_0_4 + 2)) = (uint8_t)(((uint8_t)arg2) + 0x30u);

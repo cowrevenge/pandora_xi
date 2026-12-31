@@ -50,3 +50,26 @@ Two facts recorded meanwhile:
 - The 2,280 fault/out-of-region true64 units are in the plan (`pool_blocked`); their fair-test lines land
   over the next 2-3 h at the current 1,600 rows/h. A real re-look for this group belongs to the round
   after that pass, when the six cases shown will actually carry the new test's verdicts.
+
+## 2026-12-31 20:27 addendum — fresh six-case review (pre-Vendor-v2 judge results)
+
+The review used `build/rules/cases_fault.txt` (102d6250, 101c4c10, 101a7d00, 10201c50, 10199130,
+10139ff0). Every case has the same first difference: ORIGINAL has no access fault, OURS has
+`-1073741819` at address `0x00000000`.
+
+- 102d6250: ORIGINAL `return cow_tailcall(g, rd32(COW_IMG(0x103cc4c8u)), in_eax, self, in_edx);`;
+  OURS uses an ordinary `XI_CALL(..., 0x10u, ...)` with three arguments. This is a separate tail-call
+  lowering shape, and the current tree also marks the unit `nocompile`.
+- 101c4c10: ORIGINAL `return cow_thiscall(g, COW_IMG(0x101c25d0u), new_self, 0);`; OURS computes
+  `new_self` but emits mask `0x0` and zero ECX, so the object does not reach the callee.
+- 101a7d00: ORIGINAL `uint32_t eax = cow_cdecl(g, COW_IMG(0x100dc120u), 0u);`; OURS calls the
+  converter-owned null entry `c_100dc120`.
+- 10201c50: ORIGINAL calls `cow_bridge_10150cc0(...)`; OURS calls null `c_10150cc0`.
+- 10199130: the same ORIGINAL `cow_bridge_10150cc0(...)` shape; OURS again calls null `c_10150cc0`.
+- 10139ff0: ORIGINAL calls `cow_bridge_10139fe0(...)`; OURS calls null `c_10139fe0`.
+
+Four of the six (101a7d00, 10201c50, 10199130, 10139ff0) therefore share a converter/table-owned
+null-`c_` cause; the other two are separate body-visible call-lowering shapes. There is no four-or-more
+body-fixable cause for this group. Do not spend another body-rule attempt on it; the converter/table
+work owns the shared defect. These are pre-install samples and must be re-read after Vendor v2's judge
+pass before any new conclusion is measured.

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023be30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "IwSetErrorStringMain_1023be30.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CIwOkMenu_SetErrorString_1023c160.h"
 #include "LobbyUi_WaitForState1_1023e4d0.h"
 #include "NT_SYS_getPOLCON_100dbaa0.h"
@@ -11,6 +12,9 @@
 
 void IwSetErrorStringMain(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -204,7 +208,7 @@ E_1023beb8:
     *out_ecx = ecx;
     *out_edx = (uint32_t)((int32_t)arg1 >> 0x1fu);
     pnx_esp = pnx_sp0_src - 0x410u;
-    t24 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0u);
+    t24 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0u, 0u, pnx_esp, 7u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t25 = (*out_ecx);
     t26 = (*out_edx);
     xi_st32(pnx_sp0 + (-1044), (uint32_t)(t24));
@@ -232,7 +236,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x404u);
     *out_eax = eax;
     *out_ecx = (ecx & 0xffff0000u) | t29;
     pnx_esp = pnx_sp0_src - 0x418u;
-    t30 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x3eu);
+    t30 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x3eu, 0u, pnx_esp, 7u, 0x3eu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t31 = (*out_ecx);
     edi = t30;
     eax = 0u;

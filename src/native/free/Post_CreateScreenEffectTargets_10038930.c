@@ -24,12 +24,12 @@ uintptr_t Post_CreateScreenEffectTargets(uint32_t pnx_entry, uintptr_t in_edx, u
     uintptr_t eax;
     uint32_t edx;
     uintptr_t t1;
-    struct o_n16255 **t2;
+    struct o_n17337 **t2;
     uint32_t t3;
     struct o_1000c0b0_3 **t4;
     uintptr_t t5;
     uint32_t t6;
-    struct o_n16255 **t7;
+    struct o_n17337 **t7;
     switch (pnx_entry)
     {
         case 1:
@@ -55,10 +55,10 @@ E_10038930:;
     t1 = g_1045666c;
     g_1047b960 = 0;
     *out_edx = in_edx;
-    t2 = ((struct o_n16255 **)KO_MapLocation_fn_1000a6e0(-24, t1, 1u, 0u, 0x100u, 0x100u, (uintptr_t)(&g_1047b960), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0x100u, 0x100u, (uintptr_t)(&g_1047b960), 1u, 0u));
+    t2 = ((struct o_n17337 **)KO_MapLocation_fn_1000a6e0(-24, t1, 1u, 0u, 0x100u, 0x100u, (uintptr_t)(&g_1047b960), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0x100u, 0x100u, (uintptr_t)(&g_1047b960), 1u, 0u));
     t3 = (uint32_t)(*out_edx);
     g_1047b958 = (uintptr_t)t2;
-    if (((struct o_1000bb90_v17 *)g_104566e8)->f_18 == 0)
+    if (((struct o_1000bb90_v17 *)g_104566e8)->a_0_148[0].f_18 == 0)
     {
         eax = g_104566e8;
         goto L_100389a1;
@@ -84,7 +84,7 @@ E_10038969:;
     }
 E_1003897d:;
     *out_eax = eax;
-    t7 = ((struct o_n16255 **)KO_MapLocation_fn_1000a6e0(-24, g_1045666c, 1u, 0u, 0x100u, 0x100u, (uintptr_t)(&g_1047b964), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0x100u, 0x100u, (uintptr_t)(&g_1047b964), 1u, 0u));
+    t7 = ((struct o_n17337 **)KO_MapLocation_fn_1000a6e0(-24, g_1045666c, 1u, 0u, 0x100u, 0x100u, (uintptr_t)(&g_1047b964), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0x100u, 0x100u, (uintptr_t)(&g_1047b964), 1u, 0u));
     g_1047b95c = t7;
     return (uintptr_t)t7;
 L_100389a1:;

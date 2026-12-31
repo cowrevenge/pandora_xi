@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10144620.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndListItem_DrawColor_inner_step_a_10144620.h"
+#include "CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_100fd4a0.h"
 #include "YkWndListItem_DrawColor_inner_step_a_shared_step_101444b0.h"
 #include "YkWndListItem_DrawColor_inner_step_a_shared_step_a_100fda60.h"
 
@@ -23,7 +24,7 @@ uint32_t t1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10141c40u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step();
     t2 = (*out_ecx);
     t3 = (*out_edx);
     t4 = (t1 & 0xffff0000u) | (XI_GLOBAL(uint8_t, 0x10485641u));

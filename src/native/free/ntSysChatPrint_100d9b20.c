@@ -122,30 +122,29 @@ E_100d9b56:
     xi_st8(pnx_sp0 + (-502), (uint8_t)(0u));
     if ((uint8_t)arg1 > 0x29u) goto L_100d9c6d;
 E_100d9b70:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x100d9dd4u + xi_ld8(XI_PTR(unsigned char *, 0x100d9e24u + (uint8_t)arg1)) * 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)((uint8_t)arg1))
     {
-    case 0x100d9b7fu: goto L_100d9b7f;
-    case 0x100d9b8eu: goto L_100d9b8e;
-    case 0x100d9b9du: goto L_100d9b9d;
-    case 0x100d9bacu: goto L_100d9bac;
-    case 0x100d9bbdu: goto L_100d9bbd;
-    case 0x100d9bceu: goto L_100d9bce;
-    case 0x100d9bddu: goto L_100d9bdd;
-    case 0x100d9becu: goto L_100d9bec;
-    case 0x100d9bf8u: goto L_100d9bf8;
-    case 0x100d9c04u: goto L_100d9c04;
-    case 0x100d9c10u: goto L_100d9c10;
-    case 0x100d9c1cu: goto L_100d9c1c;
-    case 0x100d9c28u: goto L_100d9c28;
-    case 0x100d9c34u: goto L_100d9c34;
-    case 0x100d9c40u: goto L_100d9c40;
-    case 0x100d9c4cu: goto L_100d9c4c;
-    case 0x100d9c53u: goto L_100d9c53;
-    case 0x100d9c5au: goto L_100d9c5a;
-    case 0x100d9c66u: goto L_100d9c66;
-    case 0x100d9c6du: goto L_100d9c6d;
-    default: XI_TRAP(0x100d9b78u, "switch");
+    case 0: goto L_100d9b7f;
+    case 1: goto L_100d9b8e;
+    case 3: goto L_100d9bce;
+    case 4: goto L_100d9bdd;
+    case 5: goto L_100d9bec;
+    case 6: case 7: goto L_100d9c4c;
+    case 8: goto L_100d9c5a;
+    case 9: case 10: case 11: goto L_100d9c53;
+    case 13: goto L_100d9c10;
+    case 14: goto L_100d9c40;
+    case 15: goto L_100d9c1c;
+    case 16: goto L_100d9c28;
+    case 26: goto L_100d9b9d;
+    case 27: goto L_100d9bf8;
+    case 28: goto L_100d9c34;
+    case 33: goto L_100d9c04;
+    case 34: goto L_100d9bac;
+    case 35: goto L_100d9bbd;
+    case 41: goto L_100d9c66;
+    case 2: case 12: case 17: case 18: case 19: case 20: case 21: case 22: case 23: case 24: case 25: case 29: case 30: case 31: case 32: case 36: case 37: case 38: case 39: case 40: goto L_100d9c6d;
+    default: XI_TRAP(0x0d9b78u, "switch");
     }
     return 0;
 L_100d9b7f: ;

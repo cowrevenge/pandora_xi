@@ -1,21 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10141b20 */
 #define XI_TYPED
 #include "CTkMenuWind_OpenMpStatusMenu_inner_step_10141b20.h"
-
-/* not converted yet: CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a */
-#ifdef XI_JUDGE32
-#include "CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a_100fd480.h"
-#define CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a(a0) (CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a(uintptr_t *);
-#endif
-/* not converted yet: CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step */
-#ifdef XI_JUDGE32
 #include "CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_100fd4a0.h"
-#define CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step() ((uintptr_t)(uint32_t)(CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step)())
-#else
-extern uintptr_t CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step(void);
-#endif
+#include "CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a_100fd480.h"
+
 /* not converted yet: CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b */
 #ifdef XI_JUDGE32
 #include "CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b_100fd4f0.h"
@@ -26,7 +14,7 @@ extern uintptr_t CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(uintptr_t
 void CTkMenuWind_OpenMpStatusMenu_inner_step(uint32_t in_df, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
     uint32_t t1;
@@ -43,7 +31,7 @@ void CTkMenuWind_OpenMpStatusMenu_inner_step(uint32_t in_df, uintptr_t in_edx, u
     ecx = 8u;
     while (ecx)
     {
-        *((uint32_t *)edi) = eax;
+        *((uint32_t *)edi) = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -57,7 +45,7 @@ void CTkMenuWind_OpenMpStatusMenu_inner_step(uint32_t in_df, uintptr_t in_edx, u
         t3 = (*out_edx);
         *((uint16_t *)&g_1057825c.p_2) = (uint16_t)((uint16_t)t1);
         *out_edx = t3;
-        t4 = ((uint32_t)CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step());
+        t4 = CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step();
         t5 = (*out_edx);
         g_10578260 = (uint8_t)((uint8_t)t4);
         edi = (uintptr_t)(&g_10578262);
@@ -65,7 +53,7 @@ void CTkMenuWind_OpenMpStatusMenu_inner_step(uint32_t in_df, uintptr_t in_edx, u
         ecx = 6u;
         while (ecx)
         {
-            *((uint32_t *)edi) = eax;
+            *((uintptr_t *)edi) = eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
@@ -81,8 +69,6 @@ void CTkMenuWind_OpenMpStatusMenu_inner_step(uint32_t in_df, uintptr_t in_edx, u
     return;
 }
 
-#undef CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a
-#undef CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step
 #undef CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b
 
 /* the judge's shim includes this file and calls it with 32-bit words */

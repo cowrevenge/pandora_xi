@@ -9,7 +9,7 @@ uintptr_t TextInputFilesSubB_deleting_dtor_forward_helper(uintptr_t *param_1, ui
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *param_1 = (uintptr_t)c_103368cc;
-    return ((XI_AT(0) TextInputFilesSubA_do_setBlockMode((struct o_1018eaa0_0 *)((struct o_1018ea40_3 *)(*out_ecx)), 0u, (uint32_t)(*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    return ((XI_AT(0) TextInputFilesSubA_do_setBlockMode((struct o_1018eaa0_0 *)((struct o_1018e9f0_3 *)(*out_ecx)), 0u, (uint32_t)(*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     return 0u;
 }
 

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010e3c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtSelectionNode_fn_1010e3c0_1010e3c0.h"
+#include "GNHeap_free_filled_10108600.h"
 #include "FDtFileParser_do_Release_1010e0d0.h"
 #include "FDtFileParser_do_dtor_thunk_1010ea00_1010e530.h"
 #include "FDtFileParser_dtor_free_history_tail_step_Release_1010e6a0.h"
@@ -9,6 +10,9 @@
 
 uint32_t FDtSelectionNode_fn_1010e3c0(uint32_t pnx_entry, struct FDtSelectionNode *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -183,7 +187,7 @@ E_1010e42e:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t12 = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+    t12 = GNHeap_free_filled(0u, esi, 0u, (*out_ebx), (*out_edi), 0u, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (ebp != 0u)
@@ -253,7 +257,7 @@ E_1010e4a0:
         *out_ecx = t26;
         *out_edx = t27;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t28 = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
+        t28 = GNHeap_free_filled(0u, edi, 0u, (*out_ebx), (*out_edi), 0u, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t29 = (*out_ecx);
         t30 = (*out_edx);
         eax = t28;
@@ -307,7 +311,7 @@ E_1010e4f8:
         *out_ecx = t42;
         *out_edx = t43;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t44 = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
+        t44 = GNHeap_free_filled(0u, ebp, 0u, (*out_ebx), (*out_edi), 0u, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t45 = (*out_ecx);
         t46 = (*out_edx);
         eax = t44;
@@ -321,7 +325,7 @@ E_1010e508:
 E_1010e513:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        *out_eax = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+        *out_eax = GNHeap_free_filled(0u, (uint32_t)(uintptr_t)(self), 0u, (*out_ebx), (*out_edi), 0u, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t47 = (*out_edx);
         edx = t47;
     }

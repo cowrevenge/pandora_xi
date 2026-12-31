@@ -2,6 +2,18 @@
 #define XI_TYPED
 #include "XiAtelBuff_do_memmove_a_100a4250.h"
 
+/* not converted yet: fn_10314a10 */
+#ifdef XI_JUDGE32
+#include "fn_10314a10_10314a10.h"
+#ifdef XI_STACK
+#define fn_10314a10(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(fn_10314a10)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
+#else
+#define fn_10314a10(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(fn_10314a10)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
+#endif
+#else
+extern uintptr_t fn_10314a10(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define fn_10314a10(sp, ...) (fn_10314a10)(__VA_ARGS__)
+#endif
 uint32_t XiAtelBuff_do_memmove_a(uint32_t pnx_entry, uintptr_t self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, struct o_100a4250_9 *machine_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -14,13 +26,18 @@ uint32_t XiAtelBuff_do_memmove_a(uint32_t pnx_entry, uintptr_t self, uint32_t in
     uint32_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_df = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
     uint32_t ebx;
     uintptr_t ecx;
     uint32_t edi;
     uint32_t edx;
     uintptr_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
     switch (pnx_entry)
@@ -183,7 +200,7 @@ E_100a4257:;
         t1 = ((uint32_t)ecx * 0x10u) - (((uint16_t)edi) * 0x10u);
         t2 = (uintptr_t)(&((struct o_100a4250_v73 *)esi)->a_2c8[(uint16_t)edi]);
         *out_edx = edx;
-        XI_CALL_AT(-4, (uintptr_t)c_10314a10, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)(&((struct o_100a4250_v73 *)esi)->a_2c8[0]), (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)in_edi, (uintptr_t)in_ebx);
+        ((uint32_t)fn_10314a10(-4, 0x0u, (uintptr_t)(&((struct o_100a4250_v73 *)esi)->a_2c8[0]), t2, t1, 0u, 0u, 0u, (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
         t3 = (uint32_t)(*out_edx);
         ((struct o_100a4250_v73 *)esi)->f_4 = (uint16_t)((uint16_t)(((struct o_100a4250_v73 *)esi)->f_4 - ((uint16_t)edi)));
         edx = t3;
@@ -209,6 +226,7 @@ E_100a42d1:;
     return eax;
 }
 
+#undef fn_10314a10
 #undef l_4
 #undef l_8
 #undef l_c

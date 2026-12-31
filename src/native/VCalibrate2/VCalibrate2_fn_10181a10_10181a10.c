@@ -14,7 +14,7 @@
 extern uintptr_t KO_CharaCollision(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define KO_CharaCollision(sp, ...) (KO_CharaCollision)(__VA_ARGS__)
 #endif
-uint32_t VCalibrate2_fn_10181a10(struct o_10177cd0_1 *self, struct o_10023290_v29 *arg1, struct o_10023290_v29 *arg2, uintptr_t arg3, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_edx)
+uint32_t VCalibrate2_fn_10181a10(struct o_10177cd0_1 *self, struct o_10003640_1 *arg1, struct o_10003640_1 *arg2, uintptr_t arg3, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -33,4 +33,4 @@ uint32_t VCalibrate2_fn_10181a10(struct o_10177cd0_1 *self, struct o_10023290_v2
 #undef KO_CharaCollision
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_fn_10181a10(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) VCalibrate2_fn_10181a10((struct o_10177cd0_1 *)(uintptr_t)(a0), (struct o_10023290_v29 *)(uintptr_t)(a1), (struct o_10023290_v29 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9)))
+#define VCalibrate2_fn_10181a10(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) VCalibrate2_fn_10181a10((struct o_10177cd0_1 *)(uintptr_t)(a0), (struct o_10003640_1 *)(uintptr_t)(a1), (struct o_10003640_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9)))

@@ -76,8 +76,8 @@ uintptr_t YmScheduler_LoadAndKill(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2
         l_4 = arg2;
         l_8 = 7u;
         l_c = (uintptr_t)(a_4);
-        *out_eax = *((uintptr_t *)eax);
-        t2 = *((uintptr_t *)eax);
+        *out_eax = ((struct o_10062e80_1 *)eax)->f_0;
+        t2 = ((struct o_10062e80_1 *)eax)->f_0;
         t3 = ((uintptr_t *)SqsSePlay(-16, (*out_ecx), (uintptr_t)(a_4), 7u, arg2, 0u, 0u, 0u, 0u, &pnx_callee_edx));
         if (t3[0] == 0)
         {
@@ -88,8 +88,8 @@ uintptr_t YmScheduler_LoadAndKill(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2
             eax = t3[0];
             l_4 = arg4;
             l_8 = (uintptr_t)arg3;
-            *out_eax = *((uintptr_t *)eax);
-            t4 = *((uintptr_t *)eax);
+            *out_eax = ((struct o_10062e80_1 *)eax)->f_0;
+            t4 = ((struct o_10062e80_1 *)eax)->f_0;
             t5 = Scheduler_Kill(-12, t4, (uintptr_t)arg3, arg4, 0u, &pnx_callee_edx);
             eax = t5;
         }

@@ -61,7 +61,7 @@ L_10251309:;
     {
         t2 = (uintptr_t)arg1->f_18;
         t3 = ((struct o_102512d0_t3 *)sqMemFree(-20, t2, (uintptr_t)(&g_10389748), 0x16fu, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
-        arg1->f_18 = (struct o_n16192 *)t3;
+        arg1->f_18 = (struct o_n17465 *)t3;
     }
     t4 = ((uint32_t)arg1->f_0 & 0xffffff00u) | ((uint32_t)arg1->f_0 & 0xe1u);
     arg1->f_0 = t4;

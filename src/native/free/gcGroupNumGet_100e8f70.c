@@ -1,51 +1,62 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e8f70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e8f70 */
+#define XI_TYPED
 #include "gcGroupNumGet_100e8f70.h"
 
-uint32_t gcGroupNumGet(uint32_t arg1, uint32_t in_eax)
+uintptr_t gcGroupNumGet(uint32_t arg1, uint32_t in_eax)
 {
-uint32_t eax;
-    uint32_t ecx;
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t esi;
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
+    if (g_104dfd98 == 0)
     {
         eax = in_eax;
         goto L_100e8f89;
     }
-    edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    if ((uint8_t)arg1 == 0u) goto L_100e8f8d;
-    if ((uint8_t)arg1 == 5u)
+    edx = g_104dfd98;
+    if (((uint8_t)arg1) == 0u)
+    {
+        goto L_100e8f8d;
+    }
+    if (((uint8_t)arg1) == 5u)
     {
         edi = 0u;
         goto L_100e8f92;
     }
-    eax = (in_eax & 0xffffff00u) | (uint8_t)arg1;
-L_100e8f89: ;
+    eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
+L_100e8f89:;
     return eax & 0xffffff00u;
-L_100e8f8d: ;
+L_100e8f8d:;
     edi = 1u;
-L_100e8f92: ;
+L_100e8f92:;
     eax = in_eax & 0xffffff00u;
     ecx = edx + 0x580cu;
     esi = 0x14u;
-L_100e8fa2: ;
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (-32)) != 0u)
+L_100e8fa2:;
+    if (((uint32_t *)ecx)[-8] != 0u)
     {
-        if (edi == 0u) goto L_100e8fbc;
-        if (((xi_ld32(XI_PTR(unsigned char *, edx) + (38904)) ^ xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) & 3u) != 0u) goto L_100e8fbe;
-L_100e8fbc: ;
-        eax = (eax & 0xffffff00u) | (uint8_t)((uint8_t)eax + 1u);
+        if (edi == 0u)
+        {
+            goto L_100e8fbc;
+        }
+        if (((((struct o_10014220_v6 *)edx)->f_97f8_4 ^ (*((uint32_t *)ecx))) & 3u) != 0u)
+        {
+            goto L_100e8fbe;
+        }
+    L_100e8fbc:;
+        eax = (eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) + 1u));
     }
-L_100e8fbe: ;
+L_100e8fbe:;
     if (esi != 1u)
     {
-        ecx = ecx + 0x70u;
+        ecx = (uintptr_t)(((uint32_t *)ecx) + (28));
         esi = esi - 1u;
         goto L_100e8fa2;
     }
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcGroupNumGet(a0, a1) ((uint32_t)(uintptr_t)gcGroupNumGet((a0), (a1)))

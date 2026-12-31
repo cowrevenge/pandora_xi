@@ -527,7 +527,7 @@ E_102af466:
                     *out_ecx = t47;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x1cu;
-                    (V3fPrint((*out_ecx), XI_CAST(unsigned char *, t47), arg2, 0u, eax, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    (V3fPrint(0u, (unsigned char *)(uintptr_t)((*out_ecx)), t47, 0u, eax, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t48 = (*out_ecx);
                     t49 = (*out_edx);
                     ecx = t48;
@@ -622,7 +622,7 @@ E_102af4cb:
                     *out_ecx = t59;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x1cu;
-                    (V3fPrint((*out_ecx), XI_CAST(unsigned char *, t59), arg2, 0u, eax, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    (V3fPrint(0u, (unsigned char *)(uintptr_t)((*out_ecx)), t59, 0u, eax, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t60 = (*out_ecx);
                     t61 = (*out_edx);
                     ecx = t60;
@@ -672,7 +672,7 @@ E_102af500:
         *out_ecx = ecx;
         *out_edx = arg1 + 0x28u;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t67 = (V3fPrint((*out_ecx), XI_CAST(unsigned char *, arg1 + 0x28u), arg2, 0u, eax, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t67 = (V3fPrint(0u, (unsigned char *)(uintptr_t)((*out_ecx)), arg1 + 0x28u, 0u, eax, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t68 = (*out_ecx);
         t69 = (*out_edx);
         eax = t67;

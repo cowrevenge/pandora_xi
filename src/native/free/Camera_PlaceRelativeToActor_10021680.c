@@ -253,7 +253,7 @@ E_100216de:
         t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (448))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg2));
         t8 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-104), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))));
-        t9 = matrix44_rotate_x(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), xi_ld32(XI_PTR(unsigned char *, t7) + (0)), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        t9 = matrix44_rotate_x(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), xi_ld32(XI_PTR(unsigned char *, t7) + (0)), (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(t7))), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         *out_edx = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
         t10 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
         t11 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (448))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg2));

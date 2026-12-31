@@ -1,37 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019f160.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019f160 */
+#define XI_TYPED
 #include "FsFepPalette_ctor_1019f160.h"
 #include "NetCellFont_ClearWords_10126320.h"
-#include "ShapeMng_FindShape_10120450.h"
 
-void FsFepPalette_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void FsFepPalette_ctor(struct o_1019f160_0 *param_1, struct o_1019f160_1 *param_2, struct x_KzFQuat *param_3, struct o_1019f160_3 *param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    *out_eax = (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(param_3));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (32), (uint8_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0xffff));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103371b8u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0x128));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0x19c));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(param_2));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(param_4));
-      uVar1 = pnx_gcall(0x10120450u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 273554424u)), (uint32_t)(uintptr_t)((*out_edx)), 1u, 272071868u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(uVar1));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_esi = (uintptr_t)((struct o_10023290_v51 *)(*out_ecx));
+    uintptr_t *uVar1;
+    *out_eax = (NetCellFont_ClearWords(((struct o_10023290_v51 *)(*out_ecx))), 0u);
+    param_1->f_28 = (struct o_1019f1e0_v182 *)param_3;
+    param_1->f_8 = 0;
+    param_1->f_20 = (uint8_t)0;
+    param_1->f_e = (uint16_t)0xffff;
+    param_1->f_c = (uint8_t)1;
+    param_1->f_0 = (uintptr_t)c_103371b8;
+    param_1->f_18 = 0x128;
+    param_1->f_1c = 0x19c;
+    param_1->f_14 = param_2;
+    param_1->f_2c = (struct o_1019f1e0_v46 *)param_4;
+    uVar1 = (uintptr_t *)((uintptr_t *)(XI_CALL((uintptr_t)c_10120450, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].f_2a0)), (uintptr_t)((uint32_t)(*out_edx)), 1u, (uintptr_t)(&g_10377cbc))));
+    param_1->f_24 = uVar1;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsFepPalette_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8) FsFepPalette_ctor((struct o_1019f160_0 *)(uintptr_t)(a0), (struct o_1019f160_1 *)(uintptr_t)(a1), (struct x_KzFQuat *)(uintptr_t)(a2), (struct o_1019f160_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

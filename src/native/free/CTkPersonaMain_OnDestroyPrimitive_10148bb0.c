@@ -1,24 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10148bb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10148bb0 */
+#define XI_TYPED
 #include "CTkPersonaMain_OnDestroyPrimitive_10148bb0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "CTkPersonaMain_menu_btlskill_10148ac0.h"
 
-void CTkPersonaMain_OnDestroyPrimitive(uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkPersonaMain_OnDestroyPrimitive(uint32_t esi, uint32_t arg_0x0, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272037912u, 0u, (pnx_sp0_src - 0xcu), out_edx);
-      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272045520u, 0u, (pnx_sp0_src - 0xcu), out_edx);
-      { uint32_t v = arg_0x0; pnx_esp = pnx_sp0_src - 0x0u; *out_esi = v; } /* pop esi */
-      (CTkPersonaMain_menu_btlskill(pnx_esp, out_eax, out_edx), (*out_eax));
+    XI_ENTER
+    *out_esi = (uint32_t)(*out_ecx);
+    *out_eax = (XI_AT(-12) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_1036f818), 0u, out_edx));
+    *out_eax = (XI_AT(-12) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_103715d0), 0u, out_edx));
+    {
+        uint32_t v = arg_0x0;
+        *out_esi = v;
+    }
+    ((XI_AT(0) CTkPersonaMain_menu_btlskill(out_eax, out_edx)), (uint32_t)(*out_eax));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPersonaMain_OnDestroyPrimitive(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a1) CTkPersonaMain_OnDestroyPrimitive((a0), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -4,7 +4,7 @@
 #include "Rand_SignedUniformTimes_1006bfd0.h"
 #include "Rand_UniformTimes_1006bf80.h"
 
-uintptr_t DynVB_do_SignedUniformTimes(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_10023290_v29 *machine_esi, uintptr_t arg_0x4, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t DynVB_do_SignedUniformTimes(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_10003640_1 *machine_esi, uintptr_t arg_0x4, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -62,7 +62,7 @@ uintptr_t DynVB_do_SignedUniformTimes(uint32_t pnx_entry, void *self, uint32_t a
 E_10044590:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_edx);
+    t1 = (XI_AT(-12) Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_edx));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -70,13 +70,13 @@ E_10044590:;
     t5->f_0 = (float)((float)d4);
     *out_ecx = t2;
     *out_edx = t3;
-    t6 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_edx);
+    t6 = (XI_AT(-16) Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_edx));
     t7 = (*out_ecx);
     t8 = (uint32_t)(*out_edx);
     d9 = xi_fpop(pnx_st, pnx_top);
     t5->f_4 = (float)((float)d9);
     *out_edx = t8;
-    Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_edx);
+    (XI_AT(-20) Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_edx));
     t10 = (uint32_t)(*out_edx);
     d11 = xi_fpop(pnx_st, pnx_top);
     t5->f_8 = (float)((float)d11);
@@ -96,7 +96,7 @@ E_10044590:;
         edx = t14;
         esi = (uintptr_t)t5;
     E_100445dc:;
-        t16 = Rand_UniformTimes(arg2, 0u, arg2, pnx_st, pnx_top, 0u, out_edx);
+        t16 = (XI_AT(-12) Rand_UniformTimes(arg2, 0u, arg2, pnx_st, pnx_top, 0u, out_edx));
         d17 = xi_fpop(pnx_st, pnx_top);
         t18 = g_1047cf7c;
         t19 = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
@@ -121,4 +121,4 @@ E_10044618:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DynVB_do_SignedUniformTimes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a8) DynVB_do_SignedUniformTimes(((a0) == 0x100445dcu ? 1u : (a0) == 0x10044618u ? 2u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (struct o_10023290_v29 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))
+#define DynVB_do_SignedUniformTimes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a8) DynVB_do_SignedUniformTimes(((a0) == 0x100445dcu ? 1u : (a0) == 0x10044618u ? 2u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (struct o_10003640_1 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

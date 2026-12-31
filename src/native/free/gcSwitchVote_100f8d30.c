@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f8d30 */
 #define XI_TYPED
 #include "gcSwitchVote_100f8d30.h"
+#include "enQueSet_100ddd20.h"
 #include "gcSwitchVote_inner_step_100f8db0.h"
 
 /* not converted yet: chat_sender_is_blacklisted */
@@ -25,6 +26,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
@@ -38,7 +40,7 @@ uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uin
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uintptr_t t13;
     uintptr_t t2;
     uintptr_t t3;
@@ -72,7 +74,7 @@ uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uin
     t4 = (gcSwitchVote_inner_step(esi + 5u, arg1, 0xfu, (uintptr_t)arg1), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    if (((struct o_100f8d30_v12 *)esi)->f_5 != 0u)
+    if (((struct o_100f8d30_v12 *)esi)->f_5_1 != 0u)
     {
         ecx = t5;
         edx = t6;
@@ -80,7 +82,7 @@ uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uin
     }
     else
     {
-        eax = (t4 & 0xffffff00u) | ((struct o_100f8d30_v12 *)esi)->f_5;
+        eax = (t4 & 0xffffff00u) | ((struct o_100f8d30_v12 *)esi)->f_5_1;
         ecx = t5;
         edx = t6;
         edi = esi + 5u;
@@ -107,7 +109,7 @@ uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uin
 L_100f8d88:;
     return (uint32_t)eax & 0xffffff00u;
 L_100f8d8d:;
-    ((struct o_100f8d30_v12 *)esi)->f_4 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100f8d30_v12 *)esi)->f_4_1 = (uint8_t)((uint8_t)arg2);
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -138,7 +140,7 @@ L_100f8d8d:;
     }
     t12 = (~((uint32_t)ecx)) - 1u;
     *out_eax = (uint32_t)eax;
-    t13 = XI_CALL_AT(-8, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)6u, (uintptr_t)t12);
+    t13 = enQueSet((struct o_100ddd20_0 *)esi, 6u, t12, &pnx_callee_edx);
     return ((uint32_t)t13 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }

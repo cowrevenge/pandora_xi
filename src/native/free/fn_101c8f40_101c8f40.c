@@ -4,18 +4,18 @@
 
 void fn_101c8f40(uintptr_t p)
 {
-    if (((struct o_10064440_0 *)p)->f_0 == 0u)
+    if (((struct o_101c8f40_0 *)p)->f_0_1 == 0u)
     {
         return;
     }
     for (; ; )
     {
-        uint8_t b = ((struct o_100eb1b0_v3 *)p)->f_0;
+        uint8_t b = ((struct o_101c8f40_v1 *)p)->f_0_1;
         if (b < 0x20u)
         {
-            ((struct o_100eb1b0_v3 *)p)->f_0 = (uint8_t)0x20u;
+            ((struct o_101c8f40_v1 *)p)->f_0_1 = (uint8_t)0x20u;
         }
-        uint8_t next = ((struct o_100eb1b0_v3 *)p)->f_1;
+        uint8_t next = ((struct o_101c8f40_v1 *)p)->f_1_1;
         p = (uint32_t)p + (1u);
         if (next == 0u)
         {

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007cd60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x0E7_reqlogout_1007cd60.h"
+#include "enQueSet_100ddd20.h"
 #include "CTkMenuMng_wraps_Close_10160a50.h"
 #include "KmItem_fn_100fc160_100fc160.h"
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
@@ -12,6 +13,7 @@
 
 uint32_t send_0x0E7_reqlogout(uint32_t pnx_entry, uint32_t arg4, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -415,7 +417,7 @@ E_1007cf62:
         t71 = (*out_ecx);
         t72 = (*out_edx);
         pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), 8u, 0u);
+        enQueSet(esi, 8u, 0u, &pnx_callee_edx);
     }
 E_1007cf77:
     *out_esi = in_esi;

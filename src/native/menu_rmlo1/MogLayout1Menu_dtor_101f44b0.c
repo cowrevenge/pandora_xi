@@ -10,10 +10,10 @@ void MogLayout1Menu_dtor(struct o_101f44b0_0 *param_1, uint32_t esi, uint32_t ar
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
     param_1->a_0[0].f_0 = (uintptr_t)c_1033a6d0;
-    if (g_10663790 != 0)
+    if (((struct o_10663790 *)&g_10662e98.f_8f8)->f_0 != 0)
     {
-        *out_eax = (XI_AT(-12) operator_delete((uintptr_t)g_10663790, out_eax, &pnx_callee_ecx));
-        g_10663790 = 0;
+        *out_eax = (XI_AT(-12) operator_delete((uintptr_t)((struct o_10663790 *)&g_10662e98.f_8f8)->f_0, out_eax, &pnx_callee_ecx));
+        ((struct o_10663790 *)&g_10662e98.f_8f8)->f_0 = 0;
     }
     param_1->a_0[0].f_0 = (uintptr_t)c_10333360;
     {

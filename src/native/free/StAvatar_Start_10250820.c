@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10250820.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_Start_10250820.h"
+#include "StAvatar_SetModelFlags_102509e0.h"
 #include "SceneCamera_SelectCamera_102733d0.h"
 #include "StAvatar_ComputeRatioValue_10251430.h"
 #include "StAvatar_ResetChannels_102505a0.h"
@@ -10,6 +11,9 @@
 
 uint32_t StAvatar_Start(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -124,7 +128,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     *out_ecx = t4;
     *out_edx = t5;
-    t6 = StAvatar_ResetChannels(0u, (*out_ecx), arg1, t3, 0u, 0u, edi, (*out_edx), 0u, t3, 0u, 0u, 0u, (pnx_esp - 0x10u), 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = StAvatar_ResetChannels(0u, (unsigned char *)(uintptr_t)((*out_ecx)), arg1, t3, 0u, 0u, edi, (*out_edx), 0u, t3, 0u, 0u, 0u, (pnx_esp - 0x10u), 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
@@ -132,7 +136,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_ecx = t7;
     *out_edx = t8;
     pnx_esp = pnx_sp0_src - 0x14u;
-    StAvatar_ResetChannels(0u, (*out_ecx), arg1, t6, 0u, 0u, edi, (*out_edx), 0u, t6, 0u, 0u, 0u, (pnx_esp - 0x10u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    StAvatar_ResetChannels(0u, (unsigned char *)(uintptr_t)((*out_ecx)), arg1, t6, 0u, 0u, edi, (*out_edx), 0u, t6, 0u, 0u, 0u, (pnx_esp - 0x10u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) != 2u)
@@ -156,7 +160,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x10u;
-    pnx_gcall_at(pnx_esp, 0x102509e0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), 1u, 0x200u);
+    StAvatar_SetModelFlags(arg1, 1u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     if (xi_ld32(XI_PTR(unsigned char *, 0x10389338u + xi_ld32(XI_PTR(unsigned char *, arg1) + (12)) * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) * 0x20u)) != 0x3f800000u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (12)) + xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) * 8u;
@@ -220,7 +224,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     *out_ecx = t18;
     *out_edx = t19;
-    t20 = StAvatar_ResetChannels(0u, (*out_ecx), arg1, t17, 0u, 0u, edi, (*out_edx), 0u, t17, 0u, 0u, 0u, (pnx_esp - 0x10u), 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t20 = StAvatar_ResetChannels(0u, (unsigned char *)(uintptr_t)((*out_ecx)), arg1, t17, 0u, 0u, edi, (*out_edx), 0u, t17, 0u, 0u, 0u, (pnx_esp - 0x10u), 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
@@ -228,7 +232,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_ecx = t21;
     *out_edx = t22;
     pnx_esp = pnx_sp0_src - 0x14u;
-    StAvatar_ResetChannels(0u, (*out_ecx), arg1, t20, 0u, 0u, edi, (*out_edx), 0u, t20, 0u, 0u, 0u, (pnx_esp - 0x10u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    StAvatar_ResetChannels(0u, (unsigned char *)(uintptr_t)((*out_ecx)), arg1, t20, 0u, 0u, edi, (*out_edx), 0u, t20, 0u, 0u, 0u, (pnx_esp - 0x10u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t23 = (*out_ecx);
     t24 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) != 2u)
@@ -249,7 +253,7 @@ E_1025099f:
         xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x10u;
-        t35 = pnx_gcall_at(pnx_esp, 0x102509e0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), 0u, 0x200u);
+        t35 = (StAvatar_SetModelFlags(arg1, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1 + 0x160u));
         pnx_esp = pnx_sp0_src - 0x1cu;
@@ -275,7 +279,7 @@ E_10250929:
         xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
         *out_edx = t27;
         pnx_esp = pnx_sp0_src - 0x10u;
-        pnx_gcall_at(pnx_esp, 0x102509e0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), 1u, 0x200u);
+        StAvatar_SetModelFlags(arg1, 1u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t28 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, 0x10389338u + xi_ld32(XI_PTR(unsigned char *, arg1) + (12)) * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) * 0x20u)) != 0x3f800000u)
         {

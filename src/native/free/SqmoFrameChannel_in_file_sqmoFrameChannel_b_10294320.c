@@ -7,6 +7,9 @@
 
 uint32_t SqmoFrameChannel_in_file_sqmoFrameChannel_b(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -115,7 +118,7 @@ E_1029435d:
     *out_ecx = edi + 1u;
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = pnx_gcall_at(pnx_esp, 0x102943d0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi + 1u), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5));
+    t8 = (sqmoFrameChannel_GetFramePtr(XI_CAST(uint32_t *, esi), edi + 1u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -129,7 +132,7 @@ E_10294374:
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t11 = pnx_gcall_at(pnx_esp, 0x102943d0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(loc_14), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))));
+    t11 = (sqmoFrameChannel_GetFramePtr(XI_CAST(uint32_t *, esi), edi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t12 = (*out_ecx);
     eax = t11;
     ecx = t12;

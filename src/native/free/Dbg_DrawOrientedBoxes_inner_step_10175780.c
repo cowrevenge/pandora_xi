@@ -57,7 +57,7 @@ void Dbg_DrawOrientedBoxes_inner_step(struct o_1016c060_0 *arg1, uintptr_t arg2,
     uintptr_t t13;
     uintptr_t t15;
     uintptr_t t16;
-    uint32_t t17;
+    uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
     uint32_t t2;
@@ -65,7 +65,7 @@ void Dbg_DrawOrientedBoxes_inner_step(struct o_1016c060_0 *arg1, uintptr_t arg2,
     uint32_t t3;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
     double x0;

@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10109ca0 */
 #define XI_TYPED
 #include "GNString_Decorder_10109ca0.h"
-
-/* not converted yet: fn_1031479c */
-#ifdef XI_JUDGE32
 #include "fn_1031479c_1031479c.h"
-#ifdef XI_STACK
-#define fn_1031479c(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(fn_1031479c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define fn_1031479c(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(fn_1031479c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t fn_1031479c(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define fn_1031479c(sp, ...) (fn_1031479c)(__VA_ARGS__)
-#endif
-void GNString_Decorder(uintptr_t self, struct o_10004dd0_v16 *arg1, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void GNString_Decorder(uintptr_t self, struct o_10067bf0_v13 *arg1, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -86,7 +75,7 @@ L_10109cca:;
 L_10109cda:;
     *out_ecx = ecx;
     *out_edx = edx;
-    t1 = fn_1031479c(-20, (*out_ecx), (uint8_t)eax, edx, out_edx);
+    t1 = (XI_AT(-20) fn_1031479c((void *)(*out_ecx), (uint8_t)eax, edx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -101,7 +90,7 @@ L_10109cda:;
     t4 = ((struct o_10109ca0_v9 *)esi)[1].f_0;
     *out_ecx = ecx;
     *out_edx = edx;
-    t5 = fn_1031479c(-20, (*out_ecx), t4, edx, out_edx);
+    t5 = (XI_AT(-20) fn_1031479c((void *)(*out_ecx), t4, edx, out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 == 0)
@@ -115,7 +104,7 @@ L_10109cda:;
     t8 = ((struct o_10109ca0_v9 *)esi)[1].f_1;
     *out_ecx = t8;
     *out_edx = edx;
-    t9 = fn_1031479c(-20, (*out_ecx), t8, edx, out_edx);
+    t9 = (XI_AT(-20) fn_1031479c((void *)(*out_ecx), t8, edx, out_edx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (t9 == 0)
@@ -178,7 +167,5 @@ L_10109d52:;
     goto L_10109d5a;
 }
 
-#undef fn_1031479c
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_Decorder(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) GNString_Decorder((uintptr_t)(uintptr_t)(a0), (struct o_10004dd0_v16 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define GNString_Decorder(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) GNString_Decorder((uintptr_t)(uintptr_t)(a0), (struct o_10067bf0_v13 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

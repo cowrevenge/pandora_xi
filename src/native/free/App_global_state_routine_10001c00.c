@@ -15,7 +15,7 @@ uint32_t App_global_state_routine(uint32_t pnx_entry, void *self, struct o_10001
     uint32_t l_4;
 #endif
     uintptr_t eax;
-    uint32_t ebx;
+    uintptr_t ebx;
     uintptr_t ecx;
     uint32_t edi;
     uint32_t edx;

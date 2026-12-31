@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10195640.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsConfig_FsConfig_writeConfigFile_10195640.h"
+#include "FsConfig_fn_101958c0_101958c0.h"
 #include "FsConfig_changeConfig_101957b0.h"
 #include "pol_viewer_api_slot_e2c_10310e30.h"
 #include "pol_viewer_api_slot_e30_10310e3b.h"
@@ -10,6 +11,7 @@
 
 uint32_t FsConfig_FsConfig_writeConfigFile(uint32_t pnx_entry, struct FsConfig *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -176,7 +178,7 @@ E_1019569d:
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = t14;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t15 = pnx_gcall_at(pnx_esp, 0x101958c0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax + 0x10u), (uint32_t)(uintptr_t)(t14));
+            t15 = (FsConfig_fn_101958c0(eax + 0x10u, &pnx_callee_eax), pnx_callee_eax);
             t16 = (*out_ecx);
             t17 = (*out_edx);
             eax = t15;
@@ -193,7 +195,7 @@ E_10195687:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t11 = FsConfig_changeConfig(eax + 0x10u, t10, esi, sf, zf, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t11 = FsConfig_changeConfig(0u, eax + 0x10u, esi, sf, zf, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;

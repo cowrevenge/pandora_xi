@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a0970.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdParseSkinShapeTag_102a0970.h"
+#include "SqMatrixConnect_SetIdentity_1027ebf0.h"
+#include "sqmdModel_ptr_list_find_10279a80.h"
 #include "SqinSkin_InitShapeData_1029a180.h"
 #include "SqinSkin_PropagateValue38_1029a250.h"
 #include "SqinSkin_ReleaseIfHasData_1029a710.h"
@@ -23,6 +25,9 @@
 
 uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -319,7 +324,7 @@ E_102a0970:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-576));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x278u);
-    t1 = pnx_gcall_at(pnx_esp, 0x1027eb10u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-576))));
+    t1 = (SqMatrixConnect_SetIdentity((uint32_t)(pnx_sp0_src + (uint32_t)(-576)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-640), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-592))));
     pnx_esp = pnx_sp0_src - 0x27cu;
@@ -360,7 +365,7 @@ E_102a0f92:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x284u;
-    t194 = pnx_gcall_at(pnx_esp, 0x102858b0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(loc_28c), (uint32_t)(uintptr_t)(loc_288));
+    t194 = sq_debug_printf(loc_28c, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t195 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-620));
     *out_esi = xi_ld32(pnx_sp0 + (-628));
@@ -378,7 +383,7 @@ E_102a09d6:
     *out_ecx = ecx;
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x260u;
-    t10 = pnx_gcall_at(pnx_esp, 0x10279a80u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t9), 3u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-616))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-612))));
+    t10 = (sqmdModel_ptr_list_find(arg1, t9, 3u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if ((uint8_t)t10 == 0u)
@@ -462,7 +467,7 @@ E_102a0a5d:
     *out_ecx = ecx;
     *out_edx = t24;
     pnx_esp = pnx_sp0_src - 0x260u;
-    t25 = pnx_gcall_at(pnx_esp, 0x10279a80u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t24), 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-632))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-628))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-624))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-620))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-616))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-612))));
+    t25 = (sqmdModel_ptr_list_find(arg1, t24, 1u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     t26 = (*out_ecx);
     t27 = (*out_edx);
     if ((uint8_t)t25 != 0u)
@@ -558,7 +563,7 @@ E_102a0ac5:
     *out_ecx = ecx;
     *out_edx = t37;
     pnx_esp = pnx_sp0_src - 0x260u;
-    t38 = pnx_gcall_at(pnx_esp, 0x10279a80u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t37), 2u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-632))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-628))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-624))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-620))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-616))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-612))));
+    t38 = (sqmdModel_ptr_list_find(arg1, t37, 2u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     t39 = (*out_ecx);
     t40 = (*out_edx);
     if ((uint8_t)t38 != 0u)

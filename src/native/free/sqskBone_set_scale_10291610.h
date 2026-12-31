@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sqskBone_set_scale(uintptr_t arg_0x4, struct o_1026e110_1 *arg_0x8);
+void sqskBone_set_scale(uintptr_t arg_0x4, struct o_100ab9a0_2 *arg_0x8);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sqskBone_set_scale(a0, a1, a2) sqskBone_set_scale((uintptr_t)(uintptr_t)(a1), (struct o_1026e110_1 *)(uintptr_t)(a2))
+#define sqskBone_set_scale(a0, a1, a2) sqskBone_set_scale((uintptr_t)(uintptr_t)(a1), (struct o_100ab9a0_2 *)(uintptr_t)(a2))
 #endif

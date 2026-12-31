@@ -1,21 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2050.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a2050 */
+#define XI_TYPED
 #include "recv_0x052_eventucoff_100a2050.h"
 #include "EventTargetCancel_100875c0.h"
 
-uint32_t recv_0x052_eventucoff(uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x052_eventucoff(struct o_10028cd0_v172 *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
-    if ((uint8_t)t1 > 4u)
+    t1 = arg3->f_4;
+    if (((uint8_t)t1) > 4u)
     {
         eax = (uint8_t)t1;
         edx = in_edx;
@@ -23,71 +22,71 @@ uint32_t eax;
     }
     eax = (uint8_t)t1;
     ecx = t1;
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x100a20e0u + eax * 4u));
-    switch (t2 - XI_RD)
+    switch (eax)
     {
-    case 0x100a206au: goto L_100a206a;
-    case 0x100a2093u: goto L_100a2093;
-    case 0x100a209du: goto L_100a209d;
-    case 0x100a20cbu: goto L_100a20cb;
-    case 0x100a20d5u: goto L_100a20d5;
-    default: XI_TRAP(0x100a2063u, "switch");
+        case 0:
+            goto L_100a206a;
+        case 1:
+            goto L_100a2093;
+        case 2:
+            goto L_100a209d;
+        case 3:
+            goto L_100a20cb;
+        case 4:
+            goto L_100a20d5;
+        default:
+            XI_TRAP(0x0a2063u, "switch");
     }
     return 0;
-L_100a206a: ;
-    if ((((XI_GLOBAL(uint32_t, 0x104808fcu)) | (XI_GLOBAL(uint32_t, 0x1047fb40u))) >> 8u & 0x20u) != 0u)
+L_100a206a:;
+    if (((((uint32_t)g_104808fc.f_0_4 | g_1047fb40.f_0_4) >> 8u) & 0x20u) != 0u)
     {
-        edx = (XI_GLOBAL(uint32_t, 0x1047fb40u));
+        edx = g_1047fb40.f_0_4;
         goto L_100a20dc;
     }
-    ecx = (XI_GLOBAL(uint32_t, 0x104808fcu)) | (XI_GLOBAL(uint32_t, 0x1047fb40u));
-    edx = (XI_GLOBAL(uint32_t, 0x1047fb40u));
-    XI_GLOBAL(uint8_t, 0x10482f18u) = (uint8_t)(0u);
-;
-    XI_GLOBAL(uint8_t, 0x10485a70u) = (uint8_t)(1u);
-;
+    ecx = (uint32_t)g_104808fc.f_0_4 | g_1047fb40.f_0_4;
+    edx = g_1047fb40.f_0_4;
+    g_10482f18.f_0_1 = (uint8_t)0u;
+    g_10485a70.f_0_1 = (uint8_t)1u;
     *out_eax = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (EventTargetCancel(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t4 = (*out_edx);
+    t3 = ((XI_AT(-4) EventTargetCancel(eax, out_edx)), 0u);
+    t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     return (t3 & 0xffffff00u) | 1u;
-L_100a2093: ;
-    XI_GLOBAL(uint8_t, 0x104855a8u) = (uint8_t)(0u);
-;
+L_100a2093:;
+    g_104855a8 = (uint8_t)0u;
     return (eax & 0xffffff00u) | 1u;
-L_100a209d: ;
-    if ((XI_GLOBAL(uint8_t, 0x10487e48u)) == 0u)
+L_100a209d:;
+    if (g_10487e48 == 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e48u));
+        eax = (eax & 0xffffff00u) | g_10487e48;
         edx = in_edx;
         goto L_100a20dc;
     }
-    if (ecx >> 8u != (XI_GLOBAL(uint16_t, 0x1047fb3au)))
+    if ((ecx >> 8u) != g_1047fb3a.f_0_2)
     {
         eax = ecx >> 8u;
-        edx = (XI_GLOBAL(uint16_t, 0x1047fb3au));
+        edx = g_1047fb3a.f_0_2;
         goto L_100a20dc;
     }
     eax = ecx >> 8u;
-    edx = (XI_GLOBAL(uint16_t, 0x1047fb3au));
-    XI_GLOBAL(uint16_t, 0x10485578u) = (uint16_t)((uint16_t)eax);
-;
-    XI_GLOBAL(uint32_t, 0x10482f20u) = (uint32_t)(1u);
-;
+    edx = g_1047fb3a.f_0_2;
+    g_10485578 = (uint16_t)((uint16_t)eax);
+    g_10482f20 = 1u;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
-L_100a20cb: ;
-    XI_GLOBAL(uint8_t, 0x1047fab0u) = (uint8_t)(0u);
-;
+L_100a20cb:;
+    *((uint8_t *)((unsigned char *)&g_1047faae.f_0_4 + 2)) = (uint8_t)0u;
     return (eax & 0xffffff00u) | 1u;
-L_100a20d5: ;
-    XI_GLOBAL(uint8_t, 0x10487e49u) = (uint8_t)(0u);
-;
+L_100a20d5:;
+    g_10487e49 = (uint8_t)0u;
     edx = in_edx;
-L_100a20dc: ;
+L_100a20dc:;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x052_eventucoff(a0, a1, a2, a3, a4) (XI_SP(a2) recv_0x052_eventucoff((struct o_10028cd0_v172 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

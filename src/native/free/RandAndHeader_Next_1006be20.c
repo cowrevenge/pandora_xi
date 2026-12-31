@@ -1,12 +1,14 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006be20 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006be20.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RandAndHeader_Next_1006be20.h"
 #include "rand_seed_1006bd90.h"
 
-uint32_t RandAndHeader_Next(uintptr_t *out_edx)
+uint32_t RandAndHeader_Next(uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    uint32_t eax;
-    uintptr_t ecx;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t ecx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;
@@ -17,55 +19,55 @@ uint32_t RandAndHeader_Next(uintptr_t *out_edx)
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (((int32_t)g_10354040) < 624)
+    if ((int32_t)(XI_GLOBAL(uint32_t, 0x10354040u)) < 624)
     {
-        eax = g_10354040;
+        eax = (XI_GLOBAL(uint32_t, 0x10354040u));
     }
     else
     {
-        eax = g_10354040;
+        eax = (XI_GLOBAL(uint32_t, 0x10354040u));
         if (eax == 0x271u)
         {
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             (rand_seed(0x1105u, out_edx), 0u);
         }
         ecx = 0u;
-    L_1006be46:;
-        t1 = ((g_1047c114[(int32_t)((uint32_t)ecx)] ^ g_1047c110.a_0[(int32_t)((uint32_t)ecx)].f_0) & 0x7fffffffu) ^ g_1047c110.a_0[(int32_t)((uint32_t)ecx)].f_0;
-        t2 = (g_1035404c[(int32_t)(t1 & 1u)] ^ (t1 >> 1u)) ^ g_1047c744[(int32_t)((uint32_t)ecx)];
-        g_1047c110.a_0[(int32_t)((uint32_t)ecx)].f_0 = t2;
-        if (((int32_t)(((uint32_t)ecx) + 1u)) < 227)
+L_1006be46: ;
+        t1 = ((xi_ld32(XI_PTR(unsigned char *, 0x1047c114u + ecx * 4u)) ^ xi_ld32(XI_PTR(unsigned char *, 0x1047c110u + ecx * 4u))) & 0x7fffffffu) ^ xi_ld32(XI_PTR(unsigned char *, 0x1047c110u + ecx * 4u));
+        t2 = xi_ld32(XI_PTR(unsigned char *, 0x1035404cu + (t1 & 1u) * 4u)) ^ t1 >> 1u ^ xi_ld32(XI_PTR(unsigned char *, 0x1047c744u + ecx * 4u));
+        xi_st32(XI_PTR(unsigned char *, 0x1047c110u + ecx * 4u), (uint32_t)(t2));
+        if ((int32_t)(ecx + 1u) < 227)
         {
-            ecx = ((uint32_t)ecx) + 1u;
+            ecx = ecx + 1u;
             goto L_1006be46;
         }
-        ecx = ((uint32_t)ecx) + 1u;
-        if (((int32_t)((uint32_t)ecx)) < 623)
+        ecx = ecx + 1u;
+        if ((int32_t)ecx < 623)
         {
-            ecx = (uintptr_t)(&g_1047c110.a_0[(int32_t)((uint32_t)ecx)]);
-        L_1006be96:;
-            t3 = ((((struct o_1006be20_v15 *)ecx)[1].f_0 ^ ((struct o_1006be20_v15 *)ecx)->f_0) & 0x7fffffffu) ^ ((struct o_1006be20_v15 *)ecx)->f_0;
-            t4 = (g_1035404c[(int32_t)(t3 & 1u)] ^ ((struct o_1006be20_v15 *)ecx)[-227].f_0) ^ (t3 >> 1u);
-            ((struct o_1006be20_v15 *)ecx)->f_0 = t4;
-            if ((uintptr_t)((((struct o_1006be20_v15 *)ecx) + (1))) < (uintptr_t)(&g_1047cacc))
+            ecx = 0x1047c110u + ecx * 4u;
+L_1006be96: ;
+            t3 = ((xi_ld32(XI_PTR(unsigned char *, ecx) + (4)) ^ xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) & 0x7fffffffu) ^ xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+            t4 = xi_ld32(XI_PTR(unsigned char *, 0x1035404cu + (t3 & 1u) * 4u)) ^ xi_ld32(XI_PTR(unsigned char *, ecx) + (-908)) ^ t3 >> 1u;
+            xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(t4));
+            if ((int32_t)(ecx + 4u) < (int32_t)0x1047caccu)
             {
-                ecx = (uintptr_t)((((struct o_1006be20_v15 *)ecx) + (1)));
+                ecx = ecx + 4u;
                 goto L_1006be96;
             }
         }
-        t5 = ((g_1047c110.a_0[0].f_0 ^ g_1047cacc) & 0x7fffffffu) ^ g_1047cacc;
-        t6 = (g_1035404c[(int32_t)(t5 & 1u)] ^ (t5 >> 1u)) ^ g_1047c740;
-        g_1047cacc = t6;
+        t5 = (((XI_GLOBAL(uint32_t, 0x1047c110u)) ^ (XI_GLOBAL(uint32_t, 0x1047caccu))) & 0x7fffffffu) ^ (XI_GLOBAL(uint32_t, 0x1047caccu));
+        t6 = xi_ld32(XI_PTR(unsigned char *, 0x1035404cu + (t5 & 1u) * 4u)) ^ t5 >> 1u ^ (XI_GLOBAL(uint32_t, 0x1047c740u));
+        XI_GLOBAL(uint32_t, 0x1047caccu) = (uint32_t)(t6);
+;
         eax = 0u;
     }
-    t7 = g_1047c110.a_0[(int32_t)eax].f_0;
-    g_10354040 = (uint32_t)(eax + 1u);
-    t8 = t7 ^ (t7 >> 0xbu);
-    t9 = t8 ^ ((t8 & 0xff3a58adu) << 7u);
-    t10 = t9 ^ ((t9 & 0xffffdf8cu) << 0xfu);
+    t7 = xi_ld32(XI_PTR(unsigned char *, 0x1047c110u + eax * 4u));
+    XI_GLOBAL(uint32_t, 0x10354040u) = (uint32_t)(eax + 1u);
+;
+    t8 = t7 ^ t7 >> 0xbu;
+    t9 = t8 ^ (t8 & 0xff3a58adu) << 7u;
+    t10 = t9 ^ (t9 & 0xffffdf8cu) << 0xfu;
     *out_edx = (t8 & 0xff3a58adu) << 7u;
-    return (t10 >> 0x12u) ^ t10;
+    return t10 >> 0x12u ^ t10;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define RandAndHeader_Next(a0, a1) RandAndHeader_Next((uintptr_t *)(uintptr_t)(a1))

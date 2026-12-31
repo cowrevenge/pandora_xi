@@ -12,7 +12,7 @@ uint32_t ykGetMessageTypeID(uintptr_t self, uintptr_t arg1, uintptr_t in_eax)
     }
     return ((uint32_t)in_eax & 0xffffff00u) | 1u;
 L_101fe54c:;
-    if (((int32_t)g_10663aa8) > ((int32_t)((uint32_t)arg1 - 0x7080u)))
+    if (((int32_t)(*(&g_10662e98.f_c10))) > ((int32_t)((uint32_t)arg1 - 0x7080u)))
     {
         goto L_101fe564;
     }

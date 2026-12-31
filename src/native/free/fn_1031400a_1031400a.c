@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031400a */
 #define XI_TYPED
 #include "fn_1031400a_1031400a.h"
+#include "free_stbuf_1031f039_1031f039.h"
 
 /* not converted yet: free_fwrite_lk_10312305 */
 #ifdef XI_JUDGE32
@@ -60,6 +61,9 @@ extern void free_ftbuf_1031f0c6(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uint
 uint32_t fn_1031400a(void *self, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -92,7 +96,7 @@ uint32_t fn_1031400a(void *self, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_
     t6 = (uint32_t)(*out_edx);
     *out_ecx = t5;
     *out_edx = t6;
-    t7 = XI_CALL_AT(-20, (uintptr_t)c_1031f039, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg2, (uintptr_t)arg2, (uintptr_t)t1);
+    t7 = (XI_AT(-20) free_stbuf_1031f039(0u, (struct o_1031f039_1 *)arg2, in_ebx, in_edi, 0u, in_esi, in_ebx, (struct o_10001e70_v183 *)in_edi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t8 = (*out_ecx);
     t9 = (uint32_t)(*out_edx);
     t10 = arg_0x4;

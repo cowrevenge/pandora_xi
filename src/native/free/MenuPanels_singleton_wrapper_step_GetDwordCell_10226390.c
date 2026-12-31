@@ -1,62 +1,73 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10226390.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10226390 */
+#define XI_TYPED
 #include "MenuPanels_singleton_wrapper_step_GetDwordCell_10226390.h"
 #include "DmsgText_GetDwordCell_10257940.h"
 
-uint32_t MenuPanels_singleton_wrapper_step_GetDwordCell(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src)
+uintptr_t MenuPanels_singleton_wrapper_step_GetDwordCell(struct o_10226390_0 *self, uintptr_t arg1)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t cf;
-    uint32_t eax;
-    uint32_t edx;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t cf;
+    uintptr_t eax;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t zf;
-    if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) >= 0)
+    if (((int8_t)((struct o_10001240_v326 *)g_10456a28)->f_18_1) >= 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
-        edx = (XI_GLOBAL(uint32_t, 0x10456a28u));
+        eax = ((struct o_10001240_v326 *)g_10456a28)->f_8_4;
+        edx = g_10456a28;
         goto L_102263b3;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
-    edx = (XI_GLOBAL(uint32_t, 0x10456a28u));
-    if (eax == 2u) goto L_102263ac;
+    eax = ((struct o_10001240_v326 *)g_10456a28)->f_8_4;
+    edx = g_10456a28;
+    if (eax == 2u)
+    {
+        goto L_102263ac;
+    }
     if (eax != 3u)
     {
-        cf = eax < 3u;
+        cf = (uint32_t)eax < 3u;
         zf = eax == 3u;
         goto L_102263b6;
     }
-L_102263ac: ;
+L_102263ac:;
     eax = 1u;
-L_102263b8: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x102263e4u + eax * 4u));
-    switch (t1 - XI_RD)
+L_102263b8:;
+    switch ((uint32_t)eax)
     {
-    case 0x102263bfu: goto L_102263bf;
-    case 0x102263ceu: goto L_102263ce;
-    default: XI_TRAP(0x102263b8u, "switch");
+        case 0:
+            ;
+        case 2:
+            goto L_102263bf;
+        case 1:
+            ;
+        case 3:
+            goto L_102263ce;
+        default:
+            XI_TRAP(0x2263b8u, "switch");
     }
     return 0;
-L_102263b3: ;
-    cf = eax < 3u;
+L_102263b3:;
+    cf = (uint32_t)eax < 3u;
     zf = eax == 3u;
-L_102263b6: ;
-    if (!cf && !zf) goto L_102263dd;
+L_102263b6:;
+    if (!cf && !zf)
+    {
+        goto L_102263dd;
+    }
     goto L_102263b8;
-L_102263bf: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (uint32_t)(uintptr_t)(DmsgText_GetDwordCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx));
+L_102263bf:;
+    t3 = DmsgText_GetDwordCell((struct o_10257940_0 *)self, arg1, 1u, &pnx_callee_ecx, &pnx_callee_edx);
     return t3;
-L_102263ce: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(DmsgText_GetDwordCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx));
+L_102263ce:;
+    t2 = DmsgText_GetDwordCell((struct o_10257940_0 *)self, arg1, 1u, &pnx_callee_ecx, &pnx_callee_edx);
     return t2;
-L_102263dd: ;
+L_102263dd:;
     return 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_singleton_wrapper_step_GetDwordCell(a0, a1, a2) ((uint32_t)(uintptr_t)MenuPanels_singleton_wrapper_step_GetDwordCell((struct o_10226390_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

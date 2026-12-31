@@ -146,7 +146,7 @@ L_10291009: ;
     *out_ecx = t7;
     *out_edx = t8;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (sqgxDlistNew(eax, 0u, in_ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqgxDlistNew(eax, 0u, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)((pnx_esp - 0x4u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(4u));

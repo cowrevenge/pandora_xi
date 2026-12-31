@@ -1,40 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018d170.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018d170 */
+#define XI_TYPED
 #include "CXiSchStatus_Unpack_step_MakeResult_i_1018d170.h"
 #include "CXiMainToCalc_MakeResult_i_1018d130.h"
 
-void CXiSchStatus_Unpack_step_MakeResult_i(uint32_t *param_1, uint32_t *param_2, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CXiSchStatus_Unpack_step_MakeResult_i(struct o_1018d170_0 *param_1, struct o_1018d170_1 *param_2, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 24u)));
-      if (iVar1 == 1) {
-    iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 36u)));
-      }
-      (CXiMainToCalc_MakeResult_i(0u, (*out_ecx), iVar1, in_eax, in_edi, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0x14u), &pnx_callee_edi, &pnx_callee_esi), 0u);
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 0u)));
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 4u)));
-;
-      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 8u)));
-;
-      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 20u)));
-;
-      *(uint16_t *)((char *)(param_1) + 28u) = (uint16_t)((short)iVar1);
-;
-      *(uint16_t *)((char *)(param_1) + 30u) = (uint16_t)(uintptr_t)((*(uint16_t *)((char *)(param_2) + 24u)));
-;
-      *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 12u)));
-;
-      *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 16u)));
-;
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_esi = (uintptr_t)((struct o_1018c6b0_9 *)(*out_ecx));
+    uintptr_t iVar1;
+    iVar1 = param_2->f_18_4;
+    if (iVar1 == 1)
+    {
+        iVar1 = param_2->f_24;
+    }
+    ((XI_AT(-20) CXiMainToCalc_MakeResult_i(0u, (struct o_1018d130_1 *)((struct o_1018c6b0_9 *)(*out_ecx)), iVar1, in_eax, in_edi, (*out_edx), in_esi, (struct o_1018d130_1 *)in_esi, &pnx_callee_edi, &pnx_callee_esi)), 0u);
+    param_1->f_4 = param_2->f_0;
+    param_1->f_8 = param_2->f_4;
+    param_1->f_c = param_2->f_8;
+    param_1->f_18 = param_2->f_14;
+    param_1->f_1c = (uint16_t)((short)iVar1);
+    param_1->f_1e = (uint16_t)((uintptr_t)param_2->f_18_2);
+    param_1->f_10 = param_2->f_c;
+    param_1->f_14 = param_2->f_10;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiSchStatus_Unpack_step_MakeResult_i(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) CXiSchStatus_Unpack_step_MakeResult_i((struct o_1018d170_0 *)(uintptr_t)(a0), (struct o_1018d170_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

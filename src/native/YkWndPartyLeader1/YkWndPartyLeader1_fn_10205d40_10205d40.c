@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "YkWndPartyLeader1_fn_10205d40_10205d40.h"
 #include "CTkMenuCtrlData_set_button_state_1011ae50.h"
-
-/* not converted yet: gcConfFlagGet */
-#ifdef XI_JUDGE32
 #include "gcConfFlagGet_100e47c0.h"
-#define gcConfFlagGet(a0) ((uintptr_t)(uint32_t)(gcConfFlagGet)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t gcConfFlagGet(uintptr_t);
-#endif
+
 /* not converted yet: get_font_by_index */
 #ifdef XI_JUDGE32
 #include "get_font_by_index_101c8c30.h"
@@ -23,8 +17,8 @@ void YkWndPartyLeader1_fn_10205d40(struct o_10205d40_0 *param_1, uintptr_t *out_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t uVar1;
     char cVar2;
-    struct o_n17120 **piVar3;
-    piVar3 = (get_font_by_index(1u, out_eax), ((struct o_n17120 **)(*out_eax)));
+    struct o_n18498 **piVar3;
+    piVar3 = (get_font_by_index(1u, out_eax), ((struct o_n18498 **)(*out_eax)));
     cVar2 = gcConfFlagGet(11u);
     if (cVar2 == '\0')
     {
@@ -39,7 +33,6 @@ void YkWndPartyLeader1_fn_10205d40(struct o_10205d40_0 *param_1, uintptr_t *out_
     return;
 }
 
-#undef gcConfFlagGet
 #undef get_font_by_index
 
 /* the judge's shim includes this file and calls it with 32-bit words */

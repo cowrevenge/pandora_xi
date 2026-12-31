@@ -159,7 +159,7 @@ E_10200e84:
     {
     case 0x10200e93u: goto L_10200e93;
     case 0x10200f2cu: goto L_10200f2c;
-    default: XI_TRAP(0x10200e8cu, "switch");
+    default: XI_TRAP(0x200e8cu, "switch");
     }
     return 0;
 L_10200e93: ;

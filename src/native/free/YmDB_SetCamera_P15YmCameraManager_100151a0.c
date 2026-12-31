@@ -102,7 +102,7 @@ void YmDB_SetCamera_P15YmCameraManager(struct o_100151a0_0 *self, uintptr_t arg1
         ecx--;
     }
     (YmDB_SetCamera_PA4_f(-84, (uintptr_t)self, l_50, l_4c, l_48, l_44, l_40, l_3c, l_38, l_34, l_30, l_2c, l_28, l_24, l_20, l_1c, l_18, l_14, esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)self, l_50, l_4c, l_48, l_44, l_40, l_3c, l_38, l_34, l_30, l_2c, l_28, l_24, l_20, l_1c, l_18, l_14), (uint32_t)pnx_callee_eax);
-    self->f_50 = arg1;
+    self->a_0[0].f_50 = arg1;
     return;
 }
 

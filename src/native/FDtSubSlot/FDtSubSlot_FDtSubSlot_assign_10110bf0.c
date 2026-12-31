@@ -26,7 +26,7 @@ uintptr_t FDtSubSlot_FDtSubSlot_assign(struct o_10110bf0_0 *self, struct o_10110
     if ((uintptr_t)self != (uintptr_t)arg1)
     {
         *out_edx = in_edx;
-        (FDtSubSlot_FDtSubSlot_read_members((struct o_10112590_0 *)self, (struct o_1002c800_v10 *)arg1), 0u);
+        (FDtSubSlot_FDtSubSlot_read_members((struct o_100e9100_v81 *)self, (struct o_1002c800_v10 *)arg1), 0u);
         t1 = (uint32_t)(*out_edx);
         t2 = arg1->f_8;
         self->f_8 = t2;

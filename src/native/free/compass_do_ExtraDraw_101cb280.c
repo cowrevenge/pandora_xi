@@ -21,7 +21,7 @@ extern uintptr_t YmMenuShape_ExtraDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void compass_do_ExtraDraw(void *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg9, uintptr_t arg10, uintptr_t arg11, uintptr_t arg1, struct o_10137b80_v35 *arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uint32_t arg_0x8, uint32_t arg_0x1c, float arg_0x20, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void compass_do_ExtraDraw(void *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg9, uintptr_t arg10, uintptr_t arg11, uintptr_t arg1, struct o_101177d0_v1302 *arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uint32_t arg_0x8, uint32_t arg_0x1c, float arg_0x20, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -92,36 +92,36 @@ void compass_do_ExtraDraw(void *self, uintptr_t arg4, uintptr_t arg5, uintptr_t 
     d3 = (double)xi_as_f32(arg_0x1c);
     if (d3 < ((double)g_103295d8))
     {
-        eax = (t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d3, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+        eax = (t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d3, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
         loc_8_f = d2;
         goto L_101cb2bd;
     }
-    eax = (t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d3, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+    eax = (t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d3, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
     loc_4 = t1;
     loc_8_f = d2;
     d4 = (double)xi_as_f32(arg_0x1c);
-    if ((xi_fsw(d4, (double)g_1032961c, (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d4, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(d4, (double)g_1032961c, (*pnx_top), 0u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d4, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
         goto L_101cb2c5;
     }
-    eax = xi_fsw(d4, (double)g_1032961c, (*pnx_top), 0u, in_fswx) & 0x4100u;
+    eax = xi_fsw(d4, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
 L_101cb2bd:;
     *(uint32_t *)&l_4 = 0u;
     loc_4 = 0u;
 L_101cb2c5:;
     if (loc_8_f < ((double)g_103295d8))
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(loc_8_f, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(loc_8_f, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
         goto L_101cb2e9;
     }
-    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(loc_8_f, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
-    if ((xi_fsw(loc_8_f, (double)g_1032961c, (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(loc_8_f, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
+    if ((xi_fsw(loc_8_f, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(loc_8_f, (double)g_1032961c, (*pnx_top), 0u, in_fswx) & 0x4100u;
+        eax = xi_fsw(loc_8_f, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
         goto L_101cb2f1;
     }
-    eax = xi_fsw(loc_8_f, (double)g_1032961c, (*pnx_top), 0u, in_fswx) & 0x4100u;
+    eax = xi_fsw(loc_8_f, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
 L_101cb2e9:;
     *(uint32_t *)&l_8 = 0u;
 L_101cb2f1:;
@@ -221,4 +221,4 @@ L_101cb2f1:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define compass_do_ExtraDraw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27) (XI_SP(a15) compass_do_ExtraDraw((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_10137b80_v35 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (a14), (a16), (a17), (a18), (a19), (a20), (a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27)))
+#define compass_do_ExtraDraw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27) (XI_SP(a15) compass_do_ExtraDraw((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_101177d0_v1302 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (a16), (a17), (a18), (a19), (a20), (a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27)))

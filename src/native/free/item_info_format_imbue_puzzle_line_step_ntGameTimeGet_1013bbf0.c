@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013bbf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_info_format_imbue_puzzle_line_step_ntGameTimeGet_1013bbf0.h"
+#include "format_hours_minutes_seconds_101c93c0.h"
 #include "CTkEquip_IsEquipment_10131f10.h"
 #include "fn_10312031_10312031.h"
 #include "item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_100fed70.h"
@@ -11,6 +12,7 @@
 
 uint32_t item_info_format_imbue_puzzle_line_step_ntGameTimeGet(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -430,7 +432,7 @@ E_1013bd74:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x34u;
-                    t39 = pnx_gcall_at(pnx_esp, 0x101c93c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-60))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))));
+                    t39 = format_hours_minutes_seconds(edi, (*out_ebp), 0u, (*out_esi), pnx_esp, &pnx_callee_ecx);
                     t40 = (*out_ecx);
                     t41 = (*out_edx);
                     eax = t39;
@@ -481,7 +483,7 @@ E_1013bd8a:
                     *out_eax = t46;
                     *out_edx = ~t44;
                     pnx_esp = pnx_sp0_src - 0x44u;
-                    t47 = pnx_gcall_at(pnx_esp, 0x101c93c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-80))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-76))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-72))));
+                    t47 = format_hours_minutes_seconds(xi_ld32(pnx_sp0 + (-80)), (*out_ebp), 0u, (*out_esi), pnx_esp, &pnx_callee_ecx);
                     t48 = (*out_edx);
                     eax = t47;
                     edx = t48;
@@ -530,7 +532,7 @@ E_1013bdcd:
                     *out_ecx = ecx;
                     *out_edx = ~t51;
                     pnx_esp = pnx_sp0_src - 0x54u;
-                    t53 = pnx_gcall_at(pnx_esp, 0x101c93c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-96))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-92))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-88))));
+                    t53 = format_hours_minutes_seconds(xi_ld32(pnx_sp0 + (-96)), (*out_ebp), 0u, (*out_esi), pnx_esp, &pnx_callee_ecx);
                     t54 = (*out_ecx);
                     t55 = (*out_edx);
                     eax = t53;

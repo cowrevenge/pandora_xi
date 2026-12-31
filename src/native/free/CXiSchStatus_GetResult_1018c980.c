@@ -180,12 +180,12 @@ E_1018c9e3:;
         eax = ((uint32_t)arg1 * 0x34u) + ((struct o_1000fe50_1 *)ecx)->f_20;
     }
 E_1018c9fb:;
-    if (((struct o_1012af30_v318 *)esi)->f_78 != ((struct o_1000be50_v51 *)eax)->f_4)
+    if (((struct o_1012af30_v309 *)esi)->f_78 != ((struct o_1000be50_v51 *)eax)->f_4)
     {
-        edx = ((struct o_1012af30_v318 *)esi)->f_78;
+        edx = ((struct o_1012af30_v309 *)esi)->f_78;
         goto L_1018ca0f;
     }
-    edx = ((struct o_1012af30_v318 *)esi)->f_78;
+    edx = ((struct o_1012af30_v309 *)esi)->f_78;
 E_1018ca05:;
     *out_edx = edx;
     return ((struct o_1018c980_v80 *)esi)->f_a0;

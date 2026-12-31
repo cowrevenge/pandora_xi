@@ -14,7 +14,7 @@
 extern void sqgxDrawShadowVolume_do_sq_vec3_copy(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t);
 #define sqgxDrawShadowVolume_do_sq_vec3_copy(sp, ...) (sqgxDrawShadowVolume_do_sq_vec3_copy)(__VA_ARGS__)
 #endif
-void sqgxDrawShadowVolume_inner_step_a(uint32_t pnx_entry, struct o_10297a00_1 *arg4, uint32_t arg5, uint32_t arg6, uint32_t *arg7, uint32_t arg8, struct o_10023290_v29 *arg9, uint32_t arg10, uint32_t arg11, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, struct o_10001e70_v183 *machine_ebp, uint32_t machine_ebx, struct o_10001e70_v183 *machine_edi, struct o_10003710_t3 *machine_esi, uint32_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void sqgxDrawShadowVolume_inner_step_a(uint32_t pnx_entry, struct o_10297a00_1 *arg4, uint32_t arg5, uint32_t arg6, uint32_t *arg7, uint32_t arg8, struct o_10003640_1 *arg9, uint32_t arg10, uint32_t arg11, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, struct o_10001e70_v183 *machine_ebp, uint32_t machine_ebx, struct o_10001e70_v183 *machine_edi, struct o_10003710_t3 *machine_esi, uint32_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -30,7 +30,7 @@ void sqgxDrawShadowVolume_inner_step_a(uint32_t pnx_entry, struct o_10297a00_1 *
 #define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_10212460_0 *)(uintptr_t)(xi_my + (-36)))
-#define l_18 (*(struct o_n17261 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_n18644 *)(uintptr_t)(xi_my + (-24)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_50;
@@ -45,7 +45,7 @@ void sqgxDrawShadowVolume_inner_step_a(uint32_t pnx_entry, struct o_10297a00_1 *
     uintptr_t l_2c;
     uint32_t l_28;
     struct o_10212460_0 l_24;
-    struct o_n17261 l_18;
+    struct o_n18644 l_18;
     uint32_t l_4;
 #endif
     double pnx_callee_st[8] = {0.0};
@@ -500,7 +500,7 @@ E_10297abb:;
     l_18.f_0 = t3;
     *((uint32_t *)&l_18.p_4) = ((struct o_10297a00_v193 *)esi)->f_0;
     *(&l_24.f_4) = edx;
-    ebx = ((struct o_101d5140_v274 *)((unsigned char *)((struct o_10297a00_v193 *)esi) - 4))->f_0;
+    ebx = ((struct o_101d5140_v275 *)((unsigned char *)((struct o_10297a00_v193 *)esi) - 4))->f_0;
     goto L_10297ad3;
 }
 
@@ -521,4 +521,4 @@ E_10297abb:;
 #undef l_50
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqgxDrawShadowVolume_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27) (XI_SP(a20) sqgxDrawShadowVolume_inner_step_a(((a0) == 0x10297a1du ? 1u : (a0) == 0x10297a49u ? 2u : (a0) == 0x10297a4du ? 3u : (a0) == 0x10297a55u ? 4u : (a0) == 0x10297a60u ? 5u : (a0) == 0x10297a63u ? 6u : (a0) == 0x10297a6bu ? 7u : (a0) == 0x10297a76u ? 8u : (a0) == 0x10297a79u ? 9u : (a0) == 0x10297a81u ? 10u : (a0) == 0x10297a8cu ? 11u : (a0) == 0x10297a8fu ? 12u : (a0) == 0x10297a99u ? 13u : (a0) == 0x10297ab3u ? 14u : (a0) == 0x10297abbu ? 15u : (a0) == 0x10297ad3u ? 16u : (a0) == 0x10297b06u ? 17u : (a0) == 0x10297b1eu ? 18u : (a0) == 0x10297b22u ? 19u : 0u), (struct o_10297a00_1 *)(uintptr_t)(a1), (a2), (a3), (uint32_t *)(uintptr_t)(a4), (a5), (struct o_10023290_v29 *)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (struct o_10001e70_v183 *)(uintptr_t)(a16), (a17), (struct o_10001e70_v183 *)(uintptr_t)(a18), (struct o_10003710_t3 *)(uintptr_t)(a19), (a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27)))
+#define sqgxDrawShadowVolume_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27) (XI_SP(a20) sqgxDrawShadowVolume_inner_step_a(((a0) == 0x10297a1du ? 1u : (a0) == 0x10297a49u ? 2u : (a0) == 0x10297a4du ? 3u : (a0) == 0x10297a55u ? 4u : (a0) == 0x10297a60u ? 5u : (a0) == 0x10297a63u ? 6u : (a0) == 0x10297a6bu ? 7u : (a0) == 0x10297a76u ? 8u : (a0) == 0x10297a79u ? 9u : (a0) == 0x10297a81u ? 10u : (a0) == 0x10297a8cu ? 11u : (a0) == 0x10297a8fu ? 12u : (a0) == 0x10297a99u ? 13u : (a0) == 0x10297ab3u ? 14u : (a0) == 0x10297abbu ? 15u : (a0) == 0x10297ad3u ? 16u : (a0) == 0x10297b06u ? 17u : (a0) == 0x10297b1eu ? 18u : (a0) == 0x10297b22u ? 19u : 0u), (struct o_10297a00_1 *)(uintptr_t)(a1), (a2), (a3), (uint32_t *)(uintptr_t)(a4), (a5), (struct o_10003640_1 *)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (struct o_10001e70_v183 *)(uintptr_t)(a16), (a17), (struct o_10001e70_v183 *)(uintptr_t)(a18), (struct o_10003710_t3 *)(uintptr_t)(a19), (a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27)))

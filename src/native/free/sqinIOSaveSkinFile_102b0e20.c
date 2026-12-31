@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b0e20 */
 #define XI_TYPED
 #include "sqinIOSaveSkinFile_102b0e20.h"
+#include "fn_10311f70_10311f70.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -38,6 +39,9 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uint32_t *arg1, str
     uint32_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     uintptr_t eax = (*out_eax);
@@ -54,18 +58,18 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uint32_t *arg1, str
     uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    uintptr_t t19;
+    uint32_t t19;
     uintptr_t t2;
     uintptr_t t20;
     uintptr_t t21;
     uintptr_t t22;
     uint32_t t23;
-    uintptr_t t24;
+    uint32_t t24;
     uint32_t t25;
     uintptr_t t26;
     uintptr_t t27;
     uint32_t t28;
-    uintptr_t t29;
+    uint32_t t29;
     uint32_t t3;
     uint32_t t30;
     uintptr_t t31;
@@ -74,7 +78,7 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uint32_t *arg1, str
     uintptr_t t34;
     uintptr_t t35;
     uintptr_t t36;
-    uintptr_t t37;
+    uint32_t t37;
     uintptr_t t38;
     uintptr_t t4;
     uintptr_t t5;
@@ -426,7 +430,7 @@ E_102b0e8f:;
 E_102b0e9a:;
     *out_edi = (uintptr_t)arg2;
     *out_eax = eax;
-    t19 = XI_CALL((uintptr_t)c_10311f70, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)edx, 1u, (uintptr_t)esi);
+    t19 = (uint32_t)(XI_AT(-24) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
@@ -462,7 +466,7 @@ E_102b0eba:;
 E_102b0ebf:;
     *out_edi = (uintptr_t)arg2;
     *out_eax = eax;
-    t24 = XI_CALL((uintptr_t)c_10311f70, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)((uint32_t)edx), 1u, (uintptr_t)esi);
+    t24 = (uint32_t)(XI_AT(-4) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
     t25 = (uint32_t)(*out_edx);
     eax = t24;
     edx = t25;
@@ -487,7 +491,7 @@ E_102b0ecf:;
 E_102b0ed4:;
     *out_edi = (uintptr_t)arg2;
     *out_eax = eax;
-    t29 = XI_CALL((uintptr_t)c_10311f70, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)((uint32_t)edx), 1u, (uintptr_t)esi);
+    t29 = (uint32_t)(XI_AT(-4) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
     t30 = (uint32_t)(*out_edx);
     eax = t29;
     edx = t30;
@@ -521,7 +525,7 @@ E_102b0ef8:;
 E_102b0f05:;
     *out_edi = (uintptr_t)arg2;
     *out_eax = eax;
-    t37 = XI_CALL((uintptr_t)c_10311f70, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)edx, 1u, (uintptr_t)esi);
+    t37 = (uint32_t)(XI_AT(-4) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
     t38 = (*out_edx);
     eax = t37;
     edx = t38;

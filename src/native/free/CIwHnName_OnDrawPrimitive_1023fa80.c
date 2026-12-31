@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023fa80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwHnName_OnDrawPrimitive_1023fa80.h"
+#include "draw_string_101c9780.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "ShapeMng_FindShape_10120450.h"
 #include "XiTextInputContext_getString_101c5e50.h"
@@ -8,6 +9,9 @@
 
 uint32_t CIwHnName_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -82,7 +86,7 @@ L_1023fabf: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t9));
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x14u;
-    pnx_gcall_at(pnx_esp, 0x101c9780u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x14u)), 0x80808080u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-4))));
+    draw_string(t9, t8, (uint32_t)(uintptr_t)(self + 0x14u), 0x80808080u, in_ebp, (*out_ebx), (*out_edi), in_esi, in_fswx, 0u, 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
@@ -108,7 +112,7 @@ L_1023fabf: ;
     t17 = xi_divs((uint32_t)((int32_t)(xi_ld32(self + (44)) + ((uint32_t)((int32_t)xi_ld32(self + (44)) >> 0x1fu) & 3u)) >> 2u), 6u);
     t18 = xi_mods((uint32_t)((int32_t)(xi_ld32(self + (44)) + ((uint32_t)((int32_t)xi_ld32(self + (44)) >> 0x1fu) & 3u)) >> 2u), 6u);
     *out_edx = t18;
-    YmMenuShape_Draw(0u, (uint32_t)(xi_ld32(t18 * 4u + xi_ld32(t14))), 0u, t16, t15, 0x80808080u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x2cu), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    YmMenuShape_Draw(0u, (unsigned char *)(uintptr_t)((uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(t18 * 4u + xi_ld32((const unsigned char *)(uintptr_t)(t14)))))), 0u, t16, t15, 0x80808080u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x2cu), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t19 = (*out_edx);
     t20 = xi_ld32(self + (44)) + 1u;
     xi_st32(self + (44), (uint32_t)(t20));

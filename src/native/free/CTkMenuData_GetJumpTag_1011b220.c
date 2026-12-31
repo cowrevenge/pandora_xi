@@ -24,14 +24,13 @@ uint32_t eax;
     }
     eax = xi_ld32(XI_PTR(unsigned char *, arg1 * 0x14u + xi_ld32(self + (4)) - 0x14u));
     if ((uint32_t)(int16_t)arg2 - 1u > 3u) goto L_1011b280;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1011b288u + (uint32_t)(int16_t)arg2 * 4u - 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)(int16_t)arg2 - 1u)
     {
-    case 0x1011b260u: goto L_1011b260;
-    case 0x1011b268u: goto L_1011b268;
-    case 0x1011b270u: goto L_1011b270;
-    case 0x1011b278u: goto L_1011b278;
-    default: XI_TRAP(0x1011b259u, "switch");
+    case 0: goto L_1011b260;
+    case 1: goto L_1011b268;
+    case 3: goto L_1011b270;
+    case 2: goto L_1011b278;
+    default: XI_TRAP(0x11b259u, "switch");
     }
     return 0;
 L_1011b260: ;

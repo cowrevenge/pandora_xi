@@ -1,9 +1,21 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10103440 */
 #define XI_TYPED
 #include "ntGameInit_do_ntTimeNowGet_10103440.h"
-#include "NetCellFont_IsInitialized_100dc2c0.h"
-#include "nt_sys_is_initialized_100dbca0.h"
 
+/* not converted yet: nt_sys_is_initialized */
+#ifdef XI_JUDGE32
+#include "nt_sys_is_initialized_100dbca0.h"
+#define nt_sys_is_initialized() ((uintptr_t)(uint32_t)(nt_sys_is_initialized)())
+#else
+extern uintptr_t nt_sys_is_initialized(void);
+#endif
+/* not converted yet: NetCellFont_IsInitialized */
+#ifdef XI_JUDGE32
+#include "NetCellFont_IsInitialized_100dc2c0.h"
+#define NetCellFont_IsInitialized() ((uintptr_t)(uint32_t)(NetCellFont_IsInitialized)())
+#else
+extern uintptr_t NetCellFont_IsInitialized(void);
+#endif
 /* not converted yet: ntGameInit_do_gcLoginCliinitProc_begin_zone */
 #ifdef XI_JUDGE32
 #include "ntGameInit_do_gcLoginCliinitProc_begin_zone_100f02b0.h"
@@ -129,6 +141,8 @@ L_101034a6:;
     return (uint32_t)eax;
 }
 
+#undef nt_sys_is_initialized
+#undef NetCellFont_IsInitialized
 #undef ntGameInit_do_gcLoginCliinitProc_begin_zone
 
 /* the judge's shim includes this file and calls it with 32-bit words */

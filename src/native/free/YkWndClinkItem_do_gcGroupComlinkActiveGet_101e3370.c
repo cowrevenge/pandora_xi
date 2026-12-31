@@ -36,13 +36,13 @@ uintptr_t YkWndClinkItem_do_gcGroupComlinkActiveGet(struct o_101e3370_0 *self, u
     l_4 = (uintptr_t)self;
     l_8 = in_ebx;
     l_c = in_esi;
-    if (self->f_4 == 0u)
+    if (self->f_4_1 == 0u)
     {
-        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_4;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_4_1;
         goto L_101e33dd;
     }
-    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_4;
-    if (self->f_d == 0u)
+    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_4_1;
+    if (self->f_d_1 == 0u)
     {
         goto L_101e33d1;
     }
@@ -66,20 +66,20 @@ uintptr_t YkWndClinkItem_do_gcGroupComlinkActiveGet(struct o_101e3370_0 *self, u
         goto L_101e33a4;
     }
     eax = t1;
-    zf = self->f_c == 0u;
+    zf = self->f_c_1 == 0u;
 L_101e33bd:;
     if (zf)
     {
         goto L_101e33d1;
     }
 L_101e33bf:;
-    if (self->f_d == 0u)
+    if (self->f_d_1 == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_d;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_d_1;
         goto L_101e33d1;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | self->f_d;
-    self->f_d = (uint8_t)((uint8_t)(((uint8_t)((uint32_t)eax)) - 1u));
+    eax = ((uint32_t)eax & 0xffffff00u) | self->f_d_1;
+    self->f_d_1 = (uint8_t)((uint8_t)(((uint8_t)((uint32_t)eax)) - 1u));
     *out_ebx = l_8;
     *out_esi = l_c;
     return ((uint32_t)eax) & 0xffffff00u;
@@ -88,7 +88,7 @@ L_101e33a4:;
     {
         goto L_101e33bf;
     }
-    if (self->f_c != 1u)
+    if (self->f_c_1 != 1u)
     {
         goto L_101e33bf;
     }
@@ -98,14 +98,14 @@ L_101e33a4:;
         goto L_101e33bf;
     }
     eax = l_4;
-    zf = *((uint32_t *)eax) == self->f_8;
+    zf = *((uintptr_t *)eax) == self->f_8;
     eax = self->f_8;
     goto L_101e33bd;
 L_101e33d1:;
-    self->f_4 = (uint8_t)0u;
+    self->f_4_1 = (uint8_t)0u;
     self->f_8 = 0u;
-    self->f_c = (uint8_t)0u;
-    self->f_d = (uint8_t)0u;
+    self->f_c_1 = (uint8_t)0u;
+    self->f_d_1 = (uint8_t)0u;
 L_101e33dd:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
     return eax;

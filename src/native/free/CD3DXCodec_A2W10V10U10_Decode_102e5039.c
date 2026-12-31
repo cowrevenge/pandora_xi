@@ -166,10 +166,10 @@ E_102e5039:;
         x0 = (double)g_1032ac88;
     L_102e5072:;
     E_102e5072:;
-        t1 = (uint16_t)((uint32_t)(((int32_t)((uint32_t)((int16_t)((((struct o_102e5039_v51 *)eax)->f_0_4 >> 0x14u) << 6u)))) >> 6u));
-        t2 = ((struct o_102e5039_v51 *)eax)->f_0_4;
+        t1 = (uint16_t)((uint32_t)(((int32_t)((uint32_t)((int16_t)((((struct o_101a3b20_v349 *)eax)->f_0_4 >> 0x14u) << 6u)))) >> 6u));
+        t2 = ((struct o_101a3b20_v349 *)eax)->f_0_4;
         arg_0x4 = t1;
-        t3 = (uint32_t)((int16_t)((uint32_t)(((int32_t)((uint32_t)((int16_t)(((uint32_t)((struct o_102e5039_v51 *)eax)->f_0_2) << 6u)))) >> 6u)));
+        t3 = (uint32_t)((int16_t)((uint32_t)(((int32_t)((uint32_t)((int16_t)(((uint32_t)((struct o_101a3b20_v349 *)eax)->f_0_2) << 6u)))) >> 6u)));
         arg_0xc = t3;
         t4 = (uint32_t)((int16_t)((uint32_t)(((int32_t)((uint32_t)((int16_t)((t2 >> 0xau) << 6u)))) >> 6u)));
         t5 = (uint32_t)arg_0xc;
@@ -181,8 +181,8 @@ E_102e5039:;
         ((struct o_1001e6d0_1 *)edx)->f_4 = (float)((float)xi_fr(pnx_fcw, ((double)((int32_t)t7)) * x0));
         d8 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0xc))) * x0);
         ((struct o_1001e6d0_1 *)edx)->f_8 = (float)((float)d8);
-        t9 = ((struct o_102e5039_v51 *)eax)->f_0_4 >> 0x1eu;
-        t10 = ((struct o_102e5039_v51 *)eax)->f_0_4;
+        t9 = ((struct o_101a3b20_v349 *)eax)->f_0_4 >> 0x1eu;
+        t10 = ((struct o_101a3b20_v349 *)eax)->f_0_4;
         arg_0xc = t9;
         if (((int32_t)(t10 >> 0x1eu)) >= 0)
         {

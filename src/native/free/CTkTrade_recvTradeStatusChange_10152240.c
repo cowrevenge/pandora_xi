@@ -86,16 +86,15 @@ uint32_t eax = (*out_eax);
 E_10152240:
     if (arg1 - 1u > 8u) goto L_101523a7;
 E_10152256:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10152424u + arg1 * 4u - 4u));
-    switch (t1 - XI_RD)
+    switch (arg1 - 1u)
     {
-    case 0x1015225du: goto L_1015225d;
-    case 0x1015232eu: goto L_1015232e;
-    case 0x1015233fu: goto L_1015233f;
-    case 0x10152375u: goto L_10152375;
-    case 0x101523a7u: goto L_101523a7;
-    case 0x101523aeu: goto L_101523ae;
-    default: XI_TRAP(0x10152256u, "switch");
+    case 0: goto L_1015225d;
+    case 1: goto L_1015232e;
+    case 8: goto L_1015233f;
+    case 5: goto L_10152375;
+    case 2: goto L_101523a7;
+    case 3: case 4: case 6: case 7: goto L_101523ae;
+    default: XI_TRAP(0x152256u, "switch");
     }
     return;
 L_1015225d: ;

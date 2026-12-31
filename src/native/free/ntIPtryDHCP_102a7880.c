@@ -9,6 +9,9 @@
 
 void ntIPtryDHCP(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4cu;
 uint32_t eax;
@@ -286,14 +289,13 @@ L_102a78f5: ;
 E_102a78f5:
     if (ecx > 8u) goto L_102a795c;
 E_102a78fa:
-    t6 = xi_ld32(XI_PTR(unsigned char *, 0x102a7dc0u + xi_ld8(XI_PTR(unsigned char *, 0x102a7dd0u + ecx)) * 4u));
-    switch (t6 - XI_RD)
+    switch (ecx)
     {
-    case 0x102a7909u: goto L_102a7909;
-    case 0x102a7919u: edx = xi_ld8(XI_PTR(unsigned char *, 0x102a7dd0u + ecx)); goto L_102a7919;
-    case 0x102a793eu: goto L_102a793e;
-    case 0x102a795cu: goto L_102a795c;
-    default: XI_TRAP(0x102a7902u, "switch");
+    case 0: case 1: case 5: case 6: goto L_102a7909;
+    case 2: case 7: edx = 1u; goto L_102a7919;
+    case 3: case 8: goto L_102a793e;
+    case 4: goto L_102a795c;
+    default: XI_TRAP(0x2a7902u, "switch");
     }
     return;
 L_102a78f1: ;
@@ -322,22 +324,21 @@ E_102a795f:
     if ((uint32_t)(int16_t)t11 - 0x100u > 0x3du) goto L_102a7db6;
     ecx = (uint32_t)(int16_t)t11 - 0x100u;
 E_102a7981:
-    t12 = xi_ld32(XI_PTR(unsigned char *, 0x102a7ddcu + xi_ld8(XI_PTR(unsigned char *, 0x102a7e0cu + ecx)) * 4u));
-    switch (t12 - XI_RD)
+    switch (ecx)
     {
-    case 0x102a7990u: goto L_102a7990;
-    case 0x102a79a2u: goto L_102a79a2;
-    case 0x102a79b4u: goto L_102a79b4;
-    case 0x102a79c6u: goto L_102a79c6;
-    case 0x102a79d8u: goto L_102a79d8;
-    case 0x102a79eau: goto L_102a79ea;
-    case 0x102a79fcu: goto L_102a79fc;
-    case 0x102a7a0eu: goto L_102a7a0e;
-    case 0x102a7a20u: goto L_102a7a20;
-    case 0x102a7a32u: goto L_102a7a32;
-    case 0x102a7a44u: goto L_102a7a44;
-    case 0x102a7db6u: goto L_102a7db6;
-    default: XI_TRAP(0x102a7989u, "switch");
+    case 0: goto L_102a79c6;
+    case 1: goto L_102a79d8;
+    case 2: goto L_102a79a2;
+    case 3: goto L_102a7a0e;
+    case 6: goto L_102a79b4;
+    case 17: goto L_102a7a32;
+    case 21: goto L_102a7990;
+    case 22: goto L_102a7a44;
+    case 23: goto L_102a7a20;
+    case 28: goto L_102a79ea;
+    case 61: goto L_102a79fc;
+    case 4: case 5: case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: case 16: case 18: case 19: case 20: case 24: case 25: case 26: case 27: case 29: case 30: case 31: case 32: case 33: case 34: case 35: case 36: case 37: case 38: case 39: case 40: case 41: case 42: case 43: case 44: case 45: case 46: case 47: case 48: case 49: case 50: case 51: case 52: case 53: case 54: case 55: case 56: case 57: case 58: case 59: case 60: goto L_102a7db6;
+    default: XI_TRAP(0x2a7989u, "switch");
     }
     return;
 L_102a7919: ;
@@ -811,7 +812,7 @@ E_102a7c7d:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t93 = pnx_gcall_at(pnx_esp, 0x10275d60u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint16_t)edi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))));
+    t93 = (SqMem_AllocZeroed((uint16_t)edi, xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), xi_ld32(pnx_sp0 + (-32)), (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t94 = (*out_ecx);
     t95 = (*out_edx);
     eax = t93;

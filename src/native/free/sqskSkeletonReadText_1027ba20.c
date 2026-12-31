@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027ba20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqskSkeletonReadText_1027ba20.h"
+#include "SqskSkeleton_in_file_sqskSkeleton_d_1027b630.h"
 #include "SqhiNode_AppendChild_10291f30.h"
 #include "SqskSkeleton_SetNodeCount_1027c4e0.h"
 #include "fn_103128b2_103128b2.h"
@@ -21,6 +22,9 @@
 
 uint32_t sqskSkeletonReadText(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -354,7 +358,7 @@ E_1027bb35:
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0x1b8u;
 
-    *out_eax = pnx_gcall_at(pnx_esp, 0x102858b0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(loc_1c0), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-444))));
+    *out_eax = sq_debug_printf(loc_1c0, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_1027bb3a:
 L_1027bb3d: ;
 E_1027bb3d:
@@ -1146,7 +1150,7 @@ E_1027be75:
     xi_st32(pnx_sp0 + (-436), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-416))));
     pnx_esp = pnx_sp0_src - 0x1a8u;
 
-    *out_eax = pnx_gcall_at(pnx_esp, 0x1027b630u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-416))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-432))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-428))));
+    *out_eax = (SqskSkeleton_in_file_sqskSkeleton_d(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-416))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 E_1027be7f:
     *out_ebx = xi_ld32(pnx_sp0 + (-420));
     *out_esi = xi_ld32(pnx_sp0 + (-428));
@@ -1206,7 +1210,7 @@ E_1027bed1:
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-416));
         pnx_esp = pnx_sp0_src - 0x1a8u;
 
-        t135 = pnx_gcall_at(pnx_esp, 0x1027b630u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-416))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-432))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-428))));
+        t135 = (SqskSkeleton_in_file_sqskSkeleton_d(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-416))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t136 = (*out_ecx);
         t137 = (*out_edx);
         eax = t135;
@@ -1282,7 +1286,7 @@ E_1027bf48:
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-416));
         pnx_esp = pnx_sp0_src - 0x1a8u;
 
-        t94 = pnx_gcall_at(pnx_esp, 0x1027b630u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-416))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-432))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-428))));
+        t94 = (SqskSkeleton_in_file_sqskSkeleton_d(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-416))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t95 = (*out_ecx);
         t96 = (*out_edx);
         eax = t94;
@@ -1358,7 +1362,7 @@ E_1027bfbf:
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-416));
         pnx_esp = pnx_sp0_src - 0x1a8u;
 
-        t128 = pnx_gcall_at(pnx_esp, 0x1027b630u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-416))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-432))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-428))));
+        t128 = (SqskSkeleton_in_file_sqskSkeleton_d(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-416))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t129 = (*out_ecx);
         t130 = (*out_edx);
         eax = t128;

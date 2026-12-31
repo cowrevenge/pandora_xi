@@ -54,7 +54,7 @@ uint32_t cmd_use_item_by_name_show_message(uint32_t pnx_entry, uintptr_t in_df, 
     uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
-    uintptr_t edi = (uint32_t)in_edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
@@ -168,7 +168,7 @@ E_10077ed0:;
 E_10077eff:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
-    *out_edi = (uint32_t)in_edi;
+    *out_edi = in_edi;
     return (uint32_t)eax & 0xffffff00u;
 L_10077f07:;
 E_10077f07:;
@@ -264,7 +264,7 @@ E_10077f93:;
     g_103579ea = (uint8_t)((uint8_t)(t10 + 1u));
     *out_ebx = t11;
     *out_esi = t12;
-    *out_edi = (uint32_t)in_edi;
+    *out_edi = in_edi;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }

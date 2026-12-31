@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f8ff0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvProc_P7GC_ZONEP19GP_GAME_PACKET_H_100f8ff0.h"
+#include "enQueStrCpy_100dde40.h"
 #include "Acter_reset_message_list_10093e30.h"
 #include "chat_sender_is_blacklisted_100e0a50.h"
 #include "fn_10312031_10312031.h"
@@ -10,6 +11,8 @@
 
 uint32_t RecvProc_P7GC_ZONEP19GP_GAME_PACKET_H(uint32_t pnx_entry, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -108,16 +111,15 @@ E_100f9036:
     }
     eax = ((eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (26))) - 1u;
 E_100f9043:
-    t6 = xi_ld32(XI_PTR(unsigned char *, 0x100f91a8u + eax * 4u));
-    switch (t6 - XI_RD)
+    switch (eax)
     {
-    case 0x100f904au: goto L_100f904a;
-    case 0x100f9071u: goto L_100f9071;
-    case 0x100f9092u: goto L_100f9092;
-    case 0x100f9099u: goto L_100f9099;
-    case 0x100f90bau: goto L_100f90ba;
-    case 0x100f90dbu: goto L_100f90db;
-    default: XI_TRAP(0x100f9043u, "switch");
+    case 0: goto L_100f904a;
+    case 1: goto L_100f9071;
+    case 2: goto L_100f9092;
+    case 3: goto L_100f9099;
+    case 4: goto L_100f90ba;
+    case 5: goto L_100f90db;
+    default: XI_TRAP(0x0f9043u, "switch");
     }
     return 0;
 L_100f904a: ;
@@ -154,7 +156,7 @@ E_100f90f8:
     xi_st32(pnx_sp0 + (-324), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-200))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-200));
     pnx_esp = pnx_sp0_src - 0x12cu;
-    t12 = pnx_gcall_at(pnx_esp, 0x100dde40u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-200))), 0xc8u, (uint32_t)(uintptr_t)(arg3 + 0x2cu), 0x30u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-284))));
+    t12 = enQueStrCpy(0x30u, t11, (uint32_t)(pnx_sp0_src + (uint32_t)(-200)), 0xc8u, arg3 + 0x2cu, in_df, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
     if (xi_ld8(XI_PTR(unsigned char *, arg3) + (27)) == 2u)
     {
         eax = xi_ld8(XI_PTR(unsigned char *, arg3) + (27)) - 2u;

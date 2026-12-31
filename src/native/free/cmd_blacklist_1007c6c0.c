@@ -141,7 +141,7 @@ L_1007c701:;
     return arg3;
 L_1007c72b:;
     *out_edx = in_edx;
-    (YkWndBlackMain_YkWndBlackMain_OpenBlack(-12, (uintptr_t)g_10663494, 0u, 0u, edi, edx, esi, zf, out_ecx, out_edx), 0u);
+    (YkWndBlackMain_YkWndBlackMain_OpenBlack(-12, (uintptr_t)((struct o_10663494 *)&g_10662e98.f_5fc)->f_0, 0u, 0u, edi, edx, esi, zf, out_ecx, out_edx), 0u);
     t7 = (*out_edx);
     edx = t7;
 L_1007c736:;

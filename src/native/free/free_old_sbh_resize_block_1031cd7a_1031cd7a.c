@@ -2,19 +2,19 @@
 #define XI_TYPED
 #include "free_old_sbh_resize_block_1031cd7a_1031cd7a.h"
 
-uint32_t free_old_sbh_resize_block_1031cd7a(uint32_t pnx_entry, uint32_t arg4, struct o_1031cd7a_2 *arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_cf, uintptr_t in_eax, uint32_t in_ecx, struct o_10003710_t3 *in_edi, uint32_t in_zf, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t free_old_sbh_resize_block_1031cd7a(uint32_t pnx_entry, uint32_t arg4, struct o_1031cd7a_2 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_cf, uintptr_t in_eax, uintptr_t in_ecx, struct o_10003710_t3 *in_edi, uintptr_t in_zf, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uint32_t l_14;
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
     uint32_t l_4;
-    uint32_t cf;
+    uintptr_t cf;
     uintptr_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uintptr_t edi;
     uint32_t loc_8;
-    uint32_t zf;
+    uintptr_t zf;
     switch (pnx_entry)
     {
         case 1:
@@ -241,18 +241,18 @@ uint32_t free_old_sbh_resize_block_1031cd7a(uint32_t pnx_entry, uint32_t arg4, s
             break;
     }
 E_1031cd7a:;
-    if (((struct o_1011cf70_4 *)arg3)->a_0[0] <= arg4)
+    if (((struct o_1011d380_4 *)arg3)->a_0[0] <= arg4)
     {
-        ecx = ((struct o_1011cf70_4 *)arg3)->a_0[0];
+        ecx = ((struct o_1011d380_4 *)arg3)->a_0[0];
         edi = (uintptr_t)(&arg1->a_18[(int32_t)((uint32_t)(((int32_t)((uint32_t)arg2 - arg1->f_10)) >> 0xcu))]);
-        cf = ((struct o_1011cf70_4 *)arg3)->a_0[0] < arg4;
+        cf = ((struct o_1011d380_4 *)arg3)->a_0[0] < arg4;
         goto L_1031cdb4;
     }
-    ecx = ((struct o_1011cf70_4 *)arg3)->a_0[0];
+    ecx = ((struct o_1011d380_4 *)arg3)->a_0[0];
     edi = (uintptr_t)(&arg1->a_18[(int32_t)((uint32_t)(((int32_t)((uint32_t)arg2 - arg1->f_10)) >> 0xcu))]);
 E_1031cda2:;
-    ((struct o_1011cf70_4 *)arg3)->a_0[0] = (uint8_t)((uint8_t)arg4);
-    ((struct o_1000da80_t3 *)edi)->f_0 = (uint32_t)((ecx + ((struct o_1000da80_t3 *)edi)->f_0) - arg4);
+    ((struct o_1011d380_4 *)arg3)->a_0[0] = (uint8_t)((uint8_t)arg4);
+    ((struct o_1000da80_t3 *)edi)->f_0 = (uint32_t)(((uint32_t)ecx + ((struct o_1000da80_t3 *)edi)->f_0) - arg4);
     ((struct o_1000da80_t3 *)edi)->f_4 = 0xf1u;
 L_1031ce14:;
 E_1031ce14:;
@@ -269,18 +269,18 @@ E_1031cdb4:;
         goto L_1031ce1b;
     }
 E_1031cdb6:;
-    if ((uintptr_t)(&((struct o_1011cf70_4 *)arg3)->a_0[(int32_t)arg4]) > (arg2 + 0xf8u))
+    if ((uintptr_t)(&((struct o_1011d380_4 *)arg3)->a_0[(int32_t)arg4]) > (arg2 + 0xf8u))
     {
         loc_8 = 0u;
         goto L_1031ce1b;
     }
 E_1031cdc6:;
-    eax = (uintptr_t)(&((struct o_1011cf70_4 *)arg3)->a_0[(int32_t)ecx]);
+    eax = (uintptr_t)(&((struct o_1011d380_4 *)arg3)->a_0[(int32_t)((uint32_t)ecx)]);
 L_1031cdc9:;
 E_1031cdc9:;
-    if (eax >= (uintptr_t)(&((struct o_1011cf70_4 *)arg3)->a_0[(int32_t)arg4]))
+    if (eax >= (uintptr_t)(&((struct o_1011d380_4 *)arg3)->a_0[(int32_t)arg4]))
     {
-        zf = eax == (uintptr_t)(&((struct o_1011cf70_4 *)arg3)->a_0[(int32_t)arg4]);
+        zf = eax == (uintptr_t)(&((struct o_1011d380_4 *)arg3)->a_0[(int32_t)arg4]);
         goto L_1031cdd7;
     }
 E_1031cdcd:;
@@ -293,7 +293,7 @@ E_1031cdd2:;
     goto L_1031cdc9;
 L_1031cdd5:;
 E_1031cdd5:;
-    zf = eax == (uintptr_t)(&((struct o_1011cf70_4 *)arg3)->a_0[(int32_t)arg4]);
+    zf = eax == (uintptr_t)(&((struct o_1011d380_4 *)arg3)->a_0[(int32_t)arg4]);
 L_1031cdd7:;
 E_1031cdd7:;
     if (!zf)
@@ -302,15 +302,15 @@ E_1031cdd7:;
         goto L_1031ce1b;
     }
 E_1031cdd9:;
-    ((struct o_1011cf70_4 *)arg3)->a_0[0] = (uint8_t)((uint8_t)arg4);
+    ((struct o_1011d380_4 *)arg3)->a_0[0] = (uint8_t)((uint8_t)arg4);
     if ((uint32_t)arg3 <= (uint32_t)((struct o_1031cd7a_3 *)arg2)->f_0)
     {
         eax = ((struct o_1031cd7a_3 *)arg2)->f_0;
     E_1031cde4:;
-        if ((uintptr_t)(&((struct o_1011cf70_4 *)arg3)->a_0[(int32_t)arg4]) > eax)
+        if ((uintptr_t)(&((struct o_1011d380_4 *)arg3)->a_0[(int32_t)arg4]) > eax)
         {
         E_1031cde8:;
-            if ((uintptr_t)(&((struct o_1011cf70_4 *)arg3)->a_0[(int32_t)arg4]) >= (arg2 + 0xf8u))
+            if ((uintptr_t)(&((struct o_1011d380_4 *)arg3)->a_0[(int32_t)arg4]) >= (arg2 + 0xf8u))
             {
             E_1031ce06:;
                 ((struct o_1031cd7a_3 *)arg2)->f_4 = 0u;
@@ -319,8 +319,8 @@ E_1031cdd9:;
             else
             {
             E_1031cdf2:;
-                ((struct o_1031cd7a_3 *)arg2)->f_0 = (uintptr_t)(&((struct o_1011cf70_4 *)arg3)->a_0[(int32_t)arg4]);
-                if (((struct o_1011cf70_4 *)arg3)->a_0[(int32_t)arg4] != 0u)
+                ((struct o_1031cd7a_3 *)arg2)->f_0 = (uintptr_t)(&((struct o_1011d380_4 *)arg3)->a_0[(int32_t)arg4]);
+                if (((struct o_1011d380_4 *)arg3)->a_0[(int32_t)arg4] != 0u)
                 {
                     eax = 0u;
                     goto L_1031ce01;
@@ -328,7 +328,7 @@ E_1031cdd9:;
                 eax = 0u;
             L_1031cdfa:;
             E_1031cdfa:;
-                if (((struct o_1011cf70_4 *)arg3)->a_1[((int32_t)arg4 + (int32_t)((uint32_t)eax))] == 0u)
+                if (((struct o_1011d380_4 *)arg3)->a_1[((int32_t)arg4 + (int32_t)((uint32_t)eax))] == 0u)
                 {
                     eax = (uint32_t)eax + 1u;
                     goto L_1031cdfa;
@@ -341,10 +341,10 @@ E_1031cdd9:;
         }
     }
 E_1031ce0f:;
-    *((uint32_t *)edi) = (uint32_t)((ecx + (*((uint32_t *)edi))) - arg4);
+    *((uint32_t *)edi) = (uint32_t)(((uint32_t)ecx + (*((uint32_t *)edi))) - arg4);
     goto L_1031ce14;
     return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_old_sbh_resize_block_1031cd7a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) free_old_sbh_resize_block_1031cd7a(((a0) == 0x1031cda2u ? 1u : (a0) == 0x1031cdb4u ? 2u : (a0) == 0x1031cdb6u ? 3u : (a0) == 0x1031cdc6u ? 4u : (a0) == 0x1031cdc9u ? 5u : (a0) == 0x1031cdcdu ? 6u : (a0) == 0x1031cdd2u ? 7u : (a0) == 0x1031cdd5u ? 8u : (a0) == 0x1031cdd7u ? 9u : (a0) == 0x1031cdd9u ? 10u : (a0) == 0x1031cde4u ? 11u : (a0) == 0x1031cde8u ? 12u : (a0) == 0x1031cdf2u ? 13u : (a0) == 0x1031cdfau ? 14u : (a0) == 0x1031ce01u ? 15u : (a0) == 0x1031ce06u ? 16u : (a0) == 0x1031ce0fu ? 17u : (a0) == 0x1031ce14u ? 18u : (a0) == 0x1031ce1bu ? 19u : 0u), (a1), (struct o_1031cd7a_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10003710_t3 *)(uintptr_t)(a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))
+#define free_old_sbh_resize_block_1031cd7a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) free_old_sbh_resize_block_1031cd7a(((a0) == 0x1031cda2u ? 1u : (a0) == 0x1031cdb4u ? 2u : (a0) == 0x1031cdb6u ? 3u : (a0) == 0x1031cdc6u ? 4u : (a0) == 0x1031cdc9u ? 5u : (a0) == 0x1031cdcdu ? 6u : (a0) == 0x1031cdd2u ? 7u : (a0) == 0x1031cdd5u ? 8u : (a0) == 0x1031cdd7u ? 9u : (a0) == 0x1031cdd9u ? 10u : (a0) == 0x1031cde4u ? 11u : (a0) == 0x1031cde8u ? 12u : (a0) == 0x1031cdf2u ? 13u : (a0) == 0x1031cdfau ? 14u : (a0) == 0x1031ce01u ? 15u : (a0) == 0x1031ce06u ? 16u : (a0) == 0x1031ce0fu ? 17u : (a0) == 0x1031ce14u ? 18u : (a0) == 0x1031ce1bu ? 19u : 0u), (a1), (struct o_1031cd7a_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_10003710_t3 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))

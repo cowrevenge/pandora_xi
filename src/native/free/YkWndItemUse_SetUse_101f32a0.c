@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f32a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemUse_SetUse_101f32a0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkInputCtrl_SetTargetActionCallBack_10159440.h"
 #include "CTkInputCtrl_SetTargetCancelCallBack_101594e0.h"
@@ -14,6 +15,9 @@
 
 void YkWndItemUse_SetUse(uint32_t pnx_entry, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -164,7 +168,7 @@ E_101f334d:
         t24 = (*out_edx);
         *out_edx = t24;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t25 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 2u);
+        t25 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 2u, 0u, pnx_esp, 0xdu, 2u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t26 = (*out_edx);
         *out_edx = t26;
         t27 = (XI_GLOBAL(uint32_t, 0x1057847cu));
@@ -174,7 +178,7 @@ E_101f334d:
         t30 = (*out_edx);
         *out_edx = t30;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t31 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 4u);
+        t31 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 4u, 0u, pnx_esp, 0xeu, 4u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t32 = (*out_edx);
         *out_edx = t32;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);

@@ -4,16 +4,10 @@
 #include "DmsgText_do_char_is_double_byte_lead_1025c190.h"
 #include "KaBuffData_ctor_1018d2b0.h"
 #include "OnKeyDown_wraps_do_WrapLine_101172a0.h"
+#include "XiString_c_str_1018d470.h"
 #include "XiString_dtor_1018d250.h"
 
-/* not converted yet: XiString_c_str */
-#ifdef XI_JUDGE32
-#include "XiString_c_str_1018d470.h"
-#define XiString_c_str(a0, a1) (XiString_c_str)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void XiString_c_str(uintptr_t, uintptr_t *);
-#endif
-void OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor(uintptr_t arg4, struct o_10023290_v51 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor(struct o_10018a50_v5 *arg4, struct o_10023290_v51 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -21,13 +15,13 @@ void OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor(uintptr_t arg4, stru
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_100964a0_v10 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_1007b1c0_v283 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_1c;
     uintptr_t l_18;
     uintptr_t l_14;
     uint32_t l_10;
-    struct o_100964a0_v10 l_c;
+    struct o_1007b1c0_v283 l_c;
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uint32_t t1;
@@ -40,7 +34,7 @@ void OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor(uintptr_t arg4, stru
     uintptr_t t8;
     l_10 = in_esi;
     ((XI_AT(-20) KaBuffData_ctor((uintptr_t)(&l_c), out_eax, out_edx)), (*out_eax));
-    l_14 = arg4;
+    l_14 = (uintptr_t)arg4;
     l_18 = (uintptr_t)(&l_c);
     *out_eax = arg2;
     *out_edx = (uintptr_t)(&l_c);
@@ -50,7 +44,7 @@ void OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor(uintptr_t arg4, stru
     t3 = (0x12du - (arg3 * 6u)) - arg2;
     l_18 = t3;
     *out_edx = t2;
-    t4 = (XiString_c_str((uintptr_t)(&l_c), out_eax), (*out_eax));
+    t4 = (XiString_c_str((struct o_1018d470_0 *)(&l_c), out_eax), (*out_eax));
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     l_1c = t4;
@@ -63,7 +57,6 @@ void OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor(uintptr_t arg4, stru
     return;
 }
 
-#undef XiString_c_str
 #undef l_10
 #undef l_14
 #undef l_18
@@ -71,4 +64,4 @@ void OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor(uintptr_t arg4, stru
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor((uintptr_t)(uintptr_t)(a0), (struct o_10023290_v51 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor((struct o_10018a50_v5 *)(uintptr_t)(a0), (struct o_10023290_v51 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

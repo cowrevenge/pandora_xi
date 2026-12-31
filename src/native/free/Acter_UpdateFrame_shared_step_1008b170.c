@@ -9,7 +9,7 @@ void Acter_UpdateFrame_shared_step(struct o_1008b170_0 *param_1)
     {
         if ((((char)param_1->f_120) < '\0') && (g_104807f5.f_0_4 != '\0'))
         {
-            if (((((uint8_t)g_104808fc.f_0) | ((uint8_t)g_1047fb40.f_0_4)) & 4) == 0)
+            if (((((uint8_t)g_104808fc.f_0_4) | ((uint8_t)g_1047fb40.f_0_4)) & 4) == 0)
             {
                 return;
             }

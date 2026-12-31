@@ -56,7 +56,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
     {
     case 0x1025bf00u: goto L_1025bf00;
     case 0x1025bf08u: goto L_1025bf08;
-    default: XI_TRAP(0x1025bef9u, "switch");
+    default: XI_TRAP(0x25bef9u, "switch");
     }
     return 0;
 L_1025bf00: ;

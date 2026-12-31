@@ -2,12 +2,23 @@
 #define XI_TYPED
 #include "bgm_stream_open_wave_file_10249af0.h"
 #include "Allocator_Generic_10311bfb.h"
-#include "bgm_stream_open_wave_file_inner_step_10248c00.h"
 #include "fn_10311f70_10311f70.h"
 #include "fn_1031201e_1031201e.h"
 #include "fn_103121bf_103121bf.h"
 #include "operator_delete_10311bf0.h"
 
+/* not converted yet: bgm_stream_open_wave_file_inner_step */
+#ifdef XI_JUDGE32
+#include "bgm_stream_open_wave_file_inner_step_10248c00.h"
+#ifdef XI_STACK
+#define bgm_stream_open_wave_file_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(bgm_stream_open_wave_file_inner_step)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
+#else
+#define bgm_stream_open_wave_file_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(bgm_stream_open_wave_file_inner_step)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
+#endif
+#else
+extern uintptr_t bgm_stream_open_wave_file_inner_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define bgm_stream_open_wave_file_inner_step(sp, ...) (bgm_stream_open_wave_file_inner_step)(__VA_ARGS__)
+#endif
 /* not converted yet: bgm_stream_open_wave_file_step_fopen */
 #ifdef XI_JUDGE32
 #include "bgm_stream_open_wave_file_step_fopen_10248e50.h"
@@ -67,7 +78,7 @@ uintptr_t bgm_stream_open_wave_file(uint32_t pnx_entry, uintptr_t self, struct o
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
-    struct o_10023290_v29 *t3;
+    struct o_10003640_1 *t3;
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -446,7 +457,7 @@ E_10249b43:;
 E_10249b49:;
     arg1->f_0 = 0u;
     t1 = ((((((((uint32_t)arg2->f_7) << 8u) | arg2->f_6) << 8u) | arg2->f_5) << 8u) | arg2->f_4) + 8u;
-    *out_eax = bgm_stream_open_wave_file_inner_step(0u, (struct o_10248c00_1 *)arg1, (struct o_10075520_1 *)arg2, t1, eax, in_ebp, ebx, ecx, edi, in_of, in_sf, in_zf, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    *out_eax = bgm_stream_open_wave_file_inner_step(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)arg2, t1, eax, in_ebp, ebx, ecx, edi, in_of, in_sf, in_zf, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -465,7 +476,7 @@ E_10249b7c:;
 L_10249bb3:;
 E_10249bb3:;
     *out_eax = arg3;
-    t3 = ((struct o_10023290_v29 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
+    t3 = ((struct o_10003640_1 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
     t4 = (uint32_t)(*out_edx);
     if (t3 == 0)
     {
@@ -535,7 +546,7 @@ E_10249c14:;
         goto L_10249c52;
     }
 E_10249c19:;
-    if (((struct o_10065320_v1684 *)edi)->f_8 != 0x57u)
+    if (((struct o_10065320_v1683 *)edi)->f_8 != 0x57u)
     {
         goto L_10249c52;
     }
@@ -550,7 +561,7 @@ E_10249c25:;
         goto L_10249c52;
     }
 E_10249c2b:;
-    if (((struct o_10249af0_v250 *)edi)->f_b != 0x45u)
+    if (((struct o_1013d790_v2112 *)edi)->f_b != 0x45u)
     {
         goto L_10249c52;
     }
@@ -588,6 +599,7 @@ E_10249c6c:;
     return eax;
 }
 
+#undef bgm_stream_open_wave_file_inner_step
 #undef bgm_stream_open_wave_file_step_fopen
 #undef wave_read_loop_markers
 #undef l_10

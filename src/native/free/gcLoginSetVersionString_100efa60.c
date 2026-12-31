@@ -7,9 +7,9 @@ void gcLoginSetVersionString(struct o_100efa60_0 *param_1, uintptr_t *out_eax)
     g_104ca638 = param_1->f_0;
     g_104ca63c = param_1->f_4;
     g_104ca640 = param_1->f_8;
-    g_104ca644.f_0 = (uint32_t)((uintptr_t)param_1->f_c);
-    *((uint32_t *)((unsigned char *)&g_104ca644.f_0 + 3)) = 0;
-    *((uint32_t *)((unsigned char *)&g_104ca644.f_0 + 2)) = (uint32_t)((uintptr_t)param_1->f_e);
+    g_104ca644.f_0_4 = (uint32_t)((uintptr_t)param_1->f_c);
+    *((uint32_t *)((unsigned char *)&g_104ca644.f_0_4 + 3)) = 0;
+    ((struct o_104ca646 *)((unsigned char *)&g_104ca644.f_0_4 + 2))->f_0_4 = (uint32_t)((uintptr_t)param_1->f_e);
     *out_eax = 1;
     return;
 }

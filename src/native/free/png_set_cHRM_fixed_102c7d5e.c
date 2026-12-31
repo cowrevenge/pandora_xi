@@ -18,13 +18,13 @@ void png_set_cHRM_fixed(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_54 (*(uintptr_t **)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_102c3647_v1 **)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(uint32_t *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(uint32_t *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t *l_54;
+    struct o_102c3647_v1 *l_54;
     uint32_t l_50;
     uint32_t l_4c;
     uint32_t l_48;
@@ -451,7 +451,7 @@ E_102c7f12:;
     loc_54 = (uintptr_t)(&g_103c9640);
 L_102c7f1e:;
 E_102c7f1e:;
-    (png_warning(-92, 0x0u, (uintptr_t)arg1, (uintptr_t)((uintptr_t *)loc_54), eax, in_esi, in_esi, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+    (png_warning(-92, 0x0u, (uintptr_t)arg1, (uintptr_t)((struct o_102c365f_2 *)loc_54), eax, in_esi, in_esi, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
 E_102c7f26:;
     goto L_102c7f28;
 L_102c7f19:;

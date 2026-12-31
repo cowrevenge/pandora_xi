@@ -1,22 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10069ee0 */
 #define XI_TYPED
 #include "YmTask_SetEmapAlphaMode_step_IsCursorActive_10069ee0.h"
-
-/* not converted yet: Input_IsCursorActive */
-#ifdef XI_JUDGE32
 #include "Input_IsCursorActive_10008830.h"
-#ifdef XI_STACK
-#define Input_IsCursorActive(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(Input_IsCursorActive)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define Input_IsCursorActive(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(Input_IsCursorActive)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t Input_IsCursorActive(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define Input_IsCursorActive(sp, ...) (Input_IsCursorActive)(__VA_ARGS__)
-#endif
+
 void YmTask_SetEmapAlphaMode_step_IsCursorActive(struct o_10069ee0_0 *self, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     double d6;
     uintptr_t eax;
@@ -37,7 +25,7 @@ void YmTask_SetEmapAlphaMode_step_IsCursorActive(struct o_10069ee0_0 *self, uint
 L_10069f10:;
     *out_edx = edx;
     t1 = g_10455c20;
-    t2 = Input_IsCursorActive(-8, t1, ebx, ebx, &pnx_callee_eax);
+    t2 = Input_IsCursorActive((struct o_10008830_0 *)t1, ebx, ebx, &pnx_callee_eax);
     t3 = (uint32_t)(*out_ecx);
     t4 = (*out_edx);
     t5 = ((uint8_t *)esi)[-256];
@@ -78,7 +66,5 @@ L_10069f10:;
     return;
 }
 
-#undef Input_IsCursorActive
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_SetEmapAlphaMode_step_IsCursorActive(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a3) YmTask_SetEmapAlphaMode_step_IsCursorActive((struct o_10069ee0_0 *)(uintptr_t)(a0), (a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define YmTask_SetEmapAlphaMode_step_IsCursorActive(a0, a1, a2, a3, a4, a5, a6, a7, a8) YmTask_SetEmapAlphaMode_step_IsCursorActive((struct o_10069ee0_0 *)(uintptr_t)(a0), (a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

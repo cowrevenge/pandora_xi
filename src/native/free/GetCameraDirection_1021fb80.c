@@ -1,20 +1,23 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021fb80 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021fb80.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "GetCameraDirection_1021fb80.h"
 #include "YkCommon_DrawEasedPercentItem1A_101cb550.h"
 #include "draw_string_101c9780.h"
 
-void GetCameraDirection(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t param_5, struct x_menu_conf1 *param_6, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void GetCameraDirection(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (uintptr_t)param_6;
-    *out_ecx = param_5;
-    *out_eax = (XI_AT(-28) YkCommon_DrawEasedPercentItem1A((uint32_t)param_1 + 0x10, (uint32_t)param_2 + 7, param_5, param_6, (*out_eax), &pnx_callee_ecx, out_edx));
-    *out_eax = ((XI_AT(-44) draw_string(param_1, param_2, param_3, 0x80808080, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    *out_eax = ((XI_AT(-60) draw_string((uint32_t)param_1 + 0x50, param_2, param_4, 0x80808080, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    return;
-}
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_ecx = 0u;
+*out_eax = param_6;
+*out_ecx = param_5;
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define GetCameraDirection(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) GetCameraDirection((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct x_menu_conf1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    *out_eax = YkCommon_DrawEasedPercentItem1A(param_1 + 0x10, param_2 + 7, param_5, param_6, (*out_eax), (pnx_sp0_src - 0x1cu), &pnx_callee_ecx, out_edx);
+      *out_eax = (draw_string(param_1, param_2, param_3, 0x80808080, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x2cu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      *out_eax = (draw_string(param_1 + 0x50, param_2, param_4, 0x80808080, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x3cu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      return;
+/* COW_LIFTED END */
+}

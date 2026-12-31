@@ -1,12 +1,16 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ae2d0 */
 #define XI_TYPED
 #include "free_EventMessReadCallBack_100ae2d0_100ae2d0.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "operator_delete_10311bf0.h"
 
 uintptr_t free_EventMessReadCallBack_100ae2d0(void *self, struct o_10001e70_v183 *arg1, uint32_t arg2, uint8_t *arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t esi;
@@ -14,7 +18,7 @@ uintptr_t free_EventMessReadCallBack_100ae2d0(void *self, struct o_10001e70_v183
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
-    struct o_100ae2d0_v15 *t5;
+    struct o_100ae2d0_v13 *t5;
     uint32_t t6;
     if (((int32_t)arg2) >= 0)
     {
@@ -34,7 +38,7 @@ uintptr_t free_EventMessReadCallBack_100ae2d0(void *self, struct o_10001e70_v183
     return t3;
 L_100ae2f9:;
     *out_eax = in_eax;
-    t5 = (struct o_100ae2d0_v15 *)((struct o_100ae2d0_v15 *)(XI_CALL_AT(-8, (uintptr_t)c_10311bfb, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((uint32_t)((uint32_t)(arg2 + 0x5dcu))), (uintptr_t)in_edi, (uintptr_t)in_esi)));
+    t5 = ((struct o_100ae2d0_v13 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(arg2 + 0x5dcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)));
     esi = (uintptr_t)arg1;
     edi = (uintptr_t)t5;
     ecx = arg2 >> 2u;

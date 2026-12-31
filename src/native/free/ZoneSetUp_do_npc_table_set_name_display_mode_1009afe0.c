@@ -147,7 +147,7 @@ L_1009b168: ;
     {
     case 0x1009b1bdu: goto L_1009b1bd;
     case 0x1009b1c3u: goto L_1009b1c3;
-    default: XI_TRAP(0x1009b1b6u, "switch");
+    default: XI_TRAP(0x09b1b6u, "switch");
     }
     return 0;
 L_1009b1bd: ;

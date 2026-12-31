@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b3b20 */
 #define XI_TYPED
 #include "game_in_file_sqStructArray_e_102b3b20.h"
+#include "game_in_file_sqStructArray_b_102b3ba0.h"
 
 /* not converted yet: sqMemPoolAlloc */
 #ifdef XI_JUDGE32
@@ -26,7 +27,7 @@ extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintp
 extern uintptr_t sqMemRealloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemRealloc(sp, ...) (sqMemRealloc)(__VA_ARGS__)
 #endif
-uintptr_t game_in_file_sqStructArray_e(uintptr_t arg1, uint32_t arg2, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
+uintptr_t game_in_file_sqStructArray_e(uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -47,14 +48,14 @@ uintptr_t game_in_file_sqStructArray_e(uintptr_t arg1, uint32_t arg2, uintptr_t 
     }
     if (((struct o_102b3b20_0 *)arg1)->f_24 == 0)
     {
-        t3 = ((struct o_102b3b20_0 *)arg1)->f_20 * arg2;
+        t3 = ((struct o_102b3b20_0 *)arg1)->f_20 * (uint32_t)arg2;
         t4 = ((uint32_t)sqMemPoolAlloc(-28, 0x0u, 0xf3u, 1u, t3, (uintptr_t)(&g_103bfe40), in_df, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
         eax = t4;
     }
     else
     {
         eax = ((struct o_102b3b20_0 *)arg1)->f_24;
-        t1 = ((struct o_102b3b20_0 *)arg1)->f_20 * arg2;
+        t1 = ((struct o_102b3b20_0 *)arg1)->f_20 * (uint32_t)arg2;
         t2 = ((uint32_t)sqMemRealloc(-28, 0x0u, t1, 0xf2u, t1, (uintptr_t)(&g_103bfe40), 0xf2u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, eax, t1, (uintptr_t)(&g_103bfe40), 0xf2u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
         eax = t2;
     }
@@ -68,7 +69,7 @@ L_102b3b73:;
     ((struct o_102b3b20_0 *)arg1)->f_18 = arg2;
     return 1u;
 L_102b3b7e:;
-    XI_CALL_AT(-8, (uintptr_t)c_102b3ba0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)in_edi, (uintptr_t)in_esi);
+    (XI_AT(-8) game_in_file_sqStructArray_b((struct o_102b3ba0_0 *)arg1, 0u, &pnx_callee_ecx, &pnx_callee_edx));
     return 1u;
     return eax;
 }
@@ -77,4 +78,4 @@ L_102b3b7e:;
 #undef sqMemRealloc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_in_file_sqStructArray_e(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a8) game_in_file_sqStructArray_e((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7))))
+#define game_in_file_sqStructArray_e(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a8) game_in_file_sqStructArray_e((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7))))

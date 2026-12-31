@@ -1,19 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029c90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10029c90 */
+#define XI_TYPED
 #include "KzOSM_fn_10029c90_10029c90.h"
 #include "KzOSM_fn_10029bb0_10029bb0.h"
 
-void KzOSM_fn_10029c90(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KzOSM_fn_10029c90(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (KzOSM_fn_10029bb0(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      xi_st32(XI_PTR(unsigned char *, *out_edx) + (0), (uint32_t)(0x1032a6e0u));
-      xi_st32(XI_PTR(unsigned char *, (*out_edx)) + (4), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, (*out_edx)) + (8), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, (*out_edx)) + (12), (uint32_t)(0));
-      *out_eax = (uint32_t)((*out_edx)); return;
-/* COW_LIFTED END */
+    (KzOSM_fn_10029bb0((struct o_10029bb0_0 *)((struct o_10029be0_0 *)(*out_ecx))), 0u);
+    ((struct o_10029c90_2 *)(*out_edx))->f_0 = (void *)c_1032a6e0;
+    ((struct o_10029c90_2 *)(*out_edx))->f_4 = 0;
+    ((struct o_10029c90_2 *)(*out_edx))->f_8 = 0;
+    ((struct o_10029c90_2 *)(*out_edx))->f_c = 0;
+    *out_eax = (uintptr_t)((struct o_10029c90_2 *)(*out_edx));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzOSM_fn_10029c90(a0, a1, a2) KzOSM_fn_10029c90((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -23,7 +23,7 @@ uint32_t YkWndClinkName_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint3
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st[8] = {0.0};
+    double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -153,7 +153,7 @@ E_101e549c:
         t1 = xi_ld32(self + (8));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t2 = CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t1), eax, 0u, in_df, eax, in_ebp, ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0xcu), eax, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t2 = CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t1), eax, 0u, in_df, eax, in_ebp, ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0xcu), eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t3 = (*out_edx);
         *out_edi = t1;
         *out_edx = t3;
@@ -289,16 +289,15 @@ E_101e5595:
     }
     eax = (uint32_t)(int16_t)arg_0x8 - 1u;
 E_101e55a4:
-    t22 = xi_ld32(XI_PTR(unsigned char *, 0x101e5734u + eax * 4u));
-    switch (t22 - XI_RD)
+    switch (eax)
     {
-    case 0x101e55abu: goto L_101e55ab;
-    case 0x101e56a8u: goto L_101e56a8;
-    case 0x101e56f7u: goto L_101e56f7;
-    case 0x101e5706u: goto L_101e5706;
-    case 0x101e5715u: goto L_101e5715;
-    case 0x101e5724u: goto L_101e5724;
-    default: XI_TRAP(0x101e55a4u, "switch");
+    case 4: goto L_101e55ab;
+    case 5: goto L_101e56a8;
+    case 0: goto L_101e56f7;
+    case 1: goto L_101e5706;
+    case 2: goto L_101e5715;
+    case 3: goto L_101e5724;
+    default: XI_TRAP(0x1e55a4u, "switch");
     }
     return 0;
 L_101e55ab: ;
@@ -313,7 +312,7 @@ E_101e55b5:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t39 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t39 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t40 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -374,7 +373,7 @@ E_101e565e:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t63 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t63 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t64 = (*out_edx);
             eax = t63;
             edx = t64;

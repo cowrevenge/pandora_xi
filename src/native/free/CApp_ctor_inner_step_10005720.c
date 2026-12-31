@@ -11,24 +11,24 @@ void CApp_ctor_inner_step(struct o_100013c0_6 *self, uintptr_t in_eax, uintptr_t
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t10;
-    struct o_10005720_v26 *t11;
+    uintptr_t t11;
     uintptr_t t12;
-    struct o_10005720_v26 **t13;
-    struct o_10005720_v26 *t14;
+    uintptr_t *t13;
+    uintptr_t t14;
     uintptr_t t15;
-    struct o_10005720_v4 *t16;
+    uintptr_t t16;
     uintptr_t t17;
-    struct o_10005720_v4 **t18;
-    struct o_10005720_v4 *t19;
-    struct o_10005720_v4 *t2;
+    uintptr_t *t18;
+    uintptr_t t19;
+    uintptr_t t2;
     uintptr_t t20;
     uintptr_t t3;
     struct o_10005720_v10 *t4;
     uintptr_t t5;
     struct o_10005720_v10 *t6;
     uintptr_t t7;
-    struct o_10005720_v4 **t8;
-    struct o_10005720_v4 *t9;
+    uintptr_t *t8;
+    uintptr_t t9;
     ((XI_AT(-12) CApp_ctor_inner_step_inner_step((void *)self)), 0u);
     t1 = (*out_edx);
     if (self->f_90 == 0)
@@ -39,8 +39,8 @@ void CApp_ctor_inner_step(struct o_100013c0_6 *self, uintptr_t in_eax, uintptr_t
     {
         eax = (uintptr_t)self->f_90;
         edx = t1;
-        t2 = *((struct o_10005720_v4 **)eax);
-        XI_CALL_AT(-8, (uintptr_t)t2->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)((struct o_10005720_v4 **)eax));
+        t2 = *((uintptr_t *)eax);
+        XI_CALL_AT(-8, (uintptr_t)((struct o_10005720_v4 *)t2)->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)((uintptr_t *)eax));
         t3 = (*out_ecx);
         if (g_10455c28 == 0)
         {
@@ -61,9 +61,9 @@ void CApp_ctor_inner_step(struct o_100013c0_6 *self, uintptr_t in_eax, uintptr_t
             ecx = t7;
         }
         t8 = self->f_90;
-        *out_edx = (uintptr_t)(*t8);
+        *out_edx = *t8;
         t9 = *t8;
-        XI_CALL_AT(-8, (uintptr_t)t9->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)t8);
+        XI_CALL_AT(-8, (uintptr_t)((struct o_10005720_v4 *)t9)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)t8);
         t10 = (*out_edx);
         self->f_90 = 0;
         edx = t10;
@@ -71,13 +71,13 @@ void CApp_ctor_inner_step(struct o_100013c0_6 *self, uintptr_t in_eax, uintptr_t
     if (self->f_8c != 0)
     {
         eax = (uintptr_t)self->f_8c;
-        t11 = *((struct o_10005720_v26 **)eax);
-        XI_CALL_AT(-8, (uintptr_t)t11->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t11, (uintptr_t)((struct o_10005720_v26 **)eax));
+        t11 = *((uintptr_t *)eax);
+        XI_CALL_AT(-8, (uintptr_t)((struct o_10005720_v26 *)t11)->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t11, (uintptr_t)((uintptr_t *)eax));
         t12 = (*out_ecx);
         t13 = self->f_8c;
-        *out_edx = (uintptr_t)(*t13);
+        *out_edx = *t13;
         t14 = *t13;
-        XI_CALL_AT(-8, (uintptr_t)t14->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t12, (uintptr_t)t13);
+        XI_CALL_AT(-8, (uintptr_t)((struct o_10005720_v26 *)t14)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t12, (uintptr_t)t13);
         t15 = (*out_edx);
         self->f_8c = 0;
         edx = t15;
@@ -85,13 +85,13 @@ void CApp_ctor_inner_step(struct o_100013c0_6 *self, uintptr_t in_eax, uintptr_t
     if (self->f_88 != 0)
     {
         eax = (uintptr_t)self->f_88;
-        t16 = *((struct o_10005720_v4 **)eax);
-        XI_CALL_AT(-8, (uintptr_t)t16->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t16, (uintptr_t)((struct o_10005720_v4 **)eax));
+        t16 = *((uintptr_t *)eax);
+        XI_CALL_AT(-8, (uintptr_t)((struct o_10005720_v4 *)t16)->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t16, (uintptr_t)((uintptr_t *)eax));
         t17 = (*out_ecx);
         t18 = self->f_88;
-        *out_edx = (uintptr_t)(*t18);
+        *out_edx = *t18;
         t19 = *t18;
-        XI_CALL_AT(-8, (uintptr_t)t19->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t17, (uintptr_t)t18);
+        XI_CALL_AT(-8, (uintptr_t)((struct o_10005720_v4 *)t19)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t17, (uintptr_t)t18);
         t20 = (*out_edx);
         self->f_88 = 0;
         edx = t20;

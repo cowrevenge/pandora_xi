@@ -96,7 +96,7 @@ L_100ae199:;
     edx = t14;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t15 = XI_CALL_AT(-4, (uintptr_t)((uint32_t)esi), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+    t15 = XI_CALL_AT(-4, (uintptr_t)esi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     eax = t15;

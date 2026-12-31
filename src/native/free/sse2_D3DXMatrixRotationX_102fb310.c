@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102fb310.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sse2_D3DXMatrixRotationX_102fb310.h"
+#include "sse2_sincos_10309be0.h"
 #include "pnx_simd.h"
 
 uint32_t sse2_D3DXMatrixRotationX(uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_edx)
@@ -22,7 +23,7 @@ uint32_t t1;
     { /* shufps xmm0, xmm0, 0 */ pnx_xmm[0] = sse_shufps(pnx_xmm[0], pnx_xmm[0], 0); }
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
-    pnx_gcall_at(pnx_esp, 0x10309be0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-80))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-76))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-72))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))));
+    sse2_sincos();
     t1 = (*out_edx);
     { /* movaps xmm1, xmmword ptr [0x109fa1d0] */ uint32_t A = 0x109fa1d0u; pnx_xmm[1] = pnx_ld128(A); }
     { /* movaps xmm2, xmmword ptr [0x109fa1b0] */ uint32_t A = 0x109fa1b0u; pnx_xmm[2] = pnx_ld128(A); }

@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "DmsgText_do_sjis_read_char_1011dcc0.h"
 #include "DmsgText_do_sjis_read_char_shared_step_1011dae0.h"
-
-/* not converted yet: sjis_read_char */
-#ifdef XI_JUDGE32
 #include "sjis_read_char_1011daa0.h"
-#define sjis_read_char(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(sjis_read_char)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-extern uintptr_t sjis_read_char(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
+
 void DmsgText_do_sjis_read_char(uint32_t in_edx, uintptr_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -33,7 +27,7 @@ void DmsgText_do_sjis_read_char(uint32_t in_edx, uintptr_t arg_0x8, uintptr_t *o
     t1 = arg_0x8;
     l_8 = t1;
     *out_edx = in_edx;
-    ((uint32_t)sjis_read_char(t1, t1, (uintptr_t)(&a_8), out_ecx, out_edx));
+    sjis_read_char(t1, (struct o_100eb1b0_v3 *)t1, (struct o_100af180_3 *)(&a_8), out_ecx, out_edx);
     t2 = ((struct o_10004f10_18 *)(*out_ecx));
     t3 = (*out_edx);
     if (((uint16_t)arg_0x8) < 0x41u)
@@ -125,7 +119,6 @@ L_1011dd5a:;
     return;
 }
 
-#undef sjis_read_char
 #undef a_8
 #undef l_4
 #undef l_8

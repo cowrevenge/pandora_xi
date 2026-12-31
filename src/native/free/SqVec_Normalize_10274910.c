@@ -18,7 +18,7 @@ void SqVec_Normalize(struct o_1001e6d0_1 *arg1, uintptr_t in_edx, double *pnx_st
     double x0;
     *out_ecx = (uintptr_t)arg1;
     *out_edx = in_edx;
-    t1 = SqVec_Length((struct o_10023290_v29 *)arg1, edx, pnx_st, pnx_top, 0u, out_edx);
+    t1 = SqVec_Length((struct o_10003640_1 *)arg1, edx, pnx_st, pnx_top, 0u, out_edx);
     t2 = ((struct o_1001e6d0_1 *)(*out_ecx));
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);

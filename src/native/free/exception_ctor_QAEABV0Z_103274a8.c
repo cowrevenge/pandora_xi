@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_103274a8 */
 #define XI_TYPED
 #include "exception_ctor_QAEABV0Z_103274a8.h"
+#include "Allocator_Generic_10311bfb.h"
 
 /* not converted yet: fn_10317480 */
 #ifdef XI_JUDGE32
@@ -24,6 +25,9 @@ extern uintptr_t fn_10317500(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 uintptr_t exception_ctor_QAEABV0Z(struct o_10265a10_0 *self, struct o_100536c0_v188 *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -57,7 +61,7 @@ uintptr_t exception_ctor_QAEABV0Z(struct o_10265a10_0 *self, struct o_100536c0_v
         t5 = (*out_ecx);
         t6 = (*out_edx);
         *out_edx = t6;
-        t7 = XI_CALL_AT(-8, (uintptr_t)c_10311bfb, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((uint32_t)((uint32_t)(t4 + 1u))), (uintptr_t)t3, (uintptr_t)in_edi);
+        t7 = (XI_AT(-8) Allocator_Generic(XI_ROOM(t4 + 1u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
         t8 = (*out_edx);
         self->f_4 = t7;
         if (t7 != 0)

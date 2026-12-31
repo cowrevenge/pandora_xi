@@ -7,20 +7,19 @@ void CTkMsgWinData_SetLogModeCnt(unsigned char *self, uint32_t arg1, uint32_t ar
 uint32_t t1;
 
     if ((uint8_t)arg1 > 0xau) goto L_1012959d;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x101295a0u + (uint8_t)arg1 * 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)((uint8_t)arg1))
     {
-    case 0x101294a9u: goto L_101294a9;
-    case 0x101294c6u: goto L_101294c6;
-    case 0x101294e3u: goto L_101294e3;
-    case 0x10129500u: goto L_10129500;
-    case 0x1012951du: goto L_1012951d;
-    case 0x10129536u: goto L_10129536;
-    case 0x1012954fu: goto L_1012954f;
-    case 0x10129568u: goto L_10129568;
-    case 0x10129581u: goto L_10129581;
-    case 0x1012959du: goto L_1012959d;
-    default: XI_TRAP(0x101294a2u, "switch");
+    case 1: goto L_101294a9;
+    case 2: goto L_101294c6;
+    case 7: goto L_101294e3;
+    case 9: goto L_10129500;
+    case 10: goto L_1012951d;
+    case 6: goto L_10129536;
+    case 3: goto L_1012954f;
+    case 4: goto L_10129568;
+    case 5: goto L_10129581;
+    case 0: case 8: goto L_1012959d;
+    default: XI_TRAP(0x1294a2u, "switch");
     }
     return;
 L_101294a9: ;

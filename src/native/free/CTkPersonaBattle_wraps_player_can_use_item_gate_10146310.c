@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10146310 */
 #define XI_TYPED
 #include "CTkPersonaBattle_wraps_player_can_use_item_gate_10146310.h"
-
-/* not converted yet: player_can_use_item_gate */
-#ifdef XI_JUDGE32
 #include "player_can_use_item_gate_10097d50.h"
-#define player_can_use_item_gate() ((uintptr_t)(uint32_t)(player_can_use_item_gate)())
-#else
-extern uintptr_t player_can_use_item_gate(void);
-#endif
+
 uintptr_t CTkPersonaBattle_wraps_player_can_use_item_gate(void)
 {
     uintptr_t eax;
@@ -39,8 +33,6 @@ L_10146335:;
     return ((uint32_t)eax & 0xffffff00u) | ((struct o_10132b90_v56 *)eax)->f_1f;
     return eax;
 }
-
-#undef player_can_use_item_gate
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkPersonaBattle_wraps_player_can_use_item_gate() ((uint32_t)(uintptr_t)CTkPersonaBattle_wraps_player_can_use_item_gate())

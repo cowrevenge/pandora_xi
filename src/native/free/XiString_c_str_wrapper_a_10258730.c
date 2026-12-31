@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10258730 */
 #define XI_TYPED
 #include "XiString_c_str_wrapper_a_10258730.h"
-
-/* not converted yet: XiString_c_str */
-#ifdef XI_JUDGE32
 #include "XiString_c_str_1018d470.h"
-#define XiString_c_str(a0, a1) (XiString_c_str)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void XiString_c_str(uintptr_t, uintptr_t *);
-#endif
+
 /* not converted yet: TargetMenuSubB_do_IsTypeOne */
 #ifdef XI_JUDGE32
 #include "TargetMenuSubB_do_IsTypeOne_10258230.h"
@@ -28,11 +22,10 @@ uint32_t XiString_c_str_wrapper_a(struct o_10258730_0 *self, uintptr_t arg4, uin
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t t1;
-    t1 = (XiString_c_str((uintptr_t)(&self->a_c[0]), &pnx_callee_eax), pnx_callee_eax);
+    t1 = (XiString_c_str((struct o_1018d470_0 *)(&self->f_c), &pnx_callee_eax), pnx_callee_eax);
     return ((uint32_t)TargetMenuSubB_do_IsTypeOne(-24, arg4, t1, arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx));
 }
 
-#undef XiString_c_str
 #undef TargetMenuSubB_do_IsTypeOne
 
 /* the judge's shim includes this file and calls it with 32-bit words */

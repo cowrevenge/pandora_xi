@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10018310 */
 #define XI_TYPED
 #include "ErrorReport_ReportAndHandleError_10018310.h"
+#include "FDtXiReportXiError_10114f10.h"
 
 /* not converted yet: ErrorReport_DispatchErrorCode */
 #ifdef XI_JUDGE32
@@ -26,19 +27,7 @@ extern void ErrorReport_DispatchErrorCode(uintptr_t, uintptr_t, uintptr_t, uintp
 extern void ErrorReport_RegisterCallback(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define ErrorReport_RegisterCallback(sp, ...) (ErrorReport_RegisterCallback)(__VA_ARGS__)
 #endif
-/* not converted yet: FDtXiReportXiError */
-#ifdef XI_JUDGE32
-#include "FDtXiReportXiError_10114f10.h"
-#ifdef XI_STACK
-#define FDtXiReportXiError(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) (FDtXiReportXiError)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23))
-#else
-#define FDtXiReportXiError(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) (FDtXiReportXiError)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23))
-#endif
-#else
-extern void FDtXiReportXiError(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FDtXiReportXiError(sp, ...) (FDtXiReportXiError)(__VA_ARGS__)
-#endif
-void ErrorReport_ReportAndHandleError(uint32_t pnx_entry, uintptr_t arg1, struct o_10001e70_v183 *arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void ErrorReport_ReportAndHandleError(uint32_t pnx_entry, uintptr_t arg1, uintptr_t *arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -121,7 +110,7 @@ E_10018310:;
 E_1001831a:;
     *out_eax = arg3;
     *out_edx = in_edx;
-    t1 = (FDtXiReportXiError(-20, 0x0u, (uintptr_t)arg2, arg1, (uintptr_t)arg2, arg3, in_df, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    t1 = ((XI_AT(-20) FDtXiReportXiError(0u, (uintptr_t)arg2, arg1, arg2, arg3, in_df, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, (struct o_10018310_3 *)in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -157,8 +146,7 @@ E_10018348:;
 
 #undef ErrorReport_DispatchErrorCode
 #undef ErrorReport_RegisterCallback
-#undef FDtXiReportXiError
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ErrorReport_ReportAndHandleError(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a10) ErrorReport_ReportAndHandleError(((a0) == 0x1001831au ? 1u : (a0) == 0x1001832eu ? 2u : (a0) == 0x10018336u ? 3u : (a0) == 0x1001833bu ? 4u : (a0) == 0x10018340u ? 5u : (a0) == 0x10018345u ? 6u : (a0) == 0x10018348u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10001e70_v183 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define ErrorReport_ReportAndHandleError(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a10) ErrorReport_ReportAndHandleError(((a0) == 0x1001831au ? 1u : (a0) == 0x1001832eu ? 2u : (a0) == 0x10018336u ? 3u : (a0) == 0x1001833bu ? 4u : (a0) == 0x10018340u ? 5u : (a0) == 0x10018345u ? 6u : (a0) == 0x10018348u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

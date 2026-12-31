@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101626e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawMessageWindow_OnDrawCalc_101626e0.h"
+#include "fn_10162cc0_10162cc0.h"
 #include "CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_10162f60.h"
 #include "CTkDrawMessageWindow_fn_101624b0_101624b0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
@@ -939,7 +940,7 @@ E_10162a04:
     *out_eax = t82;
     *out_edx = t83;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t85 = pnx_gcall_at(pnx_esp, 0x10162cc0u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(t84), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(t83), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))));
+    t85 = fn_10162cc0(t84, edi, t83);
     t86 = (*out_edx);
     eax = t85;
     edx = t86;

@@ -14,7 +14,7 @@ void CIwNameMenu_CIwNameMenu_dtor(uint32_t pnx_entry, struct x_CIwNameMenu *self
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    struct o_102381a0_v8 *t1;
+    struct o_1012d4d0_v32 *t1;
     struct o_10009710_1 *t2;
     uintptr_t t3;
     uint32_t t4;
@@ -41,7 +41,7 @@ void CIwNameMenu_CIwNameMenu_dtor(uint32_t pnx_entry, struct x_CIwNameMenu *self
     }
 E_102381a0:;
     t1 = self->f_30;
-    self->f_0 = (struct o_1000b3f0_v38 *)c_1033c818;
+    self->f_0 = (struct o_10071d80_3 *)c_1033c818;
     if (t1 == 0)
     {
         eax = in_eax;
@@ -60,7 +60,7 @@ E_102381a0:;
         edx = t4;
     }
 E_102381b7:;
-    self->f_0 = (struct o_1000b3f0_v38 *)c_10333360;
+    self->f_0 = (struct o_10071d80_3 *)c_10333360;
     *out_esi = in_esi;
     *out_edx = edx;
     CTkObject_dtor();

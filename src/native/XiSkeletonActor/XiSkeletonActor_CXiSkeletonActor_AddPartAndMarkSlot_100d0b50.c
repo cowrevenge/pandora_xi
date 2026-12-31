@@ -149,16 +149,15 @@ L_100d0c0f: ;
         goto L_100d0cee;
     }
     eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    t19 = xi_ld32(XI_PTR(unsigned char *, 0x100d0d24u + ((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) * 4u - 8u));
-    switch (t19 - XI_RD)
+    switch (((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 2u)
     {
-    case 0x100d0c48u: goto L_100d0c48;
-    case 0x100d0c56u: goto L_100d0c56;
-    case 0x100d0c6du: goto L_100d0c6d;
-    case 0x100d0c9cu: goto L_100d0c9c;
-    case 0x100d0ce5u: goto L_100d0ce5;
-    case 0x100d0ceeu: cf = ((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 2u < 6u; pf = PARITY((uint8_t)(((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 8u)); zf = ((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) == 8u; sf = (int32_t)(((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 8u) < 0; of = ((((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 2u ^ 6u) & (((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 2u ^ ((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 8u)) >> 0x1fu; goto L_100d0cee;
-    default: XI_TRAP(0x100d0c41u, "switch");
+    case 0: goto L_100d0c48;
+    case 3: goto L_100d0c56;
+    case 4: goto L_100d0c6d;
+    case 5: goto L_100d0c9c;
+    case 6: goto L_100d0ce5;
+    case 1: case 2: cf = ((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 2u < 6u; pf = PARITY((uint8_t)(((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 8u)); zf = ((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) == 8u; sf = (int32_t)(((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 8u) < 0; of = ((((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 2u ^ 6u) & (((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 2u ^ ((uint32_t)((int32_t)arg2 >> 0xcu) & 0xfu) - 8u)) >> 0x1fu; goto L_100d0cee;
+    default: XI_TRAP(0x0d0c41u, "switch");
     }
     return;
 L_100d0bb5: ;

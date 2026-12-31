@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10062fd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ActorColorDriveTaskSubA_vector_deleting_dtor_10062fd0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "ActorColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster_10060c60.h"
 
 uint32_t ActorColorDriveTaskSubA_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t pnx_sp0_src)
@@ -41,7 +42,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
         if (flag & 1)
         {
             /* Call FUN_1002c8e0 with param ebp_val */
-            pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp_val));
+            Mem_FreeBlockMergeNeighbours(0u, pnx_esp, ebp_val, &pnx_callee_edx);
         }
         
         return ebp_val;
@@ -54,7 +55,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
         if (flag & 1)
         {
             /* Call FUN_10028710 with param adjusted_self */
-            pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(adjusted_self));
+            Mem_FreeBlockMergeNeighbours(0u, pnx_esp, adjusted_self, &pnx_callee_edx);
         }
         
         return adjusted_self;

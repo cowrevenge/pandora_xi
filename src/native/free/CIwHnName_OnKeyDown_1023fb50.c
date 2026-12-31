@@ -81,13 +81,12 @@ E_1023fb7c:
         goto L_1023fbd2;
     }
 E_1023fb87:
-    t4 = xi_ld32(XI_PTR(unsigned char *, 0x1023fbd8u + xi_ld8(XI_PTR(unsigned char *, 0x1023fbe4u + (uint32_t)(int16_t)arg1 - 1u)) * 4u));
-    switch (t4 - XI_RD)
+    switch ((uint32_t)((uint32_t)(int16_t)arg1 - 1u))
     {
-    case 0x1023fb96u: ecx = xi_ld8(XI_PTR(unsigned char *, 0x1023fbe4u + (uint32_t)(int16_t)arg1 - 1u)); goto L_1023fb96;
-    case 0x1023fbadu: ecx = xi_ld8(XI_PTR(unsigned char *, 0x1023fbe4u + (uint32_t)(int16_t)arg1 - 1u)); goto L_1023fbad;
-    case 0x1023fbd2u: eax = (uint32_t)(int16_t)arg1 - 1u; goto L_1023fbd2;
-    default: XI_TRAP(0x1023fb8fu, "switch");
+    case 0: case 1: case 2: case 3: case 8: ecx = 0u; goto L_1023fb96;
+    case 4: ecx = 1u; goto L_1023fbad;
+    case 5: case 6: case 7: eax = (uint32_t)(int16_t)arg1 - 1u; goto L_1023fbd2;
+    default: XI_TRAP(0x23fb8fu, "switch");
     }
     return 0;
 L_1023fb96: ;

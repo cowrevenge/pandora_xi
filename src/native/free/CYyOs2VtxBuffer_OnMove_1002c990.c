@@ -150,18 +150,17 @@ E_1002c9e1:
     }
     eax = xi_ld32(self + (56));
 E_1002c9ed:
-    t4 = xi_ld32(XI_PTR(unsigned char *, 0x1002cb60u + eax * 4u));
-    switch (t4 - XI_RD)
+    switch (eax)
     {
-    case 0x1002c9f4u: goto L_1002c9f4;
-    case 0x1002ca29u: goto L_1002ca29;
-    case 0x1002ca5cu: goto L_1002ca5c;
-    case 0x1002ca86u: goto L_1002ca86;
-    case 0x1002caacu: goto L_1002caac;
-    case 0x1002cad1u: goto L_1002cad1;
-    case 0x1002cafcu: goto L_1002cafc;
-    case 0x1002cb33u: goto L_1002cb33;
-    default: XI_TRAP(0x1002c9edu, "switch");
+    case 0: goto L_1002c9f4;
+    case 1: goto L_1002ca29;
+    case 2: goto L_1002ca5c;
+    case 3: goto L_1002ca86;
+    case 4: goto L_1002caac;
+    case 5: goto L_1002cad1;
+    case 7: goto L_1002cafc;
+    case 6: goto L_1002cb33;
+    default: XI_TRAP(0x02c9edu, "switch");
     }
     return 0;
 L_1002c9f4: ;
@@ -225,7 +224,7 @@ E_1002ca5c:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t10 = (uint32_t)(uintptr_t)(CYyOs2VtxBuffer_CYyOs2VtxBuffer_CreateBuffersStep((uint32_t)(uintptr_t)(self), XI_CAST(struct CYyOs2VtxBuffer *, t9), 0u, in_ebp, ebx, 0u, edx, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t10 = (uint32_t)(uintptr_t)(CYyOs2VtxBuffer_CYyOs2VtxBuffer_CreateBuffersStep(0u, XI_CAST(struct CYyOs2VtxBuffer *, (uint32_t)(uintptr_t)(self)), 0u, in_ebp, ebx, 0u, edx, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t11 = (*out_edx);
     if ((uint8_t)t10 == 0u)
     {

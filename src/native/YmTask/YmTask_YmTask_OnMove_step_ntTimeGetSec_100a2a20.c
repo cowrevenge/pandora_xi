@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2a20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmTask_YmTask_OnMove_step_ntTimeGetSec_100a2a20.h"
+#include "cow_net_clock_seconds_100dc080.h"
+#include "send_0x04B_fragments_100a2aa0.h"
 
 uint32_t YmTask_YmTask_OnMove_step_ntTimeGetSec(struct YmTask *self, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -42,7 +47,7 @@ L_100a2a33: ;
                     *out_ecx = (uint32_t)(uintptr_t)(self);
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-                    pnx_gcall(0x100a2aa0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+                    send_0x04B_fragments(XI_CAST(unsigned char *, 0u), esi, in_df, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                     t5 = in_ecx;
                     t6 = machine_edx;
                     ecx = t5;
@@ -54,7 +59,7 @@ L_100a2a33: ;
                 if (xi_ld32(XI_PTR(unsigned char *, esi) + (12)) == 0u)
                 {
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t1 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
+                    t1 = cow_net_clock_seconds();
                     if ((int32_t)(uintptr_t)(self->field_0x44) >= (int32_t)(t1 - xi_ld32(XI_PTR(unsigned char *, esi) + (8))))
                     {
                         ecx = (self->field_0x44);
@@ -77,7 +82,7 @@ L_100a2a33: ;
                             *out_ecx = (uint32_t)(uintptr_t)(self);
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                            pnx_gcall(0x100a2aa0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+                            send_0x04B_fragments(XI_CAST(unsigned char *, 0u), esi, in_df, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                             t2 = in_ecx;
                             t3 = machine_edx;
                             ecx = t2;

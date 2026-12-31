@@ -1,18 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10063070.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10063070 */
+#define XI_TYPED
 #include "free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_thunk_10063070_10063070.h"
-#include "free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0_100608b0.h"
 
-void free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_thunk_10063070(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0 */
+#ifdef XI_JUDGE32
+#include "free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0_100608b0.h"
+#ifdef XI_STACK
+#define free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#else
+#define free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#endif
+#else
+extern uintptr_t free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0(sp, ...) (free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0)(__VA_ARGS__)
+#endif
+void free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_thunk_10063070(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_100608b0_10063070((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(out_edx));
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0(0, (uintptr_t)((struct o_10062f60_2 *)(*out_ecx)), (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+#undef free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_100608b0
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_thunk_10063070(a0, a1, a2, a3) (XI_SP(a1) free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_thunk_10063070((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

@@ -53,7 +53,7 @@ uintptr_t png_destroy_info_struct_native(uint32_t pnx_entry, void *self, struct 
     switch (pnx_entry)
     {
         case 1:
-            in_eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
+            in_eax = (uintptr_t)((struct o_102bddd9_t3 *)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             ebx = (uintptr_t)machine_ebx;
@@ -64,7 +64,7 @@ uintptr_t png_destroy_info_struct_native(uint32_t pnx_entry, void *self, struct 
             *out_edi = l_8;
             goto E_102c36e6;
         case 2:
-            in_eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
+            in_eax = (uintptr_t)((struct o_102bddd9_t3 *)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             ebx = (uintptr_t)machine_ebx;
@@ -75,7 +75,7 @@ uintptr_t png_destroy_info_struct_native(uint32_t pnx_entry, void *self, struct 
             *out_edi = l_8;
             goto E_102c36ec;
         case 3:
-            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
+            eax = (uintptr_t)((struct o_102bddd9_t3 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = (uintptr_t)machine_ebx;
@@ -87,7 +87,7 @@ uintptr_t png_destroy_info_struct_native(uint32_t pnx_entry, void *self, struct 
             *out_esi = l_c;
             goto E_102c36f8;
         case 4:
-            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
+            eax = (uintptr_t)((struct o_102bddd9_t3 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = (uintptr_t)machine_ebx;
@@ -99,7 +99,7 @@ uintptr_t png_destroy_info_struct_native(uint32_t pnx_entry, void *self, struct 
             *out_esi = l_c;
             goto E_102c370a;
         case 5:
-            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
+            eax = (uintptr_t)((struct o_102bddd9_t3 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = (uintptr_t)machine_ebx;
@@ -130,7 +130,7 @@ E_102c36dc:;
         {
             ebx = (uintptr_t)(*arg2);
         E_102c36ec:;
-            *out_eax = (uintptr_t)((struct o_102bca45_v45 *)in_eax);
+            *out_eax = (uintptr_t)((struct o_102bddd9_t3 *)in_eax);
             t1 = (png_info_destroy(-24, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)((struct o_102bddd9_v11 *)ebx), (uintptr_t)((struct o_102bddd9_v11 *)ebx), 0u, in_edx, 0u, out_eax, out_ecx, out_edx, (uintptr_t)arg1, (uintptr_t)((struct o_102bddd9_v11 *)ebx)), (*out_eax));
             t2 = ((void *)(*out_ecx));
             t3 = (uint32_t)(*out_edx);

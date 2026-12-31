@@ -191,7 +191,7 @@ E_101baae7:
         *out_eax = t4;
         *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t5 = (uint32_t)(uintptr_t)(FsWordCategory__loadJpnData((uint32_t)(uintptr_t)(self), t4, t3, t2, t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t *)(uintptr_t)(out_ecx)));
+    t5 = (uint32_t)(uintptr_t)(FsWordCategory__loadJpnData((uint32_t)(uintptr_t)(self), t4, t4, t3, t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t *)(uintptr_t)(out_ecx)));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
@@ -442,7 +442,7 @@ E_101bac6b:
     *out_edx = t34;
     t35 = xi_ld32(self + (24));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t36 = FsWordEntry_FsWordEntry_set_PciPci5FS_ID(XI_CAST(struct FsWordEntry *, (uint32_t)(xi_ld32(t35))), t31, t30, t34, t33, t32);
+    t36 = FsWordEntry_FsWordEntry_set_PciPci5FS_ID(XI_CAST(struct FsWordEntry *, (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(t35)))), t31, t30, t34, t33, t32);
     t37 = (*out_edx);
     eax = t36;
     edx = t37;

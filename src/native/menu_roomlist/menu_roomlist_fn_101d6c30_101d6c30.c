@@ -7,7 +7,7 @@
 void menu_roomlist_fn_101d6c30(struct o_101d6c30_0 *self)
 {
     self->f_0 = (void *)c_10338540;
-    (menu_roomlist_fn_101d6c80((struct o_10145ba0_0 *)self), 0u);
+    (menu_roomlist_fn_101d6c80((struct o_1003b210_v266 *)self), 0u);
     self->f_0 = (void *)c_10333360;
     (CTkObject_dtor(), 0u);
 }

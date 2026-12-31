@@ -1,25 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019afc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019afc0 */
+#define XI_TYPED
 #include "menu_keylayou_fn_1019afc0_1019afc0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+
+/* not converted yet: menu_fep_fn_1011ba40 */
+#ifdef XI_JUDGE32
 #include "menu_fep_fn_1011ba40_1011ba40.h"
-
-void menu_keylayou_fn_1019afc0(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define menu_fep_fn_1011ba40(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(menu_fep_fn_1011ba40)((struct menu_fep *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+#define menu_fep_fn_1011ba40(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(menu_fep_fn_1011ba40)((struct menu_fep *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#endif
+#else
+extern uintptr_t menu_fep_fn_1011ba40(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define menu_fep_fn_1011ba40(sp, ...) (menu_fep_fn_1011ba40)(__VA_ARGS__)
+#endif
+void menu_keylayou_fn_1019afc0(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_esi = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x10662778u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    XI_ENTER
+    uintptr_t pnx_callee_esi = 0u;
+    *out_ecx = (uintptr_t)g_10662778;
     char cVar1;
-    if ((XI_GLOBAL(uint32_t, 0x10662778u)) != 0) {
-        cVar1 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), out_edx, &pnx_callee_esi);
-        if (cVar1 != '\0') {
-          (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272082696u, 0u, (pnx_esp - 0x8u), out_edx), 0u);
+    if (g_10662778 != 0)
+    {
+        cVar1 = menu_fep_fn_1011ba40(-4, (*out_ecx), (*out_edx), 0u, out_edx, &pnx_callee_esi);
+        if (cVar1 != '\0')
+        {
+            ((XI_AT(-8) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_1037a708), 0u, out_edx)), 0u);
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+#undef menu_fep_fn_1011ba40
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_keylayou_fn_1019afc0(a0, a1, a2, a3) (XI_SP(a1) menu_keylayou_fn_1019afc0((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

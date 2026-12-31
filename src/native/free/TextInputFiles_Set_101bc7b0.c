@@ -14,10 +14,10 @@ L_101bc7bd:;
     self->f_10 = arg2;
     self->f_4 = arg1;
     self->f_c = arg1;
-    self->f_14 = (uint8_t)((uint8_t)arg3);
-    self->f_15 = (uint8_t)((uint8_t)((uint32_t)arg3 >> 8u));
-    self->f_16 = (uint8_t)((uint8_t)((uint32_t)arg3 >> 0x10u));
-    self->f_17 = (uint8_t)((uint32_t)arg3 >> 0x18u);
+    self->f_14_1 = (uint8_t)((uint8_t)arg3);
+    self->f_15_1 = (uint8_t)((uint8_t)((uint32_t)arg3 >> 8u));
+    self->f_16_1 = (uint8_t)((uint8_t)((uint32_t)arg3 >> 0x10u));
+    self->f_17_1 = (uint8_t)((uint32_t)arg3 >> 0x18u);
     return ((((uint32_t)arg3 & 0xffff0000u) | ((uint32_t)arg3 >> 0x10u)) & 0xffffff00u) | 1u;
     return 0u;
 }

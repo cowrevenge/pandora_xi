@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b3e20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmoMayaChannelLoad_step_sqIOReadItems_step_sqIOReadItems_102b3e20.h"
+#include "game_in_file_sqStructArray_e_102b3b20.h"
 #include "sqIOReadItems_10292420.h"
 #include "sqmoChannel_get_key_ptr_102b3be0.h"
 
@@ -90,7 +91,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     *out_ecx = t10;
     *out_edx = t11;
     pnx_esp = pnx_sp0_src - 0x0u;
-    pnx_gcall_at(pnx_esp, 0x102b3b20u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx));
+    game_in_file_sqStructArray_e(arg1, t11, 0u, (*out_ebp), (*out_ebx), (*out_edi), 0u, (*out_esi), pnx_esp);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (40)) == 0u)

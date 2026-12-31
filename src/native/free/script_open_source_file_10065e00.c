@@ -38,7 +38,7 @@ uint32_t script_open_source_file(struct o_10065e00_0 *self, uintptr_t arg1, uint
     uint32_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (uint32_t)((XI_AT(-24) fn_1031201e(arg1, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), (*out_eax));
+    t1 = (uint32_t)((XI_AT(-24) fn_1031201e(arg1, (uintptr_t)(((struct o_1034f7fc *)&g_1034f7e0.f_1c)), out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)

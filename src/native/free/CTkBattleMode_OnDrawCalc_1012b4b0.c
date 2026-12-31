@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012b4b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkBattleMode_OnDrawCalc_1012b4b0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkInputCtrl_HaveTarget_10158470.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
@@ -30,6 +31,8 @@
 
 uint32_t CTkBattleMode_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
 
     uint32_t pnx_callee_ebp = 0u;
@@ -436,7 +439,7 @@ E_1012b62e:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t30 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, (uint32_t)(uintptr_t)(loc_1c));
+        t30 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), loc_1c, 0u, pnx_esp, 0xdu, loc_1c, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t31 = (*out_edx);
         xi_st32(pnx_sp0 + (-28), (uint32_t)(t30));
         *out_edx = t31;
@@ -649,7 +652,7 @@ E_1012b73f:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t59 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, (uint32_t)(uintptr_t)(edi));
+        t59 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), edi, 0u, pnx_esp, 0xeu, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t60 = (*out_edx);
         xi_st32(pnx_sp0 + (-28), (uint32_t)(t59));
         *out_edx = t60;

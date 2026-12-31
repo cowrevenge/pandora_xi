@@ -58,7 +58,7 @@ void YmTask_dtor_inner_step(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out
     uintptr_t t9;
     *out_eax = (uintptr_t)g_10662794;
     t1 = g_10662794;
-    t2 = ((XI_AT(-12) YmTask_dtor_inner_step_inner_step((uint32_t **)t1)), 0u);
+    t2 = ((XI_AT(-12) YmTask_dtor_inner_step_inner_step((struct o_101a19f0_0 *)t1)), 0u);
     t3 = (*out_edx);
     if (g_1066279c == 0)
     {
@@ -153,10 +153,10 @@ void YmTask_dtor_inner_step(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out
     if (g_106627b8 != 0)
     {
         ecx = (uintptr_t)g_106627b8;
-        *out_eax = (uintptr_t)((struct o_101a4950_v105 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_101a4950_v104 *)ecx)->f_0;
         *out_edx = edx;
-        t25 = ((struct o_101a4950_v105 *)ecx)->f_0;
-        t26 = XI_CALL_AT(-4, (uintptr_t)(*t25), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101a4950_v105 *)ecx), (uintptr_t)1u);
+        t25 = ((struct o_101a4950_v104 *)ecx)->f_0;
+        t26 = XI_CALL_AT(-4, (uintptr_t)(*t25), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101a4950_v104 *)ecx), (uintptr_t)1u);
         t27 = (*out_edx);
         g_106627b8 = 0;
         eax = t26;
@@ -166,9 +166,9 @@ void YmTask_dtor_inner_step(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out
     {
         ecx = (uintptr_t)g_106627bc;
         *out_eax = eax;
-        *out_edx = ((struct o_101a5690_v1249 *)ecx)->f_0;
-        t28 = ((struct o_101a5690_v1249 *)ecx)->f_0;
-        t29 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t28)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101a5690_v1249 *)ecx), (uintptr_t)1u);
+        *out_edx = ((struct o_101a5690_v1248 *)ecx)->f_0;
+        t28 = ((struct o_101a5690_v1248 *)ecx)->f_0;
+        t29 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t28)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101a5690_v1248 *)ecx), (uintptr_t)1u);
         t30 = (*out_edx);
         g_106627bc = 0;
         eax = t29;
@@ -190,8 +190,8 @@ void YmTask_dtor_inner_step(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out
     {
         ecx = (uintptr_t)g_106627c4;
         *out_eax = eax;
-        *out_edx = ((struct o_101a6b10_v8 *)ecx)->a_0[0].f_0;
-        t34 = ((struct o_101a6b10_v8 *)ecx)->a_0[0].f_0;
+        *out_edx = ((struct o_101a6b10_v8 *)ecx)->a_0_148[0].f_0;
+        t34 = ((struct o_101a6b10_v8 *)ecx)->a_0_148[0].f_0;
         t35 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t34)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101a6b10_v8 *)ecx), (uintptr_t)1u);
         t36 = (*out_edx);
         g_106627c4 = 0;

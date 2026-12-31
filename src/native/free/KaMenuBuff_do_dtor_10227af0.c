@@ -1,16 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10227af0 */
 #define XI_TYPED
 #include "KaMenuBuff_do_dtor_10227af0.h"
+#include "KaListBox_dtor_102270b0.h"
 #include "KaMenuBuff_LBoxOnDrawCalc_get_member_helper_10227110.h"
 #include "MenuPanels_do_dtor_102272b0.h"
 
-/* not converted yet: KaListBox_dtor */
-#ifdef XI_JUDGE32
-#include "KaListBox_dtor_102270b0.h"
-#define KaListBox_dtor(a0, a1, a2, a3, a4) (KaListBox_dtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void KaListBox_dtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
 /* not converted yet: KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper */
 #ifdef XI_JUDGE32
 #include "KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper_102270e0.h"
@@ -135,7 +129,7 @@ L_10227b43:;
     edx = t9;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t10 = *((struct o_102277e0_v23 **)&g_106671a4.a_c[0].f_4);
+    t10 = *(&g_106671a4.f_10);
     t11 = (XI_AT(-32) MenuPanels_do_dtor((struct o_102272b0_0 *)t10, (struct o_102272b0_1 *)ecx, arg1, 0u, ebx, 0u, edx, esi, out_eax, out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
@@ -161,12 +155,12 @@ L_10227b6a:;
     loc_4 = esi;
     goto L_10227b72;
 L_10227b96:;
-    (KaListBox_dtor((uintptr_t)(&self->a_68[(int32_t)((uint32_t)eax)]), eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+    (KaListBox_dtor((struct o_102270b0_0 *)(&self->a_68[(int32_t)((uint32_t)eax)]), eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
     return loc_4;
 L_10227bae:;
     t14 = &self->a_68[(int32_t)((uint32_t)ebx)];
     *out_eax = eax;
-    t15 = (XI_AT(-32) MenuPanels_do_dtor((struct o_102272b0_0 *)(*((struct o_102277e0_v23 **)&g_106671a4.a_c[0].f_4)), (struct o_102272b0_1 *)t14, arg1, 0u, ebx, 0u, edx, esi, out_eax, out_edx));
+    t15 = (XI_AT(-32) MenuPanels_do_dtor((struct o_102272b0_0 *)(*(&g_106671a4.f_10)), (struct o_102272b0_1 *)t14, arg1, 0u, ebx, 0u, edx, esi, out_eax, out_edx));
     if (((int32_t)t15) <= 0)
     {
         goto L_10227be2;
@@ -180,7 +174,6 @@ L_10227be2:;
     return eax;
 }
 
-#undef KaListBox_dtor
 #undef KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper
 
 /* the judge's shim includes this file and calls it with 32-bit words */

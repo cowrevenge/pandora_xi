@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013ee10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkLoot_OnDrawPrimitive_1013ee10.h"
+#include "mojishadow_10129f00.h"
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 #include "CTkItemData_IsLoaded_1015bd70.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
@@ -12,6 +13,9 @@
 
 uint32_t CTkLoot_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -188,7 +192,7 @@ E_1013ee9d:
                 xi_st32(pnx_sp0 + (-88), (uint32_t)(t12));
                 *out_ecx = t12;
                 pnx_esp = pnx_sp0_src - 0x2cu;
-                pnx_gcall_at(pnx_esp, 0x10129f00u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(eax), 0u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-64))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-60))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))));
+                mojishadow(t12, t11, eax, 0u, ebp, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t13 = (*out_ecx);
                 ecx = t13;
             }
@@ -208,7 +212,7 @@ E_1013eeb8:
         *out_edx = t14;
         t17 = (XI_GLOBAL(uint32_t, 0x10621808u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-        t18 = (CTkItemData_IsLoaded(t16, t15, t14, 0x3f000000u, 0u, 0x80808080u, 0u, ebp, ebp, 0u, esi, (pnx_esp - 0x20u), (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t18 = (CTkItemData_IsLoaded(t16, t15, t14, 0x3f000000u, 0u, 0x80808080u, 0u, ebp, ebp, 0u, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)((pnx_esp - 0x20u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t19 = (*out_ecx);
         t20 = (*out_edx);
         if (esi == 0u)

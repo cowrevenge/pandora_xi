@@ -5,23 +5,23 @@
 void CAcc_fn_1000d080(struct x_CAcc *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_100030c0_v5 **eax;
+    struct o_100030c0_v14 **eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_100030c0_v5 **t1;
+    struct o_100030c0_v14 **t1;
     uintptr_t t10;
-    struct o_100030c0_v5 *t11;
+    struct o_100030c0_v14 *t11;
     uint32_t t12;
     uintptr_t t13;
-    struct o_100030c0_v5 *t14;
+    struct o_100030c0_v14 *t14;
     uint32_t t15;
-    struct o_100030c0_v5 *t2;
+    struct o_100030c0_v14 *t2;
     uint32_t t3;
     uint32_t t4;
-    struct o_100030c0_v5 *t5;
+    struct o_100030c0_v14 *t5;
     uint32_t t6;
     uintptr_t t7;
-    struct o_100030c0_v5 *t8;
+    struct o_100030c0_v14 *t8;
     uint32_t t9;
     t1 = self->f_4;
     self->f_0 = (void *)c_10329a58;

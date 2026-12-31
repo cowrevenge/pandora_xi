@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b7580.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshSuQuadMesh_a_102b7580.h"
+#include "sqVtxAllocateField_102a99a0.h"
 #include "SqBounds_Copy_1028d9e0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "game_in_file_sqshSuQuadMesh_a_inner_step_102b7840.h"
@@ -12,6 +13,9 @@
 
 void game_in_file_sqshSuQuadMesh_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -149,7 +153,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t3));
     xi_st32(XI_PTR(unsigned char *, t6) + (68), (uint32_t)(t7));
     pnx_esp = pnx_sp0_src - 0x20u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x102a99a0u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t7), 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(in_edi));
+    *out_eax = (sqVtxAllocateField(t3, t7, 1u, (*out_edi), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t10 = xi_ld32(XI_PTR(unsigned char *, t6) + (72));
     arg_0x8 = (uint32_t)(0u);
     if ((int32_t)t10 <= 0)

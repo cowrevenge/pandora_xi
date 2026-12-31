@@ -6,7 +6,7 @@
 void POL_ComRepeatHandleStoreEnd(uint32_t param_1, void *in_ecx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = param_1;
-    (sqPlayOnlineStoreHandleNameListCheck(in_ecx, (uint32_t)(*out_edx)), 0u);
+    (sqPlayOnlineStoreHandleNameListCheck(in_ecx, (*out_edx)), 0u);
     return;
 }
 

@@ -6,12 +6,12 @@ uint32_t FontGlyphCache_allocate_next_tile(uintptr_t self, struct o_10001e70_v18
 {
     uint32_t ecx;
     uintptr_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    if (((struct o_1025ca40_0 *)self)->f_18 >= ((struct o_1025ca40_0 *)self)->f_1c)
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if ((uint32_t)((struct o_1025ca40_0 *)self)->f_18 >= (uint32_t)((struct o_1025ca40_0 *)self)->f_1c)
     {
         edx = ((struct o_1025ca40_0 *)self)->f_18;
         goto L_1025ca7b;
@@ -20,8 +20,8 @@ uint32_t FontGlyphCache_allocate_next_tile(uintptr_t self, struct o_10001e70_v18
     t1 = ((struct o_1025ca40_0 *)self)->f_14;
     t2 = ((struct o_1025ca40_0 *)self)->f_20;
     esi = (uintptr_t)arg1;
-    edi = (t1 * edx) + t2;
-    ecx = t1 >> 2u;
+    edi = ((uint32_t)t1 * (uint32_t)edx) + (uint32_t)t2;
+    ecx = (uint32_t)t1 >> 2u;
     while (ecx)
     {
         *((uint32_t *)edi) = *((uint32_t *)esi);
@@ -29,7 +29,7 @@ uint32_t FontGlyphCache_allocate_next_tile(uintptr_t self, struct o_10001e70_v18
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    ecx = t1 & 3u;
+    ecx = (uint32_t)t1 & 3u;
     while (ecx)
     {
         *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
@@ -37,7 +37,7 @@ uint32_t FontGlyphCache_allocate_next_tile(uintptr_t self, struct o_10001e70_v18
         edi = (uint32_t)edi + (in_df ? (-1) : 1u);
         ecx--;
     }
-    t3 = ((struct o_1025ca40_0 *)self)->f_18 + 1u;
+    t3 = (uint32_t)((struct o_1025ca40_0 *)self)->f_18 + 1u;
     ((struct o_1025ca40_0 *)self)->f_18 = t3;
     *out_edx = t1;
     return (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | 1u));

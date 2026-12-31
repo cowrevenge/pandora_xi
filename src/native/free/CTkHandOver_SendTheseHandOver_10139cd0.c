@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10139cd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkHandOver_SendTheseHandOver_10139cd0.h"
+#include "enQueSet_100ddd20.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
 uint32_t CTkHandOver_SendTheseHandOver(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -120,7 +122,7 @@ L_10139d44: ;
     xi_st8(XI_PTR(unsigned char *, eax) + (60), (uint8_t)((uint8_t)ebx));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x40u, 0u);
+    t5 = enQueSet(eax, 0x40u, 0u, &pnx_callee_edx);
     xi_st32(self + (68), (uint32_t)(0u));
     return (t5 & 0xffffff00u) | 1u;
     return eax;

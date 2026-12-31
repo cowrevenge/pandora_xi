@@ -20,7 +20,7 @@ void YmSpline_dtor(uintptr_t *param_1, uint32_t in_eax, uintptr_t *out_ecx, uint
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *param_1 = (uintptr_t)c_1032c088;
-    YmSpline_ReleaseTable(0, (uintptr_t)((struct o_100634a0_3 *)(*out_ecx)), (uint32_t)(*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+    YmSpline_ReleaseTable(0, (uintptr_t)((struct o_100634a0_3 *)(*out_ecx)), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     return;
     return;
 }

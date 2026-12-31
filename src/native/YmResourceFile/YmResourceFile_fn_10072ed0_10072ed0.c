@@ -1,19 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10072ed0 */
 #define XI_TYPED
 #include "YmResourceFile_fn_10072ed0_10072ed0.h"
-#include "YmResource_AddRef_10071e90.h"
-
-/* not converted yet: YmResourceFile_PreSet */
-#ifdef XI_JUDGE32
 #include "YmResourceFile_PreSet_10071e50.h"
-#ifdef XI_STACK
-#define YmResourceFile_PreSet(sp, a0, a1, a2, a3, a4, a6) ((uintptr_t)(uint32_t)(YmResourceFile_PreSet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6)))
+
+/* not converted yet: YmResource_AddRef */
+#ifdef XI_JUDGE32
+#include "YmResource_AddRef_10071e90.h"
+#define YmResource_AddRef(a0, a1, a2, a3, a4, a5) (YmResource_AddRef)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
 #else
-#define YmResourceFile_PreSet(sp, a0, a1, a2, a3, a4, a6) ((uintptr_t)(uint32_t)(YmResourceFile_PreSet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t YmResourceFile_PreSet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define YmResourceFile_PreSet(sp, ...) (YmResourceFile_PreSet)(__VA_ARGS__)
+extern void YmResource_AddRef(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #endif
 /* not converted yet: SqsSePlay */
 #ifdef XI_JUDGE32
@@ -51,7 +46,7 @@ extern uintptr_t YmResourceFile_Load_ileFiP14YmResourceFile(uint32_t, uintptr_t,
 extern uintptr_t YmResourceFile_ReferenceLoad(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define YmResourceFile_ReferenceLoad(sp, ...) (YmResourceFile_ReferenceLoad)(__VA_ARGS__)
 #endif
-uintptr_t YmResourceFile_fn_10072ed0(struct x_YmResourceFile *self, struct o_10072ed0_1 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YmResourceFile_fn_10072ed0(struct x_YmResourceFile *self, struct o_10072ed0_1 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -121,7 +116,7 @@ uintptr_t YmResourceFile_fn_10072ed0(struct x_YmResourceFile *self, struct o_100
         *out_eax = (uintptr_t)self->f_40008;
         *out_edx = t4;
         t5 = self->f_40008;
-        t6 = YmResourceFile_PreSet(-8, (uintptr_t)t5->f_0, in_ebp, in_edi, edx, esi, out_edx);
+        t6 = (XI_AT(-8) YmResourceFile_PreSet((void *)t5->f_0, in_ebp, in_edi, edx, esi, out_edx));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -194,7 +189,7 @@ uintptr_t YmResourceFile_fn_10072ed0(struct x_YmResourceFile *self, struct o_100
     return eax;
 }
 
-#undef YmResourceFile_PreSet
+#undef YmResource_AddRef
 #undef SqsSePlay
 #undef YmResourceFile_Load_ileFiP14YmResourceFile
 #undef YmResourceFile_ReferenceLoad
@@ -205,4 +200,4 @@ uintptr_t YmResourceFile_fn_10072ed0(struct x_YmResourceFile *self, struct o_100
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_fn_10072ed0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) YmResourceFile_fn_10072ed0((struct x_YmResourceFile *)(uintptr_t)(a0), (struct o_10072ed0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define YmResourceFile_fn_10072ed0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) YmResourceFile_fn_10072ed0((struct x_YmResourceFile *)(uintptr_t)(a0), (struct o_10072ed0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024d870.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_ResolveItemsAndStart_1024d870.h"
+#include "StAvatarSetBodyShader_102507b0.h"
+#include "StAvatarSetHairShader_10250780.h"
 #include "LobbyThread_SendCmd6IfRunning_10037a10.h"
 #include "StAvatarRegisterHead_1024da30.h"
 #include "StAvatar_ApplyChannels_1024d6d0.h"
@@ -305,7 +307,7 @@ E_1024d926:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t25 = pnx_gcall_at(pnx_esp, 0x10250780u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t24), (uint32_t)(uintptr_t)(arg1));
+            t25 = StAvatarSetHairShader(arg1, t24, 0u, in_cf, in_df, in_ebp, (*out_ebx), (*out_edi), 0u, (*out_esi), in_of, in_pf, in_sf, in_zf, pnx_esp);
             t26 = (*out_ecx);
             t27 = (*out_edx);
             eax = t25;
@@ -315,7 +317,7 @@ E_1024d937:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x18u;
-            *out_eax = pnx_gcall_at(pnx_esp, 0x102507b0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), 0u, (uint32_t)(uintptr_t)(arg1));
+            *out_eax = StAvatarSetBodyShader(arg1, 0u, 0u, in_cf, in_df, in_ebp, (*out_ebx), (*out_edi), 0u, (*out_esi), in_of, in_pf, in_sf, in_zf, pnx_esp);
             t28 = (*out_ecx);
             t29 = (*out_edx);
             ecx = t28;
@@ -342,7 +344,7 @@ E_1024d972:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t30 = pnx_gcall_at(pnx_esp, 0x102507b0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(in_edi));
+            t30 = StAvatarSetBodyShader(arg1, loc_10, 0u, in_cf, in_df, in_ebp, (*out_ebx), (*out_edi), 0u, (*out_esi), in_of, in_pf, in_sf, in_zf, pnx_esp);
             t31 = (*out_edx);
             eax = t30;
             edx = t31;
@@ -375,7 +377,7 @@ E_1024d98f:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x1cu;
-            t39 = (format_job_code(arg1, 0u, edi, edx, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t39 = (format_job_code(0u, 0u, edi, edx, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t40 = (*out_ecx);
             t41 = (*out_edx);
             eax = t39;
@@ -385,7 +387,7 @@ E_1024d995:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x1cu;
-            t42 = StAvatar_ResetChannels(0u, (*out_ecx), arg1, eax, 0u, ebx, edi, (*out_edx), 0u, eax, 0u, ebx, 0u, (pnx_esp - 0x10u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t42 = StAvatar_ResetChannels(0u, (unsigned char *)(uintptr_t)((*out_ecx)), arg1, eax, 0u, ebx, edi, (*out_edx), 0u, eax, 0u, ebx, 0u, (pnx_esp - 0x10u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t43 = (*out_ecx);
             t44 = (*out_edx);
             eax = t42;

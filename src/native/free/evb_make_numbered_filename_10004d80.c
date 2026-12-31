@@ -1,8 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10004d80 */
 #define XI_TYPED
 #include "evb_make_numbered_filename_10004d80.h"
-#include "evb_build_record_dir_path_10004dd0.h"
 
+/* not converted yet: evb_build_record_dir_path */
+#ifdef XI_JUDGE32
+#include "evb_build_record_dir_path_10004dd0.h"
+#ifdef XI_STACK
+#define evb_build_record_dir_path(sp, a0) (evb_build_record_dir_path)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#else
+#define evb_build_record_dir_path(sp, a0) (evb_build_record_dir_path)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#endif
+#else
+extern void evb_build_record_dir_path(uintptr_t);
+#define evb_build_record_dir_path(sp, ...) (evb_build_record_dir_path)(__VA_ARGS__)
+#endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -26,8 +37,8 @@ void evb_make_numbered_filename(uint32_t param_1, uintptr_t in_ebp, uintptr_t in
     *out_ecx = (*out_eax);
     struct o_10004d80_v3 *iVar1;
     iVar1 = &g_103d3cc0.a_0[(int32_t)g_10455b08];
-    ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), (uintptr_t)iVar1, (uintptr_t)(&g_1034f8d4), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)iVar1, (uintptr_t)(&g_1034f8d4)));
-    ((XI_AT(-24) evb_build_record_dir_path((struct o_10001e70_v183 *)iVar1)), 0u);
+    ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), (uintptr_t)iVar1, (uintptr_t)(((struct o_1034f8d4 *)&g_1034f7e0.a_f0[0].p_4)), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)iVar1, (uintptr_t)(((struct o_1034f8d4 *)&g_1034f7e0.a_f0[0].p_4))));
+    (evb_build_record_dir_path(-24, (uintptr_t)iVar1), 0u);
     g_10455b08 = (uint32_t)(g_10455b08 + 1);
     if (0x3ff < g_10455b08)
     {
@@ -37,6 +48,7 @@ void evb_make_numbered_filename(uint32_t param_1, uintptr_t in_ebp, uintptr_t in
     return;
 }
 
+#undef evb_build_record_dir_path
 #undef fn_10312031
 
 /* the judge's shim includes this file and calls it with 32-bit words */

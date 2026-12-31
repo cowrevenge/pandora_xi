@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007e0d0 */
 #define XI_TYPED
 #include "cmdf_COM_ST_ONLINE_1007e0d0.h"
+#include "gcConfSet2_100e46a0.h"
 
 /* not converted yet: system_message_show_formatted */
 #ifdef XI_JUDGE32
@@ -13,18 +14,6 @@
 #else
 extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define system_message_show_formatted(sp, ...) (system_message_show_formatted)(__VA_ARGS__)
-#endif
-/* not converted yet: gcConfSet2 */
-#ifdef XI_JUDGE32
-#include "gcConfSet2_100e46a0.h"
-#ifdef XI_STACK
-#define gcConfSet2(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(gcConfSet2)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define gcConfSet2(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(gcConfSet2)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t gcConfSet2(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define gcConfSet2(sp, ...) (gcConfSet2)(__VA_ARGS__)
 #endif
 /* not converted yet: POLSTAT_OnlineStatSet */
 #ifdef XI_JUDGE32
@@ -64,7 +53,7 @@ uint32_t cmdf_COM_ST_ONLINE(void *self, uint32_t arg3, uintptr_t in_df, uintptr_
     l_5c = 1u;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcConfSet2(-96, 1u, 0u, &pnx_callee_eax, out_ecx);
+    t1 = gcConfSet2(1u, 0u, &pnx_callee_eax, out_ecx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -103,7 +92,6 @@ L_1007e115:;
 }
 
 #undef system_message_show_formatted
-#undef gcConfSet2
 #undef POLSTAT_OnlineStatSet
 #undef l_54
 #undef l_58

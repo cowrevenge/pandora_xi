@@ -34,14 +34,14 @@ uintptr_t fn_10317270(uintptr_t self, uintptr_t arg1, uintptr_t arg2, uintptr_t 
         edi = arg2;
         goto L_1031729d;
     }
-    if (((struct o_10004dd0_v16 *)arg1)->f_0 != ((struct o_10004dd0_v16 *)arg2)->f_0)
+    if (((struct o_10067bf0_v13 *)arg1)->f_0 != ((struct o_10067bf0_v13 *)arg2)->f_0)
     {
         eax = arg3;
         edx = ((uint32_t)arg1 | (uint32_t)arg2) & 3u;
-        cf = ((struct o_10004dd0_v16 *)arg1)->f_0 < ((struct o_10004dd0_v16 *)arg2)->f_0;
+        cf = ((struct o_10067bf0_v13 *)arg1)->f_0 < ((struct o_10067bf0_v13 *)arg2)->f_0;
         goto L_103172ea;
     }
-    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_10004dd0_v16 *)arg1)->f_0));
+    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_10067bf0_v13 *)arg1)->f_0));
     if (arg3 == 1u)
     {
         eax = (uint32_t)arg3 - 1u;

@@ -36,11 +36,11 @@ uint32_t XiZone_DrawEffectElementModel_step_ScisCheck(struct o_10181bb0_0 *arg2,
 #define l_48 (*(float *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(float *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(float *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-60)))
-#define l_30 (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-48)))
-#define l_24 (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-36)))
-#define l_18 (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-12)))
+#define l_3c (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-60)))
+#define l_30 (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-48)))
+#define l_24 (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-36)))
+#define l_18 (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_80;
     uint32_t l_7c;
@@ -59,11 +59,11 @@ uint32_t XiZone_DrawEffectElementModel_step_ScisCheck(struct o_10181bb0_0 *arg2,
     float l_48;
     float l_44;
     float l_40;
-    struct o_10023290_v29 l_3c;
-    struct o_10023290_v29 l_30;
-    struct o_10023290_v29 l_24;
-    struct o_10023290_v29 l_18;
-    struct o_10023290_v29 l_c;
+    struct o_10003640_1 l_3c;
+    struct o_10003640_1 l_30;
+    struct o_10003640_1 l_24;
+    struct o_10003640_1 l_18;
+    struct o_10003640_1 l_c;
 #endif
     double d1;
     double d10;

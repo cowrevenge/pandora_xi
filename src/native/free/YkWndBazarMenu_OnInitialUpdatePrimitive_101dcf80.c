@@ -3,7 +3,7 @@
 #include "YkWndBazarMenu_OnInitialUpdatePrimitive_101dcf80.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void YkWndBazarMenu_OnInitialUpdatePrimitive(struct o_10145810_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YkWndBazarMenu_OnInitialUpdatePrimitive(struct o_1003b4e0_v34 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -18,4 +18,4 @@ void YkWndBazarMenu_OnInitialUpdatePrimitive(struct o_10145810_0 *param_1, uint3
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndBazarMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) YkWndBazarMenu_OnInitialUpdatePrimitive((struct o_10145810_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define YkWndBazarMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) YkWndBazarMenu_OnInitialUpdatePrimitive((struct o_1003b4e0_v34 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

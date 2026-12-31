@@ -460,17 +460,16 @@ E_10066b55:
     edx = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
     eax = xi_ld8(XI_PTR(unsigned char *, eax) + (0)) - 1u;
 E_10066b6d:
-    t33 = xi_ld32(XI_PTR(unsigned char *, 0x10067108u + eax * 4u));
-    switch (t33 - XI_RD)
+    switch (eax)
     {
-    case 0x10066b74u: goto L_10066b74;
-    case 0x10066c66u: goto L_10066c66;
-    case 0x10066d13u: goto L_10066d13;
-    case 0x10066d73u: goto L_10066d73;
-    case 0x10066dcfu: goto L_10066dcf;
-    case 0x10066e24u: goto L_10066e24;
-    case 0x10066e76u: goto L_10066e76;
-    default: XI_TRAP(0x10066b6du, "switch");
+    case 0: goto L_10066b74;
+    case 1: goto L_10066c66;
+    case 2: goto L_10066d13;
+    case 3: goto L_10066d73;
+    case 4: goto L_10066dcf;
+    case 5: goto L_10066e24;
+    case 6: goto L_10066e76;
+    default: XI_TRAP(0x066b6du, "switch");
     }
     return 0;
 L_10066b4d: ;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b6440.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CodeDEFCAMERA_7XiEventFv_native_100b6440.h"
+#include "SetViewMode_100ae9b0.h"
 #include "Camera_PlaceRelativeToActor_10021680.h"
 #include "Camera_SetTargetIfMoved_1001e780.h"
 #include "KaListBox_DisableDraw_10221c30.h"
@@ -13,6 +14,8 @@
 
 void CodeDEFCAMERA_7XiEventFv_native(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -103,14 +106,13 @@ E_100b6466:
     ecx = xi_ld32(self + (32));
     edx = t1;
 E_100b6483:
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x100b6674u + eax * 4u));
-    switch (t2 - XI_RD)
+    switch (eax)
     {
-    case 0x100b648au: goto L_100b648a;
-    case 0x100b651au: goto L_100b651a;
-    case 0x100b6541u: goto L_100b6541;
-    case 0x100b656cu: goto L_100b656c;
-    default: XI_TRAP(0x100b6483u, "switch");
+    case 0: goto L_100b648a;
+    case 1: goto L_100b651a;
+    case 2: goto L_100b6541;
+    case 3: goto L_100b656c;
+    default: XI_TRAP(0x0b6483u, "switch");
     }
     return;
 L_100b648a: ;
@@ -121,7 +123,7 @@ E_100b648a:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t35 = pnx_gcall_at(pnx_esp, 0x100ae9b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t34));
+    t35 = SetViewMode(0u, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
     t36 = (*out_ecx);
     t37 = (*out_edx);
     *out_ecx = t36;
@@ -165,7 +167,7 @@ E_100b651a:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t29 = pnx_gcall_at(pnx_esp, 0x100ae9b0u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+    t29 = SetViewMode(0u, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
     t30 = (*out_ecx);
     t31 = (*out_edx);
     *out_edx = t31;
@@ -193,7 +195,7 @@ E_100b656c:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t3 = pnx_gcall_at(pnx_esp, 0x100ae9b0u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+    t3 = SetViewMode(0u, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     *out_ecx = t4;

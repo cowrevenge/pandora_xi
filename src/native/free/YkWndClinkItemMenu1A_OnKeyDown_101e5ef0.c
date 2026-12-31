@@ -2,6 +2,18 @@
 #define XI_TYPED
 #include "YkWndClinkItemMenu1A_OnKeyDown_101e5ef0.h"
 
+/* not converted yet: StringPageDestroyAll */
+#ifdef XI_JUDGE32
+#include "StringPageDestroyAll_10152f20.h"
+#ifdef XI_STACK
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
+#endif
 /* not converted yet: YkWndClinkItem_fn_101e34d0 */
 #ifdef XI_JUDGE32
 #include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
@@ -21,7 +33,7 @@ extern void YkWndClinkItem_fn_101e34d0(uintptr_t, uintptr_t *, uintptr_t *);
 extern uintptr_t menu_holdtime_fn_10210e30(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_holdtime_fn_10210e30(sp, ...) (menu_holdtime_fn_10210e30)(__VA_ARGS__)
 #endif
-void YkWndClinkItemMenu1A_OnKeyDown(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, struct o_100bdc50_v229 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void YkWndClinkItemMenu1A_OnKeyDown(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, struct o_100e5e80_8 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -29,6 +41,9 @@ void YkWndClinkItemMenu1A_OnKeyDown(uint32_t pnx_entry, uintptr_t in_eax, uintpt
 #else
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -87,11 +102,11 @@ void YkWndClinkItemMenu1A_OnKeyDown(uint32_t pnx_entry, uintptr_t in_eax, uintpt
             break;
     }
 E_101e5ef0:;
-    if (g_10663520 == 0)
+    if ((*(&g_10662e98.f_688)) == 0)
     {
         goto L_101e5f5e;
     }
-    ecx = g_10663520;
+    ecx = *(&g_10662e98.f_688);
 E_101e5efb:;
     *out_eax = in_eax;
     *out_edx = in_edx;
@@ -116,7 +131,7 @@ E_101e5f06:;
 E_101e5f15:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = XI_CALL_AT(-20, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0x157u);
+    t4 = StringPageDestroyAll(-20, 0u, 0x157u, 0u, 9u, 0x157u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t5 = (*out_edx);
     menu_holdtime_fn_10210e30(-36, g_10664520, 0u, 0u, 1u, 0u, (uintptr_t)c_101e5e50, (uint32_t)(*((uint8_t *)esi)), t4, 0u, 0u, 0u, 0u, 0u, 0u, (uintptr_t)((uint8_t *)esi), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, out_edx);
     *out_esi = in_esi;
@@ -125,7 +140,7 @@ L_101e5f3c:;
 E_101e5f3c:;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = XI_CALL_AT(-20, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)8u);
+    t6 = StringPageDestroyAll(-20, 0u, 8u, 0u, 9u, 8u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t7 = (*out_edx);
     menu_holdtime_fn_10210e30(-36, g_10664520, 0u, 0u, 1u, 0u, (uintptr_t)c_101e5ea0, (uint32_t)(*((uint8_t *)esi)), t6, 0u, 0u, 0u, 0u, 0u, 0u, (uintptr_t)((uint8_t *)esi), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, out_edx);
 L_101e5f5e:;
@@ -134,9 +149,10 @@ E_101e5f5e:;
     return;
 }
 
+#undef StringPageDestroyAll
 #undef YkWndClinkItem_fn_101e34d0
 #undef menu_holdtime_fn_10210e30
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndClinkItemMenu1A_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) YkWndClinkItemMenu1A_OnKeyDown(((a0) == 0x101e5efbu ? 1u : (a0) == 0x101e5f06u ? 2u : (a0) == 0x101e5f15u ? 3u : (a0) == 0x101e5f3cu ? 4u : (a0) == 0x101e5f5eu ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_100bdc50_v229 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define YkWndClinkItemMenu1A_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) YkWndClinkItemMenu1A_OnKeyDown(((a0) == 0x101e5efbu ? 1u : (a0) == 0x101e5f06u ? 2u : (a0) == 0x101e5f15u ? 3u : (a0) == 0x101e5f3cu ? 4u : (a0) == 0x101e5f5eu ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_100e5e80_8 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

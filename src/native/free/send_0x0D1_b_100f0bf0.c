@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f0bf0 */
 #define XI_TYPED
 #include "send_0x0D1_b_100f0bf0.h"
+#include "enQueSet_100ddd20.h"
 
 /* not converted yet: gcZoneSendQueSearch */
 #ifdef XI_JUDGE32
@@ -11,16 +12,16 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 void send_0x0D1_b(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    uint32_t iVar1;
-    iVar1 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 1u, 1u, 1u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 209u, out_eax, &pnx_callee_ecx, out_edx, 209u, 1u, 1u));
+    struct o_10098010_v11 *iVar1;
+    iVar1 = ((struct o_10098010_v11 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 1u, 1u, 1u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 209u, out_eax, &pnx_callee_ecx, out_edx, 209u, 1u, 1u));
     if (iVar1 == 0)
     {
         *out_eax = 0;
         return;
     }
-    *out_eax = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 3u, (uintptr_t)iVar1, (uintptr_t)4u, (uintptr_t)0u);
+    *out_eax = enQueSet((struct o_100ddd20_0 *)iVar1, 4u, 0u, &pnx_callee_edx);
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
     return;
 }
@@ -28,4 +29,4 @@ void send_0x0D1_b(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x0D1_b(a0, a1, a2, a3) (XI_SP(a0) send_0x0D1_b((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define send_0x0D1_b(a0, a1, a2, a3) send_0x0D1_b((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

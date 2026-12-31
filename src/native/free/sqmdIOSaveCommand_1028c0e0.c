@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028c0e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdIOSaveCommand_1028c0e0.h"
+#include "sqmdIOWriteSkeletonShapes_1028d370.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "fn_10311f70_10311f70.h"
 #include "mdlview_printf_to_output_10291220.h"
@@ -16,6 +17,9 @@
 
 void sqmdIOSaveCommand(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -215,7 +219,7 @@ E_1028c198:
     *out_ecx = t23;
     *out_edx = t24;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t25 = pnx_gcall_at(pnx_esp, 0x1028d370u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(esi));
+    t25 = (sqmdIOWriteSkeletonShapes(0u, esi, edi, (*out_ebp), (*out_ebx), (*out_edi), 0u, (*out_esi), (*out_ebp), (*out_edi), (*out_esi), pnx_esp, ebx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     t26 = (*out_ecx);
     t27 = (*out_edx);
     *out_edx = t27;

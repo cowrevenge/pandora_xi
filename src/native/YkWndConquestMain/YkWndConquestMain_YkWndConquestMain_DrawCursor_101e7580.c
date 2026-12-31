@@ -1,16 +1,14 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e7580 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e7580.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndConquestMain_YkWndConquestMain_DrawCursor_101e7580.h"
 #include "menu_cnqframe_fn_101ca4e0_101ca4e0.h"
 
-void YkWndConquestMain_YkWndConquestMain_DrawCursor(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YkWndConquestMain_YkWndConquestMain_DrawCursor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = param_1;
-    *out_eax = (XI_AT(-8) menu_cnqframe_fn_101ca4e0((uintptr_t)((void *)(*out_ecx)), (*out_eax), 0u, (struct o_1011d1b0_v88 *)(*out_eax), &pnx_callee_ecx, out_edx));
-    return;
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_ecx = 0u;
+*out_eax = param_1;
+*out_eax = menu_cnqframe_fn_101ca4e0(XI_CAST(struct menu_cnqframe *, (*out_ecx)), (*out_eax), 0u, (pnx_esp - 0x8u), (*out_eax), &pnx_callee_ecx, out_edx);
+return;
+/* COW_LIFTED END */
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndConquestMain_YkWndConquestMain_DrawCursor(a0, a1, a2, a3, a4) (XI_SP(a1) YkWndConquestMain_YkWndConquestMain_DrawCursor((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -69,13 +69,12 @@ E_10041085:
     if ((self->field_0x1b8) > 3u) goto L_100410c5;
     eax = (self->field_0x1b8);
 E_10041090:
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x100410ccu + eax * 4u));
-    switch (t3 - XI_RD)
+    switch (eax)
     {
-    case 0x10041097u: goto L_10041097;
-    case 0x100410a8u: goto L_100410a8;
-    case 0x100410b9u: goto L_100410b9;
-    default: XI_TRAP(0x10041090u, "switch");
+    case 1: goto L_10041097;
+    case 0: goto L_100410a8;
+    case 2: case 3: goto L_100410b9;
+    default: XI_TRAP(0x041090u, "switch");
     }
     return 0;
 L_10041097: ;

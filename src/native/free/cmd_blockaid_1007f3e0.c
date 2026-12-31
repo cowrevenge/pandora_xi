@@ -1,15 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007f3e0 */
 #define XI_TYPED
 #include "cmd_blockaid_1007f3e0.h"
+#include "gcZoneCharID_100fc510.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
 
-/* not converted yet: gcZoneCharID */
-#ifdef XI_JUDGE32
-#include "gcZoneCharID_100fc510.h"
-#define gcZoneCharID(a0) ((uintptr_t)(uint32_t)(gcZoneCharID)((uint32_t *)(uintptr_t)(a0)))
-#else
-extern uintptr_t gcZoneCharID(uintptr_t *);
-#endif
 uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -414,7 +408,7 @@ E_1007f41e:;
 E_1007f422:;
     t4 = ((struct o_1007a150_v29 *)eax)->f_4;
     *out_edx = t4;
-    ((XI_AT(-36) send_0x01A_action_wrapper(((struct o_1007a150_v29 *)eax)->f_0, t4, 0x18u, edx, edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    (send_0x01A_action_wrapper(((struct o_1007a150_v29 *)eax)->f_0, t4, 0x18u, edx, edx, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t5 = (uint32_t)(*out_edx);
     edx = t5;
 E_1007f432:;
@@ -477,7 +471,7 @@ E_1007f461:;
     t6 = ((struct o_1007a150_v29 *)eax)->f_4;
     *out_edx = ((struct o_1007a150_v29 *)eax)->f_0;
     t7 = ((struct o_1007a150_v29 *)eax)->f_0;
-    ((XI_AT(-36) send_0x01A_action_wrapper(t7, t6, 0x18u, loc_14, loc_10, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    (send_0x01A_action_wrapper(t7, t6, 0x18u, loc_14, loc_10, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t8 = (uint32_t)(*out_edx);
     edx = t8;
 E_1007f46f:;
@@ -494,7 +488,6 @@ E_1007f45d:;
     return (uint32_t)eax;
 }
 
-#undef gcZoneCharID
 #undef l_10
 #undef l_14
 #undef l_4

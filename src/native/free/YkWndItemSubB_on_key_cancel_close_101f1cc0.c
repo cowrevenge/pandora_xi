@@ -19,7 +19,7 @@ uintptr_t YkWndItemSubB_on_key_cancel_close(uint32_t param, uintptr_t ecx, uintp
     XI_ENTER
     if (((uint16_t)param) == 6u)
     {
-        uintptr_t ecx = g_10663740;
+        uintptr_t ecx = *(&g_10662e98.f_8a8);
         *out_eax = YkWndItem_Close(-4, ecx, 0u, 0u, 0u, 0u, out_edx);
     }
     *out_edx = (*out_edx);

@@ -1815,7 +1815,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
     *out_ecx = t264;
     *out_edx = t262;
     pnx_esp = pnx_sp0_src - 0x4cu;
-    t265 = camera_manager_set_aspect_scaled(t264, t263, t263, pnx_callee_st, &pnx_callee_top, 0u);
+    t265 = camera_manager_set_aspect_scaled(t264, t264, t263, pnx_callee_st, &pnx_callee_top, 0u);
     t266 = (*out_ecx);
     t267 = (*out_edx);
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t261));

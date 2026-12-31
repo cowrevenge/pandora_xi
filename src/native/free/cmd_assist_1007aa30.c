@@ -37,10 +37,10 @@ void cmd_assist(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t 
     cVar1 = YkMyroom_fn_101cbdf0(1u, (*out_eax));
     if (cVar1 == '\0')
     {
-        puVar2 = ((struct o_1007a150_v29 *)SeekIdByString(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), 0u, (uintptr_t)((void *)(*out_ecx)), 1, 0, 0, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)((void *)(*out_ecx)), 1, 0, 0u));
+        puVar2 = ((struct o_1007a150_v29 *)SeekIdByString(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 1, 0, 0, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, 1, 0, 0u));
         if (puVar2 != 0)
         {
-            ((XI_AT(-24) send_0x01A_action_wrapper(puVar2->f_0, puVar2->f_4, 0xc, 0, 0, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+            (send_0x01A_action_wrapper(puVar2->f_0, puVar2->f_4, 0xc, 0, 0, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         }
     }
     *out_eax = param_3;

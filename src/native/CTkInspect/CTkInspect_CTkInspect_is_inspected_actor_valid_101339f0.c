@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "CTkInspect_CTkInspect_is_inspected_actor_valid_101339f0.h"
 #include "XiAtelBuff_CheckId_1008b380.h"
-
-/* not converted yet: gcEquipInspectedUniqNo */
-#ifdef XI_JUDGE32
 #include "gcEquipInspectedUniqNo_100e56e0.h"
-#define gcEquipInspectedUniqNo(a0) (gcEquipInspectedUniqNo)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void gcEquipInspectedUniqNo(uintptr_t *);
-#endif
+
 /* not converted yet: TargetMenu_Is1FFDifferentFromActer */
 #ifdef XI_JUDGE32
 #include "TargetMenu_Is1FFDifferentFromActer_10133a40.h"
@@ -49,7 +43,6 @@ void CTkInspect_CTkInspect_is_inspected_actor_valid(uintptr_t *out_eax, uintptr_
     return;
 }
 
-#undef gcEquipInspectedUniqNo
 #undef TargetMenu_Is1FFDifferentFromActer
 
 /* the judge's shim includes this file and calls it with 32-bit words */

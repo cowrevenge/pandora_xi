@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100873b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AtelIdle_open_content_time_menu_100873b0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk_10139f40.h"
 #include "AtelIdle_wraps_GetMaskedFlagByte_10087870.h"
 #include "AtelIdle_wraps_GetMaskedFlagByte_a_10087850.h"
@@ -15,6 +16,7 @@
 
 void AtelIdle_open_content_time_menu(uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
 
@@ -162,12 +164,12 @@ L_100873f7: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t27 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0x1au, (uint32_t)(uintptr_t)(eax + 0x13u));
+    t27 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), eax + 0x13u, 0u, pnx_esp, 0x1au, eax + 0x13u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t28 = (*out_ecx);
     t29 = (*out_edx);
     *out_edx = t29;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t30 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0x1au, (uint32_t)(uintptr_t)(esi));
+    t30 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), esi, 0u, pnx_esp, 0x1au, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t31 = (*out_edx);
     *out_edx = t31;
     t32 = (XI_GLOBAL(uint32_t, 0x105781fcu));

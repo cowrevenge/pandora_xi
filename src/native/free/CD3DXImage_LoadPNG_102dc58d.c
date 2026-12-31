@@ -407,7 +407,7 @@ E_102dc606:
     xi_st32(pnx_sp0 + (-376), (uint32_t)(t17));
     *out_ecx = t14;
     pnx_esp = pnx_sp0_src - 0x16cu;
-    *out_eax = (D3DX_png_read_info((*out_ecx), XI_CAST(unsigned char *, t17), t16, xi_ld32(pnx_sp0 + (-368)), t13, 0u, 0u, (*out_ecx), edi, t15, esi, t13, 0u, edi, t15, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (D3DX_png_read_info(0u, (unsigned char *)(uintptr_t)((*out_ecx)), t17, t16, t13, 0u, 0u, (*out_ecx), edi, t15, esi, t13, 0u, edi, t15, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-380), (uint32_t)(0u));
@@ -780,7 +780,7 @@ E_102dc7eb:
     t67 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-364), (uint32_t)(t67));
     pnx_esp = pnx_sp0_src - 0x160u;
-    *out_eax = (D3DX_png_read_update_info(ecx, XI_CAST(unsigned char *, t67), t66, xi_ld32(pnx_sp0 + (-356)), (*out_eax), 0u, edi, edx, esi, 0u, 0u, 0u, 0u, zf, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (D3DX_png_read_update_info(0u, XI_CAST(unsigned char *, ecx), t67, t66, (*out_eax), 0u, edi, edx, esi, 0u, 0u, 0u, 0u, zf, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-360), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-360), (uint32_t)(3u));
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (0)) > 51)

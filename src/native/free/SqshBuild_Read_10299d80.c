@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10299d80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqshBuild_Read_10299d80.h"
+#include "sqVtxAllocateField_102a99a0.h"
 #include "SqScriptRead_ReadBlock_1028a110.h"
 #include "SqVtx_Create_102a9540.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t SqshBuild_Read(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x60u;
 uint32_t eax;
@@ -160,7 +164,7 @@ E_10299e04:
         xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
         pnx_esp = pnx_sp0_src - 0xcu;
-        t13 = pnx_gcall_at(pnx_esp, 0x1028a110u, 0x0u, 0u, 0u, 0u, 13u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 4u, 1u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), 4u, 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))));
+        t13 = (SqScriptRead_ReadBlock((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 4u, 1u, eax, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         eax = t13;
 E_10299e14:
         t14 = xi_ld32(pnx_sp0 + (-8));
@@ -170,7 +174,7 @@ E_10299e14:
         xi_st32(pnx_sp0 + (-76), (uint32_t)(edi));
         *out_edx = t15;
         pnx_esp = pnx_sp0_src - 0x34u;
-        pnx_gcall_at(pnx_esp, 0x102a99a0u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(t15), (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 4u, 1u);
+        sqVtxAllocateField(edi, t15, t14, (*out_edi), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t16 = (*out_edx);
         edx = t16;
         ebp = eax;
@@ -185,7 +189,7 @@ E_10299e26:
         xi_st32(pnx_sp0 + (-96), (uint32_t)(t18));
         *out_eax = t18;
         pnx_esp = pnx_sp0_src - 0x2cu;
-        t19 = pnx_gcall_at(pnx_esp, 0x1028a110u, 0x0u, 0u, 0u, 0u, 13u, (uint32_t)(uintptr_t)(t18), 4u, (uint32_t)(uintptr_t)(t17), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-76))), (uint32_t)(uintptr_t)(loc_48), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-60))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))));
+        t19 = (SqScriptRead_ReadBlock(t18, 4u, t17, ebp, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         eax = t19;
 E_10299e42:
         if ((int32_t)(ebx + 1u) < (int32_t)xi_ld32(pnx_sp0 + (-4)))

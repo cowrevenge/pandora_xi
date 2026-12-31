@@ -14,7 +14,7 @@
 extern void CTkItemDataMenber_Init(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkItemDataMenber_Init(sp, ...) (CTkItemDataMenber_Init)(__VA_ARGS__)
 #endif
-void Target_TrySubSelect_step_input_action_value_get(uint32_t pnx_entry, struct o_10159ba0_1 *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_10159ba0_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void Target_TrySubSelect_step_input_action_value_get(uint32_t pnx_entry, struct o_10158ae0_3 *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_10158ae0_3 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -31,7 +31,7 @@ void Target_TrySubSelect_step_input_action_value_get(uint32_t pnx_entry, struct 
 #define l_1c (*(float *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(float *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(float *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_101d5140_v274 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_101d5140_v275 *)(uintptr_t)(xi_my + (-16)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_44;
@@ -47,7 +47,7 @@ void Target_TrySubSelect_step_input_action_value_get(uint32_t pnx_entry, struct 
     float l_1c;
     float l_18;
     float l_14;
-    struct o_101d5140_v274 l_10;
+    struct o_101d5140_v275 l_10;
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -233,4 +233,4 @@ E_10159c4f:;
 #undef l_44
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Target_TrySubSelect_step_input_action_value_get(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) Target_TrySubSelect_step_input_action_value_get(((a0) == 0x10159c0eu ? 1u : (a0) == 0x10159c1fu ? 2u : (a0) == 0x10159c30u ? 3u : (a0) == 0x10159c41u ? 4u : (a0) == 0x10159c4fu ? 5u : (a0) == 0x10159c5bu ? 6u : (a0) == 0x10159c6du ? 7u : 0u), (struct o_10159ba0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_10159ba0_1 *)(uintptr_t)(a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define Target_TrySubSelect_step_input_action_value_get(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) Target_TrySubSelect_step_input_action_value_get(((a0) == 0x10159c0eu ? 1u : (a0) == 0x10159c1fu ? 2u : (a0) == 0x10159c30u ? 3u : (a0) == 0x10159c41u ? 4u : (a0) == 0x10159c4fu ? 5u : (a0) == 0x10159c5bu ? 6u : (a0) == 0x10159c6du ? 7u : 0u), (struct o_10158ae0_3 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_10158ae0_3 *)(uintptr_t)(a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

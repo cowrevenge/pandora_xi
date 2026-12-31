@@ -1,52 +1,16 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cf110 */
 #define XI_TYPED
 #include "YkMyroom_LinkFurnitures_step_CanHang_101cf110.h"
+#include "YkFurniture_CanHang_101cebe0.h"
+#include "YkFurniture_CanPutOn_101cec00.h"
+#include "YkFurniture_GetXSize_101ceaf0.h"
 #include "YkFurniture_GetX_101ceac0.h"
+#include "YkFurniture_GetZSize_101ceb40.h"
 #include "YkFurniture_GetZ_101ceae0.h"
+#include "YkFurniture_YkFurniture_compute_101cce60.h"
+#include "YkFurniture_get_member_indirect_101ceab0.h"
 #include "YkJpgBit_Flush_101cf4d0.h"
 
-/* not converted yet: YkFurniture_YkFurniture_compute */
-#ifdef XI_JUDGE32
-#include "YkFurniture_YkFurniture_compute_101cce60.h"
-#define YkFurniture_YkFurniture_compute(a0, a1) (YkFurniture_YkFurniture_compute)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void YkFurniture_YkFurniture_compute(uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: YkFurniture_get_member_indirect */
-#ifdef XI_JUDGE32
-#include "YkFurniture_get_member_indirect_101ceab0.h"
-#define YkFurniture_get_member_indirect(a0) ((uintptr_t)(uint32_t)(YkFurniture_get_member_indirect)((unsigned char *)(uintptr_t)(a0)))
-#else
-extern uintptr_t YkFurniture_get_member_indirect(uintptr_t);
-#endif
-/* not converted yet: YkFurniture_GetXSize */
-#ifdef XI_JUDGE32
-#include "YkFurniture_GetXSize_101ceaf0.h"
-#define YkFurniture_GetXSize(a0, a1) (YkFurniture_GetXSize)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void YkFurniture_GetXSize(uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: YkFurniture_GetZSize */
-#ifdef XI_JUDGE32
-#include "YkFurniture_GetZSize_101ceb40.h"
-#define YkFurniture_GetZSize(a0, a1) (YkFurniture_GetZSize)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void YkFurniture_GetZSize(uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: YkFurniture_CanHang */
-#ifdef XI_JUDGE32
-#include "YkFurniture_CanHang_101cebe0.h"
-#define YkFurniture_CanHang(a0) ((uintptr_t)(uint32_t)(YkFurniture_CanHang)((unsigned char *)(uintptr_t)(a0)))
-#else
-extern uintptr_t YkFurniture_CanHang(uintptr_t);
-#endif
-/* not converted yet: YkFurniture_CanPutOn */
-#ifdef XI_JUDGE32
-#include "YkFurniture_CanPutOn_101cec00.h"
-#define YkFurniture_CanPutOn(a0, a1) (YkFurniture_CanPutOn)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void YkFurniture_CanPutOn(uintptr_t, uintptr_t *);
-#endif
 /* not converted yet: FurnitureLocatedInfo_DispAvailableGrid_shared_step */
 #ifdef XI_JUDGE32
 #include "FurnitureLocatedInfo_DispAvailableGrid_shared_step_101cefd0.h"
@@ -722,11 +686,11 @@ E_101cf110:;
 E_101cf125:;
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t1 = YkFurniture_get_member_indirect((uintptr_t)((struct o_101cf110_v206 *)ebx));
+    t1 = YkFurniture_get_member_indirect((struct o_101ceab0_0 *)((struct o_101cf110_v206 *)ebx));
     t2 = ((struct x_YkFurniture *)(*out_ecx));
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = ((uint32_t)YkFurniture_CanHang((uintptr_t)t2));
+    t4 = (uint32_t)YkFurniture_CanHang(t2);
     t5 = (uintptr_t)((struct x_YkFurniture *)(*out_ecx));
     t6 = (*out_edx);
     if (((uint8_t)t4) == 0u)
@@ -846,7 +810,7 @@ L_101cf1f9:;
 E_101cf1f9:;
     *out_eax = eax;
     *out_edx = edx;
-    t17 = (YkFurniture_CanPutOn((uintptr_t)((struct o_101cec00_0 *)ebx), out_eax), (uint32_t)(*out_eax));
+    t17 = (YkFurniture_CanPutOn(((struct o_101cec00_0 *)ebx), out_eax), (uint32_t)(*out_eax));
     t18 = (*out_edx);
     if (((uint8_t)t17) == 0u)
     {
@@ -915,10 +879,10 @@ L_101cf26d:;
 E_101cf26d:;
     *out_eax = eax;
     *out_edx = edx;
-    t24 = (YkFurniture_GetZSize((uintptr_t)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
+    t24 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
     t25 = (*out_edx);
     *out_edx = t25;
-    t26 = (YkFurniture_GetXSize((uintptr_t)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
+    t26 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
     t27 = (*out_edx);
     *out_edx = t27;
     t28 = (YkFurniture_GetZ((struct o_101ceae0_0 *)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
@@ -937,7 +901,7 @@ E_101cf26d:;
     E_101cf2a2:;
         *out_eax = eax;
         *out_edx = edx;
-        t35 = (YkFurniture_CanPutOn((uintptr_t)((struct o_101cec00_0 *)ebx), out_eax), (uint32_t)(*out_eax));
+        t35 = (YkFurniture_CanPutOn(((struct o_101cec00_0 *)ebx), out_eax), (uint32_t)(*out_eax));
         t36 = ((struct o_101cf110_v355 *)(*out_ecx));
         t37 = (*out_edx);
         if (((uint8_t)t35) == 0u)
@@ -952,10 +916,10 @@ E_101cf26d:;
     E_101cf2ad:;
         *out_eax = eax;
         *out_edx = edx;
-        t38 = (YkFurniture_GetZSize((uintptr_t)((struct x_YkFurniture *)ecx), out_eax), (*out_eax));
+        t38 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ecx), out_eax), (*out_eax));
         t39 = (*out_edx);
         *out_edx = t39;
-        t40 = (YkFurniture_GetXSize((uintptr_t)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
+        t40 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
         t41 = (*out_edx);
         *out_edx = t41;
         t42 = (YkFurniture_GetZ((struct o_101ceae0_0 *)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
@@ -991,7 +955,7 @@ L_101cf2e6:;
 E_101cf2e6:;
     *out_eax = eax;
     *out_edx = edx;
-    t49 = (YkFurniture_GetXSize(ebx, out_eax), (*out_eax));
+    t49 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)ebx, out_eax), (*out_eax));
     t50 = (*out_edx);
     if (((int32_t)t49) <= 0)
     {
@@ -1004,7 +968,7 @@ L_101cf2f3:;
 E_101cf2f3:;
     *out_eax = eax;
     *out_edx = edx;
-    t51 = (YkFurniture_GetZSize(ebx, out_eax), (*out_eax));
+    t51 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)ebx, out_eax), (*out_eax));
     t52 = (*out_edx);
     if (((int32_t)t51) <= 0)
     {
@@ -1031,7 +995,7 @@ E_101cf300:;
     t59 = (uint32_t)(YkMyroom_LinkFurnitures_step_CanHang_inner_step(-44, (uintptr_t)self, t53, loc_8, (uint32_t)edi + (uint32_t)t54, t53, edx, (uint32_t)ebp + (uint32_t)t57, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebx, out_ecx, out_edx), (*out_eax));
     t60 = (*out_edx);
     *out_edx = t60;
-    t61 = (YkFurniture_GetZSize(ebx, out_eax), (*out_eax));
+    t61 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)ebx, out_eax), (*out_eax));
     t62 = (*out_edx);
     if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)t61))
     {
@@ -1045,7 +1009,7 @@ L_101cf32f:;
 E_101cf32f:;
     *out_eax = eax;
     *out_edx = edx;
-    t63 = (YkFurniture_GetXSize(ebx, out_eax), (*out_eax));
+    t63 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)ebx, out_eax), (*out_eax));
     t64 = (*out_edx);
     if (((int32_t)((uint32_t)ebp + 1u)) < ((int32_t)t63))
     {
@@ -1063,12 +1027,6 @@ E_101cf33b:;
     return;
 }
 
-#undef YkFurniture_YkFurniture_compute
-#undef YkFurniture_get_member_indirect
-#undef YkFurniture_GetXSize
-#undef YkFurniture_GetZSize
-#undef YkFurniture_CanHang
-#undef YkFurniture_CanPutOn
 #undef FurnitureLocatedInfo_DispAvailableGrid_shared_step
 #undef YkMyroom_LinkFurnitures_step_CanHang_inner_step
 #undef l_10

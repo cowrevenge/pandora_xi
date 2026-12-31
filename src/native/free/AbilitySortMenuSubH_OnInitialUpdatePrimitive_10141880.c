@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10141880.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AbilitySortMenuSubH_OnInitialUpdatePrimitive_10141880.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuCtrlData_UpdateMenuFrameSize_forUS_1011ad50.h"
 
 uint32_t AbilitySortMenuSubH_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
@@ -60,7 +64,7 @@ L_101418af: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2b7u);
+    t5 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x2b7u, 0u, pnx_esp, 0xeu, 0x2b7u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t6 = (*out_edx);
     *out_edx = t6;
     t7 = xi_ld32(self + (8));
@@ -68,7 +72,7 @@ L_101418af: ;
     t9 = (*out_ecx);
     t10 = (*out_edx);
     *out_edx = t10;
-    t11 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2b6u);
+    t11 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x2b6u, 0u, pnx_esp, 0xeu, 0x2b6u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t12 = (*out_edx);
     *out_edx = t12;
     (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, t11, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));

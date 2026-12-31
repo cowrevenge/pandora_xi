@@ -44,6 +44,6 @@ E_103121b0:
     t2 = xi_ld32(XI_PTR(unsigned char *, ecx - eax));
     sp2 = ecx - eax;
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(arg_0x0));
-    if (sp2 - 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x103121beu, "returns from another frame");
+    if (sp2 - 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x3121beu, "returns from another frame");
     return (uint32_t)(eax);
 }

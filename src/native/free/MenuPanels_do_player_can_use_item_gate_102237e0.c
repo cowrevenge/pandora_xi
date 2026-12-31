@@ -1,27 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102237e0 */
 #define XI_TYPED
 #include "MenuPanels_do_player_can_use_item_gate_102237e0.h"
-#include "menu_abisortw_fn_10224160_10224160.h"
-
-/* not converted yet: player_can_use_item_gate */
-#ifdef XI_JUDGE32
-#include "player_can_use_item_gate_10097d50.h"
-#define player_can_use_item_gate() ((uintptr_t)(uint32_t)(player_can_use_item_gate)())
-#else
-extern uintptr_t player_can_use_item_gate(void);
-#endif
-/* not converted yet: MenuPanels_DecodeEntryState */
-#ifdef XI_JUDGE32
 #include "MenuPanels_DecodeEntryState_1022d290.h"
-#ifdef XI_STACK
-#define MenuPanels_DecodeEntryState(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(MenuPanels_DecodeEntryState)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define MenuPanels_DecodeEntryState(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(MenuPanels_DecodeEntryState)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t MenuPanels_DecodeEntryState(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define MenuPanels_DecodeEntryState(sp, ...) (MenuPanels_DecodeEntryState)(__VA_ARGS__)
-#endif
+#include "menu_abisortw_fn_10224160_10224160.h"
+#include "player_can_use_item_gate_10097d50.h"
+
 /* not converted yet: MenuPanels_ComputeEntryFlags */
 #ifdef XI_JUDGE32
 #include "MenuPanels_ComputeEntryFlags_1022d370.h"
@@ -63,7 +46,7 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
 #define l_34 (*(uintptr_t *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_n17090 *)(uintptr_t)(xi_my + (-40)))
+#define l_28 (*(struct o_n18526 *)(uintptr_t)(xi_my + (-40)))
 #else
     uintptr_t l_5c;
     uintptr_t l_58;
@@ -78,7 +61,7 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
     uintptr_t l_34;
     uintptr_t l_30;
     uintptr_t l_2c;
-    struct o_n17090 l_28;
+    struct o_n18526 l_28;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -121,8 +104,7 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
         l_38 = arg1;
         *out_eax = eax;
         *out_edx = arg1;
-        menu_abisortw_fn_10224160((struct o_10224160_0 *)g_10667148, arg1, out_eax, out_ecx, out_edx, &pnx_callee_esi);
-        t3 = (struct o_102237e0_t3 *)(*out_eax);
+        t3 = (menu_abisortw_fn_10224160((struct o_10224160_0 *)g_10667148, arg1, out_eax, out_ecx, out_edx, &pnx_callee_esi), (struct o_102237e0_t3 *)0);
         t4 = (*out_edx);
         if (t3 == 0)
         {
@@ -139,7 +121,7 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
             l_38 = (uintptr_t)(&l_28);
             *(&l_28.f_8) = 1u;
             *(&l_28.f_c) = 0x20u;
-            t7 = (void *)(uintptr_t)(((struct o_102237e0_t3 *)eax)->f_13);
+            t7 = (void *)((void *)(((struct o_102237e0_t3 *)eax)->f_13));
             *(&l_28.f_10) = (uintptr_t)t7;
             *((uint32_t *)&l_28.p_14) = 0u;
             *(&l_28.f_18) = 0u;
@@ -171,7 +153,7 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
             l_5c = (uintptr_t)(&l_28);
             *out_eax = (uintptr_t)(&l_28);
             *out_edx = (uintptr_t)arg3;
-            t10 = MenuPanels_DecodeEntryState(-96, 0x0u, (uintptr_t)arg4, (uintptr_t)arg4, (uintptr_t)arg6, (uintptr_t)arg7, (uintptr_t)arg8, (uintptr_t)(&l_28), (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg8, in_ebx, (uintptr_t)arg4, edx, in_esi, (uintptr_t)arg5, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+            t10 = MenuPanels_DecodeEntryState(0u, (uintptr_t)arg4, arg4, arg6, arg7, arg8, (uintptr_t)(&l_28), arg2, arg3, (uintptr_t)arg8, in_ebx, (uintptr_t)arg4, edx, in_esi, (uintptr_t)arg5, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             t11 = (*out_edx);
             eax = t10;
             edx = t11;
@@ -182,8 +164,6 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
     return eax;
 }
 
-#undef player_can_use_item_gate
-#undef MenuPanels_DecodeEntryState
 #undef MenuPanels_ComputeEntryFlags
 #undef MenuPanels_ComputeEntryMode
 #undef l_28

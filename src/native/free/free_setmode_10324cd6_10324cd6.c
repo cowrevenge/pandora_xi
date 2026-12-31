@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10324cd6.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_setmode_10324cd6_10324cd6.h"
+#include "free_setmode_lk_10324d2f_10324d2f.h"
 #include "free_errno_10319c89_10319c89.h"
 #include "free_lock_fhandle_10320d4f_10320d4f.h"
 #include "free_unlock_fhandle_10320dae_10320dae.h"
 
 uint32_t free_setmode_10324cd6(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -54,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_ecx = t2;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = pnx_gcall_at(pnx_esp, 0x10324d2fu, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_edi));
+    t4 = free_setmode_lk_10324d2f(arg1, arg2, pnx_esp, &pnx_callee_eax, &pnx_callee_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;

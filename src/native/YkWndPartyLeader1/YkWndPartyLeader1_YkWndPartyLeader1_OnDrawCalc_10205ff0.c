@@ -1,32 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10205ff0 */
 #define XI_TYPED
 #include "YkWndPartyLeader1_YkWndPartyLeader1_OnDrawCalc_10205ff0.h"
+#include "CheckPartyType_102053a0.h"
 #include "YkWndPartyLeader1_OnInitialUpdatePrimitive_102054a0.h"
 #include "YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_10205470.h"
 #include "YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a_10205440.h"
-#include "YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID_102053f0.h"
-
-/* not converted yet: CheckPartyType */
-#ifdef XI_JUDGE32
-#include "CheckPartyType_102053a0.h"
-#define CheckPartyType(a0, a1, a2) (CheckPartyType)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void CheckPartyType(uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo */
-#ifdef XI_JUDGE32
 #include "YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo_102053d0.h"
-#define YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo(a0, a1, a2) (YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo(uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: YkWndParty_MasterCallBack */
-#ifdef XI_JUDGE32
+#include "YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID_102053f0.h"
 #include "YkWndParty_MasterCallBack_10205420.h"
-#define YkWndParty_MasterCallBack(a0, a1, a2) (YkWndParty_MasterCallBack)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void YkWndParty_MasterCallBack(uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
+
 /* not converted yet: YkWndParty_OnDrawCalc */
 #ifdef XI_JUDGE32
 #include "YkWndParty_OnDrawCalc_102056c0.h"
@@ -46,7 +28,7 @@ uintptr_t YkWndPartyLeader1_YkWndPartyLeader1_OnDrawCalc(struct o_10205ff0_0 *se
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    uint32_t loc_8;
+    uintptr_t loc_8;
     uint32_t loc_c;
     uintptr_t t1;
     uintptr_t t10;
@@ -200,9 +182,6 @@ L_10206012:;
     goto L_1020601b;
 }
 
-#undef CheckPartyType
-#undef YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo
-#undef YkWndParty_MasterCallBack
 #undef YkWndParty_OnDrawCalc
 
 /* the judge's shim includes this file and calls it with 32-bit words */

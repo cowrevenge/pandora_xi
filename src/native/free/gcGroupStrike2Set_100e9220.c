@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e9220 */
 #define XI_TYPED
 #include "gcGroupStrike2Set_100e9220.h"
+#include "enQueSet_100ddd20.h"
 
 /* not converted yet: gcZoneSendQueSearch */
 #ifdef XI_JUDGE32
@@ -18,7 +19,7 @@ extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 #endif
 uintptr_t gcGroupStrike2Set(void *self, uint32_t arg1, uintptr_t arg2, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_eax = 0u;
     uint32_t af;
     uint32_t cf;
@@ -62,8 +63,8 @@ uintptr_t gcGroupStrike2Set(void *self, uint32_t arg1, uintptr_t arg2, uint32_t 
     ecx = t2;
     edx = t3;
     esi = t1;
-    ((struct o_100e9220_v13 *)esi)->f_a = (uint8_t)((uint8_t)arg1);
-    ((struct o_100e9220_v13 *)esi)->f_8 = (uint16_t)0u;
+    ((struct o_100e9220_v13 *)esi)->f_a_1 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e9220_v13 *)esi)->f_8_2 = (uint16_t)0u;
     ((struct o_100e9220_v13 *)esi)->f_4 = 0u;
     edi = arg2;
     eax = 0u;
@@ -106,7 +107,7 @@ L_100e9278:;
     t4 = ((uint32_t)fn_10312090(esi + 0xcu, arg2, 0xfu, eax, (*out_edx), out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    t7 = XI_CALL_AT(-8, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)0x1cu, (uintptr_t)0u);
+    t7 = enQueSet((struct o_100ddd20_0 *)esi, 0x1cu, 0u, &pnx_callee_edx);
     return ((uint32_t)t7 & 0xffffff00u) | 1u;
     return eax;
 }
@@ -115,4 +116,4 @@ L_100e9278:;
 #undef fn_10312090
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcGroupStrike2Set(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) gcGroupStrike2Set((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define gcGroupStrike2Set(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)gcGroupStrike2Set((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

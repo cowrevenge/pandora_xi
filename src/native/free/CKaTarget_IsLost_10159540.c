@@ -2,15 +2,9 @@
 #define XI_TYPED
 #include "CKaTarget_IsLost_10159540.h"
 #include "CKaTarget_CheckValidTarget_10159de0.h"
+#include "CKaTarget_IsTargetMonster_101595d0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-/* not converted yet: CKaTarget_IsTargetMonster */
-#ifdef XI_JUDGE32
-#include "CKaTarget_IsTargetMonster_101595d0.h"
-#define CKaTarget_IsTargetMonster(a0, a1, a2, a3, a4) (CKaTarget_IsTargetMonster)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void CKaTarget_IsTargetMonster(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
 /* not converted yet: CKaTarget_CheckTargetLength */
 #ifdef XI_JUDGE32
 #include "CKaTarget_CheckTargetLength_101598c0.h"
@@ -52,7 +46,7 @@ void CKaTarget_IsLost(struct o_10159540_0 *param_1, uintptr_t *out_eax, uintptr_
             return;
         }
         uVar3 = ((struct o_10083430_v291 *)menu_fulllog_fn_101cc4f0());
-        cVar1 = (CKaTarget_IsTargetMonster((uintptr_t)((struct o_10159540_3 *)(*out_ecx)), (uintptr_t)uVar3, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        cVar1 = (CKaTarget_IsTargetMonster((struct o_101595d0_0 *)((struct o_10159540_3 *)(*out_ecx)), uVar3, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         if (cVar1 == '\x01')
         {
             if (((param_1->f_8->f_130 >> 7) & 1) != 0)
@@ -73,7 +67,6 @@ void CKaTarget_IsLost(struct o_10159540_0 *param_1, uintptr_t *out_eax, uintptr_
     return;
 }
 
-#undef CKaTarget_IsTargetMonster
 #undef CKaTarget_CheckTargetLength
 
 /* the judge's shim includes this file and calls it with 32-bit words */

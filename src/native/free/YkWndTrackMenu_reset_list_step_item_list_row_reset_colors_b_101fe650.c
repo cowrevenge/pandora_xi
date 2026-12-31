@@ -525,17 +525,17 @@ E_101fe6ef:;
     if ((((uint8_t *)ebp)[(int32_t)((uint32_t)(((int32_t)((uint32_t)edi + (((uint32_t)(((int32_t)edi) >> 0x1fu)) & 7u))) >> 3u))] & ((uint8_t)(1u << ((uint32_t)ecx & 0x1fu)))) != 0u)
     {
     E_101fe708:;
-        if (((struct o_100ae3f0_v562 *)g_10663aac)->f_30 != ((uint32_t)edi + 0x7040u))
+        if (((struct o_100ae3f0_v562 *)(*(&g_10662e98.f_c14)))->f_30 != ((uint32_t)edi + 0x7040u))
         {
             eax = (uint32_t)edi + 0x7040u;
-            edx = ((struct o_100ae3f0_v562 *)g_10663aac)->f_30;
+            edx = ((struct o_100ae3f0_v562 *)(*(&g_10662e98.f_c14)))->f_30;
         E_101fe736:;
             *out_eax = (YkWndTrackMenu_do_Set(-36, self, eax, 0x80808080u, 0x2a5u, edx, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
         }
         else
         {
             eax = (uint32_t)edi + 0x7040u;
-            edx = ((struct o_100ae3f0_v562 *)g_10663aac)->f_30;
+            edx = ((struct o_100ae3f0_v562 *)(*(&g_10662e98.f_c14)))->f_30;
         E_101fe725:;
             *out_eax = eax;
             t13 = (YkWndTrackMenu_do_Set(-36, self, eax, 0x80509050u, 0x2a5u, edx, out_eax, out_ecx, out_edx), (*out_eax));

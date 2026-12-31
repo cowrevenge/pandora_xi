@@ -66,7 +66,7 @@ L_102609a0: ;
     *out_ecx = t7;
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t8 = free_alldiv_10316840(t7, t6, eax - 1u, t5, t5, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = free_alldiv_10316840(t7, t7, t6, eax - 1u, t5, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t8));

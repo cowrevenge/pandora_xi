@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023dbb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "IwLoadCharInfo_1023dbb0.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "gcLoginGetTotalCharacters_100ef790.h"
 #include "IwLoadCharInfo_inner_step_100db6f0.h"
 #include "NT_NT_SYS_getArea_100db7d0.h"
 #include "NT_NT_SYS_getLv_100db7e0.h"
@@ -19,6 +21,9 @@
 
 uint32_t IwLoadCharInfo(uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
@@ -84,7 +89,7 @@ unsigned af;
     uint32_t t9;
     unsigned zf;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, 0x100db6b0u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = (gcLoginGetTotalCharacters(&pnx_callee_eax), pnx_callee_eax);
     t2 = (XI_GLOBAL(uint32_t, 0x10669080u));
     edi = (XI_GLOBAL(uint32_t, 0x10669080u)) + 0x34u;
     eax = 0u;
@@ -264,7 +269,7 @@ L_1023dcf5: ;
             t40 = (NT_NT_SYS_getArea(ebx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t41 = (*out_ecx);
             t42 = (*out_edx);
-            t43 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 4u, (uint32_t)(uintptr_t)(t40));
+            t43 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t40, 0u, pnx_esp, 4u, t40, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             if (t43 != 0u)
             {
                 eax = t43;

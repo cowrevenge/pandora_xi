@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_103178c5 */
 #define XI_TYPED
 #include "free_strdup_103178c5_103178c5.h"
+#include "fn_10312fd6_10312fd6.h"
 
 /* not converted yet: fn_10317480 */
 #ifdef XI_JUDGE32
@@ -24,13 +25,14 @@ extern uintptr_t fn_10317500(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 uint32_t free_strdup_103178c5(void *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t eax;
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
@@ -45,9 +47,9 @@ uint32_t free_strdup_103178c5(void *self, uintptr_t arg1, uintptr_t in_eax, uint
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = XI_CALL_AT(-4, (uintptr_t)c_10312fd6, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((uint32_t)((uint32_t)(t1 + 1u))), (uintptr_t)arg1, (uintptr_t)in_esi);
+    t4 = (uint32_t)(XI_AT(-4) fn_10312fd6(t1 + 1u, &pnx_callee_ecx));
     t5 = (*out_edx);
-    if (t4 == 0)
+    if (t4 == 0u)
     {
         edx = t5;
         goto L_103178ec;

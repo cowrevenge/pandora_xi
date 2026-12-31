@@ -64,19 +64,18 @@ uint32_t eax;
         goto L_1014e4f2;
     }
     edi = (in_edi & 0xffff0000u) | xi_ld16(self + (48));
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1014e504u + xi_ld8(XI_PTR(unsigned char *, 0x1014e528u + (uint32_t)(int16_t)arg1 - 1u)) * 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)((uint32_t)(int16_t)arg1 - 1u))
     {
-    case 0x1014e444u: edx = xi_ld8(XI_PTR(unsigned char *, 0x1014e528u + (uint32_t)(int16_t)arg1 - 1u)); goto L_1014e444;
-    case 0x1014e45eu: edx = xi_ld8(XI_PTR(unsigned char *, 0x1014e528u + (uint32_t)(int16_t)arg1 - 1u)); goto L_1014e45e;
-    case 0x1014e47eu: edx = xi_ld8(XI_PTR(unsigned char *, 0x1014e528u + (uint32_t)(int16_t)arg1 - 1u)); goto L_1014e47e;
-    case 0x1014e48du: goto L_1014e48d;
-    case 0x1014e49cu: edx = xi_ld8(XI_PTR(unsigned char *, 0x1014e528u + (uint32_t)(int16_t)arg1 - 1u)); goto L_1014e49c;
-    case 0x1014e4abu: edx = xi_ld8(XI_PTR(unsigned char *, 0x1014e528u + (uint32_t)(int16_t)arg1 - 1u)); goto L_1014e4ab;
-    case 0x1014e4bau: edx = xi_ld8(XI_PTR(unsigned char *, 0x1014e528u + (uint32_t)(int16_t)arg1 - 1u)); goto L_1014e4ba;
-    case 0x1014e4d0u: edx = xi_ld8(XI_PTR(unsigned char *, 0x1014e528u + (uint32_t)(int16_t)arg1 - 1u)); goto L_1014e4d0;
-    case 0x1014e4f2u: eax = (uint32_t)(int16_t)arg1 - 1u; edx = xi_ld8(XI_PTR(unsigned char *, 0x1014e528u + (uint32_t)(int16_t)arg1 - 1u)); goto L_1014e4f2;
-    default: XI_TRAP(0x1014e43du, "switch");
+    case 0: case 22: edx = 0u; goto L_1014e47e;
+    case 1: case 21: goto L_1014e48d;
+    case 2: case 24: edx = 2u; goto L_1014e49c;
+    case 3: case 23: edx = 3u; goto L_1014e4ab;
+    case 4: edx = 4u; goto L_1014e444;
+    case 5: edx = 5u; goto L_1014e45e;
+    case 8: edx = 6u; goto L_1014e4ba;
+    case 26: edx = 7u; goto L_1014e4d0;
+    case 6: case 7: case 9: case 10: case 11: case 12: case 13: case 14: case 15: case 16: case 17: case 18: case 19: case 20: case 25: eax = (uint32_t)(int16_t)arg1 - 1u; edx = 8u; goto L_1014e4f2;
+    default: XI_TRAP(0x14e43du, "switch");
     }
     return 0;
 L_1014e444: ;

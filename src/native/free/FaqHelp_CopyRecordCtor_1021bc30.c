@@ -3,7 +3,7 @@
 #include "FaqHelp_CopyRecordCtor_1021bc30.h"
 #include "FaqRecord_ctor_1021bc20.h"
 
-uintptr_t FaqHelp_CopyRecordCtor(struct o_10004e90_0 *self, struct o_10004dd0_v16 *arg1, uint32_t in_df, uintptr_t *out_edx)
+uintptr_t FaqHelp_CopyRecordCtor(struct o_10004e90_0 *self, struct o_10067bf0_v13 *arg1, uint32_t in_df, uintptr_t *out_edx)
 {
     uintptr_t eax;
     struct o_10001e70_v183 *ebx;
@@ -59,4 +59,4 @@ L_1021bc6f:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FaqHelp_CopyRecordCtor(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FaqHelp_CopyRecordCtor((struct o_10004e90_0 *)(uintptr_t)(a0), (struct o_10004dd0_v16 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define FaqHelp_CopyRecordCtor(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FaqHelp_CopyRecordCtor((struct o_10004e90_0 *)(uintptr_t)(a0), (struct o_10067bf0_v13 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

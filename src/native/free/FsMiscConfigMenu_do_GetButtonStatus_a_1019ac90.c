@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void FsMiscConfigMenu_do_GetButtonStatus_a(struct o_100030c0_v5 *param_1, uintptr_t param_2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void FsMiscConfigMenu_do_GetButtonStatus_a(struct o_100030c0_v14 *param_1, uintptr_t param_2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -25,4 +25,4 @@ void FsMiscConfigMenu_do_GetButtonStatus_a(struct o_100030c0_v5 *param_1, uintpt
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMiscConfigMenu_do_GetButtonStatus_a(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) FsMiscConfigMenu_do_GetButtonStatus_a((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define FsMiscConfigMenu_do_GetButtonStatus_a(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) FsMiscConfigMenu_do_GetButtonStatus_a((struct o_100030c0_v14 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

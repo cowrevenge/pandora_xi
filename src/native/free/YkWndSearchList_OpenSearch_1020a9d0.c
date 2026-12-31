@@ -190,18 +190,17 @@ E_1020aa2c:
     eax = t11;
     ecx = (ecx & 0xffffff00u) | (uint8_t)arg6;
 E_1020aa4e:
-    t12 = xi_ld32(XI_PTR(unsigned char *, 0x1020ac0cu + arg1 * 4u));
-    switch (t12 - XI_RD)
+    switch (arg1)
     {
-    case 0x1020aa55u: goto L_1020aa55;
-    case 0x1020aaa9u: goto L_1020aaa9;
-    case 0x1020aabdu: goto L_1020aabd;
-    case 0x1020aad2u: goto L_1020aad2;
-    case 0x1020aae6u: goto L_1020aae6;
-    case 0x1020ab18u: goto L_1020ab18;
-    case 0x1020ab56u: goto L_1020ab56;
-    case 0x1020ab94u: goto L_1020ab94;
-    default: XI_TRAP(0x1020aa4eu, "switch");
+    case 0: goto L_1020aa55;
+    case 1: case 2: goto L_1020aaa9;
+    case 3: goto L_1020aabd;
+    case 4: goto L_1020aad2;
+    case 5: goto L_1020aae6;
+    case 6: goto L_1020ab18;
+    case 7: goto L_1020ab56;
+    case 8: goto L_1020ab94;
+    default: XI_TRAP(0x20aa4eu, "switch");
     }
     return 0;
 L_1020aa55: ;

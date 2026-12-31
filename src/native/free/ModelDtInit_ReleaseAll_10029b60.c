@@ -14,7 +14,7 @@ void ModelDtInit_ReleaseAll(void *self, uintptr_t in_edx, uintptr_t *out_eax, ui
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t *esi;
-    struct o_100030c0_v5 *t1;
+    struct o_100030c0_v14 *t1;
     uintptr_t t10;
     uint32_t t11;
     uintptr_t t12;
@@ -43,7 +43,7 @@ L_10029b66:;
         eax = *esi;
         *out_eax = eax;
         *out_edx = edx;
-        t1 = *((struct o_100030c0_v5 **)eax);
+        t1 = *((struct o_100030c0_v14 **)eax);
         t2 = XI_CALL_AT(0, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)eax);
         t3 = (*out_ecx);
         t4 = (*out_edx);

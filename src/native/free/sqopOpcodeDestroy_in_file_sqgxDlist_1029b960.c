@@ -18,30 +18,30 @@ void sqopOpcodeDestroy_in_file_sqgxDlist(void *self, struct o_1029b960_1 *arg1, 
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    struct o_100030c0_v5 **eax;
+    struct o_100030c0_v14 **eax;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_100030c0_v5 ***esi;
-    struct o_100030c0_v5 *t1;
-    struct o_100030c0_v5 *t10;
+    struct o_100030c0_v14 ***esi;
+    struct o_100030c0_v14 *t1;
+    struct o_100030c0_v14 *t10;
     uint32_t t11;
     uintptr_t t12;
-    struct o_100030c0_v5 *t13;
+    struct o_100030c0_v14 *t13;
     uint32_t t14;
     uintptr_t t15;
-    struct o_100030c0_v5 *t16;
+    struct o_100030c0_v14 *t16;
     uint32_t t17;
     uintptr_t t18;
-    struct o_100030c0_v5 *t19;
+    struct o_100030c0_v14 *t19;
     uint32_t t2;
     uint32_t t20;
     uintptr_t t21;
     uint32_t t3;
-    struct o_100030c0_v5 *t4;
+    struct o_100030c0_v14 *t4;
     uint32_t t5;
     uintptr_t t6;
-    struct o_100030c0_v5 *t7;
+    struct o_100030c0_v14 *t7;
     uint32_t t8;
     uintptr_t t9;
     if (arg1->f_0 == 0)

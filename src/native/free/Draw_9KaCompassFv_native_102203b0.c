@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102203b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Draw_9KaCompassFv_native_102203b0.h"
+#include "draw_string_101c9780.h"
 #include "ActerBuff_DrawNearby_1021fce0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "Camera_GetWrappedYaw_10220c20.h"
@@ -26,6 +27,9 @@
 
 void Draw_9KaCompassFv_native(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -495,7 +499,7 @@ E_10220411:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xa8u;
-    t14 = Camera_GetWrappedYaw(ecx, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-172))), edx, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = Camera_GetWrappedYaw(0u, XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     d16 = xi_fpop(pnx_st, pnx_top);
     eax = t14;
@@ -1359,7 +1363,7 @@ E_10220bf7:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x98u;
-        t240 = pnx_gcall_at(pnx_esp, 0x101c9780u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(edi + 0x24u), (uint32_t)(uintptr_t)(loc_b8), (uint32_t)(uintptr_t)(loc_b4), (uint32_t)(uintptr_t)(loc_b0), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-172))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-168))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-164))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-160))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-156))));
+        t240 = (draw_string(edi + 0x24u, loc_b8, loc_b4, loc_b0, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_fswx, 0u, 0u, 0u, in_zf, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t241 = (*out_edx);
         eax = t240;
         edx = t241;

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void TargetMenuSubG_compute_indirect(struct o_101569a0_0 *param_1);
+void TargetMenuSubG_compute_indirect(struct o_10156970_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TargetMenuSubG_compute_indirect(a0) TargetMenuSubG_compute_indirect((struct o_101569a0_0 *)(uintptr_t)(a0))
+#define TargetMenuSubG_compute_indirect(a0) TargetMenuSubG_compute_indirect((struct o_10156970_0 *)(uintptr_t)(a0))
 #endif

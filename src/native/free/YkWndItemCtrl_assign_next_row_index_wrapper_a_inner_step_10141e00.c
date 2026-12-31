@@ -1,50 +1,52 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10141e00 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10141e00.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step_10141e00.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
 
-void YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
-    uintptr_t ecx;
-    uintptr_t edx;
-    uintptr_t esi;
-    uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    ecx = (uintptr_t)self;
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     esi = 0u;
-L_10141e03:;
+L_10141e03: ;
     *out_ecx = ecx;
     *out_edx = edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = menu_mp_fn_10141c20(esi, eax, &pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (((uint16_t)t1) != 0u)
+    if ((uint16_t)t1 != 0u)
     {
         eax = t1;
         ecx = t2;
         edx = t3;
-        g_10578262.a_0[(int32_t)((uint32_t)esi)] = (uint16_t)0xffffu;
+        xi_st16(XI_PTR(unsigned char *, 0x10578262u + esi * 2u), (uint16_t)(0xffffu));
     }
     else
     {
         eax = t1;
         ecx = t2;
         edx = t3;
-        g_10578262.a_0[(int32_t)((uint32_t)esi)] = (uint16_t)((uint16_t)eax);
+        xi_st16(XI_PTR(unsigned char *, 0x10578262u + esi * 2u), (uint16_t)((uint16_t)eax));
     }
-    if (((int32_t)((uint32_t)esi + 1u)) < 12)
+    if ((int32_t)(esi + 1u) < 12)
     {
-        esi = (uint32_t)esi + 1u;
+        esi = esi + 1u;
         goto L_10141e03;
     }
-    g_1057825c.f_0_1 = (uint8_t)(g_1057825c.f_0_1 | 4u);
-    g_105782aa = (uint8_t)1u;
+    XI_GLOBAL(uint8_t, 0x1057825cu) = (uint8_t)((XI_GLOBAL(uint8_t, 0x1057825cu)) | 4u);
+;
+    XI_GLOBAL(uint8_t, 0x105782aau) = (uint8_t)(1u);
+;
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step(a0, a1, a2, a3, a4) YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

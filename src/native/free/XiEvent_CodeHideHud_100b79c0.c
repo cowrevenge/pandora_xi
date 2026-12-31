@@ -1,54 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b79c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b79c0 */
+#define XI_TYPED
 #include "XiEvent_CodeHideHud_100b79c0.h"
 #include "CTkSpoolMsgBase_PresetEventMessageMode_10136870.h"
 #include "XiEvent_getwork_100af4b0.h"
 
-void XiEvent_CodeHideHud(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void XiEvent_CodeHideHud(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    *out_eax = (XI_GLOBAL(uint32_t, 0x104e2150u));
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    struct o_10014ad0_v50 *t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    struct o_10014ad0_v50 *t9;
+    *out_eax = (uintptr_t)(*((struct o_10014ad0_v52 **)&g_104e1958.a_0[0].f_7f8));
     *out_edx = in_edx;
-    t1 = (XI_GLOBAL(uint32_t, 0x104e2150u));
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e2150u))) + (48));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (uint32_t)(uintptr_t)((XiEvent_getwork(3u, 0u, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t1 = (uintptr_t)(*((struct o_10014ad0_v52 **)&g_104e1958.a_0[0].f_7f8));
+    t2 = (*((struct o_10014ad0_v52 **)&g_104e1958.a_0[0].f_7f8))->f_30;
+    t3 = ((XI_AT(-16) XiEvent_getwork(3u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t4 = (*out_edx);
     *out_edx = t4;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t5 = ((XI_AT(-20) XiEvent_getwork(1u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t6 = (*out_edx);
     *out_edx = t6;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t7 = CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, t2), 1u, t5, t3);
+    t7 = CTkSpoolMsgBase_PresetEventMessageMode((struct o_10136870_0 *)t2, 1u, t5, t3);
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e2154u))) + (48));
-    t10 = (uint32_t)(uintptr_t)((XiEvent_getwork(3u, 0u, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t9 = ((struct o_10014ad0_v52 *)(*(&g_104e1958.a_0[0].f_7fc)))->f_30;
+    t10 = ((XI_AT(-16) XiEvent_getwork(3u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t11 = (*out_edx);
     *out_edx = t11;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t12 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t12 = ((XI_AT(-20) XiEvent_getwork(1u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t13 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0xcu;
-    (CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, t9), 1u, t12, t10), 0u);
-    XI_GLOBAL(uint8_t, 0x10487fc9u) = (uint8_t)(1u);
-;
-    xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 5u)));
+    (CTkSpoolMsgBase_PresetEventMessageMode((struct o_10136870_0 *)t9, 1u, t12, t10), 0u);
+    g_10487fc9 = (uint8_t)1u;
+    self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 5u));
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeHideHud(a0, a1, a2, a3, a4) (XI_SP(a2) XiEvent_CodeHideHud((struct o_100afcf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

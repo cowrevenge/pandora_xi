@@ -327,7 +327,7 @@ E_10038d5d:
     xi_st32(pnx_sp0 + (-128), (uint32_t)(0u));
     pnx_esp = pnx_sp0_src - 0x78u;
     KO_MapLocation_fn_1000a1d0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
-    XI_TRAP(0x10038d67u, "no way on");
+    XI_TRAP(0x038d67u, "no way on");
     return 0;
 L_10038d6c: ;
 E_10038d6c:

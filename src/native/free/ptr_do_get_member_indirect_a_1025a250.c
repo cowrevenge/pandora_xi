@@ -7,7 +7,7 @@
 #include "KaBuffData_ctor_1018d2b0.h"
 #include "ptr_is_null_wrapper_1025a200.h"
 
-uintptr_t ptr_do_get_member_indirect_a(uint32_t pnx_entry, struct o_10259820_0 *self, struct x_FsWordEntry *arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10259820_0 *machine_ebx, uint32_t machine_edi, struct o_1025a250_9 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t ptr_do_get_member_indirect_a(uint32_t pnx_entry, struct o_1025a250_1 *self, struct x_FsWordEntry *arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_1025a250_1 *machine_ebx, uint32_t machine_edi, struct o_1025a250_9 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -21,7 +21,7 @@ uintptr_t ptr_do_get_member_indirect_a(uint32_t pnx_entry, struct o_10259820_0 *
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi = in_esi;
     struct o_1025a250_9 *t1;
     uint32_t t10;
@@ -84,7 +84,7 @@ E_1025a264:;
     t4 = (uint32_t)(*out_edx);
     ((struct o_1025a250_v18 *)esi)->f_c = t3;
     *out_edx = t4;
-    t5 = (uint32_t)(DmsgTextSubE_get_member_indirect_a((struct o_1002b390_1 *)arg1, out_eax), (*out_eax));
+    t5 = (uint32_t)(DmsgTextSubE_get_member_indirect_a((struct o_10028cd0_v254 *)arg1, out_eax), (*out_eax));
     t6 = (uint32_t)(*out_edx);
     ((struct o_1025a250_v18 *)esi)->f_10 = t5;
     *out_edx = t6;
@@ -93,7 +93,7 @@ E_1025a264:;
     ((struct o_1025a250_v18 *)esi)->f_20 = (uintptr_t)arg1;
     ((struct o_1025a250_v18 *)esi)->f_0 = (uintptr_t)c_1033ced0;
     *out_edx = t8;
-    t9 = (XI_AT(-16) ptr_is_null_wrapper(0u, (struct o_10259340_1 *)self, (struct o_1001b0f0_6 *)((struct o_1025a250_v18 *)esi), (struct o_1025a200_3 *)eax, in_edi, edx, (uintptr_t)((struct o_1025a250_v18 *)esi), in_edi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t9 = (XI_AT(-16) ptr_is_null_wrapper(0u, (struct o_1025a0e0_1 *)self, (struct o_10018310_3 *)((struct o_1025a250_v18 *)esi), (struct o_1025a200_3 *)eax, in_edi, edx, (uintptr_t)((struct o_1025a250_v18 *)esi), in_edi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t10 = (uint32_t)(*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -104,7 +104,7 @@ L_1025a2b0:;
 E_1025a2b0:;
     *out_eax = eax;
     *out_edx = edx;
-    t11 = (XI_AT(-16) ptr_is_null_wrapper(0u, (struct o_10259340_1 *)self, 0, (struct o_1025a200_3 *)eax, in_edi, edx, esi, in_edi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t11 = (XI_AT(-16) ptr_is_null_wrapper(0u, (struct o_1025a0e0_1 *)self, 0, (struct o_1025a200_3 *)eax, in_edi, edx, esi, in_edi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t12 = (uint32_t)(*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -117,4 +117,4 @@ E_1025a2b0:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ptr_do_get_member_indirect_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) ptr_do_get_member_indirect_a(((a0) == 0x1025a264u ? 1u : (a0) == 0x1025a2b0u ? 2u : 0u), (struct o_10259820_0 *)(uintptr_t)(a1), (struct x_FsWordEntry *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (struct o_10259820_0 *)(uintptr_t)(a7), (a8), (struct o_1025a250_9 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define ptr_do_get_member_indirect_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) ptr_do_get_member_indirect_a(((a0) == 0x1025a264u ? 1u : (a0) == 0x1025a2b0u ? 2u : 0u), (struct o_1025a250_1 *)(uintptr_t)(a1), (struct x_FsWordEntry *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (struct o_1025a250_1 *)(uintptr_t)(a7), (a8), (struct o_1025a250_9 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

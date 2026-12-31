@@ -13,13 +13,13 @@ uintptr_t menu_do_menu_button_draw_text_shadow_step_module_do_qsort(void *self, 
 #define l_6c (*(uintptr_t *)(uintptr_t)(xi_my + (-108)))
 #define l_68 (*(uint32_t *)(uintptr_t)(xi_my + (-104)))
 #define l_64 (*(uintptr_t *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_n16841 *)(uintptr_t)(xi_my + (-96)))
+#define l_60 (*(struct o_n18181 *)(uintptr_t)(xi_my + (-96)))
 #else
     uintptr_t l_70;
     uintptr_t l_6c;
     uint32_t l_68;
     uintptr_t l_64;
-    struct o_n16841 l_60;
+    struct o_n18181 l_60;
 #endif
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;

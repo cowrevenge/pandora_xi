@@ -1,15 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152cc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10152cc0 */
+#define XI_TYPED
 #include "rect_clear_on_static_object_t_10152cc0.h"
 #include "rect_clear_10257880.h"
 
-void rect_clear_on_static_object_t(uint32_t in_eax, uint32_t *out_edx)
+void rect_clear_on_static_object_t(uint32_t in_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_10257880_10152cc0((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, 0x105785c8u)));
+    rect_clear((struct o_10257880_0 *)(&g_105785c8));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define rect_clear_on_static_object_t(a0, a1) rect_clear_on_static_object_t((a0), (uintptr_t *)(uintptr_t)(a1))

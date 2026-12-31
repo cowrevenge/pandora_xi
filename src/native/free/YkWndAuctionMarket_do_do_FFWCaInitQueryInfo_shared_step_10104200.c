@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10104200.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndAuctionMarket_do_do_FFWCaInitQueryInfo_shared_step_10104200.h"
+#include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step_10104e50.h"
 
 uint32_t YkWndAuctionMarket_do_do_FFWCaInitQueryInfo_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -449,7 +450,7 @@ E_10104200:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t2 = pnx_gcall_at(pnx_esp, 0x10104e50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), 0u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+    t2 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(arg1, 0u, (*out_ebx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) & 0x10u) == 0u)
@@ -469,7 +470,7 @@ E_10104227:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t5 = pnx_gcall_at(pnx_esp, 0x10104e50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), 4u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+        t5 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(arg1, 4u, (*out_ebx));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         eax = t5;
@@ -485,7 +486,7 @@ E_10104237:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t8 = pnx_gcall_at(pnx_esp, 0x10104e50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), 7u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+        t8 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(arg1, 7u, (*out_ebx));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         eax = t8;
@@ -501,7 +502,7 @@ E_10104247:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t11 = pnx_gcall_at(pnx_esp, 0x10104e50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), 3u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+        t11 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(arg1, 3u, (*out_ebx));
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;
@@ -517,7 +518,7 @@ E_10104257:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t14 = pnx_gcall_at(pnx_esp, 0x10104e50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), 2u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+        t14 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(arg1, 2u, (*out_ebx));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         eax = t14;
@@ -533,7 +534,7 @@ E_10104267:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t17 = pnx_gcall_at(pnx_esp, 0x10104e50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), 5u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+        t17 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(arg1, 5u, (*out_ebx));
         t18 = (*out_ecx);
         t19 = (*out_edx);
         eax = t17;
@@ -549,7 +550,7 @@ E_10104277:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t20 = pnx_gcall_at(pnx_esp, 0x10104e50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), 1u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+        t20 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(arg1, 1u, (*out_ebx));
         t21 = (*out_ecx);
         t22 = (*out_edx);
         eax = t20;
@@ -565,7 +566,7 @@ E_10104287:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t23 = pnx_gcall_at(pnx_esp, 0x10104e50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), 6u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+        t23 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(arg1, 6u, (*out_ebx));
         t24 = (*out_ecx);
         t25 = (*out_edx);
         eax = t23;
@@ -583,7 +584,7 @@ E_101042a2:
             *out_ebx = arg2;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            pnx_gcall_at(pnx_esp, 0x10104e50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), 0x10u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+            FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(arg1, 0x10u, (*out_ebx));
             t26 = (*out_edx);
             edx = t26;
         }
@@ -717,20 +718,19 @@ E_1010437b:
 E_10104390:
     if (loc_14 > 0x10u) goto L_101047b6;
 E_1010439b:
-    t28 = xi_ld32(XI_PTR(unsigned char *, 0x10104e0cu + xi_ld8(XI_PTR(unsigned char *, 0x10104e34u + loc_14)) * 4u));
-    switch (t28 - XI_RD)
+    switch (loc_14)
     {
-    case 0x101043aeu: goto L_101043ae;
-    case 0x1010445bu: goto L_1010445b;
-    case 0x10104542u: goto L_10104542;
-    case 0x10104584u: goto L_10104584;
-    case 0x101045c6u: goto L_101045c6;
-    case 0x10104643u: goto L_10104643;
-    case 0x101046c0u: goto L_101046c0;
-    case 0x10104739u: goto L_10104739;
-    case 0x10104774u: eax = xi_ld8(XI_PTR(unsigned char *, 0x10104e34u + loc_14)); goto L_10104774;
-    case 0x101047b6u: goto L_101047b6;
-    default: XI_TRAP(0x101043a7u, "switch");
+    case 0: goto L_101043ae;
+    case 1: goto L_1010445b;
+    case 2: goto L_10104542;
+    case 3: goto L_10104584;
+    case 4: goto L_101045c6;
+    case 5: goto L_10104739;
+    case 6: eax = 6u; goto L_10104774;
+    case 7: goto L_10104643;
+    case 16: goto L_101046c0;
+    case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: goto L_101047b6;
+    default: XI_TRAP(0x1043a7u, "switch");
     }
     return 0;
 L_101043ae: ;

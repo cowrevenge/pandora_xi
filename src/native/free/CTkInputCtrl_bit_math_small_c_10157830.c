@@ -9,7 +9,7 @@ uint32_t CTkInputCtrl_bit_math_small_c(struct o_10157830_0 *self, uint32_t arg, 
     if (((int32_t)arg) < 2)
     {
         addr = (uintptr_t)(&self->a_6f[(int32_t)arg]);
-        result = (arg & 0xFFFFFF00u) | ((uint32_t)((struct o_10004dd0_v16 *)addr)->f_0);
+        result = (arg & 0xFFFFFF00u) | ((uint32_t)((struct o_10067bf0_v13 *)addr)->f_0);
     }
     else
     {

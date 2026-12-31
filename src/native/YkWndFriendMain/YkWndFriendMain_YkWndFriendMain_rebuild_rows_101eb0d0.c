@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101eb0d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndFriendMain_YkWndFriendMain_rebuild_rows_101eb0d0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "YkWndFriendMain_GetPolStatus_101eae00.h"
 #include "YkWndFriendMain_MakeList_101eb040.h"
@@ -26,6 +27,9 @@
 
 void YkWndFriendMain_YkWndFriendMain_rebuild_rows(uint32_t pnx_entry, struct YkWndFriendMain *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -504,15 +508,14 @@ E_101eb279:
     }
     eax = xi_ld32(pnx_sp0 + (-12));
 E_101eb282:
-    t56 = xi_ld32(XI_PTR(unsigned char *, 0x101eb374u + eax * 4u));
-    switch (t56 - XI_RD)
+    switch (eax)
     {
-    case 0x101eb289u: goto L_101eb289;
-    case 0x101eb2ccu: goto L_101eb2cc;
-    case 0x101eb2d1u: goto L_101eb2d1;
-    case 0x101eb2d6u: goto L_101eb2d6;
-    case 0x101eb2dbu: goto L_101eb2db;
-    default: XI_TRAP(0x101eb282u, "switch");
+    case 0: goto L_101eb289;
+    case 1: goto L_101eb2cc;
+    case 2: goto L_101eb2d1;
+    case 4: goto L_101eb2d6;
+    case 3: goto L_101eb2db;
+    default: XI_TRAP(0x1eb282u, "switch");
     }
     return;
 L_101eb289: ;
@@ -659,7 +662,7 @@ E_101eb350:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(7u));
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-        t81 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x66u);
+        t81 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x66u, 0u, pnx_esp, 7u, 0x66u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         self->field_0x3c = (uint32_t)(t81);
 ;
         self->field_0x44 = (uint8_t)(0x20u);

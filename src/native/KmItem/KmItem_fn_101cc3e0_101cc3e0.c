@@ -3,7 +3,7 @@
 #include "KmItem_fn_101cc3e0_101cc3e0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t KmItem_fn_101cc3e0(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t KmItem_fn_101cc3e0(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t t1;
@@ -23,8 +23,8 @@ uint32_t KmItem_fn_101cc3e0(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_
     return (((uint32_t)eax) & 0xffffff00u) | 1u;
 L_101cc3f8:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KmItem_fn_101cc3e0(a0, a1, a2) KmItem_fn_101cc3e0((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define KmItem_fn_101cc3e0(a0, a1, a2) ((uint32_t)(uintptr_t)KmItem_fn_101cc3e0((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

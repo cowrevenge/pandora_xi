@@ -95,15 +95,14 @@ E_100ea830:
     }
     ecx = xi_ld16(XI_PTR(unsigned char *, arg3) + (156)) - 1u;
 E_100ea843:
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x100ea9f0u + ecx * 4u));
-    switch (t2 - XI_RD)
+    switch (ecx)
     {
-    case 0x100ea84au: goto L_100ea84a;
-    case 0x100ea8c3u: goto L_100ea8c3;
-    case 0x100ea967u: goto L_100ea967;
-    case 0x100ea9b6u: goto L_100ea9b6;
-    case 0x100ea9e8u: edx = in_edx; goto L_100ea9e8;
-    default: XI_TRAP(0x100ea843u, "switch");
+    case 0: goto L_100ea84a;
+    case 1: goto L_100ea8c3;
+    case 2: goto L_100ea967;
+    case 5: goto L_100ea9b6;
+    case 3: case 4: edx = in_edx; goto L_100ea9e8;
+    default: XI_TRAP(0x0ea843u, "switch");
     }
     return 0;
 L_100ea84a: ;
@@ -283,7 +282,7 @@ E_100ea998:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(edi));
     *out_eax = eax & 3u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t11 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step(edi, eax & 3u, t10, (uint32_t *)(uintptr_t)(out_eax));
+    t11 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step(0u, edi, t10, (uint32_t *)(uintptr_t)(out_eax));
     t12 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -312,7 +311,7 @@ E_100ea9d2:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(edi));
     *out_eax = eax & 3u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t6 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_a(edi, eax & 3u, t5, (uint32_t *)(uintptr_t)(out_eax));
+    t6 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_a(0u, edi, t5, (uint32_t *)(uintptr_t)(out_eax));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

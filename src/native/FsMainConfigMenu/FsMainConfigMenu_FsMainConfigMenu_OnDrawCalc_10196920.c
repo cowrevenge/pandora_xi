@@ -5,7 +5,7 @@
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "FsMainConfigMenu_OnDrawCalc_shared_step_101bcb80.h"
 
-uintptr_t FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc(uint32_t pnx_entry, struct o_10145810_0 *self, uintptr_t in_edx, uint32_t in_esi, struct o_10145810_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc(uint32_t pnx_entry, struct o_1003b4e0_v34 *self, uintptr_t in_edx, uint32_t in_esi, struct o_1003b4e0_v34 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -32,21 +32,21 @@ uintptr_t FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc(uint32_t pnx_entry, struc
     {
         case 1:
             eax = (uint32_t)(*out_eax);
-            self = ((struct o_10145810_0 *)(*out_ecx));
+            self = ((struct o_1003b4e0_v34 *)(*out_ecx));
             in_edx = (*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_1019692c;
         case 2:
             eax = (uint32_t)(*out_eax);
-            self = ((struct o_10145810_0 *)(*out_ecx));
+            self = ((struct o_1003b4e0_v34 *)(*out_ecx));
             in_edx = (*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_10196933;
         case 3:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10145810_0 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1003b4e0_v34 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
@@ -54,7 +54,7 @@ uintptr_t FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc(uint32_t pnx_entry, struc
             goto E_10196941;
         case 4:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10145810_0 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1003b4e0_v34 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
@@ -62,7 +62,7 @@ uintptr_t FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc(uint32_t pnx_entry, struc
             goto E_1019694b;
         case 5:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10145810_0 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1003b4e0_v34 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
@@ -70,7 +70,7 @@ uintptr_t FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc(uint32_t pnx_entry, struc
             goto E_1019695b;
         case 6:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10145810_0 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1003b4e0_v34 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
@@ -78,7 +78,7 @@ uintptr_t FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc(uint32_t pnx_entry, struc
             goto E_10196965;
         case 7:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10145810_0 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1003b4e0_v34 *)(*out_ecx));
             edx = (*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
@@ -169,4 +169,4 @@ E_10196971:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a5) FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc(((a0) == 0x1019692cu ? 1u : (a0) == 0x10196933u ? 2u : (a0) == 0x10196941u ? 3u : (a0) == 0x1019694bu ? 4u : (a0) == 0x1019695bu ? 5u : (a0) == 0x10196965u ? 6u : (a0) == 0x10196971u ? 7u : 0u), (struct o_10145810_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_10145810_0 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))
+#define FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a5) FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc(((a0) == 0x1019692cu ? 1u : (a0) == 0x10196933u ? 2u : (a0) == 0x10196941u ? 3u : (a0) == 0x1019694bu ? 4u : (a0) == 0x1019695bu ? 5u : (a0) == 0x10196965u ? 6u : (a0) == 0x10196971u ? 7u : 0u), (struct o_1003b4e0_v34 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_1003b4e0_v34 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

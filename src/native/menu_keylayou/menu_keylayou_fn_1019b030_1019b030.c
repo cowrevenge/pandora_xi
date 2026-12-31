@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019b030.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_keylayou_fn_1019b030_1019b030.h"
+#include "draw_string_101c9780.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "CTkMenuCtrlData_RePosition_10119110.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
@@ -16,6 +17,9 @@
 
 uint32_t menu_keylayou_fn_1019b030(struct menu_keylayou *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -162,7 +166,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     *out_eax = t23;
     *out_edx = t22;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t24 = pnx_gcall_at(pnx_esp, 0x101c9780u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t23), (uint32_t)(uintptr_t)(t22), (uint32_t)(uintptr_t)(t20), 0x80808080u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-4))));
+    t24 = (draw_string(t23, t22, t20, 0x80808080u, in_ebp, (*out_ebx), (*out_edi), (*out_esi), in_fswx, 0u, 0u, 0u, in_zf, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t25 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(6u));
     *out_edi = edi;
@@ -176,7 +180,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_ebx = 0u;
     *out_edi = t26;
-    t28 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (uint32_t)(xi_ld32(((uint32_t)(uintptr_t)(self)) + 8u))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 6u, 1u, 0u, edi, edx, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_edx));
+    t28 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(((uint32_t)(uintptr_t)(self)) + 8u)))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 6u, 1u, 0u, edi, edx, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_edx));
     if (xi_ld16(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)) + (76)) != 6u)
     {
         eax = t28;

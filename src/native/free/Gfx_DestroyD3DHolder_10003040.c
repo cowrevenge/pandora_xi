@@ -3,18 +3,18 @@
 #include "Gfx_DestroyD3DHolder_10003040.h"
 #include "Gfx_DestroyD3DHolder_noop_helper_100035a0.h"
 
-void Gfx_DestroyD3DHolder(uint32_t in_edx, uintptr_t *out_edx)
+void Gfx_DestroyD3DHolder(uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t ecx;
-    uint32_t edx;
-    uint32_t t1;
+    uintptr_t edx;
+    uintptr_t t1;
     if (g_103d3cbc != 0)
     {
         ecx = (uintptr_t)g_103d3cbc;
         *out_edx = in_edx;
         (Gfx_DestroyD3DHolder_noop_helper(), 0u);
-        t1 = (uint32_t)(*out_edx);
+        t1 = (*out_edx);
         if (g_103d3cbc != 0)
         {
             ecx = (uintptr_t)g_103d3cbc;
@@ -27,4 +27,4 @@ void Gfx_DestroyD3DHolder(uint32_t in_edx, uintptr_t *out_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Gfx_DestroyD3DHolder(a0, a1, a2) (XI_SP(a1) Gfx_DestroyD3DHolder((a0), (uintptr_t *)(uintptr_t)(a2)))
+#define Gfx_DestroyD3DHolder(a0, a1, a2) (XI_SP(a1) Gfx_DestroyD3DHolder((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

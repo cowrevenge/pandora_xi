@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b7c10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_102b7c10.h"
+#include "sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_step_102b9310.h"
 #include "sqshSuQuadMeshSubdivide_do_Normalize_102b93e0.h"
 
 void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x6b0u;
 double d10;
@@ -267,7 +270,7 @@ E_102b7db1:
 E_102b7dc2:
         xi_st32(pnx_sp0 + (-1648), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1576))));
         pnx_esp = pnx_sp0_src - 0x664u;
-        pnx_gcall_at(pnx_esp, 0x102b9310u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1576))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1644))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1576))));
+        sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_step(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576))), 0u, &pnx_callee_ecx, &pnx_callee_edx);
 E_102b7dcc:
         t28 = xi_ld32(pnx_sp0 + (-1600)) + 1u;
         xi_st32(pnx_sp0 + (-1600), (uint32_t)(t28));

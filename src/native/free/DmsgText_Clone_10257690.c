@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10257690.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_Clone_10257690.h"
+#include "DmsgText_ComputeTotalSize_10257600.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "DmsgText_Align4_102575b0.h"
 #include "DmsgText_GetCellData_10257570.h"
@@ -9,6 +10,9 @@
 
 uint32_t DmsgText_Clone(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 unsigned af;
@@ -62,7 +66,7 @@ unsigned af;
     }
 E_10257690:
     *out_edx = in_edx;
-    t1 = pnx_gcall_at(pnx_esp, 0x10257600u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-4))));
+    t1 = DmsgText_ComputeTotalSize(arg1, in_df, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = (*out_edx);
     t3 = arg_0x8;
     xi_st32(XI_PTR(unsigned char *, t3) + (0), (uint32_t)(t1));

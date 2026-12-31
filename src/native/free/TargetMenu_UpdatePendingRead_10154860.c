@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "TargetMenu_UpdatePendingRead_10154860.h"
 #include "TargetMenu_IndexOf_wrapper_shared_step_10154840.h"
-
-/* not converted yet: TextInputFiles_FileMngFindFileNumKind1 */
-#ifdef XI_JUDGE32
 #include "TextInputFiles_FileMngFindFileNumKind1_101c4a10.h"
-#ifdef XI_STACK
-#define TextInputFiles_FileMngFindFileNumKind1(sp, a0, a2, a3, a4) (TextInputFiles_FileMngFindFileNumKind1)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-#define TextInputFiles_FileMngFindFileNumKind1(sp, a0, a2, a3, a4) (TextInputFiles_FileMngFindFileNumKind1)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#endif
-#else
-extern void TextInputFiles_FileMngFindFileNumKind1(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define TextInputFiles_FileMngFindFileNumKind1(sp, ...) (TextInputFiles_FileMngFindFileNumKind1)(__VA_ARGS__)
-#endif
+
 /* not converted yet: Scene_GetTableValue */
 #ifdef XI_JUDGE32
 #include "Scene_GetTableValue_1025b580.h"
@@ -71,7 +60,7 @@ L_10154879:;
     t3 = Scene_GetTableValue(-24, 0x3fu, in_edx, out_edx);
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    t5 = (TextInputFiles_FileMngFindFileNumKind1(-24, g_10662dcc, t3, out_ecx, out_edx), 0u);
+    t5 = ((XI_AT(-24) TextInputFiles_FileMngFindFileNumKind1(g_10662dcc, t3, out_ecx, out_edx)), 0u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
@@ -82,7 +71,6 @@ L_101548bd:;
     return;
 }
 
-#undef TextInputFiles_FileMngFindFileNumKind1
 #undef Scene_GetTableValue
 
 /* the judge's shim includes this file and calls it with 32-bit words */

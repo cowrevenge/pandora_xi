@@ -1001,13 +1001,12 @@ E_10195ab0:
     }
     eax = ecx - 0x80u;
 E_10195abc:
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x10196020u + xi_ld8(XI_PTR(unsigned char *, 0x1019602cu + eax)) * 4u));
-    switch (t3 - XI_RD)
+    switch (eax)
     {
-    case 0x10195a0eu: goto L_10195a0e;
-    case 0x10195a44u: edx = xi_ld8(XI_PTR(unsigned char *, 0x1019602cu + eax)); goto L_10195a44;
-    case 0x10195acbu: edx = xi_ld8(XI_PTR(unsigned char *, 0x1019602cu + eax)); goto L_10195acb;
-    default: XI_TRAP(0x10195ac4u, "switch");
+    case 0: case 1: case 2: case 3: case 4: case 5: case 6: edx = 0u; goto L_10195acb;
+    case 9: case 10: case 11: case 12: case 13: case 14: case 15: edx = 1u; goto L_10195a44;
+    case 7: case 8: goto L_10195a0e;
+    default: XI_TRAP(0x195ac4u, "switch");
     }
     return 0;
 L_10195acb: ;

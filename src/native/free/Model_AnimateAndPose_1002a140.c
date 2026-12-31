@@ -278,7 +278,7 @@ L_1002a25b: ;
 L_1002a277: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(esi));
     pnx_esp = pnx_sp0_src - 0x24u;
-    t30 = MotionQueue_UpdateAllChannels(edi + 0x24u, XI_CAST(unsigned char *, esi), eax, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t30 = MotionQueue_UpdateAllChannels(0u, XI_CAST(unsigned char *, edi + 0x24u), eax, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t31 = (*out_edx);
     if ((uint8_t)t30 != 0u)
     {
@@ -399,12 +399,12 @@ L_1002a2ee: ;
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t44));
         xi_st32(pnx_sp0 + (-48), (uint32_t)(arg4));
         *out_edx = arg4;
-        (LookAt_8KzObjectFPfP6KzElemi_native(xi_ld32(pnx_sp0 + (-20)), XI_CAST(unsigned char *, arg4), t44, arg2 + 0x30u, 0u, ebp, ebx, edi, edx, esi, 0u, ebp, ebx, edi, esi, (pnx_esp - 0x10u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        (LookAt_8KzObjectFPfP6KzElemi_native(0u, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-20))), arg4, t44, 0u, ebp, ebx, edi, edx, esi, 0u, ebp, ebx, edi, esi, (pnx_esp - 0x10u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t45 = (*out_edx);
         t46 = arg_0x14;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t46));
         *out_edx = t45;
-        (Skel_ComposeFromBone(ebp, t46, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0x8u), t46, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (Skel_ComposeFromBone(0u, ebp, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0x8u), t46, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t47 = (*out_edx);
         edx = t47;
     }
@@ -422,7 +422,7 @@ L_1002a2ee: ;
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t48 = (skeleton_pose_compose(0u, XI_CAST(unsigned char *, ebp), arg2, 1u, 1u, XI_CAST(unsigned char *, ebp), ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x14u), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t48 = (skeleton_pose_compose(0u, XI_CAST(unsigned char *, ebp), arg2, 1u, 1u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, ebp)), ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x14u), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t49 = (*out_edx);
         eax = t48;
         edx = t49;

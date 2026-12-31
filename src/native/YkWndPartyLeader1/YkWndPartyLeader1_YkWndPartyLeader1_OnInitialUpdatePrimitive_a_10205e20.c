@@ -16,6 +16,18 @@
 extern void CTkMenuCtrlData_SetButtonHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_SetButtonHelpString(sp, ...) (CTkMenuCtrlData_SetButtonHelpString)(__VA_ARGS__)
 #endif
+/* not converted yet: StringPageDestroyAll */
+#ifdef XI_JUDGE32
+#include "StringPageDestroyAll_10152f20.h"
+#ifdef XI_STACK
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
+#endif
 /* not converted yet: get_font_by_index */
 #ifdef XI_JUDGE32
 #include "get_font_by_index_101c8c30.h"
@@ -43,6 +55,9 @@ uintptr_t YkWndPartyLeader1_YkWndPartyLeader1_OnInitialUpdatePrimitive_a(uint32_
 #else
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -62,7 +77,7 @@ uintptr_t YkWndPartyLeader1_YkWndPartyLeader1_OnInitialUpdatePrimitive_a(uint32_
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    struct o_n17121 **t7;
+    struct o_n18499 **t7;
     uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
@@ -108,7 +123,7 @@ E_10205e20:;
     E_10205e31:;
         *out_eax = eax;
         *out_edx = edx;
-        t7 = (get_font_by_index(1u, out_eax), ((struct o_n17121 **)(*out_eax)));
+        t7 = (get_font_by_index(1u, out_eax), ((struct o_n18499 **)(*out_eax)));
         t8 = (*out_edx);
         t9 = (*t7)->f_408;
         *out_eax = (uintptr_t)(*t7);
@@ -119,7 +134,7 @@ E_10205e20:;
         t13 = (*out_ecx);
         t14 = (*out_edx);
         *out_edx = t14;
-        t15 = XI_CALL_AT(-4, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0xc2u);
+        t15 = StringPageDestroyAll(-4, 0u, 0xc2u, 0u, 9u, 0xc2u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t16 = (*out_edx);
         *out_edx = t16;
         t17 = (CTkMenuCtrlData_SetButtonHelpString(-16, (uintptr_t)self->f_8, 3u, t15, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_edx), (*out_eax));
@@ -134,6 +149,7 @@ E_10205e68:;
 }
 
 #undef CTkMenuCtrlData_SetButtonHelpString
+#undef StringPageDestroyAll
 #undef get_font_by_index
 #undef YkWndPartySubA_OnInitialUpdatePrimitive
 #undef l_4

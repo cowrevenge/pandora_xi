@@ -62,7 +62,7 @@ L_102ed48b:;
 E_102ed48b:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return ((uint32_t)arg1->f_18c & 0xffffff00u) | ((struct o_101ce7a0_v321 *)arg1->f_18c)->f_11;
+    return ((uint32_t)arg1->f_18c & 0xffffff00u) | ((struct o_101ce7a0_v320 *)arg1->f_18c)->f_11;
     return eax;
 }
 

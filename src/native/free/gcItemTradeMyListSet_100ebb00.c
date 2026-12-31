@@ -1,11 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ebb00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcItemTradeMyListSet_100ebb00.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "enQueSet_100ddd20.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 #include "ntSysChatPrint_100d9b20.h"
 
 uint32_t gcItemTradeMyListSet(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -90,7 +95,7 @@ E_100ebb50:
     *out_ecx = ecx;
     *out_edx = (uint8_t)arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x80u);
+    t1 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x80u, 0u, pnx_esp, 9u, 0x80u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ebx = arg1;
@@ -108,7 +113,7 @@ E_100ebb73:
     xi_st16(XI_PTR(unsigned char *, eax) + (8), (uint16_t)((uint16_t)t7));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t9 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0xcu, 0u);
+    t9 = enQueSet(eax, 0xcu, 0u, &pnx_callee_edx);
     *out_ebx = in_ebx;
     return (t9 & 0xffffff00u) | 1u;
     return eax;

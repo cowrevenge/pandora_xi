@@ -1,8 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c70d0 */
 #define XI_TYPED
 #include "album_do_dtor_101c70d0.h"
-#include "YkBitmap_dtor_101c6c90.h"
 
+/* not converted yet: YkBitmap_dtor */
+#ifdef XI_JUDGE32
+#include "YkBitmap_dtor_101c6c90.h"
+#define YkBitmap_dtor(a0, a1, a2) (YkBitmap_dtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void YkBitmap_dtor(uintptr_t, uintptr_t, uintptr_t *);
+#endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -78,7 +84,7 @@ E_101c70d8:;
 E_101c70dd:;
     *out_eax = arg1;
     *out_edx = arg2;
-    t1 = (YkBitmap_dtor((struct o_101c6c90_0 *)self, arg1, out_eax), ((struct o_10003710_t3 *)(*out_eax)));
+    t1 = (YkBitmap_dtor((uintptr_t)self, arg1, out_eax), ((struct o_10003710_t3 *)(*out_eax)));
     t2 = (*out_edx);
     if (t1 != 0)
     {
@@ -110,6 +116,7 @@ E_101c7126:;
     return (uint32_t)eax;
 }
 
+#undef YkBitmap_dtor
 #undef fn_10312031
 
 /* the judge's shim includes this file and calls it with 32-bit words */

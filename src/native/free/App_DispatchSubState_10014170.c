@@ -1,73 +1,100 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10014170.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10014170 */
+#define XI_TYPED
 #include "App_DispatchSubState_10014170.h"
 #include "App_SubStateAdvance_100142a0.h"
 #include "App_SubStateInitCamera_10014200.h"
-#include "CAtelIdleTask_ctor_100142b0.h"
-#include "Game_InGameSubState0_100141c0.h"
 #include "WinMain_RunStepThenLoadAll_10014350.h"
 
-uint32_t App_DispatchSubState(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: Game_InGameSubState0 */
+#ifdef XI_JUDGE32
+#include "Game_InGameSubState0_100141c0.h"
+#ifdef XI_STACK
+#define Game_InGameSubState0(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(Game_InGameSubState0)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
+#else
+#define Game_InGameSubState0(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(Game_InGameSubState0)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
+#endif
+#else
+extern uintptr_t Game_InGameSubState0(uintptr_t, uintptr_t, uintptr_t *);
+#define Game_InGameSubState0(sp, ...) (Game_InGameSubState0)(__VA_ARGS__)
+#endif
+/* not converted yet: CAtelIdleTask_ctor */
+#ifdef XI_JUDGE32
+#include "CAtelIdleTask_ctor_100142b0.h"
+#ifdef XI_STACK
+#define CAtelIdleTask_ctor(sp, a0, a1, a2, a3, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CAtelIdleTask_ctor)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define CAtelIdleTask_ctor(sp, a0, a1, a2, a3, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CAtelIdleTask_ctor)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t CAtelIdleTask_ctor(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CAtelIdleTask_ctor(sp, ...) (CAtelIdleTask_ctor)(__VA_ARGS__)
+#endif
+uint32_t App_DispatchSubState(struct o_100139e0_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    if ((uint32_t)(int16_t)xi_ld16(self + (4)) > 4u)
+    if (((uint32_t)((int16_t)self->f_4_2)) > 4u)
     {
-        eax = (uint32_t)(int16_t)xi_ld16(self + (4));
+        eax = (uint32_t)((int16_t)self->f_4_2);
         goto L_10014185;
     }
-    eax = (uint32_t)(int16_t)xi_ld16(self + (4));
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x100141acu + eax * 4u));
-    switch (t1 - XI_RD)
+    eax = (uint32_t)((int16_t)self->f_4_2);
+    switch ((uint32_t)eax)
     {
-    case 0x10014180u: goto L_10014180;
-    case 0x10014188u: goto L_10014188;
-    case 0x10014190u: goto L_10014190;
-    case 0x10014198u: goto L_10014198;
-    case 0x100141a0u: goto L_100141a0;
-    default: XI_TRAP(0x10014179u, "switch");
+        case 0:
+            goto L_10014180;
+        case 1:
+            goto L_10014188;
+        case 2:
+            goto L_10014190;
+        case 3:
+            goto L_10014198;
+        case 4:
+            goto L_100141a0;
+        default:
+            XI_TRAP(0x014179u, "switch");
     }
     return 0;
-L_10014180: ;
+L_10014180:;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = (uint32_t)(uintptr_t)(Game_InGameSubState0((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
+    t6 = ((uint32_t)Game_InGameSubState0(-4, (uintptr_t)self, (*out_edx), out_edx));
     eax = t6;
-L_10014185: ;
-    return eax & 0xffffff00u;
-L_10014188: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (uint32_t)(uintptr_t)((App_SubStateInitCamera((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+L_10014185:;
+    return ((uint32_t)eax) & 0xffffff00u;
+L_10014188:;
+    t5 = ((XI_AT(-4) App_SubStateInitCamera((struct o_10014200_0 *)self, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     return t5 & 0xffffff00u;
-L_10014190: ;
+L_10014190:;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (App_SubStateAdvance(out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t4 = (App_SubStateAdvance(out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     return t4 & 0xffffff00u;
-L_10014198: ;
+L_10014198:;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = CAtelIdleTask_ctor(0u, (*out_edx), 0u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = ((uint32_t)CAtelIdleTask_ctor(-4, 0x0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     return t3 & 0xffffff00u;
-L_100141a0: ;
+L_100141a0:;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (WinMain_RunStepThenLoadAll(0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    if ((uint8_t)t2 == 0u)
+    t2 = ((XI_AT(-4) WinMain_RunStepThenLoadAll(0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    if (((uint8_t)t2) == 0u)
     {
         eax = t2;
         goto L_10014185;
     }
     eax = t2;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+#undef Game_InGameSubState0
+#undef CAtelIdleTask_ctor
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define App_DispatchSubState(a0, a1, a2, a3) (XI_SP(a1) App_DispatchSubState((struct o_100139e0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

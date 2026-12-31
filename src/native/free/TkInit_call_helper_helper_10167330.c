@@ -5,7 +5,7 @@
 
 void TkInit_call_helper_helper(struct o_10167330_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    (rect_clear((struct o_101eaec0_v166 *)param_1), 0u);
+    (rect_clear((struct o_10257880_0 *)param_1), 0u);
     *out_eax = (uintptr_t)param_1;
     return;
 }

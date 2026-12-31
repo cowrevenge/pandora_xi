@@ -15,28 +15,28 @@ void CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines(struct o_10162e00_0
     {
         goto L_10162e37;
     }
-    self->f_4e = (uint16_t)((uint16_t)arg1);
+    self->f_4e_2 = (uint16_t)((uint16_t)arg1);
 L_10162e3d:;
-    if (((int16_t)((uintptr_t)self->f_4e)) < ((int16_t)((uintptr_t)self->f_50)))
+    if (((int16_t)((uintptr_t)self->f_4e_2)) < ((int16_t)((uintptr_t)self->f_50_2)))
     {
-        eax = ((uint32_t)in_eax & 0xffff0000u) | self->f_4e;
+        eax = ((uint32_t)in_eax & 0xffff0000u) | self->f_4e_2;
         edx = in_edx;
         goto L_10162e4e;
     }
-    eax = ((uint32_t)in_eax & 0xffff0000u) | self->f_4e;
-    if (self->f_58 != 0u)
+    eax = ((uint32_t)in_eax & 0xffff0000u) | self->f_4e_2;
+    if (self->f_58_1 != 0u)
     {
-        edx = ((uint32_t)in_edx & 0xffffff00u) | self->f_58;
+        edx = ((uint32_t)in_edx & 0xffffff00u) | self->f_58_1;
         goto L_10162e52;
     }
-    edx = ((uint32_t)in_edx & 0xffffff00u) | self->f_58;
+    edx = ((uint32_t)in_edx & 0xffffff00u) | self->f_58_1;
 L_10162e4e:;
-    self->f_50 = (uint16_t)((uint16_t)eax);
+    self->f_50_2 = (uint16_t)((uint16_t)eax);
 L_10162e52:;
     (CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162ef0_0 *)self), 0u);
     return;
 L_10162e37:;
-    self->f_4e = (uint16_t)0x18u;
+    self->f_4e_2 = (uint16_t)0x18u;
     goto L_10162e3d;
 }
 

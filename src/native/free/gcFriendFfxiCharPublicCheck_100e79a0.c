@@ -4,7 +4,7 @@
 
 uint32_t gcFriendFfxiCharPublicCheck(uintptr_t arg1)
 {
-    if ((((struct o_100e79a0_0 *)arg1)->f_b0 & 0x40u) != 0u)
+    if ((((struct o_100e79a0_0 *)arg1)->f_b0_1 & 0x40u) != 0u)
     {
         goto L_100e79b0;
     }

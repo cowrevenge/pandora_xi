@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101202d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_shape_sheet_remove_101202d0.h"
+#include "fn_10312980_10312980.h"
 #include "CTkMenuData_GetFrame_1011b310.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
@@ -200,7 +201,7 @@ E_1012035f:
                                 *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
                                 t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
                             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-                                t14 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t13), 0x10u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))));
+                                t14 = fn_10312980(t12, t13, 0x10u, 0u);
                                 t15 = (*out_edx);
                                 if (t14 == 0u)
                                 {

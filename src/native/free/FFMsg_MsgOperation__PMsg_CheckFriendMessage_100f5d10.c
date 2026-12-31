@@ -487,15 +487,15 @@ E_100f5d97:;
                 else
                 {
                 E_100f5ddf:;
-                    if (!(((struct o_100f5250_v327 *)esi)->f_98 & 1u))
+                    if (!(((struct o_100f5250_v326 *)esi)->f_98 & 1u))
                     {
-                        eax = ((struct o_100f5250_v327 *)esi)->f_98 & 1u;
-                        ecx = ((struct o_100f5250_v327 *)esi)->f_9c;
+                        eax = ((struct o_100f5250_v326 *)esi)->f_98 & 1u;
+                        ecx = ((struct o_100f5250_v326 *)esi)->f_9c;
                         edx = 0u;
                     }
                     else
                     {
-                        ecx = ((struct o_100f5250_v327 *)esi)->f_9c;
+                        ecx = ((struct o_100f5250_v326 *)esi)->f_9c;
                     E_100f5df4:;
                         if ((((uint32_t)ecx >> 0xdu) & 0x3fu) != ((uint8_t)l_c))
                         {

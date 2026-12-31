@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "game_in_file_sqmoMixerMotion_b_shared_step_a_1027d0d0.h"
 
-void game_in_file_sqmoMixerMotion_b_shared_step_a(struct o_1000f790_1 *param_1, struct o_1027d0a0_1 *param_2, uintptr_t param_3)
+void game_in_file_sqmoMixerMotion_b_shared_step_a(struct o_10033220_1 *param_1, struct o_1027d0d0_1 *param_2, uintptr_t param_3)
 {
     param_1->f_0 = param_2->a_0[(int32_t)((uint32_t)param_3)];
     param_1->f_4 = param_2->a_4[(int32_t)((uint32_t)param_3)];
@@ -12,4 +12,4 @@ void game_in_file_sqmoMixerMotion_b_shared_step_a(struct o_1000f790_1 *param_1, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_in_file_sqmoMixerMotion_b_shared_step_a(a0, a1, a2) game_in_file_sqmoMixerMotion_b_shared_step_a((struct o_1000f790_1 *)(uintptr_t)(a0), (struct o_1027d0a0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
+#define game_in_file_sqmoMixerMotion_b_shared_step_a(a0, a1, a2) game_in_file_sqmoMixerMotion_b_shared_step_a((struct o_10033220_1 *)(uintptr_t)(a0), (struct o_1027d0d0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

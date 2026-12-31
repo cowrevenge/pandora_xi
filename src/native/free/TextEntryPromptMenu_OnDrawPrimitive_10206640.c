@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10206640.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextEntryPromptMenu_OnDrawPrimitive_10206640.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "mojishadow_10129f00.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "Font_MeasureText_1011cf70.h"
 #include "YkWndPasswd_OnDrawPrimitive_10206740.h"
@@ -8,6 +10,9 @@
 
 uint32_t TextEntryPromptMenu_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st[8] = {0.0};
@@ -87,7 +92,7 @@ E_10206682:
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x98u;
-    t3 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xbu, (uint32_t)(uintptr_t)(ecx));
+    t3 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), ecx, 0u, pnx_esp, 0xbu, ecx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t4 = (*out_ecx);
     xi_st32(pnx_sp0 + (-156), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
@@ -113,7 +118,7 @@ E_10206682:
     t11 = (uint32_t)(int16_t)(t8 + 4u);
     xi_st32(pnx_sp0 + (-188), (uint32_t)(t11));
     pnx_esp = pnx_sp0_src - 0x90u;
-    pnx_gcall_at(pnx_esp, 0x10129f00u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), 0u, 0x80808080u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), 0u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-156))), 0u, (uint32_t)(uintptr_t)(in_edi));
+    mojishadow(t11, t10, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0u, 0x80808080u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     esi = t7;
 L_10206712: ;
 E_10206712:

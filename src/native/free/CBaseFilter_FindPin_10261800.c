@@ -3,7 +3,7 @@
 #include "CBaseFilter_FindPin_10261800.h"
 #include "wide_string_compare_102660f0.h"
 
-uint32_t CBaseFilter_FindPin(uint32_t pnx_entry, void *self, uintptr_t arg2, uintptr_t *arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t machine_ebp, uintptr_t machine_ebx, struct o_10261800_12 *machine_edi, struct o_100108b0_v477 **machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CBaseFilter_FindPin(uint32_t pnx_entry, void *self, uintptr_t arg2, uintptr_t *arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t machine_ebp, uintptr_t machine_ebx, struct o_10261800_12 *machine_edi, struct o_10161200_4 **machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -55,10 +55,10 @@ uint32_t CBaseFilter_FindPin(uint32_t pnx_entry, void *self, uintptr_t arg2, uin
     uintptr_t t2;
     struct o_10261800_15 *t3;
     uint32_t t4;
-    struct o_100108b0_v477 *t5;
+    struct o_10161200_4 *t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct o_100108b0_v477 *t8;
+    struct o_10161200_4 *t8;
     struct o_10261800_v81 *t9;
     switch (pnx_entry)
     {
@@ -172,9 +172,9 @@ E_10261800:;
         XI_CALL_AT(-32, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
         t4 = (uint32_t)(*out_edx);
         l_4 = 0u;
-        *out_eax = (uintptr_t)((struct o_n17201 *)((unsigned char *)t3 - XI_BY(12, 16)))->f_0;
-        t5 = ((struct o_n17201 *)((unsigned char *)t3 - XI_BY(12, 16)))->f_0;
-        t6 = XI_CALL_AT(-32, (uintptr_t)t5->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n17201 *)((unsigned char *)t3 - XI_BY(12, 16)))));
+        *out_eax = (uintptr_t)((struct o_n18587 *)((unsigned char *)t3 - XI_BY(12, 16)))->f_0;
+        t5 = ((struct o_n18587 *)((unsigned char *)t3 - XI_BY(12, 16)))->f_0;
+        t6 = XI_CALL_AT(-32, (uintptr_t)t5->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n18587 *)((unsigned char *)t3 - XI_BY(12, 16)))));
         t7 = (uintptr_t)((void *)(*out_ecx));
         arg_0x4 = t6;
         if (((int32_t)t6) <= 0)
@@ -187,14 +187,14 @@ E_10261800:;
         eax = t6;
         ebx = 0u;
         ebp = t2;
-        esi = (uintptr_t)(((struct o_n17201 *)((unsigned char *)t3 - XI_BY(12, 16))));
+        esi = (uintptr_t)(((struct o_n18587 *)((unsigned char *)t3 - XI_BY(12, 16))));
     L_10261854:;
     E_10261854:;
         l_24 = ebx;
         *out_eax = eax;
-        *out_edx = (uintptr_t)(*((struct o_100108b0_v477 **)esi));
-        t8 = *((struct o_100108b0_v477 **)esi);
-        t9 = (struct o_10261800_v81 *)((struct o_10261800_v81 *)(XI_CALL_AT(-32, (uintptr_t)t8->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v477 **)esi), (uintptr_t)ebx)));
+        *out_edx = (uintptr_t)(*((struct o_10161200_4 **)esi));
+        t8 = *((struct o_10161200_4 **)esi);
+        t9 = (struct o_10261800_v81 *)((struct o_10261800_v81 *)(XI_CALL_AT(-32, (uintptr_t)t8->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10161200_4 **)esi), (uintptr_t)ebx)));
         t10 = (*out_edx);
         l_24 = arg2;
         t11 = t9->f_14;
@@ -287,4 +287,4 @@ E_102618a4:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseFilter_FindPin(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a14) CBaseFilter_FindPin(((a0) == 0x10261824u ? 1u : (a0) == 0x1026182bu ? 2u : (a0) == 0x10261854u ? 3u : (a0) == 0x10261870u ? 4u : (a0) == 0x10261879u ? 5u : (a0) == 0x1026188fu ? 6u : (a0) == 0x102618a4u ? 7u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (struct o_10261800_12 *)(uintptr_t)(a12), (struct o_100108b0_v477 **)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))
+#define CBaseFilter_FindPin(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a14) CBaseFilter_FindPin(((a0) == 0x10261824u ? 1u : (a0) == 0x1026182bu ? 2u : (a0) == 0x10261854u ? 3u : (a0) == 0x10261870u ? 4u : (a0) == 0x10261879u ? 5u : (a0) == 0x1026188fu ? 6u : (a0) == 0x102618a4u ? 7u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (struct o_10261800_12 *)(uintptr_t)(a12), (struct o_10161200_4 **)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))

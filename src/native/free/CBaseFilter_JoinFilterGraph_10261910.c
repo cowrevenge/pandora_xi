@@ -5,7 +5,7 @@
 #include "operator_delete_10311bf0.h"
 #include "wide_string_length_102661a0.h"
 
-uint32_t CBaseFilter_JoinFilterGraph(uint32_t pnx_entry, void *self, uint32_t **arg2, uintptr_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, struct o_10261910_10 *machine_ebx, uintptr_t machine_edi, struct o_100030c0_v5 ***machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CBaseFilter_JoinFilterGraph(uint32_t pnx_entry, void *self, uint32_t **arg2, uintptr_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, struct o_10261910_10 *machine_ebx, uintptr_t machine_edi, struct o_100030c0_v14 ***machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -38,7 +38,7 @@ uint32_t CBaseFilter_JoinFilterGraph(uint32_t pnx_entry, void *self, uint32_t **
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
-    struct o_100030c0_v5 *t10;
+    struct o_100030c0_v14 *t10;
     uintptr_t t11;
     uintptr_t t12;
     uint32_t t13;
@@ -258,10 +258,10 @@ E_1026193f:;
         if (((int32_t)eax) >= 0)
         {
         E_10261964:;
-            l_20 = (uintptr_t)(*((struct o_100030c0_v5 ***)esi));
-            *out_edx = (uintptr_t)(*(*((struct o_100030c0_v5 ***)esi)));
-            t10 = *(*((struct o_100030c0_v5 ***)esi));
-            *out_eax = XI_CALL_AT(-28, (uintptr_t)t10->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(*((struct o_100030c0_v5 ***)esi)));
+            l_20 = (uintptr_t)(*((struct o_100030c0_v14 ***)esi));
+            *out_edx = (uintptr_t)(*(*((struct o_100030c0_v14 ***)esi)));
+            t10 = *(*((struct o_100030c0_v14 ***)esi));
+            *out_eax = XI_CALL_AT(-28, (uintptr_t)t10->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(*((struct o_100030c0_v14 ***)esi)));
             t11 = (*out_ecx);
             t12 = (*out_edx);
             ecx = t11;
@@ -370,4 +370,4 @@ E_102619cb:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseFilter_JoinFilterGraph(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a13) CBaseFilter_JoinFilterGraph(((a0) == 0x1026193fu ? 1u : (a0) == 0x10261952u ? 2u : (a0) == 0x10261960u ? 3u : (a0) == 0x10261964u ? 4u : (a0) == 0x1026196cu ? 5u : (a0) == 0x1026196eu ? 6u : (a0) == 0x10261975u ? 7u : (a0) == 0x1026197cu ? 8u : (a0) == 0x10261982u ? 9u : (a0) == 0x1026198cu ? 10u : (a0) == 0x10261994u ? 11u : (a0) == 0x1026199au ? 12u : (a0) == 0x102619a4u ? 13u : (a0) == 0x102619aeu ? 14u : (a0) == 0x102619c0u ? 15u : (a0) == 0x102619c4u ? 16u : (a0) == 0x102619cbu ? 17u : 0u), (void *)(uintptr_t)(a1), (uint32_t **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (struct o_10261910_10 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (struct o_100030c0_v5 ***)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define CBaseFilter_JoinFilterGraph(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a13) CBaseFilter_JoinFilterGraph(((a0) == 0x1026193fu ? 1u : (a0) == 0x10261952u ? 2u : (a0) == 0x10261960u ? 3u : (a0) == 0x10261964u ? 4u : (a0) == 0x1026196cu ? 5u : (a0) == 0x1026196eu ? 6u : (a0) == 0x10261975u ? 7u : (a0) == 0x1026197cu ? 8u : (a0) == 0x10261982u ? 9u : (a0) == 0x1026198cu ? 10u : (a0) == 0x10261994u ? 11u : (a0) == 0x1026199au ? 12u : (a0) == 0x102619a4u ? 13u : (a0) == 0x102619aeu ? 14u : (a0) == 0x102619c0u ? 15u : (a0) == 0x102619c4u ? 16u : (a0) == 0x102619cbu ? 17u : 0u), (void *)(uintptr_t)(a1), (uint32_t **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (struct o_10261910_10 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (struct o_100030c0_v14 ***)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

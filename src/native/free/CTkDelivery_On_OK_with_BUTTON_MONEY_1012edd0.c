@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012edd0 */
 #define XI_TYPED
 #include "CTkDelivery_On_OK_with_BUTTON_MONEY_1012edd0.h"
+#include "CTkMoneyCtrl_Open_10140d90.h"
 
 /* not converted yet: CTkMoneyCtrl_fn_10037b90 */
 #ifdef XI_JUDGE32
@@ -38,19 +39,7 @@ extern uintptr_t YmSePlayBeep(uintptr_t, uintptr_t, uintptr_t, double *, unsigne
 extern uintptr_t CTkMenuCtrlData_SetCursol(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_SetCursol(sp, ...) (CTkMenuCtrlData_SetCursol)(__VA_ARGS__)
 #endif
-/* not converted yet: CTkMoneyCtrl_Open */
-#ifdef XI_JUDGE32
-#include "CTkMoneyCtrl_Open_10140d90.h"
-#ifdef XI_STACK
-#define CTkMoneyCtrl_Open(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13) (CTkMoneyCtrl_Open)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#else
-#define CTkMoneyCtrl_Open(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13) (CTkMoneyCtrl_Open)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#endif
-#else
-extern void CTkMoneyCtrl_Open(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMoneyCtrl_Open(sp, ...) (CTkMoneyCtrl_Open)(__VA_ARGS__)
-#endif
-void CTkDelivery_On_OK_with_BUTTON_MONEY(struct o_1012edd0_0 *self, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CTkDelivery_On_OK_with_BUTTON_MONEY(struct o_1012edd0_0 *self, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -123,7 +112,7 @@ L_1012ee12:;
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = g_1057824c;
-    t4 = (CTkMoneyCtrl_Open(-24, t3, 0u, 0u, (uintptr_t)c_1012ed80, 0u, in_ebx, in_edi, in_esi, in_zf, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+    t4 = ((XI_AT(-24) CTkMoneyCtrl_Open((struct o_10140d90_0 *)t3, 0u, 0u, (uintptr_t)c_1012ed80, 0u, in_ebx, in_edi, in_esi, (uint32_t)in_zf, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     self->f_1b4 = (uint16_t)0xau;
@@ -138,7 +127,6 @@ L_1012ee4d:;
 #undef CTkMoneyCtrl_fn_10037b90
 #undef YmSePlayBeep
 #undef CTkMenuCtrlData_SetCursol
-#undef CTkMoneyCtrl_Open
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDelivery_On_OK_with_BUTTON_MONEY(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a12) CTkDelivery_On_OK_with_BUTTON_MONEY((struct o_1012edd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define CTkDelivery_On_OK_with_BUTTON_MONEY(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a12) CTkDelivery_On_OK_with_BUTTON_MONEY((struct o_1012edd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

@@ -169,7 +169,7 @@ E_100850dc:
     {
     case 0x100850ebu: goto L_100850eb;
     case 0x1008510eu: goto L_1008510e;
-    default: XI_TRAP(0x100850e4u, "switch");
+    default: XI_TRAP(0x0850e4u, "switch");
     }
     return 0;
 L_100850eb: ;
@@ -268,7 +268,7 @@ E_1008516f:
     {
     case 0x1008517eu: goto L_1008517e;
     case 0x10085199u: goto L_10085199;
-    default: XI_TRAP(0x10085177u, "switch");
+    default: XI_TRAP(0x085177u, "switch");
     }
     return 0;
 L_1008517e: ;

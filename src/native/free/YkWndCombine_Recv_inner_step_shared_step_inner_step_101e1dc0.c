@@ -12,7 +12,7 @@ void YkWndCombine_Recv_inner_step_shared_step_inner_step(struct o_101e1dc0_0 *pa
     *out_edi = (*out_ecx);
     uintptr_t this_00;
     struct o_101e1dc0_v13 *iVar1;
-    this_00 = (uintptr_t)((struct o_n17073 *)YkWndCombine_do_game_get_member_indirect_b_shared_step_a((struct o_101e1d00_0 *)param_1));
+    this_00 = (uintptr_t)((struct o_n18446 *)YkWndCombine_do_game_get_member_indirect_b_shared_step_a((struct o_101e1d00_0 *)param_1));
     if (this_00 == 0)
     {
         this_00 = (uintptr_t)param_1->f_0;

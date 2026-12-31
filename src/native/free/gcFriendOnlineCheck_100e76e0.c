@@ -5,7 +5,7 @@
 void gcFriendOnlineCheck(struct o_100e7680_0 *param_1, uintptr_t *out_eax)
 {
     uint32_t uVar1;
-    uVar1 = (uint32_t)((uint32_t)(((uint32_t)param_1->a_0[0].f_8 >> 0xd) & 7));
+    uVar1 = (uint32_t)((uint32_t)(((uint32_t)param_1->f_8 >> 0xd) & 7));
     if ((uVar1 == 0) || (3 < uVar1))
     {
         *out_eax = 0;

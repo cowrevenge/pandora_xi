@@ -21,9 +21,9 @@ uintptr_t CBaseFilter_StreamTime(struct o_10261730_0 *self, struct o_10056160_v5
     }
     return 0x80040213u;
 L_10261745:;
-    *out_eax = (uintptr_t)((struct o_n16295 **)eax);
+    *out_eax = (uintptr_t)((struct o_n17444 **)eax);
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(-8, (uintptr_t)(*((struct o_n16295 **)eax))->f_c, 0x10u, (uintptr_t)(*((struct o_n16295 **)eax)), (uintptr_t)in_edx, (uintptr_t)((struct o_n16295 **)eax), 2u, (uintptr_t)((struct o_n16295 **)eax), (uintptr_t)arg1);
+    t1 = XI_CALL_AT(-8, (uintptr_t)(*((struct o_n17444 **)eax))->f_c, 0x10u, (uintptr_t)(*((struct o_n17444 **)eax)), (uintptr_t)in_edx, (uintptr_t)((struct o_n17444 **)eax), 2u, (uintptr_t)((struct o_n17444 **)eax), (uintptr_t)arg1);
     t2 = (uint32_t)(*out_edx);
     if (((int32_t)t1) < 0)
     {

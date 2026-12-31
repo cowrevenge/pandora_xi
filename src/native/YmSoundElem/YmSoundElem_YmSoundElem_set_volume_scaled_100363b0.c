@@ -1,52 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100363b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100363b0 */
+#define XI_TYPED
 #include "YmSoundElem_YmSoundElem_set_volume_scaled_100363b0.h"
 #include "SoundVolume_SetVolumeVector_10036f50.h"
-#include "free_ftol_10311c6c_10311c6c.h"
 
-void YmSoundElem_YmSoundElem_set_volume_scaled(struct YmSoundElem *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
+#include "free_ftol_10311c6c_10311c6c.h"
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+void YmSoundElem_YmSoundElem_set_volume_scaled(struct o_100363b0_0 *self, struct o_1000f790_1 *arg1, uint32_t arg2, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d1;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t t2;
+    XI_ENTER
+    double d1;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
-    d1 = xi_fr(pnx_fcw, (double)(int32_t)arg2 * (double)(XI_GLOBAL(float, 0x10351704u)));
+    uintptr_t t6;
+    d1 = xi_fr(pnx_fcw, ((double)((int32_t)arg2)) * ((double)g_10351704));
     xi_fpush(pnx_st, pnx_top, d1);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-    self->field_0x1c0 = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)));
-;
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    self->field_0x1c4 = (uint32_t)(t3);
-;
-    t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
-    self->field_0x1c8 = (uint32_t)(t4);
-;
-    t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
-    self->field_0x1bc = (uint16_t)((uint16_t)t2);
-;
-    self->field_0x1cc = (uint32_t)(t5);
-;
-    if ((self->field_0x104) != 0u)
+    t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
+    self->f_1c0 = arg1->f_0;
+    t3 = arg1->f_4;
+    self->f_1c4 = t3;
+    t4 = arg1->f_8;
+    self->f_1c8 = t4;
+    t5 = arg1->f_c;
+    self->f_1bc = (uint16_t)((uint16_t)t2);
+    self->f_1cc = t5;
+    if (self->f_104 != 0)
     {
         eax = t2;
-        ecx = (self->field_0x104);
-        if (xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) != 0u)
+        ecx = (uintptr_t)self->f_104;
+        if (((struct o_100363b0_v10 *)ecx)->f_0 != 0)
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-            pnx_esp = pnx_sp0_src - 0xcu;
-            t6 = SoundVolume_SetVolumeVector(XI_CAST(unsigned char *, ecx), arg1, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
-            self->field_0x1e0 = (uint32_t)(t6);
-;
+            ecx = (uintptr_t)((struct o_100363b0_v10 *)ecx)->f_0;
+            t6 = (XI_AT(-24) SoundVolume_SetVolumeVector((struct o_10036f50_0 *)((struct o_100363b0_v12 *)ecx), (struct o_10001e70_v183 *)arg1, eax, (*out_edx), out_edx));
+            self->f_1e0 = t6;
         }
     }
-    self->field_0x1e4 = (uint32_t)(0x40400000u);
-;
+    self->f_1e4 = 0x40400000u;
     return;
 }
+
+#undef free_ftol_10311c6c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSoundElem_YmSoundElem_set_volume_scaled(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a4) YmSoundElem_YmSoundElem_set_volume_scaled((struct o_100363b0_0 *)(uintptr_t)(a0), (struct o_1000f790_1 *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

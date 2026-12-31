@@ -2,37 +2,37 @@
 #define XI_TYPED
 #include "free_abstract_cw_10311d30_10311d30.h"
 
-void free_abstract_cw_10311d30(uint32_t param_1, uintptr_t *out_eax)
+void free_abstract_cw_10311d30(uintptr_t param_1, uintptr_t *out_eax)
 {
     *out_eax = 0u;
     uint32_t uVar1;
     uint32_t uVar2;
     uVar1 = 0;
-    if ((param_1 & 1) != 0)
+    if (((uint32_t)param_1 & 1) != 0)
     {
         uVar1 = 0x10;
     }
-    if ((param_1 & 4) != 0)
+    if (((uint32_t)param_1 & 4) != 0)
     {
         uVar1 = uVar1 | 8;
     }
-    if ((param_1 & 8) != 0)
+    if (((uint32_t)param_1 & 8) != 0)
     {
         uVar1 = uVar1 | 4;
     }
-    if ((param_1 & 0x10) != 0)
+    if (((uint32_t)param_1 & 0x10) != 0)
     {
         uVar1 = uVar1 | 2;
     }
-    if ((param_1 & 0x20) != 0)
+    if (((uint32_t)param_1 & 0x20) != 0)
     {
         uVar1 = uVar1 | 1;
     }
-    if ((param_1 & 2) != 0)
+    if (((uint32_t)param_1 & 2) != 0)
     {
         uVar1 = uVar1 | 0x80000;
     }
-    uVar2 = param_1 & 0xc00;
+    uVar2 = (uint32_t)param_1 & 0xc00;
     if (uVar2 != 0)
     {
         if (uVar2 == 0x400)
@@ -54,18 +54,18 @@ void free_abstract_cw_10311d30(uint32_t param_1, uintptr_t *out_eax)
             }
         }
     }
-    if ((param_1 & 0x300) == 0)
+    if (((uint32_t)param_1 & 0x300) == 0)
     {
         uVar1 = uVar1 | 0x20000;
     }
     else
     {
-        if ((param_1 & 0x300) == 0x200)
+        if (((uint32_t)param_1 & 0x300) == 0x200)
         {
             uVar1 = uVar1 | 0x10000;
         }
     }
-    if ((param_1 & 0x1000) != 0)
+    if (((uint32_t)param_1 & 0x1000) != 0)
     {
         uVar1 = uVar1 | 0x40000;
     }
@@ -74,4 +74,4 @@ void free_abstract_cw_10311d30(uint32_t param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_abstract_cw_10311d30(a0, a1) free_abstract_cw_10311d30((a0), (uintptr_t *)(uintptr_t)(a1))
+#define free_abstract_cw_10311d30(a0, a1) free_abstract_cw_10311d30((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

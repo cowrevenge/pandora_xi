@@ -21,7 +21,7 @@ void MenuPanels_do_FreeBuffer(unsigned char *self, uint32_t ecx, uint32_t esi, u
 
     /* call 0x101c80a0: ecx = self, no stack arguments, caller pops zero bytes */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (YkCommon_FreeBuffer((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (YkCommon_FreeBuffer((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)((pnx_esp - 0x4u)), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     /* lea ecx, [esi + 0x5c] / call 0x101c5910 */
     pnx_esp = pnx_sp0_src - 0x4u;

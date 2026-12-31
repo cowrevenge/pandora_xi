@@ -22,14 +22,14 @@ uintptr_t fn_103129b8(void *self, struct x_menu_conf1 *arg1, uintptr_t in_df, ui
 #define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10109000_v21 *)(uintptr_t)(xi_my + (-36)))
+#define l_24 (*(struct o_10109340_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_34;
     uintptr_t l_30;
     uintptr_t l_2c;
     uintptr_t l_28;
-    struct o_10109000_v21 l_24;
+    struct o_10109340_t3 l_24;
     uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;

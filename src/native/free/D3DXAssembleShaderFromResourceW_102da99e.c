@@ -41,7 +41,7 @@ extern void CD3DXAssembler_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uint
 extern uintptr_t CD3DXAssembler_Assemble(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define CD3DXAssembler_Assemble(sp, ...) (CD3DXAssembler_Assemble)(__VA_ARGS__)
 #endif
-uintptr_t D3DXAssembleShaderFromResourceW(uint32_t pnx_entry, uintptr_t arg4, uintptr_t *arg5, uintptr_t *arg6, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fs_base, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t D3DXAssembleShaderFromResourceW(uint32_t pnx_entry, uintptr_t arg4, struct o_102da910_2 *arg5, struct o_102da910_2 *arg6, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fs_base, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -57,7 +57,7 @@ uintptr_t D3DXAssembleShaderFromResourceW(uint32_t pnx_entry, uintptr_t arg4, ui
 #define l_400 (*(uint32_t *)(uintptr_t)(xi_my + (-1024)))
 #define l_3fc (*(uintptr_t *)(uintptr_t)(xi_my + (-1020)))
 #define l_3f8 (*(struct o_102daa2d_buf *)(uintptr_t)(xi_my + (-1016)))
-#define l_10 (*(struct o_100ab9a0_2 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n18721 *)(uintptr_t)(xi_my + (-16)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_424;
@@ -72,7 +72,7 @@ uintptr_t D3DXAssembleShaderFromResourceW(uint32_t pnx_entry, uintptr_t arg4, ui
     uint32_t l_400;
     uintptr_t l_3fc;
     struct o_102daa2d_buf l_3f8;
-    struct o_100ab9a0_2 l_10;
+    struct o_n18721 l_10;
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
@@ -92,9 +92,9 @@ uintptr_t D3DXAssembleShaderFromResourceW(uint32_t pnx_entry, uintptr_t arg4, ui
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uintptr_t t7;
+    struct o_100177e0_1 *t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
@@ -188,19 +188,19 @@ E_102da9bd:;
     if (arg4 != 0)
     {
     E_102da9c6:;
-        *((uintptr_t *)arg4) = 0u;
+        ((struct o_102da910_1 *)arg4)->f_0 = 0;
     }
 E_102da9c8:;
     if (arg5 != 0)
     {
     E_102da9cf:;
-        *arg5 = 0u;
+        arg5->f_0 = 0u;
     }
 E_102da9d1:;
     if (arg6 != 0)
     {
     E_102da9d8:;
-        *arg6 = 0u;
+        arg6->f_0 = 0u;
     }
 E_102da9da:;
     l_408 = 1u;
@@ -227,12 +227,12 @@ E_102da9ef:;
     t6 = *(&l_10.f_8);
     l_420 = t6;
     t7 = *(&l_10.f_4);
-    l_424 = t7;
+    l_424 = (uintptr_t)t7;
     *out_ebp = (uintptr_t)(&l_4);
-    *out_eax = (uintptr_t)((uintptr_t *)eax);
+    *out_eax = (uintptr_t)((struct o_102da910_19 *)eax);
     *out_edx = edx;
-    t8 = CD3DXAssembler_Assemble(-1064, 0x0u, (uintptr_t)(&l_3f8), t7, t6, 0u, 1u, arg3, arg4, (uintptr_t)arg5, (uintptr_t)arg6, in_fs_base, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, t7, t6, 0u, 1u, arg3, arg4, (uintptr_t)arg5, (uintptr_t)arg6, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t7, t6, 0u, 1u, arg3, arg4, (uintptr_t)arg5, (uintptr_t)arg6);
-    t9 = (uint32_t)(*out_edx);
+    t8 = CD3DXAssembler_Assemble(-1064, 0x0u, (uintptr_t)(&l_3f8), (uintptr_t)t7, t6, 0u, 1u, arg3, arg4, (uintptr_t)arg5, (uintptr_t)arg6, in_fs_base, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (uintptr_t)t7, t6, 0u, 1u, arg3, arg4, (uintptr_t)arg5, (uintptr_t)arg6, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)t7, t6, 0u, 1u, arg3, arg4, (uintptr_t)arg5, (uintptr_t)arg6);
+    t9 = (*out_edx);
     eax = t8;
     edx = t9;
 E_102daa0b:;
@@ -286,4 +286,4 @@ E_102daa24:;
 #undef l_424
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXAssembleShaderFromResourceW(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a18) D3DXAssembleShaderFromResourceW(((a0) == 0x102da9b2u ? 1u : (a0) == 0x102da9bdu ? 2u : (a0) == 0x102da9c6u ? 3u : (a0) == 0x102da9c8u ? 4u : (a0) == 0x102da9cfu ? 5u : (a0) == 0x102da9d1u ? 6u : (a0) == 0x102da9d8u ? 7u : (a0) == 0x102da9dau ? 8u : (a0) == 0x102da9ebu ? 9u : (a0) == 0x102da9efu ? 10u : (a0) == 0x102daa0bu ? 11u : (a0) == 0x102daa0fu ? 12u : (a0) == 0x102daa11u ? 13u : (a0) == 0x102daa1cu ? 14u : (a0) == 0x102daa24u ? 15u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))
+#define D3DXAssembleShaderFromResourceW(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a18) D3DXAssembleShaderFromResourceW(((a0) == 0x102da9b2u ? 1u : (a0) == 0x102da9bdu ? 2u : (a0) == 0x102da9c6u ? 3u : (a0) == 0x102da9c8u ? 4u : (a0) == 0x102da9cfu ? 5u : (a0) == 0x102da9d1u ? 6u : (a0) == 0x102da9d8u ? 7u : (a0) == 0x102da9dau ? 8u : (a0) == 0x102da9ebu ? 9u : (a0) == 0x102da9efu ? 10u : (a0) == 0x102daa0bu ? 11u : (a0) == 0x102daa0fu ? 12u : (a0) == 0x102daa11u ? 13u : (a0) == 0x102daa1cu ? 14u : (a0) == 0x102daa24u ? 15u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_102da910_2 *)(uintptr_t)(a2), (struct o_102da910_2 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10288e80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdDMBBuildShapes_10288e80.h"
+#include "sqsdCartoon_BakeOntoShape_Stub_10299860.h"
 #include "SqmdDMB_TraceDelta_10288680.h"
 #include "SqmdModel_AppendPairFlagged_1027a240.h"
 #include "fn_10314d95_10314d95.h"
@@ -14,6 +15,9 @@
 
 uint32_t sqmdDMBBuildShapes(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -221,15 +225,14 @@ E_10288efa:
     ecx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (44)) + xi_ld32(XI_PTR(unsigned char *, ebp * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (152)))) * 4u))) + (0)) - 0xf0001u;
     edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (152));
 E_10288f16:
-    t14 = xi_ld32(XI_PTR(unsigned char *, 0x10288ff4u + ecx * 4u));
-    switch (t14 - XI_RD)
+    switch (ecx)
     {
-    case 0x10288f1du: goto L_10288f1d;
-    case 0x10288f26u: goto L_10288f26;
-    case 0x10288f2fu: goto L_10288f2f;
-    case 0x10288f38u: goto L_10288f38;
-    case 0x10288f41u: goto L_10288f41;
-    default: XI_TRAP(0x10288f16u, "switch");
+    case 1: goto L_10288f1d;
+    case 4: goto L_10288f26;
+    case 0: goto L_10288f2f;
+    case 2: goto L_10288f38;
+    case 3: goto L_10288f41;
+    default: XI_TRAP(0x288f16u, "switch");
     }
     return 0;
 L_10288f1d: ;
@@ -356,7 +359,7 @@ E_10288f41:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
 
-    t15 = pnx_gcall_at(pnx_esp, 0x10299860u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(esi));
+    t15 = (sqsdCartoon_BakeOntoShape_Stub(pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     eax = t15;

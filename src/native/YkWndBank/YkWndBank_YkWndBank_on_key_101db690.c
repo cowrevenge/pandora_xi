@@ -157,16 +157,15 @@ E_101db690:
         goto L_101db95e;
     }
 E_101db6a5:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x101db964u + (uint32_t)(int16_t)arg1 * 4u - 0xcu));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)(int16_t)arg1 - 3u)
     {
-    case 0x101db6acu: goto L_101db6ac;
-    case 0x101db77fu: goto L_101db77f;
-    case 0x101db814u: goto L_101db814;
-    case 0x101db8b9u: goto L_101db8b9;
-    case 0x101db953u: goto L_101db953;
-    case 0x101db95eu: eax = (uint32_t)(int16_t)arg1 - 3u; edx = in_edx; goto L_101db95e;
-    default: XI_TRAP(0x101db6a5u, "switch");
+    case 2: goto L_101db6ac;
+    case 1: goto L_101db77f;
+    case 0: goto L_101db814;
+    case 5: goto L_101db8b9;
+    case 3: goto L_101db953;
+    case 4: eax = (uint32_t)(int16_t)arg1 - 3u; edx = in_edx; goto L_101db95e;
+    default: XI_TRAP(0x1db6a5u, "switch");
     }
     return 0;
 L_101db6ac: ;
@@ -316,7 +315,7 @@ E_101db7ac:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t39 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t38) + (84))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     t40 = (*out_edx);
-    t41 = YkWndBank_on_key_inner_step((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, t39), in_ebx, edi, t40, 0u, in_zf, in_ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t41 = YkWndBank_on_key_inner_step(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), in_ebx, edi, t40, 0u, in_zf, in_ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t42 = (*out_edx);
     eax = t41;
     edx = t42;
@@ -422,7 +421,7 @@ E_101db841:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t22 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t21) + (84))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     t23 = (*out_edx);
-    t24 = YkWndBank_on_key_inner_step_a((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, t22), 0u, edi, t23, 0u, 0u, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t24 = YkWndBank_on_key_inner_step_a(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), 0u, edi, t23, 0u, 0u, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t25 = (*out_edx);
     eax = t24;
     edx = t25;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022a8b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuYN_fn_1022a8b0_1022a8b0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuCtrlData_GetButtonScale_10118980.h"
 #include "CTkSocial_fn_10153ff0_10153ff0.h"
 #include "KaListBox_do_GetInstance_1022a710.h"
@@ -14,8 +15,11 @@
 #include "menu_abisortw_fn_10221f50_10221f50.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
 
-void KaMenuYN_fn_1022a8b0(uint32_t pnx_entry, struct KaMenuYN *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t KaMenuYN_fn_1022a8b0(uint32_t pnx_entry, struct KaMenuYN *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -114,7 +118,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t2;
-    return;
+    return t1;
 L_1022a8ca: ;
 E_1022a8ca:
     if ((uint8_t)eax != 2u) goto L_1022a8da;
@@ -128,7 +132,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t4;
-    return;
+    return t3;
 L_1022a8da: ;
 E_1022a8da:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x60u));
@@ -136,7 +140,7 @@ E_1022a8da:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t5 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x60u);
+    t5 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x60u, 0u, pnx_esp, 9u, 0x60u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t5));
     if ((self->field_0x90) > 3u)
@@ -150,16 +154,15 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     edx = t6;
     loc_c = t5;
 E_1022a8fb:
-    t7 = xi_ld32(XI_PTR(unsigned char *, 0x1022aa24u + eax * 4u));
-    switch (t7 - XI_RD)
+    switch (eax)
     {
-    case 0x1022a902u: goto L_1022a902;
-    case 0x1022a918u: goto L_1022a918;
-    case 0x1022a9e9u: goto L_1022a9e9;
-    case 0x1022a9f2u: goto L_1022a9f2;
-    default: XI_TRAP(0x1022a8fbu, "switch");
+    case 0: goto L_1022a902;
+    case 2: goto L_1022a918;
+    case 1: goto L_1022a9e9;
+    case 3: goto L_1022a9f2;
+    default: XI_TRAP(0x22a8fbu, "switch");
     }
-    return;
+    return 0;
 L_1022a902: ;
 E_1022a902:
     t31 = (self->field_0x8) + 0xc4u;
@@ -174,7 +177,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t33;
-    return;
+    return t32;
 L_1022a918: ;
 E_1022a918:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(in_ebx));
@@ -283,7 +286,7 @@ E_1022a9c5:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t27 = menu_button_draw_text_shadow(XI_CAST(unsigned char *, (self->field_0x8) + 0xc4u), 0x14u, 0x14u, ecx, 0x80808080u, 0u, (pnx_esp - 0x14u));
+    t27 = menu_button_draw_text_shadow(XI_CAST(unsigned char *, (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(((uint32_t)(uintptr_t)(self)) + 8u)) + 0xc4u)), 0x80808080u, 0x14u, 0x14u, ecx, 0u, (pnx_esp - 0x14u));
     t28 = (*out_edx);
     eax = t27;
     edx = t28;
@@ -298,7 +301,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     *out_edi = edi;
     *out_ebp = ebp;
     *out_edx = t30;
-    return;
+    return t29;
 L_1022a955: ;
 E_1022a955:
     eax = 0u;
@@ -344,7 +347,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t13;
-    return;
+    return t12;
 L_1022aa18: ;
 E_1022aa18:
     *out_eax = eax;
@@ -361,5 +364,5 @@ E_1022aa1f:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }

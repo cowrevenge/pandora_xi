@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009e400.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvBattleCalc2_1009e400.h"
+#include "RecvBattleCalc2_menu_casttime_10222e10.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CKaTarget_CheckValidChar_10157c60.h"
 #include "CTkInputCtrl_HaveTarget_10158470.h"
@@ -21,6 +22,7 @@
 
 uint32_t RecvBattleCalc2(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
 
     uint32_t pnx_callee_ebp = 0u;
@@ -372,14 +374,13 @@ E_1009e56e:
     eax = xi_ld32(XI_PTR(unsigned char *, edi) + (12));
     ecx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (12))) + (12)) - 1u;
 E_1009e57a:
-    t25 = xi_ld32(XI_PTR(unsigned char *, 0x1009e6d4u + xi_ld8(XI_PTR(unsigned char *, 0x1009e6e4u + ecx)) * 4u));
-    switch (t25 - XI_RD)
+    switch (ecx)
     {
-    case 0x1009e589u: goto L_1009e589;
-    case 0x1009e59cu: goto L_1009e59c;
-    case 0x1009e5a8u: goto L_1009e5a8;
-    case 0x1009e69au: goto L_1009e69a;
-    default: XI_TRAP(0x1009e582u, "switch");
+    case 0: case 1: goto L_1009e589;
+    case 2: case 3: case 4: case 5: case 10: case 12: case 13: case 14: goto L_1009e69a;
+    case 6: case 7: case 8: case 9: goto L_1009e5a8;
+    case 11: goto L_1009e59c;
+    default: XI_TRAP(0x09e582u, "switch");
     }
     return 0;
 L_1009e589: ;
@@ -478,7 +479,7 @@ E_1009e652:
 E_1009e63b:
                 t36 = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (32))) + (20));
                 pnx_esp = pnx_sp0_src - 0x14u;
-                *out_eax = pnx_gcall_at(pnx_esp, 0x10222e10u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t36));
+                *out_eax = RecvBattleCalc2_menu_casttime(0u, pnx_esp, &pnx_callee_edx);
             }
         }
     }

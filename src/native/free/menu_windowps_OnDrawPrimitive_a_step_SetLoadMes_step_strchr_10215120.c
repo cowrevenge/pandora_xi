@@ -321,7 +321,7 @@ E_10215348:
     *out_eax = 0u;
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2064u);
-    t27 = (pol_viewer_api_slot_a28_wrapper(0u, eax, ecx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t27 = (pol_viewer_api_slot_a28_wrapper(0u, ecx, (uint32_t *)(uintptr_t)(ecx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t28 = (*out_ecx);
     if (t27 == 0u)
     {

@@ -53,7 +53,7 @@ L_10128855: ;
     case 0x10128885u: goto L_10128885;
     case 0x10128896u: goto L_10128896;
     case 0x101288a7u: goto L_101288a7;
-    default: XI_TRAP(0x1012886du, "switch");
+    default: XI_TRAP(0x12886du, "switch");
     }
     return (uint32_t)(eax);
 L_10128874: ;

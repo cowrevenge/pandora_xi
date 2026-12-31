@@ -50,7 +50,7 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
     uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t esi = in_esi;
-    struct o_1000b3f0_v38 *t1;
+    struct o_10071d80_3 *t1;
     uintptr_t t2;
     void *t3;
     uintptr_t t4;

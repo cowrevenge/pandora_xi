@@ -1,22 +1,21 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10162f00 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10162f00.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a_10162f00.h"
 #include "CTkDrawMessageWindow_fn_10162f30_10162f30.h"
 
-void CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(uintptr_t arg1, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    *out_eax = g_1062193c;
-    t1 = g_1062193c;
-    t2 = ((XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, (struct o_10162f30_1 *)t1, arg1, in_ebx, in_edx, in_ebx, out_eax, &pnx_callee_ebx, out_ecx, out_edx)), (*out_eax));
+    uint32_t pnx_callee_ebx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    *out_eax = (XI_GLOBAL(uint32_t, 0x1062193cu));
+    t1 = (XI_GLOBAL(uint32_t, 0x1062193cu));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = CTkDrawMessageWindow_fn_10162f30(0u, t1, arg1, in_ebx, in_edx, in_ebx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
-    ((XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, (struct o_10162f30_1 *)g_10621940, arg1, in_ebx, t3, in_ebx, out_eax, &pnx_callee_ebx, out_ecx, out_edx)), 0u);
+    CTkDrawMessageWindow_fn_10162f30(0u, (XI_GLOBAL(uint32_t, 0x10621940u)), arg1, in_ebx, t3, in_ebx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

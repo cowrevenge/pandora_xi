@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10149c70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MeritConfirmMenu_do_reset_thunk_a_10149c70.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuResource_get_entry_101c8020.h"
 #include "XiStrSnprintfStr_10153180.h"
@@ -9,6 +10,9 @@
 
 uint32_t MeritConfirmMenu_do_reset_thunk_a(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -84,7 +88,7 @@ E_10149ca0:
             t12 = (*out_edx);
             *out_edx = t12;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t13 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 0x82u);
+            t13 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x82u, 0u, pnx_esp, 0xdu, 0x82u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t14 = (*out_edx);
             *out_edx = t14;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);

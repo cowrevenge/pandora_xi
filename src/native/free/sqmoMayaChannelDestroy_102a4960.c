@@ -15,7 +15,7 @@ uint32_t t1;
     uint32_t t3;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (sqmoMayaChannelDestroy_inner_step(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)))), 0u);
+    (sqmoMayaChannelDestroy_inner_step(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(arg1)))), 0u);
     t1 = (*out_edx);
     *out_edx = t1;
     pnx_esp = pnx_sp0_src - 0x4u;

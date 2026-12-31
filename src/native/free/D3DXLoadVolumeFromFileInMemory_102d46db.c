@@ -1,49 +1,88 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d46db.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d46db */
+#define XI_TYPED
 #include "D3DXLoadVolumeFromFileInMemory_102d46db.h"
-#include "CD3DXImage_Load_102dd405.h"
 #include "CD3DXImage_ctor_102daff3.h"
 #include "CD3DXImage_dtor_102db00c.h"
 #include "D3DXLoadVolumeFromMemory_102d2a73.h"
 
-uint32_t D3DXLoadVolumeFromFileInMemory(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: CD3DXImage_Load */
+#ifdef XI_JUDGE32
+#include "CD3DXImage_Load_102dd405.h"
+#ifdef XI_STACK
+#define CD3DXImage_Load(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22, a23, a24) ((uintptr_t)(uint32_t)(CD3DXImage_Load)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24)))
+#else
+#define CD3DXImage_Load(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22, a23, a24) ((uintptr_t)(uint32_t)(CD3DXImage_Load)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24)))
+#endif
+#else
+extern uintptr_t CD3DXImage_Load(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CD3DXImage_Load(sp, ...) (CD3DXImage_Load)(__VA_ARGS__)
+#endif
+uintptr_t D3DXLoadVolumeFromFileInMemory(struct o_102d46db_0 *arg4, uintptr_t arg5, uintptr_t *arg6, uintptr_t arg7, uint32_t arg8, struct o_102d46db_5 *arg9, struct o_1000fe50_1 **arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_zf, uintptr_t *out_ebp, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0xa4u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_a4 (*(uintptr_t *)(uintptr_t)(xi_my + (-164)))
+#define l_a0 (*(uint32_t *)(uintptr_t)(xi_my + (-160)))
+#define l_9c (*(uint32_t *)(uintptr_t)(xi_my + (-156)))
+#define l_98 (*(uint32_t *)(uintptr_t)(xi_my + (-152)))
+#define l_94 (*(uint32_t *)(uintptr_t)(xi_my + (-148)))
+#define l_90 (*(uint32_t *)(uintptr_t)(xi_my + (-144)))
+#define l_8c (*(uint32_t *)(uintptr_t)(xi_my + (-140)))
+#define l_88 (*(uintptr_t *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(uintptr_t *)(uintptr_t)(xi_my + (-132)))
+#define l_80 (*(uintptr_t *)(uintptr_t)(xi_my + (-128)))
+#define l_7c (*(uint32_t *)(uintptr_t)(xi_my + (-124)))
+#define l_78 (*(uint32_t *)(uintptr_t)(xi_my + (-120)))
+#define l_74 (*(uintptr_t *)(uintptr_t)(xi_my + (-116)))
+#define l_70 (*(struct o_n18719 *)(uintptr_t)(xi_my + (-112)))
+#else
+    uintptr_t l_a4;
+    uint32_t l_a0;
+    uint32_t l_9c;
+    uint32_t l_98;
+    uint32_t l_94;
+    uint32_t l_90;
+    uint32_t l_8c;
+    uintptr_t l_88;
+    uintptr_t l_84;
+    uintptr_t l_80;
+    uint32_t l_7c;
+    uint32_t l_78;
+    uintptr_t l_74;
+    struct o_n18719 l_70;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi = in_edi;
-    uint32_t edx;
-    uint32_t esi = in_esi;
+    uintptr_t edi = in_edi;
+    uintptr_t edx;
+    uintptr_t esi = in_esi;
     uint32_t loc_4;
-    uint32_t loc_74;
+    uintptr_t loc_74;
     uint32_t loc_78;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-116), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-120), (uint32_t)(in_edi));
+    *((uint32_t *)&l_70.p_6c) = in_ebp;
+    l_74 = in_esi;
+    l_78 = in_edi;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa8u);
-    t1 = (CD3DXImage_ctor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-112)))), 0u);
+    t1 = (CD3DXImage_ctor((struct o_102daff3_0 *)(&l_70)), 0u);
     t2 = (*out_edx);
-    if (arg1 == 0u)
+    if (arg1 == 0)
     {
         eax = t1;
         edx = t2;
@@ -51,92 +90,119 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa8u);
     }
     eax = t1;
     edx = t2;
-    if (arg4 == 0u) goto L_102d474e;
-    if (arg5 == 0u) goto L_102d474e;
-    xi_st32(pnx_sp0 + (-124), (uint32_t)(1u));
-    xi_st32(pnx_sp0 + (-128), (uint32_t)(arg9));
-    xi_st32(pnx_sp0 + (-132), (uint32_t)(arg5));
-    xi_st32(pnx_sp0 + (-136), (uint32_t)(arg4));
-    pnx_esp = pnx_sp0_src - 0x78u;
-    t3 = CD3DXImage_Load(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-112))), 1u, arg4, arg5, arg9, in_df, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_zf, in_ebx, edi, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    if (arg4 == 0)
+    {
+        goto L_102d474e;
+    }
+    if (arg5 == 0)
+    {
+        goto L_102d474e;
+    }
+    l_7c = 1u;
+    l_80 = (uintptr_t)arg9;
+    l_84 = arg5;
+    l_88 = (uintptr_t)arg4;
+    t3 = CD3DXImage_Load(-140, 0x0u, (uintptr_t)(&l_70), 1u, (uintptr_t)arg4, arg5, (uintptr_t)arg9, in_df, in_ebp, in_ebx, (uint32_t)edi, edx, esi, in_fswx, in_zf, in_ebx, (uint32_t)edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t4 = (*out_edx);
-    if ((int32_t)t3 >= 0)
+    if (((int32_t)t3) >= 0)
     {
         edx = t4;
         goto L_102d4718;
     }
     eax = t3;
     edx = t4;
-L_102d4714: ;
+L_102d4714:;
     esi = eax;
-L_102d4753: ;
-    pnx_esp = pnx_sp0_src - 0x78u;
-    (CD3DXImage_dtor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-112))), edx, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    *out_esi = xi_ld32(pnx_sp0 + (-116));
-    *out_edi = xi_ld32(pnx_sp0 + (-120));
-    *out_ebp = xi_ld32(pnx_sp0 + (-4));
+L_102d4753:;
+    ((XI_AT(-124) CD3DXImage_dtor((struct o_102db00c_0 *)(&l_70), edx, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    *out_esi = l_74;
+    *out_edi = l_78;
+    *out_ebp = *((uint32_t *)&l_70.p_6c);
     return esi;
-L_102d4718: ;
-    xi_st32(pnx_sp0 + (-124), (uint32_t)(6u));
-    if (arg6 == 0u) goto L_102d4763;
-    esi = arg6;
-    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
+L_102d4718:;
+    l_7c = 6u;
+    if (arg6 == 0)
+    {
+        goto L_102d4763;
+    }
+    esi = (uintptr_t)arg6;
+    edi = (uintptr_t)((&l_70.f_54));
     ecx = 6u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    if (xi_ld32(pnx_sp0 + (-20)) > xi_ld32(pnx_sp0 + (-100)))
+    while (ecx)
     {
-        eax = xi_ld32(pnx_sp0 + (-20));
+        *((uintptr_t *)edi) = *((uintptr_t *)esi);
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    if ((uint32_t)(*(&l_70.f_5c)) > (uint32_t)(*(&l_70.a_0[0].f_c)))
+    {
+        eax = *(&l_70.f_5c);
         goto L_102d474e;
     }
-    eax = xi_ld32(pnx_sp0 + (-20));
-    if (xi_ld32(pnx_sp0 + (-28)) > eax) goto L_102d474e;
-    if (xi_ld32(pnx_sp0 + (-16)) > xi_ld32(pnx_sp0 + (-96)))
+    eax = *(&l_70.f_5c);
+    if ((uint32_t)(*(&l_70.f_54)) > (uint32_t)eax)
     {
-        eax = xi_ld32(pnx_sp0 + (-16));
         goto L_102d474e;
     }
-    eax = xi_ld32(pnx_sp0 + (-16));
-    if (xi_ld32(pnx_sp0 + (-24)) > eax) goto L_102d474e;
-    if (xi_ld32(pnx_sp0 + (-8)) > xi_ld32(pnx_sp0 + (-92)))
+    if ((uint32_t)(*(&l_70.f_60)) > (uint32_t)(*(&l_70.a_0[0].f_10)))
     {
-        eax = xi_ld32(pnx_sp0 + (-8));
+        eax = *(&l_70.f_60);
         goto L_102d474e;
     }
-    eax = xi_ld32(pnx_sp0 + (-8));
-    if (xi_ld32(pnx_sp0 + (-12)) <= eax) goto L_102d4768;
-L_102d474e: ;
+    eax = *(&l_70.f_60);
+    if ((uint32_t)(*(&l_70.f_58)) > (uint32_t)eax)
+    {
+        goto L_102d474e;
+    }
+    if ((*((uint32_t *)&l_70.p_68)) > (uint32_t)(*(&l_70.a_0[0].f_14)))
+    {
+        eax = *((uint32_t *)&l_70.p_68);
+        goto L_102d474e;
+    }
+    eax = *((uint32_t *)&l_70.p_68);
+    if ((uint32_t)(*(&l_70.f_64)) <= ((uint32_t)eax))
+    {
+        goto L_102d4768;
+    }
+L_102d474e:;
     esi = 0x8876086cu;
     loc_4 = in_ebp;
     loc_74 = in_esi;
     loc_78 = in_edi;
     goto L_102d4753;
-L_102d4763: ;
-    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-88));
-    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
+L_102d4763:;
+    esi = (uintptr_t)((&l_70.a_0[0].f_18));
+    edi = (uintptr_t)((&l_70.f_54));
     ecx = 6u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-L_102d4768: ;
-    xi_st32(pnx_sp0 + (-124), (uint32_t)(arg8));
-    xi_st32(pnx_sp0 + (-128), (uint32_t)(arg7));
-    xi_st32(pnx_sp0 + (-132), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
-    t5 = xi_ld32(pnx_sp0 + (-104));
-    xi_st32(pnx_sp0 + (-136), (uint32_t)(t5));
-    t6 = xi_ld32(pnx_sp0 + (-60));
-    xi_st32(pnx_sp0 + (-140), (uint32_t)(t6));
-    t7 = xi_ld32(pnx_sp0 + (-64));
-    xi_st32(pnx_sp0 + (-144), (uint32_t)(t7));
-    t8 = xi_ld32(pnx_sp0 + (-112));
-    xi_st32(pnx_sp0 + (-148), (uint32_t)(t8));
-    t9 = xi_ld32(pnx_sp0 + (-108));
-    xi_st32(pnx_sp0 + (-152), (uint32_t)(t9));
-    xi_st32(pnx_sp0 + (-156), (uint32_t)(arg3));
-    xi_st32(pnx_sp0 + (-160), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-164), (uint32_t)(arg1));
+    while (ecx)
+    {
+        *((uintptr_t *)edi) = *((uintptr_t *)esi);
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+L_102d4768:;
+    l_7c = arg8;
+    l_80 = arg7;
+    l_84 = (uintptr_t)((&l_70.f_54));
+    t5 = *(&l_70.a_0[0].f_8);
+    l_88 = t5;
+    t6 = (uint32_t)(*(&l_70.a_0[1].f_10));
+    l_8c = t6;
+    t7 = (uint32_t)(*(&l_70.a_0[1].f_c));
+    l_90 = t7;
+    t8 = (uint32_t)l_70.a_0[0].f_0;
+    l_94 = t8;
+    t9 = (uint32_t)(*(&l_70.a_0[0].f_4));
+    l_98 = t9;
+    l_9c = arg3;
+    l_a0 = arg2;
+    l_a4 = (uintptr_t)arg1;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x78u;
-    t10 = D3DXLoadVolumeFromMemory(t9, t8, t7, t6, t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), arg8, arg1, arg2, arg3, arg8, 0u, 0u, edi, edx, esi, (pnx_esp - 0x30u), arg7, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = (XI_AT(-168) D3DXLoadVolumeFromMemory(t9, t8, t7, t6, t5, (&l_70.f_54), arg8, arg1, arg2, arg3, arg8, 0u, 0u, edi, edx, esi, arg7, &pnx_callee_ebp, out_edx, &pnx_callee_esi));
     t11 = (*out_edx);
-    if ((int32_t)t10 < 0)
+    if (((int32_t)t10) < 0)
     {
         eax = t10;
         edx = t11;
@@ -148,3 +214,22 @@ L_102d4768: ;
     goto L_102d4753;
     return eax;
 }
+
+#undef CD3DXImage_Load
+#undef l_70
+#undef l_74
+#undef l_78
+#undef l_7c
+#undef l_80
+#undef l_84
+#undef l_88
+#undef l_8c
+#undef l_90
+#undef l_94
+#undef l_98
+#undef l_9c
+#undef l_a0
+#undef l_a4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXLoadVolumeFromFileInMemory(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) ((uint32_t)(uintptr_t)(XI_SP(a17) D3DXLoadVolumeFromFileInMemory((struct o_102d46db_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (struct o_102d46db_5 *)(uintptr_t)(a5), (struct o_1000fe50_1 **)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (a15), (a16), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21))))

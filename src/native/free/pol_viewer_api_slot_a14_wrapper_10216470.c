@@ -5,7 +5,7 @@
 
 void pol_viewer_api_slot_a14_wrapper(uintptr_t param_1, uintptr_t in_eax, void *in_ecx, uintptr_t *out_edx)
 {
-    (pol_viewer_api_slot_a14(in_ecx, (uint32_t)(*out_edx)), 0u);
+    (pol_viewer_api_slot_a14(in_ecx, (*out_edx)), 0u);
     return;
 }
 

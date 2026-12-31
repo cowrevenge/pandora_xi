@@ -9,10 +9,10 @@ void FsConfig_add_chat_filter_callback(struct o_10193b60_0 *self, uintptr_t arg1
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
     struct o_10193b60_v12 *t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     if (self->f_8 != arg1)
     {
@@ -42,15 +42,15 @@ L_10193b7e:;
         goto L_10193bb7;
     }
 L_10193b8b:;
-    if (((struct o_100f9360_v54 *)esi)->f_4 != 0)
+    if (((struct o_100e9100_v81 *)esi)->f_4 != 0)
     {
         goto L_10193b7e;
     }
-    eax = ((struct o_100f9360_v54 *)esi)->f_4;
+    eax = ((struct o_100e9100_v81 *)esi)->f_4;
 L_10193b92:;
     *out_eax = eax;
     t1 = ((struct o_10193b60_v12 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(0x10u), out_eax, &pnx_callee_ecx, out_edx)));
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     if (t1 == 0)
     {
         goto L_10193bb2;
@@ -59,10 +59,10 @@ L_10193b92:;
     edx = t2;
     *out_eax = (uintptr_t)((struct o_10193b60_v12 *)eax);
     t3 = (GetChatFilterValue((struct o_10193b00_0 *)((struct o_10193b60_v12 *)eax), arg1, arg2), 0u);
-    ((struct o_100f9360_v54 *)esi)->f_4 = t3;
+    ((struct o_100e9100_v81 *)esi)->f_4 = t3;
     return;
 L_10193bb2:;
-    ((struct o_100f9360_v54 *)esi)->f_4 = 0u;
+    ((struct o_100e9100_v81 *)esi)->f_4 = 0u;
 L_10193bb7:;
     return;
 }

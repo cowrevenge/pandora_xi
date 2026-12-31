@@ -1,22 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f15f0 */
 #define XI_TYPED
 #include "POL_HANDLE_OpenLevelSet_100f15f0.h"
+#include "POL_PossibleCheck_100f1410.h"
 #include "sqPlayOnlineGetActiveHandleNameNumber_10310070.h"
 #include "sqPlayOnlineGetHandleNameInfo_1030ffb5.h"
 #include "sqPlayOnlineSetHandleNameInfo_1030ffc0.h"
 
-/* not converted yet: POL_PossibleCheck */
-#ifdef XI_JUDGE32
-#include "POL_PossibleCheck_100f1410.h"
-#ifdef XI_STACK
-#define POL_PossibleCheck(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(POL_PossibleCheck)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define POL_PossibleCheck(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(POL_PossibleCheck)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t POL_PossibleCheck(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define POL_PossibleCheck(sp, ...) (POL_PossibleCheck)(__VA_ARGS__)
-#endif
 uintptr_t POL_HANDLE_OpenLevelSet(uint32_t pnx_entry, void *self, uintptr_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -40,10 +29,10 @@ uintptr_t POL_HANDLE_OpenLevelSet(uint32_t pnx_entry, void *self, uintptr_t arg1
     uint32_t t1;
     uint32_t t10;
     void *t2;
-    uintptr_t t3;
+    uint32_t t3;
     uint32_t t4;
     uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
@@ -109,9 +98,9 @@ E_100f15f0:;
     l_30 = 1u;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((uint32_t)POL_PossibleCheck(-52, (uintptr_t)((void *)(*out_ecx)), 1u, edx, out_ecx, out_edx));
+    t1 = POL_PossibleCheck(((void *)(*out_ecx)), 1u, edx, out_ecx, out_edx);
     t2 = ((void *)(*out_ecx));
-    t3 = (*out_edx);
+    t3 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) != 0u)
     {
         eax = t1;
@@ -130,7 +119,7 @@ E_100f160a:;
     *out_edx = edx;
     t4 = (sqPlayOnlineGetActiveHandleNameNumber(((void *)(*out_ecx)), edx), 0u);
     t5 = (uintptr_t)((void *)(*out_ecx));
-    t6 = (*out_edx);
+    t6 = (uint32_t)(*out_edx);
     if (((int32_t)t4) >= 0)
     {
         ecx = t5;
@@ -170,7 +159,7 @@ E_100f1641:;
     t9 = t8 ^ ((t8 ^ (uint32_t)arg1) & 3u);
     l_10 = t9;
     *out_eax = t9;
-    t10 = (sqPlayOnlineSetHandleNameInfo(((void *)(*out_ecx)), edx), 0u);
+    t10 = (sqPlayOnlineSetHandleNameInfo(((void *)(*out_ecx)), (uint32_t)edx), 0u);
     eax = t10;
 L_100f1664:;
 E_100f1664:;
@@ -179,7 +168,6 @@ E_100f1664:;
     return eax;
 }
 
-#undef POL_PossibleCheck
 #undef l_10
 #undef l_28
 #undef l_2c

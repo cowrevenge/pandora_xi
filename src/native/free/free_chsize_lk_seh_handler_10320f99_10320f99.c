@@ -19,7 +19,7 @@ uint32_t sp2;
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t2));
     sp2_10320faf = sp2;
     sp2 = in_ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x10320fb0u, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x320fb0u, "returns from another frame");
     *out_ebx = xi_ld32(XI_PTR(unsigned char *, sp2_10320faf) + (8));
     *out_esi = xi_ld32(XI_PTR(unsigned char *, sp2_10320faf) + (4));
     *out_edi = xi_ld32(XI_PTR(unsigned char *, sp2_10320faf) + (0));

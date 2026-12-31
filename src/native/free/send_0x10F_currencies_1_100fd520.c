@@ -13,8 +13,8 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 void send_0x10F_currencies_1(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_100fc7f0_v11 *iVar1;
-    iVar1 = ((struct o_100fc7f0_v11 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 271u, out_eax, &pnx_callee_ecx, out_edx, 271u, 0u, 0u));
+    struct o_10098010_v11 *iVar1;
+    iVar1 = ((struct o_10098010_v11 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 271u, out_eax, &pnx_callee_ecx, out_edx, 271u, 0u, 0u));
     if (iVar1 == 0)
     {
         *out_eax = 0;

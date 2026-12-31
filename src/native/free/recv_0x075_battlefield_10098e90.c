@@ -96,7 +96,7 @@ uint32_t recv_0x075_battlefield(uintptr_t self, struct o_10098e90_1 *arg3, uint3
     {
         *out_eax = eax;
         *out_edx = edx;
-        t14 = recv_0x075_battlefield_inner_step_c((struct o_10001e70_v183 *)(&arg3->p_28), 0u, eax);
+        t14 = recv_0x075_battlefield_inner_step_c(&arg3->f_28, 0u, eax);
         t15 = (*out_ecx);
         t16 = (uint32_t)(*out_edx);
         eax = t14;

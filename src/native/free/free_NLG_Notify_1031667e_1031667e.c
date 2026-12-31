@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_NLG_Notify_1031667e_1031667e.h"
 
-void free_NLG_Notify_1031667e(uintptr_t eax, struct o_100030c0_v5 *ebp)
+void free_NLG_Notify_1031667e(uintptr_t eax, struct o_100030c0_v14 *ebp)
 {
     uint32_t v = 0u;
     struct o_103d0370 *base = &g_103d0370;
@@ -13,4 +13,4 @@ void free_NLG_Notify_1031667e(uintptr_t eax, struct o_100030c0_v5 *ebp)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_NLG_Notify_1031667e(a0, a1) free_NLG_Notify_1031667e((uintptr_t)(uintptr_t)(a0), (struct o_100030c0_v5 *)(uintptr_t)(a1))
+#define free_NLG_Notify_1031667e(a0, a1) free_NLG_Notify_1031667e((uintptr_t)(uintptr_t)(a0), (struct o_100030c0_v14 *)(uintptr_t)(a1))

@@ -14,7 +14,7 @@ uint32_t KaMenuMagicSortSubA_make_spell_list_step_get_entry(struct o_101df1a0_0 
     uintptr_t edx;
     uintptr_t esi;
     uint32_t t1;
-    struct o_1003e640_0 *t2;
+    struct o_101df1a0_v18 *t2;
     t1 = self->f_5e;
     if (((int32_t)self->f_50) < 0)
     {
@@ -44,11 +44,11 @@ uint32_t KaMenuMagicSortSubA_make_spell_list_step_get_entry(struct o_101df1a0_0 
         {
             eax = ((uint32_t)eax) - 1u;
             *out_eax = eax;
-            t2 = ((XI_AT(-12) CTkMenuResource_get_entry(g_106631e8, eax, 0u, 0u, (struct o_10063b50_r *)edi, esi, out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi)), ((struct o_1003e640_0 *)(*out_eax)));
+            t2 = ((XI_AT(-12) CTkMenuResource_get_entry(*(&g_10662e98.f_350), eax, 0u, 0u, (struct o_101491a0_13 *)edi, esi, out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi)), ((struct o_101df1a0_v18 *)(*out_eax)));
             if (t2 != 0)
             {
                 eax = (uintptr_t)t2;
-                edi = (uint32_t)edi + ((struct o_1003e640_0 *)eax)->f_1;
+                edi = (uint32_t)edi + ((struct o_101df1a0_v18 *)eax)->f_1_1;
             }
         }
     }

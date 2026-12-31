@@ -21,7 +21,7 @@ extern uintptr_t YmMenuShape_Draw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uin
 #else
 extern uintptr_t KaCompassInit(uintptr_t);
 #endif
-void KaHelpMes_Draw_step_KaCompassInit_a(struct o_10220ef0_0 *self, uint32_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_fswx, uintptr_t *out_ecx)
+void KaHelpMes_Draw_step_KaCompassInit_a(struct o_10220ef0_0 *self, uint32_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_fswx, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -30,17 +30,17 @@ void KaHelpMes_Draw_step_KaCompassInit_a(struct o_10220ef0_0 *self, uint32_t arg
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10062900_v348 *eax;
+    struct o_10062900_v347 *eax;
     uintptr_t ecx;
     uintptr_t esi;
     uint32_t t1;
-    struct o_10062900_v348 *t2;
+    struct o_10062900_v347 *t2;
     uintptr_t t3;
     uintptr_t t4;
     if (self->f_4 != 0)
     {
         t1 = self->f_12;
-        t2 = ((struct o_10062900_v348 *)KaCompassInit((uintptr_t)self));
+        t2 = ((struct o_10062900_v347 *)KaCompassInit((uintptr_t)self));
         t3 = (*out_ecx);
         if (t2 != 0)
         {
@@ -62,4 +62,4 @@ void KaHelpMes_Draw_step_KaCompassInit_a(struct o_10220ef0_0 *self, uint32_t arg
 #undef KaCompassInit
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaHelpMes_Draw_step_KaCompassInit_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a9) KaHelpMes_Draw_step_KaCompassInit_a((struct o_10220ef0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10)))
+#define KaHelpMes_Draw_step_KaCompassInit_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a9) KaHelpMes_Draw_step_KaCompassInit_a((struct o_10220ef0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10)))

@@ -14,7 +14,7 @@ uint32_t YkMyroom_PlantCancelAllYesnoCB(uint32_t byte_arg, uintptr_t *out_eax, u
         *out_edx = (uint32_t)(*out_edx);
         return eax;
     }
-    uintptr_t self = g_106631d4;
+    uintptr_t self = *(&g_10662e98.f_33c);
     *out_ecx = self;
     *out_eax = (XI_CALL((uintptr_t)c_101d3cc0, 0x7u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)((uint32_t)(*out_edx)), 3u, (uintptr_t)1u, (uintptr_t)1u, (uintptr_t)0u), 0u);
     *out_edx = (uint32_t)(*out_edx);

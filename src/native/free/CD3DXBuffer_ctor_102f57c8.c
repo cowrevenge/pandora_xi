@@ -6,7 +6,7 @@ void CD3DXBuffer_ctor(struct o_102f57c8_0 *param_1)
 {
     param_1->f_c = 0;
     param_1->f_8 = 0;
-    param_1->f_0 = (struct o_1002b390_1 *)c_103485e0;
+    param_1->f_0 = (struct o_n17252 *)c_103485e0;
     param_1->f_4 = 1;
     return;
 }

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015e0f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuMng_CTkMenuMng_IsEnableCreateDrawMenu_1015e0f0.h"
+#include "fn_10312980_10312980.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
 #include "CTkMenuMng_fn_10126510_10126510.h"
 #include "CTkMenuMng_fn_10126550_10126550.h"
@@ -117,7 +118,7 @@ E_1015e123:
     *out_ecx = arg1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t2 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg1), 0x10u, (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(loc_14));
+    t2 = fn_10312980(eax, arg1, 0x10u, 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 != 0u)
@@ -142,7 +143,7 @@ E_1015e147:
     case 0x1015e21cu: goto L_1015e21c;
     case 0x1015e223u: goto L_1015e223;
     case 0x1015e22bu: goto L_1015e22b;
-    default: XI_TRAP(0x1015e14fu, "switch");
+    default: XI_TRAP(0x15e14fu, "switch");
     }
     return 0;
 L_1015e11f: ;

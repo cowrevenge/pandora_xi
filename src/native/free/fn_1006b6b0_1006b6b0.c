@@ -30,7 +30,7 @@ void fn_1006b6b0(uint8_t *param_1, uintptr_t param_2, uintptr_t *out_eax, uintpt
             pcVar5 = pcVar7;
         }
         while (cVar1 != '\0');
-        *((uint16_t *)((unsigned char *)((void *)pcVar7) - 1)) = (uint16_t)g_1034f8e0.f_0_4;
+        *((uint16_t *)((unsigned char *)((void *)pcVar7) - 1)) = (uint16_t)((struct o_1034f8e0 *)&g_1034f7e0.f_100)->f_0_4;
     }
     uVar3 = 0xffffffff;
     do

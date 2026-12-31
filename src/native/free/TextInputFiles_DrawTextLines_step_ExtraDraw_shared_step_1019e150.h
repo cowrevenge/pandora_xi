@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step(uintptr_t arg1);
+uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step(uintptr_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step(a0) TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step((uintptr_t)(uintptr_t)(a0))
+#define TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step(a0) ((uint32_t)(uintptr_t)TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step((uintptr_t)(uintptr_t)(a0)))
 #endif

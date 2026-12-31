@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b98e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeCraftingRequest_100b98e0.h"
+#include "enQueSet_100ddd20.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
 void XiEvent_CodeCraftingRequest(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -71,16 +73,15 @@ uint32_t eax;
     eax = t1;
     ecx = t2;
     edx = xi_ld32(self + (32));
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x100b9b4cu + ecx * 4u));
-    switch (t3 - XI_RD)
+    switch (ecx)
     {
-    case 0x100b9914u: goto L_100b9914;
-    case 0x100b997cu: goto L_100b997c;
-    case 0x100b999eu: goto L_100b999e;
-    case 0x100b9a28u: goto L_100b9a28;
-    case 0x100b9aa5u: goto L_100b9aa5;
-    case 0x100b9ac5u: goto L_100b9ac5;
-    default: XI_TRAP(0x100b990du, "switch");
+    case 0: goto L_100b9914;
+    case 1: goto L_100b997c;
+    case 2: goto L_100b999e;
+    case 3: goto L_100b9a28;
+    case 4: goto L_100b9aa5;
+    case 5: goto L_100b9ac5;
+    default: XI_TRAP(0x0b990du, "switch");
     }
     return;
 L_100b9914: ;
@@ -108,7 +109,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t52 = (*out_ecx);
     t53 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, edi) + (8), (uint16_t)((uint16_t)t51));
-    pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), 0x14u, 0u);
+    enQueSet(edi, 0x14u, 0u, &pnx_callee_edx);
     XI_GLOBAL(uint8_t, 0x10480a90u) = (uint8_t)(1u);
 ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 8u)));
@@ -153,7 +154,7 @@ L_100b999e: ;
     t43 = (*out_ecx);
     t44 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, edi) + (14), (uint16_t)((uint16_t)t42));
-    pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), 0x14u, 0u);
+    enQueSet(edi, 0x14u, 0u, &pnx_callee_edx);
     XI_GLOBAL(uint8_t, 0x10480a90u) = (uint8_t)(1u);
 ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 0xcu)));
@@ -190,7 +191,7 @@ L_100b9a46: ;
     t30 = (*out_ecx);
     t31 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, edi) + (16), (uint16_t)((uint16_t)t29));
-    pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), 0x14u, 0u);
+    enQueSet(edi, 0x14u, 0u, &pnx_callee_edx);
     XI_GLOBAL(uint8_t, 0x10480a90u) = (uint8_t)(1u);
 ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 0xau)));
@@ -245,7 +246,7 @@ L_100b9ac5: ;
         t17 = (*out_ecx);
         t18 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, edi) + (8), (uint16_t)((uint16_t)t16));
-        pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), 0x14u, 0u);
+        enQueSet(edi, 0x14u, 0u, &pnx_callee_edx);
         xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 0xeu)));
     }
 L_100b9b42: ;

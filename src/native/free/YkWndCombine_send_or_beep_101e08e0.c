@@ -1,7 +1,6 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e08e0 */
 #define XI_TYPED
 #include "YkWndCombine_send_or_beep_101e08e0.h"
-#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "YkWndCombine_save_ingredients_101e0710.h"
 #include "YkWndCombine_send_or_beep_step_gcItemIndex_101e1f40.h"
 
@@ -16,6 +15,18 @@
 #else
 extern uintptr_t YmSePlayBeep(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
 #define YmSePlayBeep(sp, ...) (YmSePlayBeep)(__VA_ARGS__)
+#endif
+/* not converted yet: YkMyroom_fn_101cc0d0 */
+#ifdef XI_JUDGE32
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
+#ifdef XI_STACK
+#define YkMyroom_fn_101cc0d0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkMyroom_fn_101cc0d0)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+#define YkMyroom_fn_101cc0d0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkMyroom_fn_101cc0d0)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#endif
+#else
+extern uintptr_t YkMyroom_fn_101cc0d0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YkMyroom_fn_101cc0d0(sp, ...) (YkMyroom_fn_101cc0d0)(__VA_ARGS__)
 #endif
 /* not converted yet: YkWndCombine_Send */
 #ifdef XI_JUDGE32
@@ -66,7 +77,7 @@ uint32_t YkWndCombine_send_or_beep(struct o_101e08e0_0 *self, uintptr_t in_eax, 
     uintptr_t t8;
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
-    t1 = (XI_AT(-20) YkMyroom_fn_101cc0d0((void *)((struct o_101e08e0_0 *)(*out_ecx)), 0x77u, 0u, in_eax, 0u, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
+    t1 = YkMyroom_fn_101cc0d0(-20, (uintptr_t)((struct o_101e08e0_0 *)(*out_ecx)), 0x77u, 0u, in_eax, 0u, in_edx, &pnx_callee_ebx, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) != 0u)
@@ -123,6 +134,7 @@ L_101e092a:;
 }
 
 #undef YmSePlayBeep
+#undef YkMyroom_fn_101cc0d0
 #undef YkWndCombine_Send
 #undef YkWndCombine_try_send
 

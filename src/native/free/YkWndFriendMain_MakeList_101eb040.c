@@ -1,10 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101eb040.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndFriendMain_MakeList_101eb040.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "YkWndListItem_Set_101f4b20.h"
 
 uint32_t YkWndFriendMain_MakeList(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -33,7 +37,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_edx = t7;
-    t8 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2cu);
+    t8 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x2cu, 0u, pnx_esp, 0xeu, 0x2cu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t9 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (76), (uint32_t)(t8));
     if (xi_ld8(XI_PTRP(unsigned char *, arg2 + (uint32_t)(uintptr_t)(self) + 0xa4u)) != 0u)

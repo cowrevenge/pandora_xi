@@ -417,7 +417,7 @@ E_101c3c9f:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-288));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x128u;
-    t17 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-288))), 0xdu, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-304))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-300))));
+    t17 = fn_10312980(esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-288)), 0xdu, in_df);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if (t17 != 0u)

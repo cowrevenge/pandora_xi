@@ -42,7 +42,7 @@ uintptr_t sqmoMixerMotion_do_Create_wrapper(struct o_1027d4a0_1 *arg1, struct o_
     struct o_10001e70_v183 *t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     struct o_1027d500_v11 *t5;
     uintptr_t t6;
     uint32_t t7;

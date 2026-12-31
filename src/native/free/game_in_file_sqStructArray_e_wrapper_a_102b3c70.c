@@ -4,18 +4,18 @@
 #include "game_in_file_sqStructArray_e_102b3b20.h"
 #include "game_in_file_sqStructArray_e_wrapper_a_shared_step_102b3c30.h"
 
-uint32_t game_in_file_sqStructArray_e_wrapper_a(struct o_102b3c70_0 *arg1, struct o_10001e70_v183 *arg2, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t game_in_file_sqStructArray_e_wrapper_a(struct o_102b3c70_0 *arg1, struct o_10001e70_v183 *arg2, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    uint32_t eax = 0u;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     if (arg1->f_14 != arg1->f_18)
     {
         ecx = arg1->f_18;
@@ -23,7 +23,7 @@ uint32_t game_in_file_sqStructArray_e_wrapper_a(struct o_102b3c70_0 *arg1, struc
     else
     {
         eax = arg1->f_14;
-        t1 = eax + arg1->f_1c;
+        t1 = (uint32_t)eax + arg1->f_1c;
         *out_ecx = t1;
         (XI_AT(-16) game_in_file_sqStructArray_e((uintptr_t)arg1, t1, 0u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u));
         t2 = (uint32_t)(*out_ecx);
@@ -31,13 +31,13 @@ uint32_t game_in_file_sqStructArray_e_wrapper_a(struct o_102b3c70_0 *arg1, struc
     }
     t3 = arg1->f_14;
     *out_edx = (uintptr_t)arg2;
-    (game_in_file_sqStructArray_e_wrapper_a_shared_step((struct o_102b3c30_0 *)arg1, t3, (uintptr_t)arg2, ecx, &pnx_callee_eax, &pnx_callee_edi), (uint32_t)pnx_callee_eax);
+    (game_in_file_sqStructArray_e_wrapper_a_shared_step((struct o_102b3be0_0 *)arg1, t3, (uintptr_t)arg2, ecx, &pnx_callee_eax, &pnx_callee_edi), (uint32_t)pnx_callee_eax);
     t4 = (*out_edx);
-    t5 = arg1->f_14 + 1u;
+    t5 = (uint32_t)arg1->f_14 + 1u;
     arg1->f_14 = t5;
     *out_edx = t4;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_in_file_sqStructArray_e_wrapper_a(a0, a1, a2, a3, a4) (XI_SP(a2) game_in_file_sqStructArray_e_wrapper_a((struct o_102b3c70_0 *)(uintptr_t)(a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define game_in_file_sqStructArray_e_wrapper_a(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) game_in_file_sqStructArray_e_wrapper_a((struct o_102b3c70_0 *)(uintptr_t)(a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

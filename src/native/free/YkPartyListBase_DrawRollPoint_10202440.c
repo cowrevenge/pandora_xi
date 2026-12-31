@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10202440.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkPartyListBase_DrawRollPoint_10202440.h"
+#include "draw_string_101c9780.h"
 #include "CTkLoot_GetCurLootSlotNo_1013f000.h"
 #include "YkCommon_MeasureText_101c9550.h"
 #include "YkWndSearchMain_fn_10201eb0_10201eb0.h"
@@ -9,6 +10,9 @@
 
 void YkPartyListBase_DrawRollPoint(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -113,7 +117,7 @@ L_102024ed: ;
         t20 = arg1 - (uint32_t)((int32_t)t19 >> 1u) - 0xfu;
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t20));
         pnx_esp = pnx_sp0_src - 0x10u;
-        pnx_gcall_at(pnx_esp, 0x101c9780u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t20), (uint32_t)(uintptr_t)(arg2 + 2u), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0x80808080u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
+        draw_string(t20, arg2 + 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0x80808080u, (*out_ebp), (*out_ebx), in_edi, esi, in_fswx, 0u, 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         ebx = xi_ld32(pnx_sp0 + (-20));
         ebp = xi_ld32(pnx_sp0 + (-24));
     }

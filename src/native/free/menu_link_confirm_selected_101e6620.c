@@ -62,7 +62,7 @@ uintptr_t menu_link_confirm_selected(uint32_t in_eax, uintptr_t in_edx, uintptr_
     uintptr_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    t1 = g_10663524;
+    t1 = *(&g_10662e98.f_68c);
     t2 = ((struct o_101e6620_v5 *)YkWndSearchList_GetCurData(-8, (uintptr_t)t1));
     t3 = (*out_ecx);
     t4 = (*out_edx);
@@ -76,12 +76,12 @@ uintptr_t menu_link_confirm_selected(uint32_t in_eax, uintptr_t in_edx, uintptr_
     ecx = t3;
     edx = t4;
     esi = (uintptr_t)t2;
-    if (g_1066355c == 0)
+    if ((*(&g_10662e98.f_6c4)) == 0)
     {
         t5 = (XI_AT(-12) Allocator_Generic(XI_ROOM(0x400u), &pnx_callee_eax, out_ecx, out_edx));
         t6 = (uint32_t)(*out_ecx);
         t7 = (*out_edx);
-        g_1066355c = t5;
+        *(&g_10662e98.f_6c4) = t5;
         ecx = t6;
         edx = t7;
     }
@@ -89,8 +89,8 @@ uintptr_t menu_link_confirm_selected(uint32_t in_eax, uintptr_t in_edx, uintptr_
     *out_edx = edx;
     t9 = (uint32_t)(YkWndPartyList_RecvGroupSolicitReq_shared_step(t8, &pnx_callee_eax), pnx_callee_eax);
     t10 = (*out_edx);
-    XI_CALL_AT(-4, (uintptr_t)c_10153180, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)g_1066355c, (uintptr_t)0x400u, (uintptr_t)0xau, (uintptr_t)0x36u, (uintptr_t)1u, (uintptr_t)(&((struct o_101e6620_v5 *)esi)->p_8));
-    return menu_holdtime_fn_10210e30(-36, g_10664520, 0u, 0u, 1u, 0u, (uintptr_t)c_101e66a0, 0u, g_1066355c, 0u, 0u, 0u, 0u, 0u, 0u, (uintptr_t)((struct o_101e6620_v5 *)esi), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_edx);
+    XI_CALL_AT(-4, (uintptr_t)c_10153180, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)(*(&g_10662e98.f_6c4)), (uintptr_t)0x400u, (uintptr_t)0xau, (uintptr_t)0x36u, (uintptr_t)1u, (uintptr_t)(&((struct o_101e6620_v5 *)esi)->f_8));
+    return menu_holdtime_fn_10210e30(-36, g_10664520, 0u, 0u, 1u, 0u, (uintptr_t)c_101e66a0, 0u, *(&g_10662e98.f_6c4), 0u, 0u, 0u, 0u, 0u, 0u, (uintptr_t)((struct o_101e6620_v5 *)esi), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_edx);
 L_101e669a:;
     *out_edx = edx;
     return YmSePlayBeep(-4, ecx, edx, esi, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);

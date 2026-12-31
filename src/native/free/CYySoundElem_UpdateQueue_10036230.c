@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10036230.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYySoundElem_UpdateQueue_10036230.h"
+#include "CYySoundElem_QueueIfAbsent_10036360.h"
 #include "CYySoundElem_UpdateOne_100364a0.h"
 #include "LobbyThread_QueryChannels_10246180.h"
 
 void CYySoundElem_UpdateQueue(uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -140,7 +143,7 @@ L_10036329: ;
             {
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x8u;
-                pnx_gcall_at(pnx_esp, 0x10036360u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+                CYySoundElem_QueueIfAbsent(eax, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t9 = (*out_edx);
                 edx = t9;
             }

@@ -11,7 +11,7 @@ uint32_t TargetMenu_bit_math_small(uint32_t param1, struct o_10152ff0_v24 *param
     }
     else
     {
-        g_10578548[(int32_t)param1] = (uintptr_t)param2;
+        (&g_10578498.a_68[0].f_48)[(int32_t)param1] = (uintptr_t)param2;
         result = (param1 & 0xFFFFFF00u) | 1u;
     }
     *out_ecx = (uintptr_t)param2;

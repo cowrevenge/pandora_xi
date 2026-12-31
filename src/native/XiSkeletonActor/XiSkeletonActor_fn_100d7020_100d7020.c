@@ -19,12 +19,12 @@ void XiSkeletonActor_fn_100d7020(struct o_100d7020_0 *param_1, uintptr_t param_2
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    CMoTask_Constructor(-4, (uintptr_t)param_1, (*out_eax), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
-    param_1->f_34 = param_2;
-    param_1->f_3c = 0;
+    CMoTask_Constructor(-8, (uintptr_t)param_1, (*out_eax), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
+    param_1->a_20[2].f_4 = param_2;
+    param_1->a_20[3].f_4 = 0;
     param_1->f_40 = 0;
     param_1->f_0 = (struct o_10001cc0_1 *)c_103313ac;
-    param_1->f_38 = param_3;
+    param_1->a_20[3].f_0 = param_3;
     *out_eax = (uintptr_t)param_1;
     return;
 }

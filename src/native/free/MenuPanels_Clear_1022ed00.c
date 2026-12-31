@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MenuPanels_Clear_1022ed00.h"
 
-void MenuPanels_Clear(struct o_10211e30_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
+void MenuPanels_Clear(struct o_1022ed00_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     *out_eax = (uint32_t)(*out_ecx);
     *out_ecx = 0u;
@@ -13,4 +13,4 @@ void MenuPanels_Clear(struct o_10211e30_0 *param_1, uintptr_t *out_eax, uintptr_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_Clear(a0, a1, a2) MenuPanels_Clear((struct o_10211e30_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define MenuPanels_Clear(a0, a1, a2) MenuPanels_Clear((struct o_1022ed00_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

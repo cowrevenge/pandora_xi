@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmCameraManager_fn_1001e4b0_1001e4b0.h"
 
-void YmCameraManager_fn_1001e4b0(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YmCameraManager_fn_1001e4b0(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     if (g_10456d6c != 0)
     {
@@ -12,4 +12,4 @@ void YmCameraManager_fn_1001e4b0(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmCameraManager_fn_1001e4b0(a0, a1, a2) YmCameraManager_fn_1001e4b0((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define YmCameraManager_fn_1001e4b0(a0, a1, a2) YmCameraManager_fn_1001e4b0((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

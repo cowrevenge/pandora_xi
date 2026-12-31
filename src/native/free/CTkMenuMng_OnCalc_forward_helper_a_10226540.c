@@ -1,16 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10226540.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10226540 */
+#define XI_TYPED
 #include "CTkMenuMng_OnCalc_forward_helper_a_10226540.h"
 #include "CTkMenuMng_OnCalc_forward_helper_a_inner_step_10226e30.h"
 
-void CTkMenuMng_OnCalc_forward_helper_a(uint32_t in_eax, uint32_t *out_edx)
+void CTkMenuMng_OnCalc_forward_helper_a(uint32_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_10226e30_10226540((uint32_t)(uintptr_t)(0x10667044u), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    uintptr_t pnx_callee_edx = 0u;
+    CTkMenuMng_OnCalc_forward_helper_a_inner_step((struct o_10038e10_v579 *)(&g_10667044), in_eax, &pnx_callee_edx);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_OnCalc_forward_helper_a(a0, a1) CTkMenuMng_OnCalc_forward_helper_a((a0), (uintptr_t *)(uintptr_t)(a1))

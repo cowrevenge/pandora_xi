@@ -23,11 +23,11 @@ uint32_t VisibleCheck(struct o_10181bb0_0 *arg2, uintptr_t in_eax, uintptr_t in_
 #define l_50 (*(float *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(float *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(struct o_10036c70_13 *)(uintptr_t)(xi_my + (-72)))
-#define l_3c (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-60)))
-#define l_30 (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-48)))
-#define l_24 (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-36)))
-#define l_18 (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-12)))
+#define l_3c (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-60)))
+#define l_30 (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-48)))
+#define l_24 (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-36)))
+#define l_18 (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_80;
     uint32_t l_7c;
@@ -44,11 +44,11 @@ uint32_t VisibleCheck(struct o_10181bb0_0 *arg2, uintptr_t in_eax, uintptr_t in_
     float l_50;
     float l_4c;
     struct o_10036c70_13 l_48;
-    struct o_10023290_v29 l_3c;
-    struct o_10023290_v29 l_30;
-    struct o_10023290_v29 l_24;
-    struct o_10023290_v29 l_18;
-    struct o_10023290_v29 l_c;
+    struct o_10003640_1 l_3c;
+    struct o_10003640_1 l_30;
+    struct o_10003640_1 l_24;
+    struct o_10003640_1 l_18;
+    struct o_10003640_1 l_c;
 #endif
     double d1;
     double d10;

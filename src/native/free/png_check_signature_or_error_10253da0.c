@@ -97,7 +97,7 @@ E_10253df8:
     pnx_esp = pnx_sp0_src - 0x84u;
 
     pnx_gcall_at(pnx_esp, 0x103161a8u, 0x6u, 0u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx), 2u, (uint32_t)(uintptr_t)(esi), 1u);
-    XI_TRAP(0x10253dfbu, "no way on");
+    XI_TRAP(0x253dfbu, "no way on");
     return 0;
 L_10253e00: ;
 E_10253e00:

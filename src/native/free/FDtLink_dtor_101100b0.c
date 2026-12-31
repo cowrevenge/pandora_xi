@@ -1,18 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101100b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101100b0 */
+#define XI_TYPED
 #include "FDtLink_dtor_101100b0.h"
 #include "FDtObject_dtor_10112520.h"
 
-void FDtLink_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FDtLink_dtor(struct o_101100b0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10332ea0u);
-;
-    pnx_tail_10112520_101100b0((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, (*out_ecx))));
+    param_1->a_0[0].a_0[0].f_0 = (uintptr_t)c_10332ea0;
+    FDtObject_dtor((struct o_100a5730_0 *)((struct o_10093430_1 *)(*out_ecx)));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtLink_dtor(a0, a1, a2, a3) FDtLink_dtor((struct o_101100b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

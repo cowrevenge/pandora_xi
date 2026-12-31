@@ -33,7 +33,7 @@ uint32_t CBasePin_ConnectionMediaType(void *self, uintptr_t arg1, uint32_t in_eb
     uint32_t l_4;
 #endif
     uintptr_t eax;
-    struct o_10262cd0_8 *ebx;
+    struct o_10262a10_4 *ebx;
     uintptr_t ecx;
     uint32_t edx;
     uintptr_t esi;
@@ -62,10 +62,10 @@ uint32_t CBasePin_ConnectionMediaType(void *self, uintptr_t arg1, uint32_t in_eb
     l_10 = in_ebx;
     l_14 = in_esi;
     l_18 = in_edi;
-    if (((struct o_10262cd0_8 *)arg_0x8) != 0)
+    if (((struct o_10262a10_4 *)arg_0x8) != 0)
     {
         eax = t1;
-        ebx = ((struct o_10262cd0_8 *)arg_0x8);
+        ebx = ((struct o_10262a10_4 *)arg_0x8);
         loc_c = t1;
         goto L_10262d09;
     }

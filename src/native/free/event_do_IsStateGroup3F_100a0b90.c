@@ -102,7 +102,7 @@ E_100a0c17:
                 *out_esi = 0x10480af0u + (uint16_t)arg1 * 4u;
                 *out_eax = arg6;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                t6 = event_do_LoadItemDataNow_NOICON(edx, arg4, arg6, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg6, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t6 = event_do_LoadItemDataNow_NOICON(edx, arg4, edx, arg4, arg6, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 eax = t6;
             }
             else

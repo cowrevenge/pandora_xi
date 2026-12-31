@@ -186,7 +186,7 @@ E_10213d39:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-    t1 = (pol_viewer_api_slot_a28_wrapper(eax, eax, ecx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (pol_viewer_api_slot_a28_wrapper(eax, ecx, (uint32_t *)(uintptr_t)(ecx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     if (t1 == 0u)
     {

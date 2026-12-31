@@ -139,7 +139,7 @@ E_10321a08:
     pnx_esp = pnx_sp0_src - 0x18u;
 
     *out_eax = free_amsg_exit_1031680c(0u, XI_CAST(unsigned char *, (*out_ecx)), 8u, in_ebp, in_ebx, edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    XI_TRAP(0x10321a0au, "no way on");
+    XI_TRAP(0x321a0au, "no way on");
 L_10321a10: ;
 E_10321a10:
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));

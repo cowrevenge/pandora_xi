@@ -10,7 +10,7 @@ void MeritConfirmMenuSubA_do_GetCurPos(uint32_t param_1, uint32_t *out_eax, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, param_1), (*out_eax), 0u, (*out_edx), &pnx_callee_ecx);
+    iVar1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, param_1), (*out_eax), param_1, (*out_edx), &pnx_callee_ecx);
       if ((iVar1 < 0) || ((int)(uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (92)) <= iVar1)) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }

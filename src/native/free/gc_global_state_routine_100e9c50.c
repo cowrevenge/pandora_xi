@@ -1,34 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e9c50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e9c50 */
+#define XI_TYPED
 #include "gc_global_state_routine_100e9c50.h"
 
-uint32_t gc_global_state_routine(uint32_t arg3, uint32_t *out_edx)
+uint32_t gc_global_state_routine(uintptr_t arg3, uintptr_t *out_edx)
 {
-uint32_t edx;
-    uint32_t t1;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-
-    xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (38900), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg3) + (8))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (38896), (uint32_t)(t1));
-    t2 = xi_ld8(XI_PTR(unsigned char *, arg3) + (11));
-    t3 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st8(XI_PTR(unsigned char *, t3) + (38902), (uint8_t)((uint8_t)t2));
-    if (xi_ld8(XI_PTR(unsigned char *, arg3) + (11)) != 5u)
+    uintptr_t t3;
+    uintptr_t t4;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_97f4 = (uint16_t)((struct o_100e9c50_0 *)arg3)->f_8;
+    t1 = ((struct o_100e9c50_0 *)arg3)->f_4;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_97f0 = t1;
+    t2 = ((struct o_100e9c50_0 *)arg3)->f_b;
+    t3 = g_104dfd98;
+    ((struct o_10014220_v6 *)t3)->f_97f6 = (uint8_t)((uint8_t)t2);
+    if (((struct o_100e9c50_0 *)arg3)->f_b != 5u)
     {
         edx = t3;
         goto L_100e9c9d;
     }
     edx = t3;
-    t4 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(XI_PTR(unsigned char *, t4) + (38916), (uint32_t)(0xbu));
+    t4 = g_104dfd98;
+    ((struct o_10014220_v6 *)t4)->f_9804 = 0xbu;
     *out_edx = edx;
-    return (t4 & 0xffffff00u) | 1u;
-L_100e9c9d: ;
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (38916), (uint32_t)(2u));
+    return ((uint32_t)t4 & 0xffffff00u) | 1u;
+L_100e9c9d:;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_9804 = 2u;
     *out_edx = edx;
-    return (arg3 & 0xffffff00u) | 1u;
+    return ((uint32_t)arg3 & 0xffffff00u) | 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gc_global_state_routine(a0, a1) gc_global_state_routine((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

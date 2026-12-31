@@ -54,7 +54,7 @@ uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, void *self, uintptr_t in_ebx, 
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -62,7 +62,7 @@ uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, void *self, uintptr_t in_ebx, 
             *out_esi = l_4;
             goto E_10319fce;
         case 2:
-            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -70,7 +70,7 @@ uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, void *self, uintptr_t in_ebx, 
             *out_esi = l_4;
             goto E_10319fd4;
         case 3:
-            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -78,7 +78,7 @@ uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, void *self, uintptr_t in_ebx, 
             *out_esi = l_4;
             goto E_10319fde;
         case 4:
-            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -86,7 +86,7 @@ uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, void *self, uintptr_t in_ebx, 
             *out_esi = l_4;
             goto E_10319fe7;
         case 5:
-            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
+            eax = (*out_eax);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
             loc_8 = l_8;
@@ -94,7 +94,7 @@ uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, void *self, uintptr_t in_ebx, 
             *out_esi = l_4;
             goto E_10319fef;
         case 6:
-            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -103,7 +103,7 @@ uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, void *self, uintptr_t in_ebx, 
             *out_esi = l_4;
             goto E_10319ffc;
         case 7:
-            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -112,7 +112,7 @@ uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, void *self, uintptr_t in_ebx, 
             *out_esi = l_4;
             goto E_1031a000;
         case 8:
-            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -121,7 +121,7 @@ uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, void *self, uintptr_t in_ebx, 
             *out_esi = l_4;
             goto E_1031a006;
         case 9:
-            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -130,7 +130,7 @@ uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, void *self, uintptr_t in_ebx, 
             *out_esi = l_4;
             goto E_1031a00d;
         case 10:
-            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;

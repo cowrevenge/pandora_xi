@@ -52,12 +52,12 @@ uintptr_t menu_link_make_comlink(void *self, uintptr_t arg1, uintptr_t in_edx, u
         edx = t3;
         l_8 = 0u;
         l_c = arg1;
-        t4 = (XI_AT(-16) gcGroupComlinkMakeSet(((void *)(*out_ecx)), arg1, 0u, edx, &pnx_callee_eax, out_ecx, out_edx));
+        t4 = gcGroupComlinkMakeSet(((void *)(*out_ecx)), arg1, 0u, edx, &pnx_callee_eax, out_ecx, out_edx);
         if (((uint8_t)t4) != 0u)
         {
-            if (g_10663520 != 0)
+            if ((*(&g_10662e98.f_688)) != 0)
             {
-                eax = g_10663520;
+                eax = *(&g_10662e98.f_688);
                 ((struct o_101d1e90_v156 *)eax)->f_65 = (uint8_t)(((struct o_101d1e90_v156 *)eax)->f_65 | 2u);
             }
         }

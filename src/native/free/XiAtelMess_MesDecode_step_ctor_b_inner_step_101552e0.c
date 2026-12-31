@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiAtelMess_MesDecode_step_ctor_b_inner_step_101552e0.h"
 
-void XiAtelMess_MesDecode_step_ctor_b_inner_step(struct o_10033a70_1 *param_1, uintptr_t *out_eax)
+void XiAtelMess_MesDecode_step_ctor_b_inner_step(struct o_10038e10_v579 *param_1, uintptr_t *out_eax)
 {
     if ((param_1->f_8 == 0) || (param_1->f_8 == 1))
     {
@@ -14,4 +14,4 @@ void XiAtelMess_MesDecode_step_ctor_b_inner_step(struct o_10033a70_1 *param_1, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_MesDecode_step_ctor_b_inner_step(a0, a1) XiAtelMess_MesDecode_step_ctor_b_inner_step((struct o_10033a70_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define XiAtelMess_MesDecode_step_ctor_b_inner_step(a0, a1) XiAtelMess_MesDecode_step_ctor_b_inner_step((struct o_10038e10_v579 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

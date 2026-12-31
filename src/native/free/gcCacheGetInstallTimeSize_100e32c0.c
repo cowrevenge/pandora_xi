@@ -1,12 +1,13 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e32c0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e32c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcCacheGetInstallTimeSize_100e32c0.h"
 
-void gcCacheGetInstallTimeSize(uintptr_t *out_eax)
+void gcCacheGetInstallTimeSize(uint32_t *out_eax)
 {
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (g_104b1770.f_0_4 & 0xffu));
-    return;
-}
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define gcCacheGetInstallTimeSize(a0) gcCacheGetInstallTimeSize((uintptr_t *)(uintptr_t)(a0))
+    *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)((XI_GLOBAL(uint32_t, 0x104b1770u))) & 0xffu)); return;
+/* COW_LIFTED END */
+}

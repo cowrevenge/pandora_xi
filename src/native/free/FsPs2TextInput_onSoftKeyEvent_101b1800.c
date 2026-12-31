@@ -308,19 +308,18 @@ E_101b1824:
 E_101b1838:
     if (arg1 - 2u > 9u) goto L_101b1bb4;
 E_101b1848:
-    t7 = xi_ld32(XI_PTR(unsigned char *, 0x101b1bccu + arg1 * 4u - 8u));
-    switch (t7 - XI_RD)
+    switch (arg1 - 2u)
     {
-    case 0x101b184fu: goto L_101b184f;
-    case 0x101b1882u: goto L_101b1882;
-    case 0x101b1905u: goto L_101b1905;
-    case 0x101b1978u: goto L_101b1978;
-    case 0x101b1996u: goto L_101b1996;
-    case 0x101b19e1u: goto L_101b19e1;
-    case 0x101b1a73u: goto L_101b1a73;
-    case 0x101b1aa6u: goto L_101b1aa6;
-    case 0x101b1bb4u: goto L_101b1bb4;
-    default: XI_TRAP(0x101b1848u, "switch");
+    case 1: goto L_101b184f;
+    case 3: goto L_101b1882;
+    case 4: goto L_101b1905;
+    case 5: goto L_101b1978;
+    case 6: goto L_101b1996;
+    case 9: goto L_101b19e1;
+    case 0: case 10: goto L_101b1a73;
+    case 2: goto L_101b1aa6;
+    case 7: case 8: goto L_101b1bb4;
+    default: XI_TRAP(0x1b1848u, "switch");
     }
     return 0;
 L_101b184f: ;
@@ -704,19 +703,18 @@ E_101b1a07:
 E_101b1a10:
     if (arg1 - 2u > 9u) goto L_101b1bb4;
 E_101b1a20:
-    t80 = xi_ld32(XI_PTR(unsigned char *, 0x101b1bf4u + arg1 * 4u - 8u));
-    switch (t80 - XI_RD)
+    switch (arg1 - 2u)
     {
-    case 0x101b1978u: goto L_101b1978;
-    case 0x101b1a27u: goto L_101b1a27;
-    case 0x101b1a62u: goto L_101b1a62;
-    case 0x101b1a73u: goto L_101b1a73;
-    case 0x101b1aa6u: goto L_101b1aa6;
-    case 0x101b1ad7u: goto L_101b1ad7;
-    case 0x101b1ae3u: goto L_101b1ae3;
-    case 0x101b1b12u: goto L_101b1b12;
-    case 0x101b1bb4u: goto L_101b1bb4;
-    default: XI_TRAP(0x101b1a20u, "switch");
+    case 5: goto L_101b1978;
+    case 1: goto L_101b1a27;
+    case 3: goto L_101b1a62;
+    case 0: goto L_101b1a73;
+    case 2: goto L_101b1aa6;
+    case 6: goto L_101b1ad7;
+    case 9: goto L_101b1ae3;
+    case 4: goto L_101b1b12;
+    case 7: case 8: goto L_101b1bb4;
+    default: XI_TRAP(0x1b1a20u, "switch");
     }
     return 0;
 L_101b1a27: ;
@@ -729,7 +727,7 @@ E_101b1a39:
     {
     case 0x101b1a48u: goto L_101b1a48;
     case 0x101b1bb4u: goto L_101b1bb4;
-    default: XI_TRAP(0x101b1a41u, "switch");
+    default: XI_TRAP(0x1b1a41u, "switch");
     }
     return 0;
 L_101b1a48: ;

@@ -1,155 +1,183 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10124150.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10124150 */
+#define XI_TYPED
 #include "getKeyboard_step_IsCursorActive_10124150.h"
 #include "FsKeyboard_isCtrlDown_10124130.h"
 #include "Input_IsCursorActive_10008830.h"
 
-uint32_t getKeyboard_step_IsCursorActive(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t getKeyboard_step_IsCursorActive(struct x_menu_conf1 *self, uint32_t arg1, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    uint32_t edx;
+    uintptr_t pnx_callee_eax = 0u;
+    struct x_menu_conf1 *ecx;
+    uintptr_t edx;
     uint32_t loc_4;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
+    uintptr_t t10;
+    uintptr_t t11;
+    struct x_menu_conf1 *t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    struct x_menu_conf1 *t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    struct x_menu_conf1 *t18;
+    uintptr_t t19;
+    uintptr_t t2;
     uint32_t t20;
-    uint32_t t21;
-    uint32_t t22;
-    uint32_t t23;
-    uint32_t t24;
-    uint32_t t25;
-    uint32_t t26;
+    uintptr_t t21;
+    struct x_menu_conf1 *t22;
+    uintptr_t t23;
+    uintptr_t t24;
+    struct x_menu_conf1 *t25;
+    uintptr_t t26;
     uint32_t t27;
-    uint32_t t28;
-    uint32_t t29;
-    uint32_t t3;
-    uint32_t t30;
-    uint32_t t31;
-    uint32_t t32;
-    uint32_t t33;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if (arg1 - 1u > 5u) goto L_1012426d;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10124278u + arg1 * 4u - 4u));
-    switch (t1 - XI_RD)
+    uintptr_t t28;
+    uintptr_t t29;
+    struct x_menu_conf1 *t3;
+    uintptr_t t30;
+    uintptr_t t31;
+    uintptr_t t32;
+    uintptr_t t33;
+    uintptr_t t4;
+    uintptr_t t5;
+    struct x_menu_conf1 *t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    struct x_menu_conf1 *t9;
+    if ((arg1 - 1u) > 5u)
     {
-    case 0x10124165u: goto L_10124165;
-    case 0x10124194u: goto L_10124194;
-    case 0x101241c7u: goto L_101241c7;
-    case 0x101241f4u: goto L_101241f4;
-    case 0x10124209u: goto L_10124209;
-    case 0x10124234u: goto L_10124234;
-    default: XI_TRAP(0x1012415eu, "switch");
+        goto L_1012426d;
+    }
+    switch (arg1 - 1u)
+    {
+        case 0:
+            goto L_10124165;
+        case 1:
+            goto L_10124194;
+        case 2:
+            goto L_101241c7;
+        case 3:
+            goto L_101241f4;
+        case 5:
+            goto L_10124209;
+        case 4:
+            goto L_10124234;
+        default:
+            XI_TRAP(0x12415eu, "switch");
     }
     return 0u;
-L_10124165: ;
+L_10124165:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t31 = Input_IsCursorActive(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10455c20u))), 0x4du, (pnx_esp - 0x8u), 0x4du, &pnx_callee_eax);
+    t31 = Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x4du, 0x4du, &pnx_callee_eax);
     t32 = (*out_edx);
-    if ((uint8_t)t31 != 0u) goto L_101241be;
+    if (((uint8_t)t31) != 0u)
+    {
+        goto L_101241be;
+    }
     edx = t32;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t33 = Input_IsCursorActive(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10455c20u))), 0x4bu, (pnx_esp - 0x8u), 0x4bu, &pnx_callee_eax);
-    if ((uint8_t)t33 == 0u) goto L_1012426d;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032a3f0u)));
+    t33 = Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x4bu, 0x4bu, &pnx_callee_eax);
+    if (((uint8_t)t33) == 0u)
+    {
+        goto L_1012426d;
+    }
+    xi_fpush(pnx_st, pnx_top, (double)g_1032a3f0);
     return 0u;
-L_10124194: ;
+L_10124194:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t28 = Input_IsCursorActive(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10455c20u))), 0x48u, (pnx_esp - 0x8u), 0x48u, &pnx_callee_eax);
+    t28 = Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x48u, 0x48u, &pnx_callee_eax);
     t29 = (*out_edx);
-    if ((uint8_t)t28 != 0u) goto L_10124264;
+    if (((uint8_t)t28) != 0u)
+    {
+        goto L_10124264;
+    }
     edx = t29;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t30 = Input_IsCursorActive(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10455c20u))), 0x50u, (pnx_esp - 0x8u), 0x50u, &pnx_callee_eax);
-    if ((uint8_t)t30 == 0u) goto L_1012426d;
-L_101241be: ;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
+    t30 = Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x50u, 0x50u, &pnx_callee_eax);
+    if (((uint8_t)t30) == 0u)
+    {
+        goto L_1012426d;
+    }
+L_101241be:;
+    xi_fpush(pnx_st, pnx_top, (double)g_1032961c);
     return 0u;
-L_101241c7: ;
+L_101241c7:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t24 = (uint32_t)(uintptr_t)((FsKeyboard_isCtrlDown((uint32_t)(uintptr_t)(self), 0xcbu, &pnx_callee_eax), pnx_callee_eax));
-    t25 = (*out_ecx);
+    t24 = (FsKeyboard_isCtrlDown((uint8_t *)self, 0xcbu, &pnx_callee_eax), pnx_callee_eax);
+    t25 = ((struct x_menu_conf1 *)(*out_ecx));
     t26 = (*out_edx);
-    if ((uint8_t)t24 != 0u) goto L_10124264;
+    if (((uint8_t)t24) != 0u)
+    {
+        goto L_10124264;
+    }
     ecx = t25;
     edx = t26;
     loc_4 = 0xcdu;
-L_101241de: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t27 = (FsKeyboard_isCtrlDown(ecx, loc_4, &pnx_callee_eax), pnx_callee_eax);
-    if ((uint8_t)t27 == 0u) goto L_1012426d;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
+L_101241de:;
+    t27 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, loc_4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    if (((uint8_t)t27) == 0u)
+    {
+        goto L_1012426d;
+    }
+    xi_fpush(pnx_st, pnx_top, (double)g_1032961c);
     return 0u;
-L_101241f4: ;
+L_101241f4:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t21 = (uint32_t)(uintptr_t)((FsKeyboard_isCtrlDown((uint32_t)(uintptr_t)(self), 0xc8u, &pnx_callee_eax), pnx_callee_eax));
-    t22 = (*out_ecx);
+    t21 = (FsKeyboard_isCtrlDown((uint8_t *)self, 0xc8u, &pnx_callee_eax), pnx_callee_eax);
+    t22 = ((struct x_menu_conf1 *)(*out_ecx));
     t23 = (*out_edx);
-    if ((uint8_t)t21 != 0u) goto L_10124264;
+    if (((uint8_t)t21) != 0u)
+    {
+        goto L_10124264;
+    }
     ecx = t22;
     edx = t23;
     loc_4 = 0xd0u;
     goto L_101241de;
-L_10124209: ;
+L_10124209:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t11 = (uint32_t)(uintptr_t)((FsKeyboard_isCtrlDown((uint32_t)(uintptr_t)(self), 0x49u, &pnx_callee_eax), pnx_callee_eax));
-    t12 = (*out_ecx);
+    t11 = (FsKeyboard_isCtrlDown((uint8_t *)self, 0x49u, &pnx_callee_eax), pnx_callee_eax);
+    t12 = ((struct x_menu_conf1 *)(*out_ecx));
     t13 = (*out_edx);
-    if ((uint8_t)t11 != 0u) goto L_101241be;
+    if (((uint8_t)t11) != 0u)
+    {
+        goto L_101241be;
+    }
     ecx = t12;
     edx = t13;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t14 = (FsKeyboard_isCtrlDown(ecx, 0xc9u, &pnx_callee_eax), pnx_callee_eax);
-    t15 = (*out_ecx);
+    t14 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, 0xc9u, &pnx_callee_eax), pnx_callee_eax);
+    t15 = ((struct x_menu_conf1 *)(*out_ecx));
     t16 = (*out_edx);
-    if ((uint8_t)t14 != 0u) goto L_101241be;
+    if (((uint8_t)t14) != 0u)
+    {
+        goto L_101241be;
+    }
     ecx = t15;
     edx = t16;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t17 = (FsKeyboard_isCtrlDown(ecx, 0x51u, &pnx_callee_eax), pnx_callee_eax);
-    t18 = (*out_ecx);
+    t17 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, 0x51u, &pnx_callee_eax), pnx_callee_eax);
+    t18 = ((struct x_menu_conf1 *)(*out_ecx));
     t19 = (*out_edx);
-    if ((uint8_t)t17 != 0u) goto L_10124264;
+    if (((uint8_t)t17) != 0u)
+    {
+        goto L_10124264;
+    }
     ecx = t18;
     edx = t19;
     loc_4 = 0xd1u;
-L_1012425b: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t20 = (FsKeyboard_isCtrlDown(ecx, loc_4, &pnx_callee_eax), pnx_callee_eax);
-    if ((uint8_t)t20 == 0u) goto L_1012426d;
-L_10124264: ;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032a3f0u)));
+L_1012425b:;
+    t20 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, loc_4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    if (((uint8_t)t20) == 0u)
+    {
+        goto L_1012426d;
+    }
+L_10124264:;
+    xi_fpush(pnx_st, pnx_top, (double)g_1032a3f0);
     return 0u;
-L_10124234: ;
+L_10124234:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)((FsKeyboard_isCtrlDown((uint32_t)(uintptr_t)(self), 0x36u, &pnx_callee_eax), pnx_callee_eax));
-    t3 = (*out_ecx);
+    t2 = (FsKeyboard_isCtrlDown((uint8_t *)self, 0x36u, &pnx_callee_eax), pnx_callee_eax);
+    t3 = ((struct x_menu_conf1 *)(*out_ecx));
     t4 = (*out_edx);
-    if ((uint8_t)t2 != 0u)
+    if (((uint8_t)t2) != 0u)
     {
         ecx = t3;
         edx = t4;
@@ -158,26 +186,33 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     ecx = t3;
     edx = t4;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (FsKeyboard_isCtrlDown(ecx, 0x2au, &pnx_callee_eax), pnx_callee_eax);
-    t6 = (*out_ecx);
+    t5 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, 0x2au, &pnx_callee_eax), pnx_callee_eax);
+    t6 = ((struct x_menu_conf1 *)(*out_ecx));
     t7 = (*out_edx);
-    if ((uint8_t)t5 == 0u) goto L_1012426d;
+    if (((uint8_t)t5) == 0u)
+    {
+        goto L_1012426d;
+    }
     ecx = t6;
     edx = t7;
-L_1012424a: ;
+L_1012424a:;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t8 = (FsKeyboard_isCtrlDown(ecx, 0x4du, &pnx_callee_eax), pnx_callee_eax);
-    t9 = (*out_ecx);
+    t8 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, 0x4du, &pnx_callee_eax), pnx_callee_eax);
+    t9 = ((struct x_menu_conf1 *)(*out_ecx));
     t10 = (*out_edx);
-    if ((uint8_t)t8 != 0u) goto L_101241be;
+    if (((uint8_t)t8) != 0u)
+    {
+        goto L_101241be;
+    }
     ecx = t9;
     edx = t10;
     loc_4 = 0x4bu;
     goto L_1012425b;
-L_1012426d: ;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
+L_1012426d:;
+    xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define getKeyboard_step_IsCursorActive(a0, a1, a2, a3, a4, a5, a6, a7, a8) getKeyboard_step_IsCursorActive((struct x_menu_conf1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

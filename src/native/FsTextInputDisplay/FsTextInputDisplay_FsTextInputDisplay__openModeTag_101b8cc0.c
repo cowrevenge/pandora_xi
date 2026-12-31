@@ -12,20 +12,19 @@ uint32_t esi;
     uint32_t t2;
     uint32_t t3;
     if (arg1 - 2u > 0xdu) goto L_101b8d2c;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x101b8d38u + arg1 * 4u - 8u));
-    switch (t1 - XI_RD)
+    switch (arg1 - 2u)
     {
-    case 0x101b8cd7u: goto L_101b8cd7;
-    case 0x101b8cdeu: goto L_101b8cde;
-    case 0x101b8ce5u: goto L_101b8ce5;
-    case 0x101b8cecu: goto L_101b8cec;
-    case 0x101b8cf3u: goto L_101b8cf3;
-    case 0x101b8cfau: goto L_101b8cfa;
-    case 0x101b8d01u: goto L_101b8d01;
-    case 0x101b8d08u: goto L_101b8d08;
-    case 0x101b8d0fu: goto L_101b8d0f;
-    case 0x101b8d2cu: goto L_101b8d2c;
-    default: XI_TRAP(0x101b8cd0u, "switch");
+    case 0: goto L_101b8cd7;
+    case 1: goto L_101b8cde;
+    case 2: goto L_101b8ce5;
+    case 3: goto L_101b8cec;
+    case 4: goto L_101b8cf3;
+    case 10: goto L_101b8cfa;
+    case 9: goto L_101b8d01;
+    case 12: goto L_101b8d08;
+    case 13: goto L_101b8d0f;
+    case 5: case 6: case 7: case 8: case 11: goto L_101b8d2c;
+    default: XI_TRAP(0x1b8cd0u, "switch");
     }
     return;
 L_101b8cd7: ;

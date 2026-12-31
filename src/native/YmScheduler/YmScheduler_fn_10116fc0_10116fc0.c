@@ -1,32 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10116fc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10116fc0 */
+#define XI_TYPED
 #include "YmScheduler_fn_10116fc0_10116fc0.h"
 #include "CTkMenuMng_CTkMenuMng_layout_remove_1015dfd0.h"
 
-uint32_t YmScheduler_fn_10116fc0(struct YmScheduler *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
+uintptr_t YmScheduler_fn_10116fc0(struct o_10056270_0 *self, uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-const uint32_t local = (uint32_t)(uintptr_t)(self) + 0x30u;
-    const unsigned char *ptr = pnx_sp0 + (-4);
-    /* Original stack before the call:
-       [(uint32_t)(pnx_sp0_src + (uint32_t)(-4))] = self + 0x30
-       [(uint32_t)(pnx_sp0_src + (uint32_t)(-8))] = ptr
-       call pushes return address at [(uint32_t)(pnx_sp0_src + (uint32_t)(-12))]
-       callee is stdcall ret 4, so after the call esp is (uint32_t)(pnx_sp0_src + (uint32_t)(-4)).
-    */
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(local));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_eax = (uint32_t)(uintptr_t)(ptr);
-    *out_ecx = 0x10621838u;
-
-    *out_eax = (CTkMenuMng_CTkMenuMng_layout_remove(XI_CAST(struct CTkMenuMng *, (*out_ecx)), (uint32_t)(uintptr_t)(ptr), 0u, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), (*out_eax));
-
-    /* pop ecx: after the stdcall ret 4, esp is (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), so this reads the local slot. */
-    *out_ecx = xi_ld32(pnx_sp0 + (-4));
-
-    /* ret leaves eax and edx exactly as the callee left them. */
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_4;
+#endif
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t local = (uintptr_t)(&self->p_30);
+    uintptr_t *ptr = &l_4;
+    l_4 = local;
+    *out_eax = (uintptr_t)ptr;
+    *out_ecx = (uintptr_t)(&g_10621838);
+    *out_eax = ((XI_AT(-12) CTkMenuMng_CTkMenuMng_layout_remove((struct o_1015dfd0_0 *)((struct o_10621838 *)(*out_ecx)), ptr, 0u, out_eax, out_ecx, &pnx_callee_edx)), (*out_eax));
+    *out_ecx = l_4;
     return (*out_eax);
     return 0u;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmScheduler_fn_10116fc0(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) YmScheduler_fn_10116fc0((struct o_10056270_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

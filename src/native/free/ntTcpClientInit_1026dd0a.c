@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026dd0a */
 #define XI_TYPED
 #include "ntTcpClientInit_1026dd0a.h"
+#include "FontGlyphCache_MarkState3_1026db44.h"
 #include "ntTcp_init_socket_state_1026d72c.h"
 #include "perror_fragment_10316dab.h"
 
@@ -40,7 +41,7 @@ extern void ntTcpClientInit_do_nt_queue_push(uint32_t, uintptr_t, uintptr_t, uin
 extern uintptr_t fn_103169e0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_103169e0(sp, ...) (fn_103169e0)(__VA_ARGS__)
 #endif
-uint32_t ntTcpClientInit(uint32_t pnx_entry, void *self, uintptr_t in_df, uint32_t in_eax, uint32_t in_ebp, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
+uint32_t ntTcpClientInit(uint32_t pnx_entry, void *self, uintptr_t in_df, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -64,6 +65,7 @@ uint32_t ntTcpClientInit(uint32_t pnx_entry, void *self, uintptr_t in_df, uint32
     uintptr_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_af = 0u;
     uintptr_t pnx_callee_cf = 0u;
     uintptr_t pnx_callee_df = 0u;
@@ -74,7 +76,7 @@ uint32_t ntTcpClientInit(uint32_t pnx_entry, void *self, uintptr_t in_df, uint32
     uintptr_t pnx_callee_pf = 0u;
     uintptr_t pnx_callee_sf = 0u;
     uintptr_t pnx_callee_zf = 0u;
-    uintptr_t eax = in_eax;
+    uintptr_t eax = (uint32_t)in_eax;
     uintptr_t ecx = (uintptr_t)((void *)(*out_ecx));
     uintptr_t edx;
     uint32_t loc_4;
@@ -89,7 +91,7 @@ uint32_t ntTcpClientInit(uint32_t pnx_entry, void *self, uintptr_t in_df, uint32
     uintptr_t t16;
     uint32_t t17;
     uintptr_t t18;
-    uintptr_t t19;
+    struct o_1026dc4c_v49 *t19;
     uint32_t t2;
     uintptr_t t20;
     uintptr_t t21;
@@ -106,7 +108,7 @@ uint32_t ntTcpClientInit(uint32_t pnx_entry, void *self, uintptr_t in_df, uint32
     switch (pnx_entry)
     {
         case 1:
-            in_eax = (uint32_t)(*out_eax);
+            in_eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
             in_esi = l_8;
@@ -115,7 +117,7 @@ uint32_t ntTcpClientInit(uint32_t pnx_entry, void *self, uintptr_t in_df, uint32
             *out_esi = l_8;
             goto E_1026dd28;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
             in_esi = l_8;
@@ -124,44 +126,44 @@ uint32_t ntTcpClientInit(uint32_t pnx_entry, void *self, uintptr_t in_df, uint32
             *out_esi = l_8;
             goto E_1026dd2d;
         case 3:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             goto E_1026dd65;
         case 4:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             goto E_1026dd67;
         case 5:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             goto E_1026dd8d;
         case 6:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             goto E_1026dd8f;
         case 7:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             loc_8 = l_8;
             loc_4 = l_4;
             goto E_1026dd96;
         case 8:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             goto E_1026ddbd;
         case 9:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             goto E_1026ddbf;
         case 10:
-            in_eax = (uint32_t)(*out_eax);
+            in_eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
             in_esi = l_8;
@@ -170,7 +172,7 @@ uint32_t ntTcpClientInit(uint32_t pnx_entry, void *self, uintptr_t in_df, uint32
             *out_esi = l_8;
             goto E_1026ddc1;
         case 11:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             goto E_1026ddc3;
@@ -214,8 +216,8 @@ E_1026dd96:;
     l_c = (uintptr_t)g_1099aeb0;
     *out_ecx = (uintptr_t)g_1099aeb0;
     *out_edx = t18;
-    t19 = (uintptr_t)g_1099aeb0;
-    *out_eax = XI_CALL_AT(0, (uintptr_t)c_1026db44, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t19, (uintptr_t)l_8, (uintptr_t)l_4);
+    t19 = g_1099aeb0;
+    *out_eax = (FontGlyphCache_MarkState3((uintptr_t)t19, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t20 = (*out_ecx);
     t21 = (*out_edx);
     eax = 0u;
@@ -229,7 +231,7 @@ E_1026ddc3:;
     *out_zf = 1u;
     *out_sf = 0u;
     *out_of = 0u;
-    *out_eax = (uint32_t)eax;
+    *out_eax = eax;
     *out_edx = edx;
     t22 = l_8;
     t23 = (perror_fragment(0u), 0u);
@@ -240,7 +242,7 @@ E_1026ddc3:;
     return t23;
 L_1026dd2d:;
 E_1026dd2d:;
-    g_1099aeb0 = (struct o_1026ddcd_v13 *)(&g_1067a2a8);
+    g_1099aeb0 = (struct o_1026dc4c_v49 *)(&g_1067a2a8);
     l_c = 0x1007cu;
     l_10 = (uintptr_t)(&g_103a0868);
     l_14 = (uintptr_t)g_1099aeb0;
@@ -324,4 +326,4 @@ E_1026dd8f:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ntTcpClientInit(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a8) ntTcpClientInit(((a0) == 0x1026dd28u ? 1u : (a0) == 0x1026dd2du ? 2u : (a0) == 0x1026dd65u ? 3u : (a0) == 0x1026dd67u ? 4u : (a0) == 0x1026dd8du ? 5u : (a0) == 0x1026dd8fu ? 6u : (a0) == 0x1026dd96u ? 7u : (a0) == 0x1026ddbdu ? 8u : (a0) == 0x1026ddbfu ? 9u : (a0) == 0x1026ddc1u ? 10u : (a0) == 0x1026ddc3u ? 11u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define ntTcpClientInit(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a8) ntTcpClientInit(((a0) == 0x1026dd28u ? 1u : (a0) == 0x1026dd2du ? 2u : (a0) == 0x1026dd65u ? 3u : (a0) == 0x1026dd67u ? 4u : (a0) == 0x1026dd8du ? 5u : (a0) == 0x1026dd8fu ? 6u : (a0) == 0x1026dd96u ? 7u : (a0) == 0x1026ddbdu ? 8u : (a0) == 0x1026ddbfu ? 9u : (a0) == 0x1026ddc1u ? 10u : (a0) == 0x1026ddc3u ? 11u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

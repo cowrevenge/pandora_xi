@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d10c0 */
 #define XI_TYPED
 #include "JpegScreenshot_WriteWithFileMngA_101d10c0.h"
-
-/* not converted yet: XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile */
-#ifdef XI_JUDGE32
 #include "XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile_101c49a0.h"
-#ifdef XI_STACK
-#define XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) (XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
-#else
-#define XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) (XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
-#endif
-#else
-extern void XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile(sp, ...) (XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile)(__VA_ARGS__)
-#endif
+
 uintptr_t JpegScreenshot_WriteWithFileMngA(uint32_t pnx_entry, struct o_101d10c0_1 *arg1, uintptr_t arg2, uintptr_t in_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -85,7 +74,7 @@ E_101d10d5:;
 E_101d10df:;
     t1 = arg1->f_4;
     *out_eax = arg2;
-    t2 = (XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile(-24, g_10662dcc, arg2, 0u, 0u, 0u, 0u, arg2, t1, &pnx_callee_ecx, out_edx), 0u);
+    t2 = ((XI_AT(-24) XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile(g_10662dcc, arg2, 0u, 0u, 0u, 0u, arg2, t1, &pnx_callee_ecx, out_edx)), 0u);
     if (((int32_t)t2) >= 0)
     {
         eax = (t2 & 0xffffff00u) | 1u;
@@ -102,7 +91,6 @@ E_101d10fe:;
     return eax;
 }
 
-#undef XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

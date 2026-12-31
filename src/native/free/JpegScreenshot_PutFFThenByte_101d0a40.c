@@ -1,32 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d0a40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d0a40 */
+#define XI_TYPED
 #include "JpegScreenshot_PutFFThenByte_101d0a40.h"
 #include "YkJpgBit_WriteByte_101d09c0.h"
 
-void JpegScreenshot_PutFFThenByte(uint32_t eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx)
+void JpegScreenshot_PutFFThenByte(uintptr_t eax, uint32_t arg_0x4, uintptr_t *out_ecx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-/* 101d0a40: push 0xff */
-    /* 101d0a45: call 0x101d09c0
-     *
-     * The callee is __thiscall and ends in ret 4, so it consumes the pushed 0xff
-     * and leaves esp equal to the entry esp ((uint32_t)(pnx_sp0_src + (uint32_t)(0))).
-     */
-    (YkJpgBit_WriteByte((*out_ecx), 0xFFu), 0u);
-
-    /* 101d0a4a: mov eax, dword ptr [esp + 4] */
-    /* 101d0a4e: and eax, 0xff */
-    /* 101d0a53: mov dword ptr [esp + 4], eax */
+    XI_ENTER
+#ifdef XI_STACK
+#define a_4 (*(struct o_10001e70_v183 *)(uintptr_t)(xi_my + (4)))
+#else
+    struct o_10001e70_v183 a_4;
+    *(uint32_t *)((unsigned char *)&a_4 + 0) = arg_0x4;
+#endif
+    (YkJpgBit_WriteByte((struct o_101d09c0_0 *)((struct o_101d0600_2 *)(*out_ecx)), 0xFFu), 0u);
     {
-    const unsigned char *addr = pnx_sp0 + (4);
-        const uint32_t v = arg_0x4 & 0xFFu;
-        arg_0x4 = (uint32_t)(v);
+        struct o_10001e70_v183 *addr = &a_4;
+        uint32_t v = arg_0x4 & 0xFFu;
+        arg_0x4 = v;
     }
-
-    /* 101d0a57: jmp 0x101d09c0
-     *
-     * Tail call: the target sees the current stack and its own ret 4 returns to
-     * this function's caller.  The adapter will account for the target's ret 4.
-     */
-    (YkJpgBit_WriteByte((*out_ecx), arg_0x4), 0u);
+    (YkJpgBit_WriteByte((struct o_101d09c0_0 *)((struct o_101d0600_2 *)(*out_ecx)), arg_0x4), 0u);
 }
+
+#undef a_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define JpegScreenshot_PutFFThenByte(a0, a1, a2, a3) (XI_SP(a1) JpegScreenshot_PutFFThenByte((uintptr_t)(uintptr_t)(a0), (a2), (uintptr_t *)(uintptr_t)(a3)))

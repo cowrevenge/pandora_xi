@@ -15,16 +15,16 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqVtxAllocateField(struct o_102a99a0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t in_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqVtxAllocateField(struct o_102a99a0_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t in_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_102a9910_v19 *uVar1;
-    if (((int32_t)param_1->a_18[(int32_t)param_2]) == 0)
+    struct o_10299d80_v181 *uVar1;
+    if (param_1->a_18[(int32_t)((uint32_t)param_2)] == 0)
     {
-        param_1->a_18[(int32_t)param_2] = param_3;
-        uVar1 = ((XI_AT(-28) SqMem_AllocZeroed(((int32_t)param_1->f_14) * param_3, 4, (uintptr_t)(&g_103be750), 0x15f, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_102a9910_v19 *)(*out_eax)));
-        param_1->a_54[(int32_t)param_2] = uVar1;
+        param_1->a_18[(int32_t)((uint32_t)param_2)] = (struct o_10299d80_v181 *)param_3;
+        uVar1 = ((XI_AT(-28) SqMem_AllocZeroed(((int32_t)param_1->f_14) * (uint32_t)param_3, 4, (uintptr_t)(&g_103be750), 0x15f, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_10299d80_v181 *)(*out_eax)));
+        param_1->a_54[(int32_t)((uint32_t)param_2)] = uVar1;
         return;
     }
     *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
@@ -35,4 +35,4 @@ void sqVtxAllocateField(struct o_102a99a0_0 *param_1, uint32_t param_2, uint32_t
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqVtxAllocateField(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) sqVtxAllocateField((struct o_102a99a0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define sqVtxAllocateField(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) sqVtxAllocateField((struct o_102a99a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

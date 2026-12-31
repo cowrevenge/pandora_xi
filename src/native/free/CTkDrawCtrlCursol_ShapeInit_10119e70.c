@@ -1,75 +1,112 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10119e70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10119e70 */
+#define XI_TYPED
 #include "CTkDrawCtrlCursol_ShapeInit_10119e70.h"
-#include "ShapeMng_FindShape_10120450.h"
 
-uint32_t CTkDrawCtrlCursol_ShapeInit(unsigned char *self, uint32_t in_esi, uint32_t pnx_sp0_src)
+/* not converted yet: ShapeMng_FindShape */
+#ifdef XI_JUDGE32
+#include "ShapeMng_FindShape_10120450.h"
+#ifdef XI_STACK
+#define ShapeMng_FindShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(ShapeMng_FindShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
+#else
+#define ShapeMng_FindShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(ShapeMng_FindShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
+#endif
+#else
+extern uintptr_t ShapeMng_FindShape(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define ShapeMng_FindShape(sp, ...) (ShapeMng_FindShape)(__VA_ARGS__)
+#endif
+uintptr_t CTkDrawCtrlCursol_ShapeInit(struct o_10119e70_0 *self, uintptr_t in_esi)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
-uint32_t eax;
-    uint32_t edx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#else
+    uintptr_t l_28;
+    uintptr_t l_24;
+    uint32_t l_20;
+    uint32_t l_1c;
+    uint32_t l_18;
+    uintptr_t l_14;
+#endif
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(in_esi));
-    if (xi_ld32(self + (20)) == 0u)
+    uintptr_t t3;
+    struct o_10018d00_v85 ***t4;
+    struct o_10018d00_v85 ***t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    l_24 = in_esi;
+    if (self->f_14 == 0)
     {
-        eax = xi_ld32(self + (20));
+        eax = (uintptr_t)self->f_14;
         goto L_10119ef5;
     }
-    eax = xi_ld32(self + (20));
-    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(t1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
-    t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (12));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));
-    if (xi_ld32(self + (4)) != 0u) goto L_10119eba;
+    eax = (uintptr_t)self->f_14;
+    l_20 = ((struct o_10119e70_v1 *)eax)->f_0;
+    t1 = ((struct o_10119e70_v1 *)eax)->f_4;
+    l_1c = t1;
+    t2 = ((struct o_10119e70_v1 *)eax)->f_8;
+    l_18 = t2;
+    t3 = ((struct o_10119e70_v1 *)eax)->f_c;
+    l_14 = t3;
+    if (self->f_4 != 0)
+    {
+        goto L_10119eba;
+    }
     edx = t3;
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    t4 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), eax, 0u, 0u, 0u, edx, in_esi, (pnx_sp0_src - 0x2cu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    xi_st32(self + (4), (uint32_t)(t4));
-    if (t4 == 0u)
+    l_28 = (uintptr_t)(&l_20);
+    t4 = ((struct o_10018d00_v85 ***)ShapeMng_FindShape(-44, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].f_2a0)), (uintptr_t)(&l_20), (uintptr_t)((struct o_10119e70_v1 *)eax), 0u, 0u, 0u, edx, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    self->f_4 = t4;
+    if (t4 == 0)
     {
-        eax = t4;
+        eax = (uintptr_t)t4;
         goto L_10119ef5;
     }
-L_10119eba: ;
-    if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (20))) + (32)) != 0u)
+L_10119eba:;
+    if (self->f_14->f_20 != 0u)
     {
-        eax = xi_ld32(self + (20));
+        eax = (uintptr_t)self->f_14;
         goto L_10119edc;
     }
-    eax = xi_ld32(self + (20));
-    t5 = xi_ld32(self + (4));
-    xi_st8(self + (48), (uint8_t)(1u));
-    t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0)) + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (32)) * 4u));
-    t7 = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
-    xi_st32(self + (12), (uint32_t)(t6));
+    eax = (uintptr_t)self->f_14;
+    t5 = self->f_4;
+    self->f_30 = (uint8_t)1u;
+    t6 = (uintptr_t)(*t5)[(int32_t)((uint32_t)((int16_t)((struct o_10119e70_v1 *)eax)->f_20))];
+    t7 = (uintptr_t)(*t5);
+    self->f_c = t6;
     return t7;
-L_10119edc: ;
-    xi_st8(self + (48), (uint8_t)(0u));
-    xi_st16(self + (46), (uint16_t)(0u));
-    t8 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0)) + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (32)) * 4u));
-    t9 = xi_ld32(self + (4));
-    xi_st32(self + (12), (uint32_t)(t8));
+L_10119edc:;
+    self->f_30 = (uint8_t)0u;
+    self->f_2e = (uint16_t)0u;
+    t8 = (uintptr_t)(*self->f_4)[(int32_t)((uint32_t)((int16_t)((struct o_10119e70_v1 *)eax)->f_20))];
+    t9 = (uintptr_t)self->f_4;
+    self->f_c = t8;
     eax = t9;
-L_10119ef5: ;
+L_10119ef5:;
     return eax;
 }
+
+#undef ShapeMng_FindShape
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_24
+#undef l_28
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkDrawCtrlCursol_ShapeInit(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkDrawCtrlCursol_ShapeInit((struct o_10119e70_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))))

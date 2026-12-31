@@ -35,11 +35,11 @@ uintptr_t YkWndMapList_OnDestroyPrimitive(struct o_101fbd00_0 *self, uintptr_t i
         t1 = (*out_edx);
         edx = t1;
     }
-    t2 = g_10663888;
+    t2 = *(&g_10662e98.f_9f0);
     ((struct o_100b2550_v1 *)t2)->f_94 = 0u;
     ((struct o_100b2550_v1 *)t2)->f_7a = (uint16_t)0u;
     *out_edx = edx;
-    return t2;
+    return eax;
 }
 
 #undef YkWndMapList_DisableEdit

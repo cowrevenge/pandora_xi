@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10240030.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_lobbywinSubA_OnDrawPrimitive_10240030.h"
+#include "draw_string_101c9780.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient_10119fb0.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "CTkMenuMng_GetWinCoefficient640_10160210.h"
@@ -14,6 +15,9 @@
 
 uint32_t menu_lobbywinSubA_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -303,7 +307,7 @@ E_102400f9:
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
         *out_edx = t11;
         pnx_esp = pnx_sp0_src - 0x168u;
-        t13 = pnx_gcall_at(pnx_esp, 0x101c9780u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))), 0x80808080u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-380))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-376))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-372))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-368))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-364))));
+        t13 = (draw_string(t12, t11, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t14 = (*out_ecx);
         t15 = (*out_edx);
         eax = t13;
@@ -595,7 +599,7 @@ E_1024039d:
             xi_st32(pnx_sp0 + (-412), (uint32_t)(eax));
             *out_eax = eax;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x17cu);
-            t49 = YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, ebp), xi_ld32(pnx_sp0 + (-400)), xi_ld32(pnx_sp0 + (-396)), xi_ld32(pnx_sp0 + (-388)), xi_ld32(pnx_sp0 + (-384)), eax, xi_ld32(pnx_sp0 + (-408)), xi_ld32(pnx_sp0 + (-404)), XI_CAST(unsigned char *, ebp), ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x24u), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-404))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-400))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-392))), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t49 = YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, ebp), xi_ld32(pnx_sp0 + (-400)), xi_ld32(pnx_sp0 + (-396)), xi_ld32(pnx_sp0 + (-388)), xi_ld32(pnx_sp0 + (-384)), eax, xi_ld32(pnx_sp0 + (-408)), xi_ld32(pnx_sp0 + (-404)), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, ebp)), ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x24u), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-404))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-400))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-392))), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             eax = t49;
             loc_14c = xi_ld32(pnx_sp0 + (-332));
         }
@@ -694,16 +698,15 @@ E_102404f1:
         goto L_10240563;
     }
 E_102404f8:
-    t73 = xi_ld32(XI_PTR(unsigned char *, 0x102405d8u + edi * 4u));
-    switch (t73 - XI_RD)
+    switch (edi)
     {
-    case 0x102404ffu: goto L_102404ff;
-    case 0x1024050fu: goto L_1024050f;
-    case 0x10240520u: goto L_10240520;
-    case 0x10240531u: goto L_10240531;
-    case 0x10240541u: goto L_10240541;
-    case 0x10240552u: goto L_10240552;
-    default: XI_TRAP(0x102404f8u, "switch");
+    case 0: goto L_102404ff;
+    case 1: goto L_1024050f;
+    case 2: goto L_10240520;
+    case 3: goto L_10240531;
+    case 4: goto L_10240541;
+    case 5: goto L_10240552;
+    default: XI_TRAP(0x2404f8u, "switch");
     }
     return 0;
 L_1024020e: ;

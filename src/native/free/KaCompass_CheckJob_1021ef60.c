@@ -32,12 +32,11 @@ L_1021ef87: ;
     x0 = (double)(XI_GLOBAL(float, 0x1032961cu));
 L_1021ef97: ;
     if ((uint8_t)arg1 - 6u > 0xau) goto L_1021efb3;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1021effcu + xi_ld8(XI_PTR(unsigned char *, 0x1021f004u + (uint8_t)arg1 - 6u)) * 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)((uint8_t)arg1 - 6u))
     {
-    case 0x1021efb3u: goto L_1021efb3;
-    case 0x1021efd8u: ecx = arg2; goto L_1021efd8;
-    default: XI_TRAP(0x1021efacu, "switch");
+    case 0: case 3: case 5: case 7: case 9: case 10: ecx = arg2; goto L_1021efd8;
+    case 1: case 2: case 4: case 6: case 8: goto L_1021efb3;
+    default: XI_TRAP(0x21efacu, "switch");
     }
     return;
 L_1021efb3: ;
@@ -57,7 +56,7 @@ L_1021efb3: ;
     {
     case 0x1021efd8u: goto L_1021efd8;
     case 0x1021efddu: goto L_1021efdd;
-    default: XI_TRAP(0x1021efd1u, "switch");
+    default: XI_TRAP(0x21efd1u, "switch");
     }
     return;
 L_1021efd8: ;

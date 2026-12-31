@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "fn_1031ae50_1031ae50.h"
 
-uintptr_t fn_1031ae50(uint32_t pnx_entry, uintptr_t self, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_edx, uint32_t in_fswx, void *machine_ebp, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t fn_1031ae50(uint32_t pnx_entry, uintptr_t self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t in_fswx, void *machine_ebp, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -46,7 +46,7 @@ uintptr_t fn_1031ae50(uint32_t pnx_entry, uintptr_t self, uint32_t in_eax, uintp
     }
 E_1031ae50:;
     t1 = l_4;
-    ((struct o_1031ae50_3 *)in_ebp)[-80].f_0_2 = (uint16_t)((uint16_t)xi_fsw(xin0, 0.0, (*pnx_top), 0u, in_fswx));
+    ((struct o_1031ae50_3 *)in_ebp)[-80].f_0_2 = (uint16_t)((uint16_t)xi_fsw(xin0, 0.0, (*pnx_top), 0u, (uint32_t)in_fswx));
     t2 = ((struct o_1031ae50_3 *)in_ebp)[-80].f_1_1;
     if (t2 & 1u)
     {
@@ -72,11 +72,11 @@ E_1031ae72:;
 L_1031ae73:;
 E_1031ae73:;
     ((uint8_t *)in_ebp)[-144] = (uint8_t)4u;
-    return XI_CALL_AT(0, (uintptr_t)c_1031b056, 0xfu, (uintptr_t)((uint32_t)eax), (uintptr_t)self, (uintptr_t)in_edx, 0u);
+    return XI_CALL_AT(0, (uintptr_t)c_1031b056, 0xfu, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)in_edx, 0u);
     return eax;
 }
 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_1031ae50(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a7) fn_1031ae50(((a0) == 0x1031ae64u ? 1u : (a0) == 0x1031ae70u ? 2u : (a0) == 0x1031ae72u ? 3u : (a0) == 0x1031ae73u ? 4u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (void *)(uintptr_t)(a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))
+#define fn_1031ae50(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a7) fn_1031ae50(((a0) == 0x1031ae64u ? 1u : (a0) == 0x1031ae70u ? 2u : (a0) == 0x1031ae72u ? 3u : (a0) == 0x1031ae73u ? 4u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (void *)(uintptr_t)(a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

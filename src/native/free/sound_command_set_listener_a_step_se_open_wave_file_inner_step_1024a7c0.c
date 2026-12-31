@@ -4,6 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 #include "se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_1024a370.h"
+#include "sound_command_set_listener_a_step_se_open_wave_file_inner_step_inner_step_1024a1b0.h"
 
 void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_1024a7c0_3 *arg1, void *arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, struct o_1024a460_21 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -19,6 +20,7 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
     uint32_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ebp;
     uintptr_t ebx = in_ebx;
@@ -868,7 +870,7 @@ E_1024a7e7:;
     *out_eax = t4;
     *out_ecx = (uintptr_t)arg2;
     *out_edx = arg4;
-    t5 = XI_CALL_AT(-8, (uintptr_t)c_1024a1b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)t4, (uintptr_t)arg4, (uintptr_t)arg2, (uintptr_t)in_edi, (uintptr_t)in_esi);
+    t5 = (sound_command_set_listener_a_step_se_open_wave_file_inner_step_inner_step(t4, arg4, (uintptr_t)arg2, &pnx_callee_eax), pnx_callee_eax);
     t6 = ((void *)(*out_ecx));
     t7 = (*out_edx);
     if (t5 == 0)
@@ -901,7 +903,7 @@ E_1024a811:;
             {
             E_1024a840:;
                 edx = arg4;
-                esi = g_103889f0.a_0[(int32_t)((uint32_t)arg4)];
+                esi = g_103889f0.a_0_4[(int32_t)((uint32_t)arg4)];
             }
             else
             {
@@ -925,7 +927,7 @@ E_1024a811:;
     E_1024a818:;
         ecx = arg1->f_28;
         ebp = 0u;
-        esi = g_103889f0.a_0[arg1->f_28];
+        esi = g_103889f0.a_0_4[arg1->f_28];
     }
 E_1024a852:;
     *out_eax = eax;
@@ -1055,7 +1057,7 @@ E_1024a8de:;
             if (((uint32_t)eax & 8u) == 0u)
             {
             E_1024a931:;
-                t34 = g_103889f0.a_0[(int32_t)((uint32_t)arg4)];
+                t34 = g_103889f0.a_0_4[(int32_t)((uint32_t)arg4)];
                 ((struct o_1024a7c0_v406 *)ebp)->f_cc = t34;
             }
             else
@@ -1077,7 +1079,7 @@ E_1024a8de:;
     else
     {
     E_1024a8eb:;
-        t33 = g_103889f0.a_0[arg1->f_28];
+        t33 = g_103889f0.a_0_4[arg1->f_28];
         ((struct o_1024a7c0_v412 *)ebp)->f_d0 = 0u;
         ((struct o_1024a7c0_v412 *)ebp)->f_cc = t33;
     }
@@ -1085,7 +1087,7 @@ E_1024a94b:;
     if ((arg1->f_29 & 0x20u) == 0u)
     {
     E_1024a995:;
-        t41 = g_103889f0.a_0[(int32_t)((uint32_t)arg4)];
+        t41 = g_103889f0.a_0_4[(int32_t)((uint32_t)arg4)];
         ((struct o_1024a7c0_v420 *)ebp)->f_6c = 0u;
         ((struct o_1024a7c0_v420 *)ebp)->f_70 = (uint32_t)((uint32_t)t41 << 0xcu);
         ecx = arg4;
@@ -1094,7 +1096,7 @@ E_1024a94b:;
     else
     {
     E_1024a951:;
-        t36 = ((((uint32_t)g_103889f0.a_0[(int32_t)((uint32_t)arg4)] - (uint32_t)g_103889f4) << 0xcu) & 0xffff00ffu) | (((uint32_t)((uint8_t)(((((uint32_t)g_103889f0.a_0[(int32_t)((uint32_t)arg4)] - (uint32_t)g_103889f4) << 0xcu) >> 8u) | 8u))) << 8u);
+        t36 = ((((uint32_t)g_103889f0.a_0_4[(int32_t)((uint32_t)arg4)] - (uint32_t)g_103889f4) << 0xcu) & 0xffff00ffu) | (((uint32_t)((uint8_t)(((((uint32_t)g_103889f0.a_0_4[(int32_t)((uint32_t)arg4)] - (uint32_t)g_103889f4) << 0xcu) >> 8u) | 8u))) << 8u);
         ((struct o_1024a7c0_v427 *)ebp)->f_74 = t36;
         t37 = (uint32_t)g_103889f4 << 0xcu;
         ((struct o_1024a7c0_v427 *)ebp)->f_70 = t37;

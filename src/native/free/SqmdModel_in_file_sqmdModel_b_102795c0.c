@@ -16,7 +16,7 @@
 extern uintptr_t sqMemRealloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemRealloc(sp, ...) (sqMemRealloc)(__VA_ARGS__)
 #endif
-void SqmdModel_in_file_sqmdModel_b(void *self, uint32_t arg4, uint32_t arg5, struct o_102795c0_3 *arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqmdModel_in_file_sqmdModel_b(void *self, uintptr_t arg4, uint32_t arg5, struct o_102795c0_3 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -30,18 +30,18 @@ void SqmdModel_in_file_sqmdModel_b(void *self, uint32_t arg4, uint32_t arg5, str
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    struct o_10001e70_v183 *t13;
-    uint32_t *t14;
+    uintptr_t *t13;
+    uintptr_t *t14;
     uintptr_t t15;
     uintptr_t t16;
-    uint32_t t17;
+    uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
-    struct o_10001e70_v183 *t3;
+    uintptr_t *t3;
     uintptr_t t4;
     uintptr_t t5;
-    struct o_10001e70_v183 *t6;
+    uintptr_t *t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t *t9;
@@ -55,22 +55,22 @@ void SqmdModel_in_file_sqmdModel_b(void *self, uint32_t arg4, uint32_t arg5, str
         t1 = ((uint32_t)edi * 4u) + 4u;
         t2 = (uintptr_t)arg1->f_54;
         *out_edx = in_edx;
-        t3 = ((struct o_10001e70_v183 *)sqMemRealloc(-32, 0x0u, (uintptr_t)self, 0x567u, t1, (uintptr_t)(&g_103b37ec), 0x567u, in_eax, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, t2, t1, (uintptr_t)(&g_103b37ec), 0x567u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t3 = ((uintptr_t *)sqMemRealloc(-32, 0x0u, (uintptr_t)self, 0x567u, t1, (uintptr_t)(&g_103b37ec), 0x567u, in_eax, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, t2, t1, (uintptr_t)(&g_103b37ec), 0x567u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t4 = (*out_edx);
         t5 = (uintptr_t)arg1->f_4c;
-        arg1->f_54 = (uint32_t *)t3;
-        t6 = ((struct o_10001e70_v183 *)sqMemRealloc(-48, 0x0u, t5, 0x569u, t1, (uintptr_t)(&g_103b37ec), 0x569u, t2, in_ebp, (uintptr_t)(&g_103b37ec), edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, t5, t1, (uintptr_t)(&g_103b37ec), 0x569u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        arg1->f_54 = t3;
+        t6 = ((uintptr_t *)sqMemRealloc(-48, 0x0u, t5, 0x569u, t1, (uintptr_t)(&g_103b37ec), 0x569u, t2, in_ebp, (uintptr_t)(&g_103b37ec), edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, t5, t1, (uintptr_t)(&g_103b37ec), 0x569u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t7 = (*out_ecx);
         t8 = (uintptr_t)arg1->f_50;
-        arg1->f_4c = (uint32_t *)t6;
+        arg1->f_4c = t6;
         *out_edx = t8;
         t9 = ((uintptr_t *)sqMemRealloc(-64, 0x0u, t7, 0x56bu, t1, (uintptr_t)(&g_103b37ec), 0x56bu, t5, in_ebp, (uintptr_t)(&g_103b37ec), edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, t8, t1, (uintptr_t)(&g_103b37ec), 0x56bu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         arg1->f_50 = t9;
         t12 = (uintptr_t)arg1->f_98;
-        t13 = ((struct o_10001e70_v183 *)sqMemRealloc(-80, 0x0u, t10, 0x56du, t1, (uintptr_t)(&g_103b37ec), 0x56du, t8, in_ebp, (uintptr_t)(&g_103b37ec), edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, t12, t1, (uintptr_t)(&g_103b37ec), 0x56du, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-        arg1->f_98 = (uint32_t *)t13;
+        t13 = ((uintptr_t *)sqMemRealloc(-80, 0x0u, t10, 0x56du, t1, (uintptr_t)(&g_103b37ec), 0x56du, t8, in_ebp, (uintptr_t)(&g_103b37ec), edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, t12, t1, (uintptr_t)(&g_103b37ec), 0x56du, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        arg1->f_98 = t13;
     }
     arg1->f_54[(int32_t)((uint32_t)edi)] = 0u;
     arg1->f_4c[(int32_t)((uint32_t)edi)] = arg2;
@@ -85,7 +85,7 @@ void SqmdModel_in_file_sqmdModel_b(void *self, uint32_t arg4, uint32_t arg5, str
     arg1->f_50[(int32_t)((uint32_t)edi)] = t15;
     t16 = arg1->f_50[(int32_t)((uint32_t)edi)];
     (sq_matrix44_copy(t16, arg3, 0u), 0u);
-    t17 = arg1->f_54[(int32_t)((uint32_t)edi)] | 0x20u;
+    t17 = (uint32_t)arg1->f_54[(int32_t)((uint32_t)edi)] | 0x20u;
     arg1->f_54[(int32_t)((uint32_t)edi)] = t17;
     t18 = (uint32_t)arg1->f_58 + 1u;
     arg1->f_58 = t18;
@@ -100,4 +100,4 @@ L_102796ac:;
 #undef sqMemRealloc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqmdModel_in_file_sqmdModel_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a12) SqmdModel_in_file_sqmdModel_b((void *)(uintptr_t)(a0), (a1), (a2), (struct o_102795c0_3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define SqmdModel_in_file_sqmdModel_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a12) SqmdModel_in_file_sqmdModel_b((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_102795c0_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

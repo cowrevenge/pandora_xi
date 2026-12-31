@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024ce30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DancerJobChangeExit_1024ce30.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "StDancer_SetJobLock_102518b0.h"
 #include "fn_10312031_10312031.h"
 #include "gcMyroomDancerGet_100f0fa0.h"
@@ -8,6 +9,9 @@
 
 void DancerJobChangeExit(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -75,13 +79,13 @@ E_1024ce58:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t3 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0x12u, (uint32_t)(uintptr_t)(ecx));
+    t3 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), ecx, 0u, pnx_esp, 0x12u, ecx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     *out_ecx = t4;
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x24u);
+    t6 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x24u, 0u, pnx_esp, 0xau, 0x24u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     *out_edx = t8;

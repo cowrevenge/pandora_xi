@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ca3b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_state_alloc_init_102ca3b0.h"
+#include "atrac3_enc_reset_state_102ca8a0.h"
 #include "atrac3_enc_build_window_tables_102ca570.h"
 #include "atrac3_enc_select_cpu_routines_102ca600.h"
 
@@ -178,7 +179,7 @@ E_102ca4f8:
     t9 = xi_ld32(XI_PTR(unsigned char *, arg5 + esi * 4u));
     *out_eax = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t10 = pnx_gcall_at(pnx_esp, 0x102ca8a0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(in_edi));
+    t10 = atrac3_enc_reset_state(ebx, arg3, t9, eax);
     xi_st32(XI_PTR(unsigned char *, arg5 + esi * 4u), (uint32_t)(t10));
     if ((int32_t)(esi + 1u) < (int32_t)arg1)
     {

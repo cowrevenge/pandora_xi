@@ -100,7 +100,7 @@ E_1032316c:
         xi_st32(pnx_sp0 + (-136), (uint32_t)(esi));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x7cu;
-        t13 = TestDefaultLanguage(ecx, XI_CAST(unsigned char *, esi), loc_84, xi_ld32(pnx_sp0 + (-128)), 0u, edx, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t13 = TestDefaultLanguage(0u, XI_CAST(unsigned char *, ecx), esi, loc_84, 0u, edx, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t14 = (*out_edx);
         if (t13 == 0u)
         {

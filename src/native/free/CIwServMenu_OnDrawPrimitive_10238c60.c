@@ -1,11 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10238c60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwServMenu_OnDrawPrimitive_10238c60.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "mojishadow_10129f00.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "XiTextInputContext_getString_101c5e50.h"
 
 uint32_t CIwServMenu_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -197,7 +202,7 @@ E_10238d20:
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t17 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, 0x3eu);
+    t17 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x3eu, 0u, pnx_esp, 8u, 0x3eu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t18 = (*out_ecx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t17));
     t19 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-6)) + 4u;
@@ -206,7 +211,7 @@ E_10238d20:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t20));
     *out_edx = t19;
     pnx_esp = pnx_sp0_src - 0x0u;
-    pnx_gcall_at(pnx_esp, 0x10129f00u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(t20), (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(t17), 0u, 0x80808080u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-4))));
+    mojishadow(t20, t19, t17, 0u, 0x80808080u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t21 = (*out_edx);
     t22 = xi_ld32(self + (52)) + 1u;
     xi_st32(self + (52), (uint32_t)(t22));

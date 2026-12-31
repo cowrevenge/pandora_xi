@@ -52,7 +52,7 @@ E_10221ef0:;
 E_10221f0d:;
     *out_esi = in_esi;
     *out_edx = self->f_0;
-    return XI_CALL_AT(0, (uintptr_t)((struct o_n16239 *)self->f_0)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)self->f_0);
+    return XI_CALL_AT(0, (uintptr_t)((struct o_n17377 *)self->f_0)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)self->f_0);
     return 0u;
 }
 

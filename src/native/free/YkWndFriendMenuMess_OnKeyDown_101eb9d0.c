@@ -127,14 +127,13 @@ E_101eb9f0:
 E_101eb9f8:
     if ((uint32_t)(int16_t)arg2 - 1u > 3u) goto L_101ebaff;
 E_101eba07:
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x101ebb14u + (uint32_t)(int16_t)arg2 * 4u - 4u));
-    switch (t3 - XI_RD)
+    switch ((uint32_t)(int16_t)arg2 - 1u)
     {
-    case 0x101eba0eu: goto L_101eba0e;
-    case 0x101eba80u: goto L_101eba80;
-    case 0x101ebabbu: goto L_101ebabb;
-    case 0x101ebaedu: goto L_101ebaed;
-    default: XI_TRAP(0x101eba07u, "switch");
+    case 0: goto L_101eba0e;
+    case 1: goto L_101eba80;
+    case 2: goto L_101ebabb;
+    case 3: goto L_101ebaed;
+    default: XI_TRAP(0x1eba07u, "switch");
     }
     return;
 L_101eba0e: ;

@@ -1,11 +1,23 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013a070 */
 #define XI_TYPED
 #include "TargetMenu_AdvanceHelpTimer_1013a070.h"
-#include "TargetMenu_AdvanceHelpTimer_call_helper_helper_1013a470.h"
 #include "TargetMenu_IsEvent_1013a060.h"
-#include "TargetMenu_wraps_IsEmpty_10150d60.h"
 #include "TkHelp_AdvanceTimer_1013a030.h"
 
+/* not converted yet: TargetMenu_AdvanceHelpTimer_call_helper_helper */
+#ifdef XI_JUDGE32
+#include "TargetMenu_AdvanceHelpTimer_call_helper_helper_1013a470.h"
+#define TargetMenu_AdvanceHelpTimer_call_helper_helper(a0, a1, a2) (TargetMenu_AdvanceHelpTimer_call_helper_helper)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void TargetMenu_AdvanceHelpTimer_call_helper_helper(uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: TargetMenu_wraps_IsEmpty */
+#ifdef XI_JUDGE32
+#include "TargetMenu_wraps_IsEmpty_10150d60.h"
+#define TargetMenu_wraps_IsEmpty(a0, a1, a2) (TargetMenu_wraps_IsEmpty)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void TargetMenu_wraps_IsEmpty(uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
 uint32_t TargetMenu_AdvanceHelpTimer(struct o_1013a070_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -77,6 +89,9 @@ L_1013a0c9:;
     return (uint32_t)eax & 0xffffff00u;
     return (uint32_t)eax;
 }
+
+#undef TargetMenu_AdvanceHelpTimer_call_helper_helper
+#undef TargetMenu_wraps_IsEmpty
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define TargetMenu_AdvanceHelpTimer(a0, a1, a2, a3, a4) (XI_SP(a2) TargetMenu_AdvanceHelpTimer((struct o_1013a070_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

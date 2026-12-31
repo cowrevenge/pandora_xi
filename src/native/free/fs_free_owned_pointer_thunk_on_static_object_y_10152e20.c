@@ -5,7 +5,7 @@
 uintptr_t fs_free_owned_pointer_thunk_on_static_object_y(uint32_t edx, uint32_t edx_in, uintptr_t *out_edx)
 {
     uintptr_t target = (uintptr_t)c_10257860;
-    uintptr_t self = (uintptr_t)(&g_105785d8);
+    uintptr_t self = (uintptr_t)(((struct o_105785d8 *)&g_105785c8.a_8[0].f_8));
     uintptr_t result = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)edx_in);
     *out_edx = edx_in;
     return result;

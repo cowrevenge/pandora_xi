@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10018850.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "music_resolve_bgw_path_10018850.h"
+#include "CXiMovie_fn_1021d3d0_1021d3d0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CXiMovie_CXiMovie_DestroyGlobal_1021d460.h"
 #include "CXiMovie_CXiMovie_GetDoubleField8_1021d4a0.h"
@@ -18,6 +19,9 @@
 
 void music_resolve_bgw_path(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -76,14 +80,13 @@ double d11;
     xi_st32(pnx_sp0 + (-268), (uint32_t)(in_edi));
     if (xi_ld32(self + (264)) > 3u) goto L_10018a34;
     eax = xi_ld32(self + (264));
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10018a40u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x10018874u: goto L_10018874;
-    case 0x10018961u: goto L_10018961;
-    case 0x10018a01u: goto L_10018a01;
-    case 0x10018a10u: goto L_10018a10;
-    default: XI_TRAP(0x1001886du, "switch");
+    case 0: goto L_10018874;
+    case 1: goto L_10018961;
+    case 2: goto L_10018a01;
+    case 3: goto L_10018a10;
+    default: XI_TRAP(0x01886du, "switch");
     }
     return;
 L_10018874: ;
@@ -104,7 +107,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x12cu);
     *out_ecx = t28;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-260));
     pnx_esp = pnx_sp0_src - 0x108u;
-    t29 = pnx_gcall_at(pnx_esp, 0x1021d3d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-260))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-260))), 0x104u);
+    t29 = (CXiMovie_fn_1021d3d0((uint32_t)(pnx_sp0_src + (uint32_t)(-260)), (*out_edi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t30 = (*out_ecx);
     t31 = (*out_edx);
     if ((uint8_t)t29 != 0u)

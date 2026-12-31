@@ -13,7 +13,7 @@ uintptr_t CBasePin_ctor(struct o_10262470_0 *self, uint32_t arg0, uintptr_t arg1
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     (void)arg3;
-    (CUnknown_ctor((struct o_10252ae0_2 *)self, arg0, 0u, 0u, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
+    (CUnknown_ctor((struct o_1022ed00_0 *)self, arg0, 0u, 0u, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
     self->f_1c = arg5;
     self->f_14 = 0u;
     self->f_18 = 0u;

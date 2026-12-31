@@ -1,19 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101149e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101149e0 */
+#define XI_TYPED
 #include "FDtXi_FDtXi_get_pending_operation_id_101149e0.h"
 
-void FDtXi_FDtXi_get_pending_operation_id(uint32_t *out_eax)
+void FDtXi_FDtXi_get_pending_operation_id(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x104e1b6cu)) == 0) {
-        *out_eax = (uint32_t)(-1); return;
-      }
-      if (xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1b6cu))) + (560)) == ((int16_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1b6cu))) + (562)) + 1U & 7)) {
-        *out_eax = (uint32_t)(-1); return;
-      }
-      *out_eax = (uint32_t)((int)(short)((uint8_t)((char)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1b6cu))) + (560)) - 1) & 7)); return;
-/* COW_LIFTED END */
+    if ((*(&g_104e1958.a_0[0].f_214)) == 0)
+    {
+        *out_eax = -1;
+        return;
+    }
+    if (((struct o_10114a20_v2 *)(*(&g_104e1958.a_0[0].f_214)))->f_230 == ((((int16_t)((struct o_10114a20_v2 *)(*(&g_104e1958.a_0[0].f_214)))->f_232) + 1U) & 7))
+    {
+        *out_eax = -1;
+        return;
+    }
+    *out_eax = (uint32_t)((int)((short)(((uint8_t)(((char)((struct o_10114a20_v2 *)(*(&g_104e1958.a_0[0].f_214)))->f_230) - 1)) & 7)));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtXi_FDtXi_get_pending_operation_id(a0) FDtXi_FDtXi_get_pending_operation_id((uintptr_t *)(uintptr_t)(a0))

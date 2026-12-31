@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006a630.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Gfx_do_CreateVertexBuffer_1006a630.h"
+#include "Gfx_CreateVertexBuffer_1006a020.h"
 #include "Gfx_forward_indirect_shared_step_1006a9d0.h"
 #include "Mem_AllocObject_10028640.h"
 
@@ -253,7 +254,7 @@ E_1006a714:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t11 = pnx_gcall_at(pnx_esp, 0x1006a020u, 0x0u, 0u, 0u, 0u, 4u, 0x152u, (uint32_t)(uintptr_t)(eax), 0u, 1u);
+        t11 = Gfx_CreateVertexBuffer(0x152u, eax, (*out_edi), (*out_esi), pnx_esp);
         t12 = (*out_edx);
         t13 = arg_0x4;
         xi_st32(self + (4), (uint32_t)(t11));
@@ -277,7 +278,7 @@ E_1006a735:
         *out_eax = eax;
         *out_edx = t14;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t15 = pnx_gcall_at(pnx_esp, 0x1006a020u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(eax * 3u), 0u, 1u);
+        t15 = Gfx_CreateVertexBuffer(t14, eax * 3u, (*out_edi), (*out_esi), pnx_esp);
         t16 = (*out_edx);
         t17 = arg_0x4;
         xi_st32(self + (8), (uint32_t)(t15));

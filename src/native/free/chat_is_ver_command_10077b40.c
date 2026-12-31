@@ -9,11 +9,11 @@ uintptr_t chat_is_ver_command(struct o_10064440_0 *arg2, uint32_t in_eax, uint32
 #ifdef XI_STACK
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_n16770 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_n18096 *)(uintptr_t)(xi_my + (-32)))
 #else
     uintptr_t l_28;
     uintptr_t l_24;
-    struct o_n16770 l_20;
+    struct o_n18096 l_20;
 #endif
     uint32_t eax;
     uint32_t ecx;

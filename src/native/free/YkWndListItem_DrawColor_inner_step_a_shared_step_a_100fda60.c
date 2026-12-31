@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndListItem_DrawColor_inner_step_a_shared_step_a_100fda60.h"
 
-uint32_t YkWndListItem_DrawColor_inner_step_a_shared_step_a(uint32_t arg1, uintptr_t arg2)
+uint32_t YkWndListItem_DrawColor_inner_step_a_shared_step_a(uint32_t arg1, uint32_t arg2)
 {
     uint32_t eax;
     if (((uint8_t)arg2) == 0u)
@@ -27,6 +27,3 @@ L_100fda84:;
     return eax;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndListItem_DrawColor_inner_step_a_shared_step_a(a0, a1) YkWndListItem_DrawColor_inner_step_a_shared_step_a((a0), (uintptr_t)(uintptr_t)(a1))

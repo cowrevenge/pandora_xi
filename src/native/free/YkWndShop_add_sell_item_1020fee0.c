@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020fee0 */
 #define XI_TYPED
 #include "YkWndShop_add_sell_item_1020fee0.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "YkWndShop_clear_sell_slots_1020fea0.h"
 #include "YkWndShop_set_sell_item_1020fe70.h"
 
@@ -14,6 +15,9 @@ extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
 void YkWndShop_add_sell_item(struct o_1020fee0_0 *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uint16_t *edi;
@@ -44,7 +48,7 @@ void YkWndShop_add_sell_item(struct o_1020fee0_0 *self, uintptr_t arg1, uintptr_
         else
         {
             *out_edx = edx;
-            t4 = XI_CALL_AT(-8, (uintptr_t)c_10311bfb, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)0x1e8u, (uintptr_t)in_edi, (uintptr_t)in_esi);
+            t4 = (XI_AT(-8) Allocator_Generic(XI_ROOM(0x1e8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
             t5 = (*out_edx);
             if (t4 == 0)
             {

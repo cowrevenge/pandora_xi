@@ -17,7 +17,7 @@ uintptr_t CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_ToggleTo(uint32_t pnx_
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_10162fb0_5 *t1;
+    struct o_10162fb0_7 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -47,10 +47,10 @@ uintptr_t CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_ToggleTo(uint32_t pnx_
             break;
     }
 E_10162fb0:;
-    t1 = ((struct o_10162fb0_5 *)arg_0x4);
-    *out_eax = ((struct o_10162fb0_5 *)arg_0x4)->f_0;
+    t1 = ((struct o_10162fb0_7 *)arg_0x4);
+    *out_eax = ((struct o_10162fb0_7 *)arg_0x4)->a_0[0].f_0;
     *out_edx = in_edx;
-    t2 = ((struct o_10162fb0_5 *)arg_0x4)->f_0;
+    t2 = ((struct o_10162fb0_7 *)arg_0x4)->a_0[0].f_0;
     t3 = XI_CALL_AT(-8, (uintptr_t)((struct o_10162fb0_v10 *)t2)->f_50, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t4 = (*out_edx);
     eax = t3;
@@ -60,7 +60,7 @@ E_10162fbf:;
     arg_0x4 = (uint32_t)((uint8_t)eax);
     t5 = (uint32_t)arg_0x4;
     *out_eax = eax;
-    t6 = (XI_AT(-20) CTkDrawMessageWindow_fn_10162fe0(0u, (struct o_10162f30_1 *)((struct o_10162fb0_5 *)esi), t5, in_ebx, edx, in_ebx, out_eax, &pnx_callee_ebx, out_ecx));
+    t6 = (XI_AT(-20) CTkDrawMessageWindow_fn_10162fe0(0u, (struct o_10162f30_1 *)((struct o_10162fb0_7 *)esi), t5, in_ebx, edx, in_ebx, out_eax, &pnx_callee_ebx, out_ecx));
     eax = t6;
 E_10162fd0:;
     *out_esi = in_esi;

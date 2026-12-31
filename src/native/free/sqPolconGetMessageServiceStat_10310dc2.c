@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqPolconGetMessageServiceStat_10310dc2.h"
 
-void sqPolconGetMessageServiceStat(void *self, uint32_t in_edx)
+void sqPolconGetMessageServiceStat(void *self, uintptr_t in_edx)
 {
     XI_CALL((uintptr_t)g_10456a2c->f_d10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_10456a2c, (uintptr_t)self, (uintptr_t)in_edx);
     return;
@@ -10,4 +10,4 @@ void sqPolconGetMessageServiceStat(void *self, uint32_t in_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqPolconGetMessageServiceStat(a0, a1) sqPolconGetMessageServiceStat((void *)(uintptr_t)(a0), (a1))
+#define sqPolconGetMessageServiceStat(a0, a1) sqPolconGetMessageServiceStat((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

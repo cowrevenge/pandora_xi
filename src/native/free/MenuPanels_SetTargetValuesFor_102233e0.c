@@ -14,7 +14,7 @@ void MenuPanels_SetTargetValuesFor(uintptr_t arg1, uintptr_t in_eax, uintptr_t i
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10004dd0_v16 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10067bf0_v13 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint8_t *)(uintptr_t)(xi_my + (-4)))
 #define l_3 (*(uint8_t *)(uintptr_t)(xi_my + (-3)))
 #define l_2 (*(uint8_t *)(uintptr_t)(xi_my + (-2)))
@@ -25,7 +25,7 @@ void MenuPanels_SetTargetValuesFor(uintptr_t arg1, uintptr_t in_eax, uintptr_t i
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
-    struct o_10004dd0_v16 l_8;
+    struct o_10067bf0_v13 l_8;
     uint8_t l_4;
     uint8_t l_3;
     uint8_t l_2;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a2fa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqPlanarShadow_do_Normalize_102a2fa0.h"
+#include "SqPlanarShadow_do_SetCurrentIndex_1028f610.h"
 #include "SqVec_Normalize_10274910.h"
 #include "SqgxContext_SetPerspective_10283c30.h"
 #include "StAvatarControlCameraUpdate_do_CrossProduct_1027ad10.h"
@@ -14,6 +15,9 @@
 
 uint32_t SqPlanarShadow_do_Normalize(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -321,7 +325,7 @@ E_102a31b8:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
     t29 = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
     pnx_esp = pnx_sp0_src - 0xa8u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x1028f610u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t29), 1u, 0x3f800000u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-196))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-192))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-188))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-184))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-180))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-176))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-172))));
+    *out_eax = (SqPlanarShadow_do_SetCurrentIndex(arg1, 1u, pnx_esp, t29, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t30 = (*out_ecx);
     t31 = (*out_edx);
     ecx = t30;

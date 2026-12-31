@@ -1,9 +1,20 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10073b20 */
 #define XI_TYPED
 #include "YmResourceFile_fn_10073b20_10073b20.h"
-#include "CMoResource_Destroy_100721f0.h"
 #include "YmResource_YmResource_GetRootParent_10072240.h"
 
+/* not converted yet: CMoResource_Destroy */
+#ifdef XI_JUDGE32
+#include "CMoResource_Destroy_100721f0.h"
+#ifdef XI_STACK
+#define CMoResource_Destroy(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(CMoResource_Destroy)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#else
+#define CMoResource_Destroy(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(CMoResource_Destroy)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#endif
+#else
+extern uintptr_t CMoResource_Destroy(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define CMoResource_Destroy(sp, ...) (CMoResource_Destroy)(__VA_ARGS__)
+#endif
 uintptr_t YmResourceFile_fn_10073b20(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -235,7 +246,7 @@ E_10073b20:;
             }
         E_10073b68:;
             *out_edx = edx;
-            t3 = (XI_AT(-12) CMoResource_Destroy((struct o_100721f0_0 *)ecx, eax, (*out_edx), esi, out_eax, out_edx));
+            t3 = CMoResource_Destroy(-12, ecx, eax, (*out_edx), esi, out_eax, out_edx);
             t4 = (*out_edx);
             if (esi != 0)
             {
@@ -252,7 +263,7 @@ E_10073b20:;
     L_10073b76:;
     E_10073b76:;
         *out_edx = edx;
-        t5 = (XI_AT(-8) CMoResource_Destroy((struct o_100721f0_0 *)ecx, eax, (*out_edx), esi, out_eax, out_edx));
+        t5 = CMoResource_Destroy(-8, ecx, eax, (*out_edx), esi, out_eax, out_edx);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
@@ -265,6 +276,7 @@ E_10073b7b:;
     return eax;
 }
 
+#undef CMoResource_Destroy
 #undef l_4
 #undef l_8
 

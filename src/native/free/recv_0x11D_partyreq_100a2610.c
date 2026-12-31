@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2610.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x11D_partyreq_100a2610.h"
+#include "XiStrSnprintfStr_10153180.h"
 #include "ChatLog_AddMessage_10127c00.h"
 #include "YkWndPartyList_RecvGroupSolicitReq_shared_step_101cc590.h"
 #include "YkWndSearchList_wraps_AddMsg_shared_step_1018de60.h"
@@ -9,6 +10,7 @@
 
 uint32_t recv_0x11D_partyreq(unsigned char *self, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -80,7 +82,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xc8u);
     xi_st32(pnx_sp0 + (-180), (uint32_t)(0x80u));
     xi_st32(pnx_sp0 + (-184), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
     pnx_esp = pnx_sp0_src - 0xa0u;
-    pnx_gcall_at(pnx_esp, 0x10153180u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), 0x80u, 0xau, 0x78u, 1u, (uint32_t)(uintptr_t)(arg3 + 0xcu));
+    XiStrSnprintfStr(0x78u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x80u, 0xau, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, pnx_esp, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-164), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-168), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-172), (uint32_t)(0u));
@@ -140,7 +142,7 @@ L_100a269d: ;
     xi_st32(pnx_sp0 + (-192), (uint32_t)(0x80u));
     xi_st32(pnx_sp0 + (-196), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
     pnx_esp = pnx_sp0_src - 0xa0u;
-    pnx_gcall_at(pnx_esp, 0x10153180u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), 0x80u, 0xau, 0x77u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-152))));
+    XiStrSnprintfStr(0x77u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x80u, 0xau, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, pnx_esp, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-164), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-168), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-172), (uint32_t)(0u));

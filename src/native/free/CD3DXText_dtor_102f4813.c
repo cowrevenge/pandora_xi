@@ -617,9 +617,9 @@ E_102f48f1:;
     eax = (uintptr_t)(&((struct o_102f4813_v243 *)ecx)->f_ac);
 L_102f48fb:;
 E_102f48fb:;
-    if ((*((struct o_n16194 **)eax)) != 0)
+    if ((*((struct o_n17791 **)eax)) != 0)
     {
-        ecx = (uintptr_t)(*((struct o_n16194 **)eax));
+        ecx = (uintptr_t)(*((struct o_n17791 **)eax));
     E_102f4901:;
         t16 = ((struct o_102f4813_v248 *)ecx)->f_ac;
         *((uintptr_t *)eax) = t16;

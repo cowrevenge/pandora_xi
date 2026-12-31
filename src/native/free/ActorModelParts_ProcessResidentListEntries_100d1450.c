@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "ActorModelParts_ProcessResidentListEntries_100d1450.h"
 #include "YmResource_AddRef_wrapper_1001b7b0.h"
-
-/* not converted yet: YmResource_fn_10071060 */
-#ifdef XI_JUDGE32
 #include "YmResource_fn_10071060_10071060.h"
-#ifdef XI_STACK
-#define YmResource_fn_10071060(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(YmResource_fn_10071060)((struct YmResource *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
-#else
-#define YmResource_fn_10071060(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(YmResource_fn_10071060)((struct YmResource *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t YmResource_fn_10071060(uintptr_t, uintptr_t, uintptr_t *);
-#define YmResource_fn_10071060(sp, ...) (YmResource_fn_10071060)(__VA_ARGS__)
-#endif
+
 /* not converted yet: CXiActor_SpawnResourceGenerators */
 #ifdef XI_JUDGE32
 #include "CXiActor_SpawnResourceGenerators_10085060.h"
@@ -27,7 +16,7 @@ extern uintptr_t YmResource_fn_10071060(uintptr_t, uintptr_t, uintptr_t *);
 extern uintptr_t CXiActor_SpawnResourceGenerators(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CXiActor_SpawnResourceGenerators(sp, ...) (CXiActor_SpawnResourceGenerators)(__VA_ARGS__)
 #endif
-uintptr_t ActorModelParts_ProcessResidentListEntries(struct o_100d1450_0 *self, struct o_100d1450_1 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t ActorModelParts_ProcessResidentListEntries(struct o_100d1450_0 *self, struct o_100cfa50_2 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -100,7 +89,7 @@ uintptr_t ActorModelParts_ProcessResidentListEntries(struct o_100d1450_0 *self, 
                 edi = (uintptr_t)t4;
                 *out_eax = eax;
                 *out_edx = edx;
-                t6 = YmResource_fn_10071060(-12, (uintptr_t)(a_8), edx, out_edx);
+                t6 = YmResource_fn_10071060(a_8, edx, out_edx);
                 t7 = (*out_edx);
                 if (((uint8_t)t6) != 1u)
                 {
@@ -137,11 +126,10 @@ uintptr_t ActorModelParts_ProcessResidentListEntries(struct o_100d1450_0 *self, 
     return eax;
 }
 
-#undef YmResource_fn_10071060
 #undef CXiActor_SpawnResourceGenerators
 #undef a_8
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ActorModelParts_ProcessResidentListEntries(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) ActorModelParts_ProcessResidentListEntries((struct o_100d1450_0 *)(uintptr_t)(a0), (struct o_100d1450_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define ActorModelParts_ProcessResidentListEntries(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) ActorModelParts_ProcessResidentListEntries((struct o_100d1450_0 *)(uintptr_t)(a0), (struct o_100cfa50_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

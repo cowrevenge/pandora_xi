@@ -13,7 +13,7 @@ uint32_t forward_to_KO_Rid_FindRect_stub(struct o_10181570_0 *self, uint32_t par
 {
     uintptr_t new_self = 0u;
     new_self = (uintptr_t)(&self->p_34330);
-    *out_eax = ((uint32_t)KO_Rid_FindRect((uintptr_t)((struct o_10017d90_16 *)new_self), param_2, (uint32_t)(*out_edx), out_edx));
+    *out_eax = ((uint32_t)KO_Rid_FindRect((uintptr_t)((struct o_10040220_v615 *)new_self), param_2, (uint32_t)(*out_edx), out_edx));
     *out_edx = (uint32_t)(*out_edx);
     return (uint32_t)(*out_eax);
     return 0u;

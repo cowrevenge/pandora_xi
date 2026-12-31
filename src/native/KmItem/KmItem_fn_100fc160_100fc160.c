@@ -1,19 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc160.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fc160 */
+#define XI_TYPED
 #include "KmItem_fn_100fc160_100fc160.h"
 
-uint32_t KmItem_fn_100fc160()
+uintptr_t KmItem_fn_100fc160(void)
 {
-uint32_t eax;
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
+    uintptr_t eax;
+    if (g_104dfd98 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100fc16a;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+    eax = g_104dfd98;
     return eax;
-L_100fc16a: ;
-    return xi_ld32(XI_PTR(unsigned char *, eax) + (246620));
+L_100fc16a:;
+    return ((struct o_10014220_v6 *)eax)->f_3c35c;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KmItem_fn_100fc160() ((uint32_t)(uintptr_t)KmItem_fn_100fc160())

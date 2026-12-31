@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e6690.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "friend_do_ClearBit0Slot_100e6690.h"
+#include "friend_do_ClearBit0Slot_inner_step_100e6760.h"
 #include "NetCellFont_ClearBit0Slot_100e6370.h"
 #include "friend_do_ClearBit0Slot_inner_step_a_100e6350.h"
 #include "gcFriendChrUpdateTimingNextSet_100e67c0.h"
@@ -100,7 +101,7 @@ L_100e671e: ;
     *out_edx = (XI_GLOBAL(uint32_t, 0x104df770u));
     t6 = (XI_GLOBAL(uint32_t, 0x104df770u));
     pnx_esp = pnx_sp0_src - 0x0u;
-    t7 = pnx_gcall_at(pnx_esp, 0x100e6760u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t7 = friend_do_ClearBit0Slot_inner_step(t5, t4, 0u);
     t8 = (*out_edx);
     t9 = (t8 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax * 2u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0x148u));
     *out_edx = t9;

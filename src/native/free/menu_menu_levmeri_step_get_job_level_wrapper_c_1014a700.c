@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014a700.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_menu_levmeri_step_get_job_level_wrapper_c_1014a700.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 #include "YkWndList_SetItem_101f7020.h"
@@ -9,6 +10,8 @@
 
 void menu_menu_levmeri_step_get_job_level_wrapper_c(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -69,7 +72,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 t3 = xi_ld16(self + (86));
                 t4 = xi_ld32(self + (80));
                 pnx_esp = pnx_sp0_src - 0x10u;
-                pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0x12u, (uint32_t)(uintptr_t)((uint8_t)edx));
+                StringPageDestroyAll(XI_CAST(unsigned char *, 0u), (uint8_t)edx, 0u, pnx_esp, 0x12u, (uint8_t)edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t5 = (*out_edx);
                 t6 = (t5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi) + (2));
                 *out_edx = t6;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10093b70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_ShutdownGlobals_10093b70.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "CTkInputCtrl_Init_101578f0.h"
 #include "CTkMenuMng_OnZoneChange_1015eea0.h"
 #include "CliLocalTask_1008abe0.h"
@@ -14,6 +15,7 @@
 
 uint32_t Acter_ShutdownGlobals(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
 
@@ -192,7 +194,7 @@ E_10093b9f:
         t8 = (*out_edx);
         *out_ecx = t7;
         *out_edx = t8;
-        *out_eax = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        *out_eax = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
         t9 = (*out_ecx);
         t10 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106631d4u) = (uint32_t)(0u);
@@ -302,7 +304,7 @@ E_10093c2b:
         t30 = (*out_ecx);
         t31 = (*out_edx);
         *out_edx = t31;
-        t32 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
+        t32 = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, edi, &pnx_callee_edx);
         t33 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
         eax = t32;

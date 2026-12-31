@@ -22,10 +22,10 @@ void TargetMenuSubB_get_first_text_expanded(struct o_10154d30_0 *self, uintptr_t
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct x_menu_conf1 *t1;
+    struct o_10078260_15 *t1;
     uintptr_t t2;
     uintptr_t t3;
-    if (self->f_4 != 0)
+    if (self->a_4[0] != 0)
     {
         goto L_10154d3c;
     }

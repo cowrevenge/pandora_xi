@@ -42,7 +42,7 @@ E_1010c7d4:
     t2 = xi_ld32(self + (8));
     *out_eax = (((eax - esi - 1u) >> 0xbu) + 1u) << 0xbu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t3 = fn_10313110(t2, XI_CAST(unsigned char *, t2), t1, in_esi, 0u, 0u, edi, in_edx, esi, 0u, 0u, 0u, 0u, 0u, 0u, edi, esi, (pnx_esp - 0x10u), t1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = fn_10313110(0u, XI_CAST(unsigned char *, t2), t2, in_esi, 0u, 0u, edi, in_edx, esi, 0u, 0u, 0u, 0u, 0u, 0u, edi, esi, (pnx_esp - 0x10u), t1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (t3 != 0u)
     {
         eax = t3;

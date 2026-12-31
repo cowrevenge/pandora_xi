@@ -41,3 +41,24 @@ divergence, lane/converter work, same as notes/causes/eax.other-value.calls.md s
 
 `mine/negative_offset_read.py` on call-args.calls: see LOG.md line for changed/tested/GOLD.
 Shape A is the only body-fixable slice; B is the standing trace ask; C belongs to the callees.
+
+## Post-Vendor-v2-write 32-bit cell review (pre-final)
+
+The fresh six-case file is `build/rules/cases_calls_call_args.txt`; it was reviewed read-only while the
+installer owned the rules lock. No new rule was judged.
+
+- 10327b18, 10327ad0 and 10327cb0 each have ORIGINAL `cow_bridge_tail_1026a140(...)`, a direct
+  `CMediaType_dtor` call in OURS, and an unused `pnx_tail_1026a140_...` seam in SHIM. Their first
+  differences are call-argument/trace differences; the common error is bypassing the tail-call seam and
+  its argument/return-frame marshalling.
+- 101a0760 first differs at call 10 after nine matching calls. Its visible OURS call is
+  `XiFileBase_exists(...)`; this is downstream callee/bridge divergence, not a local body error.
+- 10015100 has OURS `0u` for `in_ebp`, `in_ebx` and `in_edi`, while ORIGINAL preserves those register
+  inputs. The missing register/signature marshalling is a separate shape.
+- 101ba2d0 has ORIGINAL guest call `0x101907d0` but OURS `operator_delete` (trace `0xfff00a50`), a
+  different call-trace participant and the already documented standing trace issue.
+
+Thus only three of six share the tail-seam cause. A narrow rule must leave 101a0760, 10015100 and
+101ba2d0 unchanged. The existing zero-argument `tail_seam_direct.py` returns None for all six: the three
+matching seams have four parameters while the OURS calls have three arguments, so this cell needs an
+arity/marshalling repair rather than reuse of the zero-argument rule. Refresh after installation.

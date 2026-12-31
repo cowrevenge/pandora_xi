@@ -143,8 +143,8 @@ E_10322e0a:;
     edx = t8;
     loc_8 = t6;
 E_10322e22:;
-    t9 = g_109b2a1c.f_0;
-    g_109b2a1c.f_0 = 0u;
+    t9 = g_109b2a1c.f_0_4;
+    g_109b2a1c.f_0_4 = 0u;
     t10 = g_109b2a28;
     t11 = (-(eax != 3u)) + 1u;
     g_109b2a20 = t11;
@@ -175,11 +175,11 @@ E_10322e22:;
 E_10322e5e:;
     XI_CALL_AT(0, (uintptr_t)g_103290f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)c_10322e86, (uintptr_t)1u);
 E_10322e6b:;
-    if (!(((uint32_t)g_109b2a34.f_0 >> 8u) & 1u))
+    if (!(((uint32_t)g_109b2a34.f_0_4 >> 8u) & 1u))
     {
         goto L_10322e7e;
     }
-    eax = g_109b2a34.f_0;
+    eax = g_109b2a34.f_0_4;
 E_10322e75:;
     if ((((uint32_t)eax >> 8u) & 2u) == 0u)
     {
@@ -192,8 +192,8 @@ E_10322e7a:;
     }
 L_10322e7e:;
 E_10322e7e:;
-    t15 = (uint32_t)g_109b2a34.f_0;
-    g_109b2a34.f_0 = 0u;
+    t15 = (uint32_t)g_109b2a34.f_0_4;
+    g_109b2a34.f_0_4 = 0u;
 L_10322e85:;
 E_10322e85:;
     return;

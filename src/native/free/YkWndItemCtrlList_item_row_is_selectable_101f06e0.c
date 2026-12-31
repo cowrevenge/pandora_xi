@@ -25,7 +25,7 @@ extern uintptr_t gcGroupComlinkActiveGet(uintptr_t, uintptr_t, uintptr_t, uintpt
 extern uintptr_t CTkEquip_IsEquipment(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkEquip_IsEquipment(sp, ...) (CTkEquip_IsEquipment)(__VA_ARGS__)
 #endif
-uint32_t YkWndItemCtrlList_item_row_is_selectable(struct o_101f06e0_0 *arg1, struct o_101f06e0_1 *arg2, uint32_t in_eax, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t YkWndItemCtrlList_item_row_is_selectable(struct o_101f06e0_0 *arg1, struct o_101f06e0_1 *arg2, uintptr_t in_eax, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -51,7 +51,7 @@ uint32_t YkWndItemCtrlList_item_row_is_selectable(struct o_101f06e0_0 *arg1, str
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -147,7 +147,7 @@ L_101f074c:;
         ecx = ((uint32_t)ecx & 0xffffff00u) | arg1->f_2;
         goto L_101f0791;
     }
-    if ((uint8_t)l_4 != g_10663780)
+    if ((uint8_t)l_4 != *(&g_10662e98.f_8e8))
     {
         ecx = (uint8_t)l_4;
         goto L_101f0791;
@@ -177,7 +177,7 @@ L_101f0791:;
     {
         goto L_101f07d6;
     }
-    if ((uint8_t)l_4 != g_10663780)
+    if ((uint8_t)l_4 != *(&g_10662e98.f_8e8))
     {
         edx = (uint8_t)l_4;
         goto L_101f07d6;
@@ -233,4 +233,4 @@ L_101f0806:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlList_item_row_is_selectable(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) YkWndItemCtrlList_item_row_is_selectable((struct o_101f06e0_0 *)(uintptr_t)(a0), (struct o_101f06e0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define YkWndItemCtrlList_item_row_is_selectable(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) YkWndItemCtrlList_item_row_is_selectable((struct o_101f06e0_0 *)(uintptr_t)(a0), (struct o_101f06e0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

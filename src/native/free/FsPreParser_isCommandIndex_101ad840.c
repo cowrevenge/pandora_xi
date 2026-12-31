@@ -435,7 +435,7 @@ L_101adb49:;
         goto L_101adb73;
     }
     eax = self->f_122;
-    t56 = (uint32_t)fn_10312980(arg1, (void *)(&g_1034ffb8), eax, in_df);
+    t56 = (uint32_t)fn_10312980(arg1, (void *)(((struct o_1034ffb8 *)&g_1034f7e0.f_7d8)), eax, in_df);
     if (t56 != 0u)
     {
         goto L_101adb73;

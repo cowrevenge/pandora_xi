@@ -35,7 +35,7 @@ void png_chunk_error(uint32_t pnx_entry, void *self, uintptr_t in_df, uintptr_t 
 #define l_64 (*(uintptr_t *)(uintptr_t)(xi_my + (-100)))
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
+#define l_58 (*(struct o_102c3647_v1 *)(uintptr_t)(xi_my + (-88)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_6c;
@@ -43,7 +43,7 @@ void png_chunk_error(uint32_t pnx_entry, void *self, uintptr_t in_df, uintptr_t 
     uintptr_t l_64;
     uintptr_t l_60;
     uintptr_t l_5c;
-    uintptr_t l_58;
+    struct o_102c3647_v1 l_58;
     uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;

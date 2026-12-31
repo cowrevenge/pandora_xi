@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10014390.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MainFlow_enter_zone_as_client_10014390.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "CXiControlActor_SetVec4_100a57c0.h"
 #include "CXiDancerActor_Construct_100ab700.h"
 #include "CopyPair_CopyFrom_100abc20.h"
@@ -25,6 +26,7 @@
 
 uint32_t MainFlow_enter_zone_as_client(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -246,7 +248,7 @@ E_100143b5:
         t4 = (*out_ecx);
         t5 = (*out_edx);
         xi_st32(pnx_sp0 + (-112), (uint32_t)(esi));
-        t6 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        t6 = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
         XI_GLOBAL(uint32_t, 0x106631d4u) = (uint32_t)(0u);
 ;
         eax = t6;
@@ -273,7 +275,7 @@ E_100143ed:
         t8 = (*out_ecx);
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-112), (uint32_t)(esi));
-        pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
         XI_GLOBAL(uint32_t, 0x106631d4u) = (uint32_t)(0u);
 ;
     }
@@ -305,7 +307,7 @@ E_10014443:
         t12 = (*out_ecx);
         t13 = (*out_edx);
         xi_st32(pnx_sp0 + (-112), (uint32_t)(esi));
-        t14 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        t14 = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, esi, &pnx_callee_edx);
         XI_GLOBAL(uint32_t, 0x106631d4u) = (uint32_t)(0u);
 ;
         eax = t14;

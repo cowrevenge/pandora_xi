@@ -192,14 +192,13 @@ L_101d8626: ;
     }
     eax = xi_ld8(XI_PTR(unsigned char *, esi * 0x28u + (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2cc8cu)) - 3u;
     edx = esi * 0x28u + (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2cc8cu;
-    t20 = xi_ld32(XI_PTR(unsigned char *, 0x101d8770u + xi_ld8(XI_PTR(unsigned char *, 0x101d8780u + eax)) * 4u));
-    switch (t20 - XI_RD)
+    switch (eax)
     {
-    case 0x101d8674u: goto L_101d8674;
-    case 0x101d86c8u: goto L_101d86c8;
-    case 0x101d871cu: goto L_101d871c;
-    case 0x101d8764u: goto L_101d8764;
-    default: XI_TRAP(0x101d866du, "switch");
+    case 0: goto L_101d871c;
+    case 7: case 9: case 18: goto L_101d8674;
+    case 8: case 10: case 19: goto L_101d86c8;
+    case 1: case 2: case 3: case 4: case 5: case 6: case 11: case 12: case 13: case 14: case 15: case 16: case 17: goto L_101d8764;
+    default: XI_TRAP(0x1d866du, "switch");
     }
     return 0;
 L_101d8674: ;

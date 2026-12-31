@@ -7,9 +7,9 @@ uint32_t NetCellFont_GetTableByteForTens(uint32_t arg_0x4)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define a_4 (*(struct o_10004dd0_v16 *)(uintptr_t)(xi_my + (4)))
+#define a_4 (*(struct o_10067bf0_v13 *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10004dd0_v16 a_4;
+    struct o_10067bf0_v13 a_4;
     *(uint32_t *)((unsigned char *)&a_4 + 0) = arg_0x4;
 #endif
     uint32_t t1;

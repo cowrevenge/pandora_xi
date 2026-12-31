@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndItemCtrlSeed_DispFilter_10207130.h"
 
-void YkWndItemCtrlSeed_DispFilter(uint32_t param_1, struct o_101e2a40_1 *param_2, uintptr_t *out_eax)
+void YkWndItemCtrlSeed_DispFilter(uint32_t param_1, struct o_101dbdb0_2 *param_2, uintptr_t *out_eax)
 {
     *out_eax = (uintptr_t)param_2;
     *out_eax = 0u;
@@ -11,4 +11,4 @@ void YkWndItemCtrlSeed_DispFilter(uint32_t param_1, struct o_101e2a40_1 *param_2
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlSeed_DispFilter(a0, a1, a2) YkWndItemCtrlSeed_DispFilter((a0), (struct o_101e2a40_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define YkWndItemCtrlSeed_DispFilter(a0, a1, a2) YkWndItemCtrlSeed_DispFilter((a0), (struct o_101dbdb0_2 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

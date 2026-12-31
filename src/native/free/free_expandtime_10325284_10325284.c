@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10325284.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_expandtime_10325284_10325284.h"
+#include "free_store_num_1032569a_1032569a.h"
 #include "free_store_str_10325673_10325673.h"
 
 uint32_t free_expandtime_10325284(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -84,7 +86,7 @@ L_103252ed: ;
     loc_20 = edx;
 L_103253c0: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    pnx_gcall(0x1032569au, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(loc_20), (uint32_t)(uintptr_t)(loc_1c), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4));
+    free_store_num_1032569a(arg4, loc_1c, arg3, 0u, edi, 0u, 0u, loc_20, &pnx_callee_ecx);
 L_1032566e: ;
     return (uint32_t)(eax);
 L_103252f3: ;

@@ -1,11 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10115580.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntTcpDLLStart_step_ntTcpDLL_request_queue_push_10115580.h"
+#include "ntTcpDLL_request_queue_push_1026dc2d.h"
+#include "perror_fragment_wrapper_o_1026dbee.h"
 #include "ntTcpDLLRequestCreateChr_do_LocateCalc_10116610.h"
 #include "perror_fragment_wrapper_n_1026dc10.h"
 
 uint32_t ntTcpDLLStart_step_ntTcpDLL_request_queue_push(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_of = 0u;
@@ -72,7 +77,7 @@ E_101155b6:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1 + 0x2f0d4u));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t4 = pnx_gcall_at(pnx_esp, 0x1026dbeeu, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1 + 0x2f0d4u), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
+    t4 = (perror_fragment_wrapper_o(arg1 + 0x2f0d4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (324012));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x26u));
@@ -87,7 +92,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg1 + 0x2f0d4u));
     pnx_esp = pnx_sp0_src - 0x24u;
-    pnx_gcall_at(pnx_esp, 0x1026dc2du, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1 + 0x2f0d4u), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), 0x26u);
+    ntTcpDLL_request_queue_push(arg1 + 0x2f0d4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (324008), (uint32_t)(3u));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));

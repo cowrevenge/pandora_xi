@@ -8,14 +8,14 @@ void XiAtelMess_MesDecode_step_ctor_b_step_ptr_is_null_a_inner_step(uintptr_t pa
     {
         while (1)
         {
-            param_1 = (uintptr_t)((struct o_10259170_0 *)param_1)->f_4;
-            if (((struct o_10259170_v2 *)param_1) == 0)
+            param_1 = (uintptr_t)((struct o_10259f10_0 *)param_1)->f_4;
+            if (((struct o_10259f10_v2 *)param_1) == 0)
             {
                 break;
             }
-            if ((((struct o_10259170_v2 *)param_1)->f_8 != 0) && (((struct o_10259170_v2 *)param_1)->f_8 != 5))
+            if ((((struct o_10259f10_v2 *)param_1)->f_8 != 0) && (((struct o_10259f10_v2 *)param_1)->f_8 != 5))
             {
-                *out_eax = (uintptr_t)((struct o_10259170_v2 *)param_1);
+                *out_eax = (uintptr_t)((struct o_10259f10_v2 *)param_1);
                 return;
             }
         }

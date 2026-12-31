@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024f600.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_UpdateSteer_1024f600.h"
+#include "SqVec_Relink_10274210.h"
+#include "StAvatar_SetFlagsBoth_1024e740.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "Chn_GetSubIndex_1027df90.h"
@@ -10,6 +12,9 @@
 
 void StAvatar_UpdateSteer(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -358,7 +363,7 @@ E_1024f836:
         *out_ecx = ecx;
         *out_edx = esi + 0x98u;
         pnx_esp = pnx_sp0_src - 0x1cu;
-        t41 = pnx_gcall_at(pnx_esp, 0x1024e740u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(esi + 0x98u), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))));
+        t41 = (StAvatar_SetFlagsBoth(esi, ecx, esi + 0x98u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t42 = (*out_ecx);
         t43 = (*out_edx);
         eax = t41;
@@ -387,7 +392,7 @@ E_1024f866:
             xi_st32(pnx_sp0 + (-52), (uint32_t)(ebx));
             xi_st32(pnx_sp0 + (-56), (uint32_t)(esi + 0x280u));
             pnx_esp = pnx_sp0_src - 0x1cu;
-            pnx_gcall_at(pnx_esp, 0x10274210u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(esi + 0x280u), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))));
+            SqVec_Relink(esi + 0x280u, ebx, in_ebp, (*out_ebx), (*out_edi), 0u, (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
 E_1024f873:
             if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (660)) >= 0)
             {

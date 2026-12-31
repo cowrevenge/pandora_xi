@@ -4,7 +4,7 @@
 
 void CTkMouse_fn_101245c0(struct o_101245c0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (((uint32_t)param_1->f_a6) & 0xffffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | (((uint32_t)param_1->f_a6) & 0xffffu))));
     return;
 }
 

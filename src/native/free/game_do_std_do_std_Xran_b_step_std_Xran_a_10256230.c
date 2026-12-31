@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10256230.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_do_std_do_std_Xran_b_step_std_Xran_a_10256230.h"
+#include "fn_10314a10_10314a10.h"
 #include "operator_delete_10311bf0.h"
 #include "std_Xran_1032708c.h"
 #include "std_do_std_Xlen_10255b00.h"
@@ -9,6 +10,8 @@
 
 void game_do_std_do_std_Xran_b_step_std_Xran_a(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_df = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -121,7 +124,7 @@ E_10256263:
     *out_ebp = ebp;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     *out_eax = (std_Xran(0u, ebp, ebx, edi, edx, esi, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    XI_TRAP(0x10256263u, "no way on");
+    XI_TRAP(0x256263u, "no way on");
 L_10256268: ;
 E_10256268:
     *out_ebx = ebx;
@@ -151,7 +154,7 @@ E_1025627f:
     *out_eax = eax - edi;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = pnx_gcall_at(pnx_esp, 0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(eax - edi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t5 = fn_10314a10(0u, t4, t3, eax - edi, in_df, 0u, 0u, (*out_edi), (*out_esi), pnx_esp, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t6 = (*out_edx);
     t7 = xi_ld32(XI_PTR(unsigned char *, ebp) + (8)) - edi;
     *out_ebp = ebp;

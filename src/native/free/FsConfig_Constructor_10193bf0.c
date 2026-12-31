@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10193bf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsConfig_Constructor_10193bf0.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "Camera_GetWord10_10015600.h"
 #include "Camera_GetWord12_10015610.h"
 #include "Camera_PickNearestAspect_100156a0.h"
@@ -9,7 +10,10 @@
 
 uint32_t FsConfig_Constructor(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st[8] = {0.0};
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
@@ -489,7 +493,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     xi_st32(self + (0), (uint32_t)(0x10336a08u));
     *out_edx = t2;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t3 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x23c4u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t3 = Allocator_Generic(0x23c4u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t4 = (*out_edx);
     if (t3 == 0u)
     {
@@ -2689,7 +2693,7 @@ L_10194c25: ;
     t404 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint16_t)t402));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t405 = Camera_PickNearestAspect((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint16_t)t402, xi_ld32(pnx_sp0 + (-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0u, edi, 0u, 0u, (pnx_sp0_src - 0x28u), pnx_callee_st, &pnx_callee_top, 0u);
+    t405 = Camera_PickNearestAspect((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint16_t)t402, xi_ld32(pnx_sp0 + (-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0u, edi, 0u, 0u, (pnx_sp0_src - 0x28u), &pnx_callee_st, &pnx_callee_top, 0u);
     t406 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t405));

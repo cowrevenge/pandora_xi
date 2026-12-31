@@ -15,11 +15,20 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
+/* not converted yet: SqsnScene_GetEntryAddr */
+#ifdef XI_JUDGE32
+#include "SqsnScene_GetEntryAddr_1028f450.h"
+#define SqsnScene_GetEntryAddr(a0, a1, a2, a3) (SqsnScene_GetEntryAddr)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void SqsnScene_GetEntryAddr(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
 uintptr_t StAvatar_do_sqmdModelValidate(void *self, uint32_t in_ebp, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
-    uintptr_t ebp;
+    struct o_1099b13c *ebp;
     uintptr_t ecx;
     struct o_10272a90_4 *edi;
     uintptr_t edx;
@@ -36,7 +45,7 @@ uintptr_t StAvatar_do_sqmdModelValidate(void *self, uint32_t in_ebp, uint32_t in
     uintptr_t t18;
     uintptr_t t19;
     struct o_10272a90_4 *t2;
-    uint32_t t20;
+    uintptr_t t20;
     uintptr_t t21;
     struct o_100f8ee0_v84 *t22;
     uintptr_t t23;
@@ -46,7 +55,7 @@ uintptr_t StAvatar_do_sqmdModelValidate(void *self, uint32_t in_ebp, uint32_t in
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     t1 = (uint32_t)arg_0x8;
     arg_0x8 = (uintptr_t)(&g_1099b13c);
     if (t1 == 0u)
@@ -111,13 +120,13 @@ L_10278ce1:;
     }
     else
     {
-        ebp = arg_0x8;
+        ebp = ((struct o_1099b13c *)arg_0x8);
         esi = 0u;
     L_10278cf2:;
         t9 = edi->f_9c[(int32_t)esi];
         *out_edx = edx;
         t10 = (uintptr_t)edi->f_9c;
-        t11 = (struct o_100f8ee0_v84 *)((struct o_100f8ee0_v84 *)(XI_CALL_AT(0, (uintptr_t)c_1028f450, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ebp, (uintptr_t)t9, (uintptr_t)in_ebp)));
+        t11 = (SqsnScene_GetEntryAddr((uintptr_t)ebp, t9, &pnx_callee_eax, &pnx_callee_ecx), ((struct o_100f8ee0_v84 *)pnx_callee_eax));
         t12 = (*out_edx);
         t11->f_1d = (uint8_t)0xffu;
         if (((int32_t)(esi + 1u)) < ((int32_t)edi->f_a4))
@@ -138,13 +147,13 @@ L_10278df1:;
     }
     else
     {
-        ebp = arg_0x8;
+        ebp = ((struct o_1099b13c *)arg_0x8);
         esi = 0u;
     L_10278e02:;
         t20 = edi->f_9c[(int32_t)esi];
         *out_edx = edx;
         t21 = (uintptr_t)edi->f_9c;
-        t22 = (struct o_100f8ee0_v84 *)((struct o_100f8ee0_v84 *)(XI_CALL_AT(-8, (uintptr_t)c_1028f450, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ebp, (uintptr_t)t20, (uintptr_t)in_ebp)));
+        t22 = (SqsnScene_GetEntryAddr((uintptr_t)ebp, t20, &pnx_callee_eax, &pnx_callee_ecx), ((struct o_100f8ee0_v84 *)pnx_callee_eax));
         t23 = (*out_edx);
         t22->f_1d = (uint8_t)0u;
         if (((int32_t)(esi + 1u)) < ((int32_t)edi->f_a4))
@@ -161,6 +170,7 @@ L_10278df1:;
 }
 
 #undef sq_debug_printf
+#undef SqsnScene_GetEntryAddr
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define StAvatar_do_sqmdModelValidate(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a3) StAvatar_do_sqmdModelValidate((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

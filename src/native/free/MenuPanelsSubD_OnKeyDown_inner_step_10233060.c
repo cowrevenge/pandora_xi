@@ -10,7 +10,7 @@ uintptr_t MenuPanelsSubD_OnKeyDown_inner_step(uintptr_t arg1)
     uintptr_t esi;
     uint32_t pf;
     uint32_t sf;
-    struct o_10004dd0_v16 *t1;
+    struct o_10067bf0_v13 *t1;
     uint32_t zf;
     if (((int8_t)g_10386998.a_0[(int32_t)((uint32_t)arg1)].f_0) < 0)
     {

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013f880.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AbilitySortMenu_do_SetTargetActionCallBack_1013f880.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkInputCtrl_SetTargetActionCallBack_10159440.h"
 #include "CTkInputCtrl_SetTargetCancelCallBack_101594e0.h"
@@ -11,6 +12,8 @@
 
 void AbilitySortMenu_do_SetTargetActionCallBack(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
 
     uint32_t pnx_esp = pnx_sp0_src;
@@ -81,7 +84,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t9 = (*out_edx);
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t10 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 0xbu);
+    t10 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0xbu, 0u, pnx_esp, 0xdu, 0xbu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t11 = (*out_edx);
     *out_edx = t11;
     t12 = (XI_GLOBAL(uint32_t, 0x1057847cu));
@@ -91,7 +94,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t15 = (*out_edx);
     *out_edx = t15;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t16 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2eu);
+    t16 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x2eu, 0u, pnx_esp, 0xeu, 0x2eu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t17 = (*out_edx);
     *out_edx = t17;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);

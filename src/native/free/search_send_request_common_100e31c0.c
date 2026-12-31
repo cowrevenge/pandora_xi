@@ -18,7 +18,7 @@ void search_send_request_common(uint32_t param_1, uint32_t param_2, uint32_t par
     if (param_2 == (uint32_t)0x0) {
         param_2 = 0x103d3c84u;
       }
-      search_send_request_common_inner_step(0u, param_4, param_5, param_6, 0u, 0, 0x100e3070u, param_1, param_2, param_3, 0x100e3130u, in_esi, (pnx_esp - 0x28u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      search_send_request_common_inner_step(0u, param_4, param_5, param_6, 0u, param_2, param_3, param_1, param_2, param_3, 0x100e3130u, in_esi, (pnx_esp - 0x28u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dd6c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "net_cipher_decrypt_100dd6c0.h"
+#include "huffman_decode_buffer_100df5d0.h"
 #include "MD5Final_100ddf60.h"
 #include "MD5Init_100dde90.h"
 #include "MD5Update_100ddec0.h"
@@ -150,7 +151,7 @@ E_100dd798:
     xi_st32(pnx_sp0 + (-1500), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1332))));
     *out_eax = arg1 + 0x1cu;
     pnx_esp = pnx_sp0_src - 0x5b8u;
-    t7 = pnx_gcall_at(pnx_esp, 0x100df5d0u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1332))), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(arg1 + 0x1cu), (uint32_t)(uintptr_t)(arg2 - 0x1cu), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1480))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1476))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1472))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1468))));
+    t7 = huffman_decode_buffer(arg2 - 0x1cu, arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-1332)), arg1 + 0x1cu, in_df, pnx_esp, t6);
     if ((int32_t)t7 >= 0)
     {
         eax = t7;

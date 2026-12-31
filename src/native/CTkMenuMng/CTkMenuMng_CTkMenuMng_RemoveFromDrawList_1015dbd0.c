@@ -58,7 +58,7 @@ L_1015dbe7: ;
             xi_st32(pnx_sp0 + (-20), (uint32_t)(edi));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            (CTkMenuMng_fn_10126580(XI_PTRP(struct CTkMenuMng *, self), edi, edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (CTkMenuMng_fn_10126580(XI_CAST(struct CTkMenuMng *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), edi, edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t5 = (*out_edx);
             edx = t5;
         }

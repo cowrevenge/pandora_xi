@@ -14,7 +14,7 @@ void registry_save_pad_config_step_strtok(uint32_t pnx_entry, uintptr_t arg1, ui
 #define l_1f (*(uint8_t *)(uintptr_t)(xi_my + (-31)))
 #define l_1e (*(uint8_t *)(uintptr_t)(xi_my + (-30)))
 #define l_1d (*(uint8_t *)(uintptr_t)(xi_my + (-29)))
-#define l_1c (*(struct o_n16679 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_n17995 *)(uintptr_t)(xi_my + (-28)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
@@ -27,7 +27,7 @@ void registry_save_pad_config_step_strtok(uint32_t pnx_entry, uintptr_t arg1, ui
     uint8_t l_1f;
     uint8_t l_1e;
     uint8_t l_1d;
-    struct o_n16679 l_1c;
+    struct o_n17995 l_1c;
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
@@ -173,10 +173,10 @@ E_100054f9:;
     {
     E_10005505:;
         l_24 = in_esi;
-        l_28 = (uintptr_t)(&g_1034f9ec);
+        l_28 = (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c));
         l_2c = arg1;
         *out_eax = arg1;
-        t3 = (uint32_t)(XI_AT(-48) fn_103129b8((void *)ecx, (struct x_menu_conf1 *)arg1, (uintptr_t)(&g_1034f9ec), 0u, 0u, 0u, edx, esi, (uintptr_t)(&g_1034f9ec), out_edx));
+        t3 = (uint32_t)(XI_AT(-48) fn_103129b8((void *)ecx, (struct x_menu_conf1 *)arg1, (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c)), 0u, 0u, 0u, edx, esi, (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c)), out_edx));
         t4 = (*out_ecx);
         t5 = (uint32_t)(*out_edx);
         eax = t3;
@@ -212,10 +212,10 @@ E_100054f9:;
             eax = t9;
         }
     E_1000552f:;
-        l_28 = (uintptr_t)(&g_1034f9ec);
+        l_28 = (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c));
         l_2c = 0u;
         *out_eax = eax;
-        t10 = (XI_AT(-48) fn_103129b8((void *)ecx, 0, (uintptr_t)(&g_1034f9ec), 0u, 0u, 0u, edx, (uintptr_t)((struct o_10005490_v61 *)esi), (uintptr_t)(&g_1034f9ec), out_edx));
+        t10 = (XI_AT(-48) fn_103129b8((void *)ecx, 0, (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c)), 0u, 0u, 0u, edx, (uintptr_t)((struct o_10005490_v61 *)esi), (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c)), out_edx));
         t11 = (uint32_t)(*out_edx);
         if (((struct o_10005490_v61 *)esi)[1].f_0 != 0)
         {

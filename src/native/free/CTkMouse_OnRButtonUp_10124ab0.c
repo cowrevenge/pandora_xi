@@ -4,10 +4,10 @@
 
 void CTkMouse_OnRButtonUp(struct o_101249e0_0 *param_1)
 {
-    if (((uint32_t)param_1->a_0[25] & 2) == 0)
+    if ((param_1->f_64 & 2) == 0)
     {
-        param_1->a_0[22] = (uint32_t)((uint32_t)((uint32_t)param_1->a_0[22] ^ 2));
-        param_1->a_0[25] = (uint32_t)((uint32_t)((uint32_t)param_1->a_0[25] | 2));
+        param_1->f_58 = (uint32_t)((uint32_t)(param_1->f_58 ^ 2));
+        param_1->f_64 = (uint32_t)((uint32_t)(param_1->f_64 | 2));
     }
     return;
 }

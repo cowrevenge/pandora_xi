@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10145180.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMyRoom_OnInitialUpdatePrimitive_10145180.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
@@ -10,6 +11,9 @@
 
 uint32_t CTkMyRoom_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -109,7 +113,7 @@ L_101451a7: ;
     t17 = (*out_ecx);
     t18 = (*out_edx);
     *out_edx = t18;
-    t19 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2bu);
+    t19 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x2bu, 0u, pnx_esp, 0xeu, 0x2bu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t20 = (*out_edx);
     *out_edx = t20;
     t21 = xi_ld32(self + (8));

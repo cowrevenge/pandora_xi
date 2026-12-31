@@ -123,7 +123,7 @@ E_102ef10e:
     *out_eax = eax + 0x18u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t2 = fn_10312031((*out_ecx), XI_CAST(unsigned char *, arg2), ecx, eax + 0x18u, 0u, edx, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = fn_10312031(0u, (unsigned char *)(uintptr_t)((*out_ecx)), arg2, (*out_ecx), 0u, edx, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

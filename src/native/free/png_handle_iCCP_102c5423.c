@@ -133,7 +133,7 @@ E_102c5440:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(ebx));
     *out_eax = arg3 + 1u;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t6 = png_malloc(ecx, XI_CAST(unsigned char *, ebx), arg3 + 1u, loc_10, ebx, edi, edx, esi, edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = png_malloc(0u, XI_CAST(unsigned char *, ecx), ebx, arg3 + 1u, ebx, edi, edx, esi, edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg3));

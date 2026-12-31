@@ -242,16 +242,15 @@ E_1022e7ad:
     ebp = arg_0x8;
     edi = (uint32_t)(int16_t)arg_0x4;
 E_1022e7c4:
-    t5 = xi_ld32(XI_PTR(unsigned char *, 0x1022ea54u + eax * 4u));
-    switch (t5 - XI_RD)
+    switch (eax)
     {
-    case 0x1022e7cbu: goto L_1022e7cb;
-    case 0x1022e830u: goto L_1022e830;
-    case 0x1022e8dfu: goto L_1022e8df;
-    case 0x1022e97au: goto L_1022e97a;
-    case 0x1022e99cu: goto L_1022e99c;
-    case 0x1022ea3bu: edx = in_edx; goto L_1022ea3b;
-    default: XI_TRAP(0x1022e7c4u, "switch");
+    case 2: goto L_1022e7cb;
+    case 0: goto L_1022e830;
+    case 1: goto L_1022e8df;
+    case 6: goto L_1022e97a;
+    case 4: case 5: goto L_1022e99c;
+    case 3: edx = in_edx; goto L_1022ea3b;
+    default: XI_TRAP(0x22e7c4u, "switch");
     }
     return 0;
 L_1022e7cb: ;

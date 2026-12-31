@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1029a9d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqinSkin_do_sqTimerNow_1029a9d0.h"
+#include "sq_matrix44_copy_1027eb30.h"
 #include "SqVec_Normalize_10274910.h"
 #include "SqinSkin_ReleaseIfHasData_1029a710.h"
 #include "SqinSkin_do_sqTimerNow_inner_step_1029a130.h"
@@ -161,7 +162,7 @@ E_1029aa16:
             *out_of = of;
             *out_edx = t5;
             pnx_esp = pnx_sp0_src - 0x40u;
-            pnx_gcall_at(pnx_esp, 0x1027eb30u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(loc_48), (uint32_t)(uintptr_t)(loc_44));
+            sq_matrix44_copy((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t5, 0u);
             t6 = (*out_edx);
             edx = t6;
 E_1029aa28:

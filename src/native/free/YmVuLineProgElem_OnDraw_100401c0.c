@@ -1,75 +1,73 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100401c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100401c0 */
+#define XI_TYPED
 #include "YmVuLineProgElem_OnDraw_100401c0.h"
 #include "YmElem_GetRgbInt_1003fcf0.h"
 
-uint32_t YmVuLineProgElem_OnDraw(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t YmVuLineProgElem_OnDraw(struct o_100401c0_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    struct o_10019030_0 *t1;
     uint32_t t2;
-    uint32_t t3;
+    struct o_100401c0_t3 *t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if ((xi_ld16(self + (50)) & 0x8080u) == 0u)
+    uint32_t *t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    struct o_10019030_0 *t8;
+    uintptr_t t9;
+    if ((self->f_32 & 0x8080u) == 0u)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        xi_st16(self + (50), (uint16_t)(xi_ld16(self + (50)) & 0x7f7fu));
+        self->f_32 = (uint16_t)(self->f_32 & 0x7f7fu);
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), (*out_edx), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
-        t2 = (*out_edx);
-        if (xi_ld32(XI_PTR(unsigned char *, t1) + (4)) == 0u)
+        t1 = (YmElem_GetRgbInt((uintptr_t)self, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), ((struct o_10019030_0 *)(*out_eax)));
+        t2 = (uint32_t)(*out_edx);
+        if (t1->f_4 == 0)
         {
-            eax = t1;
+            eax = (uintptr_t)t1;
             edx = t2;
         }
         else
         {
-            eax = t1;
+            eax = (uintptr_t)t1;
             edx = t2;
-            *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), (*out_edx), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
-            t4 = (*out_edx);
-            if (xi_ld32(XI_PTR(unsigned char *, t3) + (4)) == 0u)
+            *out_edx = (uint32_t)edx;
+            t3 = (YmElem_GetRgbInt((uintptr_t)self, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), ((struct o_100401c0_t3 *)(*out_eax)));
+            t4 = (uint32_t)(*out_edx);
+            if (t3->f_4 == 0)
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, t3) + (4));
+                eax = (uintptr_t)t3->f_4;
                 edx = t4;
             }
             else
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, t3) + (4));
-                *out_eax = eax;
-                *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-                t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-                pnx_esp = pnx_sp0_src - 0x4u;
-                t6 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 1u);
+                eax = (uintptr_t)t3->f_4;
+                *out_eax = (uintptr_t)((struct o_100401c0_v22 *)eax);
+                *out_edx = (uintptr_t)((struct o_100401c0_v22 *)eax)->f_0;
+                t5 = ((struct o_100401c0_v22 *)eax)->f_0;
+                t6 = XI_CALL_AT(-4, (uintptr_t)(*t5), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100401c0_v22 *)eax), (uintptr_t)1u);
                 t7 = (*out_edx);
                 eax = t6;
                 edx = t7;
             }
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x4u;
-    t8 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), (*out_edx), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+            t8 = (YmElem_GetRgbInt((uintptr_t)self, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), ((struct o_10019030_0 *)(*out_eax)));
             t9 = (*out_edx);
-            xi_st32(XI_PTR(unsigned char *, t8) + (4), (uint32_t)(0u));
-            eax = t8;
+            t8->f_4 = 0u;
+            eax = (uintptr_t)t8;
             edx = t9;
         }
     }
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmVuLineProgElem_OnDraw(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) YmVuLineProgElem_OnDraw((struct o_100401c0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

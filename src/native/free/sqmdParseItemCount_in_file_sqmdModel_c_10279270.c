@@ -4,7 +4,7 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "sqmdModelPreallocate_10279130.h"
 
-void sqmdParseItemCount_in_file_sqmdModel_c(struct o_10279270_0 *param_1, uint32_t param_2, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqmdParseItemCount_in_file_sqmdModel_c(struct o_10279270_0 *param_1, uintptr_t param_2, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -32,4 +32,4 @@ void sqmdParseItemCount_in_file_sqmdModel_c(struct o_10279270_0 *param_1, uint32
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdParseItemCount_in_file_sqmdModel_c(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) sqmdParseItemCount_in_file_sqmdModel_c((struct o_10279270_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define sqmdParseItemCount_in_file_sqmdModel_c(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) sqmdParseItemCount_in_file_sqmdModel_c((struct o_10279270_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

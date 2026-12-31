@@ -193,7 +193,7 @@ E_10074955:;
     }
 E_10074990:;
     *out_eax = eax;
-    t7 = ((XI_AT(-16) YmTask_fn_100749f0((struct o_100749e0_0 *)ebp, out_eax, out_ecx, out_edx)), (*out_eax));
+    t7 = ((XI_AT(-16) YmTask_fn_100749f0((struct o_100749f0_0 *)ebp, out_eax, out_ecx, out_edx)), (*out_eax));
     XI_CALL_AT(-12, (uintptr_t)self->f_0->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)ebp);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013b280.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_info_format_imbue_puzzle_line_step_SetupInfo_1013b280.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkItemInfo_SetupInfo_1013b010.h"
 #include "XiAtelMess_expand_entry_text_101c8450.h"
 #include "fn_10312031_10312031.h"
@@ -8,6 +9,9 @@
 
 uint32_t item_info_format_imbue_puzzle_line_step_SetupInfo(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -1089,7 +1093,7 @@ E_1013b6b2:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t80;
     pnx_esp = pnx_sp0_src - 0x58u;
-    t81 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0x16u, (uint32_t)(uintptr_t)(eax));
+    t81 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), eax, 0u, pnx_esp, 0x16u, eax, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t82 = (*out_ecx);
     t83 = (*out_edx);
     eax = t81;
@@ -1494,14 +1498,13 @@ E_1013b8d9:
     esi = eax;
     eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (352)) - 1u;
 E_1013b8e7:
-    t131 = xi_ld32(XI_PTR(unsigned char *, 0x1013b9a8u + eax * 4u));
-    switch (t131 - XI_RD)
+    switch (eax)
     {
-    case 0x1013b8eeu: goto L_1013b8ee;
-    case 0x1013b8f5u: goto L_1013b8f5;
-    case 0x1013b8fcu: goto L_1013b8fc;
-    case 0x1013b903u: goto L_1013b903;
-    default: XI_TRAP(0x1013b8e7u, "switch");
+    case 0: goto L_1013b8ee;
+    case 1: goto L_1013b8f5;
+    case 2: goto L_1013b8fc;
+    case 3: goto L_1013b903;
+    default: XI_TRAP(0x13b8e7u, "switch");
     }
     return 0;
 L_1013b8ee: ;

@@ -1,54 +1,65 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10109570.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10109570 */
+#define XI_TYPED
 #include "GNString_GetAt_10109570.h"
 
-uint32_t GNString_GetAt(unsigned char *self, uint32_t arg1, uint32_t in_ebx)
+uintptr_t GNString_GetAt(uintptr_t self, struct o_10109570_1 *arg1, uintptr_t in_ebx)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
-
-    if (xi_ld32(self + (4)) == 0u)
+    uintptr_t edx;
+    if (((struct o_10109570_0 *)self)->f_4 == 0)
     {
         eax = 0u;
     }
     else
     {
-        eax = xi_ld32(self + (4));
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
+        eax = (uintptr_t)((struct o_10109570_0 *)self)->f_4;
+        eax = (uintptr_t)((struct o_10109570_v0 *)eax)->f_4;
     }
-    if (eax != 0u) goto L_10109590;
-    return (eax & 0xffffff00u) | arg1 != 0u;
-L_10109590: ;
-    if (arg1 != 0u) goto L_1010959b;
-    return 0xffffffffu;
-L_1010959b: ;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) != xi_ld8(XI_PTR(unsigned char *, arg1) + (0)))
+    if (eax != 0)
     {
-        edx = arg1;
-        ebx = (in_ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
+        goto L_10109590;
+    }
+    return ((uint32_t)eax & 0xffffff00u) | (arg1 != 0);
+L_10109590:;
+    if (arg1 != 0)
+    {
+        goto L_1010959b;
+    }
+    return 0xffffffffu;
+L_1010959b:;
+    if ((*((uint8_t *)eax)) != arg1->f_0_1)
+    {
+        edx = (uintptr_t)arg1;
+        ebx = ((uint32_t)in_ebx & 0xffffff00u) | arg1->f_0_1;
         goto L_101095b3;
     }
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (0)));
-    edx = arg1;
-    ebx = (in_ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
-L_101095a3: ;
-    if ((uint8_t)ecx == 0u) goto L_101095c3;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) == xi_ld8(XI_PTR(unsigned char *, edx) + (1)))
+    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | (*((uint8_t *)eax))));
+    edx = (uintptr_t)arg1;
+    ebx = ((uint32_t)in_ebx & 0xffffff00u) | arg1->f_0_1;
+L_101095a3:;
+    if (((uint8_t)ecx) == 0u)
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (1));
-        eax = eax + 1u;
-        ebx = (ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx) + (1));
-        edx = edx + 1u;
+        goto L_101095c3;
+    }
+    if (((struct o_100b25f0_v323 *)eax)->f_1 == ((struct o_100b25f0_v323 *)edx)->f_1)
+    {
+        ecx = (ecx & 0xffffff00u) | ((struct o_100b25f0_v323 *)eax)->f_1;
+        eax = (uintptr_t)(&((struct o_100b25f0_v323 *)eax)->f_1);
+        ebx = (ebx & 0xffffff00u) | ((struct o_100b25f0_v323 *)edx)->f_1;
+        edx = (uintptr_t)(&((struct o_100b25f0_v323 *)edx)->f_1);
         goto L_101095a3;
     }
-    eax = eax + 1u;
-    ebx = (ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx) + (1));
-    edx = edx + 1u;
-L_101095b3: ;
-    return (-(xi_ld8(XI_PTR(unsigned char *, edx) + (0)) < xi_ld8(XI_PTR(unsigned char *, eax) + (0))) & 2u) - 1u;
-L_101095c3: ;
+    eax = (uintptr_t)(&((struct o_100b25f0_v323 *)eax)->f_1);
+    ebx = (ebx & 0xffffff00u) | ((struct o_100b25f0_v323 *)edx)->f_1;
+    edx = (uintptr_t)(&((struct o_100b25f0_v323 *)edx)->f_1);
+L_101095b3:;
+    return ((-((*((uint8_t *)edx)) < (*((uint8_t *)eax)))) & 2u) - 1u;
+L_101095c3:;
     return 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define GNString_GetAt(a0, a1, a2) ((uint32_t)(uintptr_t)GNString_GetAt((uintptr_t)(uintptr_t)(a0), (struct o_10109570_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

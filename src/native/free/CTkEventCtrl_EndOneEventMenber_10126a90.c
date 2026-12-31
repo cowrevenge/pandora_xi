@@ -120,12 +120,11 @@ E_10126b1e:
     if (xi_ld32(self + (32)) - 0x31u > 7u) goto L_10126b4c;
     eax = xi_ld32(self + (32)) - 0x31u;
 E_10126b29:
-    t11 = xi_ld32(XI_PTR(unsigned char *, 0x10126b50u + xi_ld8(XI_PTR(unsigned char *, 0x10126b58u + eax)) * 4u));
-    switch (t11 - XI_RD)
+    switch (eax)
     {
-    case 0x10126b38u: goto L_10126b38;
-    case 0x10126b48u: goto L_10126b48;
-    default: XI_TRAP(0x10126b31u, "switch");
+    case 0: case 4: goto L_10126b38;
+    case 1: case 2: case 3: case 5: case 6: case 7: goto L_10126b48;
+    default: XI_TRAP(0x126b31u, "switch");
     }
     return;
 L_10126b13: ;

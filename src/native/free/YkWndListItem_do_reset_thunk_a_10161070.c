@@ -26,9 +26,9 @@ uintptr_t YkWndListItem_do_reset_thunk_a(struct o_10161070_0 *self, uintptr_t ar
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10004f10_18 *t1;
+    uintptr_t *t1;
     uintptr_t t2;
-    struct o_10004f10_18 *t3;
+    uintptr_t *t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -39,7 +39,7 @@ uintptr_t YkWndListItem_do_reset_thunk_a(struct o_10161070_0 *self, uintptr_t ar
     if (((int32_t)arg1) >= 32)
     {
         *out_eax = arg1;
-        t3 = ((XI_AT(-8) CTkMenuResource_get_entry((struct o_101491a0_v539 *)self, arg1, in_ebp, in_ebx, (struct o_10063b50_r *)in_edi, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), ((struct o_10004f10_18 *)(*out_eax)));
+        t3 = ((XI_AT(-8) CTkMenuResource_get_entry((struct o_101491a0_v539 *)self, arg1, in_ebp, in_ebx, (struct o_101491a0_13 *)in_edi, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), ((uintptr_t *)(*out_eax)));
         t4 = (*out_edx);
         eax = (uintptr_t)t3;
         edx = t4;
@@ -47,16 +47,16 @@ uintptr_t YkWndListItem_do_reset_thunk_a(struct o_10161070_0 *self, uintptr_t ar
     else
     {
         *out_edx = in_edx;
-        t1 = (CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_shared_step((uintptr_t)self, arg1, out_eax), ((struct o_10004f10_18 *)(*out_eax)));
+        t1 = (CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_shared_step((uintptr_t)self, arg1, out_eax), ((uintptr_t *)(*out_eax)));
         t2 = (*out_edx);
         eax = (uintptr_t)t1;
         edx = t2;
     }
-    if (((uint16_t *)eax) == 0)
+    if (((struct o_101491a0_v554 *)eax) == 0)
     {
         goto L_101610ac;
     }
-    t5 = ((uint32_t)((int16_t)(*((uint16_t *)eax)))) * 2u;
+    t5 = ((uint32_t)((int16_t)((struct o_101491a0_v554 *)eax)->f_0_2)) * 2u;
     t6 = XiAtelMess_expand_entry_text(-12, 0x0u, (uintptr_t)self->f_61c, t5, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t5);
     return t6;
 L_101610ac:;

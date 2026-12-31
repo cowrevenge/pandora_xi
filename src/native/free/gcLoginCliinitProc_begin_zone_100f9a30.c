@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9a30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginCliinitProc_begin_zone_100f9a30.h"
+#include "gcLogin_set_character_name_100fa150.h"
 #include "fn_10312031_10312031.h"
 #include "gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_100f9940.h"
 #include "gcMainDivisionYouProcSet_100f0510.h"
@@ -8,6 +9,8 @@
 
 uint32_t gcLoginCliinitProc_begin_zone(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -140,7 +143,7 @@ E_100f9af2:
         t12 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104dfd94u)) + (0));
         xi_st32(pnx_sp0 + (-272), (uint32_t)(t12));
         pnx_esp = pnx_sp0_src - 0x104u;
-        pnx_gcall_at(pnx_esp, 0x100fa150u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-264))));
+        gcLogin_set_character_name(t12, eax, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
 E_100f9b00: ;
     }
 E_100f9b03:

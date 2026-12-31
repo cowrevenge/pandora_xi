@@ -28,7 +28,14 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 extern void Sqgx_in_file_sqArray_e(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define Sqgx_in_file_sqArray_e(sp, ...) (Sqgx_in_file_sqArray_e)(__VA_ARGS__)
 #endif
-void sqmoMixerMotionAddInputMotion(uint32_t pnx_entry, struct o_1027e1f0_v402 *arg1, struct o_1000b3f0_v38 *arg2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+/* not converted yet: sqmoMixerMotionAddInputMotion_inner_step */
+#ifdef XI_JUDGE32
+#include "sqmoMixerMotionAddInputMotion_inner_step_102a3c10.h"
+#define sqmoMixerMotionAddInputMotion_inner_step(a0, a1, a2, a3, a4) (sqmoMixerMotionAddInputMotion_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void sqmoMixerMotionAddInputMotion_inner_step(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void sqmoMixerMotionAddInputMotion(uint32_t pnx_entry, struct o_1027e1f0_v402 *arg1, struct o_10071d80_3 *arg2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -40,6 +47,9 @@ void sqmoMixerMotionAddInputMotion(uint32_t pnx_entry, struct o_1027e1f0_v402 *a
     uint32_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi = in_edi;
@@ -49,7 +59,7 @@ void sqmoMixerMotionAddInputMotion(uint32_t pnx_entry, struct o_1027e1f0_v402 *a
     uintptr_t t11;
     struct o_10295740_v84 *t12;
     uint32_t t13;
-    uintptr_t t14;
+    struct o_10295740_v91 *t14;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -186,13 +196,13 @@ E_1029579a:;
         *out_edx = edx;
         t12 = (Sqgx_in_file_sqArray_e(-24, 4u, 4u, 0u, 0u, edi, 0u, out_eax, out_ecx, out_edx), ((struct o_10295740_v84 *)(*out_eax)));
         t13 = (uint32_t)(*out_edx);
-        arg1->f_2c = (struct o_10295670_v13 *)t12;
+        arg1->f_2c = (struct o_10295740_v91 *)t12;
         eax = (uintptr_t)t12;
         edx = t13;
     }
 E_102957b0:;
-    t14 = (uintptr_t)arg1->f_2c;
-    XI_CALL_AT(-8, (uintptr_t)c_102a3c10, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t14, (uintptr_t)arg2, (uintptr_t)in_edi);
+    t14 = arg1->f_2c;
+    sqmoMixerMotionAddInputMotion_inner_step((uintptr_t)t14, (uintptr_t)arg2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -201,9 +211,10 @@ E_102957b0:;
 
 #undef sq_debug_printf
 #undef Sqgx_in_file_sqArray_e
+#undef sqmoMixerMotionAddInputMotion_inner_step
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoMixerMotionAddInputMotion(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) sqmoMixerMotionAddInputMotion(((a0) == 0x10295760u ? 1u : (a0) == 0x1029576du ? 2u : (a0) == 0x1029579au ? 3u : (a0) == 0x102957a1u ? 4u : (a0) == 0x102957b0u ? 5u : 0u), (struct o_1027e1f0_v402 *)(uintptr_t)(a1), (struct o_1000b3f0_v38 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define sqmoMixerMotionAddInputMotion(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) sqmoMixerMotionAddInputMotion(((a0) == 0x10295760u ? 1u : (a0) == 0x1029576du ? 2u : (a0) == 0x1029579au ? 3u : (a0) == 0x102957a1u ? 4u : (a0) == 0x102957b0u ? 5u : 0u), (struct o_1027e1f0_v402 *)(uintptr_t)(a1), (struct o_10071d80_3 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

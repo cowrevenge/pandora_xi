@@ -1,9 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e4120.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e4120 */
+#define XI_TYPED
 #include "gcCheckCombine_100e4120.h"
 
-uint32_t gcCheckCombine()
+uint32_t gcCheckCombine(void)
 {
-return ((XI_GLOBAL(uint32_t, 0x104dfd98u)) & 0xffffff00u) | xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (105940)) == 0u;
+    return ((uint32_t)g_104dfd98 & 0xffffff00u) | (((struct o_10014220_v6 *)g_104dfd98)->f_19dd4 == 0);
     return 0u;
 }

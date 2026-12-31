@@ -23,15 +23,14 @@ uint32_t t1;
     self->field_0x68 = (uint32_t)(arg1);
 ;
     if (arg1 > 6u) goto L_102307bd;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x102307ccu + arg1 * 4u));
-    switch (t1 - XI_RD)
+    switch (arg1)
     {
-    case 0x10230756u: goto L_10230756;
-    case 0x10230774u: goto L_10230774;
-    case 0x1023078au: goto L_1023078a;
-    case 0x102307a0u: goto L_102307a0;
-    case 0x102307b6u: goto L_102307b6;
-    default: XI_TRAP(0x1023074fu, "switch");
+    case 0: case 1: goto L_10230756;
+    case 2: goto L_10230774;
+    case 3: goto L_1023078a;
+    case 4: goto L_102307a0;
+    case 5: case 6: goto L_102307b6;
+    default: XI_TRAP(0x23074fu, "switch");
     }
     return;
 L_10230756: ;

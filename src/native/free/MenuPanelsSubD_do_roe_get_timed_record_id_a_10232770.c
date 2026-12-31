@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10232770.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubD_do_roe_get_timed_record_id_a_10232770.h"
+#include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_a_102309d0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_RePosition_10119110.h"
@@ -15,6 +17,9 @@
 
 void MenuPanelsSubD_do_roe_get_timed_record_id_a(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -159,7 +164,7 @@ E_102327a6:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-        t8 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x75u);
+        t8 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x75u, 0u, pnx_esp, 0xcu, 0x75u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t9 = (*out_edx);
         xi_st8(pnx_sp0 + (-28), (uint8_t)(1u));
         eax = t8;
@@ -253,7 +258,7 @@ E_102327ef:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t16 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x73u);
+    t16 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x73u, 0u, pnx_esp, 0xcu, 0x73u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t17 = (*out_edx);
     eax = t16;
     edx = t17;
@@ -305,7 +310,7 @@ E_1023283c:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t24 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x6fu);
+    t24 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x6fu, 0u, pnx_esp, 0xcu, 0x6fu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t25 = (*out_ecx);
     t26 = (*out_edx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg1));
@@ -370,7 +375,7 @@ E_102328c3:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t41 = pnx_gcall_at(pnx_esp, 0x102309d0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))));
+    t41 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_a(0u, arg1, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, pnx_esp, &pnx_callee_esi);
     t42 = (*out_edx);
     if ((uint8_t)t41 != 0u)
     {
@@ -399,7 +404,7 @@ E_1023287d:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t32 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x73u);
+    t32 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x73u, 0u, pnx_esp, 0xcu, 0x73u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t33 = (*out_ecx);
     t34 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t32));

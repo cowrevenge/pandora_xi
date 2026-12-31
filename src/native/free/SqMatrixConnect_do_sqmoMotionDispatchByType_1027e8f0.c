@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027e8f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqMatrixConnect_do_sqmoMotionDispatchByType_1027e8f0.h"
+#include "SqMatrixConnect_do_sqmoMotionDispatchByType_inner_step_1027eb50.h"
 #include "SqBoneTransform_ComputeTransform_shared_step_1027a8c0.h"
 #include "SqItemValue_GetValueByItemKind_10285020.h"
 #include "SqItemValue_SetValueByType_10284ff0.h"
@@ -232,7 +233,7 @@ E_1027e97f:
     *out_of = of;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xacu);
-    pnx_gcall_at(pnx_esp, 0x1027eb50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-184))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-180))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-176))));
+    SqMatrixConnect_do_sqmoMotionDispatchByType_inner_step((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), eax);
     t15 = (*out_edx);
     edx = t15;
 E_1027e98a:
@@ -446,7 +447,7 @@ E_1027eacb:
         xi_st32(pnx_sp0 + (-196), (uint32_t)(arg1 + 0x68u));
         *out_edx = arg1 + 0x68u;
         pnx_esp = pnx_sp0_src - 0xb4u;
-        (SqBoneTransform_ComputeTransform_shared_step(arg1 + 0x68u, arg1 + 0x1cu, arg1 + 0x1cu, xi_ld32(pnx_sp0 + (-184)), pnx_st, pnx_top, 0u), 0u);
+        (SqBoneTransform_ComputeTransform_shared_step(arg1 + 0x68u, arg1 + 0x1cu, arg1 + 0x1cu, arg1 + 0x1cu, pnx_st, pnx_top, 0u), 0u);
         t54 = (*out_edx);
         edx = t54;
 E_1027ead5:

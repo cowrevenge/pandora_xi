@@ -1,86 +1,76 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f749f */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f749f.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_inflateSetDictionary_102f749f.h"
+#include "D3DX_adler32_10308ddf.h"
+#include "D3DX_inflate_set_dictionary_10308da1.h"
 
-uint32_t D3DX_inflateSetDictionary(struct o_102f749f_0 *arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, uint32_t arg_0xc, uintptr_t *out_edx)
+uint32_t D3DX_inflateSetDictionary(uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t eax;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
     uint32_t loc_10;
     uint32_t t1;
     uint32_t t2;
-    uintptr_t t3;
+    uint32_t t3;
     uint32_t t4;
-    struct o_102f749f_v6 *t5;
+    uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
     t1 = arg_0xc;
-    arg_0xc = t1;
-    if (arg1 == 0)
-    {
-        goto L_102f7511;
-    }
+    arg_0xc = (uint32_t)(t1);
+    if (arg1 == 0u) goto L_102f7511;
     edi = t1;
-    if (arg1->f_1c == 0)
-    {
-        goto L_102f7511;
-    }
-    eax = (uintptr_t)arg1->f_1c;
-    if (((struct o_102f749f_v6 *)eax)->f_0 != 6u)
-    {
-        goto L_102f7511;
-    }
+    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) == 0u) goto L_102f7511;
+    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) != 6u) goto L_102f7511;
     t2 = arg_0x8;
     *out_edx = in_edx;
-    t3 = XI_CALL_AT(0, (uintptr_t)c_10308ddf, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)1u, (uintptr_t)t2, (uintptr_t)edi, (uintptr_t)in_edi);
-    t4 = (uint32_t)(*out_edx);
-    if (t3 == arg1->f_30)
-    {
-        goto L_102f74d4;
-    }
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = D3DX_adler32(1u, t2, pnx_esp, edi);
+    t4 = (*out_edx);
+    if (t3 == xi_ld32(XI_PTR(unsigned char *, arg1) + (48))) goto L_102f74d4;
     edx = t4;
     loc_10 = 0xfffffffdu;
-L_102f7513:;
+L_102f7513: ;
     eax = loc_10;
-L_102f7514:;
+L_102f7514: ;
     *out_edx = edx;
-    return (uint32_t)eax;
-L_102f74d4:;
-    t5 = arg1->f_1c;
-    arg1->f_30 = 1u;
-    if (edi < (1u << (t5->f_10 & 0x1fu)))
+    return eax;
+L_102f74d4: ;
+    t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (48), (uint32_t)(1u));
+    if (edi < 1u << (xi_ld32(XI_PTR(unsigned char *, t5) + (16)) & 0x1fu))
     {
-        eax = (uintptr_t)t5;
-        ecx = t5->f_10;
+        eax = t5;
+        ecx = xi_ld32(XI_PTR(unsigned char *, t5) + (16));
         edx = arg_0xc;
     }
     else
     {
-        eax = (uintptr_t)t5;
-        ecx = t5->f_10;
-        edx = 1u << (t5->f_10 & 0x1fu);
-        arg_0x8 = (uint32_t)(((edi + arg_0x8) - edx) + 1u);
+        eax = t5;
+        ecx = xi_ld32(XI_PTR(unsigned char *, t5) + (16));
+        edx = 1u << (xi_ld32(XI_PTR(unsigned char *, t5) + (16)) & 0x1fu);
+        arg_0x8 = (uint32_t)(edi + arg_0x8 - edx + 1u);
         edx = edx - 1u;
     }
     t6 = arg_0x8;
-    t7 = ((struct o_1002b390_1 *)eax)->f_14;
+    t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
     *out_edx = edx;
-    XI_CALL_AT(-8, (uintptr_t)c_10308da1, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t7, (uintptr_t)t6, (uintptr_t)edx, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_ebp);
-    t8 = (uint32_t)(*out_edx);
-    arg1->f_1c->f_0 = 7u;
+    pnx_esp = pnx_sp0_src - 0x8u;
+    D3DX_inflate_set_dictionary(t7, t6, edx, 0u);
+    t8 = (*out_edx);
+    xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (0), (uint32_t)(7u));
     eax = 0u;
     edx = t8;
     goto L_102f7514;
-L_102f7511:;
+L_102f7511: ;
     edx = in_edx;
     loc_10 = 0xfffffffeu;
     goto L_102f7513;
-    return (uint32_t)eax;
+    return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_inflateSetDictionary(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) D3DX_inflateSetDictionary((struct o_102f749f_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a6), (a7), (uintptr_t *)(uintptr_t)(a8)))

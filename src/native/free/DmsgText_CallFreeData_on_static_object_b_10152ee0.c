@@ -6,8 +6,8 @@
 uint32_t DmsgText_CallFreeData_on_static_object_b(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_10578608 *target_ecx = &g_10578608;
-    uint32_t ret_eax = ((XI_AT(-4) fs_free_owned_pointer((uintptr_t *)target_ecx, 0u, out_edx)), 0u);
+    struct o_10578608 *target_ecx = ((struct o_10578608 *)&g_105785c8.a_8[0].f_38);
+    uint32_t ret_eax = ((XI_AT(-4) fs_free_owned_pointer((struct o_100108b0_v497 *)target_ecx, 0u, out_edx)), 0u);
     return ret_eax;
     return 0u;
 }

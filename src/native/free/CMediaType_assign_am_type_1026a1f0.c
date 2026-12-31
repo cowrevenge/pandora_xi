@@ -3,7 +3,7 @@
 #include "CMediaType_assign_am_type_1026a1f0.h"
 #include "CMediaType_Set_1026a2d0.h"
 
-void CMediaType_assign_am_type(struct o_10262cd0_8 *param_1, struct o_102648a0_5 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void CMediaType_assign_am_type(struct o_10262a10_4 *param_1, struct o_1025fd40_8 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_af = 0u;
@@ -21,4 +21,4 @@ void CMediaType_assign_am_type(struct o_10262cd0_8 *param_1, struct o_102648a0_5
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaType_assign_am_type(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a2) CMediaType_assign_am_type((struct o_10262cd0_8 *)(uintptr_t)(a0), (struct o_102648a0_5 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define CMediaType_assign_am_type(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a2) CMediaType_assign_am_type((struct o_10262a10_4 *)(uintptr_t)(a0), (struct o_1025fd40_8 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

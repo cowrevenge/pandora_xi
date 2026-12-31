@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010d3e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtHist_addNode_1010d3e0.h"
+#include "GNHeap_free_filled_10108600.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "FDtDataSet_FDtDataSet_GetNode_1010b690.h"
 #include "FDtDataSet_fn_101085e0_101085e0.h"
@@ -9,6 +10,9 @@
 
 uint32_t FDtHist_addNode(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -127,7 +131,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_edx = t6;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
+    *out_eax = GNHeap_free_filled(0u, edi, 0u, in_ebx, (*out_edi), 0u, esi, in_ebx, (*out_edi), esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t7 = (*out_edx);
     xi_st16(self + (42), (uint16_t)((uint16_t)(xi_ld16(self + (42)) - 1u)));
     edx = t7;

@@ -408,7 +408,7 @@ E_10137b65:
     *out_eax = arg1;
     *out_edx = t65;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t66 = (uint32_t)(uintptr_t)((CTkFullLog_CTkFullLog_OnDrawCalc_step_DisableDrawButton((uint32_t)(uintptr_t)(self), XI_CAST(struct CTkFullLog *, arg1), t65, ebx, edi, edx, esi, 0u, edi, esi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t66 = (uint32_t)(uintptr_t)((CTkFullLog_CTkFullLog_OnDrawCalc_step_DisableDrawButton(0u, XI_CAST(struct CTkFullLog *, (uint32_t)(uintptr_t)(self)), t65, ebx, edi, edx, esi, 0u, edi, esi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t67 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-28));
     *out_esi = xi_ld32(pnx_sp0 + (-36));

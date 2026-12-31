@@ -28,13 +28,13 @@ uint32_t XiDateTime_GetDayOfWeek(uintptr_t self, uint32_t in_edx, uintptr_t *out
     uint32_t t6;
     uintptr_t t7;
     l_4 = self;
-    if (((struct o_10014cf0_v5 *)g_104568fc)->f_9 == 0u)
+    if (((struct o_10014cf0_v5 *)g_104568fc)->f_9_1 == 0u)
     {
         eax = g_104568fc;
         goto L_1018bdb6;
     }
     eax = g_104568fc;
-    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_10014cf0_v5 *)g_104568fc)->f_9));
+    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_10014cf0_v5 *)g_104568fc)->f_9_1));
     if (g_1065cb20 != 0u)
     {
         eax = ((uint32_t)eax & 0xffffff00u) | g_1065cb20;

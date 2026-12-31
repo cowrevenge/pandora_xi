@@ -2,6 +2,18 @@
 #define XI_TYPED
 #include "D3DX_jinit_d_coef_controller_10303a91.h"
 
+/* not converted yet: D3DX_jround_up */
+#ifdef XI_JUDGE32
+#include "D3DX_jround_up_102f58dd.h"
+#ifdef XI_STACK
+#define D3DX_jround_up(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(D3DX_jround_up)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+#define D3DX_jround_up(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(D3DX_jround_up)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#endif
+#else
+extern uintptr_t D3DX_jround_up(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define D3DX_jround_up(sp, ...) (D3DX_jround_up)(__VA_ARGS__)
+#endif
 void D3DX_jinit_d_coef_controller(uint32_t pnx_entry, void *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10303a91_6 *machine_ebx, struct o_10303a91_7 *machine_edi, struct o_10303a91_8 *machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -18,6 +30,13 @@ void D3DX_jinit_d_coef_controller(uint32_t pnx_entry, void *self, uint32_t in_eb
     struct o_10303a91_6 *l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
@@ -27,11 +46,11 @@ void D3DX_jinit_d_coef_controller(uint32_t pnx_entry, void *self, uint32_t in_eb
     uintptr_t loc_8;
     struct o_10303a91_10 *t1;
     struct o_101c7ed0_t3 *t10;
-    uintptr_t t11;
+    uint32_t t11;
     uint32_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uint32_t t14;
-    uintptr_t t15;
+    uint32_t t15;
     uint32_t t16;
     uintptr_t t17;
     uint32_t t18;
@@ -300,12 +319,12 @@ E_10303a91:;
             *out_eax = eax;
             *out_edx = edx;
             t10 = ((struct o_10303a91_v101 *)esi)->f_4;
-            t11 = XI_CALL_AT(-16, (uintptr_t)c_102f58dd, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t9, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edi);
+            t11 = ((uint32_t)D3DX_jround_up(-16, t9, eax, (uint32_t)(*out_ebp), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, eax));
             t12 = (uint32_t)(*out_edx);
             t13 = ((struct o_10303a91_v107 *)edi)[-1].f_50;
             t14 = ((struct o_10303a91_v107 *)edi)->f_10;
             *out_edx = t12;
-            t15 = XI_CALL_AT(-20, (uintptr_t)c_102f58dd, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t14, (uintptr_t)t13, (uintptr_t)t11, (uintptr_t)ecx);
+            t15 = ((uint32_t)D3DX_jround_up(-20, t14, t13, (uint32_t)(*out_ebp), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, t13));
             t16 = (uint32_t)(*out_edx);
             *out_edx = t16;
             t17 = XI_CALL_AT(-28, (uintptr_t)t10->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)t13, (uintptr_t)((struct o_10303a91_v101 *)esi), (uintptr_t)1u, (uintptr_t)1u, (uintptr_t)t15);
@@ -325,9 +344,9 @@ E_10303a91:;
             ebx = (uintptr_t)((struct o_10303a91_6 *)loc_8);
         }
     E_10303b39:;
-        ((struct o_10303a91_v141 *)ebx)->f_4 = (uintptr_t)c_10303151;
-        ((struct o_10303a91_v141 *)ebx)->f_c = (uintptr_t)c_103032f0;
-        ((struct o_10303a91_v141 *)ebx)->f_10 = (uintptr_t)(&((struct o_10303a91_v141 *)ebx)->p_48);
+        ((struct o_10303a91_v159 *)ebx)->f_4 = (uintptr_t)c_10303151;
+        ((struct o_10303a91_v159 *)ebx)->f_c = (uintptr_t)c_103032f0;
+        ((struct o_10303a91_v159 *)ebx)->f_10 = (uintptr_t)(&((struct o_10303a91_v159 *)ebx)->p_48);
     }
 E_10303b84:;
     *out_ebx = in_ebx;
@@ -337,6 +356,7 @@ E_10303b84:;
     return;
 }
 
+#undef D3DX_jround_up
 #undef l_10
 #undef l_14
 #undef l_4

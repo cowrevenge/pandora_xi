@@ -9,10 +9,10 @@ uintptr_t CDynamicOutputPin_CompleteConnect(struct o_10264b70_0 *self, uintptr_t
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_1002b390_1 **esi;
+    struct o_10028cd0_v254 **esi;
     uint32_t t1;
     uint32_t t2;
-    struct o_1002b390_1 *t3;
+    struct o_10028cd0_v254 *t3;
     uintptr_t t4;
     uintptr_t t5;
     *out_eax = arg1;

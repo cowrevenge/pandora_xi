@@ -1,10 +1,22 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006bf80 */
 #define XI_TYPED
 #include "Rand_UniformTimes_1006bf80.h"
-#include "RandAndHeader_Next_1006be20.h"
 
+/* not converted yet: RandAndHeader_Next */
+#ifdef XI_JUDGE32
+#include "RandAndHeader_Next_1006be20.h"
+#ifdef XI_STACK
+#define RandAndHeader_Next(sp, a1) ((uintptr_t)(uint32_t)(RandAndHeader_Next)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a1)))
+#else
+#define RandAndHeader_Next(sp, a1) ((uintptr_t)(uint32_t)(RandAndHeader_Next)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a1)))
+#endif
+#else
+extern uintptr_t RandAndHeader_Next(uintptr_t *);
+#define RandAndHeader_Next(sp, ...) (RandAndHeader_Next)(__VA_ARGS__)
+#endif
 uint32_t Rand_UniformTimes(uint32_t in_eax, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     double d1;
     uint32_t eax;
@@ -20,7 +32,7 @@ uint32_t Rand_UniformTimes(uint32_t in_eax, uint32_t in_fswx, float arg_0x4, dou
     xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return eax;
 L_1006bf9e:;
-    t2 = RandAndHeader_Next(&pnx_callee_edx);
+    t2 = ((uint32_t)RandAndHeader_Next(-12, &pnx_callee_edx));
     t3 = xi_divu(t2, 0x186a0u);
     t4 = xi_modu(t2, 0x186a0u);
     *out_edx = t4;
@@ -29,5 +41,7 @@ L_1006bf9e:;
     return eax;
 }
 
+#undef RandAndHeader_Next
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Rand_UniformTimes(a0, a1, a2, a3, a4, a5, a6, a7) Rand_UniformTimes((a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))
+#define Rand_UniformTimes(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a2) Rand_UniformTimes((a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7)))

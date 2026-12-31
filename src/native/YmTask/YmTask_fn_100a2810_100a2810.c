@@ -10,7 +10,7 @@ void YmTask_fn_100a2810(struct o_100a27f0_0 *self, uintptr_t in_edx, uintptr_t *
     uintptr_t edx;
     uintptr_t t1;
     t1 = self->f_48;
-    self->f_0 = (struct o_1000b3f0_v38 *)c_1032d6d4;
+    self->f_0 = (struct o_10071d80_3 *)c_1032d6d4;
     if (t1 == 0)
     {
         eax = t1;

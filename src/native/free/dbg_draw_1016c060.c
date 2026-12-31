@@ -42,7 +42,7 @@ uintptr_t dbg_draw(struct o_1016c060_0 *arg1, struct o_1016c060_1 *arg3, uintptr
     uintptr_t t13;
     uintptr_t t15;
     uintptr_t t16;
-    uint32_t t17;
+    uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
     uint32_t t20;
@@ -50,7 +50,7 @@ uintptr_t dbg_draw(struct o_1016c060_0 *arg1, struct o_1016c060_1 *arg3, uintptr
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
     double x0;

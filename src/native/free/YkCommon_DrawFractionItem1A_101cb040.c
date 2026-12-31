@@ -15,10 +15,10 @@ void YkCommon_DrawFractionItem1A(void *self, uint32_t arg4, uintptr_t arg1, uint
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t edx;
-    struct o_n16675 **t1;
+    struct o_n17989 **t1;
     uintptr_t t2;
     *out_ecx = (uintptr_t)self;
-    t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n16675 **)pnx_callee_eax));
+    t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n17989 **)pnx_callee_eax));
     t2 = (*out_ecx);
     if (((uint8_t)arg4) == 0u)
     {
@@ -30,7 +30,7 @@ void YkCommon_DrawFractionItem1A(void *self, uint32_t arg4, uintptr_t arg1, uint
         eax = (*t1)->f_184;
         edx = (*t1)->f_98;
     }
-    XI_CALL_AT(0, (uintptr_t)c_101caec0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg1, (uintptr_t)((uint32_t)arg2), (uintptr_t)eax, (uintptr_t)edx);
+    XI_CALL_AT(0, (uintptr_t)c_101caec0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)eax, (uintptr_t)edx);
     return;
 }
 

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_c_102b7440.h"
 
-uint32_t game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_c(uint32_t *arg1, uint32_t *arg2)
+uint32_t game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_c(uintptr_t *arg1, uint32_t *arg2)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     ecx = 0u;
 L_102b744b:;
@@ -27,11 +27,11 @@ L_102b744b:;
         ecx = ecx + 1u;
         goto L_102b744b;
     }
-    return eax & 0xffffff00u;
+    return (uint32_t)eax & 0xffffff00u;
 L_102b746a:;
-    return (eax & 0xffffff00u) | ((uint8_t)(eax | 0xffu));
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)eax | 0xffu));
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_c(a0, a1) game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_c((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#define game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_c(a0, a1) game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_c((uintptr_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))

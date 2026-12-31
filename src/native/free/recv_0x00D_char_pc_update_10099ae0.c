@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10099ae0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x00D_char_pc_update_10099ae0.h"
+#include "enQueStrCpy_100dde40.h"
 #include "Acter_CopySixDwordsTo7C_10093430.h"
 #include "Acter_IsEvent_10087060.h"
 #include "CodeCHOCOBO_7XiEventFv_shared_step_10097a20.h"
@@ -25,6 +26,8 @@
 
 uint32_t recv_0x00D_char_pc_update(uint32_t pnx_entry, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x48u;
@@ -505,7 +508,7 @@ E_10099e20:
         xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
         pnx_esp = pnx_sp0_src - 0x30u;
-        *out_eax = pnx_gcall_at(pnx_esp, 0x100dde40u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0x10u, (uint32_t)(uintptr_t)(esi + 0x5au), 0x5cu, (uint32_t)(uintptr_t)(t43), (uint32_t)(uintptr_t)(loc_34));
+        *out_eax = enQueStrCpy(0x5cu, t43, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x10u, esi + 0x5au, 0u, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
         t44 = (*out_edx);
         xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));

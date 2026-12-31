@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10228440.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_DrawTargetEntryIcons_10228440.h"
+#include "MenuPanels_DrawTargetEntryIcons_inner_step_a_10098f90.h"
 #include "CTkInputCtrl_CTkInputCtrl_get_ptr_isJustMove_10159370.h"
 #include "CTkInputCtrl_fn_10157cb0_10157cb0.h"
 #include "CTkInputCtrl_fn_101593c0_101593c0.h"
@@ -25,6 +26,9 @@
 
 uint32_t MenuPanels_DrawTargetEntryIcons(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -558,7 +562,7 @@ E_102285df:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x38u;
-        t39 = pnx_gcall_at(pnx_esp, 0x10098f90u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-60))));
+        t39 = (MenuPanels_DrawTargetEntryIcons_inner_step_a(esi, edi, &pnx_callee_eax), pnx_callee_eax);
         t40 = (*out_ecx);
         t41 = (*out_edx);
         eax = t39;
@@ -858,7 +862,7 @@ E_102287ba:
                         *out_ecx = ecx;
                         *out_edx = t71;
                         pnx_esp = pnx_sp0_src - 0x28u;
-                        t72 = pnx_gcall_at(pnx_esp, 0x101c9780u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(ebx - 0x10u), (uint32_t)(uintptr_t)(t71), (uint32_t)(uintptr_t)(t70), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-60))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
+                        t72 = (draw_string(esi, ebx - 0x10u, t71, t70, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
                         t73 = (*out_ecx);
                         t74 = (*out_edx);
                         eax = t72;

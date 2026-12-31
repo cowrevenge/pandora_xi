@@ -77,7 +77,7 @@ uint32_t StringPageLoad(uint32_t arg1, uintptr_t arg2, uint32_t in_ebx, uint32_t
         eax = t7;
         goto L_10153041;
     }
-    g_10578548[(int32_t)arg1] = edi;
+    (&g_10578498.a_68[0].f_48)[(int32_t)arg1] = edi;
     *out_ebx = in_ebx;
     return (arg1 & 0xffffff00u) | 1u;
 L_10153041:;

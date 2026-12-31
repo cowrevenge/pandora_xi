@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a6670.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_mcrselop_fn_101a6670_101a6670.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "TextInputFiles_GetEntryPtr_101a29f0.h"
 #include "XiTextInputContext_ctor_101c5be0.h"
@@ -8,6 +9,8 @@
 
 uint32_t menu_mcrselop_fn_101a6670(struct menu_mcrselop *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -106,7 +109,7 @@ L_101a66c4: ;
                     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x6b4u));
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x18u;
-                    t11 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x6b4u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(loc_10));
+                    t11 = Allocator_Generic(0x6b4u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                     t12 = (*out_edx);
                     if (t11 == 0u)
                     {

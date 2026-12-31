@@ -9,7 +9,7 @@ uintptr_t VCalibrate2_es_anmo_shared_step_a(struct o_1017a630_0 *self)
     uintptr_t edx;
     uint32_t esi;
     uint32_t t1;
-    edx = (uintptr_t)(&self->a_60[0].a_0[0].f_24);
+    edx = (uintptr_t)(&self->a_4c[14]);
     edi = 2u;
 L_1017a63f:;
     if (((uint32_t *)edx)[-9] == 0u)
@@ -34,7 +34,7 @@ L_1017a63f:;
             {
                 ((struct o_1017a630_v6 *)eax)->f_0 = (uint8_t)0u;
             }
-            if (((struct o_1017a630_v6 *)eax)->f_bc == self->f_17c)
+            if (((struct o_1017a630_v6 *)eax)->f_bc == self->a_4c[76])
             {
                 ((struct o_1017a630_v6 *)eax)->f_0 = (uint8_t)1u;
             }

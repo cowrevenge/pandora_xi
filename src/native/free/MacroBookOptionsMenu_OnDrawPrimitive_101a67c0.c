@@ -119,7 +119,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t12));
     *out_edx = t13;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t14 = XiTextInputContext_getDisplayString((uint32_t)(uintptr_t)(xi_ld32(self + (32))), XI_CAST(unsigned char *, t12), 0u, 0u, (pnx_sp0_src - 0x34u), out_eax, &pnx_callee_esi);
+    t14 = XiTextInputContext_getDisplayString(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(xi_ld32(self + (32)))), 0u, 0u, (pnx_sp0_src - 0x34u), out_eax, &pnx_callee_esi);
     t15 = (*out_edx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t14));
     *out_edx = t15;

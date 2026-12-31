@@ -1,76 +1,83 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e0620.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e0620 */
+#define XI_TYPED
 #include "recv_0x041_black_list_100e0620.h"
-#include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_100e0680.h"
 #include "gcInitBlack_shared_step_100e05c0.h"
 
-uint32_t recv_0x041_black_list(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: gcInitBlack_do_game_do_FindByNormalizedName_shared_step */
+#ifdef XI_JUDGE32
+#include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_100e0680.h"
+#define gcInitBlack_do_game_do_FindByNormalizedName_shared_step(a0, a1, a2, a3) (gcInitBlack_do_game_do_FindByNormalizedName_shared_step)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void gcInitBlack_do_game_do_FindByNormalizedName_shared_step(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uint32_t recv_0x041_black_list(void *self, struct o_100e0620_1 *arg3, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
-    if (!(xi_ld8(XI_PTR(unsigned char *, arg3) + (244)) & 1u))
+    if (!(arg3->f_f4 & 1u))
     {
         eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
         *out_eax = in_eax;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = (gcInitBlack_shared_step(), 0u);
-        t2 = (*out_ecx);
-        t3 = (*out_edx);
+        t2 = (uint32_t)(*out_ecx);
+        t3 = (uint32_t)(*out_edx);
         eax = t1;
         ecx = t2;
         edx = t3;
     }
-    if ((int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (245)) <= 0)
+    if (((int8_t)arg3->f_f5) <= 0)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (245));
+        eax = (eax & 0xffffff00u) | arg3->f_f5;
     }
     else
     {
         esi = 0u;
-        edi = arg3 + 4u;
-L_100e0644: ;
+        edi = (uintptr_t)(&arg3->p_4);
+    L_100e0644:;
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        (gcInitBlack_do_game_do_FindByNormalizedName_shared_step(XI_CAST(uint32_t *, edi), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        (gcInitBlack_do_game_do_FindByNormalizedName_shared_step((uintptr_t)((struct o_100e0620_v15 *)edi), out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
         t4 = (*out_ecx);
-        t5 = (*out_edx);
-        if ((int32_t)(esi + 1u) < (int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (245)))
+        t5 = (uint32_t)(*out_edx);
+        if (((int32_t)(esi + 1u)) < ((int8_t)arg3->f_f5))
         {
             ecx = t4;
             edx = t5;
             esi = esi + 1u;
-            edi = edi + 0x14u;
+            edi = (uintptr_t)((((struct o_100e0620_v15 *)edi) + (1)));
             goto L_100e0644;
         }
-        eax = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (245));
+        eax = (uint32_t)((int8_t)arg3->f_f5);
         edx = t5;
     }
-    if ((xi_ld8(XI_PTR(unsigned char *, arg3) + (244)) & 2u) == 0u)
+    if ((arg3->f_f4 & 2u) == 0u)
     {
         eax = (eax & 0xffffff00u) | 1u;
     }
     else
     {
         eax = (eax & 0xffffff00u) | 1u;
-        xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108184), (uint8_t)((uint8_t)eax));
+        ((struct o_10014220_v6 *)g_104dfd98)->f_1a698_1 = (uint8_t)((uint8_t)eax);
     }
     *out_edx = edx;
     return eax;
 }
+
+#undef gcInitBlack_do_game_do_FindByNormalizedName_shared_step
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x041_black_list(a0, a1, a2, a3, a4, a5, a6, a7) recv_0x041_black_list((void *)(uintptr_t)(a0), (struct o_100e0620_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

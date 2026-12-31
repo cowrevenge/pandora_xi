@@ -3,21 +3,10 @@
 #include "free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530_10061530.h"
 #include "CMoTask_Destructor_100747c0.h"
 #include "YmResource_dtor_1003b5c0.h"
+#include "YmSchedulerTask_GetCaster_c_10061520.h"
 #include "free_CIfmod_103138fa_103138fa.h"
 
-/* not converted yet: YmSchedulerTask_GetCaster_c */
-#ifdef XI_JUDGE32
-#include "YmSchedulerTask_GetCaster_c_10061520.h"
-#ifdef XI_STACK
-#define YmSchedulerTask_GetCaster_c(sp, a0, a2, a3) (YmSchedulerTask_GetCaster_c)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-#define YmSchedulerTask_GetCaster_c(sp, a0, a2, a3) (YmSchedulerTask_GetCaster_c)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#endif
-#else
-extern void YmSchedulerTask_GetCaster_c(uintptr_t, uintptr_t *, uintptr_t *);
-#define YmSchedulerTask_GetCaster_c(sp, ...) (YmSchedulerTask_GetCaster_c)(__VA_ARGS__)
-#endif
-void free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(uint32_t pnx_entry, struct o_10061530_1 *self, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_10061530_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(uint32_t pnx_entry, struct o_10061530_1 *self, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10061530_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -49,7 +38,7 @@ void free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_
     uintptr_t t22;
     uintptr_t t3;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uintptr_t *t9;
     double x0;
@@ -169,10 +158,10 @@ void free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_
             break;
     }
 E_10061530:;
-    self->a_0[0].f_0 = (uintptr_t)c_1032bd78;
+    self->f_0 = (uintptr_t)c_1032bd78;
     self->f_34 = (uintptr_t)c_1032bd5c;
     *out_edx = in_edx;
-    t1 = (YmSchedulerTask_GetCaster_c(-12, eax, out_ecx, out_edx), (uintptr_t *)0);
+    t1 = ((XI_AT(-12) YmSchedulerTask_GetCaster_c(eax, out_ecx, out_edx)), (uintptr_t *)0);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = (uintptr_t)t1;
@@ -189,7 +178,7 @@ E_1006154c:;
     d5 = (double)self->f_7c;
     xi_fpush(pnx_st, pnx_top, d4);
     t6 = (XI_AT(-12) free_CIfmod_103138fa(0u, 0u, (*out_edx), out_eax, out_ecx, out_edx));
-    t7 = (uint32_t)(*out_edx);
+    t7 = (*out_edx);
     eax = t6;
     edx = t7;
     x0 = d5;
@@ -204,7 +193,7 @@ E_1006155a:;
     eax = ((uint32_t)eax & 0xffffff00u) | t8;
 E_10061569:;
     *out_eax = eax;
-    t9 = (YmSchedulerTask_GetCaster_c(-12, eax, out_ecx, out_edx), (uintptr_t *)0);
+    t9 = ((XI_AT(-12) YmSchedulerTask_GetCaster_c(eax, out_ecx, out_edx)), (uintptr_t *)0);
     eax = (uintptr_t)t9;
 E_1006156e:;
     t10 = *(uint32_t *)&self->f_7c;
@@ -232,7 +221,7 @@ E_10061583:;
 L_1006158c:;
 E_1006158c:;
     *out_eax = eax;
-    t16 = (YmSchedulerTask_GetCaster_c(-12, eax, out_ecx, out_edx), (uintptr_t *)0);
+    t16 = ((XI_AT(-12) YmSchedulerTask_GetCaster_c(eax, out_ecx, out_edx)), (uintptr_t *)0);
     eax = (uintptr_t)t16;
 E_10061591:;
     t17 = *(uint32_t *)&self->f_7c;
@@ -260,9 +249,8 @@ E_100615a6:;
     return;
 }
 
-#undef YmSchedulerTask_GetCaster_c
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a6) free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(((a0) == 0x10061548u ? 1u : (a0) == 0x1006154cu ? 2u : (a0) == 0x1006155au ? 3u : (a0) == 0x10061569u ? 4u : (a0) == 0x1006156eu ? 5u : (a0) == 0x1006157cu ? 6u : (a0) == 0x10061583u ? 7u : (a0) == 0x1006158cu ? 8u : (a0) == 0x10061591u ? 9u : (a0) == 0x1006159fu ? 10u : (a0) == 0x100615a6u ? 11u : 0u), (struct o_10061530_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10061530_1 *)(uintptr_t)(a5), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a6) free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(((a0) == 0x10061548u ? 1u : (a0) == 0x1006154cu ? 2u : (a0) == 0x1006155au ? 3u : (a0) == 0x10061569u ? 4u : (a0) == 0x1006156eu ? 5u : (a0) == 0x1006157cu ? 6u : (a0) == 0x10061583u ? 7u : (a0) == 0x1006158cu ? 8u : (a0) == 0x10061591u ? 9u : (a0) == 0x1006159fu ? 10u : (a0) == 0x100615a6u ? 11u : 0u), (struct o_10061530_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10061530_1 *)(uintptr_t)(a5), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

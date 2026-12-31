@@ -6,18 +6,18 @@ uintptr_t menu_tskill2_fn_101e1200(struct o_101e1200_0 *arg1, uintptr_t in_eax)
 {
     uintptr_t eax;
     uintptr_t ecx;
-    if (arg1->f_6 == 0u)
+    if (arg1->f_6_2 == 0u)
     {
         eax = in_eax;
         goto L_101e122c;
     }
-    if (arg1->f_a == 0u)
+    if (arg1->f_a_1 == 0u)
     {
-        eax = ((uint32_t)in_eax & 0xffffff00u) | arg1->f_a;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | arg1->f_a_1;
         goto L_101e122c;
     }
     eax = 2u;
-    ecx = (uintptr_t)(&arg1->p_c);
+    ecx = (uintptr_t)(&arg1->f_c);
 L_101e121a:;
     if (((int16_t)((struct o_101e1200_v6 *)ecx)->f_0) < 0)
     {

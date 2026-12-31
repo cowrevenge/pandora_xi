@@ -4,7 +4,7 @@
 
 void FDtDataSet_link_node_after(struct o_1010ba90_0 *param_1, struct o_1010b4a0_v122 *param_2)
 {
-    struct o_1010ba90_v2 *iVar1;
+    struct o_10028cd0_v278 *iVar1;
     iVar1 = param_2->f_4;
     param_1->f_8 = (struct o_1002c800_v10 *)param_2;
     param_1->f_4 = (uintptr_t)iVar1;

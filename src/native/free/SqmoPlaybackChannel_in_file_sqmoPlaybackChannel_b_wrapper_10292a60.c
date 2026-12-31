@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10292a60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_b_wrapper_10292a60.h"
+#include "SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step_1027d290.h"
 #include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_b_10292aa0.h"
 
 uint32_t SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_b_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
@@ -42,7 +43,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (64));
         *out_edx = t7;
         pnx_esp = pnx_sp0_src - 0x4u;
-        pnx_gcall_at(pnx_esp, 0x1027d290u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_esi));
+        SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step(t7, eax, t6, t5, t4, &pnx_callee_eax);
         t8 = (*out_edx);
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (64));
         edx = t8;

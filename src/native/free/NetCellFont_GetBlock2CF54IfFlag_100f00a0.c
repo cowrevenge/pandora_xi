@@ -1,20 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f00a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f00a0 */
+#define XI_TYPED
 #include "NetCellFont_GetBlock2CF54IfFlag_100f00a0.h"
 
-uint32_t NetCellFont_GetBlock2CF54IfFlag()
+uintptr_t NetCellFont_GetBlock2CF54IfFlag(void)
 {
-const uint32_t base = (XI_GLOBAL(uint32_t, 0x104DFD98u));
-    if (base == 0u)
+    uintptr_t base = g_104dfd98;
+    if (base == 0)
     {
         return 0u;
     }
-
-    if (xi_ld8(XI_PTR(unsigned char *, base) + (184276)) == 0u)
+    if (((struct o_10014220_v6 *)base)->f_2cfd4 == 0u)
     {
         return 0u;
     }
-
     return base + 0x2CF54u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_GetBlock2CF54IfFlag() ((uint32_t)(uintptr_t)NetCellFont_GetBlock2CF54IfFlag())

@@ -20,13 +20,13 @@ uintptr_t sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_n17257 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_n18639 *)(uintptr_t)(xi_my + (-24)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_n17257 l_18;
+    struct o_n18639 l_18;
     uint32_t l_10;
     uintptr_t l_c;
     uint32_t l_8;
@@ -67,7 +67,7 @@ uintptr_t sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0
     uintptr_t t33;
     uintptr_t t34;
     uintptr_t t35;
-    struct o_10017d90_16 *t36;
+    struct o_10250f30_9 *t36;
     uintptr_t t37;
     uintptr_t t38;
     uintptr_t t39;

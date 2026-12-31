@@ -59,7 +59,7 @@ E_100f53f9:
     *out_eax = arg1 + 8u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = FFMsg_do_pol_viewer_api_slot_e64(arg1, XI_CAST(unsigned char *, arg2), arg1 + 8u, edx, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = FFMsg_do_pol_viewer_api_slot_e64(0u, XI_CAST(unsigned char *, arg1), arg2, edx, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;

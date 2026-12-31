@@ -35,7 +35,7 @@ uint32_t MeritConfirmMenuSubA_do_reset_thunk_b(uintptr_t in_edx, uintptr_t arg_0
     uintptr_t t9;
     t1 = arg_0x4;
     *out_edx = in_edx;
-    t2 = ((XI_AT(-8) CTkMenuResource_get_entry((struct o_101491a0_v539 *)g_10578428, t1, 0u, ebx, (struct o_10063b50_r *)edi, esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    t2 = ((XI_AT(-8) CTkMenuResource_get_entry((struct o_101491a0_v539 *)g_10578428, t1, 0u, ebx, (struct o_101491a0_13 *)edi, esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t3 = (*out_edx);
     if (t2 == 0)
     {
@@ -57,9 +57,9 @@ uint32_t MeritConfirmMenuSubA_do_reset_thunk_b(uintptr_t in_edx, uintptr_t arg_0
     eax = t5;
     ecx = t6;
     esi = t5;
-    if ((((struct o_1014a460_v22 *)esi)->f_0_1 & 0x3fu) >= ((struct o_1003e660_0 *)ebx)->f_3)
+    if ((((struct o_1014a460_v22 *)esi)->f_0_1 & 0x3fu) >= ((struct o_10149130_v11 *)ebx)->f_3_1)
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_1003e660_0 *)ebx)->f_3;
+        eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_10149130_v11 *)ebx)->f_3_1;
         goto L_1014b51a;
     }
     ecx = ((struct o_1014a460_v22 *)esi)->f_0_1 & 0x3fu;

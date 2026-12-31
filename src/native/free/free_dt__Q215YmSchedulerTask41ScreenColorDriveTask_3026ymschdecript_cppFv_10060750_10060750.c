@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750_10060750.h"
 #include "CMoTask_Destructor_100747c0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step_10015050.h"
 #include "camera_manager_set_scheduler_caster_10014ef0.h"
 #include "camera_manager_set_scheduler_target_10014f20.h"
@@ -14,6 +15,7 @@ uintptr_t free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cp
 #else
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -25,10 +27,10 @@ uintptr_t free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cp
     uintptr_t t14;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
@@ -143,13 +145,13 @@ E_10060761:;
 E_10060766:;
     if (eax != 0x72u)
     {
-        edx = (uint32_t)in_edx;
+        edx = in_edx;
         goto L_100607c3;
     }
 E_1006076b:;
     if (g_1047bf30 != (uintptr_t)self)
     {
-        edx = (uint32_t)in_edx;
+        edx = in_edx;
         goto L_100607c3;
     }
 E_10060773:;
@@ -157,7 +159,7 @@ E_10060773:;
     *out_eax = t2;
     *out_edx = in_edx;
     t3 = (OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step(t2), 0u);
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     g_1047bf30 = 0u;
     eax = t3;
     edx = t4;
@@ -180,7 +182,7 @@ E_100607c3:;
         edx = t13;
     E_100607d1:;
         *out_edx = edx;
-        XI_CALL_AT(-4, (uintptr_t)c_10028710, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+        Mem_FreeBlockMergeNeighbours(0u, (uintptr_t)self, &pnx_callee_edx);
         t14 = (*out_edx);
         edx = t14;
     }
@@ -192,7 +194,7 @@ L_10060788:;
 E_10060788:;
     if (g_1047bf2c != (uintptr_t)self)
     {
-        edx = (uint32_t)in_edx;
+        edx = in_edx;
         goto L_100607c3;
     }
 E_10060790:;
@@ -200,7 +202,7 @@ E_10060790:;
     *out_eax = eax;
     *out_edx = in_edx;
     t6 = (camera_manager_set_scheduler_caster(t5, out_eax, out_ecx), (*out_eax));
-    t7 = (uint32_t)(*out_edx);
+    t7 = (*out_edx);
     g_1047bf2c = 0u;
     eax = t6;
     edx = t7;
@@ -209,7 +211,7 @@ L_100607a5:;
 E_100607a5:;
     if (g_1047bf28 != (uintptr_t)self)
     {
-        edx = (uint32_t)in_edx;
+        edx = in_edx;
         goto L_100607c3;
     }
 E_100607ad:;

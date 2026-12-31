@@ -6,10 +6,10 @@ uintptr_t game_in_file_sqmoMixerMotion_b_shared_step(void *self, uintptr_t in_ed
 {
     XI_ENTER
     uint32_t t1;
-    struct o_1002b390_1 *t2;
+    struct o_10028cd0_v254 *t2;
     t1 = arg_0x8;
     arg_0x8 = t1;
-    t2 = ((struct o_1002b390_1 *)arg_0x4);
+    t2 = ((struct o_10028cd0_v254 *)arg_0x4);
     arg_0x4 = (uintptr_t)t2;
     return XI_CALL_AT(0, (uintptr_t)t2->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)self, (uintptr_t)in_edx);
     return 0u;

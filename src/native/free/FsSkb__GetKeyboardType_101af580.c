@@ -1,49 +1,67 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101af580.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101af580 */
+#define XI_TYPED
 #include "FsSkb__GetKeyboardType_101af580.h"
 #include "FsSkb__GetCurrentKeyTableData_101af630.h"
 
-uint32_t FsSkb__GetKeyboardType(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src)
+uintptr_t FsSkb__GetKeyboardType(struct o_101af580_0 *self, uintptr_t arg1, uintptr_t arg2)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
+    struct o_101aedc0_v182 *eax;
+    struct o_101aedc0_v182 *t1;
     uint32_t t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(FsSkb__GetCurrentKeyTableData((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-    if (arg1 == 1u) goto L_101af59e;
-    eax = t1;
-    if (arg1 == 2u) goto L_101af5ae;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (16)) != 1u) goto L_101af608;
-    return 0u;
-L_101af59e: ;
-    if (arg2 > 5u) goto L_101af608;
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x101af610u + arg2 * 4u));
-    switch (t2 - XI_RD)
+    t1 = ((struct o_101aedc0_v182 *)FsSkb__GetCurrentKeyTableData((struct o_101aebe0_0 *)self));
+    if (arg1 == 1u)
     {
-    case 0x101af5aeu: goto L_101af5ae;
-    case 0x101af5b7u: goto L_101af5b7;
-    case 0x101af5c0u: goto L_101af5c0;
-    case 0x101af5dbu: goto L_101af5db;
-    case 0x101af5e4u: goto L_101af5e4;
-    case 0x101af5edu: goto L_101af5ed;
-    default: XI_TRAP(0x101af5a7u, "switch");
+        goto L_101af59e;
+    }
+    eax = t1;
+    if (arg1 == 2u)
+    {
+        goto L_101af5ae;
+    }
+    if (eax->f_10 != 1u)
+    {
+        goto L_101af608;
+    }
+    return 0u;
+L_101af59e:;
+    if ((uint32_t)arg2 > 5u)
+    {
+        goto L_101af608;
+    }
+    switch ((uint32_t)arg2)
+    {
+        case 0:
+            goto L_101af5ae;
+        case 1:
+            goto L_101af5b7;
+        case 2:
+            goto L_101af5c0;
+        case 3:
+            goto L_101af5db;
+        case 4:
+            goto L_101af5e4;
+        case 5:
+            goto L_101af5ed;
+        default:
+            XI_TRAP(0x1af5a7u, "switch");
     }
     return 0;
-L_101af5ae: ;
+L_101af5ae:;
     return 9u;
-L_101af5b7: ;
+L_101af5b7:;
     return 0xau;
-L_101af5c0: ;
-    return (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8)) != 0u) * 8u + 3u;
-L_101af5db: ;
+L_101af5c0:;
+    return ((((struct o_10001240_v326 *)g_10456a28)->f_8_4 != 0) * 8u) + 3u;
+L_101af5db:;
     return 6u;
-L_101af5e4: ;
+L_101af5e4:;
     return 8u;
-L_101af5ed: ;
-    return (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8)) != 0u) * 8u + 3u;
-L_101af608: ;
-    return xi_ld32(self + (44));
-    return eax;
+L_101af5ed:;
+    return ((((struct o_10001240_v326 *)g_10456a28)->f_8_4 != 0) * 8u) + 3u;
+L_101af608:;
+    return self->f_2c;
+    return (uintptr_t)(eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsSkb__GetKeyboardType(a0, a1, a2, a3) ((uint32_t)(uintptr_t)FsSkb__GetKeyboardType((struct o_101af580_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

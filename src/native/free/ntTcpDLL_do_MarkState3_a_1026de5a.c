@@ -14,7 +14,7 @@ uint32_t ntTcpDLL_do_MarkState3_a(void *self, uint32_t in_ebp, uint32_t in_edx, 
     uintptr_t l_8;
     uint32_t l_4;
 #endif
-    struct o_1026ddcd_v13 *t1;
+    struct o_1026dc4c_v49 *t1;
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;

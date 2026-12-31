@@ -24,7 +24,7 @@ double d3;
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = (uint32_t)(uintptr_t)(D3DXMatrixPerspectiveFovRH((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x154u), cow_f2bits(d5), cow_f2bits(d3), t2, t1, t1, pnx_st, pnx_top, 0u));
+    t6 = (uint32_t)(uintptr_t)(D3DXMatrixPerspectiveFovRH((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x154u), cow_f2bits(d5), cow_f2bits(d5), cow_f2bits(d3), t2, t1, pnx_st, pnx_top, 0u));
     t7 = (*out_edx);
     t8 = (uint32_t)(uintptr_t)(Matrix_Copy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d4u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x154u), (uint32_t *)(uintptr_t)(out_edx)));
     return t8;

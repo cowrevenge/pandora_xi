@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10317b36.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_setlocale_set_cat_10317b36_10317b36.h"
+#include "fn_103169e0_103169e0.h"
 #include "fn_10312eed_10312eed.h"
 #include "fn_10312fd6_10312fd6.h"
 #include "fn_10317480_10317480.h"
@@ -9,6 +10,10 @@
 
 uint32_t free_setlocale_set_cat_10317b36(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_df = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -119,7 +124,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xd8u);
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-168));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xb0u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))), (uint32_t)(uintptr_t)(t13), 6u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-180))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-176))));
+    *out_eax = fn_103169e0(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), t13, 6u, 0u, 0u, 0u, (*out_edi), (*out_esi), pnx_esp, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-8), (uint32_t)((XI_GLOBAL(uint32_t, 0x109b27c8u))));
@@ -145,7 +150,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xd8u);
     *out_ecx = t19;
     *out_edx = t20;
     pnx_esp = pnx_sp0_src - 0xbcu;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t23), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))), 6u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-200))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-168))));
+    *out_eax = fn_103169e0(0u, t23, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 6u, 0u, 0u, 0u, (*out_edi), (*out_esi), pnx_esp, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     if (t21 != 2u)

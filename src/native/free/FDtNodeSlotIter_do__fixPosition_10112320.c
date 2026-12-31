@@ -30,12 +30,12 @@ uintptr_t FDtNodeSlotIter_do__fixPosition(struct o_101122c0_0 *self, uint32_t ar
     {
         goto L_10112360;
     }
-    t1 = arg1->f_3c;
+    t1 = arg1->a_8[13].f_0;
     self->f_10 = (struct o_101122c0_v6 *)t1;
     ((uint32_t)FDtNodeSlotIter__fixPosition(-12, (uintptr_t)self, arg4, t1, &pnx_callee_eax, &pnx_callee_ecx));
     return (uintptr_t)self;
 L_10112360:;
-    t2 = arg1->f_34;
+    t2 = arg1->a_8[11].f_0;
     self->f_10 = (struct o_101122c0_v6 *)t2;
     ((uint32_t)FDtNodeSlotIter__fixPosition(-12, (uintptr_t)self, arg4, t2, &pnx_callee_eax, &pnx_callee_ecx));
     return (uintptr_t)self;

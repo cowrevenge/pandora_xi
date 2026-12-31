@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d5140.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkMyroom_YkMyroom_remove_all_furniture_101d5140.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
 #include "PlantMenu_GetWord58_101cd990.h"
 #include "YkFurniture_DeletedAllChildren_101cea70.h"
@@ -14,6 +15,7 @@
 
 void YkMyroom_YkMyroom_remove_all_furniture(uint32_t pnx_entry, struct YkMyroom *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
 
     uint32_t pnx_callee_ebp = 0u;
@@ -144,7 +146,7 @@ E_101d517f:
             *out_eax = eax;
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-            t3 = (YkMyroom_Dislocate((uint32_t)(uintptr_t)(self), (uint32_t)(xi_ld32(ebp)), (*out_esi), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t3 = (YkMyroom_Dislocate((uint32_t)(uintptr_t)(self), (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(ebp))), (*out_esi), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t4 = (*out_edx);
             xi_st32(pnx_sp0 + (-20), (uint32_t)(2u));
             eax = t3;
@@ -275,7 +277,7 @@ E_101d5268:
                 t35 = (*out_edx);
                 xi_st32(pnx_sp0 + (-44), (uint32_t)(edi));
                 *out_edx = t35;
-                pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
+                Mem_FreeBlockMergeNeighbours(0u, pnx_esp, edi, &pnx_callee_edx);
                 t36 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, ebp) + (0), (uint32_t)(0u));
                 edx = t36;

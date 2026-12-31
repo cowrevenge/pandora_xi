@@ -1,25 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10259020.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10259020 */
+#define XI_TYPED
 #include "DmsgText_AppendString_wrapper_inner_step_10259020.h"
 
-void DmsgText_AppendString_wrapper_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
+void DmsgText_AppendString_wrapper_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_2 != 0) {
-        *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x1038a0acu + 4u * (uint32_t)(param_1 * 4)))); return;
-      }
-      if (param_3 == 0) {
-        *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x1038a0a0u + 4u * (uint32_t)(param_1 * 4)))); return;
-      }
-      if (param_3 == 1) {
-        *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x1038a0a4u + 4u * (uint32_t)(param_1 * 4)))); return;
-      }
-      if (param_3 == 2) {
-        *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x1038a0a8u + 4u * (uint32_t)(param_1 * 4)))); return;
-      }
-      *out_eax = (uint32_t)(0x103d3c84u); return;
-/* COW_LIFTED END */
+    if (param_2 != 0)
+    {
+        *out_eax = g_1038a0ac[(int32_t)((uint32_t)(param_1 * 4))];
+        return;
+    }
+    if (param_3 == 0)
+    {
+        *out_eax = g_1038a0a0[(int32_t)((uint32_t)(param_1 * 4))];
+        return;
+    }
+    if (param_3 == 1)
+    {
+        *out_eax = g_1038a0a4[(int32_t)((uint32_t)(param_1 * 4))];
+        return;
+    }
+    if (param_3 == 2)
+    {
+        *out_eax = g_1038a0a8[(int32_t)((uint32_t)(param_1 * 4))];
+        return;
+    }
+    *out_eax = (uintptr_t)(&g_103d3c84);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_AppendString_wrapper_inner_step(a0, a1, a2, a3) DmsgText_AppendString_wrapper_inner_step((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))

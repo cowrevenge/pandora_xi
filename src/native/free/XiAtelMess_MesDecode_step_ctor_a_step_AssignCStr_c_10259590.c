@@ -17,7 +17,7 @@
 extern uintptr_t TextInputFiles_AssignCStr(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define TextInputFiles_AssignCStr(sp, ...) (TextInputFiles_AssignCStr)(__VA_ARGS__)
 #endif
-uint32_t XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_c(uint32_t pnx_entry, uintptr_t self, struct o_100db810_1 *arg4, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, struct o_10259590_14 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_c(uint32_t pnx_entry, uintptr_t self, struct o_101334c0_v154 *arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, struct o_10259590_14 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -36,7 +36,7 @@ uint32_t XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_c(uint32_t pnx_entry, 
     uintptr_t edx;
     uintptr_t esi;
     struct o_10259590_14 *t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -248,7 +248,7 @@ L_102595a4:;
 E_102595a4:;
     *out_eax = in_eax;
     t1 = ((struct o_10259590_14 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(0x38u), out_eax, out_ecx, out_edx)));
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     if (t1 == 0)
     {
         eax = (uintptr_t)t1;
@@ -280,7 +280,7 @@ E_102595a4:;
 E_10259600:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = DmsgText_Append((struct o_10259120_0 *)self, ((struct o_1001b0f0_6 *)esi), out_edx);
+    t4 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_10259120_1 *)((struct o_10258d20_2 *)esi), out_edx);
     t5 = (*out_edx);
     if (((struct o_10259280_0 *)self)->f_0 != 1u)
     {
@@ -299,11 +299,11 @@ E_10259600:;
         eax = (uintptr_t)((struct o_10259280_0 *)self)->f_4;
     L_10259615:;
     E_10259615:;
-        if (((struct o_10173a20_v178 *)eax)->f_8 == 2u)
+        if (((struct o_10259590_v107 *)eax)->f_8 == 2u)
         {
             goto L_10259627;
         }
-        ecx = ((struct o_10173a20_v178 *)eax)->f_8;
+        ecx = ((struct o_10259590_v107 *)eax)->f_8;
     E_1025961d:;
         if (ecx == 3u)
         {
@@ -347,4 +347,4 @@ E_10259634:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a15) XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_c(((a0) == 0x1025959du ? 1u : (a0) == 0x102595a4u ? 2u : (a0) == 0x102595b8u ? 3u : (a0) == 0x102595feu ? 4u : (a0) == 0x10259600u ? 5u : (a0) == 0x1025960eu ? 6u : (a0) == 0x10259615u ? 7u : (a0) == 0x1025961du ? 8u : (a0) == 0x10259622u ? 9u : (a0) == 0x10259627u ? 10u : (a0) == 0x1025962au ? 11u : (a0) == 0x10259631u ? 12u : (a0) == 0x10259634u ? 13u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_100db810_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (struct o_10259590_14 *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))
+#define XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a15) XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_c(((a0) == 0x1025959du ? 1u : (a0) == 0x102595a4u ? 2u : (a0) == 0x102595b8u ? 3u : (a0) == 0x102595feu ? 4u : (a0) == 0x10259600u ? 5u : (a0) == 0x1025960eu ? 6u : (a0) == 0x10259615u ? 7u : (a0) == 0x1025961du ? 8u : (a0) == 0x10259622u ? 9u : (a0) == 0x10259627u ? 10u : (a0) == 0x1025962au ? 11u : (a0) == 0x10259631u ? 12u : (a0) == 0x10259634u ? 13u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_101334c0_v154 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (struct o_10259590_14 *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))

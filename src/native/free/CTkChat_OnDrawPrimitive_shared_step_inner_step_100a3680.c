@@ -8,6 +8,6 @@ uint32_t CTkChat_OnDrawPrimitive_shared_step_inner_step(uint32_t eax_in)
     {
         return eax_in & 0xFFFFFF00u;
     }
-    return (uint32_t)g_10485694 & 1u;
+    return g_10485694 & 1u;
     return 0u;
 }

@@ -35,13 +35,12 @@ E_1014f700:
     if ((uint32_t)(int16_t)arg_0x4 - 1u > 5u) goto L_1014f74d;
     eax = (uint32_t)(int16_t)arg_0x4 - 1u;
 E_1014f70b:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1014f764u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x1014f712u: goto L_1014f712;
-    case 0x1014f734u: goto L_1014f734;
-    case 0x1014f744u: goto L_1014f744;
-    default: XI_TRAP(0x1014f70bu, "switch");
+    case 0: case 1: case 2: case 3: goto L_1014f712;
+    case 4: goto L_1014f734;
+    case 5: goto L_1014f744;
+    default: XI_TRAP(0x14f70bu, "switch");
     }
     return (uint32_t)(eax);
 L_1014f712: ;

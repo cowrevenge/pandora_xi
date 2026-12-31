@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100eb980 */
 #define XI_TYPED
 #include "gcItemTradeReqSet_100eb980.h"
+#include "enQueSet_100ddd20.h"
 
 /* not converted yet: gcZoneSendQueSearch */
 #ifdef XI_JUDGE32
@@ -9,9 +10,8 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t gcItemTradeReqSet(void *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_eax, uintptr_t *out_ecx)
+uint32_t gcItemTradeReqSet(void *self, uintptr_t arg1, uint32_t arg2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -36,10 +36,10 @@ uint32_t gcItemTradeReqSet(void *self, uint32_t arg1, uint32_t arg2, uintptr_t *
 L_100eb99b:;
     return (uint32_t)eax & 0xffffff00u;
 L_100eb99e:;
-    ((struct o_100a2720_v11 *)eax)->f_8 = (uint16_t)((uint16_t)arg2);
+    ((struct o_100a2720_v11 *)eax)->f_8_2 = (uint16_t)((uint16_t)arg2);
     ((struct o_100a2720_v11 *)eax)->f_4 = arg1;
     *out_eax = eax;
-    t3 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0xcu, (uintptr_t)0u);
+    t3 = enQueSet((struct o_100ddd20_0 *)eax, 0xcu, 0u, &pnx_callee_edx);
     return ((uint32_t)t3 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
@@ -47,4 +47,4 @@ L_100eb99e:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcItemTradeReqSet(a0, a1, a2, a3, a4, a5) (XI_SP(a3) gcItemTradeReqSet((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define gcItemTradeReqSet(a0, a1, a2, a3, a4, a5) gcItemTradeReqSet((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10060a50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_10060a50_10060a50.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_inner_step_10060960_10060960.h"
 
 uint32_t free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_10060a50(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
@@ -77,7 +79,7 @@ E_10060a82:
 E_10060a87:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self - 4u)));
+        Mem_FreeBlockMergeNeighbours(0u, pnx_esp, (uint32_t)(uintptr_t)(self - 4u), &pnx_callee_edx);
         t4 = (*out_edx);
         edx = t4;
     }
@@ -107,7 +109,7 @@ E_10060a98:
 E_10060aa4:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+        Mem_FreeBlockMergeNeighbours(0u, pnx_esp, (uint32_t)(uintptr_t)(self), &pnx_callee_edx);
         t8 = (*out_edx);
         edx = t8;
     }

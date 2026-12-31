@@ -281,7 +281,7 @@ L_10111dfc: ;
     *out_ebx = arg2;
     *out_edx = arg4;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t28 = (uint32_t)(uintptr_t)(FDtNode_ParseLine((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), arg2, arg3, arg4, cf, ebp, 0u, edi, edx, esi, ebp, 0u, edi, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t28 = (uint32_t)(uintptr_t)(FDtNode_ParseLine(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), arg1, arg2, arg3, cf, ebp, 0u, edi, edx, esi, ebp, 0u, edi, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t29 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t29;

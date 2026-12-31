@@ -86,7 +86,7 @@ E_102a8db4:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
     (fn_103158ee(0u, eax, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    XI_TRAP(0x102a8db9u, "no way on");
+    XI_TRAP(0x2a8db9u, "no way on");
 L_102a8dbe: ;
 E_102a8dbe:
     if (xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) == 0u) goto L_102a8e46;

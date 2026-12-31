@@ -1,114 +1,104 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000c7c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1000c7c0 */
+#define XI_TYPED
 #include "KO_MapLocation_fn_1000c7c0_1000c7c0.h"
 
-uint32_t KO_MapLocation_fn_1000c7c0(struct KO_MapLocation *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t KO_MapLocation_fn_1000c7c0(struct o_1000c7c0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    struct o_100030c0_v14 *t1;
+    struct o_100030c0_v14 *t10;
     uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
+    uintptr_t t12;
+    struct o_100030c0_v14 *t13;
     uint32_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    struct o_100030c0_v14 *t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t6;
+    struct o_100030c0_v14 *t7;
     uint32_t t8;
-    uint32_t t9;
-    if ((self->field_0x814) == 0u)
+    uintptr_t t9;
+    if (self->a_1ac[102].f_8 == 0)
     {
-        ecx = (uint32_t)(uintptr_t)(self);
+        ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
-        eax = (self->field_0x814);
+        eax = (uintptr_t)self->a_1ac[102].f_8;
         *out_edx = in_edx;
-        t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(eax));
-        t2 = (*out_ecx);
+        t1 = *((struct o_100030c0_v14 **)eax);
+        XI_CALL_AT(0, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)((struct o_100030c0_v14 **)eax));
+        t2 = (uint32_t)(*out_ecx);
         t3 = (*out_edx);
-        self->field_0x814 = (uint32_t)(0u);
-;
+        self->a_1ac[102].f_8 = 0;
         ecx = t2;
         edx = t3;
     }
-    if (((uint32_t)(uintptr_t)self->field_0x818) != 0u)
+    if (self->a_1ac[102].f_c != 0)
     {
-        eax = ((uint32_t)(uintptr_t)self->field_0x818);
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
-        t5 = (*out_ecx);
+        eax = (uintptr_t)self->a_1ac[102].f_c;
+        *out_edx = (uintptr_t)(*((struct o_100030c0_v14 **)eax));
+        t4 = *((struct o_100030c0_v14 **)eax);
+        XI_CALL_AT(-8, (uintptr_t)t4->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v14 **)eax));
+        t5 = (uint32_t)(*out_ecx);
         t6 = (*out_edx);
-        self->field_0x818 = (void *)(uintptr_t)(0u);
-;
+        self->a_1ac[102].f_c = 0;
         ecx = t5;
         edx = t6;
     }
-    if (((uint32_t)(uintptr_t)self->field_0x81c) != 0u)
+    if (self->f_81c != 0)
     {
-        eax = ((uint32_t)(uintptr_t)self->field_0x81c);
+        eax = (uintptr_t)self->f_81c;
         *out_edx = edx;
-        t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(eax));
-        t8 = (*out_ecx);
+        t7 = *((struct o_100030c0_v14 **)eax);
+        XI_CALL_AT(-8, (uintptr_t)t7->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t7, (uintptr_t)((struct o_100030c0_v14 **)eax));
+        t8 = (uint32_t)(*out_ecx);
         t9 = (*out_edx);
-        self->field_0x81c = (void *)(uintptr_t)(0u);
-;
+        self->f_81c = 0;
         ecx = t8;
         edx = t9;
     }
-    if (((uint32_t)(uintptr_t)self->field_0x820) != 0u)
+    if (self->f_820 != 0)
     {
-        eax = ((uint32_t)(uintptr_t)self->field_0x820);
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        t10 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
-        t11 = (*out_ecx);
+        eax = (uintptr_t)self->f_820;
+        *out_edx = (uintptr_t)(*((struct o_100030c0_v14 **)eax));
+        t10 = *((struct o_100030c0_v14 **)eax);
+        XI_CALL_AT(-8, (uintptr_t)t10->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v14 **)eax));
+        t11 = (uint32_t)(*out_ecx);
         t12 = (*out_edx);
-        self->field_0x820 = (void *)(uintptr_t)(0u);
-;
+        self->f_820 = 0;
         ecx = t11;
         edx = t12;
     }
-    if (((uint32_t)(uintptr_t)self->field_0x824) != 0u)
+    if (self->f_824 != 0)
     {
-        eax = ((uint32_t)(uintptr_t)self->field_0x824);
-        t13 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(eax));
-        t14 = (*out_ecx);
-        self->field_0x824 = (void *)(uintptr_t)(0u);
-;
+        eax = (uintptr_t)self->f_824;
+        t13 = *((struct o_100030c0_v14 **)eax);
+        XI_CALL_AT(-8, (uintptr_t)t13->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t13, (uintptr_t)((struct o_100030c0_v14 **)eax));
+        t14 = (uint32_t)(*out_ecx);
+        self->f_824 = 0;
         ecx = t14;
     }
-    if ((self->field_0x82c) == 0u)
+    if (self->f_82c == 0)
     {
-        eax = (self->field_0x82c);
+        eax = (uintptr_t)self->f_82c;
     }
     else
     {
-        eax = (self->field_0x82c);
-        *out_eax = eax;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t15 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
-        self->field_0x82c = (uint32_t)(0u);
-;
+        eax = (uintptr_t)self->f_82c;
+        *out_eax = (uintptr_t)((struct o_100030c0_v14 **)eax);
+        t15 = XI_CALL_AT(-8, (uintptr_t)(*((struct o_100030c0_v14 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v14 **)eax));
+        self->f_82c = 0;
         eax = t15;
     }
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KO_MapLocation_fn_1000c7c0(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) KO_MapLocation_fn_1000c7c0((struct o_1000c7c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

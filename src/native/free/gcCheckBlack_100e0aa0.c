@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e0aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcCheckBlack_100e0aa0.h"
+#include "cow_net_clock_seconds_100dc080.h"
+#include "enQueSet_100ddd20.h"
 
 uint32_t gcCheckBlack(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -25,7 +28,7 @@ uint32_t eax;
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = cow_net_clock_seconds();
     if (t1 <= xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108180)) + 0x3cu)
     {
         eax = t1;
@@ -59,7 +62,7 @@ L_100e0adf: ;
     xi_st8(XI_PTR(unsigned char *, eax) + (24), (uint8_t)(0u));
     *out_edx = eax + 4u;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x1cu, 0u);
+    enQueSet(eax, 0x1cu, 0u, &pnx_callee_edx);
     t4 = machine_edx;
     t5 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(XI_PTR(unsigned char *, t5) + (108180), (uint32_t)(esi));

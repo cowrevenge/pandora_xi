@@ -4,7 +4,7 @@
 
 uintptr_t CTkMsgWinData_AddLogString_get_member_helper(struct o_10163070_0 *self)
 {
-    return (uint32_t)((int32_t)((int16_t)self->f_56));
+    return (uint32_t)((int32_t)((int16_t)self->f_56_2));
     return 0u;
 }
 

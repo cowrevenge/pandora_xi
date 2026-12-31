@@ -174,7 +174,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t38 = xi_ld32(self + (260));
     *out_eax = t38;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t39 = (uint32_t)(uintptr_t)((VCalibrate2_fn_10183760((XI_GLOBAL(uint32_t, 0x10631f24u)), (struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), t38, loc_c, loc_8, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t39 = (uint32_t)(uintptr_t)((VCalibrate2_fn_10183760(0u, XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), (uint32_t)(uintptr_t)((struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u)), t38, loc_c, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     if ((xi_ld8(self + (379)) & 3u) != 0u)
     {
         t40 = (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + 0x810u;

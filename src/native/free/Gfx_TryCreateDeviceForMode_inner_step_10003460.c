@@ -8,11 +8,11 @@ uint32_t Gfx_TryCreateDeviceForMode_inner_step(struct o_10003460_0 *self, uint32
     uintptr_t eax;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_n16678 **t3;
+    struct o_n17993 **t3;
     uintptr_t t4;
     t1 = (uintptr_t)self->f_4;
     *out_eax = t1;
-    t2 = XI_CALL_AT(0, (uintptr_t)(*self->f_4)->f_28, 0x10u, (uintptr_t)(*self->f_4), (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)arg1, (uintptr_t)2u, (uintptr_t)1u, (uintptr_t)arg3);
+    t2 = XI_CALL_AT(0, (uintptr_t)(*self->f_4)->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)(*self->f_4), (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)arg1, (uintptr_t)2u, (uintptr_t)1u, (uintptr_t)arg3);
     if (((int32_t)t2) >= 0)
     {
         goto L_1000348c;
@@ -22,7 +22,7 @@ uint32_t Gfx_TryCreateDeviceForMode_inner_step(struct o_10003460_0 *self, uint32
 L_1000348c:;
     t3 = self->f_4;
     *out_eax = (uintptr_t)t3;
-    t4 = XI_CALL_AT(-12, (uintptr_t)(*self->f_4)->f_30, 0x10u, (uintptr_t)arg2, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t3, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
+    t4 = XI_CALL_AT(-12, (uintptr_t)(*self->f_4)->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)arg2, (uintptr_t)t3, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
     return ((uint32_t)t4 & 0xffffff00u) | (((int32_t)t4) >= 0);
     return (uint32_t)eax;
 }

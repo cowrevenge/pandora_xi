@@ -23,7 +23,7 @@ void FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(struct o_10
 #define l_12c (*(uintptr_t *)(uintptr_t)(xi_my + (-300)))
 #define l_128 (*(uintptr_t *)(uintptr_t)(xi_my + (-296)))
 #define l_124 (*(uint32_t *)(uintptr_t)(xi_my + (-292)))
-#define l_120 (*(struct o_n17000 *)(uintptr_t)(xi_my + (-288)))
+#define l_120 (*(struct o_n18362 *)(uintptr_t)(xi_my + (-288)))
 #else
     uint32_t l_140;
     uintptr_t l_13c;
@@ -33,7 +33,7 @@ void FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(struct o_10
     uintptr_t l_12c;
     uintptr_t l_128;
     uint32_t l_124;
-    struct o_n17000 l_120;
+    struct o_n18362 l_120;
 #endif
     uint32_t t1;
     uintptr_t t2;

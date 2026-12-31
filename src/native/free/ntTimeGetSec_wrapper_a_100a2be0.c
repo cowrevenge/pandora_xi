@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2be0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntTimeGetSec_wrapper_a_100a2be0.h"
+#include "cow_net_clock_seconds_100dc080.h"
 
 uint32_t ntTimeGetSec_wrapper_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
@@ -28,7 +29,7 @@ L_100a2c02: ;
     return 0u;
 L_100a2c0e: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = cow_net_clock_seconds();
     xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(t1));
     xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(arg3));
     eax = esi;

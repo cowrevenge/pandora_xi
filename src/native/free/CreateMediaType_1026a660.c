@@ -3,7 +3,7 @@
 #include "CreateMediaType_1026a660.h"
 #include "CopyMediaType_1026a6a0.h"
 
-struct o_10262cd0_8 *CreateMediaType(uint32_t pnx_entry, void *self, struct o_102648a0_5 *arg1, uint32_t in_edx, uintptr_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10262cd0_8 *machine_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
+struct o_10262a10_4 *CreateMediaType(uint32_t pnx_entry, void *self, struct o_1025fd40_8 *arg1, uint32_t in_edx, uintptr_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10262a10_4 *machine_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -27,7 +27,7 @@ struct o_10262cd0_8 *CreateMediaType(uint32_t pnx_entry, void *self, struct o_10
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10262cd0_8 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10262a10_4 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -38,7 +38,7 @@ struct o_10262cd0_8 *CreateMediaType(uint32_t pnx_entry, void *self, struct o_10
             *out_esi = l_4;
             goto E_1026a66f;
         case 2:
-            eax = (uintptr_t)((struct o_10262cd0_8 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10262a10_4 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -49,7 +49,7 @@ struct o_10262cd0_8 *CreateMediaType(uint32_t pnx_entry, void *self, struct o_10
             *out_esi = l_4;
             goto E_1026a673;
         case 3:
-            eax = (uintptr_t)((struct o_10262cd0_8 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10262a10_4 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -60,7 +60,7 @@ struct o_10262cd0_8 *CreateMediaType(uint32_t pnx_entry, void *self, struct o_10
             *out_esi = l_4;
             goto E_1026a682;
         case 4:
-            eax = (uintptr_t)((struct o_10262cd0_8 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10262a10_4 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -92,7 +92,7 @@ E_1026a660:;
     eax = t1;
 E_1026a66f:;
     *out_esi = in_esi;
-    return ((struct o_10262cd0_8 *)eax);
+    return ((struct o_10262a10_4 *)eax);
 L_1026a673:;
 E_1026a673:;
     *out_cf = 0u;
@@ -103,7 +103,7 @@ E_1026a673:;
     *out_of = 0u;
     *out_eax = (uintptr_t)arg1;
     *out_ecx = ecx;
-    t4 = (XI_AT(-16) CopyMediaType((struct o_1026a6a0_0 *)((struct o_10262cd0_8 *)esi), (uintptr_t)arg1, 0u, edx, out_eax, out_edx));
+    t4 = (XI_AT(-16) CopyMediaType((struct o_1026a6a0_0 *)((struct o_10262a10_4 *)esi), (uintptr_t)arg1, 0u, edx, out_eax, out_edx));
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     if (((int32_t)t4) >= 0)
@@ -120,11 +120,11 @@ E_1026a682:;
 L_1026a68f:;
 E_1026a68f:;
     *out_esi = in_esi;
-    return ((struct o_10262cd0_8 *)esi);
-    return ((struct o_10262cd0_8 *)eax);
+    return ((struct o_10262a10_4 *)esi);
+    return ((struct o_10262a10_4 *)eax);
 }
 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CreateMediaType(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a9) CreateMediaType(((a0) == 0x1026a66fu ? 1u : (a0) == 0x1026a673u ? 2u : (a0) == 0x1026a682u ? 3u : (a0) == 0x1026a68fu ? 4u : 0u), (void *)(uintptr_t)(a1), (struct o_102648a0_5 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (struct o_10262cd0_8 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))
+#define CreateMediaType(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a9) CreateMediaType(((a0) == 0x1026a66fu ? 1u : (a0) == 0x1026a673u ? 2u : (a0) == 0x1026a682u ? 3u : (a0) == 0x1026a68fu ? 4u : 0u), (void *)(uintptr_t)(a1), (struct o_1025fd40_8 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (struct o_10262a10_4 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

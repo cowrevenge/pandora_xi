@@ -1,26 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e8000.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e8000 */
+#define XI_TYPED
 #include "YkWndConquestMain_YkWndConquestMain_request_region_data_on_open_101e8000.h"
-#include "YkWndConquestMain_OnZoneChange_101e8030.h"
 
-uint32_t YkWndConquestMain_YkWndConquestMain_request_region_data_on_open(struct YkWndConquestMain *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YkWndConquestMain_OnZoneChange */
+#ifdef XI_JUDGE32
+#include "YkWndConquestMain_OnZoneChange_101e8030.h"
+#ifdef XI_STACK
+#define YkWndConquestMain_OnZoneChange(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(YkWndConquestMain_OnZoneChange)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define YkWndConquestMain_OnZoneChange(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(YkWndConquestMain_OnZoneChange)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t YkWndConquestMain_OnZoneChange(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define YkWndConquestMain_OnZoneChange(sp, ...) (YkWndConquestMain_OnZoneChange)(__VA_ARGS__)
+#endif
+uint32_t YkWndConquestMain_YkWndConquestMain_request_region_data_on_open(struct o_101e8000_0 *self, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
+    XI_ENTER
+    uint32_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    XI_GLOBAL(uint32_t, 0x1066358cu) = (uint32_t)(0u);
-;
-    t1 = (self->field_0x160);
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608));
+    uintptr_t t4;
+    *(&g_10662e98.f_6f4) = 0u;
+    t1 = self->f_160;
+    t2 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c350_4;
     *out_eax = t1;
     *out_edx = t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = YkWndConquestMain_OnZoneChange(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = ((uint32_t)YkWndConquestMain_OnZoneChange(-12, (uintptr_t)((void *)(*out_ecx)), (*out_edx), out_ecx, out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;
     return 0u;
 }
+
+#undef YkWndConquestMain_OnZoneChange
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndConquestMain_YkWndConquestMain_request_region_data_on_open(a0, a1, a2, a3, a4) (XI_SP(a1) YkWndConquestMain_YkWndConquestMain_request_region_data_on_open((struct o_101e8000_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

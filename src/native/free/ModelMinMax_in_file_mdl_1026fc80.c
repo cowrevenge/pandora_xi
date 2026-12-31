@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026fc80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ModelMinMax_in_file_mdl_1026fc80.h"
+#include "fn_10312980_10312980.h"
 #include "Mdl_FindNthFlag40_1026fec0.h"
 #include "ModelMinMax_in_file_mdl_inner_step_1028d840.h"
 #include "ModelMinMax_in_file_mdl_step_GetItemKind2_102704e0.h"
@@ -148,7 +149,7 @@ E_1026fce4:
     *out_ecx = ecx;
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t10 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(ebx), 8u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))));
+    t10 = fn_10312980(t9, ebx, 8u, 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 != 0u)

@@ -104,7 +104,7 @@ void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors(struct o_101fe650
     esi = 0u;
 L_101fe900:;
     *out_edx = edx;
-    t10 = (menu_bluinven_fn_101fda20(g_10663aac, (uint32_t)esi, out_eax), (*out_eax));
+    t10 = (menu_bluinven_fn_101fda20(*(&g_10662e98.f_c14), (uint32_t)esi, out_eax), (*out_eax));
     t11 = (*out_edx);
     if (t10 == 0xffffu)
     {

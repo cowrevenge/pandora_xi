@@ -368,7 +368,7 @@ E_102c6d02:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t40 = inflate(arg1 + 0x74u, 1u, loc_14, 0u, edx, 0u, ebx, 0u, (pnx_esp - 0x10u), arg1 + 0x74u, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t40 = inflate(0u, 1u, ebx, 0u, edx, 0u, ebx, 0u, (pnx_esp - 0x10u), arg1 + 0x74u, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t41 = (*out_edx);
             if (t40 == 1u)
             {

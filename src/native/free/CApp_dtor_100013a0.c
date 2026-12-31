@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100013a0 */
 #define XI_TYPED
 #include "CApp_dtor_100013a0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 
 /* not converted yet: CApp_ctor */
 #ifdef XI_JUDGE32
@@ -17,6 +18,7 @@ extern void CApp_ctor(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uint
 void CApp_dtor(struct x_CApp *param_1, uint32_t param_2, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -25,7 +27,7 @@ void CApp_dtor(struct x_CApp *param_1, uint32_t param_2, uintptr_t in_edi, uintp
     *out_eax = (CApp_ctor(-8, 0x0u, (uintptr_t)param_1, (uintptr_t)param_1, in_edi, (*out_edx), in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     if ((param_2 & 1) != 0)
     {
-        *out_eax = XI_CALL_AT(0, (uintptr_t)c_1002c8b0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)(*out_edx), 1u, (uintptr_t)in_esi);
+        *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), in_esi, &pnx_callee_edx);
     }
     *out_eax = (uintptr_t)param_1;
     return;

@@ -14,7 +14,7 @@ void item_can_be_placed_check(uintptr_t param_1, uintptr_t param_2, struct o_100
         *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)param_3->f_12) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)param_3->f_12_1) & 0xffu))));
     return;
 }
 

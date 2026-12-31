@@ -25,7 +25,7 @@ uint32_t eax;
     }
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (TextInputFiles_FileMngSubmitPathKind3((XI_GLOBAL(uint32_t, 0x10662dccu)), ecx, eax, eax, 0x54u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (TextInputFiles_FileMngSubmitPathKind3(eax, ecx, ecx, eax, 0x54u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t2 = ((int32_t)t1 >= 0) - 1u & 5u;
     return t2;
     return eax;

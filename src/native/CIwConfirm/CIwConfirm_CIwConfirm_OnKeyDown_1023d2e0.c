@@ -65,13 +65,12 @@ E_1023d2f1:
         goto L_1023d385;
     }
 E_1023d302:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1023d38cu + xi_ld8(XI_PTR(unsigned char *, 0x1023d398u + (uint32_t)(int16_t)arg1 - 3u)) * 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)((uint32_t)(int16_t)arg1 - 3u))
     {
-    case 0x1023d311u: edx = xi_ld8(XI_PTR(unsigned char *, 0x1023d398u + (uint32_t)(int16_t)arg1 - 3u)); goto L_1023d311;
-    case 0x1023d31au: edx = xi_ld8(XI_PTR(unsigned char *, 0x1023d398u + (uint32_t)(int16_t)arg1 - 3u)); goto L_1023d31a;
-    case 0x1023d385u: eax = (uint32_t)(int16_t)arg1 - 3u; edx = xi_ld8(XI_PTR(unsigned char *, 0x1023d398u + (uint32_t)(int16_t)arg1 - 3u)); goto L_1023d385;
-    default: XI_TRAP(0x1023d30au, "switch");
+    case 0: case 1: case 6: edx = 0u; goto L_1023d311;
+    case 2: edx = 1u; goto L_1023d31a;
+    case 3: case 4: case 5: eax = (uint32_t)(int16_t)arg1 - 3u; edx = 2u; goto L_1023d385;
+    default: XI_TRAP(0x23d30au, "switch");
     }
     return 0;
 L_1023d311: ;

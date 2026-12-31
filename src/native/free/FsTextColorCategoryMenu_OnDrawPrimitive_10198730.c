@@ -1,10 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10198730.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextColorCategoryMenu_OnDrawPrimitive_10198730.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "YmDrawString_wrapper_101907e0.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 
 uint32_t FsTextColorCategoryMenu_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
@@ -61,7 +66,7 @@ E_10198730:
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t2 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xbu, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))));
+    t2 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), xi_ld32(XI_PTR(unsigned char *, t1) + (0)), 0u, pnx_esp, 0xbu, xi_ld32(XI_PTR(unsigned char *, t1) + (0)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t3 = (*out_edx);
     if (t2 == 0u)
     {
@@ -112,7 +117,7 @@ E_10198783:
                 t7 = xi_ld16(pnx_sp0 + (-6));
                 t8 = xi_ld16(pnx_sp0 + (-8));
                 pnx_esp = pnx_sp0_src - 0x24u;
-                t9 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xbu, (uint32_t)(uintptr_t)(t5));
+                t9 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t5, 0u, pnx_esp, 0xbu, t5, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 xi_st32(pnx_sp0 + (-40), (uint32_t)(t9));
@@ -121,7 +126,7 @@ E_10198783:
                 xi_st32(pnx_sp0 + (-48), (uint32_t)(t12));
                 *out_edx = t11;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                pnx_gcall_at(pnx_esp, 0x101907e0u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)((uint32_t)(int16_t)t7), (uint32_t)(uintptr_t)(t9), 0x80808080u, (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))));
+                YmDrawString_wrapper(t12, (uint32_t)(int16_t)t7, t9, 0x80808080u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t13 = (*out_edx);
                 t14 = xi_ld32(pnx_sp0 + (-16)) + 1u;
                 xi_st32(pnx_sp0 + (-16), (uint32_t)(t14));
@@ -140,7 +145,7 @@ E_101987d4:
         *out_edx = edx;
         t16 = xi_ld32(self + (24));
         pnx_esp = pnx_sp0_src - 0x20u;
-        t17 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xbu, (uint32_t)(uintptr_t)(t15));
+        t17 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t15, 0u, pnx_esp, 0xbu, t15, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t18 = (*out_edx);
         if (t17 != 0u)
         {

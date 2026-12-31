@@ -14,7 +14,7 @@
 extern uintptr_t cmdf_COM_TARGNPC(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define cmdf_COM_TARGNPC(sp, ...) (cmdf_COM_TARGNPC)(__VA_ARGS__)
 #endif
-uintptr_t CMoTaskMng_InsertAfterCursor(struct o_10075120_0 *self, struct o_10074f80_2 *arg1, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t CMoTaskMng_InsertAfterCursor(struct o_10075120_0 *self, struct o_10074f80_2 *arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -25,7 +25,7 @@ uintptr_t CMoTaskMng_InsertAfterCursor(struct o_10075120_0 *self, struct o_10074
     struct o_10075120_v17 *t2;
     struct o_10075060_v6 *t3;
     struct o_10075120_v8 *t4;
-    struct o_10075120_v7 *t5;
+    struct o_100748c0_v2 *t5;
     uint32_t zf;
     *out_edx = in_edx;
     (cmdf_COM_TARGNPC(-16, 0x0u, (uintptr_t)self, (uintptr_t)arg1, eax, (uintptr_t)self, out_edx, &pnx_callee_esi), 0u);
@@ -33,11 +33,11 @@ uintptr_t CMoTaskMng_InsertAfterCursor(struct o_10075120_0 *self, struct o_10074
     if (self->f_d4c != 0)
     {
         eax = (uintptr_t)self->f_d4c;
-        arg1->f_c = (struct o_10062e20_v41 *)((struct o_10075120_v7 *)eax);
+        arg1->f_c = (struct o_10074e60_9 *)((struct o_100748c0_v2 *)eax);
         if (self->f_d4c->f_8 != 0)
         {
             eax = (uintptr_t)self->f_d4c->f_8;
-            ((struct o_10075120_v8 *)eax)->f_c = (uintptr_t)arg1;
+            ((struct o_10075120_v8 *)eax)->a_8[0].f_4 = (uintptr_t)arg1;
         }
         t4 = self->f_d4c->f_8;
         arg1->f_8 = (struct o_10075060_v6 *)t4;
@@ -50,7 +50,7 @@ uintptr_t CMoTaskMng_InsertAfterCursor(struct o_10075120_0 *self, struct o_10074
     {
         edx = t1;
         t2 = self->f_d28;
-        arg1->f_c = (struct o_10062e20_v41 *)t2;
+        arg1->f_c = (struct o_10074e60_9 *)t2;
         if (t2->f_8 == 0)
         {
             eax = (uintptr_t)t2;
@@ -59,7 +59,7 @@ uintptr_t CMoTaskMng_InsertAfterCursor(struct o_10075120_0 *self, struct o_10074
         {
             eax = (uintptr_t)t2;
             ecx = t2->f_8;
-            ecx->f_c = (uintptr_t)arg1;
+            ecx->a_8[0].f_4 = (uintptr_t)arg1;
         }
         t3 = ((struct o_10075120_v24 *)eax)->f_8;
         arg1->f_8 = t3;
@@ -80,4 +80,4 @@ uintptr_t CMoTaskMng_InsertAfterCursor(struct o_10075120_0 *self, struct o_10074
 #undef cmdf_COM_TARGNPC
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoTaskMng_InsertAfterCursor(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) CMoTaskMng_InsertAfterCursor((struct o_10075120_0 *)(uintptr_t)(a0), (struct o_10074f80_2 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))))
+#define CMoTaskMng_InsertAfterCursor(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) CMoTaskMng_InsertAfterCursor((struct o_10075120_0 *)(uintptr_t)(a0), (struct o_10074f80_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

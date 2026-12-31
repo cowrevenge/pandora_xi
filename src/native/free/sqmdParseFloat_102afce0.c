@@ -1,41 +1,52 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102afce0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102afce0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdParseFloat_102afce0.h"
 #include "sqParserIsDelimiter_102afbc0.h"
 #include "sqParserReadNumber_102afe00.h"
 
-uintptr_t sqmdParseFloat(uintptr_t param, uintptr_t eax, uintptr_t ecx, uintptr_t edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t sqmdParseFloat(uint32_t param, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-#ifdef XI_STACK
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
-#else
-    uintptr_t l_4;
-#endif
     double pnx_callee_st[8] = {0.0};
-    uint32_t pnx_callee_top = 0u;
-    uintptr_t *local = &l_4;
-    l_4 = (*out_ecx);
-    *out_eax = (uintptr_t)local;
-    uintptr_t r1 = (XI_AT(-12) sqParserIsDelimiter(local, 0u, out_eax, out_ecx));
-    if (((uint8_t)r1) == 0u)
+    unsigned pnx_callee_top = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
+const unsigned char *local = pnx_sp0 - (4);
+    xi_st32(pnx_sp0 + (-4), (uint32_t)((*out_ecx)));
+
+    /* lea eax, [esp] ; push eax ; call FUN_102afbc0 */
+    *out_eax = (uint32_t)(uintptr_t)(local);
+    uint32_t r1 = sqParserIsDelimiter((uint32_t)(uintptr_t)(local), 0u, (pnx_sp0_src - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
+
+    /* test al, al ; je fail */
+    if ((uint8_t)r1 == 0u)
     {
-        return (uint32_t)r1 & 0xFFFFFF00u;
+        /* xor al, al */
+        return r1 & 0xFFFFFF00u;
     }
-    uintptr_t local_value = l_4;
+
+    /*
+       mov ecx, [esp + 8]   ; stack argument
+       mov edx, [esp]       ; value stored in the local buffer
+       push ecx
+       push edx
+       call FUN_102afe00
+    */
+    const uint32_t local_value = xi_ld32(pnx_sp0 + (-4));
+
     *out_eax = r1;
     *out_ecx = param;
     *out_edx = local_value;
-    uint32_t r2 = (XI_AT(-16) sqParserReadNumber((void *)(*out_ecx), local_value, (float *)param, 0u, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx));
-    if (((uint8_t)r2) == 0u)
+
+    uint32_t r2 = sqParserReadNumber(XI_CAST(unsigned char *, (*out_ecx)), local_value, param, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x10u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), out_edx);
+
+    /* test al, al ; je fail */
+    if ((uint8_t)r2 == 0u)
     {
+        /* xor al, al */
         return r2 & 0xFFFFFF00u;
     }
+
+    /* or al, 0xff */
     return (r2 & 0xFFFFFF00u) | 0xFFu;
     return 0u;
 }
-
-#undef l_4
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdParseFloat(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) sqmdParseFloat((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

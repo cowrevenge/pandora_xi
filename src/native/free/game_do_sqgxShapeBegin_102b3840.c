@@ -83,7 +83,7 @@ void game_do_sqgxShapeBegin(uint32_t param_1, struct o_102b3840_1 *param_2, uint
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t uVar1;
-    uint32_t iVar2;
+    uintptr_t iVar2;
     uintptr_t uVar3;
     uVar1 = param_2->f_0;
     if (g_103bfd7c != '\0')
@@ -91,10 +91,10 @@ void game_do_sqgxShapeBegin(uint32_t param_1, struct o_102b3840_1 *param_2, uint
         iVar2 = 0;
         do
         {
-            g_109aebe0[(int32_t)iVar2] = iVar2;
-            iVar2 = iVar2 + 1;
+            g_109aebe0.a_0[(int32_t)((uint32_t)iVar2)].f_0 = iVar2;
+            iVar2 = (uint32_t)iVar2 + 1;
         }
-        while (iVar2 < 0x31);
+        while ((uint32_t)iVar2 < 0x31);
         g_103bfd7c = '\0';
     }
     *out_eax = (game_in_file_sqshDraw_shared_step_a((uintptr_t)(&param_2->p_8), uVar1, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
@@ -106,7 +106,7 @@ void game_do_sqgxShapeBegin(uint32_t param_1, struct o_102b3840_1 *param_2, uint
     {
         *out_eax = (sqshSuQuadMeshCalcFaceNormals(-12, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_2, (uintptr_t)param_2, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     }
-    *out_eax = (sqgxContext_BatchIndices(-20, 0x0u, 0u, (uintptr_t)((void *)(*out_ecx)), (*out_edx), param_2->f_4, param_2->f_0, (uintptr_t)(g_109aebe0), in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, param_2->f_4, param_2->f_0, (uintptr_t)(g_109aebe0), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    *out_eax = (sqgxContext_BatchIndices(-20, 0x0u, 0u, (uintptr_t)((void *)(*out_ecx)), (*out_edx), param_2->f_4, param_2->f_0, (uintptr_t)(&g_109aebe0), in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, param_2->f_4, param_2->f_0, (uintptr_t)(&g_109aebe0), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     {
         uint32_t v = arg_0x0;
         *out_esi = v;

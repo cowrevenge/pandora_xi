@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2580.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvMessageTalk_100a2580.h"
+#include "enQueStrCpy_100dde40.h"
 #include "ChatLog_AddMessage_10127c00.h"
 #include "FsTextInput_convertToString_101b7280.h"
 
 uint32_t RecvMessageTalk(uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -31,7 +33,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-432), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-408))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-408));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1b8u);
-    t2 = pnx_gcall_at(pnx_esp, 0x100dde40u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-408))), 0x97u, (uint32_t)(uintptr_t)(arg3 + 7u), 8u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(((xi_ld32(pnx_sp0 + (-412)) & 0xffffff00u) | 0xbfu) & 0xff0000ffu));
+    t2 = enQueStrCpy(8u, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-408)), 0x97u, arg3 + 7u, in_df, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
     t3 = (*out_edx);
     if (t2 == 0u)
     {

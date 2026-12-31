@@ -41,14 +41,14 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
 #define l_610 (*(uintptr_t *)(uintptr_t)(xi_my + (-1552)))
 #define l_60c (*(uintptr_t *)(uintptr_t)(xi_my + (-1548)))
 #define l_608 (*(uintptr_t *)(uintptr_t)(xi_my + (-1544)))
-#define l_604 (*(struct o_n16753 *)(uintptr_t)(xi_my + (-1540)))
+#define l_604 (*(struct o_n18077 *)(uintptr_t)(xi_my + (-1540)))
 #else
     uintptr_t l_618;
     uintptr_t l_614;
     uintptr_t l_610;
     uintptr_t l_60c;
     uintptr_t l_608;
-    struct o_n16753 l_604;
+    struct o_n18077 l_604;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -73,7 +73,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_10023290_v29 *t5;
+    struct o_10003640_1 *t5;
     uint32_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -81,7 +81,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -95,7 +95,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             *out_esi = l_610;
             goto E_1006527d;
         case 2:
-            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -109,7 +109,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             *out_esi = l_610;
             goto E_10065292;
         case 3:
-            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -117,7 +117,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             edi = (uintptr_t)machine_edi;
             goto E_100652a1;
         case 4:
-            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -125,7 +125,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             edi = (uintptr_t)machine_edi;
             goto E_100652ad;
         case 5:
-            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -133,7 +133,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             edi = (uintptr_t)machine_edi;
             goto E_100652af;
         case 6:
-            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -142,7 +142,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             edi = (uintptr_t)machine_edi;
             goto E_100652ca;
         case 7:
-            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -187,7 +187,7 @@ E_10065292:;
     l_614 = in_edi;
     l_618 = 0xcu;
     *out_eax = eax;
-    t5 = ((struct o_10023290_v29 *)(XI_AT(-1564) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
+    t5 = ((struct o_10003640_1 *)(XI_AT(-1564) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
     t6 = (uint32_t)(*out_edx);
     if (t5 == 0)
     {

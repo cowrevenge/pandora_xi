@@ -83,7 +83,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t10;
     t12 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x608u), t11, t11, pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
-    t14 = matrix44_rotate_x(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x608u), xi_ld32(XI_PTR(unsigned char *, ebx) + (0)), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ebx) + (0))), pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t14 = matrix44_rotate_x(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x608u), xi_ld32(XI_PTR(unsigned char *, ebx) + (0)), (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)(ebx))), pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     *out_edx = loc_4;
     KzObject_GetPos(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x608u), XI_CAST(uint32_t *, loc_4));
     t15 = (*out_edx);

@@ -2,11 +2,22 @@
 #define XI_TYPED
 #include "bgm_open_music_file_b_10246600.h"
 #include "Allocator_Generic_10311bfb.h"
-#include "SqsIopCommandEntry_1024c080.h"
 #include "fn_10311f70_10311f70.h"
 #include "fn_1031201e_1031201e.h"
 #include "operator_delete_10311bf0.h"
 
+/* not converted yet: SqsIopCommandEntry */
+#ifdef XI_JUDGE32
+#include "SqsIopCommandEntry_1024c080.h"
+#ifdef XI_STACK
+#define SqsIopCommandEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(SqsIopCommandEntry)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#else
+#define SqsIopCommandEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(SqsIopCommandEntry)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#endif
+#else
+extern uintptr_t SqsIopCommandEntry(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define SqsIopCommandEntry(sp, ...) (SqsIopCommandEntry)(__VA_ARGS__)
+#endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -277,7 +288,7 @@ E_10246600:;
     l_44 = in_ebx;
     l_48 = in_ebp;
     l_4c = in_esi;
-    if (((struct o_n17173 *)g_10669108)->f_4 == 0u)
+    if (((struct o_n18557 *)g_10669108)->f_4 == 0u)
     {
         edi = (uint32_t)in_edi;
         loc_44 = in_ebx;
@@ -416,7 +427,7 @@ E_10246600:;
                 *out_ecx = g_106690b0;
                 *out_edx = arg3;
                 t18 = g_106690b0;
-                t19 = SqsIopCommandEntry(0u, arg3, 0u, 0u, 0u, 0u, 7u, ((struct o_10035fb0_v13 *)ebp), t17, in_df, eax, ebx, ecx, edi, esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                t19 = SqsIopCommandEntry(-112, 0x0u, arg3, 0u, 0u, 0u, 0u, 7u, (uintptr_t)((struct o_10035fb0_v13 *)ebp), t17, in_df, eax, ebx, ecx, edi, esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
                 t20 = (*out_ecx);
                 t21 = (*out_edx);
                 eax = t19;
@@ -481,6 +492,7 @@ E_102466a7:;
     return eax;
 }
 
+#undef SqsIopCommandEntry
 #undef fn_10312031
 #undef l_40
 #undef l_44

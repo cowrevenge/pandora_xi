@@ -316,7 +316,7 @@ E_100462ff:
             t40 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             pnx_esp = pnx_sp0_src - 0x60u;
 
-            t41 = D3DXMatrixPerspectiveFovRH(ebx, eax, cow_f2bits((double)(float)d39), xi_ld32(pnx_sp0 + (-104)), xi_ld32(pnx_sp0 + (-100)), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), pnx_st, pnx_top, 0u);
+            t41 = D3DXMatrixPerspectiveFovRH(ebx, eax, eax, cow_f2bits((double)(float)d39), xi_ld32(pnx_sp0 + (-104)), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), pnx_st, pnx_top, 0u);
             t42 = (*out_ecx);
             t43 = (*out_edx);
             eax = t41;

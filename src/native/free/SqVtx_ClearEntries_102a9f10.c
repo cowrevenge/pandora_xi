@@ -3,7 +3,7 @@
 #include "SqVtx_ClearEntries_102a9f10.h"
 #include "sqVtxAllocateField_102a99a0.h"
 
-void SqVtx_ClearEntries(void *self, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_edi, struct o_102a9f10_7 *in_esi, uintptr_t *out_edi, uintptr_t *out_esi)
+void SqVtx_ClearEntries(void *self, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t edx, uintptr_t esi, uint32_t in_edi, struct o_102a9f10_7 *in_esi, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -50,4 +50,4 @@ void SqVtx_ClearEntries(void *self, uint32_t eax, uint32_t ecx, uint32_t edi, ui
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVtx_ClearEntries(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) SqVtx_ClearEntries((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (struct o_102a9f10_7 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define SqVtx_ClearEntries(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) SqVtx_ClearEntries((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (struct o_102a9f10_7 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

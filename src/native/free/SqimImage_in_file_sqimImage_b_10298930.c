@@ -38,7 +38,7 @@ extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -55,21 +55,21 @@ void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintpt
     uint32_t loc_8;
     struct o_10001e70_v183 *loc_c;
     struct o_10001e70_v183 *t1;
-    uint32_t t10;
-    uint32_t t11;
+    uintptr_t t10;
+    uintptr_t t11;
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
-    if (((int32_t)(arg1->f_24 * arg1->f_1c)) <= 0)
+    uintptr_t t9;
+    if (((int32_t)((uint32_t)arg1->f_24 * (uint32_t)arg1->f_1c)) <= 0)
     {
         goto L_10298a31;
     }
-    ebx = arg1->f_24 * arg1->f_1c;
+    ebx = (uint32_t)arg1->f_24 * (uint32_t)arg1->f_1c;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = ((struct o_10001e70_v183 *)sqMemPoolAlloc(-44, 0x0u, 0x12du, 1u, ebx, (uintptr_t)(&g_103bbc70), in_df, in_ebp, ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
@@ -94,23 +94,23 @@ void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintpt
     return;
 L_10298991:;
     t7 = arg1->f_20;
-    t8 = t7 - ((uint32_t)(((int32_t)t7) >> 0x1fu));
+    t8 = (uint32_t)t7 - ((uint32_t)(((int32_t)t7) >> 0x1fu));
     if (((int32_t)((uint32_t)(((int32_t)t8) >> 1u))) <= 0)
     {
         ecx = (uint32_t)(((int32_t)t8) >> 1u);
-        edx = t7 - 1u;
+        edx = (uint32_t)t7 - 1u;
     }
     else
     {
         ecx = (uint32_t)(((int32_t)t8) >> 1u);
-        edx = t7 - 1u;
+        edx = (uint32_t)t7 - 1u;
         eax = 0u;
         edx = edx * (uint32_t)ebx;
         loc_8 = ecx;
         loc_4 = -(uint32_t)ebx;
     L_102989bc:;
         t9 = arg1->f_28;
-        esi = ((uint32_t)eax) + t9;
+        esi = ((uint32_t)eax) + (uint32_t)t9;
         ecx = (uint32_t)ebx >> 2u;
         while (ecx)
         {
@@ -128,8 +128,8 @@ L_10298991:;
             ecx--;
         }
         t10 = arg1->f_28;
-        esi = edx + t10;
-        edi = ((uint32_t)eax) + t10;
+        esi = edx + (uint32_t)t10;
+        edi = ((uint32_t)eax) + (uint32_t)t10;
         ecx = (uint32_t)ebx >> 2u;
         while (ecx)
         {
@@ -148,7 +148,7 @@ L_10298991:;
         }
         t11 = arg1->f_28;
         esi = (uintptr_t)loc_c;
-        edi = edx + t11;
+        edi = edx + (uint32_t)t11;
         ecx = (uint32_t)ebx >> 2u;
         while (ecx)
         {
@@ -189,4 +189,4 @@ L_102989b8:;
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqimImage_in_file_sqimImage_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) SqimImage_in_file_sqimImage_b((void *)(uintptr_t)(a0), (struct o_10298930_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define SqimImage_in_file_sqimImage_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) SqimImage_in_file_sqimImage_b((void *)(uintptr_t)(a0), (struct o_10298930_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

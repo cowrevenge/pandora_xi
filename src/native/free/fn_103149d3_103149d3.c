@@ -14,13 +14,13 @@
 extern uintptr_t free_getptd_1031a04d(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define free_getptd_1031a04d(sp, ...) (free_getptd_1031a04d)(__VA_ARGS__)
 #endif
-void fn_103149d3(uint32_t param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void fn_103149d3(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_1002b390_1 *iVar1;
-    iVar1 = ((struct o_1002b390_1 *)free_getptd_1031a04d(-4, (*out_ecx), 0u, 0u, 0u, (*out_edx), 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    struct o_1019cff0_v83 *iVar1;
+    iVar1 = ((struct o_1019cff0_v83 *)free_getptd_1031a04d(-4, (*out_ecx), 0u, 0u, 0u, (*out_edx), 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     iVar1->f_14 = param_1;
     return;
 }
@@ -28,4 +28,4 @@ void fn_103149d3(uint32_t param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_
 #undef free_getptd_1031a04d
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_103149d3(a0, a1, a2, a3, a4) (XI_SP(a2) fn_103149d3((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define fn_103149d3(a0, a1, a2, a3, a4) (XI_SP(a2) fn_103149d3((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

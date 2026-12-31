@@ -74,14 +74,14 @@ void sqinIOSaveInfluenceFile(void *self, struct o_102b2340_1 *arg1, uintptr_t ar
     uintptr_t t18;
     uintptr_t t19;
     void *t2;
-    uint32_t t20;
+    uintptr_t t20;
     uintptr_t t21;
     uintptr_t t22;
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     void *t9;
     *out_edx = in_edx;

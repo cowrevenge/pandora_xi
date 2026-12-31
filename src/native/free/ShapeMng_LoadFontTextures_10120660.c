@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10120660.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ShapeMng_LoadFontTextures_10120660.h"
+#include "fn_10312980_10312980.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 #include "CYyTexMng_FindByName_1003ac80.h"
@@ -91,7 +92,7 @@ L_101206ad: ;
             xi_st32(pnx_sp0 + (-60), (uint32_t)(eax + 0x32u));
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
             pnx_esp = pnx_sp0_src - 0x2cu;
-            t10 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(eax + 0x32u), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0x10u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
+            t10 = fn_10312980(eax + 0x32u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x10u, 0u);
             t11 = (*out_edx);
             if (t10 == 0u) goto L_10120714;
             edx = t11;

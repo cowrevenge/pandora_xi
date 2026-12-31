@@ -2,7 +2,19 @@
 #define XI_TYPED
 #include "FsMacroContainer_FsMacroContainer_fill_default_names_101a2350.h"
 
-void FsMacroContainer_FsMacroContainer_fill_default_names(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32_t *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+/* not converted yet: StringPageDestroyAll */
+#ifdef XI_JUDGE32
+#include "StringPageDestroyAll_10152f20.h"
+#ifdef XI_STACK
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
+#endif
+void FsMacroContainer_FsMacroContainer_fill_default_names(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uintptr_t *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -16,13 +28,16 @@ void FsMacroContainer_FsMacroContainer_fill_default_names(uint32_t pnx_entry, ui
     uint32_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
     uint32_t edx;
     uint32_t esi;
-    uint32_t t1;
-    struct x_menu_conf1 *t2;
+    uintptr_t t1;
+    struct o_10002f00_r *t2;
     uintptr_t t3;
     uint32_t t4;
     switch (pnx_entry)
@@ -145,16 +160,16 @@ E_101a2360:;
     t1 = arg2[(int32_t)esi];
     *out_eax = t1;
     *out_ecx = ecx;
-    t2 = (struct x_menu_conf1 *)((struct x_menu_conf1 *)(XI_CALL_AT(-16, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)t1)));
+    t2 = ((struct o_10002f00_r *)StringPageDestroyAll(-16, 0u, t1, 0u, 9u, t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t3 = (*out_ecx);
     eax = (uintptr_t)t2;
     ecx = t3;
 E_101a236b:;
-    if ((*((uint8_t *)eax)) == 0u)
+    if (((struct o_10038720_v131 *)eax)->f_0_1 == 0u)
     {
         goto L_101a2390;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | (*((uint8_t *)eax));
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10038720_v131 *)eax)->f_0_1;
 E_101a2374:;
     edx = (uint32_t)edi - (uint32_t)eax;
 L_101a2378:;
@@ -191,10 +206,11 @@ E_101a2390:;
     return;
 }
 
+#undef StringPageDestroyAll
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroContainer_FsMacroContainer_fill_default_names(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) FsMacroContainer_FsMacroContainer_fill_default_names(((a0) == 0x101a2360u ? 1u : (a0) == 0x101a236bu ? 2u : (a0) == 0x101a2374u ? 3u : (a0) == 0x101a2378u ? 4u : (a0) == 0x101a2382u ? 5u : (a0) == 0x101a238bu ? 6u : (a0) == 0x101a2390u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define FsMacroContainer_FsMacroContainer_fill_default_names(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) FsMacroContainer_FsMacroContainer_fill_default_names(((a0) == 0x101a2360u ? 1u : (a0) == 0x101a236bu ? 2u : (a0) == 0x101a2374u ? 3u : (a0) == 0x101a2378u ? 4u : (a0) == 0x101a2382u ? 5u : (a0) == 0x101a238bu ? 6u : (a0) == 0x101a2390u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

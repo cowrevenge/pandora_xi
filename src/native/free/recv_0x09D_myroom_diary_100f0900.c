@@ -1,41 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f0900.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f0900 */
+#define XI_TYPED
 #include "recv_0x09D_myroom_diary_100f0900.h"
 
-uint32_t recv_0x09D_myroom_diary(uint32_t pnx_entry, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x09D_myroom_diary(uint32_t pnx_entry, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    ;
     switch (pnx_entry)
     {
-    case 0x100f090fu: eax = (*out_eax); in_edx = (*out_edx); goto E_100f090f;
-    case 0x100f0919u: eax = (*out_eax); edx = (*out_edx); goto E_100f0919;
-    default: break;
+        case 1:
+            eax = (*out_eax);
+            in_edx = (uint32_t)(*out_edx);
+            goto E_100f090f;
+        case 2:
+            eax = (*out_eax);
+            edx = (uint32_t)(*out_edx);
+            goto E_100f0919;
+        default:
+            break;
     }
-E_100f0900:
-    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108048)) == 0u)
+E_100f0900:;
+    if (((struct o_10014220_v6 *)g_104dfd98)->f_1a610 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108048));
+        eax = ((struct o_10014220_v6 *)g_104dfd98)->f_1a610;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108048));
-E_100f090f:
+        eax = ((struct o_10014220_v6 *)g_104dfd98)->f_1a610;
+    E_100f090f:;
         *out_eax = eax;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg3));
-        t2 = (*out_edx);
+        t1 = XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg3, (uintptr_t)arg3);
+        t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;
     }
-E_100f0919:
+E_100f0919:;
     *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x09D_myroom_diary(a0, a1, a2, a3, a4, a5) (XI_SP(a3) recv_0x09D_myroom_diary(((a0) == 0x100f090fu ? 1u : (a0) == 0x100f0919u ? 2u : 0u), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

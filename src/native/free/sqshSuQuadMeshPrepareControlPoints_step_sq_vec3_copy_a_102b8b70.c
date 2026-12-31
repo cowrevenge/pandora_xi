@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b8b70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshSuQuadMeshPrepareControlPoints_step_sq_vec3_copy_a_102b8b70.h"
+#include "sqshQuadMeshCalcVertexIndices_logic_small_p_102bc670.h"
 #include "sq_vec3_copy_10274670.h"
 #include "sqshQuadMeshCalcVertexIndices_logic_small_aa_102bc7e0.h"
 #include "sqshQuadMeshCalcVertexIndices_logic_small_b_102bc4a0.h"
@@ -884,7 +885,7 @@ E_102b90d3:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     pnx_esp = pnx_sp0_src - 0x18u;
-    t102 = pnx_gcall_at(pnx_esp, 0x102bc670u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))));
+    t102 = (sqshQuadMeshCalcVertexIndices_logic_small_p((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t103 = (*out_ecx);
     eax = t102;
     ecx = t103;

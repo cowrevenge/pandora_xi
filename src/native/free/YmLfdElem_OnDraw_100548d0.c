@@ -473,7 +473,7 @@ E_10054b58:
                 xi_st32(pnx_sp0 + (-92), (uint32_t)(edi));
                 *out_edx = t77;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-                (flare_draw_pieces(eax, XI_CAST(unsigned char *, edi), t78, t77, cow_f2bits((double)(float)d76), cow_f2bits((double)(float)d75), 0u, 0u, 0u, edi, 0u, (pnx_esp - 0x1cu), edi, t78, t77, cow_f2bits((double)(float)d76), cow_f2bits((double)(float)d75), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                (flare_draw_pieces(0u, XI_CAST(unsigned char *, eax), t78, t77, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, edi)), cow_f2bits((double)(float)d75), 0u, 0u, 0u, edi, 0u, (pnx_esp - 0x1cu), edi, t78, t77, cow_f2bits((double)(float)d76), cow_f2bits((double)(float)d75), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                 t79 = (*out_edx);
                 edx = t79;
 E_10054b86:

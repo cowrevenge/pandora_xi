@@ -1,15 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101779b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101779b0 */
+#define XI_TYPED
 #include "GetIndoorPos_thunk_101779b0.h"
 #include "ZoneMap_FindDbgBoxMPosById_10173ae0.h"
 
-void GetIndoorPos_thunk(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void GetIndoorPos_thunk(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_10173ae0_101779b0((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(in_eax));
+    ZoneMap_FindDbgBoxMPosById((uintptr_t)((void *)(*out_ecx)), (struct o_1000d950_0 *)((struct o_10003640_1 *)(*out_edx)), in_eax);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define GetIndoorPos_thunk(a0, a1, a2) GetIndoorPos_thunk((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

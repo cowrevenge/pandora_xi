@@ -408,7 +408,7 @@ E_100017ad:
                     *out_ebx = arg2;
                     *out_ecx = ecx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
-                    t9 = (Input_HandleChar(arg3, arg4, 0u, 0u, 0u, in_eax, ebp, ebx, edi, in_edx, esi, 0u, 0u, 0u, 0u, ebp, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                    t9 = (Input_HandleChar(0u, arg3, 0u, 0u, 0u, in_eax, ebp, ebx, edi, in_edx, esi, 0u, 0u, 0u, 0u, ebp, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                     t10 = (*out_ecx);
                     t11 = (*out_edx);
                     eax = t9;
@@ -576,7 +576,7 @@ E_10001777:
                                         *out_ebx = arg2;
                                         *out_eax = eax;
                             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
-                                        t3 = FsTextInput_fn_101b29f0(ecx, XI_CAST(struct FsTextInput *, arg3), arg4, 0u, 0u, eax, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, ebp, ebx, edi, esi, (pnx_esp - 0xcu), arg3, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                                        t3 = FsTextInput_fn_101b29f0(0u, XI_CAST(struct FsTextInput *, ecx), arg4, 0u, 0u, eax, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, ebp, ebx, edi, esi, (pnx_esp - 0xcu), arg3, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                                         t4 = (*out_ecx);
                                         t5 = (*out_edx);
                                         eax = t3;
@@ -609,19 +609,18 @@ E_10001868:
         goto L_10001aff;
     }
 E_10001877:
-    t35 = xi_ld32(XI_PTR(unsigned char *, 0x10001b20u + arg2 * 4u - 0x800u));
-    switch (t35 - XI_RD)
+    switch (arg2 - 512u)
     {
-    case 0x1000187eu: goto L_1000187e;
-    case 0x1000189bu: goto L_1000189b;
-    case 0x10001a95u: goto L_10001a95;
-    case 0x10001aa8u: goto L_10001aa8;
-    case 0x10001abbu: goto L_10001abb;
-    case 0x10001aceu: goto L_10001ace;
-    case 0x10001ae1u: goto L_10001ae1;
-    case 0x10001af4u: goto L_10001af4;
-    case 0x10001affu: eax = arg2 - 0x200u; goto L_10001aff;
-    default: XI_TRAP(0x10001877u, "switch");
+    case 10: goto L_1000187e;
+    case 0: goto L_1000189b;
+    case 1: goto L_10001a95;
+    case 2: goto L_10001aa8;
+    case 4: goto L_10001abb;
+    case 5: goto L_10001ace;
+    case 7: goto L_10001ae1;
+    case 8: goto L_10001af4;
+    case 3: case 6: case 9: eax = arg2 - 0x200u; goto L_10001aff;
+    default: XI_TRAP(0x001877u, "switch");
     }
     return 0;
 L_10001816: ;
@@ -638,14 +637,13 @@ E_10001816:
         goto L_1000185b;
     }
 E_10001821:
-    t24 = xi_ld32(XI_PTR(unsigned char *, 0x10001b08u + arg2 * 4u - 0xa04u));
-    switch (t24 - XI_RD)
+    switch (arg2 - 641u)
     {
-    case 0x10001828u: goto L_10001828;
-    case 0x1000183bu: goto L_1000183b;
-    case 0x1000185bu: eax = arg2 - 0x281u; ecx = (uint32_t)(uintptr_t)(self); edx = in_edx; loc_30 = in_ebx; loc_34 = in_ebp; loc_38 = in_esi; loc_3c = in_edi; goto L_1000185b;
-    case 0x10001affu: eax = arg2 - 0x281u; edx = in_edx; loc_30 = in_ebx; loc_34 = in_ebp; loc_38 = in_esi; loc_3c = in_edi; goto L_10001aff;
-    default: XI_TRAP(0x10001821u, "switch");
+    case 2: goto L_10001828;
+    case 1: goto L_1000183b;
+    case 3: case 4: case 5: eax = arg2 - 0x281u; ecx = (uint32_t)(uintptr_t)(self); edx = in_edx; loc_30 = in_ebx; loc_34 = in_ebp; loc_38 = in_esi; loc_3c = in_edi; goto L_1000185b;
+    case 0: eax = arg2 - 0x281u; edx = in_edx; loc_30 = in_ebx; loc_34 = in_ebp; loc_38 = in_esi; loc_3c = in_edi; goto L_10001aff;
+    default: XI_TRAP(0x001821u, "switch");
     }
     return 0;
 L_10001828: ;
@@ -725,7 +723,7 @@ E_1000184e:
             *out_edx = edx;
             t28 = (XI_GLOBAL(uint32_t, 0x10662d40u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
-            t29 = (FsTextInput_fn_101b2710(t28, XI_CAST(struct FsTextInput *, arg3), arg4, eax, ebx, edi, esi, 0u, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+            t29 = (FsTextInput_fn_101b2710(0u, XI_CAST(struct FsTextInput *, t28), arg3, eax, ebx, edi, esi, 0u, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t30 = (*out_ecx);
             t31 = (*out_edx);
             eax = t29;

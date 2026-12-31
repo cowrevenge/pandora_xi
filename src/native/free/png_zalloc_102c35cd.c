@@ -37,7 +37,7 @@ E_102c35cd:
     xi_st32(XI_PTR(unsigned char *, arg1) + (108), (uint32_t)(t2 | 0x100000u));
     *out_eax = t2 | 0x100000u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t3 = (uint32_t)(uintptr_t)(png_malloc((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), t1, in_edi, 0u, 0u, in_edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t3 = (uint32_t)(uintptr_t)(png_malloc(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), arg1, t1, 0u, 0u, in_edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t4 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (108), (uint32_t)(t2));
     arg_0x8 = (uint32_t)(t3);

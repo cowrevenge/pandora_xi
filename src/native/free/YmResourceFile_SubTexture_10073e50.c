@@ -46,7 +46,7 @@ L_10073eb3:;
     else
     {
         eax = (uintptr_t)g_1047cf80[(int32_t)((uint32_t)arg2)];
-        eax = ((struct o_1002d680_1 *)eax)->a_0[0].f_0;
+        eax = ((struct o_10053a00_v13 *)eax)->a_0[0].f_0;
     }
     if (eax == 0)
     {

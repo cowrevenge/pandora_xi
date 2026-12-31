@@ -6,7 +6,7 @@ void FontGlyphCache_MarkState3(uintptr_t param_1, uintptr_t *out_eax)
 {
     if (param_1 != 0)
     {
-        *((struct o_1026db44_0 *)param_1)->f_c = (uint8_t)3;
+        ((struct o_1026db44_0 *)param_1)->f_c->f_0 = (uint8_t)3;
     }
     *out_eax = (uint32_t)(param_1 != 0);
     return;

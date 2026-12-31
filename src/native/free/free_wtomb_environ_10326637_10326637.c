@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10326637 */
 #define XI_TYPED
 #include "free_wtomb_environ_10326637_10326637.h"
+#include "fn_10312fd6_10312fd6.h"
 
 /* not converted yet: free_crtsetenv_10326b7e */
 #ifdef XI_JUDGE32
@@ -17,6 +18,7 @@ extern uintptr_t free_crtsetenv_10326b7e(uintptr_t, uintptr_t, uintptr_t, uintpt
 uint32_t free_wtomb_environ_10326637(void *self, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
     uintptr_t ebp;
     uint32_t ebx;
@@ -27,7 +29,7 @@ uint32_t free_wtomb_environ_10326637(void *self, uintptr_t in_ebx, uintptr_t in_
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -61,9 +63,9 @@ L_10326650:;
     edx = t3;
     ebp = t1;
     *out_edx = edx;
-    t4 = XI_CALL_AT(-20, (uintptr_t)c_10312fd6, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ebp, (uintptr_t)in_edi, (uintptr_t)in_esi);
+    t4 = (uint32_t)(XI_AT(-20) fn_10312fd6(ebp, &pnx_callee_ecx));
     t5 = (*out_edx);
-    if (t4 == 0)
+    if (t4 == 0u)
     {
         eax = t4;
         edx = t5;
@@ -74,9 +76,9 @@ L_10326650:;
     ecx = ebp;
     edx = t5;
     loc_4 = t4;
-    *out_eax = eax;
+    *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t6 = XI_CALL_AT(-12, (uintptr_t)ebx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 9u, (uintptr_t)ecx, (uintptr_t)1u, (uintptr_t)0u, (uintptr_t)((struct o_100ca9b0_v31 *)esi)->f_0, (uintptr_t)0xffffffffu, (uintptr_t)eax, (uintptr_t)ebp, (uintptr_t)0u, (uintptr_t)0u);
+    t6 = XI_CALL_AT(-12, (uintptr_t)ebx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 9u, (uintptr_t)ecx, (uintptr_t)1u, (uintptr_t)0u, (uintptr_t)((struct o_100ca9b0_v31 *)esi)->f_0, (uintptr_t)0xffffffffu, (uintptr_t)((uint32_t)eax), (uintptr_t)ebp, (uintptr_t)0u, (uintptr_t)0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 == 0)

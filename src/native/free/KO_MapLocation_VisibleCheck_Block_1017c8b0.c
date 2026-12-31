@@ -69,7 +69,7 @@ void KO_MapLocation_VisibleCheck_Block(struct o_1017c8b0_0 *self, uint32_t arg1,
         loc_18 = (uintptr_t)(&self->p_38edc);
     }
     *out_edx = in_edx;
-    t2 = (XI_AT(-28) VisibleCheck((struct o_10181bb0_0 *)((struct o_100aaf50_2 *)loc_14), eax, (uintptr_t)((struct o_1017c8b0_v10 *)ebx), edi, in_esi, 0u, (uintptr_t)((struct x_YmKeyFrame *)loc_18), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (XI_AT(-28) VisibleCheck((struct o_10181bb0_0 *)((struct o_10087070_v46 *)loc_14), eax, (uintptr_t)((struct o_1017c8b0_v10 *)ebx), edi, in_esi, 0u, (uintptr_t)((struct x_YmKeyFrame *)loc_18), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_edx);
     if (t2 != 0u)
     {

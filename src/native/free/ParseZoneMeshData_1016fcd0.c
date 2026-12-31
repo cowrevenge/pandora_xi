@@ -1288,7 +1288,7 @@ E_1017075f:
                                         t174 = xi_ld32(pnx_sp0 + (-80));
                                         xi_st32(pnx_sp0 + (-116), (uint32_t)(t174));
                                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x64u);
-                                        (KO_RectData_RotClamp(t174, eax + ebx, edx, ecx, ecx, pnx_st, pnx_top, 0u), 0u);
+                                        (KO_RectData_RotClamp(t174, eax + ebx, edx, edx, ecx, pnx_st, pnx_top, 0u), 0u);
 E_10170772:
                                         t175 = xi_ld32(pnx_sp0 + (-80)) + 0x30u;
                                         xi_st32(pnx_sp0 + (-80), (uint32_t)(t175));
@@ -1325,7 +1325,7 @@ E_101708c6:
                                             t214 = xi_ld32(pnx_sp0 + (-80));
                                             xi_st32(pnx_sp0 + (-116), (uint32_t)(t214));
                                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x64u);
-                                            (KO_RectData_RotClamp(t214, t213, t212, t211, t211, pnx_st, pnx_top, 0u), 0u);
+                                            (KO_RectData_RotClamp(t214, t213, t212, t212, t211, pnx_st, pnx_top, 0u), 0u);
 E_10170960:
                                             t215 = xi_ld32(pnx_sp0 + (-80)) + 0x30u;
                                             xi_st32(pnx_sp0 + (-80), (uint32_t)(t215));
@@ -1391,7 +1391,7 @@ E_1017078d:
                                             t188 = xi_ld32(pnx_sp0 + (-80));
                                             xi_st32(pnx_sp0 + (-116), (uint32_t)(t188));
                                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x64u);
-                                            (KO_RectData_RotClamp(t188, t187, t186, t185, t185, pnx_st, pnx_top, 0u), 0u);
+                                            (KO_RectData_RotClamp(t188, t187, t186, t186, t185, pnx_st, pnx_top, 0u), 0u);
 E_10170827:
                                             t189 = xi_ld32(pnx_sp0 + (-80)) + 0x30u;
                                             xi_st32(pnx_sp0 + (-80), (uint32_t)(t189));
@@ -1428,7 +1428,7 @@ E_101709fa:
                                         t228 = xi_ld32(pnx_sp0 + (-80));
                                         xi_st32(pnx_sp0 + (-116), (uint32_t)(t228));
                                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x64u);
-                                        (KO_RectData_RotClamp(t228, loc_70, loc_6c, loc_68, loc_68, pnx_st, pnx_top, 0u), 0u);
+                                        (KO_RectData_RotClamp(t228, loc_70, loc_6c, loc_6c, loc_68, pnx_st, pnx_top, 0u), 0u);
 E_10170a08:
                                         t229 = xi_ld32(pnx_sp0 + (-80)) + 0x30u;
                                         xi_st32(pnx_sp0 + (-80), (uint32_t)(t229));

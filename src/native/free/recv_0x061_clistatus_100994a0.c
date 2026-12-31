@@ -115,7 +115,7 @@ uint32_t eax;
     XI_GLOBAL(uint32_t, 0x10485694u) = (uint32_t)(t22);
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (recv_0x061_clistatus_inner_step(t22, t23, t20), 0u);
+    (recv_0x061_clistatus_inner_step(t23, t23, t20), 0u);
     t24 = xi_ld32(XI_PTR(unsigned char *, arg3) + (100));
     XI_GLOBAL(uint32_t, 0x10485698u) = (uint32_t)(t24);
 ;

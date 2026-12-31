@@ -7,8 +7,8 @@ void TargetMenu_forward_indirect(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t 
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    *out_ecx = (uintptr_t)(&g_105786d8);
-    ((XI_AT(0) TargetMenu_wraps_file_buffer_release_data((struct o_10154040_0 *)(&g_105786d8), (uint32_t)(*out_edx), &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
+    *out_ecx = (uintptr_t)(((struct o_105786d8 *)&g_105785c8.a_10c[0].f_4));
+    ((XI_AT(0) TargetMenu_wraps_file_buffer_release_data((struct o_10154040_0 *)(((struct o_105786d8 *)&g_105785c8.a_10c[0].f_4)), (uint32_t)(*out_edx), &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
     return;
     return;
 }

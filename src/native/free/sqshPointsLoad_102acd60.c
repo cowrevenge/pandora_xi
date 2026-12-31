@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102acd60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshPointsLoad_102acd60.h"
+#include "sqshPointsDestroy_102acc00.h"
 #include "SqBounds_ComputeBounds_1028da40.h"
 #include "SqshPoints_Create_102acb80.h"
 #include "sqIOReadItems_10292420.h"
@@ -9,6 +10,9 @@
 
 uint32_t sqshPointsLoad(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -151,7 +155,7 @@ L_102ace27: ;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-84));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t18 = pnx_gcall_at(pnx_esp, 0x102acc00u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-84))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-92))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-88))));
+    t18 = (sqshPointsDestroy(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-84))), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     t19 = (*out_ecx);
     t20 = (*out_edx);
     eax = t18;

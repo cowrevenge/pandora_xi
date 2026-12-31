@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024f920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_SetViewFromDancerCamera_1024f920.h"
+#include "sq_matrix44_copy_1027eb30.h"
 #include "KO_MapLocation_fn_1000bd50_1000bd50.h"
 #include "M4fTransform_1027ef40.h"
 #include "M4fTranspose_1027f090.h"
@@ -180,7 +181,7 @@ E_1024f979:
         *out_of = ((xi_ld32(pnx_sp0 + (-288)) ^ xi_ld32(pnx_sp0 + (-288)) + 0x1cu) & (xi_ld32(pnx_sp0 + (-288)) + 0x1cu ^ 0x1cu)) >> 0x1fu;
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-280));
         pnx_esp = pnx_sp0_src - 0x160u;
-        pnx_gcall_at(pnx_esp, 0x1027eb30u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-280))), (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-364))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-360))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-356))));
+        sq_matrix44_copy((uint32_t)(pnx_sp0_src + (uint32_t)(-280)), t13, in_df);
         t14 = (*out_ecx);
         xi_st32(pnx_sp0 + (-268), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-280))));

@@ -5,7 +5,7 @@
 #include "DmsgText_AppendNode_1025a880.h"
 #include "DmsgText_HasNoHead_1025aab0.h"
 
-void XiAtelMess_MesDecode_step_ctor_step_AppendNode_b(uint32_t pnx_entry, struct o_102591a0_1 *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, struct o_102591a0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void XiAtelMess_MesDecode_step_ctor_step_AppendNode_b(uint32_t pnx_entry, struct o_1025a400_0 *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, struct o_1025a400_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -60,17 +60,17 @@ E_1025b270:;
     {
         eax = (uintptr_t)t1;
     E_1025b283:;
-        ((struct o_1025a400_v1 *)eax)->f_4 = 0u;
-        ((struct o_1025a400_v1 *)eax)->f_8 = 4u;
-        ((struct o_1025a400_v1 *)eax)->f_c = arg1;
-        ((struct o_1025a400_v1 *)eax)->f_10 = 0u;
-        ((struct o_1025a400_v1 *)eax)->f_0 = (uintptr_t)c_1033ceec;
+        ((struct o_1025b200_v1 *)eax)->f_4 = 0u;
+        ((struct o_1025b200_v1 *)eax)->f_8 = 4u;
+        ((struct o_1025b200_v1 *)eax)->f_c = arg1;
+        ((struct o_1025b200_v1 *)eax)->f_10 = 0u;
+        ((struct o_1025b200_v1 *)eax)->f_0 = (uintptr_t)c_1033ceec;
         edx = arg1;
     }
 E_1025b2a1:;
-    *out_eax = (uintptr_t)((struct o_1001b0f0_6 *)eax);
+    *out_eax = (uintptr_t)((struct o_10018310_3 *)eax);
     *out_edx = edx;
-    t3 = (uint32_t)((uint32_t)(DmsgText_AppendNode((struct o_10259120_0 *)self, ((struct o_1001b0f0_6 *)eax), out_edx), 0u));
+    t3 = (uint32_t)((uint32_t)(DmsgText_AppendNode((struct o_10259ee0_0 *)self, ((struct o_10018310_3 *)eax), out_edx), 0u));
     t4 = ((uintptr_t *)(*out_ecx));
     t5 = (*out_edx);
     self->f_0 = 2u;
@@ -85,4 +85,4 @@ E_1025b2a1:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_MesDecode_step_ctor_step_AppendNode_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) XiAtelMess_MesDecode_step_ctor_step_AppendNode_b(((a0) == 0x1025b283u ? 1u : (a0) == 0x1025b29fu ? 2u : (a0) == 0x1025b2a1u ? 3u : 0u), (struct o_102591a0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_102591a0_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define XiAtelMess_MesDecode_step_ctor_step_AppendNode_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) XiAtelMess_MesDecode_step_ctor_step_AppendNode_b(((a0) == 0x1025b283u ? 1u : (a0) == 0x1025b29fu ? 2u : (a0) == 0x1025b2a1u ? 3u : 0u), (struct o_1025a400_0 *)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_1025a400_0 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

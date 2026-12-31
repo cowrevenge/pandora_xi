@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f3a60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation_InitFriendRequestOperation_step_CopyBounded_100f3a60.h"
+#include "NetCellFont_CopyBounded_100f3010.h"
 #include "FFMsg_MsgOperation_allocateMessageArea_100f3050.h"
 #include "FFMsg_fn_100f32b0_100f32b0.h"
 
@@ -29,7 +30,7 @@ L_100f3a79: ;
     xi_st32(self + (4176), (uint32_t)(0u));
     xi_st32(self + (60), (uint32_t)(arg4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, 0x100f3010u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x44u)), (uint32_t)(uintptr_t)(arg5), 0x10u, (uint32_t)(uintptr_t)(in_esi));
+    NetCellFont_CopyBounded((uint32_t)(uintptr_t)(self + 0x44u), arg5, 0x10u, in_df);
     xi_st8(self + (136), (uint8_t)(0u));
     xi_st32(self + (184), (uint32_t)(1u));
     xi_st8(self + (196), (uint8_t)(0u));

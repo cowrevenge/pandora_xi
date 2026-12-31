@@ -140,7 +140,7 @@ E_102110ef:
     case 0x10211187u: goto L_10211187;
     case 0x1021121fu: goto L_1021121f;
     case 0x1021123cu: goto L_1021123c;
-    default: XI_TRAP(0x102110f7u, "switch");
+    default: XI_TRAP(0x2110f7u, "switch");
     }
     return 0;
 L_102110fe: ;

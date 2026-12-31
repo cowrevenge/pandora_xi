@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ae3a0 */
 #define XI_TYPED
 #include "XiEvent_close_query_menu_100ae3a0.h"
+#include "CTkMsgWinData_EventMessageRemoveALL_10127ea0.h"
 #include "NpcChoiceListMenu_close_1015eb60.h"
 
-/* not converted yet: CTkMsgWinData_EventMessageRemoveALL */
-#ifdef XI_JUDGE32
-#include "CTkMsgWinData_EventMessageRemoveALL_10127ea0.h"
-#ifdef XI_STACK
-#define CTkMsgWinData_EventMessageRemoveALL(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(CTkMsgWinData_EventMessageRemoveALL)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define CTkMsgWinData_EventMessageRemoveALL(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(CTkMsgWinData_EventMessageRemoveALL)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t CTkMsgWinData_EventMessageRemoveALL(uint32_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CTkMsgWinData_EventMessageRemoveALL(sp, ...) (CTkMsgWinData_EventMessageRemoveALL)(__VA_ARGS__)
-#endif
 void XiEvent_close_query_menu(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -94,12 +83,11 @@ E_100ae3a0:;
 E_100ae3dd:;
     *out_ebx = in_ebx;
     *out_edx = edx;
-    ((uint32_t)CTkMsgWinData_EventMessageRemoveALL(0, 0x0u, edx, out_eax, out_edx));
+    (XI_AT(0) CTkMsgWinData_EventMessageRemoveALL(0u, edx, out_eax, out_edx));
     return;
     return;
 }
 
-#undef CTkMsgWinData_EventMessageRemoveALL
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -19,10 +19,10 @@ void YkGetYear(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_1002b390_1 *uVar1;
-    struct o_1002b390_1 *iVar2;
-    uVar1 = ((struct o_1002b390_1 *)(XI_AT(-4) xiGetTime(0u, (void *)((struct o_1002b390_1 *)(*out_ecx)), (*out_edx), &pnx_callee_ecx, out_edx)));
-    iVar2 = ((struct o_1002b390_1 *)sqLocalTime(-8, (uintptr_t)uVar1, 0u, (uintptr_t)uVar1, &pnx_callee_ecx, out_edx, (uintptr_t)uVar1));
+    struct o_10028cd0_v254 *uVar1;
+    struct o_10028cd0_v254 *iVar2;
+    uVar1 = ((struct o_10028cd0_v254 *)(XI_AT(-4) xiGetTime(0u, (void *)((struct o_10028cd0_v254 *)(*out_ecx)), (*out_edx), &pnx_callee_ecx, out_edx)));
+    iVar2 = ((struct o_10028cd0_v254 *)sqLocalTime(-8, (uintptr_t)uVar1, 0u, (uintptr_t)uVar1, &pnx_callee_ecx, out_edx, (uintptr_t)uVar1));
     if (iVar2 == 0)
     {
         *out_eax = 0x76c;

@@ -180,7 +180,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     arg_0x8 = xi_as_u32((float)((float)d16));
     t17 = arg_0x8;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t18 = sqmoChannelGetValue((*out_ecx), XI_CAST(unsigned char *, edi), t17, t13, t17, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t18 = sqmoChannelGetValue(0u, (unsigned char *)(uintptr_t)((*out_ecx)), edi, t17, t17, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t18;
     esi = t13;
 L_1029526f: ;

@@ -1,25 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100395d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100395d0 */
+#define XI_TYPED
 #include "CYyThreadPool_Construct_100395d0.h"
 
-void CYyThreadPool_Construct(uint32_t *param_1)
+void CYyThreadPool_Construct(struct o_100395d0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032aa14u);
-;
-      *(uint8_t *)((char *)(param_1) + 4u) = (uint8_t)(1);
-;
-      *(uint8_t *)((char *)(param_1) + 5u) = (uint8_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 6u) = (uint8_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_0 = (void *)c_1032aa14;
+    param_1->f_4_1 = (uint8_t)1;
+    param_1->f_5_1 = (uint8_t)0;
+    param_1->f_6_1 = (uint8_t)0;
+    param_1->f_8 = 0;
+    param_1->f_c = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyThreadPool_Construct(a0) CYyThreadPool_Construct((struct o_100395d0_0 *)(uintptr_t)(a0))

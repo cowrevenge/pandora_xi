@@ -80,7 +80,7 @@ uintptr_t menu_persona_OnCreate(struct o_101df620_0 *self, uintptr_t in_ebp, uin
     uint32_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    struct o_n16907 **t19;
+    struct o_n18259 **t19;
     uint32_t t2;
     uint32_t t20;
     void *t3;
@@ -152,7 +152,7 @@ L_101df626:;
     t16 = ((uint32_t)file_read_whole_now(-16, 0x0u, (uintptr_t)t15, t13, in_ebx, edi, edx, in_esi, in_ebx, in_esi, t13, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t17 = (*out_ecx);
     t18 = (*out_edx);
-    t19 = (get_font_by_index(2u, out_eax), ((struct o_n16907 **)(*out_eax)));
+    t19 = (get_font_by_index(2u, out_eax), ((struct o_n18259 **)(*out_eax)));
     t20 = (*t19)->f_6b0;
     self->f_49 = (uint8_t)0u;
     self->f_34 = t20;

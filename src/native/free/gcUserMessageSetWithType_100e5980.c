@@ -1,130 +1,182 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e5980.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e5980 */
+#define XI_TYPED
 #include "gcUserMessageSetWithType_100e5980.h"
-#include "fn_10312090_10312090.h"
-#include "gcCacheGetInstallTimeSize_100e32c0.h"
-#include "gcCacheGetInstallTime_100e3220.h"
+#include "enQueSet_100ddd20.h"
 #include "gcCacheSaveUserMessage_100e32d0.h"
 #include "gcUserMessageReady_100e57c0.h"
-#include "gcZoneSendQueSearch_100fc3c0.h"
-#include "ntSysGetCliExCode_100da550.h"
-#include "ntSysGetSrvExCode_100da530.h"
 
-uint32_t gcUserMessageSetWithType(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: ntSysGetSrvExCode */
+#ifdef XI_JUDGE32
+#include "ntSysGetSrvExCode_100da530.h"
+#define ntSysGetSrvExCode(a0) (ntSysGetSrvExCode)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void ntSysGetSrvExCode(uintptr_t *);
+#endif
+/* not converted yet: ntSysGetCliExCode */
+#ifdef XI_JUDGE32
+#include "ntSysGetCliExCode_100da550.h"
+#define ntSysGetCliExCode(a0) (ntSysGetCliExCode)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void ntSysGetCliExCode(uintptr_t *);
+#endif
+/* not converted yet: gcCacheGetInstallTime */
+#ifdef XI_JUDGE32
+#include "gcCacheGetInstallTime_100e3220.h"
+#ifdef XI_STACK
+#define gcCacheGetInstallTime(sp, a0, a1, a2, a3, a5, a6, a7, a8) (gcCacheGetInstallTime)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+#define gcCacheGetInstallTime(sp, a0, a1, a2, a3, a5, a6, a7, a8) (gcCacheGetInstallTime)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
+#else
+extern void gcCacheGetInstallTime(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define gcCacheGetInstallTime(sp, ...) (gcCacheGetInstallTime)(__VA_ARGS__)
+#endif
+/* not converted yet: gcCacheGetInstallTimeSize */
+#ifdef XI_JUDGE32
+#include "gcCacheGetInstallTimeSize_100e32c0.h"
+#define gcCacheGetInstallTimeSize(a0) (gcCacheGetInstallTimeSize)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void gcCacheGetInstallTimeSize(uintptr_t *);
+#endif
+/* not converted yet: gcZoneSendQueSearch */
+#ifdef XI_JUDGE32
+#include "gcZoneSendQueSearch_100fc3c0.h"
+#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+/* not converted yet: fn_10312090 */
+#ifdef XI_JUDGE32
+#include "fn_10312090_10312090.h"
+#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uint32_t gcUserMessageSetWithType(void *arg1, uintptr_t arg2, uint32_t in_df, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebx;
+    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
+    uintptr_t edi;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
     uint32_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uint32_t t16;
     uint32_t t17;
-    uint32_t t18;
+    uintptr_t t18;
     uint32_t t19;
-    uint32_t t2;
-    uint32_t t20;
-    uint32_t t21;
+    uintptr_t t2;
+    uintptr_t t20;
+    uintptr_t t21;
     uint32_t t22;
-    uint32_t t23;
-    uint32_t t24;
+    uintptr_t t23;
+    uintptr_t t24;
     uint32_t t25;
-    uint32_t t26;
-    uint32_t t3;
+    uintptr_t t26;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (g_104dfd98 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100e5a77;
     }
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcUserMessageReady(in_df, (*out_edx), (pnx_sp0_src - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    if ((uint8_t)t1 == 0u)
+    t1 = (XI_AT(-12) gcUserMessageReady(in_df, (uint32_t)(*out_edx), out_eax, out_ecx, out_edx));
+    if (((uint8_t)t1) == 0u)
     {
         eax = t1;
         goto L_100e5a77;
     }
-    t2 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(XI_PTR(unsigned char *, t2) + (105936), (uint32_t)(arg1));
-    t3 = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x19d50u;
+    t2 = g_104dfd98;
+    ((struct o_10014220_v6 *)t2)->f_19dd0 = arg1;
+    t3 = g_104dfd98 + 0x19d50u;
     *out_edx = t3;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    fn_10312090(t3, arg2, 0x80u, t2, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
-    t4 = (*out_edx);
-    t5 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st8(XI_PTR(unsigned char *, t5) + (105935), (uint8_t)(0u));
-    t6 = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x19d50u;
+    ((uint32_t)fn_10312090(t3, arg2, 0x80u, t2, (*out_edx), out_edx));
+    t4 = (uint32_t)(*out_edx);
+    t5 = g_104dfd98;
+    ((struct o_10014220_v6 *)t5)->f_19dcf = (uint8_t)0u;
+    t6 = g_104dfd98 + 0x19d50u;
     *out_ecx = t6;
     *out_edx = t4;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    (gcCacheSaveUserMessage(arg1, t6, in_df, edi, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    ((XI_AT(-32) gcCacheSaveUserMessage((uintptr_t)arg1, t6, in_df, edi, out_ecx, out_edx)), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t9 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_ecx), edi, (*out_edx), (*out_edx), 0xe0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    if (t9 == 0u)
+    t9 = gcZoneSendQueSearch((*out_ecx), 0u, 0u, 0u, (*out_ecx), edi, (*out_edx), (*out_edx), 0xe0u, out_eax, out_ecx, out_edx, 0xe0u, 0u, 0u);
+    if (t9 == 0)
     {
         eax = t9;
         goto L_100e5a77;
     }
     eax = t9;
     ebx = t9;
-    t10 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    esi = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x19d50u;
+    t10 = g_104dfd98;
+    esi = g_104dfd98 + 0x19d50u;
     edi = ebx + 4u;
     ecx = 0x20u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st32(XI_PTR(unsigned char *, ebx) + (148), (uint32_t)(arg1));
+    while (ecx)
+    {
+        *((uint32_t *)edi) = *((uint32_t *)esi);
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    ((struct o_100e5980_v33 *)ebx)->a_20_8[14].f_4 = (uintptr_t)arg1;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = t10;
-    pnx_esp = pnx_sp0_src - 0x1cu;
-    t11 = (gcCacheGetInstallTime(0u, (*out_edx), esi, esi, (pnx_sp0_src - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t11 = (gcCacheGetInstallTime(-20, 0x0u, (*out_edx), esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, ebx) + (132), (uint32_t)(t11));
-    xi_st32(XI_PTR(unsigned char *, ebx) + (136), (uint32_t)(0u));
+    ((struct o_100e5980_v33 *)ebx)->a_20_8[12].f_4 = t11;
+    ((struct o_100e5980_v33 *)ebx)->a_20_8[13].f_0 = 0u;
     *out_ecx = t12;
     *out_edx = t13;
-    t14 = fn_10312090(ebx + 0x88u, 0x10361e0cu, 4u, ebx + 0x88u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = ((uint32_t)fn_10312090(ebx + 0x88u, (uintptr_t)(&g_10361e0c), 4u, ebx + 0x88u, (*out_edx), out_edx));
     t15 = (*out_ecx);
-    t16 = (*out_edx);
+    t16 = (uint32_t)(*out_edx);
     *out_ecx = t15;
     *out_edx = t16;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t17 = (gcCacheGetInstallTimeSize(out_eax), (*out_eax));
+    t17 = (gcCacheGetInstallTimeSize(out_eax), (uint32_t)(*out_eax));
     t18 = (*out_ecx);
-    t19 = (*out_edx);
-    xi_st8(XI_PTR(unsigned char *, ebx) + (139), (uint8_t)((uint8_t)t17));
+    t19 = (uint32_t)(*out_edx);
+    ((struct o_100e5980_v33 *)ebx)->f_8b_1 = (uint8_t)((uint8_t)t17);
     *out_ecx = t18;
     *out_edx = t19;
     t20 = (ntSysGetSrvExCode(out_eax), (*out_eax));
     t21 = (*out_ecx);
-    t22 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, ebx) + (140), (uint32_t)(t20));
+    t22 = (uint32_t)(*out_edx);
+    ((struct o_100e5980_v33 *)ebx)->a_20_8[13].f_4 = t20;
     *out_ecx = t21;
     *out_edx = t22;
     t23 = (ntSysGetCliExCode(out_eax), (*out_eax));
     t24 = (*out_ecx);
-    t25 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, ebx) + (144), (uint32_t)(t23));
-    t26 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ebx), 0x98u, 0u);
-    return (t26 & 0xffffff00u) | 1u;
-L_100e5a77: ;
-    return eax & 0xffffff00u;
-    return eax;
+    t25 = (uint32_t)(*out_edx);
+    ((struct o_100e5980_v33 *)ebx)->a_20_8[14].f_0 = t23;
+    t26 = enQueSet((struct o_100ddd20_0 *)ebx, 0x98u, 0u, &pnx_callee_edx);
+    return ((uint32_t)t26 & 0xffffff00u) | 1u;
+L_100e5a77:;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+#undef ntSysGetSrvExCode
+#undef ntSysGetCliExCode
+#undef gcCacheGetInstallTime
+#undef gcCacheGetInstallTimeSize
+#undef gcZoneSendQueSearch
+#undef fn_10312090
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcUserMessageSetWithType(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) gcUserMessageSetWithType((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

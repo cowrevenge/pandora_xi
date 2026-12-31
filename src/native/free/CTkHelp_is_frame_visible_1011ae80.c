@@ -22,8 +22,8 @@ void CTkHelp_is_frame_visible(struct o_1011ae80_0 *param_1, uintptr_t *out_eax, 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (*out_ecx);
-    struct o_1011ae80_v8 *iVar1;
-    iVar1 = ((struct o_1011ae80_v8 *)CTkMenuCtrlData_GetDrawCtrlFrame(-4, (uintptr_t)param_1, (*out_eax), (*out_ecx), 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
+    struct o_101177d0_v1050 *iVar1;
+    iVar1 = ((struct o_101177d0_v1050 *)CTkMenuCtrlData_GetDrawCtrlFrame(-8, (uintptr_t)param_1, (*out_eax), (*out_ecx), 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
     if (iVar1 == 0)
     {
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));

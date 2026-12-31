@@ -6,7 +6,7 @@
 void CBasicAudio_ctor(struct o_1000c050_v3 *param_1, uint32_t param_2, uintptr_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    (CUnknown_ctor((struct o_10252ae0_2 *)((struct o_10113410_17 *)(*out_ecx)), param_2, param_3, param_3, 0u, (*out_edx), &pnx_callee_eax), 0u);
+    (CUnknown_ctor((struct o_1022ed00_0 *)((struct o_1007c570_11 *)(*out_ecx)), param_2, param_3, param_3, 0u, (*out_edx), &pnx_callee_eax), 0u);
     param_1->f_10 = 0;
     *out_eax = (uintptr_t)param_1;
     return;

@@ -36,7 +36,7 @@ extern void sqgxPass(uintptr_t, uintptr_t *, uintptr_t *);
 extern uintptr_t SqsdGlow_ApplyShader(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define SqsdGlow_ApplyShader(sp, ...) (SqsdGlow_ApplyShader)(__VA_ARGS__)
 #endif
-void SqsdGlow_do_ApplyShader(uint32_t pnx_entry, struct o_10178610_9 *arg1, struct o_1001ab60_v14 **arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void SqsdGlow_do_ApplyShader(uint32_t pnx_entry, struct o_10288e80_v397 *arg1, struct o_102997c0_v49 **arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -50,7 +50,7 @@ void SqsdGlow_do_ApplyShader(uint32_t pnx_entry, struct o_10178610_9 *arg1, stru
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_1001ab60_v14 *t1;
+    struct o_102997c0_v49 *t1;
     uintptr_t t10;
     uint32_t t11;
     uintptr_t t12;
@@ -60,8 +60,8 @@ void SqsdGlow_do_ApplyShader(uint32_t pnx_entry, struct o_10178610_9 *arg1, stru
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
-    struct o_1001ab60_v14 *t7;
-    uint32_t t8;
+    struct o_102997c0_v49 *t7;
+    uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -143,14 +143,14 @@ E_10299aa2:;
         *out_ecx = ecx;
         *out_edx = (uintptr_t)(*arg2);
         t7 = *arg2;
-        t8 = (sqDrawableDraw((struct o_100441a0_v4 *)t7, eax, ecx, out_eax, out_ecx), (uint32_t)(*out_eax));
+        t8 = (sqDrawableDraw((struct o_10285870_0 *)t7, eax, ecx, out_eax, out_ecx), (*out_eax));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         eax = t8;
         ecx = t9;
         edx = t10;
     E_10299abd:;
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         *out_ecx = ecx;
         t11 = (sqgxBlendOff((*out_eax), out_ecx, out_edx), 0u);
         t12 = (*out_ecx);
@@ -174,4 +174,4 @@ E_10299acc:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsdGlow_do_ApplyShader(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) SqsdGlow_do_ApplyShader(((a0) == 0x10299aa2u ? 1u : (a0) == 0x10299aa9u ? 2u : (a0) == 0x10299ab3u ? 3u : (a0) == 0x10299abdu ? 4u : (a0) == 0x10299ac2u ? 5u : (a0) == 0x10299ac9u ? 6u : (a0) == 0x10299accu ? 7u : 0u), (struct o_10178610_9 *)(uintptr_t)(a1), (struct o_1001ab60_v14 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define SqsdGlow_do_ApplyShader(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) SqsdGlow_do_ApplyShader(((a0) == 0x10299aa2u ? 1u : (a0) == 0x10299aa9u ? 2u : (a0) == 0x10299ab3u ? 3u : (a0) == 0x10299abdu ? 4u : (a0) == 0x10299ac2u ? 5u : (a0) == 0x10299ac9u ? 6u : (a0) == 0x10299accu ? 7u : 0u), (struct o_10288e80_v397 *)(uintptr_t)(a1), (struct o_102997c0_v49 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

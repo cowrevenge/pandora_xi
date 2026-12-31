@@ -149,14 +149,13 @@ E_100af421:
     if (eax - 0x7f00u > 3u) goto L_100af49c;
     eax = eax - 0x7f00u;
 E_100af42b:
-    t4 = xi_ld32(XI_PTR(unsigned char *, 0x100af4a0u + eax * 4u));
-    switch (t4 - XI_RD)
+    switch (eax)
     {
-    case 0x100af432u: goto L_100af432;
-    case 0x100af44cu: goto L_100af44c;
-    case 0x100af466u: goto L_100af466;
-    case 0x100af480u: goto L_100af480;
-    default: XI_TRAP(0x100af42bu, "switch");
+    case 0: goto L_100af432;
+    case 1: goto L_100af44c;
+    case 2: goto L_100af466;
+    case 3: goto L_100af480;
+    default: XI_TRAP(0x0af42bu, "switch");
     }
     return;
 L_100af432: ;

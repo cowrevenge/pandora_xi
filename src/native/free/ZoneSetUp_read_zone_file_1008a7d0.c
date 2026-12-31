@@ -115,8 +115,8 @@ L_1008a7fd:;
     }
     goto L_1008a835;
 L_1008a84d:;
-    *out_eax = (uint32_t)edi + 0x5dcu;
-    t11 = ((struct o_10001e70_v183 *)(XI_AT(-20) Allocator_Generic(XI_ROOM((uint32_t)edi + 0x5dcu), out_eax, out_ecx, out_edx)));
+    *out_eax = edi + 0x5dcu;
+    t11 = ((struct o_10001e70_v183 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(edi + 0x5dcu), out_eax, out_ecx, out_edx)));
     t12 = (uint32_t)(*out_edx);
     *out_ebx = (uintptr_t)t11;
     *out_edx = t12;

@@ -1,21 +1,23 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10244b60 */
 #define XI_TYPED
 #include "save_data_slot_write_zip_10244b60.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "YkZip_ctor_alt_10244870.h"
 #include "operator_delete_10311bf0.h"
 #include "pol_viewer_api_slot_17fc_10311bda.h"
-
-/* not converted yet: save_data_show_progress_menu */
-#ifdef XI_JUDGE32
 #include "save_data_show_progress_menu_10244aa0.h"
+
+/* not converted yet: StringPageDestroyAll */
+#ifdef XI_JUDGE32
+#include "StringPageDestroyAll_10152f20.h"
 #ifdef XI_STACK
-#define save_data_show_progress_menu(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(save_data_show_progress_menu)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a10), (a11), (a12), (a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #else
-#define save_data_show_progress_menu(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(save_data_show_progress_menu)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a10), (a11), (a12), (a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
+#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #endif
 #else
-extern uintptr_t save_data_show_progress_menu(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define save_data_show_progress_menu(sp, ...) (save_data_show_progress_menu)(__VA_ARGS__)
+extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
 #endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
@@ -29,7 +31,7 @@ extern uintptr_t save_data_show_progress_menu(uint32_t, uintptr_t, uintptr_t, ui
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1, uint32_t arg2, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1, uintptr_t arg2, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -41,6 +43,9 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
     uintptr_t l_8;
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -52,7 +57,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t10;
-    struct x_menu_conf1 *t11;
+    struct o_10002f00_r *t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
@@ -63,10 +68,10 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
     uintptr_t t19;
     uintptr_t t2;
     uintptr_t t20;
-    uint32_t t3;
+    uintptr_t t3;
     void *t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
@@ -75,7 +80,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 1:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -87,7 +92,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_ebx = machine_ebx;
             edi = machine_edi;
             in_edi = l_c;
@@ -98,7 +103,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 3:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -110,7 +115,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -122,7 +127,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -134,7 +139,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -146,7 +151,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 7:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -158,7 +163,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 8:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -170,7 +175,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 9:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -182,7 +187,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 10:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -194,7 +199,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 11:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -206,7 +211,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 12:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -218,7 +223,7 @@ uint32_t save_data_slot_write_zip(uint32_t pnx_entry, struct o_10244b60_1 *arg1,
         case 13:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
             in_esi = l_8;
@@ -250,12 +255,12 @@ E_10244b7b:;
     *out_ecx = arg2;
     *out_eax = ((uint32_t)fn_10312031(-32, 0x0u, (*out_ecx), (uintptr_t)(&arg1->p_118), (uintptr_t)(&g_103888b8), in_ebp, edx, in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&arg1->p_118), (uintptr_t)(&g_103888b8)));
     t4 = ((void *)(*out_ecx));
-    t5 = (uint32_t)arg1->f_c->f_8;
+    t5 = (uint32_t)((struct o_n18552 *)arg1->f_c)->f_8;
     t6 = arg1->f_10;
     *out_eax = t6;
     *out_ecx = (uintptr_t)t4;
-    *out_edx = (uintptr_t)arg1->f_c;
-    t7 = (uintptr_t)arg1->f_c;
+    *out_edx = arg1->f_c;
+    t7 = arg1->f_c;
     t8 = (pol_viewer_api_slot_17fc(((void *)(*out_ecx)), edx), 0u);
     t9 = (uintptr_t)((void *)(*out_ecx));
     t10 = (*out_edx);
@@ -273,13 +278,13 @@ E_10244bb2:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t11 = (struct x_menu_conf1 *)((struct x_menu_conf1 *)(XI_CALL_AT(-12, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)8u, (uintptr_t)0xf2u)));
+    t11 = ((struct o_10002f00_r *)StringPageDestroyAll(-12, 0u, 0xf2u, 0u, 8u, 0xf2u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     *out_ebx = 0u;
     *out_ecx = t12;
     *out_edx = t13;
-    t14 = save_data_show_progress_menu(-32, 0x0u, edi, (uintptr_t)t11, edi, edx, in_esi, in_zf, edi, in_esi, (uintptr_t)t11, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t14 = (XI_AT(-32) save_data_show_progress_menu(0u, edi, (uintptr_t)t11, edi, edx, in_esi, in_zf, edi, in_esi, (uintptr_t)t11, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (((int32_t)t14) < 0)
@@ -293,19 +298,19 @@ E_10244bb2:;
 E_10244bcc:;
     if (arg1->f_c != 0)
     {
-        eax = (uintptr_t)arg1->f_c;
+        eax = arg1->f_c;
     E_10244bd3:;
         *out_ecx = ecx;
         *out_edx = edx;
-        *out_eax = XI_CALL_AT(-12, (uintptr_t)c_1002c8b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
+        *out_eax = Mem_FreeBlockMergeNeighbours(0u, eax, &pnx_callee_edx);
         t17 = (*out_ecx);
         t18 = (*out_edx);
-        arg1->f_c = 0;
+        arg1->f_c = 0u;
         ecx = t17;
         edx = t18;
     }
 E_10244bdf:;
-    if (arg1->f_10 != 0u)
+    if (arg1->f_10 != 0)
     {
         eax = arg1->f_10;
     E_10244be6:;
@@ -321,19 +326,19 @@ L_10244bf8:;
 E_10244bf8:;
     if (arg1->f_c != 0)
     {
-        eax = (uintptr_t)arg1->f_c;
+        eax = arg1->f_c;
     E_10244bff:;
         *out_ecx = ecx;
         *out_edx = edx;
-        *out_eax = XI_CALL_AT(-12, (uintptr_t)c_1002c8b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
+        *out_eax = Mem_FreeBlockMergeNeighbours(0u, eax, &pnx_callee_edx);
         t19 = (*out_ecx);
         t20 = (*out_edx);
-        arg1->f_c = 0;
+        arg1->f_c = 0u;
         ecx = t19;
         edx = t20;
     }
 E_10244c0b:;
-    if (arg1->f_10 != 0u)
+    if (arg1->f_10 != 0)
     {
         eax = arg1->f_10;
     E_10244c12:;
@@ -348,11 +353,11 @@ E_10244c1e:;
     return (uint32_t)eax;
 }
 
-#undef save_data_show_progress_menu
+#undef StringPageDestroyAll
 #undef fn_10312031
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define save_data_slot_write_zip(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) save_data_slot_write_zip(((a0) == 0x10244b74u ? 1u : (a0) == 0x10244b7bu ? 2u : (a0) == 0x10244bb2u ? 3u : (a0) == 0x10244bccu ? 4u : (a0) == 0x10244bd3u ? 5u : (a0) == 0x10244bdfu ? 6u : (a0) == 0x10244be6u ? 7u : (a0) == 0x10244bf2u ? 8u : (a0) == 0x10244bf8u ? 9u : (a0) == 0x10244bffu ? 10u : (a0) == 0x10244c0bu ? 11u : (a0) == 0x10244c12u ? 12u : (a0) == 0x10244c1eu ? 13u : 0u), (struct o_10244b60_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define save_data_slot_write_zip(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) save_data_slot_write_zip(((a0) == 0x10244b74u ? 1u : (a0) == 0x10244b7bu ? 2u : (a0) == 0x10244bb2u ? 3u : (a0) == 0x10244bccu ? 4u : (a0) == 0x10244bd3u ? 5u : (a0) == 0x10244bdfu ? 6u : (a0) == 0x10244be6u ? 7u : (a0) == 0x10244bf2u ? 8u : (a0) == 0x10244bf8u ? 9u : (a0) == 0x10244bffu ? 10u : (a0) == 0x10244c0bu ? 11u : (a0) == 0x10244c12u ? 12u : (a0) == 0x10244c1eu ? 13u : 0u), (struct o_10244b60_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

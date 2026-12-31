@@ -438,7 +438,7 @@ E_102ecd2f:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x3cu;
 
-    t9 = fn_103178f0(ecx, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-72))), xi_ld32(pnx_sp0 + (-68)), xi_ld32(pnx_sp0 + (-64)), 0u, 0u, edi, edx, esi, zf, 0u, edi, esi, (pnx_sp0_src - 0x3cu), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-72))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = fn_103178f0(0u, XI_CAST(unsigned char *, ecx), xi_ld32(pnx_sp0 + (-68)), (uint32_t)((*out_eax)), 0u, 0u, edi, edx, esi, zf, 0u, edi, esi, (pnx_sp0_src - 0x3cu), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-72))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;

@@ -101,13 +101,12 @@ E_101e4e9f:
     eax = xi_ld8(XI_PTR(unsigned char *, arg2 + (uint8_t)xi_ld32(pnx_sp0 + (-4)) + 0x3cu));
     edx = (uint8_t)xi_ld32(pnx_sp0 + (-4));
 E_101e4eb6:
-    t6 = xi_ld32(XI_PTR(unsigned char *, 0x101e4f80u + eax * 4u));
-    switch (t6 - XI_RD)
+    switch (eax)
     {
-    case 0x101e4ebdu: goto L_101e4ebd;
-    case 0x101e4ec4u: goto L_101e4ec4;
-    case 0x101e4ecbu: goto L_101e4ecb;
-    default: XI_TRAP(0x101e4eb6u, "switch");
+    case 2: goto L_101e4ebd;
+    case 3: goto L_101e4ec4;
+    case 0: case 1: goto L_101e4ecb;
+    default: XI_TRAP(0x1e4eb6u, "switch");
     }
     return 0;
 L_101e4ebd: ;

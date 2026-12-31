@@ -4,7 +4,7 @@
 
 void chat_return_constant_indirect(uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)(&g_10663190);
+    *out_eax = (uintptr_t)(((struct o_10663190 *)&g_10662e98.f_2f8));
     return;
 }
 

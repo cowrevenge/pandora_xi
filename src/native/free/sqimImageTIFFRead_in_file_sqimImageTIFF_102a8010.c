@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "sqimImageTIFFRead_in_file_sqimImageTIFF_102a8010.h"
 #include "SqMem_AllocZeroed_10275d60.h"
+#include "sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF_102a8100.h"
 
 /* not converted yet: sqMemFree */
 #ifdef XI_JUDGE32
@@ -24,6 +25,7 @@ void sqimImageTIFFRead_in_file_sqimImageTIFF(void *self, uintptr_t in_edi, uintp
     uintptr_t a_4;
     a_4 = arg_0x4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
@@ -44,18 +46,18 @@ void sqimImageTIFFRead_in_file_sqimImageTIFF(void *self, uintptr_t in_edi, uintp
     uint32_t t3;
     uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uintptr_t t7;
+    uintptr_t t6;
+    uint32_t t7;
     uintptr_t t8;
     uint32_t t9;
-    t1 = ((struct o_102a8010_5 *)arg_0x4)->f_610 * ((struct o_102a8010_5 *)arg_0x4)->f_62c;
+    t1 = ((struct o_102a8010_5 *)arg_0x4)->f_610 * (uint32_t)((struct o_102a8010_5 *)arg_0x4)->f_62c;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t2 = ((struct o_102a8010_5 *)arg_0x4);
     t3 = ((XI_AT(-40) SqMem_AllocZeroed(t1, 1u, (uintptr_t)(&g_103be434), 0x36cu, 0u, ebx, edi, esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
-    a_4 = t2->f_0;
+    a_4 = (uintptr_t)t2->f_0;
     if (((int32_t)t2->f_604) <= 0)
     {
         ecx = t4;
@@ -84,7 +86,7 @@ L_102a805b:;
     *out_ecx = ecx;
     *out_edx = edx;
     t6 = ((struct o_102a8010_5 *)esi)->f_62c;
-    t7 = XI_CALL_AT(-16, (uintptr_t)c_102a8100, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_102a8010_5 *)esi), (uintptr_t)in_edi, (uintptr_t)in_esi);
+    t7 = (XI_AT(-16) sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF((struct o_102a8100_0 *)((struct o_102a8010_5 *)esi), (uint32_t)edi, &pnx_callee_eax));
     t8 = (*out_ecx);
     t9 = (uint32_t)(*out_edx);
     if (((uint8_t)t7) == 0u)
@@ -94,7 +96,7 @@ L_102a805b:;
         goto L_102a80d3;
     }
     ecx = t8;
-    edi = ((uint32_t)edi) * t6;
+    edi = ((uint32_t)edi) * (uint32_t)t6;
     t10 = arg_0x4;
     *out_eax = t10;
     *out_edx = loc_8;

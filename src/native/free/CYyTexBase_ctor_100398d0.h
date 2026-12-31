@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CYyTexBase_ctor(uintptr_t *param_1);
+void CYyTexBase_ctor(struct o_100398d0_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CYyTexBase_ctor(a0) CYyTexBase_ctor((uintptr_t *)(uintptr_t)(a0))
+#define CYyTexBase_ctor(a0) CYyTexBase_ctor((struct o_100398d0_0 *)(uintptr_t)(a0))
 #endif

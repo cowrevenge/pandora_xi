@@ -1,11 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100156a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100156a0 */
+#define XI_TYPED
 #include "Camera_PickNearestAspect_100156a0.h"
 
-uint32_t Camera_PickNearestAspect(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t Camera_PickNearestAspect(uint32_t *arg4, uint32_t arg1, uint32_t arg2, uint32_t *arg3, uint32_t in_ebp, uintptr_t in_edi, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t al_m4;
+    uintptr_t l_18;
+    uint32_t l_14;
+    struct o_n18006 l_10;
+    struct x_YmMcb l_8;
+    uint32_t l_4;
+    uint32_t al_m4;
     uint32_t al_m8;
     double d1;
     uint32_t eax;
@@ -15,58 +19,60 @@ uint32_t al_m4;
     uint32_t t3;
     double x0;
     double x1;
-    const unsigned char *sp1 = pnx_sp0 + (-8);
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
-    if ((int32_t)arg1 <= 0)
+    void *sp1 = (void *)(&l_8);
+    l_4 = in_ebp;
+    l_14 = in_esi;
+    l_18 = in_edi;
+    if (((int32_t)arg1) <= 0)
     {
         eax = arg1;
         goto L_10015737;
     }
-    if ((int32_t)arg2 <= 0)
+    if (((int32_t)arg2) <= 0)
     {
         eax = arg2;
         goto L_10015737;
     }
-    xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(0xffffffffu));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(0x7fefffffu));
+    *arg3 = 0u;
+    *arg4 = 0u;
+    l_10.f_0_4 = 0xffffffffu;
+    *((uint32_t *)((unsigned char *)&l_10.f_0_8 + 4)) = 0x7fefffffu;
     eax = arg2;
     ecx = 0u;
     edx = 0xffffffffu;
     al_m8 = 0xffffffffu;
     al_m4 = 0x7fefffffu;
-    x0 = xi_fr(pnx_fcw, (double)(int32_t)arg1 / (double)(int32_t)arg2);
-L_100156ea: ;
-    d1 = xi_fr(pnx_fcw, fabs(xi_fr(pnx_fcw, x0 - xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, 0x1034f4a0u + ecx * 8u)) / (double)xi_ldf32(XI_PTR(unsigned char *, 0x1034f4a4u + ecx * 8u))))) / xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, 0x1034f4a0u + ecx * 8u)) / (double)xi_ldf32(XI_PTR(unsigned char *, 0x1034f4a4u + ecx * 8u))));
+    x0 = xi_fr(pnx_fcw, ((double)((int32_t)arg1)) / ((double)((int32_t)arg2)));
+L_100156ea:;
+    d1 = xi_fr(pnx_fcw, fabs(xi_fr(pnx_fcw, x0 - xi_fr(pnx_fcw, ((double)g_1034f4a0.a_0[(int32_t)ecx].f_0) / ((double)((struct o_1034f4a4 *)&g_1034f4a0.a_0[0].p_4)->a_0[(int32_t)ecx].f_0)))) / xi_fr(pnx_fcw, ((double)g_1034f4a0.a_0[(int32_t)ecx].f_0) / ((double)((struct o_1034f4a4 *)&g_1034f4a0.a_0[0].p_4)->a_0[(int32_t)ecx].f_0)));
     if (!(d1 < cow_bits2d(al_m8, al_m4)))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, cow_bits2d(al_m8, al_m4), (*pnx_top), 2u, in_fswx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, cow_bits2d(al_m8, al_m4), (*pnx_top), 2u, in_fswx));
         x1 = d1;
     }
     else
     {
         x1 = d1;
-        xi_stf64(pnx_sp0 + (-16), (double)(x1));
-        t2 = xi_ld32(XI_PTR(unsigned char *, 0x1034f4a0u + ecx * 8u));
-        xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t2));
-        t3 = xi_ld32(XI_PTR(unsigned char *, 0x1034f4a4u + ecx * 8u));
-        xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(t3));
+        l_10.f_0_8 = (double)x1;
+        t2 = *(uint32_t *)&g_1034f4a0.a_0[(int32_t)ecx].f_0;
+        *arg3 = t2;
+        t3 = *(uint32_t *)&((struct o_1034f4a4 *)&g_1034f4a0.a_0[0].p_4)->a_0[(int32_t)ecx].f_0;
+        *arg4 = t3;
         eax = t2;
         edx = ecx;
-        al_m4 = xi_ld32(pnx_sp0 + (-12));
+        al_m4 = *((uint32_t *)((unsigned char *)&l_10.f_0_8 + 4));
     }
-    if ((int32_t)(ecx + 1u) < 6)
+    if (((int32_t)(ecx + 1u)) < 6)
     {
         ecx = ecx + 1u;
-        al_m8 = xi_ld32(pnx_sp0 + (-16));
+        al_m8 = l_10.f_0_4;
         goto L_100156ea;
     }
     return edx;
-L_10015737: ;
+L_10015737:;
     return 0xffffffffu;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Camera_PickNearestAspect(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) Camera_PickNearestAspect((uint32_t *)(uintptr_t)(a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a9), (a10), (a11))

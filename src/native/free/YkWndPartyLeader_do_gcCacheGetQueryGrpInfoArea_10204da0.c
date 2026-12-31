@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10204da0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartyLeader_do_gcCacheGetQueryGrpInfoArea_10204da0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "FFWCaInitQueryGroupInfo_10103f60.h"
 #include "FFWCaSetPartyID_10107640.h"
 #include "TargetMenu_SetText_10150ce0.h"
@@ -9,6 +10,9 @@
 
 uint32_t YkWndPartyLeader_do_gcCacheGetQueryGrpInfoArea(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -89,7 +93,7 @@ E_10204db5:
             t11 = (*out_edx);
             *out_edx = t11;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t12 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xdu, 0x95u);
+            t12 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x95u, 0u, pnx_esp, 0xdu, 0x95u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t13 = (*out_edx);
             *out_edx = t13;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);

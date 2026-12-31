@@ -413,14 +413,13 @@ E_10089886:
     eax = (XI_GLOBAL(uint32_t, 0x10487ec8u)) + 1u;
     ecx = (XI_GLOBAL(uint32_t, 0x10487ec8u));
 E_10089898:
-    t4 = xi_ld32(XI_PTR(unsigned char *, 0x10089e28u + eax * 4u));
-    switch (t4 - XI_RD)
+    switch (eax)
     {
-    case 0x1008989fu: goto L_1008989f;
-    case 0x100898c7u: goto L_100898c7;
-    case 0x100898f5u: goto L_100898f5;
-    case 0x10089aeeu: goto L_10089aee;
-    default: XI_TRAP(0x10089898u, "switch");
+    case 0: goto L_1008989f;
+    case 1: goto L_100898c7;
+    case 2: goto L_100898f5;
+    case 3: goto L_10089aee;
+    default: XI_TRAP(0x089898u, "switch");
     }
     return 0;
 L_1008989f: ;
@@ -1018,7 +1017,7 @@ E_10089d9a:
     t44 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10487ee8u))) + (48));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t44));
     pnx_esp = pnx_sp0_src - 0x18u;
-    (XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_a((uint32_t)(uintptr_t)(self), t44, eax, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_a((uint32_t)(uintptr_t)(self), t44, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)((pnx_esp - 0xcu)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_10089dac:
 L_10089e08: ;
 E_10089e08:
@@ -1104,7 +1103,7 @@ E_10089df7:
     t55 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10487ee8u))) + (48));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t55));
     pnx_esp = pnx_sp0_src - 0x18u;
-    (XiAtelBuff_wraps_fishing_resource_resend_step_shared_step((uint32_t)(uintptr_t)(self), t55, eax, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiAtelBuff_wraps_fishing_resource_resend_step_shared_step((uint32_t)(uintptr_t)(self), t55, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)((pnx_esp - 0xcu)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     goto L_10089e08;
 L_10089e1f: ;
 E_10089e1f:

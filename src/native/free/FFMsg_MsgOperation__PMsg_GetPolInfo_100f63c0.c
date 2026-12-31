@@ -103,14 +103,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x78u);
 E_100f63e3:
     if (arg2 > 3u) goto L_100f64ed;
 E_100f63f3:
-    t5 = xi_ld32(XI_PTR(unsigned char *, 0x100f64fcu + arg2 * 4u));
-    switch (t5 - XI_RD)
+    switch (arg2)
     {
-    case 0x100f63fau: goto L_100f63fa;
-    case 0x100f6407u: goto L_100f6407;
-    case 0x100f6414u: goto L_100f6414;
-    case 0x100f64e0u: goto L_100f64e0;
-    default: XI_TRAP(0x100f63f3u, "switch");
+    case 3: goto L_100f63fa;
+    case 0: goto L_100f6407;
+    case 1: goto L_100f6414;
+    case 2: goto L_100f64e0;
+    default: XI_TRAP(0x0f63f3u, "switch");
     }
     return 0;
 L_100f63fa: ;

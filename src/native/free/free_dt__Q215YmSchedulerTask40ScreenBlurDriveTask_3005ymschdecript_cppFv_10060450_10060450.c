@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cppFv_10060450_10060450.h"
 #include "CMoTask_Destructor_100747c0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 
 uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cppFv_10060450(uint32_t pnx_entry, struct o_10060450_1 *self, uint32_t arg1, uint32_t in_esi, struct o_10060450_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -11,6 +12,7 @@ uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cpp
 #else
     uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_edx = 0u;
     double d3;
     uintptr_t eax = (*out_eax);
     uint32_t ecx;
@@ -86,7 +88,7 @@ E_1006046c:;
         edx = t6;
     E_10060498:;
         *out_edx = edx;
-        XI_CALL_AT(-4, (uintptr_t)c_10028710, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+        Mem_FreeBlockMergeNeighbours(0u, (uintptr_t)self, &pnx_callee_edx);
         t7 = (*out_edx);
         edx = t7;
     }

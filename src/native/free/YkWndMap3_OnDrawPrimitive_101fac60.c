@@ -21,7 +21,7 @@ extern uintptr_t YmMenuShape_ExtraDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t
 #else
 extern void get_font_by_index(uintptr_t, uintptr_t *);
 #endif
-void YkWndMap3_OnDrawPrimitive(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
+void YkWndMap3_OnDrawPrimitive(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_esi, uintptr_t in_fswx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -30,17 +30,17 @@ void YkWndMap3_OnDrawPrimitive(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, u
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     double d5;
-    struct o_n16675 **eax;
+    struct o_n17989 **eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    struct o_n16675 **t1;
+    struct o_n17989 **t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    t1 = (get_font_by_index(1u, out_eax), ((struct o_n16675 **)(*out_eax)));
+    t1 = (get_font_by_index(1u, out_eax), ((struct o_n17989 **)(*out_eax)));
     if (t1 != 0)
     {
         eax = t1;
@@ -49,7 +49,7 @@ void YkWndMap3_OnDrawPrimitive(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, u
         t4 = (*eax)->f_98;
         d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)arg_0xc)) * ((double)g_10329a30)) * ((double)g_10329a18));
         arg_0xc = xi_as_u32((float)((float)d5));
-        if ((xi_fsw(d5, (double)g_1032961c, (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+        if ((xi_fsw(d5, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) != 0u)
         {
             ecx = t3;
             ebx = t4;
@@ -74,4 +74,4 @@ void YkWndMap3_OnDrawPrimitive(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, u
 #undef get_font_by_index
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMap3_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) YkWndMap3_OnDrawPrimitive((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define YkWndMap3_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) YkWndMap3_OnDrawPrimitive((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

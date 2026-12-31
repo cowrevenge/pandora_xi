@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiString_get_language_kind_10156820.h"
 
-void XiString_get_language_kind(struct o_1003b210_v286 *param_1, uintptr_t *out_eax)
+void XiString_get_language_kind(struct o_10156820_0 *param_1, uintptr_t *out_eax)
 {
     uint32_t uVar1;
     if ((param_1->f_4 == 2) || (uVar1 = 3, param_1->f_4 == 3))
@@ -14,4 +14,4 @@ void XiString_get_language_kind(struct o_1003b210_v286 *param_1, uintptr_t *out_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiString_get_language_kind(a0, a1) XiString_get_language_kind((struct o_1003b210_v286 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define XiString_get_language_kind(a0, a1) XiString_get_language_kind((struct o_10156820_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

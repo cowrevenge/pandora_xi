@@ -17,13 +17,13 @@ uint32_t CBaseVideoRenderer_get_FramesDroppedInRenderer(void *self, struct o_102
 L_10260852:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_1020fee0_v12 *)((unsigned char *)arg1 - 100))));
+    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_1020fee0_v10 *)((unsigned char *)arg1 - 100))));
     t1 = (*out_ecx);
     t2 = (uint32_t)(*out_edx);
     t3 = arg1->f_40;
     *arg2 = t3;
     *out_edx = t2;
-    XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_1020fee0_v12 *)((unsigned char *)arg1 - 100))));
+    XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_1020fee0_v10 *)((unsigned char *)arg1 - 100))));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     return 0u;

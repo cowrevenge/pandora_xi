@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020ac30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AddSearchListItem_1020ac30.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "XiStrSnprintf_10153150.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkMsgWinData_AddSystemString_10129e80.h"
 #include "CTkMsgWinData_CTkMsgWinData_AddMsg_10129de0.h"
@@ -12,6 +14,9 @@
 
 uint32_t AddSearchListItem(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xb4u;
 uint32_t eax;
@@ -361,7 +366,7 @@ E_1020acdd:
                     *out_ecx = ecx;
                     *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa0u);
-                    t16 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x6bu);
+                    t16 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x6bu, 0u, pnx_esp, 7u, 0x6bu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                     t17 = (*out_ecx);
                     t18 = (*out_edx);
                     eax = t16;
@@ -415,7 +420,7 @@ E_1020ad1e:
                     *out_edx = t19;
                     t20 = (XI_GLOBAL(uint32_t, 0x106644f0u));
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa0u);
-                    t21 = pnx_gcall_at(pnx_esp, 0x10153150u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), 0x80u, 0xau, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t19));
+                    t21 = XiStrSnprintf(ecx, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x80u, 0xau, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, 0u, 0u, 0u, pnx_esp, &pnx_callee_edx);
                     t22 = (*out_edx);
                     eax = t21;
                     edx = t22;
@@ -476,7 +481,7 @@ E_1020ac7a:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa0u);
-        t7 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 7u, 0x65u);
+        t7 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x65u, 0u, pnx_esp, 7u, 0x65u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t8 = (*out_edx);
         eax = t7;
         edx = t8;

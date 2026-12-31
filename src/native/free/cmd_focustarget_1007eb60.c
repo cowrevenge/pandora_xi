@@ -2,7 +2,6 @@
 #define XI_TYPED
 #include "cmd_focustarget_1007eb60.h"
 #include "CTkInputCtrl_CTkInputCtrl_get_ptr_isJustMove_10159370.h"
-#include "CTkInputCtrl_fn_10159340_10159340.h"
 
 /* not converted yet: SeekIdByString */
 #ifdef XI_JUDGE32
@@ -39,6 +38,18 @@ extern uintptr_t cmd_do_gcGroupLookStart(uintptr_t, uintptr_t, uintptr_t, uintpt
 #else
 extern uintptr_t CTkInputCtrl_fn_10159260(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkInputCtrl_fn_10159260(sp, ...) (CTkInputCtrl_fn_10159260)(__VA_ARGS__)
+#endif
+/* not converted yet: CTkInputCtrl_fn_10159340 */
+#ifdef XI_JUDGE32
+#include "CTkInputCtrl_fn_10159340_10159340.h"
+#ifdef XI_STACK
+#define CTkInputCtrl_fn_10159340(sp, a0, a2) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10159340)((struct CTkInputCtrl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2)))
+#else
+#define CTkInputCtrl_fn_10159340(sp, a0, a2) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10159340)((struct CTkInputCtrl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2)))
+#endif
+#else
+extern uintptr_t CTkInputCtrl_fn_10159340(uintptr_t, uintptr_t *);
+#define CTkInputCtrl_fn_10159340(sp, ...) (CTkInputCtrl_fn_10159340)(__VA_ARGS__)
 #endif
 uint32_t cmd_focustarget(uint32_t pnx_entry, uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
@@ -171,7 +182,7 @@ E_1007ebab:;
     }
 E_1007ebb1:;
     *out_edx = edx;
-    (XI_AT(-20) CTkInputCtrl_fn_10159340((struct o_10159260_1 *)g_1057876c, out_eax));
+    ((uint32_t)CTkInputCtrl_fn_10159340(-20, g_1057876c, out_eax));
     t11 = (*out_edx);
     *out_edx = t11;
     return arg3;
@@ -211,6 +222,7 @@ E_1007ebf9:;
 #undef SeekIdByString
 #undef cmd_do_gcGroupLookStart
 #undef CTkInputCtrl_fn_10159260
+#undef CTkInputCtrl_fn_10159340
 #undef l_10
 #undef l_14
 #undef l_18

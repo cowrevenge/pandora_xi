@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkWndClinkItemMenu1A_OnKeyDown(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, struct o_100bdc50_v229 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi);
+void YkWndClinkItemMenu1A_OnKeyDown(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, struct o_100e5e80_8 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndClinkItemMenu1A_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) YkWndClinkItemMenu1A_OnKeyDown(((a0) == 0x101e5efbu ? 1u : (a0) == 0x101e5f06u ? 2u : (a0) == 0x101e5f15u ? 3u : (a0) == 0x101e5f3cu ? 4u : (a0) == 0x101e5f5eu ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_100bdc50_v229 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define YkWndClinkItemMenu1A_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) YkWndClinkItemMenu1A_OnKeyDown(((a0) == 0x101e5efbu ? 1u : (a0) == 0x101e5f06u ? 2u : (a0) == 0x101e5f15u ? 3u : (a0) == 0x101e5f3cu ? 4u : (a0) == 0x101e5f5eu ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_100e5e80_8 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
 #endif

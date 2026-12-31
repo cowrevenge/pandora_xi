@@ -15,7 +15,7 @@ void Chn_do_sqmoMotionDispatchByType_shared_step_wrapper(uint32_t param_1, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step(0u, 0u, (*out_edx), (*out_ecx), (*out_ecx), &pnx_callee_ecx, out_edx);
+    uVar1 = Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step(0u, param_3, (*out_edx), (*out_edx), (*out_ecx), &pnx_callee_ecx, out_edx);
       (Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, param_1), uVar1, param_3, 0u, (pnx_sp0_src - 0x14u), &pnx_callee_ecx, out_edx), 0u);
       return;
 /* COW_LIFTED END */

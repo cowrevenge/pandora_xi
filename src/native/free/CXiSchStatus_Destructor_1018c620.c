@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018c620.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSchStatus_Destructor_1018c620.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "CXiSchStatus_GetCaster_1018c940.h"
 #include "CXiSchStatus_PutMessage_1018c810.h"
 #include "CXiSchStatus_fn_1018ca20_1018ca20.h"
@@ -9,6 +10,7 @@
 
 uint32_t CXiSchStatus_Destructor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
 
@@ -113,7 +115,7 @@ L_1018c664: ;
             t14 = (*out_ecx);
             t15 = (*out_edx);
             *out_edx = t15;
-            t16 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
+            t16 = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, edi, &pnx_callee_edx);
             t17 = (*out_edx);
             xi_st32(self + (12), (uint32_t)(0u));
             eax = t16;

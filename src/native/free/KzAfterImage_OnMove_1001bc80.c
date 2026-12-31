@@ -435,7 +435,7 @@ E_1001be49:
         t30 = xi_ld32(pnx_sp0 + (-164));
         xi_st32(pnx_sp0 + (-196), (uint32_t)(t30));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
-        BSplineFunc(t30, t29, t28, t27, t27, pnx_st, pnx_top, 0u);
+        BSplineFunc(t30, t30, t29, t28, t27, pnx_st, pnx_top, 0u);
         d31 = xi_fpop(pnx_st, pnx_top);
         edi = t30;
         x0 = d31;
@@ -449,7 +449,7 @@ E_1001be68:
         xi_st32(pnx_sp0 + (-208), (uint32_t)(t34));
         xi_st32(pnx_sp0 + (-212), (uint32_t)(edi));
         pnx_esp = pnx_sp0_src - 0xc4u;
-        BSplineFunc(edi, t34, t33, t32, t32, pnx_st, pnx_top, 0u);
+        BSplineFunc(edi, edi, t34, t33, t32, pnx_st, pnx_top, 0u);
         d35 = xi_fpop(pnx_st, pnx_top);
         x0 = d35;
 E_1001be87:
@@ -462,7 +462,7 @@ E_1001be87:
         xi_st32(pnx_sp0 + (-224), (uint32_t)(t38));
         xi_st32(pnx_sp0 + (-228), (uint32_t)(edi));
         pnx_esp = pnx_sp0_src - 0xd4u;
-        BSplineFunc(edi, t38, t37, t36, t36, pnx_st, pnx_top, 0u);
+        BSplineFunc(edi, edi, t38, t37, t36, pnx_st, pnx_top, 0u);
         d39 = xi_fpop(pnx_st, pnx_top);
         x0 = d39;
 E_1001bea6:
@@ -475,7 +475,7 @@ E_1001bea6:
         xi_st32(pnx_sp0 + (-240), (uint32_t)(t42));
         xi_st32(pnx_sp0 + (-244), (uint32_t)(edi));
         pnx_esp = pnx_sp0_src - 0xe4u;
-        BSplineFunc(edi, t42, t41, t40, t40, pnx_st, pnx_top, 0u);
+        BSplineFunc(edi, edi, t42, t41, t40, pnx_st, pnx_top, 0u);
         d43 = xi_fpop(pnx_st, pnx_top);
         x0 = d43;
 E_1001bec8:
@@ -488,7 +488,7 @@ E_1001bec8:
         xi_st32(pnx_sp0 + (-192), (uint32_t)(t46));
         xi_st32(pnx_sp0 + (-196), (uint32_t)(edi));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
-        BSplineFunc(edi, t46, t45, t44, t44, pnx_st, pnx_top, 0u);
+        BSplineFunc(edi, edi, t46, t45, t44, pnx_st, pnx_top, 0u);
         d47 = xi_fpop(pnx_st, pnx_top);
         x0 = d47;
 E_1001beea:
@@ -501,7 +501,7 @@ E_1001beea:
         xi_st32(pnx_sp0 + (-208), (uint32_t)(t50));
         xi_st32(pnx_sp0 + (-212), (uint32_t)(edi));
         pnx_esp = pnx_sp0_src - 0xc4u;
-        BSplineFunc(edi, t50, t49, t48, t48, pnx_st, pnx_top, 0u);
+        BSplineFunc(edi, edi, t50, t49, t48, pnx_st, pnx_top, 0u);
         d51 = xi_fpop(pnx_st, pnx_top);
         x0 = d51;
 E_1001bf09:

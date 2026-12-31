@@ -9,7 +9,7 @@ void fopen_wrapper(uint32_t *param_1, uintptr_t param_2, uintptr_t *out_eax, uin
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_2;
     uint32_t uVar1;
-    uVar1 = ((XI_AT(-16) fn_1031201e(param_2, (uintptr_t)(&g_1034f7fc), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    uVar1 = ((XI_AT(-16) fn_1031201e(param_2, (uintptr_t)(((struct o_1034f7fc *)&g_1034f7e0.f_1c)), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     *param_1 = uVar1;
     *out_eax = (uintptr_t)param_1;
     return;

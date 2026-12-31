@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102323d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_102323d0.h"
+#include "MenuPanelsSubD_do_roe_get_timed_record_id_10231140.h"
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 #include "MenuPanelsSubC_do_GetTableEntry_10233190.h"
 #include "MenuPanelsSubC_do_ctor_10233130.h"
@@ -12,6 +13,9 @@
 
 void MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -118,7 +122,7 @@ L_10232475: ;
         *out_ecx = t6;
         *out_edx = t7;
         pnx_esp = pnx_sp0_src - 0x2b4u;
-        t8 = pnx_gcall_at(pnx_esp, 0x10231140u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(esi), 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-700))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-696))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-692))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-688))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-684))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-680))));
+        t8 = (MenuPanelsSubD_do_roe_get_timed_record_id(edi, esi, 0u, in_ebp, (*out_ebx), edi, esi, in_of, in_pf, in_sf, in_zf, pnx_esp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t9 = (*out_ecx);
         t10 = (*out_edx);
         xi_st32(pnx_sp0 + (-716), (uint32_t)(edi));

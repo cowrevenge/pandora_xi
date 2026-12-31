@@ -120,7 +120,7 @@ E_102e74a1:
 L_102e74dc: ;
 E_102e74dc:
     sp2 = ebp;
-    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x102e74deu, "returns from another frame");
+    if (sp2 + 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x2e74deu, "returns from another frame");
     *out_edi = loc_18;
     *out_ebp = xi_ld32(XI_PTR(unsigned char *, sp2) + (0));
     *out_edx = edx;

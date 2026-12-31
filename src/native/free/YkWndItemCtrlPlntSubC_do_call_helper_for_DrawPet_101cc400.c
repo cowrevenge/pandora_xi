@@ -10,14 +10,14 @@ uintptr_t YkWndItemCtrlPlntSubC_do_call_helper_for_DrawPet(void *self, uintptr_t
     uint32_t cf;
     uintptr_t eax;
     uintptr_t ebx;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edx;
     uintptr_t esi;
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
@@ -35,7 +35,7 @@ uintptr_t YkWndItemCtrlPlntSubC_do_call_helper_for_DrawPet(void *self, uintptr_t
     return (uint32_t)eax & 0xffffff00u;
 L_101cc410:;
     t4 = (gcZoneDebugErrPrintFlgGet(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
-    t5 = (uint32_t)(*out_ecx);
+    t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     if (t4 != 0)
     {
@@ -62,10 +62,10 @@ L_101cc433:;
         cf = ((struct o_100024f0_v25 *)eax)->f_0 < ((struct o_100024f0_v25 *)esi)->f_0;
         goto L_101cc461;
     }
-    ecx = (ecx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
     edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
     ebx = ((uint32_t)ebx & 0xffffff00u) | ((struct o_100024f0_v25 *)esi)->f_0;
-    if (((uint8_t)ecx) == 0u)
+    if (((uint8_t)((uint32_t)ecx)) == 0u)
     {
         goto L_101cc457;
     }
@@ -74,7 +74,7 @@ L_101cc433:;
         cf = ((struct o_100024f0_v25 *)eax)->f_1 < ((struct o_100024f0_v25 *)esi)->f_1;
         goto L_101cc461;
     }
-    ecx = (ecx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
     edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
     ebx = (((uint32_t)ebx) & 0xffffff00u) | ((struct o_100024f0_v25 *)esi)->f_1;
     if (((uint8_t)ecx) != 0u)

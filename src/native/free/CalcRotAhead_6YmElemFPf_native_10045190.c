@@ -631,7 +631,7 @@ E_10045400:
         t66 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
         t67 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
         pnx_esp = pnx_sp0_src - 0x50u;
-    t68 = (uint32_t)(uintptr_t)(YmGenerater_MakeRefMatrix((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-60))), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)));
+    t68 = (uint32_t)(uintptr_t)(YmGenerater_MakeRefMatrix(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)));
         t69 = (*out_edx);
         eax = t68;
         edx = t69;
@@ -683,7 +683,7 @@ E_10045470:
         t81 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
         t82 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
         pnx_esp = pnx_sp0_src - 0x54u;
-    t83 = (uint32_t)(uintptr_t)(YmGenerater_MakeRefMatrix((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-52))), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)));
+    t83 = (uint32_t)(uintptr_t)(YmGenerater_MakeRefMatrix(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)));
         t84 = (*out_edx);
         eax = t83;
         edx = t84;

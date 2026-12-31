@@ -36,13 +36,13 @@ uint32_t KaMenuAbilitySort_OnKeyDown(struct o_10225b30_0 *self, uintptr_t in_df,
     {
         goto L_10225b79;
     }
-    if ((((uint32_t)eax * 8u) + self->f_20) == 0u)
+    if ((((uint32_t)eax * 8u) + (uint32_t)self->f_20) == 0u)
     {
-        eax = ((uint32_t)eax * 8u) + self->f_20;
+        eax = ((uint32_t)eax * 8u) + (uint32_t)self->f_20;
         goto L_10225b79;
     }
-    eax = ((uint32_t)eax * 8u) + self->f_20;
-    ecx = self->f_20;
+    eax = ((uint32_t)eax * 8u) + (uint32_t)self->f_20;
+    ecx = (uint32_t)self->f_20;
     t1 = *((uint32_t *)eax);
     edi = ((uint32_t)edx + ((*((uint32_t *)eax)) * 0x20u)) + 0xcu;
     eax = 0u;

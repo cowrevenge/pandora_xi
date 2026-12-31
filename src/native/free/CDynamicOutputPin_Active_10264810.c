@@ -6,7 +6,7 @@
 uintptr_t CDynamicOutputPin_Active(struct o_10264810_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_1002b390_1 **eax;
+    struct o_10028cd0_v254 **eax;
     uint32_t ecx;
     uintptr_t t1;
     uint32_t t2;
@@ -22,7 +22,7 @@ uintptr_t CDynamicOutputPin_Active(struct o_10264810_0 *self, uint32_t in_edx, u
     ecx = self->f_d4;
     *out_eax = (uintptr_t)eax;
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(0, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
+    t1 = XI_CALL_AT(0, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return (XI_AT(-4) CBaseOutputPin_Active(0u, (struct o_10263240_1 *)self, out_eax));

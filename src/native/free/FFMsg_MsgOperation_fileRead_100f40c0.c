@@ -76,14 +76,13 @@ E_100f40c0:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
     if (arg1 > 3u) goto L_100f4230;
 E_100f40d0:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x100f423cu + arg1 * 4u));
-    switch (t1 - XI_RD)
+    switch (arg1)
     {
-    case 0x100f40d7u: goto L_100f40d7;
-    case 0x100f40e0u: goto L_100f40e0;
-    case 0x100f4125u: goto L_100f4125;
-    case 0x100f420au: goto L_100f420a;
-    default: XI_TRAP(0x100f40d0u, "switch");
+    case 3: goto L_100f40d7;
+    case 0: goto L_100f40e0;
+    case 1: goto L_100f4125;
+    case 2: goto L_100f420a;
+    default: XI_TRAP(0x0f40d0u, "switch");
     }
     return 0;
 L_100f40d7: ;

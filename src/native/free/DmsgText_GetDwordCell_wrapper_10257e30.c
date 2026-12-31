@@ -7,7 +7,7 @@ uintptr_t DmsgText_GetDwordCell_wrapper(struct o_10226390_0 *arg0, uintptr_t arg
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    uintptr_t eax = DmsgText_GetDwordCell(arg0, arg1, arg2, &pnx_callee_ecx, &pnx_callee_edx);
+    uintptr_t eax = DmsgText_GetDwordCell((struct o_10257940_0 *)arg0, arg1, arg2, &pnx_callee_ecx, &pnx_callee_edx);
     *out_edx = pnx_callee_edx;
     return eax;
     return eax;

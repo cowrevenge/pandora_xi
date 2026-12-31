@@ -14,7 +14,7 @@
 extern void ErrorReport_Begin(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define ErrorReport_Begin(sp, ...) (ErrorReport_Begin)(__VA_ARGS__)
 #endif
-uint32_t YkCommon_BeginCapture(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax)
+uint32_t YkCommon_BeginCapture(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -43,4 +43,4 @@ E_101cb78c:;
 #undef ErrorReport_Begin
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkCommon_BeginCapture(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) YkCommon_BeginCapture(((a0) == 0x101cb78cu ? 1u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7)))
+#define YkCommon_BeginCapture(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) YkCommon_BeginCapture(((a0) == 0x101cb78cu ? 1u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7)))

@@ -1,133 +1,69 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10106eb0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10106eb0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFWCaDecodeReplyUserMessageInfo_10106eb0.h"
 
-uintptr_t FFWCaDecodeReplyUserMessageInfo(uint32_t pnx_entry, uint32_t arg2, struct o_10106eb0_2 *arg3, uint32_t in_df, struct o_10024a70_8 *in_eax, uint32_t in_ecx, uint32_t in_edi, struct o_10001e70_v183 *in_esi, uintptr_t arg_0x4, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
+uint32_t FFWCaDecodeReplyUserMessageInfo(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
-    uintptr_t eax;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+uint32_t eax;
     uint32_t ecx;
-    uintptr_t edi;
-    uintptr_t esi;
-    uintptr_t t1;
+    uint32_t edi;
+    uint32_t esi;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
+    ;
     switch (pnx_entry)
     {
-        case 1:
-            eax = (uintptr_t)in_eax;
-            ecx = in_ecx;
-            esi = (uintptr_t)in_esi;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
-            goto E_10106ec9;
-        case 2:
-            eax = (uintptr_t)in_eax;
-            ecx = in_ecx;
-            esi = (uintptr_t)in_esi;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
-            goto E_10106ee1;
-        case 3:
-            eax = (uintptr_t)in_eax;
-            ecx = in_ecx;
-            esi = (uintptr_t)in_esi;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
-            goto E_10106ee8;
-        case 4:
-            eax = (uintptr_t)in_eax;
-            ecx = in_ecx;
-            esi = (uintptr_t)in_esi;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
-            goto E_10106ef9;
-        case 5:
-            eax = (uintptr_t)in_eax;
-            ecx = in_ecx;
-            esi = (uintptr_t)in_esi;
-            edi = in_edi;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
-            goto E_10106f12;
-        case 6:
-            eax = (uintptr_t)in_eax;
-            ecx = in_ecx;
-            esi = (uintptr_t)in_esi;
-            edi = in_edi;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
-            goto E_10106f14;
-        default:
-            break;
+    case 0x10106ec9u: eax = in_eax; ecx = in_ecx; esi = in_esi; *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10106ec9;
+    case 0x10106ee1u: eax = in_eax; ecx = in_ecx; esi = in_esi; *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10106ee1;
+    case 0x10106ee8u: eax = in_eax; ecx = in_ecx; esi = in_esi; *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10106ee8;
+    case 0x10106ef9u: eax = in_eax; ecx = in_ecx; esi = in_esi; *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10106ef9;
+    case 0x10106f12u: eax = in_eax; ecx = in_ecx; esi = in_esi; edi = in_edi; *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10106f12;
+    case 0x10106f14u: eax = in_eax; ecx = in_ecx; esi = in_esi; edi = in_edi; *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10106f14;
+    default: break;
     }
-E_10106eb0:;
+E_10106eb0:
     t1 = arg_0x4;
-    arg3->f_4 = (uint8_t)0u;
-    if ((uint32_t)t1 >= arg2)
+    xi_st8(XI_PTR(unsigned char *, arg3) + (4), (uint8_t)(0u));
+    if (t1 >= arg2)
     {
         eax = t1;
         goto L_10106f14;
     }
     eax = t1;
-E_10106ec9:;
-    arg3->f_0 = ((struct o_10106eb0_v27 *)eax)->f_0;
-    t2 = ((struct o_10106eb0_v27 *)eax)->f_4;
+E_10106ec9:
+    xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
+    t2 = xi_ld16(XI_PTR(unsigned char *, eax) + (4));
     arg_0x4 = (uint32_t)((uint16_t)t2);
-    if (((uint16_t)t2) <= 0x80u)
+    if ((uint16_t)t2 <= 0x80u)
     {
-        esi = (uintptr_t)(&((struct o_10106eb0_v27 *)eax)->p_6);
+        esi = eax + 6u;
     }
     else
     {
-        esi = (uintptr_t)(&((struct o_10106eb0_v27 *)eax)->p_6);
-    E_10106ee1:;
-        arg_0x4 = 0x80u;
+        esi = eax + 6u;
+E_10106ee1:
+        arg_0x4 = (uint32_t)(0x80u);
     }
-E_10106ee8:;
-    if (((uint32_t)esi + ((uint16_t)arg_0x4)) > arg2)
-    {
-        goto L_10106f12;
-    }
-    eax = (uint32_t)esi + ((uint16_t)arg_0x4);
+E_10106ee8:
+    if (esi + (uint16_t)arg_0x4 > arg2) goto L_10106f12;
+    eax = esi + (uint16_t)arg_0x4;
     ecx = (uint16_t)arg_0x4;
-E_10106ef9:;
+E_10106ef9:
     t3 = ecx;
-    edi = (uintptr_t)(&arg3->f_4);
+    edi = arg3 + 4u;
     ecx = t3 >> 2u;
-    while (ecx)
-    {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
-        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
-        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-        ecx--;
-    }
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     ecx = t3 & 3u;
-    while (ecx)
-    {
-        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
-        esi = (uint32_t)esi + (in_df ? (-1) : 1u);
-        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
-        ecx--;
-    }
-    arg3->f_83 = (uint8_t)0u;
+    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
+    xi_st8(XI_PTR(unsigned char *, arg3) + (131), (uint8_t)(0u));
     return eax;
-L_10106f12:;
-E_10106f12:;
+L_10106f12: ;
+E_10106f12:
     eax = esi;
-L_10106f14:;
-E_10106f14:;
+L_10106f14: ;
+E_10106f14:
     return eax;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaDecodeReplyUserMessageInfo(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)FFWCaDecodeReplyUserMessageInfo(((a0) == 0x10106ec9u ? 1u : (a0) == 0x10106ee1u ? 2u : (a0) == 0x10106ee8u ? 3u : (a0) == 0x10106ef9u ? 4u : (a0) == 0x10106f12u ? 5u : (a0) == 0x10106f14u ? 6u : 0u), (a1), (struct o_10106eb0_2 *)(uintptr_t)(a2), (a3), (struct o_10024a70_8 *)(uintptr_t)(a4), (a5), (a6), (struct o_10001e70_v183 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

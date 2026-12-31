@@ -140,15 +140,14 @@ E_102392ab:
     eax = xi_ld32(self + (24)) - 0xbu;
     ecx = xi_ld32(self + (24));
 E_102392ba:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10239444u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x102392c1u: goto L_102392c1;
-    case 0x102392d8u: goto L_102392d8;
-    case 0x10239329u: goto L_10239329;
-    case 0x1023934du: goto L_1023934d;
-    case 0x10239435u: goto L_10239435;
-    default: XI_TRAP(0x102392bau, "switch");
+    case 0: goto L_102392c1;
+    case 1: goto L_102392d8;
+    case 2: goto L_10239329;
+    case 3: goto L_1023934d;
+    case 4: goto L_10239435;
+    default: XI_TRAP(0x2392bau, "switch");
     }
     return 0;
 L_1023928a: ;
@@ -272,17 +271,16 @@ E_10239376:
     eax = xi_ld32(self + (24));
     ecx = xi_ld32(self + (24)) - 0xbu;
 E_10239385:
-    t15 = xi_ld32(XI_PTR(unsigned char *, 0x10239458u + ecx * 4u));
-    switch (t15 - XI_RD)
+    switch (ecx)
     {
-    case 0x1023931fu: edx = in_edx; goto L_1023931f;
-    case 0x1023938cu: goto L_1023938c;
-    case 0x102393b8u: goto L_102393b8;
-    case 0x102393cdu: goto L_102393cd;
-    case 0x102393fau: goto L_102393fa;
-    case 0x1023941fu: goto L_1023941f;
-    case 0x10239435u: goto L_10239435;
-    default: XI_TRAP(0x10239385u, "switch");
+    case 2: case 4: edx = in_edx; goto L_1023931f;
+    case 0: goto L_1023938c;
+    case 1: goto L_102393b8;
+    case 3: goto L_102393cd;
+    case 5: goto L_102393fa;
+    case 6: goto L_1023941f;
+    case 7: goto L_10239435;
+    default: XI_TRAP(0x239385u, "switch");
     }
     return 0;
 L_1023938c: ;

@@ -132,15 +132,14 @@ E_1028ab87:
     if (xi_ld32(XI_PTR(unsigned char *, ecx) + (2464)) - 1u > 5u) goto L_1028abc3;
     eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (2464)) - 1u;
 E_1028ab95:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1028afe4u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x1028ab9cu: goto L_1028ab9c;
-    case 0x1028abaau: goto L_1028abaa;
-    case 0x1028abaeu: goto L_1028abae;
-    case 0x1028abb3u: goto L_1028abb3;
-    case 0x1028abbeu: goto L_1028abbe;
-    default: XI_TRAP(0x1028ab95u, "switch");
+    case 3: goto L_1028ab9c;
+    case 0: goto L_1028abaa;
+    case 4: case 5: goto L_1028abae;
+    case 1: goto L_1028abb3;
+    case 2: goto L_1028abbe;
+    default: XI_TRAP(0x28ab95u, "switch");
     }
     return (uint32_t)(eax);
 L_1028ab9c: ;

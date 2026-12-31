@@ -467,25 +467,24 @@ E_101b5d10:
     xi_st8(self + (61218), (uint8_t)(0u));
     if ((uint8_t)arg1 - 8u > 0x64u) goto L_101b6751;
 E_101b5d37:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x101b6764u + xi_ld8(XI_PTR(unsigned char *, 0x101b67a0u + (uint8_t)arg1 - 8u)) * 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)((uint8_t)arg1 - 8u))
     {
-    case 0x101b5d46u: goto L_101b5d46;
-    case 0x101b5e9au: goto L_101b5e9a;
-    case 0x101b5fdau: goto L_101b5fda;
-    case 0x101b6039u: goto L_101b6039;
-    case 0x101b60c4u: goto L_101b60c4;
-    case 0x101b626bu: goto L_101b626b;
-    case 0x101b6303u: goto L_101b6303;
-    case 0x101b63b8u: goto L_101b63b8;
-    case 0x101b6495u: goto L_101b6495;
-    case 0x101b6572u: goto L_101b6572;
-    case 0x101b6624u: goto L_101b6624;
-    case 0x101b66ecu: goto L_101b66ec;
-    case 0x101b6704u: goto L_101b6704;
-    case 0x101b671cu: goto L_101b671c;
-    case 0x101b6751u: goto L_101b6751;
-    default: XI_TRAP(0x101b5d3fu, "switch");
+    case 0: goto L_101b5fda;
+    case 1: case 11: goto L_101b5d46;
+    case 5: case 100: goto L_101b5e9a;
+    case 19: goto L_101b60c4;
+    case 24: goto L_101b671c;
+    case 25: goto L_101b6704;
+    case 26: goto L_101b66ec;
+    case 27: goto L_101b6624;
+    case 28: goto L_101b6572;
+    case 29: goto L_101b63b8;
+    case 30: goto L_101b626b;
+    case 31: goto L_101b6495;
+    case 32: goto L_101b6303;
+    case 38: goto L_101b6039;
+    case 2: case 3: case 4: case 6: case 7: case 8: case 9: case 10: case 12: case 13: case 14: case 15: case 16: case 17: case 18: case 20: case 21: case 22: case 23: case 33: case 34: case 35: case 36: case 37: case 39: case 40: case 41: case 42: case 43: case 44: case 45: case 46: case 47: case 48: case 49: case 50: case 51: case 52: case 53: case 54: case 55: case 56: case 57: case 58: case 59: case 60: case 61: case 62: case 63: case 64: case 65: case 66: case 67: case 68: case 69: case 70: case 71: case 72: case 73: case 74: case 75: case 76: case 77: case 78: case 79: case 80: case 81: case 82: case 83: case 84: case 85: case 86: case 87: case 88: case 89: case 90: case 91: case 92: case 93: case 94: case 95: case 96: case 97: case 98: case 99: goto L_101b6751;
+    default: XI_TRAP(0x1b5d3fu, "switch");
     }
     return 0;
 L_101b5d46: ;

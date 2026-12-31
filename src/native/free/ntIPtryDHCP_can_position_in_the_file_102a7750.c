@@ -119,12 +119,11 @@ L_102a780e: ;
         }
     }
     if (arg3 - 1u > 0xbu) goto L_102a77f8;
-    t14 = xi_ld32(XI_PTR(unsigned char *, 0x102a784cu + arg3 * 4u - 4u));
-    switch (t14 - XI_RD)
+    switch (arg3 - 1u)
     {
-    case 0x102a77e2u: goto L_102a77e2;
-    case 0x102a782fu: goto L_102a782f;
-    default: XI_TRAP(0x102a7828u, "switch");
+    case 2: case 4: case 5: case 7: case 9: case 11: goto L_102a77e2;
+    case 0: case 1: case 3: case 6: case 8: case 10: goto L_102a782f;
+    default: XI_TRAP(0x2a7828u, "switch");
     }
     return;
 L_102a782f: ;

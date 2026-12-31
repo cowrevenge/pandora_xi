@@ -16,7 +16,7 @@
 extern uintptr_t menu_do_Draw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_do_Draw(sp, ...) (menu_do_Draw)(__VA_ARGS__)
 #endif
-uint32_t game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(struct o_10212050_0 *self, struct o_10023290_v29 *arg1, uintptr_t *arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(struct o_10212050_0 *self, struct o_10003640_1 *arg1, struct o_1010de90_v453 *arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -27,7 +27,7 @@ uint32_t game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n17130 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10211f00_v102 *)(uintptr_t)(xi_my + (-16)))
 #else
     uintptr_t l_2c;
     uintptr_t l_28;
@@ -36,7 +36,7 @@ uint32_t game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(
     uintptr_t l_1c;
     uintptr_t l_18;
     uintptr_t l_14;
-    struct o_n17130 l_10;
+    struct o_10211f00_v102 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -46,7 +46,7 @@ uint32_t game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    struct o_100030c0_v5 *t1;
+    struct o_100030c0_v14 *t1;
     uint32_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -78,7 +78,7 @@ uint32_t game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(
     l_28 = eax;
     *out_eax = eax;
     *out_edx = (uint32_t)edx;
-    t4 = (uint32_t)((uint32_t)((XI_AT(-40) YkBuffer_wraps_mojishadow_do_next_char_to_sq((struct o_10004f10_18 *)eax, arg1, (struct o_10211ec0_2 *)arg2, in_ebp, (*out_ebx), (*out_edi), (*out_esi), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), 0u));
+    t4 = (uint32_t)((uint32_t)((XI_AT(-40) YkBuffer_wraps_mojishadow_do_next_char_to_sq((struct o_10018a50_v5 *)eax, arg1, arg2, in_ebp, (*out_ebx), (*out_edi), (*out_esi), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), 0u));
     t5 = (*out_edx);
     if (((uint8_t)t4) == 0u)
     {
@@ -146,4 +146,4 @@ L_102120ec:;
 #undef l_2c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step((struct o_10212050_0 *)(uintptr_t)(a0), (struct o_10023290_v29 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step((struct o_10212050_0 *)(uintptr_t)(a0), (struct o_10003640_1 *)(uintptr_t)(a1), (struct o_1010de90_v453 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

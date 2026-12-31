@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "XiSkeletonActor_XiSkeletonActor_release_last_resource_ref_100d13b0.h"
 #include "List_GetTail_1002c7c0.h"
-
-/* not converted yet: YmResource_fn_10071060 */
-#ifdef XI_JUDGE32
 #include "YmResource_fn_10071060_10071060.h"
-#ifdef XI_STACK
-#define YmResource_fn_10071060(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(YmResource_fn_10071060)((struct YmResource *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
-#else
-#define YmResource_fn_10071060(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(YmResource_fn_10071060)((struct YmResource *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t YmResource_fn_10071060(uintptr_t, uintptr_t, uintptr_t *);
-#define YmResource_fn_10071060(sp, ...) (YmResource_fn_10071060)(__VA_ARGS__)
-#endif
+
 uint32_t XiSkeletonActor_XiSkeletonActor_release_last_resource_ref(struct o_100d13b0_0 *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -68,7 +57,7 @@ L_100d13c7:;
         goto L_100d13f2;
     }
     *out_edx = edx;
-    t5 = YmResource_fn_10071060(-12, (uintptr_t)(a_4), edx, out_edx);
+    t5 = YmResource_fn_10071060(a_4, edx, out_edx);
     t6 = (*out_edx);
     if (((uint8_t)t5) == 0u)
     {
@@ -93,7 +82,6 @@ L_100d13f2:;
     return (uint32_t)eax;
 }
 
-#undef YmResource_fn_10071060
 #undef a_4
 #undef l_4
 #undef l_8

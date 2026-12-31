@@ -4,5 +4,5 @@
 #include "objects64.h"
 void XiEvent_set_work_wrapper(uintptr_t param_1, uintptr_t param_2, struct o_100af7e0_2 *in_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiEvent_set_work_wrapper(a0, a1, a2, a3, a4, a5) XiEvent_set_work_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100af7e0_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define XiEvent_set_work_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiEvent_set_work_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100af7e0_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
 #endif

@@ -77,7 +77,7 @@ L_1012fbbb: ;
     case 0x1012fc1cu: goto L_1012fc1c;
     case 0x1012fc38u: goto L_1012fc38;
     case 0x1012fc54u: goto L_1012fc54;
-    default: XI_TRAP(0x1012fc15u, "switch");
+    default: XI_TRAP(0x12fc15u, "switch");
     }
     return;
 L_1012fc1c: ;

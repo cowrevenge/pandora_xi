@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a2720 */
 #define XI_TYPED
 #include "send_0x11D_jump_100a2720.h"
+#include "enQueSet_100ddd20.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
 /* not converted yet: gcZoneSendQueSearch */
@@ -12,7 +13,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 uintptr_t send_0x11D_jump(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -23,12 +24,12 @@ uintptr_t send_0x11D_jump(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintp
     uintptr_t t3;
     struct o_10088270_v18 *t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
     uintptr_t t8;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch(0x11du, 0u, 0u, 0u, 0u, 0u, edx, edx, 0x11du, &pnx_callee_eax, out_ecx, out_edx, 0x11du, 0x11du, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x11du, &pnx_callee_eax, out_ecx, out_edx, 0x11du, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -46,8 +47,8 @@ uintptr_t send_0x11D_jump(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintp
     t6 = t4->f_78;
     ((struct o_100a2720_v11 *)esi)->f_4 = t6;
     t7 = t4->f_74;
-    ((struct o_100a2720_v11 *)esi)->f_8 = (uint16_t)((uint16_t)t7);
-    t8 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)0xcu, (uintptr_t)0u);
+    ((struct o_100a2720_v11 *)esi)->f_8_2 = (uint16_t)((uint16_t)t7);
+    t8 = enQueSet((struct o_100ddd20_0 *)esi, 0xcu, 0u, &pnx_callee_edx);
     return ((uint32_t)t8 & 0xffffff00u) | 1u;
 L_100a275c:;
     return (uint32_t)eax & 0xffffff00u;
@@ -57,4 +58,4 @@ L_100a275c:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x11D_jump(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) send_0x11D_jump((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))
+#define send_0x11D_jump(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)send_0x11D_jump((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

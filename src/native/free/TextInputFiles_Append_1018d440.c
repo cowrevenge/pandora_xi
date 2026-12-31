@@ -23,7 +23,7 @@ void TextInputFiles_Append(struct x_menu_conf1 *param_1, uint32_t in_cf, uintptr
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (uintptr_t)param_1;
-    *out_eax = TextInputFiles_AppendN(-12, 0x0u, (uintptr_t)((struct o_10023290_v29 *)(*out_ecx)), (uintptr_t)param_1, 0xffffffff, 0xffffffff, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    *out_eax = TextInputFiles_AppendN(-12, 0x0u, (uintptr_t)((struct o_10154bf0_1 *)(*out_ecx)), (uintptr_t)param_1, 0xffffffff, 0xffffffff, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return;
 }
 

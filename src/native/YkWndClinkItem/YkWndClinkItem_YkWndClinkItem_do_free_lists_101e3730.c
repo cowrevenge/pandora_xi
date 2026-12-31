@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e3730.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndClinkItem_YkWndClinkItem_do_free_lists_101e3730.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "XiEvent_read_password_digits_shared_step_10087d10.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkChat_OnDrawPrimitive_shared_step_c_101c8fb0.h"
 #include "XiAtelMess_fn_10087cb0_10087cb0.h"
@@ -17,6 +19,9 @@
 
 void YkWndClinkItem_YkWndClinkItem_do_free_lists(uint32_t pnx_entry, struct YkWndClinkItem *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -292,7 +297,7 @@ E_101e37d0:
     *out_eax = eax;
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x50u);
-    t20 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0u);
+    t20 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0u, 0u, pnx_esp, 0xeu, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t21 = (*out_ecx);
     eax = t20;
     ecx = t21;
@@ -368,7 +373,7 @@ E_101e3838:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4cu;
-            t30 = pnx_gcall_at(pnx_esp, 0x10087d10u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-80))));
+            t30 = XiEvent_read_password_digits_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-24)), esi, in_df, 0u);
             t31 = (*out_ecx);
             t32 = (*out_edx);
             eax = t30;
@@ -540,7 +545,7 @@ E_101e39d1:
                 *out_ecx = ecx;
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x50u);
-                t64 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0u);
+                t64 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0u, 0u, pnx_esp, 0xeu, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t65 = (*out_ecx);
                 t66 = (*out_edx);
                 eax = t64;

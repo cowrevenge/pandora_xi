@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dcd10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvBazarClose_101dcd10.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkInspect_StopBazar_101338e0.h"
 #include "CTkMsgWinData_AddSystemString_10129e80.h"
 #include "YkWndShop_Close_10210840.h"
@@ -9,6 +10,9 @@
 
 uint32_t RecvBazarClose(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -86,7 +90,7 @@ E_101dcd42:
         *out_eax = eax;
         *out_ecx = arg3 + 4u;
         pnx_esp = pnx_sp0_src - 0x104u;
-        t9 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x29u);
+        t9 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x29u, 0u, pnx_esp, 9u, 0x29u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t10 = (*out_ecx);
         xi_st32(pnx_sp0 + (-264), (uint32_t)(t9));
         xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));

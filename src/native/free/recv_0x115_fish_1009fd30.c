@@ -104,19 +104,19 @@ uint32_t recv_0x115_fish(void *self, struct o_1009fd30_1 *arg3, uint32_t in_edx,
     ((struct o_1009fd30_v21 *)g_10487ee8)->f_1c = t15;
     t16 = arg3->f_10 * 0x3cu;
     t17 = g_10487ee8;
-    ((struct o_1009fd30_v21 *)t17)->f_20 = t16;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->f_24 = 0u;
+    ((struct o_1009fd30_v21 *)t17)->a_20[0].f_0 = t16;
+    ((struct o_1009fd30_v21 *)g_10487ee8)->a_20[0].f_4 = 0u;
     t18 = arg3->f_12 & 1u;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->f_28 = t18;
+    ((struct o_1009fd30_v21 *)g_10487ee8)->a_20[1].f_0 = t18;
     t19 = (arg3->f_12 >> 1u) & 1u;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->f_2c = t19;
-    if (((struct o_1009fd30_v21 *)g_10487ee8)->f_2c == 0)
+    ((struct o_1009fd30_v21 *)g_10487ee8)->a_20[1].f_4 = t19;
+    if (((struct o_1009fd30_v21 *)g_10487ee8)->a_20[1].f_4 == 0)
     {
-        eax = ((struct o_1009fd30_v21 *)g_10487ee8)->f_2c;
+        eax = ((struct o_1009fd30_v21 *)g_10487ee8)->a_20[1].f_4;
         edx = t19;
         goto L_1009febe;
     }
-    eax = ((struct o_1009fd30_v21 *)g_10487ee8)->f_2c;
+    eax = ((struct o_1009fd30_v21 *)g_10487ee8)->a_20[1].f_4;
     ecx = g_10487ee8;
     edx = t19;
     *out_edx = edx;

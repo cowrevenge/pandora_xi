@@ -170,7 +170,7 @@ E_10073c08:;
     return ((uint32_t **)eax);
 L_10073c15:;
 E_10073c15:;
-    ecx = ((struct o_1002b390_1 *)eax)->f_14;
+    ecx = ((struct o_10028cd0_v254 *)eax)->f_14;
 L_10073c18:;
 E_10073c18:;
     *arg1 = ecx;

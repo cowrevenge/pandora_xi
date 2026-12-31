@@ -13,6 +13,9 @@
 
 void KaCompass_DrawTime(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -105,7 +108,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
         *out_ecx = t2;
         *out_edx = t3;
         pnx_esp = pnx_sp0_src - 0x4cu;
-        t4 = pnx_gcall_at(pnx_esp, 0x101039e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));
+        t4 = (ntGameTimeGet(pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         xi_st32(pnx_sp0 + (-84), (uint32_t)(t4));
@@ -118,7 +121,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
         xi_st32(pnx_sp0 + (-84), (uint32_t)(t7));
         *out_ecx = t8;
         *out_edx = t9;
-        t10 = pnx_gcall_at(pnx_esp, 0x101039e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t7));
+        t10 = (ntGameTimeGet(pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         xi_st32(pnx_sp0 + (-88), (uint32_t)(t10));

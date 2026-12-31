@@ -10,7 +10,7 @@
 #else
 extern void FurnitureLocatedInfo_GetGridFurniture(uintptr_t, uintptr_t);
 #endif
-void YkMyroom_GetGridFurniture(struct o_101cec50_0 *self, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void YkMyroom_GetGridFurniture(struct o_101cec50_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -44,11 +44,11 @@ L_101cec5b:;
         *out_eax = *((uint8_t *)esi);
         *out_edx = edx;
         t1 = *((uint8_t *)esi);
-        t2 = (YkMyroom_fn_101d5e00((struct o_101d4500_1 *)g_106631d4, t1, ebp, edi, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_101cec50_v15 *)(*out_eax)));
+        t2 = (YkMyroom_fn_101d5e00((struct o_101d4500_1 *)(*(&g_10662e98.f_33c)), t1, ebp, edi, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_101cec50_v15 *)(*out_eax)));
         t3 = (*out_edx);
         t4 = ((uint8_t *)esi)[1];
         *out_edx = t3;
-        t5 = (YkMyroom_fn_101d5e00((struct o_101d4500_1 *)g_106631d4, t4, ebp, edi, 1u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        t5 = (YkMyroom_fn_101d5e00((struct o_101d4500_1 *)(*(&g_10662e98.f_33c)), t4, ebp, edi, 1u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         t6 = (*out_edx);
         if (t2 == 0)
         {
@@ -86,4 +86,4 @@ L_101cec5b:;
 #undef FurnitureLocatedInfo_GetGridFurniture
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkMyroom_GetGridFurniture(a0, a1, a2, a3, a4, a5) YkMyroom_GetGridFurniture((struct o_101cec50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define YkMyroom_GetGridFurniture(a0, a1, a2, a3, a4, a5) YkMyroom_GetGridFurniture((struct o_101cec50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

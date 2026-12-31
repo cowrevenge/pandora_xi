@@ -1,147 +1,217 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10048000.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10048000 */
+#define XI_TYPED
 #include "YmGenerater_dtor_10048000.h"
-#include "ResourceIter_FindNext_100745c0.h"
-#include "ResourceIter_Start_10074310.h"
 #include "YmAttachments_YmAttachments_are_both_valid_1003b690.h"
 #include "YmElem_free_block_1006c110.h"
-#include "YmGenerater_Stop_100538e0.h"
 #include "YmResourceFile_fn_10073b20_10073b20.h"
 #include "YmResource_dtor_1003b5c0.h"
-#include "YmScheduler_dtor_10071de0.h"
 
-void YmGenerater_dtor(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: YmGenerater_Stop */
+#ifdef XI_JUDGE32
+#include "YmGenerater_Stop_100538e0.h"
+#ifdef XI_STACK
+#define YmGenerater_Stop(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(YmGenerater_Stop)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(xi_my + (sp)), (a14), (a15), (a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
+#else
+#define YmGenerater_Stop(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(YmGenerater_Stop)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a14), (a15), (a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
+#endif
+#else
+extern uintptr_t YmGenerater_Stop(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YmGenerater_Stop(sp, ...) (YmGenerater_Stop)(__VA_ARGS__)
+#endif
+/* not converted yet: YmScheduler_dtor */
+#ifdef XI_JUDGE32
+#include "YmScheduler_dtor_10071de0.h"
+#ifdef XI_STACK
+#define YmScheduler_dtor(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(YmScheduler_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define YmScheduler_dtor(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(YmScheduler_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t YmScheduler_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define YmScheduler_dtor(sp, ...) (YmScheduler_dtor)(__VA_ARGS__)
+#endif
+/* not converted yet: ResourceIter_Start */
+#ifdef XI_JUDGE32
+#include "ResourceIter_Start_10074310.h"
+#ifdef XI_STACK
+#define ResourceIter_Start(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10) ((uintptr_t)(uint32_t)(ResourceIter_Start)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
+#else
+#define ResourceIter_Start(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10) ((uintptr_t)(uint32_t)(ResourceIter_Start)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
+#endif
+#else
+extern uintptr_t ResourceIter_Start(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define ResourceIter_Start(sp, ...) (ResourceIter_Start)(__VA_ARGS__)
+#endif
+/* not converted yet: ResourceIter_FindNext */
+#ifdef XI_JUDGE32
+#include "ResourceIter_FindNext_100745c0.h"
+#ifdef XI_STACK
+#define ResourceIter_FindNext(sp, a0, a1, a2, a4, a5) (ResourceIter_FindNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+#define ResourceIter_FindNext(sp, a0, a1, a2, a4, a5) (ResourceIter_FindNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#endif
+#else
+extern void ResourceIter_FindNext(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define ResourceIter_FindNext(sp, ...) (ResourceIter_FindNext)(__VA_ARGS__)
+#endif
+void YmGenerater_dtor(struct o_10048000_0 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_34 (*(uintptr_t *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_n18057 *)(uintptr_t)(xi_my + (-28)))
+#else
+    uintptr_t l_34;
+    uint32_t l_30;
+    uint32_t l_2c;
+    uintptr_t l_28;
+    uintptr_t l_24;
+    uintptr_t l_20;
+    struct o_n18057 l_1c;
+#endif
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-32), (uint32_t)(in_ebx));
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(in_esi));
-    xi_st32(self + (0), (uint32_t)(0x1032b114u));
-    xi_st32(self + (48), (uint32_t)(0x1032b140u));
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    struct o_10048000_v12 *t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    l_20 = in_ebx;
+    l_24 = in_esi;
+    self->f_0 = (struct o_100721f0_v21 *)c_1032b114;
+    self->f_30 = (uintptr_t)c_1032b140;
     edx = in_edx;
-L_10048016: ;
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(0xffffffffu));
-    xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-48), (uint32_t)(5u));
-    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-52), (uint32_t)((XI_GLOBAL(uint32_t, 0x1047d128u))));
+L_10048016:;
+    l_28 = 0xffffffffu;
+    l_2c = 0u;
+    l_30 = 5u;
+    l_34 = g_1047d128;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
-    ResourceIter_Start(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), 0xffffffffu, (XI_GLOBAL(uint32_t, 0x1047d128u)), 5u, 0u, in_ebp, 0u, 0u, (pnx_sp0_src - 0x38u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    ResourceIter_Start(-56, (uintptr_t)(&l_1c), 0xffffffffu, g_1047d128, 5u, 0u, in_ebp, 0u, 0u, out_eax, out_edx);
     t1 = (*out_edx);
     edx = t1;
-L_1004802b: ;
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
+L_1004802b:;
+    l_28 = 0u;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x24u;
-    t2 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t2 = (ResourceIter_FindNext(-44, (uintptr_t)(&l_1c), 0u, 0u, out_eax, out_edx), ((struct o_10048000_v12 *)(*out_eax)));
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    if (t2 == 0u)
+    if (t2 == 0)
     {
-        eax = t2;
+        eax = (uintptr_t)t2;
         edx = t4;
         goto L_10048060;
     }
-    eax = t2;
+    eax = (uintptr_t)t2;
     ecx = t3;
     edx = t4;
-    if (!(xi_ld8(XI_PTR(unsigned char *, eax) + (26)) >> 2u & 1u)) goto L_1004802b;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (40)) != xi_ld32(self + (20)))
+    if (!((((struct o_10048000_v12 *)eax)->f_1a >> 2u) & 1u))
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, eax) + (40));
         goto L_1004802b;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, eax) + (40));
-    t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(t5));
+    if (((struct o_10048000_v12 *)eax)->f_28 != (uintptr_t)self->f_14)
+    {
+        edx = ((struct o_10048000_v12 *)eax)->f_28;
+        goto L_1004802b;
+    }
+    edx = ((struct o_10048000_v12 *)eax)->f_28;
+    t5 = ((struct o_10048000_v12 *)eax)->f_14;
+    l_28 = t5;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x24u;
-    YmResourceFile_fn_10073b20(0u, t5, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    (XI_AT(-44) YmResourceFile_fn_10073b20(0u, t5, in_edi, in_esi, in_edi, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t6 = (*out_edx);
     edx = t6;
     goto L_10048016;
-L_10048060: ;
+L_10048060:;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x24u;
-    (YmAttachments_YmAttachments_are_both_valid((struct YmAttachments *)(uintptr_t)(uintptr_t)(self + 0x30u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    ((XI_AT(-40) YmAttachments_YmAttachments_are_both_valid((struct o_1003b690_0 *)(&self->f_30), edx, out_edx)), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(t7));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
+    l_28 = t7;
+    l_28 = 0u;
     *out_edx = t8;
-    t9 = (uint32_t)(uintptr_t)(YmGenerater_Stop(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t9 = YmGenerater_Stop(-44, 0x0u, (uintptr_t)self, 0u, (uintptr_t)(&l_28), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t10 = (*out_edx);
-    if (xi_ld32(self + (168)) == 0u)
+    if (self->f_a8 == 0)
     {
-        ecx = xi_ld32(self + (168));
+        ecx = (uintptr_t)self->f_a8;
         edx = t10;
     }
     else
     {
         eax = t9;
-        ecx = xi_ld32(self + (168));
-        xi_st32(pnx_sp0 + (-40), (uint32_t)(1u));
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        t11 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        pnx_esp = pnx_sp0_src - 0x24u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        t12 = (*out_ecx);
+        ecx = (uintptr_t)self->f_a8;
+        l_28 = 1u;
+        *out_edx = ((struct o_10048000_v65 *)ecx)->f_0;
+        t11 = ((struct o_10048000_v65 *)ecx)->f_0;
+        XI_CALL_AT(-36, (uintptr_t)((struct o_10001cc0_1 *)t11)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10048000_v65 *)ecx), (uintptr_t)1u);
+        t12 = (uintptr_t)((void *)(*out_ecx));
         t13 = (*out_edx);
-        xi_st32(self + (168), (uint32_t)(0u));
+        self->f_a8 = 0;
         ecx = t12;
         edx = t13;
     }
-    if (xi_ld32(self + (164)) == 0u)
+    if (self->f_a4 == 0)
     {
-        eax = xi_ld32(self + (164));
+        eax = self->f_a4;
     }
     else
     {
-        eax = xi_ld32(self + (164));
-        xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
+        eax = self->f_a4;
+        l_28 = eax;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x24u;
-        t14 = YmElem_free_block(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax);
+        t14 = YmElem_free_block(((void *)(*out_ecx)), (void *)eax, eax);
         t15 = (*out_edx);
-        xi_st32(self + (164), (uint32_t)(0u));
+        self->f_a4 = 0u;
         eax = t14;
         edx = t15;
     }
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x24u;
-    t16 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t16 = (uint32_t)((uint32_t)((XI_AT(-40) YmResource_dtor((struct o_1003b5c0_0 *)(&self->f_30), edx, out_edx)), 0u));
     t17 = (*out_edx);
-    (YmScheduler_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), t16, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    *out_ebx = xi_ld32(pnx_sp0 + (-32));
-    *out_esi = xi_ld32(pnx_sp0 + (-36));
+    (((uint32_t)YmScheduler_dtor(-40, (uintptr_t)self, t16, (*out_edx), out_edx)), 0u);
+    *out_ebx = l_20;
+    *out_esi = l_24;
     return;
 }
+
+#undef YmGenerater_Stop
+#undef YmScheduler_dtor
+#undef ResourceIter_Start
+#undef ResourceIter_FindNext
+#undef l_1c
+#undef l_20
+#undef l_24
+#undef l_28
+#undef l_2c
+#undef l_30
+#undef l_34
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmGenerater_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) YmGenerater_dtor((struct o_10048000_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

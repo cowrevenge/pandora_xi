@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10221030.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaHelpMes_SetHelpMes_10221030.h"
+#include "Font_MeasureTextAll_1011d000.h"
+#include "fn_10312980_10312980.h"
 #include "KaHelpMes_ClearHelpMes_102211b0.h"
 #include "KaHelpMes_SetDispBuffer_10221680.h"
 #include "TargetMenu_CallIfNot3_10139ff0.h"
@@ -9,6 +11,7 @@
 
 uint32_t KaHelpMes_SetHelpMes(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xa, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
 
@@ -72,7 +75,7 @@ L_10221053: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     *out_eax = arg1;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t4 = pnx_gcall_at(pnx_esp, 0x1011d010u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
+    t4 = (Font_MeasureTextAll(arg1, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if ((int32_t)t4 <= (int32_t)xi_ld32(self + (96))) goto L_1022111d;
     t5 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + arg_0x8 * 0xcbu);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t5));
@@ -116,7 +119,7 @@ L_10221053: ;
     *out_ecx = arg1;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t8 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))));
+    t8 = fn_10312980(esi, arg1, edx, in_df);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 != 0u)

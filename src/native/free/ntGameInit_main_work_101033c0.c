@@ -1,11 +1,28 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101033c0 */
 #define XI_TYPED
 #include "ntGameInit_main_work_101033c0.h"
-#include "net_get_ping_time_100dc420.h"
-#include "ntGameInit_main_work_inner_step_100dc270.h"
 #include "ntGameInit_main_work_return_true_helper_100f02a0.h"
 #include "ntGameTimeGet_101039e0.h"
 
+/* not converted yet: ntGameInit_main_work_inner_step */
+#ifdef XI_JUDGE32
+#include "ntGameInit_main_work_inner_step_100dc270.h"
+#ifdef XI_STACK
+#define ntGameInit_main_work_inner_step(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(ntGameInit_main_work_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#else
+#define ntGameInit_main_work_inner_step(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(ntGameInit_main_work_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#endif
+#else
+extern uintptr_t ntGameInit_main_work_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define ntGameInit_main_work_inner_step(sp, ...) (ntGameInit_main_work_inner_step)(__VA_ARGS__)
+#endif
+/* not converted yet: net_get_ping_time */
+#ifdef XI_JUDGE32
+#include "net_get_ping_time_100dc420.h"
+#define net_get_ping_time() ((uintptr_t)(uint32_t)(net_get_ping_time)())
+#else
+extern uintptr_t net_get_ping_time(void);
+#endif
 /* not converted yet: gcMainWorkInit */
 #ifdef XI_JUDGE32
 #include "gcMainWorkInit_100f0130.h"
@@ -27,7 +44,7 @@ uint32_t ntGameInit_main_work(void *self, struct o_101033c0_1 *arg1, uint32_t in
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uint32_t t11;
     uintptr_t t12;
     uintptr_t t13;
@@ -38,15 +55,15 @@ uint32_t ntGameInit_main_work(void *self, struct o_101033c0_1 *arg1, uint32_t in
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     t1 = arg1->f_2c;
     *out_eax = t1;
     *out_ecx = (uintptr_t)self;
-    t2 = (XI_AT(-12) ntGameInit_main_work_inner_step(in_df, in_edx, in_esi, out_eax, out_ecx, out_edx));
+    t2 = ((uint32_t)ntGameInit_main_work_inner_step(-12, in_df, in_edx, in_esi, out_eax, out_ecx, out_edx));
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     if (((uint8_t)t2) != 1u)
@@ -105,6 +122,8 @@ L_10103429:;
     return eax;
 }
 
+#undef ntGameInit_main_work_inner_step
+#undef net_get_ping_time
 #undef gcMainWorkInit
 
 /* the judge's shim includes this file and calls it with 32-bit words */

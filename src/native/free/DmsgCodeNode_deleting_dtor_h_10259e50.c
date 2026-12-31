@@ -17,7 +17,7 @@ uintptr_t DmsgCodeNode_deleting_dtor_h(struct o_10259e50_0 *self, uint32_t arg1,
     uint32_t t3;
     uint32_t t4;
     self->f_0 = (uintptr_t)c_1033cebc;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-8) XiString_dtor((uintptr_t)(&self->p_c), eax, out_ecx, out_edx, &pnx_callee_esi)), 0u));
+    t1 = (uint32_t)((uint32_t)((XI_AT(-8) XiString_dtor((uintptr_t)(&self->f_c), eax, out_ecx, out_edx, &pnx_callee_esi)), 0u));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     self->f_0 = (uintptr_t)c_1033ceac;

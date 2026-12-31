@@ -1,12 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100493b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100493b0 */
+#define XI_TYPED
 #include "YmGenerater_YmGenerater_GetLife_100493b0.h"
 
-uint32_t YmGenerater_YmGenerater_GetLife(struct YmGenerater *self)
+uint32_t YmGenerater_YmGenerater_GetLife(struct o_100493b0_0 *self)
 {
-    uint32_t ptr = 0u;
-ptr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->field_0xe4)));
-    int16_t val = (int16_t)xi_ld16(XI_PTR(unsigned char *, ptr) + (34));
-    return (uint32_t)(int32_t)val;
+    uintptr_t ptr = 0u;
+    ptr = (uintptr_t)self->f_e4;
+    int16_t val = (int16_t)((struct o_100493b0_v0 *)ptr)->f_22;
+    return (uint32_t)((int32_t)val);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmGenerater_YmGenerater_GetLife(a0) YmGenerater_YmGenerater_GetLife((struct o_100493b0_0 *)(uintptr_t)(a0))

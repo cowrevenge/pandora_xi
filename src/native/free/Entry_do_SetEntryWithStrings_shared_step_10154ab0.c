@@ -7,7 +7,7 @@ void Entry_do_SetEntryWithStrings_shared_step(struct o_10154ab0_0 *param_1)
     param_1->f_10 = 0;
     param_1->f_14 = 0;
     param_1->f_18 = 0;
-    param_1->f_0 = (struct o_n16156 *)c_103350f8;
+    param_1->f_0 = (struct o_n17355 *)c_103350f8;
     return;
 }
 

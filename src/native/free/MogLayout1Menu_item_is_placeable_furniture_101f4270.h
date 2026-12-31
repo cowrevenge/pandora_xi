@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t MogLayout1Menu_item_is_placeable_furniture(struct o_101ce7a0_v321 *arg1, struct o_101e2a40_1 *arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
+uint32_t MogLayout1Menu_item_is_placeable_furniture(struct o_101ce7a0_v320 *arg1, struct o_101dbdb0_2 *arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define MogLayout1Menu_item_is_placeable_furniture(a0, a1, a2, a3, a4, a5, a6) MogLayout1Menu_item_is_placeable_furniture((struct o_101ce7a0_v321 *)(uintptr_t)(a0), (struct o_101e2a40_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define MogLayout1Menu_item_is_placeable_furniture(a0, a1, a2, a3, a4, a5, a6) MogLayout1Menu_item_is_placeable_furniture((struct o_101ce7a0_v320 *)(uintptr_t)(a0), (struct o_101dbdb0_2 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
 #endif

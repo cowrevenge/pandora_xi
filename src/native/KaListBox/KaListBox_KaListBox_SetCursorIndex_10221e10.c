@@ -1,46 +1,48 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10221e10 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10221e10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBox_KaListBox_SetCursorIndex_10221e10.h"
 
-uintptr_t KaListBox_KaListBox_SetCursorIndex(struct o_10221e10_0 *self, uintptr_t arg1, uintptr_t *out_edx)
+uint32_t KaListBox_KaListBox_SetCursorIndex(struct KaListBox *self, uint32_t arg1, uint32_t *out_edx)
 {
-    uintptr_t eax = 0u;
-    uintptr_t edx;
-    uintptr_t t1;
-    uintptr_t t2;
-    if (((int32_t)arg1) >= 0)
+uint32_t eax = 0u;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+
+    if ((int32_t)arg1 >= 0)
     {
-        if (((int32_t)arg1) <= ((int32_t)self->f_3c))
+        if ((int32_t)arg1 <= (int32_t)(uintptr_t)(self->field_0x3c))
         {
-            self->f_38 = arg1;
+            self->field_0x38 = (uint32_t)(arg1);
+;
         }
         else
         {
-            eax = self->f_3c;
-            self->f_38 = eax;
+            eax = (self->field_0x3c);
+            self->field_0x38 = (uint32_t)(eax);
+;
         }
     }
     else
     {
-        self->f_38 = 0u;
+        self->field_0x38 = (uint32_t)(0u);
+;
     }
-    if (self->f_50 == 0)
+    if ((self->field_0x50) == 0u)
     {
-        eax = (uintptr_t)self->f_50;
+        eax = (self->field_0x50);
         edx = arg1;
     }
     else
     {
-        eax = (uintptr_t)self->f_50;
-        t1 = ((uint32_t *)eax)[(int32_t)((uint32_t)self->f_38)];
-        t2 = self->f_38;
-        self->f_48 = (struct x_menu_conf1 *)t1;
+        eax = (self->field_0x50);
+        t1 = xi_ld32(XI_PTR(unsigned char *, eax + (self->field_0x38) * 4u));
+        t2 = (self->field_0x38);
+        self->field_0x48 = (void *)(uintptr_t)(t1);
+;
         eax = t1;
         edx = t2;
     }
     *out_edx = edx;
-    return eax;
+    return (uint32_t)(eax);
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define KaListBox_KaListBox_SetCursorIndex(a0, a1, a2) ((uint32_t)(uintptr_t)KaListBox_KaListBox_SetCursorIndex((struct o_10221e10_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

@@ -274,14 +274,13 @@ E_10088be9:
     }
     ecx = (XI_GLOBAL(uint32_t, 0x10487eb4u)) + 1u;
 E_10088bfa:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x100890f0u + ecx * 4u));
-    switch (t1 - XI_RD)
+    switch (ecx)
     {
-    case 0x10088c01u: goto L_10088c01;
-    case 0x10088c61u: goto L_10088c61;
-    case 0x10088c88u: goto L_10088c88;
-    case 0x10088e5cu: goto L_10088e5c;
-    default: XI_TRAP(0x10088bfau, "switch");
+    case 0: goto L_10088c01;
+    case 1: goto L_10088c61;
+    case 2: goto L_10088c88;
+    case 3: goto L_10088e5c;
+    default: XI_TRAP(0x088bfau, "switch");
     }
     return 0;
 L_10088c01: ;

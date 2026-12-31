@@ -5,7 +5,7 @@
 void XiSkeletonActor_FindResfList_i(struct o_100d4520_0 *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
     uintptr_t iVar1;
-    iVar1 = (uintptr_t)param_1->f_7e4;
+    iVar1 = (uintptr_t)param_1->a_768[31];
     while (1)
     {
         if (iVar1 == 0)

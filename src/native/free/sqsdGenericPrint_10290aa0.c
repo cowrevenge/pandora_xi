@@ -317,7 +317,7 @@ E_10290b64:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x30u;
 
-        t50 = (sqrdMaterialPrint((*out_ecx), XI_CAST(unsigned char *, arg1 + 0x14u), arg2, arg3 + 1u, 0u, edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t50 = (sqrdMaterialPrint(0u, (unsigned char *)(uintptr_t)((*out_ecx)), arg1 + 0x14u, arg3 + 1u, 0u, edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t51 = (*out_edx);
         eax = t50;
         edx = t51;

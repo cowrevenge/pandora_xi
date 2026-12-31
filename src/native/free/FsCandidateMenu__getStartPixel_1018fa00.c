@@ -9,12 +9,12 @@ void FsCandidateMenu__getStartPixel(uint32_t pnx_entry, struct o_1018fa00_1 *sel
     switch (pnx_entry)
     {
         case 1:
-            ecx = (uintptr_t)((struct o_100030c0_v5 **)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100030c0_v14 **)(*out_ecx));
             in_edx = (*out_edx);
             goto E_1018fa0c;
         case 2:
             self = in_eax;
-            ecx = (uintptr_t)((struct o_100030c0_v5 **)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100030c0_v14 **)(*out_ecx));
             goto E_1018fa11;
         default:
             break;
@@ -26,12 +26,12 @@ E_1018fa00:;
     }
     ecx = (uintptr_t)self->f_2218;
 E_1018fa0c:;
-    (void)XI_CALL_AT(0, (uintptr_t)(*((struct o_100030c0_v5 **)ecx))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*((struct o_100030c0_v5 **)ecx)), (uintptr_t)((struct o_100030c0_v5 **)ecx), (uintptr_t)in_edx);
+    (void)XI_CALL_AT(0, (uintptr_t)(*((struct o_100030c0_v14 **)ecx))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*((struct o_100030c0_v14 **)ecx)), (uintptr_t)((struct o_100030c0_v14 **)ecx), (uintptr_t)in_edx);
     return;
 L_1018fa11:;
 E_1018fa11:;
     *out_edx = *self->f_221c;
-    (void)XI_CALL_AT(0, (uintptr_t)((struct o_100030c0_v5 *)(*self->f_221c))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)self->f_221c, (uintptr_t)(*self->f_221c));
+    (void)XI_CALL_AT(0, (uintptr_t)((struct o_100030c0_v14 *)(*self->f_221c))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)self->f_221c, (uintptr_t)(*self->f_221c));
     return;
 }
 

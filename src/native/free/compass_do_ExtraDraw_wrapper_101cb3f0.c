@@ -16,7 +16,7 @@ void compass_do_ExtraDraw_wrapper(uintptr_t param_1, uint32_t param_2, struct o_
     *out_eax = param_7;
     *out_ecx = (uintptr_t)param_6;
     *out_edx = param_5;
-    ((XI_AT(-48) compass_do_ExtraDraw(((void *)(*out_ecx)), param_4, param_5, (uintptr_t)param_6, 0x3f800000, 0x3f800000, 0x3f800000, param_1, (struct o_10137b80_v35 *)param_3, 0x3f800000, 0x3f800000, 0x3f800000, (*out_edx), 0u, 0u, param_2, param_7, 0x3f800000, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    ((XI_AT(-48) compass_do_ExtraDraw(((void *)(*out_ecx)), param_4, param_5, (uintptr_t)param_6, 0x3f800000, 0x3f800000, 0x3f800000, param_1, (struct o_101177d0_v1302 *)param_3, 0x3f800000, 0x3f800000, 0x3f800000, (*out_edx), 0u, 0u, param_2, param_7, 0x3f800000, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     return;
 }
 

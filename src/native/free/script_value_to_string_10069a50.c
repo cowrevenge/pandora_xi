@@ -15,14 +15,13 @@ uint32_t eax;
     uint32_t t1;
     if (xi_ld32(self + (4)) > 4u) goto L_10069aaa;
     eax = xi_ld32(self + (4));
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10069ab0u + eax * 4u));
-    switch (t1 - XI_RD)
+    switch (eax)
     {
-    case 0x10069a5fu: goto L_10069a5f;
-    case 0x10069a7au: goto L_10069a7a;
-    case 0x10069a9au: goto L_10069a9a;
-    case 0x10069aa7u: goto L_10069aa7;
-    default: XI_TRAP(0x10069a58u, "switch");
+    case 0: case 1: goto L_10069a5f;
+    case 2: goto L_10069a7a;
+    case 3: goto L_10069a9a;
+    case 4: goto L_10069aa7;
+    default: XI_TRAP(0x069a58u, "switch");
     }
     return 0;
 L_10069a5f: ;

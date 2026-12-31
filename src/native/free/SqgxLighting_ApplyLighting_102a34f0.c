@@ -41,7 +41,7 @@ void SqgxLighting_ApplyLighting(struct o_102a34f0_0 *arg1, uintptr_t in_esi, dou
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n17271 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n18672 *)(uintptr_t)(xi_my + (-16)))
 #else
     uint32_t l_2c;
     uintptr_t l_28;
@@ -50,7 +50,7 @@ void SqgxLighting_ApplyLighting(struct o_102a34f0_0 *arg1, uintptr_t in_esi, dou
     uint32_t l_1c;
     uintptr_t l_18;
     uintptr_t l_14;
-    struct o_n17271 l_10;
+    struct o_n18672 l_10;
 #endif
     double d4;
     uintptr_t t1;

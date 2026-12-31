@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020c9a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMain_fn_1020c9a0_1020c9a0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "YkWndMessage_Knock_101ffc20.h"
@@ -15,6 +16,9 @@
 
 uint32_t YkWndSearchMain_fn_1020c9a0(uint32_t pnx_entry, struct YkWndSearchMain *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -187,15 +191,14 @@ E_1020c9c6:
         goto L_1020cbd1;
     }
 E_1020c9d8:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1020cbecu + (uint32_t)(int16_t)arg2 * 4u - 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)(int16_t)arg2 - 1u)
     {
-    case 0x1020c9dfu: goto L_1020c9df;
-    case 0x1020ca9du: goto L_1020ca9d;
-    case 0x1020cac9u: goto L_1020cac9;
-    case 0x1020cb0fu: goto L_1020cb0f;
-    case 0x1020cb6bu: goto L_1020cb6b;
-    default: XI_TRAP(0x1020c9d8u, "switch");
+    case 0: goto L_1020c9df;
+    case 1: goto L_1020ca9d;
+    case 2: goto L_1020cac9;
+    case 3: goto L_1020cb0f;
+    case 4: goto L_1020cb6b;
+    default: XI_TRAP(0x20c9d8u, "switch");
     }
     return 0;
 L_1020c9df: ;
@@ -497,7 +500,7 @@ E_1020cb1e:
     *out_eax = eax;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x114u;
-    t11 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x140u);
+    t11 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x140u, 0u, pnx_esp, 9u, 0x140u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t12 = (*out_edx);
     eax = t11;
     edx = t12;

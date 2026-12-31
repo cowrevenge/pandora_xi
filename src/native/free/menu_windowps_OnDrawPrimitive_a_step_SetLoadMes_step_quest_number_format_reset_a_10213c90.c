@@ -2,16 +2,10 @@
 #define XI_TYPED
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a_10213c90.h"
 #include "KaHelpMes_ClearHelpMes_wrapper_102169c0.h"
+#include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a_10214040.h"
 #include "pol_viewer_api_slot_698_wrapper_wrapper_10216050.h"
 #include "quest_number_format_reset_10212100.h"
 
-/* not converted yet: menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a */
-#ifdef XI_JUDGE32
-#include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a_10214040.h"
-#define menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(a0, a1, a2, a3) (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
 uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(struct o_10213c90_0 *self, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -30,7 +24,7 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
     uint32_t t7;
     t1 = self->f_140;
     *out_edx = in_edx;
-    t2 = ((XI_AT(-20) pol_viewer_api_slot_698_wrapper_wrapper(t1, 1u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    t2 = (pol_viewer_api_slot_698_wrapper_wrapper(t1, 1u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     t3 = (*out_edx);
     if (((int32_t)t2) <= 0)
     {
@@ -64,7 +58,7 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
         *out_ebx = ebx;
         *out_eax = eax;
         *out_edx = (uint32_t)edx;
-        t6 = (uint32_t)((uint32_t)(menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a((uintptr_t)self, eax, &pnx_callee_ecx, out_edx), 0u));
+        t6 = (uint32_t)((uint32_t)(menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a((struct o_10214040_0 *)self, eax, &pnx_callee_ecx, out_edx), 0u));
         t7 = (uint32_t)(*out_edx);
         eax = t6;
         edx = t7;
@@ -72,14 +66,12 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
     if (g_10664530 != 0)
     {
         ecx = (uintptr_t)g_10664530;
-        ((XI_AT(-12) KaHelpMes_ClearHelpMes_wrapper((struct o_102169c0_0 *)((struct o_10213c90_v32 *)ecx), out_eax)), (*out_eax));
+        ((XI_AT(-12) KaHelpMes_ClearHelpMes_wrapper((struct o_102169c0_0 *)((struct o_10211f00_v92 *)ecx), out_eax)), (*out_eax));
     }
     *out_ebx = in_ebx;
     return ebx;
     return (uint32_t)eax;
 }
-
-#undef menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a((struct o_10213c90_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -15,20 +15,23 @@
 extern uintptr_t File_CreateParentDirs(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
 #define File_CreateParentDirs(sp, ...) (File_CreateParentDirs)(__VA_ARGS__)
 #endif
-uint32_t File_FindByKind(void *self, uintptr_t *arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t File_FindByKind(void *self, uint32_t *arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t eax;
     uint32_t edx;
     uintptr_t loc_10;
-    uintptr_t t1;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uintptr_t t8;
+    uint32_t t8;
     uint32_t t9;
     if (arg2 != 0)
     {
@@ -53,15 +56,15 @@ L_101be49e:;
     eax = arg3 - 2u;
     loc_10 = (uintptr_t)(&g_1037cb34);
 L_101be4d7:;
-    *out_eax = (uint32_t)eax;
+    *out_eax = eax;
     *out_edx = in_edx;
-    t8 = XI_CALL_AT(0, (uintptr_t)c_1031201e, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg2, (uintptr_t)loc_10, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_ebx);
+    t8 = ((XI_AT(0) fn_1031201e(arg2, loc_10, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
     t9 = (uint32_t)(*out_edx);
     eax = t8;
     edx = t9;
 L_101be4e1:;
     *arg1 = eax;
-    if (eax != 0)
+    if (eax != 0u)
     {
         goto L_101be4f3;
     }
@@ -70,10 +73,10 @@ L_101be4e1:;
 L_101be4a5:;
     *out_eax = arg3 - 1u;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-24) fn_1031201e(arg2, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    t1 = ((XI_AT(-24) fn_1031201e(arg2, (uintptr_t)(((struct o_1034f7fc *)&g_1034f7e0.f_1c)), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_edx);
     *arg1 = t1;
-    if (t1 != 0)
+    if (t1 != 0u)
     {
         edx = t2;
         goto L_101be4f3;
@@ -84,7 +87,7 @@ L_101be4a5:;
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    t6 = ((XI_AT(-24) fn_1031201e(arg2, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    t6 = ((XI_AT(-24) fn_1031201e(arg2, (uintptr_t)(((struct o_1034f7fc *)&g_1034f7e0.f_1c)), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t7 = (uint32_t)(*out_edx);
     eax = t6;
     edx = t7;
@@ -96,10 +99,10 @@ L_101be4d2:;
 L_101be4f3:;
     *out_edx = edx;
     return 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef File_CreateParentDirs
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define File_FindByKind(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) File_FindByKind((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define File_FindByKind(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) File_FindByKind((void *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

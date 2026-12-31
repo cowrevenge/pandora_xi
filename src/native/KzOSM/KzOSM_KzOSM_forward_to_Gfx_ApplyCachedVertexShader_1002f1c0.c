@@ -1,20 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002f1c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1002f1c0 */
+#define XI_TYPED
 #include "KzOSM_KzOSM_forward_to_Gfx_ApplyCachedVertexShader_1002f1c0.h"
+
+/* not converted yet: KzOSM_fn_1002f1a0 */
+#ifdef XI_JUDGE32
 #include "KzOSM_fn_1002f1a0_1002f1a0.h"
-
-void KzOSM_KzOSM_forward_to_Gfx_ApplyCachedVertexShader(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define KzOSM_fn_1002f1a0(sp, a1) ((uintptr_t)(uint32_t)(KzOSM_fn_1002f1a0)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a1)))
+#else
+#define KzOSM_fn_1002f1a0(sp, a1) ((uintptr_t)(uint32_t)(KzOSM_fn_1002f1a0)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a1)))
+#endif
+#else
+extern uintptr_t KzOSM_fn_1002f1a0(uintptr_t *);
+#define KzOSM_fn_1002f1a0(sp, ...) (KzOSM_fn_1002f1a0)(__VA_ARGS__)
+#endif
+void KzOSM_KzOSM_forward_to_Gfx_ApplyCachedVertexShader(uint32_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x1045b6a0u) = (uint32_t)(param_1);
-;
-    pnx_tail_1002f1a0_1002f1c0((uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_eax));
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    g_1045b6a0 = param_1;
+    KzOSM_fn_1002f1a0(0, &pnx_callee_eax);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+#undef KzOSM_fn_1002f1a0
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzOSM_KzOSM_forward_to_Gfx_ApplyCachedVertexShader(a0, a1, a2, a3, a4) (XI_SP(a2) KzOSM_KzOSM_forward_to_Gfx_ApplyCachedVertexShader((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

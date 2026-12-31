@@ -3,7 +3,7 @@
 #include "fn_103133e9_103133e9.h"
 #include "free_unlock_1031d077_1031d077.h"
 
-void fn_103133e9(uint32_t param_1, uint32_t in_eax, uintptr_t *out_edx)
+void fn_103133e9(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
@@ -12,4 +12,4 @@ void fn_103133e9(uint32_t param_1, uint32_t in_eax, uintptr_t *out_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_103133e9(a0, a1, a2) fn_103133e9((a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define fn_103133e9(a0, a1, a2) fn_103133e9((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

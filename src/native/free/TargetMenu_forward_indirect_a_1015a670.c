@@ -10,7 +10,7 @@ void TargetMenu_forward_indirect_a(uint32_t in_eax, uint32_t *out_edx)
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_1015af60_1015a670((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 0x10578788u)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    CTkItemData_LoadItemDataNow_NOICON_shared_step(XI_CAST(unsigned char *, XI_CAST(unsigned char *, 0x10578788u)), in_eax, 0u, 0u, in_eax, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
     return;
       return;
 /* COW_LIFTED END */

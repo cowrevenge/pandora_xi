@@ -61,7 +61,7 @@ uintptr_t D3DX_inflate_trees_bits(void *self, uintptr_t arg4, uintptr_t *arg1, u
     uintptr_t t10;
     uintptr_t t11;
     struct o_1030bdaf_15 *t2;
-    struct o_1030bdaf_t3 *t3;
+    struct o_103085d2_v1653 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -78,7 +78,7 @@ uintptr_t D3DX_inflate_trees_bits(void *self, uintptr_t arg4, uintptr_t *arg1, u
     l_18 = t1;
     *out_edx = in_edx;
     t2 = ((struct o_1030bdaf_15 *)arg_0x14);
-    t3 = (struct o_1030bdaf_t3 *)((struct o_1030bdaf_t3 *)(XI_CALL_AT(56, (uintptr_t)t2->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)0x13u, (uintptr_t)4u)));
+    t3 = (struct o_103085d2_v1653 *)((struct o_103085d2_v1653 *)(XI_CALL_AT(56, (uintptr_t)t2->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)0x13u, (uintptr_t)4u)));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     arg_0x14 = (uintptr_t)t3;
@@ -89,7 +89,7 @@ uintptr_t D3DX_inflate_trees_bits(void *self, uintptr_t arg4, uintptr_t *arg1, u
         edx = t5;
         esi = t2;
         l_10 = in_ebx;
-        l_14 = (uintptr_t)((struct o_1030bdaf_t3 *)eax);
+        l_14 = (uintptr_t)((struct o_103085d2_v1653 *)eax);
         l_18 = (uintptr_t)(&l_8);
         l_1c = arg4;
         l_20 = (uintptr_t)arg3;
@@ -100,7 +100,7 @@ uintptr_t D3DX_inflate_trees_bits(void *self, uintptr_t arg4, uintptr_t *arg1, u
         l_34 = (uintptr_t)arg1;
         *out_ecx = ecx;
         *out_edx = edx;
-        t6 = D3DX_huft_build(-52, 0x0u, 0u, 0u, (uintptr_t)arg3, arg4, (uintptr_t)(&l_8), (uintptr_t)((struct o_1030bdaf_t3 *)eax), 0x13u, (uintptr_t)(&l_8), (uintptr_t)arg2, in_ebp, ebx, (*out_ecx), in_edi, (uintptr_t)esi, in_of, in_pf, in_sf, in_zf, (uintptr_t)arg2, ebx, (uintptr_t)esi, (uintptr_t)arg1, 0x13u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)arg1, 0x13u, 0x13u, 0u, 0u, (uintptr_t)arg3, arg4, (uintptr_t)(&l_8), (uintptr_t)((struct o_1030bdaf_t3 *)eax));
+        t6 = D3DX_huft_build(-52, 0x0u, 0u, 0u, (uintptr_t)arg3, arg4, (uintptr_t)(&l_8), (uintptr_t)((struct o_103085d2_v1653 *)eax), 0x13u, (uintptr_t)(&l_8), (uintptr_t)arg2, in_ebp, ebx, (*out_ecx), in_edi, (uintptr_t)esi, in_of, in_pf, in_sf, in_zf, (uintptr_t)arg2, ebx, (uintptr_t)esi, (uintptr_t)arg1, 0x13u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)arg1, 0x13u, 0x13u, 0u, 0u, (uintptr_t)arg3, arg4, (uintptr_t)(&l_8), (uintptr_t)((struct o_103085d2_v1653 *)eax));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         if (t6 != 0xfffffffdu)

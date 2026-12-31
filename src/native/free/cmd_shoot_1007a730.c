@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007a730 */
 #define XI_TYPED
 #include "cmd_shoot_1007a730.h"
+#include "TargetMenu_SetValues3_wrapper_1013f630.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
 
 /* not converted yet: SeekIdByString */
@@ -14,18 +15,6 @@
 #else
 extern uintptr_t SeekIdByString(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define SeekIdByString(sp, ...) (SeekIdByString)(__VA_ARGS__)
-#endif
-/* not converted yet: TargetMenu_SetValues3_wrapper */
-#ifdef XI_JUDGE32
-#include "TargetMenu_SetValues3_wrapper_1013f630.h"
-#ifdef XI_STACK
-#define TargetMenu_SetValues3_wrapper(sp, a0, a2, a3, a4, a5, ...) ((uintptr_t)(uint32_t)(TargetMenu_SetValues3_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5)))
-#else
-#define TargetMenu_SetValues3_wrapper(sp, a0, a2, a3, a4, a5, ...) ((uintptr_t)(uint32_t)(TargetMenu_SetValues3_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t TargetMenu_SetValues3_wrapper(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, ...);
-#define TargetMenu_SetValues3_wrapper(sp, ...) (TargetMenu_SetValues3_wrapper)(__VA_ARGS__)
 #endif
 uint32_t cmd_shoot(uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
@@ -76,17 +65,17 @@ L_1007a756:;
     }
     eax = ((uint32_t)eax & 0xffffff00u) | g_1047d498;
     *out_edx = edx;
-    (((uint32_t)TargetMenu_SetValues3_wrapper(-12, 1u, 1u, 0u, 0u, 0u, 0u)), 0u);
+    ((XI_AT(-12) TargetMenu_SetValues3_wrapper(1u, 1u, 0u, 0u, 0u)), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
     return -arg3;
 L_1007a771:;
     *out_ecx = ecx;
-    (((uint32_t)TargetMenu_SetValues3_wrapper(-12, 0xffffffffu, 0xffffffffu, 0u, 0u, 0u, 0u)), 0u);
+    ((XI_AT(-12) TargetMenu_SetValues3_wrapper(0xffffffffu, 0xffffffffu, 0u, 0u, 0u)), 0u);
     t7 = (*out_ecx);
     t8 = ((struct o_1007a150_v29 *)esi)->f_4;
     *out_edx = t8;
-    ((XI_AT(-32) send_0x01A_action_wrapper(((struct o_1007a150_v29 *)esi)->f_0, t8, 0x10u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    (send_0x01A_action_wrapper(((struct o_1007a150_v29 *)esi)->f_0, t8, 0x10u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t9 = (uint32_t)(*out_edx);
     *out_edx = t9;
     return arg3;
@@ -94,7 +83,6 @@ L_1007a771:;
 }
 
 #undef SeekIdByString
-#undef TargetMenu_SetValues3_wrapper
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define cmd_shoot(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a13) cmd_shoot((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

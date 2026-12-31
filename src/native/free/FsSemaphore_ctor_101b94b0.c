@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsSemaphore_ctor_101b94b0.h"
 
-struct o_101a07e0_v58 *FsSemaphore_ctor(uint32_t pnx_entry, struct o_1001b4e0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t in_esi, struct o_1001b4e0_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_101a07e0_11 *FsSemaphore_ctor(uint32_t pnx_entry, struct o_1001b4e0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t in_esi, struct o_1001b4e0_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -56,8 +56,8 @@ E_101b94b0:;
     }
 E_101b94da:;
     *out_esi = in_esi;
-    return (struct o_101a07e0_v58 *)self;
-    return ((struct o_101a07e0_v58 *)eax);
+    return (struct o_101a07e0_11 *)self;
+    return ((struct o_101a07e0_11 *)eax);
 }
 
 #undef l_4

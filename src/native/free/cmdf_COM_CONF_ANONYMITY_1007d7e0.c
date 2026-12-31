@@ -1,32 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007d7e0 */
 #define XI_TYPED
 #include "cmdf_COM_CONF_ANONYMITY_1007d7e0.h"
-
-/* not converted yet: gcConfSet */
-#ifdef XI_JUDGE32
-#include "gcConfSet_100e4520.h"
-#ifdef XI_STACK
-#define gcConfSet(sp, a0, a1) ((uintptr_t)(uint32_t)(gcConfSet)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define gcConfSet(sp, a0, a1) ((uintptr_t)(uint32_t)(gcConfSet)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t gcConfSet(uintptr_t, uintptr_t);
-#define gcConfSet(sp, ...) (gcConfSet)(__VA_ARGS__)
-#endif
-/* not converted yet: gcConfSet2 */
-#ifdef XI_JUDGE32
 #include "gcConfSet2_100e46a0.h"
-#ifdef XI_STACK
-#define gcConfSet2(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(gcConfSet2)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define gcConfSet2(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(gcConfSet2)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t gcConfSet2(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define gcConfSet2(sp, ...) (gcConfSet2)(__VA_ARGS__)
-#endif
-uint32_t cmdf_COM_CONF_ANONYMITY(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+#include "gcConfSet_100e4520.h"
+
+uint32_t cmdf_COM_CONF_ANONYMITY(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -47,7 +25,7 @@ uint32_t cmdf_COM_CONF_ANONYMITY(uint32_t pnx_entry, uint32_t arg3, uint32_t in_
     uint32_t pf;
     uint32_t sf;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -265,12 +243,12 @@ E_1007d7e0:;
     {
         goto L_1007d801;
     }
-    eax = g_1047d490 - 2u;
+    eax = (uint32_t)g_1047d490 - 2u;
 E_1007d7ec:;
     *out_eax = eax;
     *out_edx = in_edx;
-    t1 = gcConfSet(-16, 0u, edx);
-    t2 = (uint32_t)(*out_edx);
+    t1 = gcConfSet(0u, edx);
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
 L_1007d7f6:;
@@ -337,7 +315,7 @@ E_1007d820:;
 E_1007d824:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = gcConfSet2(-20, eax, 1u, out_eax, out_ecx);
+    t4 = gcConfSet2(eax, 1u, out_eax, out_ecx);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -391,7 +369,7 @@ E_1007d848:;
 E_1007d84c:;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = gcConfSet2(-20, eax, eax, out_eax, out_ecx);
+    t6 = gcConfSet2(eax, eax, out_eax, out_ecx);
     t7 = (*out_edx);
     if (((uint8_t)t6) == 1u)
     {
@@ -408,10 +386,8 @@ E_1007d85a:;
     return (uint32_t)eax;
 }
 
-#undef gcConfSet
-#undef gcConfSet2
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmdf_COM_CONF_ANONYMITY(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a14) cmdf_COM_CONF_ANONYMITY(((a0) == 0x1007d7ecu ? 1u : (a0) == 0x1007d7f6u ? 2u : (a0) == 0x1007d7fau ? 3u : (a0) == 0x1007d801u ? 4u : (a0) == 0x1007d81bu ? 5u : (a0) == 0x1007d820u ? 6u : (a0) == 0x1007d824u ? 7u : (a0) == 0x1007d831u ? 8u : (a0) == 0x1007d843u ? 9u : (a0) == 0x1007d848u ? 10u : (a0) == 0x1007d84cu ? 11u : (a0) == 0x1007d85au ? 12u : 0u), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define cmdf_COM_CONF_ANONYMITY(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a14) cmdf_COM_CONF_ANONYMITY(((a0) == 0x1007d7ecu ? 1u : (a0) == 0x1007d7f6u ? 2u : (a0) == 0x1007d7fau ? 3u : (a0) == 0x1007d801u ? 4u : (a0) == 0x1007d81bu ? 5u : (a0) == 0x1007d820u ? 6u : (a0) == 0x1007d824u ? 7u : (a0) == 0x1007d831u ? 8u : (a0) == 0x1007d843u ? 9u : (a0) == 0x1007d848u ? 10u : (a0) == 0x1007d84cu ? 11u : (a0) == 0x1007d85au ? 12u : 0u), (a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

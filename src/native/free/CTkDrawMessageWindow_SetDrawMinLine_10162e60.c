@@ -7,18 +7,18 @@ void CTkDrawMessageWindow_SetDrawMinLine(struct o_10162e00_0 *self, uintptr_t ar
 {
     uint32_t eax;
     uint32_t t1;
-    if (self->f_58 == 0u)
+    if (self->f_58_1 == 0u)
     {
-        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_58;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_58_1;
         goto L_10162e78;
     }
-    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_58;
-    self->f_50 = (uint16_t)((uint16_t)arg1);
+    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_58_1;
+    self->f_50_2 = (uint16_t)((uint16_t)arg1);
     (CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162ef0_0 *)self), 0u);
     return;
 L_10162e78:;
-    t1 = self->f_4e;
-    self->f_50 = (uint16_t)((uint16_t)t1);
+    t1 = self->f_4e_2;
+    self->f_50_2 = (uint16_t)((uint16_t)t1);
     (CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162ef0_0 *)self), 0u);
     return;
 }

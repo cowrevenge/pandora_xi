@@ -257,7 +257,7 @@ E_10005320:;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
-        l_a4 = (uintptr_t)(&g_1034f9ec);
+        l_a4 = (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c));
         l_a8 = arg1;
         edi = (uintptr_t)(&g_10455ba0);
         eax = 0xffffffffu;
@@ -269,7 +269,7 @@ E_10005320:;
             ecx--;
         }
         *out_eax = (uint32_t)eax;
-        t1 = (uint32_t)(XI_AT(-172) fn_103129b8((void *)ecx, (struct x_menu_conf1 *)arg1, (uintptr_t)(&g_1034f9ec), 0u, ebx, edi, arg1, esi, (uintptr_t)(&g_1034f9ec), out_edx));
+        t1 = (uint32_t)(XI_AT(-172) fn_103129b8((void *)ecx, (struct x_menu_conf1 *)arg1, (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c)), 0u, ebx, edi, arg1, esi, (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c)), out_edx));
         t2 = (*out_ecx);
         t3 = (uint32_t)(*out_edx);
         if (t1 != 0u)
@@ -278,7 +278,7 @@ E_10005320:;
             ecx = t2;
             edx = t3;
         E_10005389:;
-            esi = (uintptr_t)(g_1034f930);
+            esi = (uintptr_t)((&g_1034f7e0.a_150[0]));
             edi = (uintptr_t)(&g_10455ba0);
         L_10005393:;
         E_10005393:;
@@ -294,11 +294,11 @@ E_10005320:;
             t5 = (*out_edx);
             t6 = *((uintptr_t *)esi);
             *((uint8_t *)edi) = (uint8_t)((uint8_t)t4);
-            l_a8 = (uintptr_t)(&g_1034f9ec);
+            l_a8 = (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c));
             l_ac = 0u;
             l_94[(int32_t)((uint32_t)t6)] = (uint32_t)((uint32_t)((int8_t)t4));
             *out_eax = (uint32_t)((int8_t)t4);
-            t7 = (uint32_t)(XI_AT(-176) fn_103129b8((void *)t6, 0, (uintptr_t)(&g_1034f9ec), 0u, ebx, (uintptr_t)((uint8_t *)edi), t5, (uintptr_t)((uintptr_t *)esi), (uintptr_t)(&g_1034f9ec), out_edx));
+            t7 = (uint32_t)(XI_AT(-176) fn_103129b8((void *)t6, 0, (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c)), 0u, ebx, (uintptr_t)((uint8_t *)edi), t5, (uintptr_t)((uintptr_t *)esi), (uintptr_t)(((struct o_1034f9ec *)&g_1034f7e0.f_20c)), out_edx));
             t8 = (*out_ecx);
             t9 = (uint32_t)(*out_edx);
             if (t7 != 0u)

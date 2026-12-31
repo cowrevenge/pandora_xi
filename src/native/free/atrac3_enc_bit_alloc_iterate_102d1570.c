@@ -1,11 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d1570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_bit_alloc_iterate_102d1570.h"
+#include "atrac3_enc_gain_apply_102d1cd0.h"
+#include "atrac3_enc_save_alloc_state_102d1b10.h"
 #include "atrac3_enc_copy_channel_state_102d1a70.h"
 #include "atrac3_enc_gain_points_count_102d1c50.h"
 
 uint32_t atrac3_enc_bit_alloc_iterate(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -298,7 +303,7 @@ E_102d16b8:
         *out_eax = t14;
         *out_edx = t13;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-        t15 = pnx_gcall_at(pnx_esp, 0x102d1cd0u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(loc_58), (uint32_t)(uintptr_t)(loc_54), (uint32_t)(uintptr_t)(loc_50), (uint32_t)(uintptr_t)(loc_4c), (uint32_t)(uintptr_t)(loc_48));
+        t15 = (atrac3_enc_gain_apply(t14, ecx, t13, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), ebx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t16 = (*out_edx);
         if ((int32_t)t15 <= 0)
         {
@@ -641,7 +646,7 @@ E_102d19ac:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x38u;
-    t44 = pnx_gcall_at(pnx_esp, 0x102d1b10u, 0x0u, 0u, 0u, 0u, 10u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(eax)), (uint32_t)(uintptr_t)(loc_58), (uint32_t)(uintptr_t)(loc_54), (uint32_t)(uintptr_t)(loc_50), (uint32_t)(uintptr_t)(loc_4c), (uint32_t)(uintptr_t)(loc_48), (uint32_t)(uintptr_t)(loc_44), (uint32_t)(uintptr_t)(loc_40), (uint32_t)(uintptr_t)(loc_3c));
+    t44 = atrac3_enc_save_alloc_state(in_df, pnx_esp, ebx, (uint32_t)(uintptr_t)(eax));
     t45 = (*out_ecx);
     t46 = (*out_edx);
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t44));

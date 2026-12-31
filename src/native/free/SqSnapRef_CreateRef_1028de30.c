@@ -3,7 +3,7 @@
 #include "SqSnapRef_CreateRef_1028de30.h"
 #include "sqmdSnapNew_1028dc20.h"
 
-void SqSnapRef_CreateRef(uint32_t arg4, struct o_10278810_v232 *arg1, uintptr_t arg2, uintptr_t arg3)
+void SqSnapRef_CreateRef(uintptr_t arg4, struct o_10278810_v241 *arg1, uintptr_t arg2, uintptr_t arg3)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -21,4 +21,4 @@ void SqSnapRef_CreateRef(uint32_t arg4, struct o_10278810_v232 *arg1, uintptr_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqSnapRef_CreateRef(a0, a1, a2, a3, a4) (XI_SP(a4) SqSnapRef_CreateRef((a0), (struct o_10278810_v232 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))
+#define SqSnapRef_CreateRef(a0, a1, a2, a3, a4) (XI_SP(a4) SqSnapRef_CreateRef((uintptr_t)(uintptr_t)(a0), (struct o_10278810_v241 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))

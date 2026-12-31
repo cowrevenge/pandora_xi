@@ -1,15 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1017b310 */
 #define XI_TYPED
 #include "ZoneMap_do_FindSubArea_1017b310.h"
+#include "VCalibrate2_fn_10181aa0_10181aa0.h"
 #include "XiZone_FindSubArea_101889c0.h"
 
-/* not converted yet: VCalibrate2_fn_10181aa0 */
-#ifdef XI_JUDGE32
-#include "VCalibrate2_fn_10181aa0_10181aa0.h"
-#define VCalibrate2_fn_10181aa0(a0, a1) ((uintptr_t)(uint32_t)(VCalibrate2_fn_10181aa0)((struct VCalibrate2 *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t VCalibrate2_fn_10181aa0(uintptr_t, uintptr_t);
-#endif
 /* not converted yet: XiZone_fn_10188e00 */
 #ifdef XI_JUDGE32
 #include "XiZone_fn_10188e00_10188e00.h"
@@ -213,7 +207,7 @@ E_1017b35b:;
     self->f_3943c = 0u;
     self->f_39440 = 0u;
     self->f_39444 = 0u;
-    VCalibrate2_fn_10181aa0((uintptr_t)self, (uintptr_t)(&l_38));
+    VCalibrate2_fn_10181aa0((uintptr_t)self, (struct o_10181aa0_1 *)(&l_38));
 E_1017b3b7:;
     t17 = self->f_37520;
     ((struct o_1017b310_v83 *)edi)->f_28 = t17;
@@ -293,7 +287,6 @@ E_1017b437:;
     return t29;
 }
 
-#undef VCalibrate2_fn_10181aa0
 #undef XiZone_fn_10188e00
 #undef free_ftol_10311c6c
 #undef a_4

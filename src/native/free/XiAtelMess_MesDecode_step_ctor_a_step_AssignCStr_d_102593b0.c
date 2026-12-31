@@ -103,7 +103,7 @@ E_102593ec:;
     ((struct o_102593b0_v32 *)esi)->f_8 = 7u;
     *out_eax = eax;
     *out_edx = edx;
-    t5 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_1001b0f0_6 *)((struct o_102593b0_v32 *)esi), out_edx);
+    t5 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_10259120_1 *)((struct o_102593b0_v32 *)esi), out_edx);
     t6 = ((uintptr_t *)(*out_ecx));
     t7 = (*out_edx);
     *out_esi = in_esi;

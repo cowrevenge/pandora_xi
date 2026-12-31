@@ -6,7 +6,7 @@ void XiActor_GetTargetName(struct o_100845b0_0 *param_1, uintptr_t *out_eax)
 {
     if (param_1->f_70 == 0)
     {
-        *out_eax = (uint32_t)((uint32_t)(((struct o_10014cf0_v5 *)g_104568fc)->f_9 != '\0'));
+        *out_eax = (uint32_t)((uint32_t)(((struct o_10014cf0_v5 *)g_104568fc)->f_9_1 != '\0'));
         return;
     }
     *out_eax = (uint32_t)((param_1->f_70->f_128 >> 3) & 1);

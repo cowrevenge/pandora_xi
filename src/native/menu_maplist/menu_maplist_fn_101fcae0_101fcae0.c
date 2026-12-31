@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fcae0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_maplist_fn_101fcae0_101fcae0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
@@ -16,6 +17,9 @@
 
 void menu_maplist_fn_101fcae0(uint32_t pnx_entry, struct menu_maplist *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -295,7 +299,7 @@ E_101fc6f5:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x18u;
-                t35 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0x14u, (uint32_t)(uintptr_t)(edi));
+                t35 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), edi, 0u, pnx_esp, 0x14u, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t36 = (*out_ecx);
                 t37 = (*out_edx);
                 if (t35 == 0u)
@@ -343,7 +347,7 @@ E_101fc720:
                 *out_eax = (uint8_t)t41;
                 *out_edx = t43;
                 pnx_esp = pnx_sp0_src - 0x20u;
-                t44 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0x13u, (uint32_t)(uintptr_t)((uint8_t)t41));
+                t44 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), (uint8_t)t41, 0u, pnx_esp, 0x13u, (uint8_t)t41, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t45 = (*out_edx);
                 t46 = t39 * 0x54u + t40;
                 pnx_esp = pnx_sp0_src - 0x18u;
@@ -356,7 +360,7 @@ E_101fc720:
                 t51 = t38 + t39 * 8u;
                 xi_st32(XI_PTR(unsigned char *, t46) + (72), (uint32_t)(t51));
                 *out_ecx = t49;
-                t52 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x14u);
+                t52 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x14u, 0u, pnx_esp, 0xeu, 0x14u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t53 = (*out_ecx);
                 xi_st32(XI_PTR(unsigned char *, t46) + (76), (uint32_t)(t52));
                 t54 = (t53 & 0xffff0000u) | (uint16_t)((self->field_0x54) + 1u);

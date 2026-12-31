@@ -79,14 +79,13 @@ L_101e89d9: ;
         goto L_101e8a0d;
     }
     eax = (self->field_0x160);
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x101e8b00u + eax * 4u));
-    switch (t3 - XI_RD)
+    switch (eax)
     {
-    case 0x101e89ebu: goto L_101e89eb;
-    case 0x101e89f4u: goto L_101e89f4;
-    case 0x101e89fdu: goto L_101e89fd;
-    case 0x101e8a06u: goto L_101e8a06;
-    default: XI_TRAP(0x101e89e4u, "switch");
+    case 0: goto L_101e89eb;
+    case 1: goto L_101e89f4;
+    case 2: goto L_101e89fd;
+    case 3: goto L_101e8a06;
+    default: XI_TRAP(0x1e89e4u, "switch");
     }
     return 0;
 L_101e89eb: ;
@@ -200,7 +199,7 @@ L_101e8a69: ;
         xi_stf32(pnx_sp0 + (-24), (float)((float)(double)(float)(double)(int32_t)t33));
         *out_eax = t33;
         *out_edx = t32;
-        t34 = YkWndImage_SetPosAuto(XI_PTRP(unsigned char *, self), cow_f2bits((double)(float)(double)(int32_t)t33), cow_f2bits((double)(float)(double)(int32_t)t32), cow_f2bits((double)(float)(double)(int32_t)t33), cow_f2bits((double)(float)(double)(int32_t)t32), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t34 = YkWndImage_SetPosAuto(XI_CAST(unsigned char *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), cow_f2bits((double)(float)(double)(int32_t)t33), cow_f2bits((double)(float)(double)(int32_t)t32), cow_f2bits((double)(float)(double)(int32_t)t33), cow_f2bits((double)(float)(double)(int32_t)t32), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t35 = (*out_edx);
         eax = t34;
         edx = t35;

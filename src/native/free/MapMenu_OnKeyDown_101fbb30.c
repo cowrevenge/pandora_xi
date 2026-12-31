@@ -85,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     d6 = (double)(float)xi_fr(pnx_fcw, d5 + d5);
     d7 = (double)(float)xi_fr(pnx_fcw, d5 * (double)(XI_GLOBAL(float, 0x1032a3a0u)));
     t8 = (XI_GLOBAL(uint32_t, 0x10663888u));
-    (YkWndMapMain_DisableMarkEdit(XI_CAST(unsigned char *, t8), cow_f2bits(d7), cow_f2bits(d6), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWndMapMain_DisableMarkEdit(XI_CAST(unsigned char *, t8), (uint32_t)(t3 - t4), cow_f2bits(d6), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (XI_GLOBAL(uint32_t, 0x10663888u));
     xi_st16(XI_PTR(unsigned char *, t10) + (22), (uint16_t)(7u));

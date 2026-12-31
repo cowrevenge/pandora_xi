@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100780d0 */
 #define XI_TYPED
 #include "makeActionPacket_100780d0.h"
+#include "enQueSet_100ddd20.h"
 
 /* not converted yet: gcZoneSendQueSearch */
 #ifdef XI_JUDGE32
@@ -9,9 +10,8 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uintptr_t makeActionPacket(void *self, uintptr_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uintptr_t arg8, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx)
+uintptr_t makeActionPacket(void *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg8, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -28,14 +28,14 @@ uintptr_t makeActionPacket(void *self, uintptr_t arg4, uint32_t arg5, uint32_t a
     }
     eax = (uintptr_t)t1;
     ecx = t2;
-    ((struct o_100780d0_v8 *)eax)->f_8 = (uint16_t)((uint16_t)arg1);
+    ((struct o_100780d0_v8 *)eax)->f_8_2 = (uint16_t)((uint16_t)arg1);
     ((struct o_100780d0_v8 *)eax)->f_4 = arg2;
-    ((struct o_100780d0_v8 *)eax)->f_a = (uint16_t)((uint16_t)arg3);
+    ((struct o_100780d0_v8 *)eax)->f_a_2 = (uint16_t)((uint16_t)arg3);
     ((struct o_100780d0_v8 *)eax)->f_c = arg4;
     ((struct o_100780d0_v8 *)eax)->f_10 = arg5;
     ((struct o_100780d0_v8 *)eax)->f_14 = arg6;
     ((struct o_100780d0_v8 *)eax)->f_18 = arg7;
-    XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_100780d0_v8 *)eax), (uintptr_t)0x1cu, (uintptr_t)0u);
+    enQueSet((struct o_100ddd20_0 *)((struct o_100780d0_v8 *)eax), 0x1cu, 0u, &pnx_callee_edx);
     return 0u;
 L_1007812c:;
     return 0xffffffffu;
@@ -45,4 +45,4 @@ L_1007812c:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define makeActionPacket(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a9) makeActionPacket((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define makeActionPacket(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)makeActionPacket((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

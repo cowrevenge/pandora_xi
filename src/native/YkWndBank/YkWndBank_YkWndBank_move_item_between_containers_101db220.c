@@ -448,14 +448,13 @@ L_101db422: ;
 E_101db422:
     if (ebx > 0x10u) goto L_101db5d3;
 E_101db42b:
-    t23 = xi_ld32(XI_PTR(unsigned char *, 0x101db63cu + xi_ld8(XI_PTR(unsigned char *, 0x101db64cu + ebx)) * 4u));
-    switch (t23 - XI_RD)
+    switch (ebx)
     {
-    case 0x101db43au: eax = xi_ld8(XI_PTR(unsigned char *, 0x101db64cu + ebx)); goto L_101db43a;
-    case 0x101db4e9u: eax = xi_ld8(XI_PTR(unsigned char *, 0x101db64cu + ebx)); goto L_101db4e9;
-    case 0x101db5b7u: eax = xi_ld8(XI_PTR(unsigned char *, 0x101db64cu + ebx)); goto L_101db5b7;
-    case 0x101db5d3u: goto L_101db5d3;
-    default: XI_TRAP(0x101db433u, "switch");
+    case 0: eax = 0u; goto L_101db43a;
+    case 2: eax = 1u; goto L_101db4e9;
+    case 8: case 10: case 11: case 12: case 13: case 14: case 15: case 16: eax = 2u; goto L_101db5b7;
+    case 1: case 3: case 4: case 5: case 6: case 7: case 9: goto L_101db5d3;
+    default: XI_TRAP(0x1db433u, "switch");
     }
     return 0;
 L_101db43a: ;
@@ -705,12 +704,11 @@ E_101db5a0:
     if (ebx - 1u > 8u) goto L_101db5f2;
     eax = ebx - 1u;
 E_101db5a8:
-    t50 = xi_ld32(XI_PTR(unsigned char *, 0x101db660u + xi_ld8(XI_PTR(unsigned char *, 0x101db668u + eax)) * 4u));
-    switch (t50 - XI_RD)
+    switch (eax)
     {
-    case 0x101db3dbu: loc_c = xi_ld32(pnx_sp0 + (-12)); loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_18 = xi_ld32(pnx_sp0 + (-24)); goto L_101db3db;
-    case 0x101db5f2u: ecx = xi_ld8(XI_PTR(unsigned char *, 0x101db668u + eax)); goto L_101db5f2;
-    default: XI_TRAP(0x101db5b0u, "switch");
+    case 0: case 1: case 3: case 8: loc_c = xi_ld32(pnx_sp0 + (-12)); loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_18 = xi_ld32(pnx_sp0 + (-24)); goto L_101db3db;
+    case 2: case 4: case 5: case 6: case 7: ecx = 1u; goto L_101db5f2;
+    default: XI_TRAP(0x1db5b0u, "switch");
     }
     return 0;
 L_101db5b7: ;
@@ -751,12 +749,11 @@ E_101db5f2:
     if (esi - 1u > 8u) goto L_101db609;
     eax = esi - 1u;
 E_101db5fa:
-    t51 = xi_ld32(XI_PTR(unsigned char *, 0x101db674u + xi_ld8(XI_PTR(unsigned char *, 0x101db67cu + eax)) * 4u));
-    switch (t51 - XI_RD)
+    switch (eax)
     {
-    case 0x101db3dbu: edx = xi_ld8(XI_PTR(unsigned char *, 0x101db67cu + eax)); loc_c = xi_ld32(pnx_sp0 + (-12)); loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_18 = xi_ld32(pnx_sp0 + (-24)); goto L_101db3db;
-    case 0x101db609u: edx = xi_ld8(XI_PTR(unsigned char *, 0x101db67cu + eax)); goto L_101db609;
-    default: XI_TRAP(0x101db602u, "switch");
+    case 0: case 1: case 3: case 8: edx = 0u; loc_c = xi_ld32(pnx_sp0 + (-12)); loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_14 = xi_ld32(pnx_sp0 + (-20)); loc_18 = xi_ld32(pnx_sp0 + (-24)); goto L_101db3db;
+    case 2: case 4: case 5: case 6: case 7: edx = 1u; goto L_101db609;
+    default: XI_TRAP(0x1db602u, "switch");
     }
     return 0;
 L_101db609: ;

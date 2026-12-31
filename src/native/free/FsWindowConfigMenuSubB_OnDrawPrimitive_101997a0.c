@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101997a0 */
 #define XI_TYPED
 #include "FsWindowConfigMenuSubB_OnDrawPrimitive_101997a0.h"
+#include "FsConfigMenu_DrawButtonShape_10196a20.h"
 #include "FsGameConfigMenu_do_DrawButtonShape_10196b80.h"
 
-/* not converted yet: FsConfigMenu_DrawButtonShape */
-#ifdef XI_JUDGE32
-#include "FsConfigMenu_DrawButtonShape_10196a20.h"
-#ifdef XI_STACK
-#define FsConfigMenu_DrawButtonShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(FsConfigMenu_DrawButtonShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#else
-#define FsConfigMenu_DrawButtonShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(FsConfigMenu_DrawButtonShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#endif
-#else
-extern uintptr_t FsConfigMenu_DrawButtonShape(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FsConfigMenu_DrawButtonShape(sp, ...) (FsConfigMenu_DrawButtonShape)(__VA_ARGS__)
-#endif
 /* not converted yet: FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a */
 #ifdef XI_JUDGE32
 #include "FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a_10199e00.h"
@@ -112,7 +101,7 @@ uintptr_t FsWindowConfigMenuSubB_OnDrawPrimitive(uint32_t pnx_entry, struct o_10
 E_101997a0:;
     t1 = self->f_38;
     *out_eax = t1;
-    t2 = FsConfigMenu_DrawButtonShape(-20, (uintptr_t)self, t1, 1u, 2u, eax, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx);
+    t2 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t1, 1u, 2u, eax, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx));
     eax = t2;
 E_101997b0:;
     t3 = self->f_2c;
@@ -148,7 +137,6 @@ E_101997ff:;
     return eax;
 }
 
-#undef FsConfigMenu_DrawButtonShape
 #undef FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a
 #undef FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate
 #undef l_4

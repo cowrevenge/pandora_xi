@@ -9,7 +9,7 @@ void YkWndAuctionMain_YkWndAuctionMain_deleting_dtor_a(struct x_menu_album *para
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = ((XI_AT(-8) YkWndAuctionMain_YkWndAuctionMain_dtor((struct o_10146b40_0 *)param_1, (uint32_t)(*out_eax), (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    *out_eax = ((XI_AT(-8) YkWndAuctionMain_YkWndAuctionMain_dtor((struct o_100398d0_0 *)param_1, (uint32_t)(*out_eax), (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     if ((param_2 & 1) != 0)
     {
         *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));

@@ -6,7 +6,7 @@ void CBaseList_Prev(uint32_t pnx_entry, uint32_t in_edx, uintptr_t arg_0x4, uint
 {
     XI_ENTER
     uintptr_t t1;
-    struct o_100030c0_v5 **t2;
+    struct o_100030c0_v14 **t2;
     switch (pnx_entry)
     {
         case 1:
@@ -19,7 +19,7 @@ E_10269a70:;
     t1 = arg_0x4;
     arg_0x4 = (uint32_t)((uint32_t)t1 - 4u);
 E_10267b10:;
-    t2 = ((struct o_101a5690_v1073 *)arg_0x4)->f_c;
+    t2 = ((struct o_101a5690_v1072 *)arg_0x4)->f_c;
     arg_0x4 = (uintptr_t)t2;
     (void)XI_CALL_AT(0, (uintptr_t)(*t2)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)(*t2), (uintptr_t)in_edx);
     return;

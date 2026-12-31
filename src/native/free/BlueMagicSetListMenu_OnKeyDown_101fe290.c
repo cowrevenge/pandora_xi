@@ -85,19 +85,18 @@ E_101fe290:
         goto L_101fe389;
     }
 E_101fe2a2:
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x101fe390u + (uint32_t)(int16_t)arg1 * 4u - 4u));
-    switch (t1 - XI_RD)
+    switch ((uint32_t)(int16_t)arg1 - 1u)
     {
-    case 0x101fe2a9u: goto L_101fe2a9;
-    case 0x101fe2fau: goto L_101fe2fa;
-    case 0x101fe31fu: goto L_101fe31f;
-    case 0x101fe32au: goto L_101fe32a;
-    case 0x101fe339u: goto L_101fe339;
-    case 0x101fe348u: goto L_101fe348;
-    case 0x101fe357u: goto L_101fe357;
-    case 0x101fe366u: goto L_101fe366;
-    case 0x101fe389u: eax = (uint32_t)(int16_t)arg1 - 1u; edx = in_edx; goto L_101fe389;
-    default: XI_TRAP(0x101fe2a2u, "switch");
+    case 4: goto L_101fe2a9;
+    case 5: goto L_101fe2fa;
+    case 6: goto L_101fe31f;
+    case 3: goto L_101fe32a;
+    case 2: goto L_101fe339;
+    case 1: goto L_101fe348;
+    case 0: goto L_101fe357;
+    case 8: goto L_101fe366;
+    case 7: eax = (uint32_t)(int16_t)arg1 - 1u; edx = in_edx; goto L_101fe389;
+    default: XI_TRAP(0x1fe2a2u, "switch");
     }
     return 0;
 L_101fe2a9: ;
@@ -218,7 +217,7 @@ E_101fe366:
     *out_edx = t5;
     t6 = xi_ld8(self + (52));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t7 = (uint32_t)(uintptr_t)(BlueMagicSetListMenu_do_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, t4, t4));
+    t7 = (uint32_t)(uintptr_t)(BlueMagicSetListMenu_do_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, t5, t4));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;

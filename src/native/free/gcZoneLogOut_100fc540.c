@@ -33,7 +33,7 @@ uintptr_t gcZoneLogOut(uintptr_t eax, uintptr_t edx, uintptr_t esi, uint32_t arg
         *out_esi = saved_esi;
         return eax;
     }
-    ((struct o_100fc540_v14 *)esi)->f_18 = (uint16_t)((uint16_t)1u);
+    ((struct o_100fc540_v14 *)esi)->f_18_2 = (uint16_t)((uint16_t)1u);
     arg_0x4 = 2u;
     (void)XI_CALL_AT(-4, (uintptr_t)c_100fc180, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     edx = (*out_edx);

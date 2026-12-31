@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10260a30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseVideoRenderer_GetStdDev_10260a30.h"
+#include "isqrt_102609d0.h"
 #include "free_alldiv_10316840_10316840.h"
 #include "llMulDiv_102662e0.h"
 
@@ -81,14 +82,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x40u);
                 xi_st32(pnx_sp0 + (-44), (uint32_t)(arg3 - t4));
                 *out_ecx = arg3 - t4;
                 *out_edx = t6;
-                t8 = free_alldiv_10316840(arg3 - t4, t7, arg1 - 1u, t6, t6, (uint32_t *)(uintptr_t)(out_edx));
+                t8 = free_alldiv_10316840(arg3 - t4, arg3 - t4, t7, arg1 - 1u, t6, (uint32_t *)(uintptr_t)(out_edx));
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(t8));
                 *out_ecx = t9;
                 *out_edx = t10;
                 pnx_esp = pnx_sp0_src - 0x1cu;
-                t11 = pnx_gcall_at(pnx_esp, 0x102609d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))));
+                t11 = (isqrt(t8, &pnx_callee_eax), pnx_callee_eax);
                 t12 = (*out_ecx);
                 t13 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t11));

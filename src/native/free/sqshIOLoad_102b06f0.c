@@ -160,16 +160,15 @@ L_102b076a: ;
 E_102b076a:
     if (arg1 - 0xa0002u > 7u) goto L_102b0803;
 E_102b077f:
-    t16 = xi_ld32(XI_PTR(unsigned char *, 0x102b0834u + arg1 * 4u - 0x280008u));
-    switch (t16 - XI_RD)
+    switch (arg1 - 655362u)
     {
-    case 0x102b0786u: goto L_102b0786;
-    case 0x102b079fu: goto L_102b079f;
-    case 0x102b07b8u: goto L_102b07b8;
-    case 0x102b07d1u: goto L_102b07d1;
-    case 0x102b07eau: goto L_102b07ea;
-    case 0x102b0803u: goto L_102b0803;
-    default: XI_TRAP(0x102b077fu, "switch");
+    case 7: goto L_102b0786;
+    case 5: goto L_102b079f;
+    case 6: goto L_102b07b8;
+    case 3: goto L_102b07d1;
+    case 0: goto L_102b07ea;
+    case 1: case 2: case 4: goto L_102b0803;
+    default: XI_TRAP(0x2b077fu, "switch");
     }
     return 0;
 L_102b0786: ;

@@ -5,8 +5,8 @@
 void CTkInputCtrl_set_target_mode(struct o_10150a60_0 *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
-    param_1->f_14 = (uint8_t)0;
-    param_1->f_48 = param_2;
+    param_1->f_14_1 = (uint8_t)0;
+    param_1->a_0_148[0].f_48 = param_2;
     return;
 }
 

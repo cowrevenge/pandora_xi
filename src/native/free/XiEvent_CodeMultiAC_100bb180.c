@@ -43,14 +43,13 @@ uint32_t eax;
     }
     eax = t1;
     edx = xi_ld32(self + (32));
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x100bb324u + eax * 4u));
-    switch (t2 - XI_RD)
+    switch (eax)
     {
-    case 0x100bb1aeu: goto L_100bb1ae;
-    case 0x100bb1eeu: goto L_100bb1ee;
-    case 0x100bb22eu: goto L_100bb22e;
-    case 0x100bb2c0u: goto L_100bb2c0;
-    default: XI_TRAP(0x100bb1a7u, "switch");
+    case 0: goto L_100bb1ae;
+    case 1: goto L_100bb1ee;
+    case 2: case 3: goto L_100bb22e;
+    case 4: goto L_100bb2c0;
+    default: XI_TRAP(0x0bb1a7u, "switch");
     }
     return;
 L_100bb1ae: ;

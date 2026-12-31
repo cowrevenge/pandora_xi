@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFWCaClrQueryRank_wrapper_inner_step_shared_step_10107780.h"
 
-uint32_t FFWCaClrQueryRank_wrapper_inner_step_shared_step(struct o_10105fa0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edx)
+uint32_t FFWCaClrQueryRank_wrapper_inner_step_shared_step(struct o_10104e50_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edx)
 {
     uint32_t ebp;
     uint32_t edi;
@@ -46,4 +46,4 @@ L_101077d5:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaClrQueryRank_wrapper_inner_step_shared_step(a0, a1, a2, a3, a4) FFWCaClrQueryRank_wrapper_inner_step_shared_step((struct o_10105fa0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))
+#define FFWCaClrQueryRank_wrapper_inner_step_shared_step(a0, a1, a2, a3, a4) FFWCaClrQueryRank_wrapper_inner_step_shared_step((struct o_10104e50_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))

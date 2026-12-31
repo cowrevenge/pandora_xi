@@ -34,14 +34,14 @@ uint32_t send_0x102_extended_job(void *self, uintptr_t arg1, uintptr_t *arg2, ui
     eax = t1;
     ecx = t2;
     edx = t3;
-    ((struct o_100fd0b0_v12 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100fd0b0_v12 *)eax)->f_5 = (uint8_t)0u;
+    ((struct o_100fd0b0_v12 *)eax)->f_4_1 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100fd0b0_v12 *)eax)->f_5_1 = (uint8_t)0u;
     esi = (uintptr_t)arg2;
     edi = eax + 8u;
     ecx = 0x27u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)(*((uintptr_t *)esi));
+        *((uintptr_t *)edi) = *((uintptr_t *)esi);
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

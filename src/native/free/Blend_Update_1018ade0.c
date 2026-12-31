@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018ade0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Blend_Update_1018ade0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "Blend_AllocResult_1018aeb0.h"
 #include "Blend_FreeResult_1018ada0.h"
 #include "Blend_Update_1018ade0.h"
@@ -12,6 +13,7 @@
 
 void Blend_Update(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -90,7 +92,7 @@ E_1018ae1b:
             t7 = (*out_ecx);
             t8 = (*out_edx);
             *out_edx = t8;
-            t9 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
+            t9 = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, edi, &pnx_callee_edx);
             t10 = (*out_edx);
             xi_st32(self + (8), (uint32_t)(0u));
             eax = t9;

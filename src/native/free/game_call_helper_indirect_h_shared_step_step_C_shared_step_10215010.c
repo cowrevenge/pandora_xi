@@ -1,16 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10215010.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10215010 */
+#define XI_TYPED
 #include "game_call_helper_indirect_h_shared_step_step_C_shared_step_10215010.h"
 
-void game_call_helper_indirect_h_shared_step_step_C_shared_step(uint32_t *param_1)
+void game_call_helper_indirect_h_shared_step_step_C_shared_step(struct o_10215010_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((*(uint32_t *)((char *)(param_1) + 268u)) == 0) {
-        xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))) + (76), (uint8_t)(2));
-      }
-      return;
-/* COW_LIFTED END */
+    if (param_1->f_10c == 0)
+    {
+        ((struct o_100088f0_v37 *)(*(&g_104e1958.a_0[0].f_3f4)))->f_4c = (uint8_t)2;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_call_helper_indirect_h_shared_step_step_C_shared_step(a0) game_call_helper_indirect_h_shared_step_step_C_shared_step((struct o_10215010_0 *)(uintptr_t)(a0))

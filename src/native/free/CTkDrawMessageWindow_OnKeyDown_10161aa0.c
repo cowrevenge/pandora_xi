@@ -1,80 +1,100 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10161aa0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10161aa0 */
+#define XI_TYPED
 #include "CTkDrawMessageWindow_OnKeyDown_10161aa0.h"
-#include "CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a_10162f00.h"
 #include "CTkMenuMng_CTkMenuMng_ResetCurMCD_1015e830.h"
-#include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 
-uint32_t CTkDrawMessageWindow_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: CTkMenuMng_CreateDrawMenu */
+#ifdef XI_JUDGE32
+#include "CTkMenuMng_CreateDrawMenu_1015e350.h"
+#ifdef XI_STACK
+#define CTkMenuMng_CreateDrawMenu(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, ...) ((uintptr_t)(uint32_t)(CTkMenuMng_CreateDrawMenu)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
+#else
+#define CTkMenuMng_CreateDrawMenu(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, ...) ((uintptr_t)(uint32_t)(CTkMenuMng_CreateDrawMenu)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
+#endif
+#else
+extern uintptr_t CTkMenuMng_CreateDrawMenu(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define CTkMenuMng_CreateDrawMenu(sp, ...) (CTkMenuMng_CreateDrawMenu)(__VA_ARGS__)
+#endif
+/* not converted yet: CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a */
+#ifdef XI_JUDGE32
+#include "CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a_10162f00.h"
+#ifdef XI_STACK
+#define CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(sp, a0, a1, a2, a4, a5, a6) (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+#define CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(sp, a0, a1, a2, a4, a5, a6) (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#endif
+#else
+extern void CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(sp, ...) (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a)(__VA_ARGS__)
+#endif
+uintptr_t CTkDrawMessageWindow_OnKeyDown(void *self, uint32_t arg1, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
+    XI_ENTER
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    struct o_10161aa0_t3 *t3;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if ((uint32_t)(int16_t)arg1 == 5u) goto L_10161ac0;
-    if ((uint32_t)(int16_t)arg1 != 6u)
+    struct o_10061240_v23 *t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (((uint32_t)((int16_t)arg1)) == 5u)
     {
-        eax = (uint32_t)(int16_t)arg1 - 6u;
+        goto L_10161ac0;
+    }
+    if (((uint32_t)((int16_t)arg1)) != 6u)
+    {
+        eax = ((uint32_t)((int16_t)arg1)) - 6u;
         edx = in_edx;
         goto L_10161b07;
     }
-    *out_eax = (uint32_t)(int16_t)arg1 - 6u;
+    *out_eax = ((uint32_t)((int16_t)arg1)) - 6u;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = CTkMenuMng_CTkMenuMng_ResetCurMCD(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0u, 0x10621838u, (pnx_sp0_src - 0xcu), out_eax);
-    t2 = (*out_edx);
+    t1 = (XI_AT(-12) CTkMenuMng_CTkMenuMng_ResetCurMCD((struct o_1015dbb0_0 *)(&g_10621838), 0u, (uintptr_t)(&g_10621838), out_eax));
+    t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;
-L_10161ac0: ;
-    if ((XI_GLOBAL(uint32_t, 0x105781d4u)) == 0u)
+L_10161ac0:;
+    if (g_105781d4 == 0)
     {
-        eax = (uint32_t)(int16_t)arg1 - 5u;
+        eax = ((uint32_t)((int16_t)arg1)) - 5u;
         edx = in_edx;
     }
     else
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x105781d4u));
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        ecx = (uintptr_t)g_105781d4;
+        *out_eax = (uintptr_t)(*((struct o_10161aa0_t3 **)ecx));
         *out_edx = in_edx;
-        t3 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (76))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
-        t5 = (*out_edx);
+        t3 = *((struct o_10161aa0_t3 **)ecx);
+        t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10161aa0_t3 **)ecx));
+        t5 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t5;
     }
-    if ((XI_GLOBAL(uint32_t, 0x105781d8u)) != 0u)
+    if (g_105781d8 != 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x105781d8u));
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        t6 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (76))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
+        ecx = (uintptr_t)g_105781d8;
+        *out_edx = (uintptr_t)((struct o_10136f00_v18 *)ecx)->f_0;
+        t6 = ((struct o_10136f00_v18 *)ecx)->f_0;
+        XI_CALL_AT(-4, (uintptr_t)t6->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10136f00_v18 *)ecx));
         t7 = (*out_edx);
         edx = t7;
     }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t8 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036f96cu, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0x1036f96cu, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t8 = CTkMenuMng_CreateDrawMenu(-20, 0x0u, (uintptr_t)(&g_10621838), (uintptr_t)(&g_1036f96c), 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (uintptr_t)(&g_1036f96c), 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1036f96c), 1u, 0u);
     t9 = (*out_edx);
-    if (t8 == 0u)
+    if (t8 == 0)
     {
         eax = t8;
         edx = t9;
@@ -82,16 +102,21 @@ L_10161ac0: ;
     else
     {
         edx = t9;
-        t10 = (XI_GLOBAL(uint32_t, 0x1057876cu));
-        xi_st8(XI_PTR(unsigned char *, t10) + (84), (uint8_t)(1u));
+        t10 = g_1057876c;
+        ((struct o_10079810_v26 *)t10)->f_54 = (uint8_t)1u;
         *out_eax = t10;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t11 = (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(0u, 0u, edx, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t11 = (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(-12, 0u, 0u, edx, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         t12 = (*out_edx);
         eax = t11;
         edx = t12;
     }
-L_10161b07: ;
+L_10161b07:;
     *out_edx = edx;
     return eax;
 }
+
+#undef CTkMenuMng_CreateDrawMenu
+#undef CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkDrawMessageWindow_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) CTkDrawMessageWindow_OnKeyDown((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

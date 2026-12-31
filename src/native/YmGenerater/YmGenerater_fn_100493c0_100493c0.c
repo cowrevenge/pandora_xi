@@ -1,21 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100493c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100493c0 */
+#define XI_TYPED
 #include "YmGenerater_fn_100493c0_100493c0.h"
 #include "CMoGeneratorClone_FindCmdByType_100492f0.h"
 
-void YmGenerater_fn_100493c0(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+void YmGenerater_fn_100493c0(struct o_100493c0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = CMoGeneratorClone_FindCmdByType(XI_CAST(unsigned char *, param_1), 1, (*out_edx), out_edx);
-      if (iVar1 == 0) {
-        XI_GLOBAL(uint32_t, 0x1047bc70u) = (uint32_t)(0);
-;
-        *out_eax = (uint32_t)(0x1047bc70u); return;
-      }
-      iVar1 = CMoGeneratorClone_FindCmdByType(XI_CAST(unsigned char *, param_1), 1u, (*out_edx), out_edx);
-      *out_eax = (uint32_t)((uint32_t)(iVar1 + 4)); return;
-/* COW_LIFTED END */
+    uintptr_t iVar1;
+    iVar1 = (uintptr_t)CMoGeneratorClone_FindCmdByType((struct o_100492f0_0 *)param_1, 1, (*out_edx), out_edx);
+    if (iVar1 == 0)
+    {
+        g_1047bc70 = 0;
+        *out_eax = (uintptr_t)(&g_1047bc70);
+        return;
+    }
+    iVar1 = (uintptr_t)CMoGeneratorClone_FindCmdByType((struct o_100492f0_0 *)param_1, 1u, (*out_edx), out_edx);
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)iVar1 + 4));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmGenerater_fn_100493c0(a0, a1, a2) YmGenerater_fn_100493c0((struct o_100493c0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -21,7 +21,7 @@ uint32_t YkWndImage_SetPosAuto(struct o_101ef990_0 *self, uint32_t in_fswx, uint
     double d8;
     double d9;
     uint32_t eax = 0u;
-    struct o_1019a470_v336 *esi;
+    struct o_1019a470_v339 *esi;
     double loc_4_f;
     uint32_t t1;
     uintptr_t t12;

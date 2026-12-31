@@ -4,28 +4,11 @@
 #include "App_SetGlobalAndClearCamera_set_global_helper_10016400.h"
 #include "CApp_get_instance_10016410.h"
 #include "Camera_ClearByte0A_10014ce0.h"
-#include "NT_wraps_ntGameInit_do_ntTimeNowGet_100d9990.h"
-
-/* not converted yet: KmItem_fn_100fc160 */
-#ifdef XI_JUDGE32
 #include "KmItem_fn_100fc160_100fc160.h"
-#define KmItem_fn_100fc160() ((uintptr_t)(uint32_t)(KmItem_fn_100fc160)())
-#else
-extern uintptr_t KmItem_fn_100fc160(void);
-#endif
-/* not converted yet: gcZoneFlgOrSet */
-#ifdef XI_JUDGE32
+#include "NT_wraps_ntGameInit_do_ntTimeNowGet_100d9990.h"
 #include "gcZoneFlgOrSet_100fc180.h"
-#ifdef XI_STACK
-#define gcZoneFlgOrSet(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(gcZoneFlgOrSet)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define gcZoneFlgOrSet(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(gcZoneFlgOrSet)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t gcZoneFlgOrSet(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define gcZoneFlgOrSet(sp, ...) (gcZoneFlgOrSet)(__VA_ARGS__)
-#endif
-uint32_t NT_do_get_instance(struct o_100493f0_v7 *self, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+uint32_t NT_do_get_instance(struct o_10028cd0_v172 *self, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -62,7 +45,7 @@ uint32_t NT_do_get_instance(struct o_100493f0_v7 *self, uint32_t in_ebx, uintptr
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-4) NT_wraps_ntGameInit_do_ntTimeNowGet((uint8_t *)self, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    t1 = ((XI_AT(-12) NT_wraps_ntGameInit_do_ntTimeNowGet((uint8_t *)self, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (self->f_4 == 0u)
@@ -101,11 +84,11 @@ uint32_t NT_do_get_instance(struct o_100493f0_v7 *self, uint32_t in_ebx, uintptr
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t7 = ((uint32_t)gcZoneFlgOrSet(-16, 0x400u, 0u, 0u, out_eax, out_ecx, out_edx));
+    t7 = (XI_AT(-16) gcZoneFlgOrSet(0x400u, 0u, 0u, out_eax, out_ecx, out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     *out_edx = t9;
-    t10 = ((uint32_t)gcZoneFlgOrSet(-16, 1u, 0u, 0u, out_eax, out_ecx, out_edx));
+    t10 = (XI_AT(-20) gcZoneFlgOrSet(1u, 0u, 0u, out_eax, out_ecx, out_edx));
     t11 = (*out_edx);
     self->f_4 = 0u;
     *out_edx = t11;
@@ -192,8 +175,5 @@ L_100d9a2d:;
     return (uint32_t)eax;
 }
 
-#undef KmItem_fn_100fc160
-#undef gcZoneFlgOrSet
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NT_do_get_instance(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) NT_do_get_instance((struct o_100493f0_v7 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define NT_do_get_instance(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) NT_do_get_instance((struct o_10028cd0_v172 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "MenuPanels_do_known_abilities_bits_get_10223360.h"
 #include "MenuPanels_TestBit_10223390.h"
-
-/* not converted yet: known_abilities_bits_get */
-#ifdef XI_JUDGE32
 #include "known_abilities_bits_get_100e6020.h"
-#define known_abilities_bits_get(a0) (known_abilities_bits_get)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void known_abilities_bits_get(uintptr_t *);
-#endif
+
 void MenuPanels_do_known_abilities_bits_get(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = param_1;
@@ -20,8 +14,6 @@ void MenuPanels_do_known_abilities_bits_get(uint32_t param_1, uintptr_t *out_eax
     *out_eax = (uint32_t)(iVar2 != 0);
     return;
 }
-
-#undef known_abilities_bits_get
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define MenuPanels_do_known_abilities_bits_get(a0, a1, a2, a3) MenuPanels_do_known_abilities_bits_get((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

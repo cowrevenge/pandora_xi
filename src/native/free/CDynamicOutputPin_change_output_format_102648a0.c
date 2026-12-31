@@ -16,7 +16,7 @@
 extern uintptr_t CDynamicOutputPin_change_media_type(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CDynamicOutputPin_change_media_type(sp, ...) (CDynamicOutputPin_change_media_type)(__VA_ARGS__)
 #endif
-uintptr_t CDynamicOutputPin_change_output_format(struct o_102648a0_0 *self, uint32_t arg4, uint32_t arg5, uintptr_t arg6, uintptr_t arg7, struct o_102648a0_5 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CDynamicOutputPin_change_output_format(struct o_102648a0_0 *self, uint32_t arg4, uint32_t arg5, uintptr_t arg6, uintptr_t arg7, struct o_1025fd40_8 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -80,7 +80,7 @@ uintptr_t CDynamicOutputPin_change_output_format(struct o_102648a0_0 *self, uint
     l_60 = 0u;
     l_64 = (uintptr_t)arg1;
     *out_eax = (uintptr_t)arg1;
-    t2 = (uintptr_t)((XI_AT(-104) CMediaType_ctor_copy_from_am_type((struct o_10262cd0_8 *)(&l_54), arg1, 0, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), ((struct o_102648a0_v12 *)(*out_eax)));
+    t2 = (uintptr_t)((XI_AT(-104) CMediaType_ctor_copy_from_am_type((struct o_10262a10_4 *)(&l_54), arg1, 0, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), ((struct o_102648a0_v12 *)(*out_eax)));
     t3 = (uint32_t)(*out_edx);
     l_4 = 0u;
     l_60 = (uintptr_t)(&l_54);
@@ -95,7 +95,7 @@ uintptr_t CDynamicOutputPin_change_output_format(struct o_102648a0_0 *self, uint
     edx = t5;
     edi = t4;
     l_4 = 0xffffffffu;
-    ((XI_AT(-96) CMediaType_dtor((struct o_10262cd0_8 *)(&l_54), eax, out_edx)), 0u);
+    ((XI_AT(-96) CMediaType_dtor((struct o_10262a10_4 *)(&l_54), eax, out_edx)), 0u);
     t6 = (*out_edx);
     t7 = l_c;
     *in_fs_base = t7;
@@ -111,10 +111,10 @@ L_1026490c:;
     *out_eax = arg3;
     *out_edx = (uintptr_t)self->f_0;
     t8 = self->f_0;
-    t9 = XI_CALL_AT(-92, (uintptr_t)t8->f_58, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5, (uintptr_t)arg6, (uintptr_t)arg7);
+    t9 = XI_CALL_AT(-92, (uintptr_t)t8->f_58, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)self, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5, (uintptr_t)arg6, (uintptr_t)arg7);
     t10 = (*out_edx);
     l_4 = 0xffffffffu;
-    ((XI_AT(-96) CMediaType_dtor((struct o_10262cd0_8 *)(&l_54), eax, out_edx)), 0u);
+    ((XI_AT(-96) CMediaType_dtor((struct o_10262a10_4 *)(&l_54), eax, out_edx)), 0u);
     t11 = (*out_edx);
     if (((int32_t)t9) >= 0)
     {
@@ -158,4 +158,4 @@ L_1026495d:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDynamicOutputPin_change_output_format(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a12) CDynamicOutputPin_change_output_format((struct o_102648a0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_102648a0_5 *)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))
+#define CDynamicOutputPin_change_output_format(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a12) CDynamicOutputPin_change_output_format((struct o_102648a0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_1025fd40_8 *)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))

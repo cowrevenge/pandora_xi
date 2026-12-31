@@ -169,7 +169,7 @@ E_1000bef7:;
     {
         eax = xi_fsw(x0, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x100u;
     E_1000bf06:;
-        ((struct o_100030c0_v5 *)ecx)->f_8 = 0x3f800000u;
+        ((struct o_100030c0_v14 *)ecx)->f_8 = 0x3f800000u;
     }
 E_1000bf09:;
     if ((xi_fsw(loc_10_f, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x100u) != 0u)

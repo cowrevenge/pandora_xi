@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007bc10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmdf_COM_RECAST_1007bc10.h"
+#include "format_hours_minutes_seconds_101c93c0.h"
 #include "CTkMsgWinData_AddSystemString_10129e80.h"
 #include "KaMenuMagicGetRecastTime_1022b2f0.h"
 #include "MenuPanels_FindRecordIdByText_10222e20.h"
@@ -10,6 +11,7 @@
 
 uint32_t cmdf_COM_RECAST(uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -90,7 +92,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x220u);
     edx = t8;
     xi_st32(pnx_sp0 + (-524), (uint32_t)(eax));
     pnx_esp = pnx_sp0_src - 0x208u;
-    t9 = pnx_gcall_at(pnx_esp, 0x101c93c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-520))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-516))));
+    t9 = format_hours_minutes_seconds(eax, in_ebp, 0u, (*out_esi), pnx_esp, &pnx_callee_ecx);
     xi_st32(pnx_sp0 + (-528), (uint32_t)(t9));
     t10 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
     xi_st32(pnx_sp0 + (-532), (uint32_t)(t10));
@@ -152,7 +154,7 @@ L_1007bc8a: ;
         ecx = xi_ld32(pnx_sp0 + (-516));
         xi_st32(pnx_sp0 + (-524), (uint32_t)(eax));
         pnx_esp = pnx_sp0_src - 0x208u;
-        t22 = pnx_gcall_at(pnx_esp, 0x101c93c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-520))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-516))));
+        t22 = format_hours_minutes_seconds(eax, in_ebp, 0u, (*out_esi), pnx_esp, &pnx_callee_ecx);
         xi_st32(pnx_sp0 + (-528), (uint32_t)(t22));
         t23 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
         xi_st32(pnx_sp0 + (-532), (uint32_t)(t23));
@@ -168,7 +170,7 @@ L_1007bc8a: ;
         xi_st32(pnx_sp0 + (-524), (uint32_t)(ecx));
         xi_st32(pnx_sp0 + (-528), (uint32_t)(eax));
         pnx_esp = pnx_sp0_src - 0x200u;
-        t20 = pnx_gcall_at(pnx_esp, 0x101c93c0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-520))));
+        t20 = format_hours_minutes_seconds(eax, in_ebp, 0u, (*out_esi), pnx_esp, &pnx_callee_ecx);
         xi_st32(pnx_sp0 + (-528), (uint32_t)(t20));
         t21 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
         xi_st32(pnx_sp0 + (-532), (uint32_t)(t21));

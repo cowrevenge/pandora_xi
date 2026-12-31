@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KaMenuMagicGetRecastTime_1022b2f0.h"
 
-uint32_t KaMenuMagicGetRecastTime(uintptr_t arg1)
+uintptr_t KaMenuMagicGetRecastTime(uintptr_t arg1)
 {
     int64_t q1;
     uint32_t t2;
@@ -23,4 +23,4 @@ L_1022b320:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuMagicGetRecastTime(a0) KaMenuMagicGetRecastTime((uintptr_t)(uintptr_t)(a0))
+#define KaMenuMagicGetRecastTime(a0) ((uint32_t)(uintptr_t)KaMenuMagicGetRecastTime((uintptr_t)(uintptr_t)(a0)))

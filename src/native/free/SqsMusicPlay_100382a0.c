@@ -15,7 +15,7 @@ void SqsMusicPlay(uintptr_t param_1, uintptr_t param_2, uintptr_t in_eax, uintpt
     *out_ecx = (uintptr_t)g_1046393c;
     if (g_1046393c != 0)
     {
-        (XI_AT(-16) bgm_open_music_file_b(0u, (uintptr_t)((struct o_100355f0_t3 *)(*out_ecx)), 0u, param_1, in_ebp, 0, in_edi, (*out_edx), (uint32_t)in_esi, (struct o_10035fb0_v13 *)in_ebp, in_ebx, in_edi, in_esi, param_1, param_2, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-16) bgm_open_music_file_b(0u, (uintptr_t)((struct o_10018850_v52 *)(*out_ecx)), 0u, param_1, in_ebp, 0, in_edi, (*out_edx), (uint32_t)in_esi, (struct o_10035fb0_v13 *)in_ebp, in_ebx, in_edi, in_esi, param_1, param_2, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     return;
 }

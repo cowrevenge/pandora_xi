@@ -457,7 +457,7 @@ E_1025422d:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
 
     *out_eax = pnx_gcall_at(pnx_esp, 0x103161a8u, 0x6u, 0u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx), 2u, (uint32_t)(uintptr_t)(t42), 1u);
-    XI_TRAP(0x10254233u, "no way on");
+    XI_TRAP(0x254233u, "no way on");
     return 0;
 L_10254212: ;
 E_10254212:

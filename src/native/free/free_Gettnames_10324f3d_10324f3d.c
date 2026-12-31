@@ -1,11 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10324f3d.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_Gettnames_10324f3d_10324f3d.h"
+#include "fn_10312fd6_10312fd6.h"
+#include "fn_103169e0_103169e0.h"
 #include "fn_10317480_10317480.h"
 #include "fn_10317500_10317500.h"
 
 uint32_t free_Gettnames_10324f3d(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_df = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -213,7 +220,7 @@ L_10324f90: ;
     *out_ecx = t31;
     *out_edx = t32;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t34 = pnx_gcall_at(pnx_esp, 0x10312fd6u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t33), (uint32_t)(uintptr_t)(t29), (uint32_t)(uintptr_t)(t25));
+    t34 = fn_10312fd6(t33, pnx_esp, &pnx_callee_ecx);
     t35 = (*out_ecx);
     t36 = (*out_edx);
     if (t34 == 0u)
@@ -229,7 +236,7 @@ L_10324f90: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x2cu;
-        pnx_gcall_at(pnx_esp, 0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103d3814u))), 0xacu, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+        fn_103169e0(0u, ebx, (XI_GLOBAL(uint32_t, 0x103d3814u)), 0xacu, 0u, 0u, 0u, edi, esi, pnx_esp, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t37 = (*out_ecx);
         t38 = (*out_edx);
         ecx = t37;

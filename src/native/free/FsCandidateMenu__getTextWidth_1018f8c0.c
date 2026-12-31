@@ -1,108 +1,79 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018f8c0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018f8c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsCandidateMenu__getTextWidth_1018f8c0.h"
-
-/* not converted yet: font_usgaiji_shape_find */
-#ifdef XI_JUDGE32
 #include "font_usgaiji_shape_find_1011cec0.h"
-#ifdef XI_STACK
-#define font_usgaiji_shape_find(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(font_usgaiji_shape_find)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define font_usgaiji_shape_find(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(font_usgaiji_shape_find)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t font_usgaiji_shape_find(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define font_usgaiji_shape_find(sp, ...) (font_usgaiji_shape_find)(__VA_ARGS__)
-#endif
-uintptr_t FsCandidateMenu__getTextWidth(uintptr_t self, struct o_1011cf70_4 *arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+uint32_t FsCandidateMenu__getTextWidth(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
     uint32_t ebx;
-    uintptr_t ecx;
-    uintptr_t edx;
-    uintptr_t esi;
-    uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    if (arg1->a_0[0] == 0u)
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
     {
         ebx = 0u;
         goto L_1018f915;
     }
     eax = in_eax;
-    ecx = self;
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = 0u;
     esi = 0u;
-L_1018f8d0:;
-    if (arg1->a_0[(int32_t)((uint32_t)esi)] < 0x80u)
+L_1018f8d0: ;
+    if (xi_ld8(XI_PTR(unsigned char *, arg1 + esi)) < 0x80u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | arg1->a_0[(int32_t)((uint32_t)esi)];
+        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + esi));
         goto L_1018f8db;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | arg1->a_0[(int32_t)((uint32_t)esi)];
-    if (((uint8_t)eax) <= 0x9fu)
-    {
-        goto L_1018f8e7;
-    }
-L_1018f8db:;
-    if (((uint8_t)eax) < 0xe0u)
-    {
-        goto L_1018f8e3;
-    }
-    if (((uint8_t)eax) <= 0xffu)
-    {
-        goto L_1018f8e7;
-    }
-L_1018f8e3:;
-    if (((uint8_t)eax) != 0x7fu)
-    {
-        goto L_1018f8fb;
-    }
-L_1018f8e7:;
-    if (((uint8_t)eax) != 0x7fu)
+    eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + esi));
+    if ((uint8_t)eax <= 0x9fu) goto L_1018f8e7;
+L_1018f8db: ;
+    if ((uint8_t)eax < 0xe0u) goto L_1018f8e3;
+    if ((uint8_t)eax <= 0xffu) goto L_1018f8e7;
+L_1018f8e3: ;
+    if ((uint8_t)eax != 0x7fu) goto L_1018f8fb;
+L_1018f8e7: ;
+    if ((uint8_t)eax != 0x7fu)
     {
         ebx = ebx + 0xeu;
     }
-    if (arg1->a_1[(int32_t)((uint32_t)esi)] == 0u)
+    if (xi_ld8(XI_PTR(unsigned char *, arg1 + esi + 1u)) == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | arg1->a_1[(int32_t)((uint32_t)esi)];
+        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + esi + 1u));
         goto L_1018f90e;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | arg1->a_1[(int32_t)((uint32_t)esi)];
-    esi = (uint32_t)esi + 2u;
-L_1018f90f:;
-    if (arg1->a_0[(int32_t)((uint32_t)esi)] != 0u)
-    {
-        goto L_1018f8d0;
-    }
-L_1018f915:;
+    eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + esi + 1u));
+    esi = esi + 2u;
+L_1018f90f: ;
+    if (xi_ld8(XI_PTR(unsigned char *, arg1 + esi)) != 0u) goto L_1018f8d0;
+L_1018f915: ;
     return ebx;
-L_1018f8fb:;
-    if (((uint8_t)eax) != 6u)
+L_1018f8fb: ;
+    if ((uint8_t)eax != 6u)
     {
-        t1 = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)eax)));
+        t1 = (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        t2 = font_usgaiji_shape_find(-8, t1, ecx, esi, &pnx_callee_eax, out_edx, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t2 = font_usgaiji_shape_find(t1, ecx, esi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         eax = t2;
         ecx = t3;
         edx = t4;
-        ebx = ebx + (uint32_t)t2;
+        ebx = ebx + t2;
     }
-L_1018f90e:;
-    esi = (uint32_t)esi + 1u;
+L_1018f90e: ;
+    esi = esi + 1u;
     goto L_1018f90f;
     return eax;
 }
-
-#undef font_usgaiji_shape_find
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FsCandidateMenu__getTextWidth(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) FsCandidateMenu__getTextWidth((uintptr_t)(uintptr_t)(a0), (struct o_1011cf70_4 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

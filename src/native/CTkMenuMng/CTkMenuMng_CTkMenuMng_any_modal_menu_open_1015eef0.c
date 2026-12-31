@@ -8,9 +8,9 @@ void CTkMenuMng_CTkMenuMng_any_modal_menu_open(uintptr_t *out_eax)
     uintptr_t eax;
     uintptr_t esi;
     uintptr_t t1;
-    if (g_103722d8.a_0[0].f_0 != 0u)
+    if (g_103722d8.f_0 != 0u)
     {
-        esi = (uintptr_t)(((struct o_103722f8 *)&g_103722d8.a_0[0].f_20));
+        esi = (uintptr_t)(((struct o_103722f8 *)&g_103722d8.f_20));
     L_1015eeff:;
         if (((struct o_1015eea0_v1 *)esi)->f_0 == 0)
         {
@@ -27,7 +27,7 @@ void CTkMenuMng_CTkMenuMng_any_modal_menu_open(uintptr_t *out_eax)
             {
                 eax = (uintptr_t)(*((uintptr_t **)eax));
                 *out_eax = (uintptr_t)((uintptr_t *)eax);
-                t1 = XI_CALL_AT(0, (uintptr_t)((struct o_1015eea0_v10 *)(*((uintptr_t *)eax)))->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uintptr_t *)eax));
+                t1 = XI_CALL_AT(0, (uintptr_t)((struct o_1002dc10_v2404 *)(*((uintptr_t *)eax)))->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uintptr_t *)eax));
                 eax = t1;
             }
         }

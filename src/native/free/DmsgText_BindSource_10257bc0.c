@@ -1,21 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10257bc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10257bc0 */
+#define XI_TYPED
 #include "DmsgText_BindSource_10257bc0.h"
 #include "DmsgText_swap_header_10257330.h"
 
-void DmsgText_BindSource(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void DmsgText_BindSource(uintptr_t param_1, uintptr_t param_2, struct o_10257bc0_2 *in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(param_2));
-      if (xi_ld16(XI_PTR(unsigned char *, param_2) + (8)) != 1) {
-        DmsgText_swap_header(XI_CAST(unsigned char *, param_1), in_eax, param_2, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    ((struct o_1010b4a0_v220 *)param_1)->f_4 = param_2;
+    if (((struct o_10257bc0_1 *)param_2)->f_8_2 != 1)
+    {
+        DmsgText_swap_header(param_1, (struct o_10257330_1 *)in_eax, param_2, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_BindSource(a0, a1, a2, a3, a4) DmsgText_BindSource((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10257bc0_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))

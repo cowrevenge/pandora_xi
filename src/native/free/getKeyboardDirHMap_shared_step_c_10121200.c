@@ -1,61 +1,73 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10121200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10121200 */
+#define XI_TYPED
 #include "getKeyboardDirHMap_shared_step_c_10121200.h"
 
-void getKeyboardDirHMap_shared_step_c(uint32_t param_1, uint32_t *out_eax)
+void getKeyboardDirHMap_shared_step_c(uint32_t param_1, uintptr_t *out_eax)
 {
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
+    *out_eax = param_1;
+    uintptr_t puVar1;
+    uintptr_t iVar2;
     uint32_t uVar3;
-    iVar2 = (XI_GLOBAL(uint32_t, 0x104e1d44u));
-      switch(param_1) {
-      case 0:
-        uVar3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (568));
-        break;
-      case 1:
-        uVar3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (552));
-        break;
-      case 2:
-        uVar3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (568)) & 0x200;
-        if (uVar3 == 0) {
-          uVar3 = 0;
-        }
-        else {
-          uVar3 = (((uint32_t)((uVar3 >> 8)) & 0xffffffu) << 8 | ((uint32_t)(1) & 0xffu));
-        }
-        puVar1 = (uint32_t)((XI_GLOBAL(uint32_t, 0x104e1d44u)) + 0x228);
-        xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (556), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, iVar2) + (552), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)) & 0x200));
-        *out_eax = (uint32_t)(uVar3); return;
-      case 3:
-        uVar3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (552)) & 0x200;
-        if (uVar3 == 0) {
-          xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (556), (uint32_t)(0));
-          xi_st32(XI_PTR(unsigned char *, iVar2) + (552), (uint32_t)(0));
-          *out_eax = (uint32_t)(0); return;
-        }
-        xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (556), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, iVar2) + (552), (uint32_t)(uVar3));
-        *out_eax = (uint32_t)((((uint32_t)((uVar3 >> 8)) & 0xffffffu) << 8 | ((uint32_t)(1) & 0xffu))); return;
-      case 4:
-        if ((xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (544)) & 0x200) == 0) {
-          *out_eax = (uint32_t)(0); return;
-        }
-        *out_eax = (uint32_t)(1); return;
-      case 5:
-        uVar3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d44u))) + (560));
-        break;
-      default:
-        *out_eax = (uint32_t)(param_1 & 0xffffff00); return;
-      }
-      if ((uVar3 & 0x200) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    iVar2 = *(&g_104e1958.a_0[0].f_3ec);
+    switch (param_1)
+    {
+        case 0:
+            uVar3 = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_238;
+            break;
+        case 1:
+            uVar3 = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_228;
+            break;
+        case 2:
+            uVar3 = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_238 & 0x200;
+            if (uVar3 == 0)
+            {
+                uVar3 = 0;
+            }
+            else
+            {
+                uVar3 = ((((uint32_t)(uVar3 >> 8)) & 0xffffffu) << 8) | (1 & 0xffu);
+            }
+            puVar1 = (*(&g_104e1958.a_0[0].f_3ec)) + 0x228;
+            ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c = 0;
+            ((struct o_10120d70_v1 *)iVar2)->f_228 = (uint32_t)(((struct o_100037d0_3 *)puVar1)->f_0 & 0x200);
+            *out_eax = uVar3;
+            return;
+        case 3:
+            uVar3 = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_228 & 0x200;
+            if (uVar3 == 0)
+            {
+                ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c = 0;
+                ((struct o_10120d70_v1 *)iVar2)->f_228 = 0;
+                *out_eax = 0;
+                return;
+            }
+            ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c = 0;
+            ((struct o_10120d70_v1 *)iVar2)->f_228 = uVar3;
+            *out_eax = (uint32_t)(((((uint32_t)(uVar3 >> 8)) & 0xffffffu) << 8) | (1 & 0xffu));
+            return;
+        case 4:
+            if ((((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_220 & 0x200) == 0)
+            {
+                *out_eax = 0;
+                return;
+            }
+            *out_eax = 1;
+            return;
+        case 5:
+            uVar3 = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_230;
+            break;
+        default:
+            *out_eax = (uint32_t)(param_1 & 0xffffff00);
+            return;
+    }
+    if ((uVar3 & 0x200) == 0)
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define getKeyboardDirHMap_shared_step_c(a0, a1) getKeyboardDirHMap_shared_step_c((a0), (uintptr_t *)(uintptr_t)(a1))

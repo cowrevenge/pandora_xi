@@ -1,40 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f1f8f.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f1f8f */
+#define XI_TYPED
 #include "D3DX_png_read_data_102f1f8f.h"
 #include "D3DX_png_error_102ef234.h"
 
-void D3DX_png_read_data(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void D3DX_png_read_data(uint32_t pnx_entry, struct o_102f1f8f_1 *arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-uint32_t eax;
-    uint32_t t1;
-    ;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t eax;
+    uintptr_t t1;
     switch (pnx_entry)
     {
-    case 0x102f1f9au: eax = in_eax; in_edx = (*out_edx); goto E_102f1f9a;
-    case 0x102f1fa9u: eax = in_eax; in_edx = (*out_edx); goto E_102f1fa9;
-    default: break;
+        case 1:
+            eax = in_eax;
+            in_edx = (*out_edx);
+            goto E_102f1f9a;
+        case 2:
+            eax = in_eax;
+            in_edx = (*out_edx);
+            goto E_102f1fa9;
+        default:
+            break;
     }
-E_102f1f8f:
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (80)) == 0u)
+E_102f1f8f:;
+    if (arg1->f_50 == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (80));
+        eax = arg1->f_50;
         goto L_102f1fa9;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (80));
-E_102f1f9a:
+    eax = arg1->f_50;
+E_102f1f9a:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3));
+    XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
     t1 = (*out_edx);
     *out_edx = t1;
     return;
-L_102f1fa9: ;
-E_102f1fa9:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (D3DX_png_error(0u, XI_CAST(unsigned char *, arg1), arg1, 0x10348174u, in_edx, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
-    XI_TRAP(0x102f1fafu, "no way on");
+L_102f1fa9:;
+E_102f1fa9:;
+    ((XI_AT(-12) D3DX_png_error(0u, (void *)arg1, (struct o_102ef234_2 *)arg1, (uintptr_t)(&g_10348174), in_edx, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
+    XI_TRAP(0x2f1fafu, "no way on");
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_png_read_data(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) D3DX_png_read_data(((a0) == 0x102f1f9au ? 1u : (a0) == 0x102f1fa9u ? 2u : 0u), (struct o_102f1f8f_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7)))

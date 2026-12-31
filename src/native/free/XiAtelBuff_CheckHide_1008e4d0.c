@@ -146,7 +146,7 @@ E_1008e5a0:
     {
     case 0x1008e5afu: goto L_1008e5af;
     case 0x1008e5f5u: goto L_1008e5f5;
-    default: XI_TRAP(0x1008e5a8u, "switch");
+    default: XI_TRAP(0x08e5a8u, "switch");
     }
     return 0;
 L_1008e511: ;
@@ -204,7 +204,7 @@ E_1008e5da:
     {
     case 0x1008e5e9u: goto L_1008e5e9;
     case 0x1008e5f5u: goto L_1008e5f5;
-    default: XI_TRAP(0x1008e5e2u, "switch");
+    default: XI_TRAP(0x08e5e2u, "switch");
     }
     return 0;
 L_1008e5e9: ;
@@ -217,7 +217,7 @@ E_1008e5f5:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t7 = (KaMenuBuff_fn_10193890(5u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (KaMenuBuff_fn_10193890(5u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)((pnx_esp - 0x8u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((uint8_t)t7 == 0u)

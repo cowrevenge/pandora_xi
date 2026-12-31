@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a0010.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdParseSkeletonTag_102a0010.h"
+#include "sqmdModel_ptr_list_find_10279a80.h"
 #include "SqhiNode_AppendChild_10291f30.h"
 #include "SqhiNode_Create_10291b90.h"
 #include "SqmdModel_AppendPair44_10279550.h"
@@ -21,6 +22,9 @@
 
 uint32_t sqmdParseSkeletonTag(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24cu;
@@ -238,7 +242,7 @@ E_102a035a:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x228u;
-    t120 = pnx_gcall_at(pnx_esp, 0x102858b0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(loc_230), (uint32_t)(uintptr_t)(loc_22c));
+    t120 = sq_debug_printf(loc_230, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t121 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-528));
     *out_esi = xi_ld32(pnx_sp0 + (-536));
@@ -256,7 +260,7 @@ E_102a0052:
     *out_ecx = t7;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x204u;
-    t8 = pnx_gcall_at(pnx_esp, 0x10279a80u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t7), 2u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-524))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-520))));
+    t8 = (sqmdModel_ptr_list_find(arg1, t7, 2u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if ((uint8_t)t8 == 0u)

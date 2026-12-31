@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10080140.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_ver_print_matching_lines_10080140.h"
+#include "ChatLog_AddFormattedMessage_10077e30.h"
 #include "FsBufferedLog_setBlockMode_1018ee20.h"
 #include "fn_10311ef0_10311ef0.h"
 
 uint32_t cmd_ver_print_matching_lines(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -104,7 +108,7 @@ L_100801ab: ;
                     *out_ecx = ecx;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x10u;
-                    t12 = pnx_gcall_at(pnx_esp, 0x10077e30u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(in_edi));
+                    t12 = ChatLog_AddFormattedMessage(esi, 0u, 0u, 0u, ebp, (*out_ebx), in_edi, esi, 0u, 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                     t13 = (*out_ecx);
                     t14 = (*out_edx);
                     eax = t12;

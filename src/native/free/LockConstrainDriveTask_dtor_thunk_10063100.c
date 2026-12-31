@@ -1,18 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10063100.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10063100 */
+#define XI_TYPED
 #include "LockConstrainDriveTask_dtor_thunk_10063100.h"
-#include "LockConstrainDriveTask_dtor_1005f660.h"
 
-void LockConstrainDriveTask_dtor_thunk(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: LockConstrainDriveTask_dtor */
+#ifdef XI_JUDGE32
+#include "LockConstrainDriveTask_dtor_1005f660.h"
+#ifdef XI_STACK
+#define LockConstrainDriveTask_dtor(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(LockConstrainDriveTask_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#else
+#define LockConstrainDriveTask_dtor(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(LockConstrainDriveTask_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#endif
+#else
+extern uintptr_t LockConstrainDriveTask_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define LockConstrainDriveTask_dtor(sp, ...) (LockConstrainDriveTask_dtor)(__VA_ARGS__)
+#endif
+void LockConstrainDriveTask_dtor_thunk(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_1005f660_10063100((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(out_edx));
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    LockConstrainDriveTask_dtor(0, (uintptr_t)((struct o_10063100_2 *)(*out_ecx)), (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+#undef LockConstrainDriveTask_dtor
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LockConstrainDriveTask_dtor_thunk(a0, a1, a2, a3) (XI_SP(a1) LockConstrainDriveTask_dtor_thunk((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

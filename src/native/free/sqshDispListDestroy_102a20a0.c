@@ -15,7 +15,7 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-uint32_t sqshDispListDestroy(uint32_t pnx_entry, void *self, struct o_100255c0_10 **arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t sqshDispListDestroy(uint32_t pnx_entry, void *self, struct o_10026990_16 **arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -26,7 +26,7 @@ uint32_t sqshDispListDestroy(uint32_t pnx_entry, void *self, struct o_100255c0_1
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t eax;
     uint32_t edx;
-    struct o_100255c0_10 *t1;
+    struct o_10026990_16 *t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -73,4 +73,4 @@ E_102a20bc:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshDispListDestroy(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) sqshDispListDestroy(((a0) == 0x102a20adu ? 1u : (a0) == 0x102a20bcu ? 2u : 0u), (void *)(uintptr_t)(a1), (struct o_100255c0_10 **)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define sqshDispListDestroy(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) sqshDispListDestroy(((a0) == 0x102a20adu ? 1u : (a0) == 0x102a20bcu ? 2u : 0u), (void *)(uintptr_t)(a1), (struct o_10026990_16 **)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -17,7 +17,7 @@
 extern uintptr_t TextInputFiles_AssignCStr(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define TextInputFiles_AssignCStr(sp, ...) (TextInputFiles_AssignCStr)(__VA_ARGS__)
 #endif
-void XiAtelMess_MesDecode_step_ctor_step_HasNoHead(struct o_10259340_1 *self, uint32_t arg1, struct o_100db810_1 *arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+void XiAtelMess_MesDecode_step_ctor_step_HasNoHead(struct o_1025a0e0_1 *self, uint32_t arg1, struct o_101334c0_v154 *arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -65,7 +65,7 @@ L_1025b0a7:;
     esi->f_24 = 0u;
     esi->f_0 = (uintptr_t)c_1033cee4;
     *out_edx = t5;
-    *out_eax = DmsgText_LinkNode(self, (struct o_1001b0f0_6 *)esi, (uint32_t)edx, &pnx_callee_ecx, out_edx);
+    *out_eax = DmsgText_LinkNode(self, (struct o_10018310_3 *)esi, (uint32_t)edx, &pnx_callee_ecx, out_edx);
     t6 = (*out_edx);
     *out_edx = t6;
     return;
@@ -80,4 +80,4 @@ L_1025b105:;
 #undef TextInputFiles_AssignCStr
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_MesDecode_step_ctor_step_HasNoHead(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) XiAtelMess_MesDecode_step_ctor_step_HasNoHead((struct o_10259340_1 *)(uintptr_t)(a0), (a1), (struct o_100db810_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define XiAtelMess_MesDecode_step_ctor_step_HasNoHead(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) XiAtelMess_MesDecode_step_ctor_step_HasNoHead((struct o_1025a0e0_1 *)(uintptr_t)(a0), (a1), (struct o_101334c0_v154 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

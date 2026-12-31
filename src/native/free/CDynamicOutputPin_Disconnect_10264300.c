@@ -47,9 +47,9 @@ uintptr_t CDynamicOutputPin_Disconnect(void *self, uint32_t in_edi, uint32_t in_
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);
     l_4 = 0u;
-    l_18 = (uintptr_t)(((struct o_n17202 *)((unsigned char *)t3 - XI_BY(12, 16))));
+    l_18 = (uintptr_t)(((struct o_n18588 *)((unsigned char *)t3 - XI_BY(12, 16))));
     *out_ecx = t4;
-    t6 = (XI_AT(20) CBasePin_DisconnectInternal((uintptr_t)(((struct o_n17202 *)((unsigned char *)t3 - XI_BY(12, 16)))), t5, out_eax, out_edx));
+    t6 = (XI_AT(20) CBasePin_DisconnectInternal((uintptr_t)(((struct o_n18588 *)((unsigned char *)t3 - XI_BY(12, 16)))), t5, out_eax, out_edx));
     t7 = (uint32_t)(*out_ecx);
     t8 = (uint32_t)(*out_edx);
     l_18 = t2;

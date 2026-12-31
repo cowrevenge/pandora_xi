@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10209000.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlPlntSubC_on_key_10209000.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
@@ -18,6 +19,9 @@
 
 uint32_t YkWndItemCtrlPlntSubC_on_key(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -257,7 +261,7 @@ E_102090e7:
 E_102090ef:
     *out_eax = (uint32_t)(int16_t)arg3 * 8u - (uint32_t)(int16_t)arg3;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t15 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xe5u);
+    t15 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0xe5u, 0u, pnx_esp, 9u, 0xe5u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t16 = xi_ld8(self + (34));
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_edx = t16;

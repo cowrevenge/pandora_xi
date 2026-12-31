@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10077fb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CommandMainLoop_10077fb0.h"
+#include "DebugGroupCheck_100e97d0.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "cmd_use_item_by_name_show_message_10077ed0.h"
 #include "gcZoneActIndex_100fc2e0.h"
@@ -59,7 +60,7 @@ uint32_t eax = 0u;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10078090u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = (DebugGroupCheck(&pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ebx = 0u;
@@ -166,7 +167,7 @@ L_1007800b: ;
             *out_ecx = t34;
             *out_edx = t35;
             t36 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)t31 * 4u));
-            t37 = gcZonePosSet(t35, t34, t33, t32, t32);
+            t37 = gcZonePosSet(t35, t34, t34, t33, t32);
             t38 = (*out_ecx);
             t39 = (*out_edx);
             eax = t37;

@@ -28,20 +28,20 @@ uint32_t MenuPanels_do_GetSingleton_a(void *self, uint32_t in_cf, uint32_t in_eb
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_100db810_1 *t4;
+    struct o_10002f00_r *t4;
     uintptr_t t5;
     void *t6;
     t1 = (uint16_t)((uint32_t)arg_0x4);
     t2 = ((XI_AT(-8) XiAtelMess_fn_1022bda0(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = ((XI_AT(-8) MenuPanels_GetRowFirstCell(t2, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((struct o_100db810_1 *)pnx_callee_eax));
+    t4 = ((XI_AT(-8) MenuPanels_GetRowFirstCell(t2, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((struct o_10002f00_r *)pnx_callee_eax));
     t5 = (*out_edx);
     t6 = ((void *)arg_0x8);
     arg_0x4 = (uintptr_t)t4;
     arg_0x8 = (uintptr_t)t6;
     *out_edx = t5;
-    return ((uint32_t)MenuPanels_do_GetSingleton_b(0, 0x0u, (uintptr_t)t6, (uintptr_t)((struct o_100db810_1 *)arg_0x4), arg_0x8, in_cf, (uintptr_t)t4, in_ebp, in_ebx, in_edi, t5, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    return ((uint32_t)MenuPanels_do_GetSingleton_b(0, 0x0u, (uintptr_t)t6, (uintptr_t)((struct o_10002f00_r *)arg_0x4), arg_0x8, in_cf, (uintptr_t)t4, in_ebp, in_ebx, in_edi, t5, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
 }
 
 #undef MenuPanels_do_GetSingleton_b

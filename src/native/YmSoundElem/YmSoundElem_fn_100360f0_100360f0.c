@@ -13,6 +13,7 @@ extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *)
 #endif
 uintptr_t YmSoundElem_fn_100360f0(void *self, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     double d1;
     double d2;
@@ -41,7 +42,7 @@ uintptr_t YmSoundElem_fn_100360f0(void *self, uintptr_t in_eax, uintptr_t in_edx
         goto L_10036164;
     }
     ecx = (uintptr_t)g_1046393c;
-    (SqsSeStop((uintptr_t)g_10463920, g_1046391c, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    ((XI_AT(-16) SqsSeStop((uintptr_t)g_10463920, g_1046391c, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
     return eax;
 L_1003614a:;
@@ -51,7 +52,7 @@ L_1003614a:;
     t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t4 = (*out_ecx);
     t5 = (*out_edx);
-    SqsSeVolumeDirect((uintptr_t)g_10463920, t3, 0u, (uint32_t)eax, &pnx_callee_eax);
+    (XI_AT(-20) SqsSeVolumeDirect((uintptr_t)g_10463920, t3, 0u, (uint32_t)eax, &pnx_callee_eax));
 L_10036164:;
     ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
 L_1003616b:;
@@ -61,4 +62,4 @@ L_1003616b:;
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSoundElem_fn_100360f0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)YmSoundElem_fn_100360f0((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define YmSoundElem_fn_100360f0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a4) YmSoundElem_fn_100360f0((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

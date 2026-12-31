@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e0560.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcInitBlack_100e0560.h"
+#include "RecvPacketControl_100fc370.h"
+#include "cow_net_clock_seconds_100dc080.h"
 #include "gcInitBlack_shared_step_100e05c0.h"
 
 void gcInitBlack(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
@@ -15,15 +17,15 @@ void gcInitBlack(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *ou
       }
       (gcInitBlack_shared_step(), 0u);
       xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108186), (uint16_t)(5));
-      cVar1 = pnx_gcall(0x100fc3b0u, 0x0u, 0u, 0u, 0u, 2u, 65u, 269354528u);
+      cVar1 = RecvPacketControl(65u, 269354528u, 0u);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }
-      cVar1 = pnx_gcall(0x100fc3b0u, 0x0u, 0u, 0u, 0u, 2u, 66u, 269354864u);
+      cVar1 = RecvPacketControl(66u, 269354864u, 0u);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      uVar2 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
+      uVar2 = cow_net_clock_seconds();
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108180), (uint32_t)(uVar2));
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

@@ -16,7 +16,7 @@ void atrac3_dec_get_bits(struct o_1001b2b0_v6 *param_1, uint32_t param_2, uint32
     uintptr_t pnx_callee_eax = 0u;
     uint32_t iVar1;
     iVar1 = (uint32_t)((uint32_t)((int32_t)param_1->f_40));
-    (atrac3_dec_peek_bits((uint32_t)(*out_ecx), in_edi, in_eax, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (atrac3_dec_peek_bits((*out_ecx), in_edi, in_eax, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     param_1->f_40 = (uint32_t)(iVar1 + param_2);
     return;
 }

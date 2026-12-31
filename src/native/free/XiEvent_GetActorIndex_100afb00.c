@@ -85,7 +85,7 @@ E_100afb14:
     case 0x100afb83u: goto L_100afb83;
     case 0x100afb88u: goto L_100afb88;
     case 0x100afbb4u: goto L_100afbb4;
-    default: XI_TRAP(0x100afb1cu, "switch");
+    default: XI_TRAP(0x0afb1cu, "switch");
     }
     return 0;
 L_100afb23: ;

@@ -1,23 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003fd70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003fd70 */
+#define XI_TYPED
 #include "YmScheduler_fn_1003fd70_1003fd70.h"
 #include "YmElem_GetRgbInt_1003fcf0.h"
 
-void YmScheduler_fn_1003fd70(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YmScheduler_fn_1003fd70(struct o_1003fd70_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_esi = (*out_ecx);
     uint8_t bVar1;
-    int iVar2;
-    bVar1 = xi_ld8(XI_PTR(unsigned char *, param_1) + (48)) & 0xf;
-      if ((bVar1 < 5) || (7 < bVar1)) {
-        *out_eax = (uint32_t)(param_1 + 0x80); return;
-      }
-      iVar2 = (YmElem_GetRgbInt(param_1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      *out_eax = (uint32_t)(iVar2 + (uint32_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (52)) * 0x10); return;
-/* COW_LIFTED END */
+    uintptr_t iVar2;
+    bVar1 = param_1->f_30 & 0xf;
+    if ((bVar1 < 5) || (7 < bVar1))
+    {
+        *out_eax = (uintptr_t)(&param_1->f_80);
+        return;
+    }
+    iVar2 = (YmElem_GetRgbInt((uintptr_t)param_1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_eax = (uint32_t)((uint32_t)iVar2 + (((uint32_t)param_1->f_34) * 0x10));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmScheduler_fn_1003fd70(a0, a1, a2, a3, a4) YmScheduler_fn_1003fd70((struct o_1003fd70_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

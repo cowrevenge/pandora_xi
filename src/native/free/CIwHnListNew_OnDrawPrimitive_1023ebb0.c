@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023ebb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwHnListNew_OnDrawPrimitive_1023ebb0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "CIwHnListNew_OnDrawPrimitive_shared_step_1011d7f0.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 
 uint32_t CIwHnListNew_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_edi = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
@@ -60,7 +64,7 @@ E_1023ebdf:
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t4 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, 0x3fu);
+        t4 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x3fu, 0u, pnx_esp, 8u, 0x3fu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         xi_st32(pnx_sp0 + (-28), (uint32_t)(t4));

@@ -4,12 +4,12 @@
 
 void TargetMenuSubB_get_text_pointer(struct o_10154cf0_0 *param_1, uintptr_t *out_eax)
 {
-    if (param_1->f_4 == 0)
+    if (param_1->a_4[0] == 0)
     {
-        *out_eax = param_1->f_8;
+        *out_eax = param_1->a_4[1];
         return;
     }
-    *out_eax = param_1->f_c;
+    *out_eax = param_1->a_4[2];
     return;
 }
 

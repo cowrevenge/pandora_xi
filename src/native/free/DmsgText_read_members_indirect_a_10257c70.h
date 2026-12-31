@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t DmsgText_read_members_indirect_a(struct o_100493f0_v7 *self);
+uint32_t DmsgText_read_members_indirect_a(struct o_10028cd0_v172 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DmsgText_read_members_indirect_a(a0) DmsgText_read_members_indirect_a((struct o_100493f0_v7 *)(uintptr_t)(a0))
+#define DmsgText_read_members_indirect_a(a0) DmsgText_read_members_indirect_a((struct o_10028cd0_v172 *)(uintptr_t)(a0))
 #endif

@@ -1,76 +1,75 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100df980.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100df980 */
+#define XI_TYPED
 #include "PriceYnCallBack_step_gcItemIndex_step_send_0x04E_auc_100df980.h"
 #include "RecvClose_100df930.h"
 #include "send_0x04E_auc_100df8e0.h"
 
-uint32_t PriceYnCallBack_step_gcItemIndex_step_send_0x04E_auc(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t PriceYnCallBack_step_gcItemIndex_step_send_0x04E_auc(uintptr_t arg4, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
-    if ((int32_t)arg1 < 0)
+    if (((int32_t)arg1) < 0)
     {
         eax = in_eax;
         goto L_100dfa18;
     }
-    if ((int32_t)arg2 < 0)
+    if (((int32_t)arg2) < 0)
     {
         eax = in_eax;
         goto L_100dfa18;
     }
-    if ((int32_t)arg3 < 0)
+    if (((int32_t)arg3) < 0)
     {
         eax = in_eax;
         goto L_100dfa18;
     }
-    if ((int32_t)arg3 > 65535)
+    if (((int32_t)arg3) > 65535)
     {
         eax = in_eax;
         goto L_100dfa18;
     }
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
+    if (g_104dfd98 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100dfa18;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (183416), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (183420), (uint32_t)(0u));
-    t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(XI_PTR(unsigned char *, t1) + (183424), (uint32_t)(0u));
-    t2 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(XI_PTR(unsigned char *, t2) + (183428), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (183432), (uint32_t)(0u));
+    eax = g_104dfd98;
+    ((struct o_10014220_v6 *)eax)->f_2cc78 = 0u;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_2cc7c = 0u;
+    t1 = g_104dfd98;
+    ((struct o_10014220_v6 *)t1)->f_2cc80 = 0u;
+    t2 = g_104dfd98;
+    ((struct o_10014220_v6 *)t2)->f_2cc84 = 0u;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_2cc88 = 0u;
     *out_edx = t2;
-    t3 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = send_0x04E_auc(4u, 0u, &pnx_callee_ecx);
+    t3 = g_104dfd98;
+    t4 = (uintptr_t)send_0x04E_auc(4u, 0u, &pnx_callee_ecx);
     t5 = (*out_edx);
-    if (t4 == 0u)
+    if (t4 == 0)
     {
         eax = t4;
         goto L_100dfa18;
     }
     eax = t4;
     edx = t5;
-    xi_st32(XI_PTR(unsigned char *, eax) + (8), (uint32_t)(arg1));
-    xi_st16(XI_PTR(unsigned char *, eax) + (12), (uint16_t)((uint16_t)arg2));
-    xi_st16(XI_PTR(unsigned char *, eax) + (14), (uint16_t)((uint16_t)arg3));
-    xi_st32(XI_PTR(unsigned char *, eax) + (16), (uint32_t)(arg4));
+    ((struct o_100df980_v14 *)eax)->f_8 = arg1;
+    ((struct o_100df980_v14 *)eax)->f_c_2 = (uint16_t)((uint16_t)arg2);
+    ((struct o_100df980_v14 *)eax)->f_e_2 = (uint16_t)((uint16_t)arg3);
+    ((struct o_100df980_v14 *)eax)->f_10 = arg4;
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t6 = (RecvClose(eax, 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (RecvClose((struct o_10098010_v11 *)eax, 0u, &pnx_callee_ecx, out_edx), 0u);
     return (t6 & 0xffffff00u) | 1u;
-L_100dfa18: ;
-    return eax & 0xffffff00u;
-    return eax;
+L_100dfa18:;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define PriceYnCallBack_step_gcItemIndex_step_send_0x04E_auc(a0, a1, a2, a3, a4, a5, a6, a7) PriceYnCallBack_step_gcItemIndex_step_send_0x04E_auc((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

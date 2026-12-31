@@ -2,7 +2,6 @@
 #define XI_TYPED
 #include "XiSkeletonActor_SetParts_100cfa50.h"
 #include "XiSkeletonActor_fn_100742b0_100742b0.h"
-#include "YmResource_AddRef_10071e90.h"
 
 /* not converted yet: KzObject_ConnectOSM */
 #ifdef XI_JUDGE32
@@ -15,6 +14,13 @@
 #else
 extern uintptr_t KzObject_ConnectOSM(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define KzObject_ConnectOSM(sp, ...) (KzObject_ConnectOSM)(__VA_ARGS__)
+#endif
+/* not converted yet: YmResource_AddRef */
+#ifdef XI_JUDGE32
+#include "YmResource_AddRef_10071e90.h"
+#define YmResource_AddRef(a0, a1, a2, a3, a4, a5) (YmResource_AddRef)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+extern void YmResource_AddRef(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #endif
 /* not converted yet: ResourceIter_FindNext */
 #ifdef XI_JUDGE32
@@ -50,7 +56,7 @@ void XiSkeletonActor_SetParts(uint32_t pnx_entry, struct o_100c4290_5 *self, str
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_n16813 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_n18142 *)(uintptr_t)(xi_my + (-28)))
 #else
     uintptr_t l_34;
     uintptr_t l_30;
@@ -58,7 +64,7 @@ void XiSkeletonActor_SetParts(uint32_t pnx_entry, struct o_100c4290_5 *self, str
     uintptr_t l_28;
     uintptr_t l_24;
     uintptr_t l_20;
-    struct o_n16813 l_1c;
+    struct o_n18142 l_1c;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -176,7 +182,7 @@ E_100cfa65:;
     l_30 = 0x2au;
     l_34 = eax;
     *out_edx = in_edx;
-    ((XI_AT(-56) XiSkeletonActor_fn_100742b0((struct o_100742b0_0 *)(&l_1c), (struct o_10047ce0_v391 *)eax, 0x2au, 0u, 0xffffffffu, 0u, esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
+    ((XI_AT(-56) XiSkeletonActor_fn_100742b0((struct o_100742b0_0 *)(&l_1c), (struct o_10047ce0_v402 *)eax, 0x2au, 0u, 0xffffffffu, 0u, esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
     t1 = (*out_edx);
     if ((*(&l_1c.f_14)) == 0)
     {
@@ -234,6 +240,7 @@ E_100cfabf:;
 }
 
 #undef KzObject_ConnectOSM
+#undef YmResource_AddRef
 #undef ResourceIter_FindNext
 #undef CXiActor_SpawnResourceGenerators
 #undef l_1c

@@ -15,7 +15,7 @@ uint32_t YkWndMapList_fn_101fd220(struct o_101fd220_0 *self, uintptr_t arg1, uin
     uintptr_t t3;
     uint8_t *t4;
     uint32_t t5;
-    if (((int32_t)g_10663aa8) > ((int32_t)(((uint16_t)arg1) - 0x7080u)))
+    if (((int32_t)(*(&g_10662e98.f_c10))) > ((int32_t)(((uint16_t)arg1) - 0x7080u)))
     {
         goto L_101fd247;
     }

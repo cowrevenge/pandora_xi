@@ -235,7 +235,7 @@ E_1011ef02:
 E_1011eef7:
         *out_ebx = ebx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        (Cell_DrawWithDefaultBlend(xi_ld32(pnx_sp0 + (-40)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (Cell_DrawWithDefaultBlend(xi_ld32(pnx_sp0 + (-40)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)((pnx_esp - 0x4u)), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 E_1011ef29:
     eax = 0u;

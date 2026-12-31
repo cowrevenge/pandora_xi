@@ -677,7 +677,7 @@ E_101fe7cc:;
                 E_101fe83f:;
                     *out_eax = eax;
                     *out_edx = edx;
-                    t18 = g_10663aac;
+                    t18 = *(&g_10662e98.f_c14);
                     t19 = (menu_bluinven_fn_101fd9f0(t18, esi, out_eax), (uint32_t)(*out_eax));
                     t20 = ((struct o_101fe760_v211 *)(*out_ecx));
                     t21 = (*out_edx);

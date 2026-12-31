@@ -123,7 +123,7 @@ E_1032191d:
 E_10321937:
     pnx_esp = pnx_sp0_src - 0xcu;
     *out_eax = free_amsg_exit_1031680c(0u, XI_CAST(unsigned char *, (*out_ecx)), 9u, ebp, in_ebx, edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    XI_TRAP(0x10321939u, "no way on");
+    XI_TRAP(0x321939u, "no way on");
 L_1032193f: ;
 E_1032193f:
     if (xi_ld8(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x109b270cu)) + (0)) == 0u) goto L_10321982;
@@ -166,7 +166,7 @@ E_10321959:
 E_10321966:
     pnx_esp = pnx_sp0_src - 0x10u;
     *out_eax = free_amsg_exit_1031680c(0u, XI_CAST(unsigned char *, (*out_ecx)), 9u, ebp, in_ebx, edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    XI_TRAP(0x10321968u, "no way on");
+    XI_TRAP(0x321968u, "no way on");
 L_1032196e: ;
 E_1032196e:
     *out_edi = edi;

@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f3660 */
 #define XI_TYPED
 #include "D3DXDecodeDXT5_102f3660.h"
-
-/* not converted yet: D3DXDecodeDXT1 */
-#ifdef XI_JUDGE32
 #include "D3DXDecodeDXT1_102f349f.h"
-#ifdef XI_STACK
-#define D3DXDecodeDXT1(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, ...) ((uintptr_t)(uint32_t)(D3DXDecodeDXT1)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a8), (a9), (a10), (a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define D3DXDecodeDXT1(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, ...) ((uintptr_t)(uint32_t)(D3DXDecodeDXT1)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a8), (a9), (a10), (a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t D3DXDecodeDXT1(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, ...);
-#define D3DXDecodeDXT1(sp, ...) (D3DXDecodeDXT1)(__VA_ARGS__)
-#endif
+
 uintptr_t D3DXDecodeDXT5(uint32_t pnx_entry, struct o_102f35dd_1 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, struct o_10003710_t3 *machine_esi, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -350,7 +339,7 @@ E_102f3660:;
     l_34 = (uintptr_t)arg1;
     *out_eax = t1;
     t2 = ((struct o_102f3660_10 *)arg_0x8);
-    t3 = D3DXDecodeDXT1(-56, (uintptr_t)arg1, t1, in_edi, in_esi, 0u, in_edx, esi, t1, pnx_st, pnx_top, 0u, out_edx, (uintptr_t)arg1, t1);
+    t3 = (XI_AT(-56) D3DXDecodeDXT1((struct o_10001e70_v183 *)arg1, t1, in_edi, in_esi, 0u, in_edx, esi, t1, pnx_st, pnx_top, 0u, out_edx));
     eax = t3;
     esi = (uintptr_t)t2;
     loc_30 = l_30;
@@ -533,7 +522,6 @@ E_102f3798:;
     return eax;
 }
 
-#undef D3DXDecodeDXT1
 #undef l_20
 #undef l_24
 #undef l_28

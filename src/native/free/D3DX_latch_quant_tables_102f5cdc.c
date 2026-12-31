@@ -1,75 +1,89 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f5cdc.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f5cdc */
+#define XI_TYPED
 #include "D3DX_latch_quant_tables_102f5cdc.h"
 
-void D3DX_latch_quant_tables(unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void D3DX_latch_quant_tables(void *self, uint32_t in_df, struct o_102f5cdc_2 *in_ebx, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
+    XI_ENTER
+    struct o_102f5cdc_v6 *eax;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t loc_10;
-    uint32_t loc_8;
+    uintptr_t esi;
+    struct o_102f5cdc_v6 *loc_10;
+    struct o_102f5cdc_v6 **loc_8;
     uint32_t loc_c;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uint32_t *t2;
+    struct o_10001e70_v183 *t3;
     uint32_t t4;
-    uint32_t t5;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, in_ebx) + (288)) > 0)
+    struct o_102f5cdc_v29 *t5;
+    if (((int32_t)in_ebx->f_120) > 0)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
         loc_c = 0u;
-        loc_8 = in_ebx + 0x124u;
-L_102f5cfa: ;
-        if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, loc_8) + (0))) + (76)) == 0u)
+        loc_8 = (struct o_102f5cdc_v6 **)(&in_ebx->f_124);
+    L_102f5cfa:;
+        if ((*loc_8)->f_4c == 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, loc_8) + (0));
-            loc_10 = xi_ld32(XI_PTR(unsigned char *, loc_8) + (0));
-            if ((int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (16)) < 0)
+            eax = *loc_8;
+            loc_10 = *loc_8;
+            if (((int32_t)eax->f_10) < 0)
             {
-                esi = xi_ld32(XI_PTR(unsigned char *, eax) + (16));
+                esi = eax->f_10;
                 goto L_102f5d1e;
             }
-            esi = xi_ld32(XI_PTR(unsigned char *, eax) + (16));
-            if ((int32_t)esi >= 4) goto L_102f5d1e;
-            if (xi_ld32(XI_PTR(unsigned char *, esi * 4u + in_ebx + 0x90u)) != 0u) goto L_102f5d32;
-L_102f5d1e: ;
-            xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebx) + (0))) + (20), (uint32_t)(0x33u));
-            xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebx) + (0))) + (24), (uint32_t)(esi));
+            esi = eax->f_10;
+            if (((int32_t)((uint32_t)esi)) >= 4)
+            {
+                goto L_102f5d1e;
+            }
+            if (in_ebx->a_90[(int32_t)((uint32_t)esi)].f_0 != 0)
+            {
+                goto L_102f5d32;
+            }
+        L_102f5d1e:;
+            in_ebx->f_0->f_14 = 0x33u;
+            in_ebx->f_0->f_18 = (uint32_t)esi;
             *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
-            t1 = (*out_edx);
-            ecx = in_ebx;
+            XI_CALL_AT(0, (uintptr_t)in_ebx->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
+            t1 = (uint32_t)(*out_edx);
+            ecx = (uintptr_t)in_ebx;
             edx = t1;
-L_102f5d32: ;
-            *out_eax = xi_ld32(XI_PTR(unsigned char *, in_ebx) + (4));
+        L_102f5d32:;
+            *out_eax = (uintptr_t)in_ebx->f_4;
             *out_edx = edx;
-            t2 = xi_ld32(XI_PTR(unsigned char *, in_ebx) + (4));
-            pnx_esp = pnx_sp0_src - 0x1cu;
-            t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
-            t4 = (*out_edx);
-            t5 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + in_ebx + 0x90u));
-            esi = t5;
-            edi = t3;
+            t2 = in_ebx->f_4;
+            t3 = (struct o_10001e70_v183 *)((struct o_10001e70_v183 *)(XI_CALL_AT(-28, (uintptr_t)(*t2), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx)));
+            t4 = (uint32_t)(*out_edx);
+            t5 = in_ebx->a_90[(int32_t)((uint32_t)esi)].f_0;
+            esi = (uintptr_t)t5;
+            edi = (uintptr_t)t3;
             ecx = 0x20u;
-            while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-            xi_st16(XI_PTR(unsigned char *, edi) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-2 : 2u); edi += (in_df ? (uint32_t)-2 : 2u);
-            xi_st32(XI_PTR(unsigned char *, loc_10) + (76), (uint32_t)(t3));
-            ecx = loc_10;
+            while ((uint32_t)ecx)
+            {
+                ((struct o_1012c980_buf *)edi)->f_0_4 = ((struct o_1012c980_buf *)esi)->f_0_4;
+                esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+                edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+                ecx--;
+            }
+            ((struct o_1012c980_buf *)edi)->f_0_2 = (uint16_t)((struct o_1012c980_buf *)esi)->f_0_2;
+            esi = (uint32_t)esi + (in_df ? (-2) : 2u);
+            edi = (uint32_t)edi + (in_df ? (-2) : 2u);
+            loc_10->f_4c = (uintptr_t)t3;
+            ecx = (uintptr_t)loc_10;
             edx = t4;
         }
-        if ((int32_t)(loc_c + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, in_ebx) + (288)))
+        if (((int32_t)(loc_c + 1u)) < ((int32_t)in_ebx->f_120))
         {
             loc_c = loc_c + 1u;
-            loc_8 = loc_8 + 4u;
+            loc_8 = loc_8 + (1);
             goto L_102f5cfa;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_latch_quant_tables(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) D3DX_latch_quant_tables((void *)(uintptr_t)(a0), (a1), (struct o_102f5cdc_2 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

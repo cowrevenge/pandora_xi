@@ -6,6 +6,7 @@
 
 uint32_t CD3DXAssembler_Error(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x228u;
@@ -120,7 +121,7 @@ E_102ea9d1:
     *out_ebx = arg1;
     *out_edx = 0u;
     pnx_esp = pnx_sp0_src - 0x20cu;
-    pnx_gcall_at(pnx_esp, 0x10313507u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-260))), 0x100u, (uint32_t)(uintptr_t)(loc_21c), (uint32_t)(uintptr_t)(arg1 + 0x1d4u), (uint32_t)(uintptr_t)(loc_214), (uint32_t)(uintptr_t)(in_edi));
+    free_snprintf_10313507((uint32_t)(pnx_sp0_src + (uint32_t)(-260)), 0x100u, loc_21c, arg1 + 0x1d4u, (*out_ebp), (*out_ebx), (*out_edi), 0u, (*out_esi), in_sf, in_zf, pnx_esp, &pnx_callee_ecx);
     t3 = (*out_edx);
     edx = t3;
 L_102eaa3c: ;

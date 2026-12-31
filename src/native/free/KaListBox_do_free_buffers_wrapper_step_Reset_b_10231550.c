@@ -32,7 +32,7 @@ void KaListBox_do_free_buffers_wrapper_step_Reset_b(struct o_10231550_0 *param_1
     g_10668edc = 0x1e;
     *out_eax = (MenuPanels_Reset((uint32_t)in_esi + 112u, &pnx_callee_ebx), 0u);
     *out_eax = ((XI_AT(-8) KaListBox_free_buffers((struct o_10221a30_0 *)in_esi, (*out_edx), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    param_1->f_1c = (uintptr_t)c_10231590;
+    param_1->a_10[0].f_c = (uintptr_t)c_10231590;
     *out_eax = ((XI_AT(-24) KaMenuMagicSel_fn_10221900(0u, 0u, 1u, 1u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     *out_eax = KaListBox_SetListCnt(-16, in_esi, 1u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ecx, out_edx);
     return;

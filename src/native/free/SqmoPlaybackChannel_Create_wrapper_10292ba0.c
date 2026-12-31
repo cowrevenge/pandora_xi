@@ -13,7 +13,7 @@ void SqmoPlaybackChannel_Create_wrapper(uint32_t param_1, uint32_t param_2, uint
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     uVar1 = (SqmoPlaybackChannel_Create(0u, (*out_edx), (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      (SqmoPlaybackChannel_wraps_game_in_file_sqmoPlaybackChannel_b(XI_CAST(uint32_t *, uVar1), param_1, param_2, param_3, param_4, (*out_eax), 0u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_ecx, out_edx), 0u);
+      (SqmoPlaybackChannel_wraps_game_in_file_sqmoPlaybackChannel_b(XI_CAST(uint32_t *, uVar1), param_1, param_2, param_3, param_4, (*out_eax), 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)((pnx_esp - 0x18u)), &pnx_callee_ecx, out_edx), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

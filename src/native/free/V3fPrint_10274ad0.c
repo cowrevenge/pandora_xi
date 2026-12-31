@@ -15,7 +15,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void V3fPrint(uint32_t pnx_entry, void *self, struct o_10274ad0_2 *arg1, uintptr_t arg3, uintptr_t in_eax, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+void V3fPrint(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -29,12 +29,12 @@ void V3fPrint(uint32_t pnx_entry, void *self, struct o_10274ad0_2 *arg1, uintptr
     switch (pnx_entry)
     {
         case 1:
-            ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
             goto E_10274ada;
         case 2:
-            ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
             goto E_10274afe;
         default:
             break;
@@ -48,8 +48,8 @@ E_10274ad0:;
     ecx = t1;
     edx = t2;
 E_10274ada:;
-    d3 = (double)arg1->f_8;
-    d4 = (double)arg1->f_4;
+    d3 = (double)((struct o_10274ad0_2 *)arg1)->f_8;
+    d4 = (double)((struct o_10274ad0_2 *)arg1)->f_4;
     sq_debug_printf(-32, (uintptr_t)(&g_103b27bc), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27bc));
 E_10274afe:;
     return;
@@ -58,4 +58,4 @@ E_10274afe:;
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define V3fPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) V3fPrint(((a0) == 0x10274adau ? 1u : (a0) == 0x10274afeu ? 2u : 0u), (void *)(uintptr_t)(a1), (struct o_10274ad0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define V3fPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) V3fPrint(((a0) == 0x10274adau ? 1u : (a0) == 0x10274afeu ? 2u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

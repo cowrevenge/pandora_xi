@@ -54,14 +54,14 @@ L_101181ea:;
     l_10 = (uintptr_t)(&l_4);
     t3 = ((struct o_101181d0_t3 *)CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx));
     t4 = (*out_edx);
-    if (t3->f_0 != 1u)
+    if (t3->f_0_2 != 1u)
     {
         edx = t4;
         goto L_10118202;
     }
     eax = (uintptr_t)t3;
     edx = t4;
-    if (((struct o_101181d0_t3 *)eax)->f_3a == ((uint16_t)arg1))
+    if (((struct o_101181d0_t3 *)eax)->f_3a_2 == ((uint16_t)arg1))
     {
         goto L_1011820c;
     }

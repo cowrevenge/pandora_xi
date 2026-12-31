@@ -27,6 +27,7 @@
 
 uint32_t XiControlActor_CircleMove(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -443,7 +444,7 @@ E_100a7cc3:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
     pnx_esp = pnx_sp0_src - 0x94u;
-    t44 = pnx_gcall_at(pnx_esp, 0x10027510u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-76))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-76))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-152))));
+    t44 = vec3_normalize_copy((uint32_t)(pnx_sp0_src + (uint32_t)(-76)), (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), 0u, (*out_esi), (*out_esi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_esi);
     t45 = (*out_ecx);
     eax = t44;
     ecx = t45;
@@ -743,7 +744,7 @@ E_100a7e40:
     xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-108))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-108));
     pnx_esp = pnx_sp0_src - 0x94u;
-    t83 = pnx_gcall_at(pnx_esp, 0x10027510u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-108))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-136))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-152))));
+    t83 = vec3_normalize_copy((uint32_t)(pnx_sp0_src + (uint32_t)(-108)), (uint32_t)(pnx_sp0_src + (uint32_t)(-136)), 0u, (*out_esi), (*out_esi), (*out_esi), pnx_esp, &pnx_callee_eax, &pnx_callee_esi);
     eax = t83;
 E_100a7e4f:
     d84 = (double)xi_ldf32(pnx_sp0 + (-128));

@@ -9,7 +9,7 @@
 #else
 extern void CMediaType_InitMediaType(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #endif
-uintptr_t CMediaType_ctor_from_major_type(struct o_1026a160_0 *self, struct o_1011b3b0_v226 *arg1, uintptr_t *out_edx)
+uintptr_t CMediaType_ctor_from_major_type(struct o_1026a160_0 *self, struct o_1011b3b0_v229 *arg1, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -33,4 +33,4 @@ uintptr_t CMediaType_ctor_from_major_type(struct o_1026a160_0 *self, struct o_10
 #undef CMediaType_InitMediaType
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaType_ctor_from_major_type(a0, a1, a2, a3) ((uint32_t)(uintptr_t)CMediaType_ctor_from_major_type((struct o_1026a160_0 *)(uintptr_t)(a0), (struct o_1011b3b0_v226 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define CMediaType_ctor_from_major_type(a0, a1, a2, a3) ((uint32_t)(uintptr_t)CMediaType_ctor_from_major_type((struct o_1026a160_0 *)(uintptr_t)(a0), (struct o_1011b3b0_v229 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

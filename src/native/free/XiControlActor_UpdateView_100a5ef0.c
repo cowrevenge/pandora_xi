@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a5ef0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiControlActor_UpdateView_100a5ef0.h"
+#include "XiControlActor_IsFirstPersonView_100a8cc0.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "XiControlActor_SetAutoRunning_100a6070.h"
@@ -10,6 +11,7 @@
 
 void XiControlActor_UpdateView(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -125,12 +127,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t4 - 2u;
     edx = t6;
-    t7 = xi_ld32(XI_PTR(unsigned char *, 0x100a600cu + xi_ld8(XI_PTR(unsigned char *, 0x100a6014u + eax)) * 4u));
-    switch (t7 - XI_RD)
+    switch (eax)
     {
-    case 0x100a5f73u: goto L_100a5f73;
-    case 0x100a5f7cu: ecx = xi_ld8(XI_PTR(unsigned char *, 0x100a6014u + eax)); goto L_100a5f7c;
-    default: XI_TRAP(0x100a5f6cu, "switch");
+    case 0: case 1: case 4: case 5: case 31: case 36: case 37: case 38: case 39: case 40: case 41: case 42: case 45: case 46: case 48: case 49: case 50: case 51: case 54: case 55: case 56: case 57: case 58: case 59: case 60: case 61: case 62: case 63: case 64: case 65: case 66: case 67: case 68: case 69: case 70: case 71: case 72: case 73: case 74: case 75: case 76: case 77: case 78: case 79: case 80: case 81: goto L_100a5f73;
+    case 2: case 3: case 6: case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: case 16: case 17: case 18: case 19: case 20: case 21: case 22: case 23: case 24: case 25: case 26: case 27: case 28: case 29: case 30: case 32: case 33: case 34: case 35: case 43: case 44: case 47: case 52: case 53: ecx = 1u; goto L_100a5f7c;
+    default: XI_TRAP(0x0a5f6cu, "switch");
     }
     return;
 L_100a5f73: ;
@@ -163,7 +164,7 @@ L_100a5f7c: ;
         *out_edx = t14;
         t15 = (XI_GLOBAL(uint8_t, 0x10487f80u));
         pnx_esp = pnx_sp0_src - 0x8u;
-    t16 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x100a8cc0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+    t16 = (uint32_t)(uintptr_t)(XiControlActor_IsFirstPersonView(t14, pnx_esp, &pnx_callee_ecx));
         t17 = (*out_ecx);
         t18 = (*out_edx);
         if ((XI_GLOBAL(uint8_t, 0x10487f80u)) != 0u)
@@ -236,7 +237,7 @@ L_100a5f7c: ;
     edx = t36;
 L_100a5fff: ;
     pnx_esp = pnx_sp0_src - 0x8u;
-    pnx_gcall_at(pnx_esp, 0x100a8cc0u, 0x0u, 0u, 0u, 0u, 3u, 0u, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(loc_4));
+    XiControlActor_IsFirstPersonView(0u, pnx_esp, &pnx_callee_ecx);
 L_100a6009: ;
     return;
 }

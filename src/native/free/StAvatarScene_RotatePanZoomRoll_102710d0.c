@@ -75,14 +75,13 @@ double d11;
     ecx = 0x1099b1d0u + t1 * 0x34u;
     edx = (t1 << 5u) - t1;
     esi = 0x1099b33cu + t1 * 0x7cu;
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x102712f0u + arg3 * 4u - 4u));
-    switch (t3 - XI_RD)
+    switch (arg3 - 1u)
     {
-    case 0x10271120u: goto L_10271120;
-    case 0x102711b0u: goto L_102711b0;
-    case 0x1027124cu: goto L_1027124c;
-    case 0x102712a6u: goto L_102712a6;
-    default: XI_TRAP(0x10271119u, "switch");
+    case 0: goto L_10271120;
+    case 1: goto L_102711b0;
+    case 2: goto L_1027124c;
+    case 3: goto L_102712a6;
+    default: XI_TRAP(0x271119u, "switch");
     }
     return;
 L_10271120: ;

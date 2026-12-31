@@ -16,7 +16,7 @@
 extern uintptr_t sqIOSwapBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqIOSwapBytes(sp, ...) (sqIOSwapBytes)(__VA_ARGS__)
 #endif
-void sqop_read_u32(uintptr_t param_1, uintptr_t param_2, struct o_1027d6e0_3 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqop_read_u32(uintptr_t param_1, uintptr_t param_2, struct o_102795c0_v118 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -36,4 +36,4 @@ void sqop_read_u32(uintptr_t param_1, uintptr_t param_2, struct o_1027d6e0_3 *in
 #undef sqIOSwapBytes
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqop_read_u32(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) sqop_read_u32((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1027d6e0_3 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define sqop_read_u32(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) sqop_read_u32((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_102795c0_v118 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

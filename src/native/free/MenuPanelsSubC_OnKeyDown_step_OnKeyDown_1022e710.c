@@ -46,10 +46,10 @@ void MenuPanelsSubC_OnKeyDown_step_OnKeyDown(uint32_t pnx_entry, struct o_1022e7
     uintptr_t edx = (*out_edx);
     uintptr_t t1;
     uintptr_t t10;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -115,14 +115,14 @@ void MenuPanelsSubC_OnKeyDown_step_OnKeyDown(uint32_t pnx_entry, struct o_1022e7
             break;
     }
 E_1022e710:;
-    t1 = self->f_30;
-    self->f_5c = (uint8_t)(self->f_5c | 8u);
+    t1 = self->a_10_80[0].f_20;
+    self->f_5c_1 = (uint8_t)(self->f_5c_1 | 8u);
     *out_eax = arg2;
-    t2 = (uint32_t)(KaListBox_OnKeyDown(-20, (uintptr_t)self, arg1, arg2, edx, out_eax, out_ecx, out_edx), (*out_eax));
-    t3 = self->f_30;
+    t2 = (KaListBox_OnKeyDown(-20, (uintptr_t)self, arg1, arg2, edx, out_eax, out_ecx, out_edx), (*out_eax));
+    t3 = self->a_10_80[0].f_20;
     *out_edx = t3;
     t4 = (MenuPanelsSubC_OnDrawPrimitive_shared_step((struct o_1022a7d0_0 *)self, t3, out_eax), (*out_eax));
-    t5 = (uint32_t)(*out_ecx);
+    t5 = (*out_ecx);
     t6 = (*out_edx);
     if (((int32_t)t4) < (-2))
     {
@@ -152,7 +152,7 @@ E_1022e710:;
         }
     }
 E_1022e749:;
-    if (edi != self->f_30)
+    if (edi != self->a_10_80[0].f_20)
     {
     E_1022e74e:;
         *out_edx = edx;
@@ -161,7 +161,7 @@ E_1022e749:;
         edx = t10;
     }
 E_1022e753:;
-    self->f_5c = (uint8_t)(self->f_5c & 0xf7u);
+    self->f_5c_1 = (uint8_t)(self->f_5c_1 & 0xf7u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;

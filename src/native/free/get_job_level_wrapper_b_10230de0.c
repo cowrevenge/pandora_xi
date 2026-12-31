@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10230de0 */
 #define XI_TYPED
 #include "get_job_level_wrapper_b_10230de0.h"
-
-/* not converted yet: get_job_level */
-#ifdef XI_JUDGE32
 #include "get_job_level_100f0fb0.h"
-#define get_job_level(a0, a1) ((uintptr_t)(uint32_t)(get_job_level)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t get_job_level(uintptr_t, uintptr_t);
-#endif
+
 uintptr_t get_job_level_wrapper_b(uint32_t *arg1, uintptr_t in_eax, uintptr_t *out_eax)
 {
     uint32_t cf;
@@ -68,8 +62,6 @@ L_10230e16:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
     return eax;
 }
-
-#undef get_job_level
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define get_job_level_wrapper_b(a0, a1, a2, a3) ((uint32_t)(uintptr_t)get_job_level_wrapper_b((uint32_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

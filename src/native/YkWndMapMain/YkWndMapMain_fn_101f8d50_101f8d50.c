@@ -50,7 +50,7 @@ E_101f8d77:
         xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x4u;
-        (YkWndMapMain_AddMark_iiss((uint32_t)(uintptr_t)(self), arg1, arg2, t4, t3, eax, (pnx_esp - 0x14u), &pnx_callee_edx), 0u);
+        (YkWndMapMain_AddMark_iiss((uint32_t)(uintptr_t)(self), arg1, arg2, t4, t3, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)((pnx_esp - 0x14u)), &pnx_callee_edx), 0u);
         loc_4 = xi_ld32(pnx_sp0 + (-4));
     }
 E_101f8d95:

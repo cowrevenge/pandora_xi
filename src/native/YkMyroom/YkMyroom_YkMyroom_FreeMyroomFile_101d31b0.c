@@ -4,7 +4,7 @@
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-void YkMyroom_YkMyroom_FreeMyroomFile(struct o_101d1c00_0 *self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+void YkMyroom_YkMyroom_FreeMyroomFile(struct o_101d31b0_0 *self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -13,18 +13,18 @@ void YkMyroom_YkMyroom_FreeMyroomFile(struct o_101d1c00_0 *self, uintptr_t in_ed
     uintptr_t *eax;
     uintptr_t t1;
     uintptr_t t2;
-    if (self->f_8 != 0u)
+    if (self->f_8_2 != 0u)
     {
-        eax = (uintptr_t *)((uintptr_t *)(self->f_8));
+        eax = (uintptr_t *)((uintptr_t *)(self->f_8_2));
         *out_eax = (uintptr_t)eax;
         *out_edx = in_edx;
         t1 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*eax), in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t2 = (*out_edx);
         ((XI_AT(-8) YmResource_fn_10071050((uintptr_t)eax, 0u, 0u, &pnx_callee_ecx, out_edx)), 0u);
-        self->f_8 = 0u;
+        self->f_8_2 = 0u;
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkMyroom_YkMyroom_FreeMyroomFile(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YkMyroom_YkMyroom_FreeMyroomFile((struct o_101d1c00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define YkMyroom_YkMyroom_FreeMyroomFile(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YkMyroom_YkMyroom_FreeMyroomFile((struct o_101d31b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

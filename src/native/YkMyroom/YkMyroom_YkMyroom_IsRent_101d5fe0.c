@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d5fe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d5fe0 */
+#define XI_TYPED
 #include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
 
-void YkMyroom_YkMyroom_IsRent(uint32_t *out_eax)
+void YkMyroom_YkMyroom_IsRent(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0) || ((xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (265649)) & 0x10) != 0)) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    if ((g_104dfd98 == 0) || ((((struct o_10014220_v6 *)g_104dfd98)->f_40db1_1 & 0x10) != 0))
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkMyroom_YkMyroom_IsRent(a0) YkMyroom_YkMyroom_IsRent((uintptr_t *)(uintptr_t)(a0))

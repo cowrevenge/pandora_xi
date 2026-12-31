@@ -54,24 +54,24 @@ uintptr_t YkWndAuctionMain_OnInitialUpdatePrimitive(struct o_101d9200_0 *self, u
     uintptr_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    t1 = g_10663428;
+    t1 = ((struct o_10663428 *)&g_10662e98.f_590)->f_0;
     t2 = ((struct o_101d9200_v5 *)YkWndSearchList_GetCurData(-16, t1));
     t3 = ((void *)(*out_ecx));
     t4 = (*out_edx);
-    if (((int32_t)((struct o_101d9200_v1 *)g_10663428)->f_8c8) < 1)
+    if (((int32_t)((struct o_101d9200_v1 *)((struct o_10663428 *)&g_10662e98.f_590)->f_0)->f_8c8) < 1)
     {
-        eax = g_10663428;
+        eax = ((struct o_10663428 *)&g_10662e98.f_590)->f_0;
         ecx = (uintptr_t)t3;
         edx = t4;
         ebx = (uintptr_t)t2;
-        esi = ((struct o_101d9200_v1 *)g_10663428)->f_8c8;
+        esi = ((struct o_101d9200_v1 *)((struct o_10663428 *)&g_10662e98.f_590)->f_0)->f_8c8;
         goto L_101d922a;
     }
-    eax = g_10663428;
+    eax = ((struct o_10663428 *)&g_10662e98.f_590)->f_0;
     ecx = (uintptr_t)t3;
     edx = t4;
     ebx = (uintptr_t)t2;
-    esi = ((struct o_101d9200_v1 *)g_10663428)->f_8c8;
+    esi = ((struct o_101d9200_v1 *)((struct o_10663428 *)&g_10662e98.f_590)->f_0)->f_8c8;
     if (((int32_t)esi) <= 14)
     {
         goto L_101d9287;
@@ -105,7 +105,7 @@ L_101d928b:;
         goto L_101d929d;
     }
     eax = ((struct o_101d9200_v13 *)ebx)->f_0;
-    if (((struct o_101d9200_v13 *)ebx)->f_8 != 0u)
+    if (((struct o_101d9200_v13 *)ebx)->f_8 != 0)
     {
         goto L_101d92a9;
     }
@@ -135,14 +135,14 @@ L_101d9244:;
     if (((uint8_t)t7) == 0u)
     {
         ebp = t5;
-        eax = ((struct o_n17064 *)(*ebp))->f_864;
+        eax = ((struct o_n18438 *)(*ebp))->f_864;
         edx = *ebp;
     }
     else
     {
         edx = t8;
         ebp = t5;
-        eax = ((struct o_n17064 *)(*ebp))->f_25c;
+        eax = ((struct o_n18438 *)(*ebp))->f_25c;
     }
     *out_edi = (uintptr_t)self;
     *out_eax = eax;

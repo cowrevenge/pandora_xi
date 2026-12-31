@@ -1,74 +1,77 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10072c90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10072c90 */
+#define XI_TYPED
 #include "YmResourceFile_do_Sub_10072c90.h"
 #include "YmResourceFile_Sub_10073b80.h"
 
-uint32_t YmResourceFile_do_Sub(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t YmResourceFile_do_Sub(uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    if ((XI_GLOBAL(uint32_t, 0x1047d124u)) == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    struct o_10072c90_v27 **ecx;
+    uintptr_t edx;
+    struct o_10072c90_v27 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if (g_1047d124 == 0)
     {
         eax = 0u;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x1047d124u));
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+        eax = (uintptr_t)g_1047d124;
+        eax = (uintptr_t)(*((struct o_n17719 **)eax));
     }
-    if (eax == 0u)
+    if (eax == 0)
     {
         edx = in_edx;
     }
     else
     {
         edx = in_edx;
-L_10072ca4: ;
-        if (xi_ld32(XI_PTR(unsigned char *, eax) + (32)) != 0x6e6f6c63u)
+    L_10072ca4:;
+        if (((struct o_10072c90_v4 *)eax)->f_20 != 0x6e6f6c63u)
         {
-            if (xi_ld32(XI_PTR(unsigned char *, eax) + (44)) == 0u)
+            if (((struct o_10072c90_v4 *)eax)->f_2c == 0)
             {
                 eax = 0u;
             }
             else
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, eax) + (44));
-                eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+                eax = (uintptr_t)((struct o_10072c90_v4 *)eax)->f_2c;
+                eax = (uintptr_t)(*((struct o_10072c90_v27 **)eax));
             }
         }
         else
         {
-            if (xi_ld32(XI_PTR(unsigned char *, eax) + (44)) == 0u)
+            if (((struct o_10072c90_v4 *)eax)->f_2c == 0)
             {
                 *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                YmResourceFile_Sub(0u, eax, edx, in_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                (XI_AT(-12) YmResourceFile_Sub(0u, (struct o_10073b80_1 *)((struct o_10072c90_v4 *)eax), edx, in_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi));
                 t3 = (*out_edx);
                 eax = 0u;
                 edx = t3;
             }
             else
             {
-                ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (44));
+                ecx = ((struct o_10072c90_v4 *)eax)->f_2c;
                 *out_edx = edx;
-                t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-                pnx_esp = pnx_sp0_src - 0x4u;
-                YmResourceFile_Sub(0u, eax, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t1 = *ecx;
+                (XI_AT(-12) YmResourceFile_Sub(0u, (struct o_10073b80_1 *)((struct o_10072c90_v4 *)eax), edx, in_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi));
                 t2 = (*out_edx);
-                eax = t1;
+                eax = (uintptr_t)t1;
                 edx = t2;
             }
         }
-        if (eax != 0u) goto L_10072ca4;
+        if (eax != 0)
+        {
+            goto L_10072ca4;
+        }
     }
     *out_edx = edx;
-    return eax;
+    return (uintptr_t)((struct o_10072c90_v4 *)eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmResourceFile_do_Sub(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) YmResourceFile_do_Sub((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))
