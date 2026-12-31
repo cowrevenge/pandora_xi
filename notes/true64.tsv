@@ -5249,7 +5249,7 @@ entry	state	tier	needs	file
 10136ee0	true64	gold	-	CTkEventMsg/CTkEventMsg_fn_10136ee0_10136ee0.c
 10136f50	true64	gold	-	CTkEventMsg/CTkEventMsg_fn_10136f50_10136f50.c
 10136f90	true64	gold	-	CTkEventMsg/CTkEventMsg_fn_10136f90_10136f90.c
-10136fb0	true64	fail	-	CTkEventMsg/CTkEventMsg_fn_10136fb0_10136fb0.c
+10136fb0	true64	gold	-	CTkEventMsg/CTkEventMsg_fn_10136fb0_10136fb0.c
 101371e0	true64	gold	-	free/CTkSpoolMsg_EnableChatDraw_101371e0.c
 10137550	true64	gold	-	free/CTkSpoolMsg_IsActive_10137550.c
 10137580	true64	gold	-	free/CTkSpoolMsgData_ctor_10137580.c
@@ -5265,7 +5265,7 @@ entry	state	tier	needs	file
 10138960	true64	gold	-	free/menu_fulllog_ctor_10138960.c
 10138990	true64	gold	-	free/menu_fulllog_deleting_dtor_10138990.c
 101389b0	true64	gold	-	menu_fulllog/menu_fulllog_fn_101389b0_101389b0.c
-101389c0	true64	fail	-	free/menu_fulllog_OnInitialUpdatePrimitive_101389c0.c
+101389c0	true64	gold	-	free/menu_fulllog_OnInitialUpdatePrimitive_101389c0.c
 10138e50	true64	gold	-	free/menu_fulllog_OnDrawCalc_10138e50.c
 10138ec0	true64	gold	-	menu_fulllog/menu_fulllog_fn_10138ec0_10138ec0.c
 10138ef0	true64	gold	-	free/fulllog_menu_tell_or_target_selected_inner_step_10138ef0.c
@@ -6472,7 +6472,7 @@ entry	state	tier	needs	file
 1017ad90	true64	gold	-	VCalibrate2/VCalibrate2_fn_1017ad90_1017ad90.c
 1017af30	true64	error	-	free/VCalibrate2_es_anmo_inner_step_a_1017af30.c
 1017af80	true64	gold	-	free/VCalibrate2_es_anmo_inner_step_1017af80.c
-1017b310	true64	fail	-	free/ZoneMap_do_FindSubArea_1017b310.c
+1017b310	true64	gold	-	free/ZoneMap_do_FindSubArea_1017b310.c
 1017b4b0	true64	gold	-	free/ZoneMap_logic_small_1017b4b0.c
 1017b4e0	true64	gold	-	free/ZoneMap_bit_math_small_1017b4e0.c
 1017c810	true64	gold	-	KO/KO_KO_empty_c_1017c810.c
@@ -8147,7 +8147,7 @@ entry	state	tier	needs	file
 101e66a0	true64	gold	-	free/ComlinkKickCallBack_101e66a0.c
 101e68a0	true64	gold	-	free/menu_do_GetCurData_101e68a0.c
 101e6950	true64	gold	-	free/menu_link7_OnKeyDown_101e6950.c
-101e6a30	true64	gold	-	free/menu_link8_OnKeyDown_101e6a30.c
+101e6a30	true64	weak	-	free/menu_link8_OnKeyDown_101e6a30.c
 101e6ac0	true64	gold	-	free/menu_link9_OnInitialUpdatePrimitive_101e6ac0.c
 101e6ae0	true64	gold	-	free/menu_link9_OnKeyDown_101e6ae0.c
 101e6b50	true64	gold	-	free/LinkshellMemberTellMenu_OnKeyDown_101e6b50.c
@@ -9210,7 +9210,7 @@ entry	state	tier	needs	file
 10230350	true64	gold	-	free/FsConfig_setConfigValue_wrapper_10230350.c
 10230370	true64	fail	-	free/menu_quest00_OnDestroyPrimitive_10230370.c
 102303a0	true64	gold	-	free/menu_quest00_OnZoneChange_102303a0.c
-102303b0	true64	gold	-	free/MenuPanels_Reset_wrapper_102303b0.c
+102303b0	true64	fail	-	free/MenuPanels_Reset_wrapper_102303b0.c
 102303e0	true64	gold	-	free/MenuPanelsSubE_deleting_dtor_102303e0.c
 10230400	true64	gold	-	free/MenuPanelsSubD_deleting_dtor_reset_member_helper_10230400.c
 10230490	true64	gold	-	free/MenuPanelsSubD_do_SetCursor_inner_step_b_10230490.c
@@ -9606,7 +9606,7 @@ entry	state	tier	needs	file
 10257de0	true64	gold	-	free/DmsgText_CallFreeData_wrapper_10257de0.c
 10257e00	true64	gold	-	free/DmsgText_GetCell_wrapper_10257e00.c
 10257e20	true64	gold	-	free/DmsgText_noop_indirect_h_10257e20.c
-10257e30	true64	gold	-	free/DmsgText_GetDwordCell_wrapper_10257e30.c
+10257e30	true64	fail	-	free/DmsgText_GetDwordCell_wrapper_10257e30.c
 10257e50	true64	gold	-	free/DmsgText_bit_math_routine_10257e50.c
 10257ed0	true64	gold	-	free/DmsgText_bit_math_small_10257ed0.c
 10257fb0	true64	gold	-	free/DmsgText_noop_indirect_i_10257fb0.c
@@ -10463,7 +10463,7 @@ entry	state	tier	needs	file
 10277b90	true64	silver	-	free/SqmdModel_FreeBuffers_10277b90.c
 10278450	true64	gold	-	free/sqmdIOLoadFile_in_file_sqmdModel_10278450.c
 10278480	true64	gold	-	free/game_in_file_sqmdModel_10278480.c
-10278810	true64	fail	-	free/SqmdModel_LinkShape_10278810.c
+10278810	true64	silver	-	free/SqmdModel_LinkShape_10278810.c
 102789b0	true64	fail	-	free/sqmdModelAddIllumLight_102789b0.c
 10278a40	true64	fail	-	free/sqmdModelAddIllumLightInLayer_10278a40.c
 10278ae0	true64	fail	-	free/sqmdModelAddShadowLight_10278ae0.c

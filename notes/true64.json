@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T04:06:24",
+ "at": "2027-01-01T04:22:46",
  "boxed": 8533,
  "gold_boxed": 1279,
  "gold_true64": 9870,
@@ -34,5 +34,5 @@
  "true64": 12753,
  "trusted_true64": 9863,
  "units": 21286,
- "waiting_for_judge": 74
+ "waiting_for_judge": 69
 }

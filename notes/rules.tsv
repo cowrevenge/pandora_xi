@@ -798,3 +798,14 @@ at	rule	group	units	changed	tested	gold
 2027-01-01T04:03:39	fault_ours_only_calls_8e7f36	fault.ours-only.calls	150	2	0	0
 2027-01-01T04:03:40	fault_ours_only_calls_4e4578	fault.ours-only.calls	150	0	0	0
 2027-01-01T04:03:41	fault_ours_only_calls_120606	fault.ours-only.calls	150	3	0	0
+2027-01-01T04:08:30	call_args_calls_98eceb	call-args.calls	150	0	0	0
+2027-01-01T04:08:30	call_args_calls_b8b841	call-args.calls	150	0	0	0
+2027-01-01T04:14:33	fault_ours_only_calls_float_98a7ef	fault.ours-only.calls.float	53	22	12	0
+2027-01-01T04:15:00	fault_ours_only_calls_float_ef0667	fault.ours-only.calls.float	53	21	12	0
+2027-01-01T04:15:32	fault_ours_only_calls_float_b5b88e	fault.ours-only.calls.float	53	2	2	0
+2027-01-01T04:15:33	fault_ours_only_calls_float_df4d6d	fault.ours-only.calls.float	53	1	0	0
+2027-01-01T04:15:58	fault_ours_only_calls_float_432bdf	fault.ours-only.calls.float	53	22	12	0
+2027-01-01T04:16:25	fault_ours_only_calls_float_84db93	fault.ours-only.calls.float	53	22	12	0
+2027-01-01T04:22:23	fault_ours_only_calls_15f7de	fault.ours-only.calls	150	0	0	0
+2027-01-01T04:22:37	fault_ours_only_calls_e16e07	fault.ours-only.calls	150	3	2	0
+2027-01-01T04:22:38	fault_ours_only_calls_0ebeb8	fault.ours-only.calls	150	6	0	0

@@ -6408,6 +6408,21 @@
   "ts": "2027-01-01T00:32:12",
   "was": "esp"
  },
+ "1017b310": {
+  "attempt": 1,
+  "file": "src/native/free/ZoneMap_do_FindSubArea_1017b310.c",
+  "hsha": "4e67a0ce58bf9a84a86af390bd0baa2d2f08d9a0",
+  "inc": {
+   "VCalibrate2_fn_10181aa0_10181aa0.h": "f33d07de7f41c779de7e68d6b02534c05073a3d1",
+   "XiZone_FindSubArea_101889c0.h": "b9d844427f3d77b5fe05bb53652b8df7badc0867",
+   "XiZone_fn_10188e00_10188e00.h": "4ed46b4b29e07d112e33251d527b4288f2c3ae90",
+   "free_ftol_10311c6c_10311c6c.h": "96e52592fc7a0cf02a1a3bbf44d126d381062a5f"
+  },
+  "model": "glimmer",
+  "sha": "82fa9be144e0ed1b112e18e5543e743145f2c41d",
+  "ts": "2027-01-01T04:06:34",
+  "was": "memory"
+ },
  "10181570": {
   "attempt": 1,
   "file": "src/native/free/forward_to_game_get_member_indirect_stub_10181570.c",

@@ -1,24 +1,24 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T04:03:44. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T04:16:28. Do not edit.
 
 | | units |
 | :-- | --: |
 | gold, true 64-bit | 9902 |
-| fail for their own reason | 1671 |
-| changed since it was judged | 230 |
-| waits for a function it calls | 214 |
+| fail for their own reason | 1674 |
+| changed since it was judged | 227 |
+| waits for a function it calls | 213 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 385 | 7 | 0 |
-| call-args.calls | 328 | 5 | 0 |
+| fault.ours-only.calls | 386 | 7 | 0 |
+| call-args.calls | 329 | 6 | 0 |
 | no-clean-state.calls | 156 | 0 | 0 |
 | memory.calls | 132 | 2 | 0 |
 | esp.calls | 121 | 2 | 28 |
 | eax.other-value.calls | 110 | 2 | 0 |
 | eax.ours-is-0.calls | 66 | 1 | 0 |
-| fault.ours-only.calls.float | 53 | 0 | 0 |
+| fault.ours-only.calls.float | 53 | 1 | 0 |
 | memory.no-calls.float | 39 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 36 | 0 | 0 |
 | call-count.calls | 35 | 0 | 0 |
@@ -36,9 +36,9 @@ Written by tools/pnx_rules.py at 2027-01-01T04:03:44. Do not edit.
 | fault.ours-only.no-calls | 4 | 0 | 0 |
 | st0.no-calls.float | 4 | 0 | 0 |
 | call-count.no-calls | 3 | 0 | 0 |
+| edx.other-value.calls | 3 | 0 | 0 |
 | eax.original-is-0.calls.float | 3 | 0 | 0 |
 | callee-saved-register.esi.other-value.calls.signature-has-no-way-out | 3 | 0 | 0 |
-| edx.other-value.calls | 2 | 0 | 0 |
 | call-count.calls.float | 2 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 2 | 0 | 0 |
 | out-of-region-write.calls | 2 | 0 | 0 |

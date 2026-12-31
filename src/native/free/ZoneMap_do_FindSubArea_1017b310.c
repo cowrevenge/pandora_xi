@@ -257,7 +257,7 @@ E_1017b3eb:;
             l_4c = (uintptr_t)(&a_4);
             (XiZone_fn_10188e00(-80, 0x0u, (uintptr_t)((void *)eax), 0u, 0u, in_fswx, in_esi, (uintptr_t)(&a_4), 0u, 0u, 0u, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
         E_1017b430:;
-            t22 = (uintptr_t)arg_0x4;
+            t22 = a_4;
             ((struct o_1017b310_v121 *)edi)->f_40 = t22;
         }
     }
