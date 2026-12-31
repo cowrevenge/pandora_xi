@@ -55,14 +55,14 @@ uintptr_t sqopTrackPreallocate(void *self, uintptr_t in_df, uintptr_t in_ebp, ui
     esi = ((struct o_10289ca0_7 *)arg_0x4);
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    sq_debug_printf(-16, (uintptr_t)(&g_103b96c8), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b96c8));
+    sq_debug_printf(-16, (uintptr_t)(&g_103b96c8), &pnx_callee_eax, out_ecx, out_edx, in_edi);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     t3 = esi->f_c;
     arg_0x8 = t3;
     arg_0x4 = (uintptr_t)(&g_103b96a4);
     *out_edx = t2;
-    return sq_debug_printf(-16, t1, &pnx_callee_eax, out_ecx, out_edx, t1);
+    return sq_debug_printf(0, t1, &pnx_callee_eax, out_ecx, out_edx, t1);
     return 0u;
 L_10289cd8:;
     t4 = ((uint32_t)sqMemPoolAlloc(-28, 0x0u, 0xa3u, 1u, (uint32_t)edi * 0xcu, (uintptr_t)(&g_103b9698), in_df, in_ebp, in_ebx, edi, (uintptr_t)esi, edi, (uintptr_t)esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));

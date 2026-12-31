@@ -8,7 +8,7 @@ void TargetMenu_GetActiveEntry16(struct o_101304a0_0 *param_1, uintptr_t param_2
     *out_eax = 0u;
     uintptr_t iVar1;
     iVar1 = 0;
-    if (((uint32_t)param_2 < 0x10) && ((((int8_t)param_1->a_0[(int32_t)(((uint32_t)param_2 * 3) + 3)].f_0) == '\0') || (iVar1 = (uintptr_t)(&param_1->a_4[(int32_t)((uint32_t)param_2)]), (param_1->a_4[(int32_t)((uint32_t)param_2)].f_0 & 1) != 0)))
+    if (((int32_t)param_2 < 0x10) && ((((int8_t)param_1->a_0[(int32_t)(((uint32_t)param_2 * 3) + 3)].f_0) == '\0') || (iVar1 = (uintptr_t)(&param_1->a_4[(int32_t)((uint32_t)param_2)]), (param_1->a_4[(int32_t)((uint32_t)param_2)].f_0 & 1) != 0)))
     {
         iVar1 = 0;
     }

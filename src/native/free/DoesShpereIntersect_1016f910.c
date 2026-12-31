@@ -31,12 +31,9 @@ uint32_t DoesShpereIntersect(struct o_1016f910_0 *self, struct o_1001e6d0_1 *arg
     d6 = xi_fr(pnx_fcw, ((double)arg2->f_0) - ((double)((struct o_1001e6d0_1 *)arg_0x4)->f_0));
     t7 = arg_0x4;
     d8 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_8) - ((double)((struct o_1001e6d0_1 *)arg_0x4)->f_8)) * d4) + xi_fr(pnx_fcw, d5 * d5)) + xi_fr(pnx_fcw, d6 * d6))));
-    arg_0x4 = (float)((float)d8);
-    d9 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)((uint32_t)arg_0x4)));
-    arg_0xc = (float)((float)d9);
+    d9 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)(float)d8));
     d10 = (double)((float)xi_fr(pnx_fcw, d9 * d6));
-    d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((uint32_t)arg_0xc)) * d4) * d3) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((uint32_t)arg_0xc)) * d5) * d2)) + xi_fr(pnx_fcw, d10 * d1));
-    arg_0xc = (float)((float)d11);
+    d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)(float)d9) * d4) * d3) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)(float)d9) * d5) * d2)) + xi_fr(pnx_fcw, d10 * d1));
     if (!(d11 < ((double)g_103295d8)))
     {
         eax = ((uint32_t)t7 & 0xffff0000u) | ((uint16_t)xi_fsw(d11, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
@@ -47,8 +44,8 @@ uint32_t DoesShpereIntersect(struct o_1016f910_0 *self, struct o_1001e6d0_1 *arg
     }
     return 0u;
 L_1016f9ba:;
-    d12 = (double)((uint32_t)arg_0xc);
-    d13 = (double)((uint32_t)arg_0x4);
+    d12 = (double)(float)d11;
+    d13 = (double)(float)d8;
     if ((xi_fsw(d12, d13, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) != 0u)
     {
         eax = xi_fsw(d12, d13, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
@@ -56,7 +53,7 @@ L_1016f9ba:;
     }
     return 0u;
 L_1016f9d3:;
-    d14 = (double)((uint32_t)arg_0xc);
+    d14 = (double)(float)d11;
     d15 = xi_fr(pnx_fcw, ((double)self->f_3412c) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_1c_f * loc_1c_f) + xi_fr(pnx_fcw, loc_20_f * loc_20_f)) + xi_fr(pnx_fcw, loc_24_f * loc_24_f)) - xi_fr(pnx_fcw, d14 * d14)));
     if (!(d15 < ((double)g_103295d8)))
     {

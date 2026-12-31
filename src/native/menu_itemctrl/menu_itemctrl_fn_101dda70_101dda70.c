@@ -10,9 +10,9 @@ void menu_itemctrl_fn_101dda70(void *self, uint32_t edi, uint32_t esi, uint32_t 
     *out_esi = 0u;
     for (; ; )
     {
-        (YkWndBazarMessage_ClearAll((uintptr_t)self, in_esi, &pnx_callee_eax), 0u);
-        *out_esi = in_esi + 1u;
-        if (((int32_t)in_esi) < 7)
+        (YkWndBazarMessage_ClearAll((uintptr_t)self, *out_esi, &pnx_callee_eax), 0u);
+        *out_esi = *out_esi + 1u;
+        if (((int32_t)*out_esi) < 7)
         {
             continue;
         }

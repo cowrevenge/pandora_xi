@@ -5,7 +5,7 @@
 void CMoSchedularTask_Interpret_call_helper_helper_shared_step(struct o_1018cec0_0 *param_1, uintptr_t *out_eax)
 {
     uint32_t uVar1;
-    uint32_t iVar2;
+    int iVar2;
     uVar1 = (uint32_t)param_1->f_3;
     iVar2 = (int)((int16_t)param_1->f_c->f_1c);
     if (iVar2 <= ((int)uVar1))

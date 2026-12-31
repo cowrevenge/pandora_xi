@@ -6,7 +6,7 @@ void fn_1006b650(uint8_t *param_1, uintptr_t *out_eax)
 {
     char cVar1;
     uint32_t uVar2;
-    uint32_t iVar3;
+    int32_t iVar3;
     uint8_t *pcVar4;
     uVar2 = 0xffffffff;
     pcVar4 = param_1;

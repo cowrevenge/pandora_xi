@@ -31,8 +31,8 @@ uintptr_t c_D3DXQuaternionInverse(struct o_1027b2e0_9 *arg1, uint32_t in_fswx, u
     d3 = (double)((struct o_10026ef0_0 *)arg_0x8)->f_8;
     d4 = (double)((struct o_10026ef0_0 *)arg_0x8)->f_c;
     t5 = ((struct o_10026ef0_0 *)arg_0x8);
-    arg_0x8 = (float)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * d1) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3)) + xi_fr(pnx_fcw, d4 * d4)));
-    d6 = (double)((uint32_t)arg_0x8);
+    *(float *)&arg_0x8 = (float)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * d1) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3)) + xi_fr(pnx_fcw, d4 * d4)));
+    d6 = (double)*(float *)&arg_0x8;
     if (((xi_fsw(d6, (double)g_10345db8, (*pnx_top), 0u, in_fswx) >> 8u) & 0x41u) != 0u)
     {
         edx = (uintptr_t)t5;
@@ -47,7 +47,7 @@ uintptr_t c_D3DXQuaternionInverse(struct o_1027b2e0_9 *arg1, uint32_t in_fswx, u
     arg1->f_8 = (float)((float)(-d9));
     t10 = *(uint32_t *)&((struct o_10026ef0_0 *)edx)->f_c;
     *(uint32_t *)&arg1->f_c = t10;
-    d11 = (double)((float)((double)((uint32_t)arg_0x8)));
+    d11 = (double)*(float *)&arg_0x8;
     *out_ecx = (uintptr_t)arg1;
     *out_edx = (uintptr_t)((struct o_10026ef0_0 *)edx);
     t12 = WithinEpsilon(cow_f2bits(d11), cow_f2bits((double)((float)1.0)), cow_f2bits(d11), cow_f2bits((double)((float)1.0)), pnx_st, pnx_top, 0u);
@@ -61,7 +61,7 @@ uintptr_t c_D3DXQuaternionInverse(struct o_1027b2e0_9 *arg1, uint32_t in_fswx, u
     }
     ecx = (uintptr_t)t13;
     edx = t14;
-    d15 = xi_fr(pnx_fcw, 1.0 / ((double)((uint32_t)arg_0x8)));
+    d15 = xi_fr(pnx_fcw, 1.0 / (double)*(float *)&arg_0x8);
     d16 = xi_fr(pnx_fcw, d15 * ((double)((struct o_1027b2e0_9 *)ecx)->f_0));
     ((struct o_1027b2e0_9 *)ecx)->f_0 = (float)((float)d16);
     d17 = xi_fr(pnx_fcw, d15 * ((double)((struct o_1027b2e0_9 *)ecx)->f_4));

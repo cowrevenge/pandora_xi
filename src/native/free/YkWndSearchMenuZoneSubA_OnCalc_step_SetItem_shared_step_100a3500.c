@@ -29,9 +29,9 @@ struct o_10001e70_v183 *YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(
                 }
                 else
                 {
-                    if ((*(&g_10480aa8.f_14))->a_0[(int32_t)arg1].f_20 != 0u)
+                    if (*(uint8_t *)((uintptr_t)(*(&g_10480aa8.f_14)) + (uintptr_t)(arg1 * 0x24u) + 0x20u) != 0u)
                     {
-                        eax = (uintptr_t)(&(*(&g_10480aa8.f_14))->a_0[(int32_t)arg1]);
+                        eax = (uintptr_t)(*(&g_10480aa8.f_14)) + (uintptr_t)(arg1 * 0x24u);
                     }
                     else
                     {

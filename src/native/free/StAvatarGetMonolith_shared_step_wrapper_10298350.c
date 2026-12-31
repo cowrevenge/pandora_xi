@@ -8,6 +8,7 @@ void StAvatarGetMonolith_shared_step_wrapper(struct o_10250c40_v238 *param_1, ui
     uintptr_t pnx_callee_ecx = 0u;
     *out_ecx = g_1099d200;
     *out_eax = (uintptr_t)param_1;
+    *out_ecx += 0x12cu;
     (StAvatarGetMonolith_shared_step((struct o_101eaec0_v166 *)(*out_ecx), (struct o_10274d40_1 *)((struct o_10250c40_v238 *)(*out_eax)), out_eax, &pnx_callee_ecx), (*out_eax));
     return;
 }

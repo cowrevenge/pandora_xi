@@ -5048,12 +5048,14 @@ parameter,100171b0 GammaRamp_compute_curve,pnx_sp0_src,uint32_t,1,used as an add
 parameter,10017230 GammaRamp_ApplyIfChanged,self,uintptr_t,1,passed on or copied as one
 parameter,10017310 WinMain_Draw,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10017550 WinMain_logic_small,in_esi,uintptr_t,1,passed on or copied as one
+parameter,10017570 WinMain_forward_indirect,edx,uintptr_t,1,passed on or copied as one
 parameter,100175e0 Shader_do__snprintf_shared_step_a_wrapper,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10017690 faq_system_stop,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10017690 faq_system_stop,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10017690 faq_system_stop,in_edi,uint32_t,1,passed on or copied as one
 parameter,100177e0 D3DXAssembleShader_wrapper,arg2,uint32_t,1,passed on or copied as one
 parameter,10017880 Shader_logic_small,in_esi,uintptr_t,1,passed on or copied as one
+parameter,100178a0 Shader_forward_indirect,in_edx,uintptr_t,1,passed on or copied as one
 parameter,100179e0 Shader_do__snprintf_a,in_df,uint32_t,1,passed on or copied as one
 parameter,100179e0 Shader_do__snprintf_a,in_edi,uint32_t,1,passed on or copied as one
 parameter,10017b00 Shader_do__snprintf,in_edi,uint32_t,1,passed on or copied as one
@@ -5121,6 +5123,7 @@ parameter,10018d00 CXiOpening_do_sys_get_frame_delta_clamped,in_fswx,uint32_t,1,
 parameter,10018d00 CXiOpening_do_sys_get_frame_delta_clamped,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10018e50 registry_create_ffxi_key_wrapper,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10018e70 Shader_forward_indirect_shared_step_wrapper,in_esi,uintptr_t,1,passed on or copied as one
+parameter,10018e90 Shader_forward_indirect_shared_step,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10018ee0 registry_create_ffxi_key,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10018ee0 registry_create_ffxi_key,in_esi,uint32_t,1,passed on or copied as one
 parameter,10018ee0 registry_create_ffxi_key,pnx_sp0_src,uint32_t,1,used as an address

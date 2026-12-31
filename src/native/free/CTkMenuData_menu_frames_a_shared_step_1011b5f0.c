@@ -25,7 +25,7 @@ void CTkMenuData_menu_frames_a_shared_step(uintptr_t param_1, struct o_10065bd0_
         puVar2 = (uintptr_t)(((uint8_t *)puVar2) + (1));
         param_1 = (uintptr_t)(((uint8_t *)param_1) + (1));
     }
-    *param_2 = (struct o_10065bd0_v146 *)(&(*param_2)->a_0[(int32_t)param_3]);
+    *param_2 = (struct o_10065bd0_v146 *)((uintptr_t)(*param_2) + param_3);
     return;
 }
 

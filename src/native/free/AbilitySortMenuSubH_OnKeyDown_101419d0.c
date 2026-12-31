@@ -4,7 +4,7 @@
 
 uint32_t AbilitySortMenuSubH_OnKeyDown(struct o_1006d9c0_v116 *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_edx)
 {
-    uint32_t eax = 0u;
+    uint32_t eax = 1u;
     uintptr_t t1;
     if (((uint32_t)((int16_t)arg1)) == 5u)
     {
