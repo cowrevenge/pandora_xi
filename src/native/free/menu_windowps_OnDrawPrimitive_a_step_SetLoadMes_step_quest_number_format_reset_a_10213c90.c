@@ -43,7 +43,7 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
         {
             ecx = (uintptr_t)((struct o_10213c90_v12 *)edx)->f_0;
             *out_edx = (uintptr_t)((struct o_10213c90_v12 *)edx);
-            t4 = (quest_number_format_reset((struct o_10212100_0 *)((struct o_10213c90_v15 *)ecx)), 0u);
+            t4 = (quest_number_format_reset((struct o_10212100_0 *)((struct o_10213c90_v15 *)ecx)), (*out_edx));
             t5 = (*out_edx);
             eax = t4;
             edx = t5;

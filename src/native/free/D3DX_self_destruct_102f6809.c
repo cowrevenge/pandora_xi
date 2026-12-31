@@ -57,7 +57,7 @@ L_102f6812:;
     t6 = (uint32_t)(*out_edx);
     arg1->f_4 = 0;
     *out_edx = t6;
-    t7 = (D3DX_jpeg_mem_term(), 0u);
+    (D3DX_jpeg_mem_term(), *out_eax);
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
     return t7;

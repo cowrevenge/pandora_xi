@@ -61,7 +61,8 @@ uintptr_t CPosPassThru_GetPositions(struct o_102675d0_0 *arg1, uint32_t arg2, ui
         l_14 = (uintptr_t)arg1;
         *out_eax = arg2;
         *out_edx = arg3;
-        t3 = XI_CALL_AT(0, (uintptr_t)arg1->f_0->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg1->f_0, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
+        XI_CALL_AT(0, (uintptr_t)arg1->f_0->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg1->f_0, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
+        t3 = (uint32_t)(*out_eax);
         t4 = (uint32_t)(*out_edx);
         l_c = (uintptr_t)arg1;
         *out_edx = t4;
