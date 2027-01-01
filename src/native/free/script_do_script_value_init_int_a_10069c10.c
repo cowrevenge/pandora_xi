@@ -41,14 +41,14 @@ uint32_t script_do_script_value_init_int_a(struct o_10069bb0_0 *self, uint32_t a
     l_c.f_0 = (uint32_t)((uint8_t)arg1);
     *out_eax = (uint8_t)arg1;
     *out_edx = (uintptr_t)self;
-    t1 = (script_value_init_int((uintptr_t)(&l_8), (uint8_t)arg1), (struct o_100556e0_1 *)0);
+    t1 = (struct o_100556e0_1 *)script_value_init_int((uintptr_t)(&l_8), (uint8_t)arg1);
     t2 = ((struct o_10069bb0_0 *)(*out_edx));
     l_c.f_0 = (uintptr_t)t1;
     *out_edx = (uintptr_t)t2;
     t3 = ((XI_AT(-16) script_stack_push_value((struct o_10069d00_0 *)t2, t1, (*out_edx))), 0u);
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (script_value_free_owned_string(-12, (uintptr_t)(&l_8), 0u, out_edx), 0u);
+    t5 = (uint32_t)script_value_free_owned_string(-12, (uintptr_t)(&l_8), 0u, out_edx);
     t6 = (*out_edx);
     *out_edx = t6;
     return t5;

@@ -8,7 +8,7 @@ uint32_t CEnumPins_ctor_eh_unwind(struct o_1000c050_v5 *ebp, uintptr_t *out_eax,
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t ecx_val = 0u;
-    ecx_val = (uint32_t)((uint32_t)((uint32_t)((uint32_t)(ebp->f_10 + 0x18u))));
+    ecx_val = (uint32_t)((uint32_t)((uint32_t)((uint32_t)(*(uint32_t *)((uintptr_t)ebp - 0x10u) + 0x18u))));
     *out_ecx = ecx_val;
     *out_eax = ((XI_AT(-4) CGenericList_dtor((struct o_10269ac0_0 *)ecx_val, (*out_edx), 0u, 0, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     return (uint32_t)(*out_eax);

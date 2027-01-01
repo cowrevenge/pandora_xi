@@ -9,7 +9,7 @@ void Actor_call_helper_indirect(uint32_t param_1, uint32_t in_eax, uintptr_t *ou
     uintptr_t pnx_callee_eax = 0u;
     uint32_t uVar1;
     uVar1 = (AbilitySortMenuSubI_OnDestroyPrimitive_get_global_helper(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
-    (cmdf_COM_STATUSOFF((uint32_t)((uint16_t)(uVar1 | 0x40))), 0u);
+    (cmdf_COM_STATUSOFF(uVar1 | 0x40), 0u);
     return;
 }
 

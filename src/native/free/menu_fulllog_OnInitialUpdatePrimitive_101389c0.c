@@ -93,7 +93,7 @@ uintptr_t menu_fulllog_OnInitialUpdatePrimitive(struct o_101389c0_0 *self, uint3
     loc_c = (uint32_t)eax + 0x7cu;
 L_101389ff:;
     *out_edx = edx;
-    t4 = fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&self->f_458), (uintptr_t)(&g_1034f7e0), in_ebp, edx, in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&self->f_458), (uintptr_t)(&g_1034f7e0));
+    t4 = fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&self->f_458), (uintptr_t)(&g_1034f7e0), in_ebp, edx, in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&self->f_458), (uintptr_t)(&g_1034f7e0), loc_c, in_edi, in_esi);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

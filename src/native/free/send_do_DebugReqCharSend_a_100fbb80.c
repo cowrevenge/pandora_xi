@@ -63,8 +63,9 @@ L_100fbbe0:;
     {
         t1 = ((uint32_t)edx & 0xffff0000u) | ((uint8_t)edx);
         t2 = (t1 & 0xffff0000u) | ((struct o_100fbb80_v28 *)esi)->f_4;
+        *out_ecx = ecx;
         *out_edx = t2;
-        t3 = ((uint32_t)DebugReqCharSend(-36, (uintptr_t)((void *)(*out_ecx)), t2, t1, edi, (uintptr_t)((void *)(*out_ecx)), eax, edx, &pnx_callee_eax, out_ecx, out_edx));
+        t3 = ((uint32_t)DebugReqCharSend(-36, (uintptr_t)((void *)(*out_ecx)), t2, t1, edi, (uintptr_t)((void *)(*out_ecx)), eax, t2, &pnx_callee_eax, out_ecx, out_edx));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

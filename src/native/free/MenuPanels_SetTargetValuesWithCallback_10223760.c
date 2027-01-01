@@ -72,6 +72,7 @@ void MenuPanels_SetTargetValuesWithCallback(uintptr_t in_ebx, uintptr_t in_edi, 
     arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 8))) | (((uint32_t)((uint8_t)((uint8_t)ebx))) << 8);
     arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 16))) | (((uint32_t)((uint8_t)0u)) << 16);
     arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 24))) | (((uint32_t)((uint8_t)1u)) << 24);
+    a_4.f_0_4 = (uint32_t)arg_0x4;
     *out_eax = 1u;
     *out_edx = (uintptr_t)(&a_4);
     t3 = CTkInputCtrl_fn_10157780((struct o_10157780_0 *)t2, (uint32_t *)(&a_4), 1u);

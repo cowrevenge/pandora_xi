@@ -62,6 +62,7 @@ uintptr_t game_return_true_indirect_a_wrapper(struct o_10067350_0 *self, uintptr
         arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 24))) | (((uint32_t)((uint8_t)0x70u)) << 24);
         arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 8))) | (((uint32_t)((uint8_t)0u)) << 8);
         arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 16))) | (((uint32_t)((uint8_t)((uint8_t)eax))) << 16);
+        a_4.f_0_4 = (uint32_t)arg_0x4;
         *out_eax = eax;
         t4 = (XI_AT(-20) game_return_true_indirect_a_wrapper_shared_step(0u, (struct o_10065d60_1 *)(&self->a_0[8]), &a_4, 4u, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, (struct o_10065d60_1 *)reg_esi, &pnx_callee_edi, &pnx_callee_esi));
         eax = t4;

@@ -45,7 +45,7 @@ uint32_t StAvatar_GetValue2A(struct o_10251390_0 *arg0, struct o_102513e0_1 *arg
     l_c.f_0 = 0u;
     l_10.f_0 = (uintptr_t)(&a_8);
     Mdl_GetEntryTable((struct o_10002780_0 *)(&a_8), 0);
-    t4 = arg1->a_a8[(int32_t)((uint32_t)esi->f_c)].f_0;
+    t4 = ((struct o_102513e0_1 *)(uintptr_t)a_8.f_0)->a_a8[(int32_t)((uint32_t)esi->f_c)].f_0;
     edi->f_0 = t4;
     *out_esi = l_4.f_0;
     *out_edi = l_8.f_0;

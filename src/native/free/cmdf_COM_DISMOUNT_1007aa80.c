@@ -7,7 +7,7 @@
 void cmdf_COM_DISMOUNT(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_ecx = *out_ecx;
     struct o_100037d0_3 *puVar1;
     puVar1 = ((struct o_100037d0_3 *)gcZoneCharID(out_edx));
     if (puVar1 == 0)

@@ -86,6 +86,7 @@ void MenuPanels_SetTargetValuesFromList7A70(uintptr_t self, uintptr_t in_eax, ui
     arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 8))) | (((uint32_t)((uint8_t)(loc_4 >> 0x18u))) << 8);
     arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 16))) | (((uint32_t)((uint8_t)0u)) << 16);
     arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 24))) | (((uint32_t)((uint8_t)1u)) << 24);
+    a_4.f_0_4 = (uint32_t)arg_0x4;
     *out_eax = ((uint32_t)eax & 0xffffff00u) | (loc_4 >> 0x18u);
     *out_edx = edx;
     t4 = CTkInputCtrl_fn_10157780((struct o_10157780_0 *)t3, (uint32_t *)(&a_4), 1u);

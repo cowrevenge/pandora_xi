@@ -17,7 +17,7 @@ void isalpha_wrapper(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, 
             return;
         }
         bVar1 = ((struct o_10004f10_v370 *)param_1)->f_0;
-        if ((((0x7f < bVar1) && (bVar1 < 0xa0)) || (0xdf < bVar1)) || (iVar2 = (uint32_t)(XI_AT(-12) fn_1031471e((void *)(*out_ecx), (int)((char)bVar1), (*out_edx), out_edx)), iVar2 == 0))
+        if ((((0x7f < bVar1) && (bVar1 < 0xa0)) || (0xdf < bVar1)) || (iVar2 = (uint32_t)(XI_AT(-12) fn_1031471e((void *)(*out_ecx), (int)((char)bVar1), (*out_edx), out_edx)), *out_eax = iVar2, iVar2 == 0))
         {
             break;
         }

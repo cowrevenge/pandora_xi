@@ -39,6 +39,7 @@ void FsCSKTools_OnDestroyPrimitive(struct o_1000f790_v123 *self, uint32_t in_edi
     }
     *out_edi = in_edi;
     *out_edx = edx;
+    *out_eax = eax;
     return;
 }
 

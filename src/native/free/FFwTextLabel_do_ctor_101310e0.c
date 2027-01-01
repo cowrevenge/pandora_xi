@@ -22,7 +22,7 @@ uint32_t FFwTextLabel_do_ctor(void *self, uintptr_t arg1, uint32_t in_edx, uintp
     uint32_t t5;
     l_4.f_0 = (uintptr_t)self;
     *out_edx = in_edx;
-    *out_eax = (FFwTextLabel_ctor((struct o_10002760_0 *)(&l_4), out_eax, out_ecx, out_edx), (*out_eax));
+    *out_eax = (FFwTextLabel_ctor((struct o_10002760_0 *)(uintptr_t)(&l_4), out_eax, out_ecx, out_edx), (*out_eax));
     t1 = (uint32_t)(*out_edx);
     l_8.f_0 = arg1;
     t2 = (XI_AT(-12) FFwTextLabelSubA_measure_string_width(arg1, 0u, arg1, out_ecx, out_edx));
