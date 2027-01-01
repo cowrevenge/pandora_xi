@@ -110,7 +110,7 @@ L_1011d3af:;
         eax = (((uint32_t)eax) & 0xffffff00u) | ebx->a_0[(int32_t)((uint32_t)esi)];
         esi = (uint32_t)esi + 1u;
     }
-    if (((int16_t)arg_0x4) > ((int16_t)arg3))
+    if (((int16_t)(uint32_t)arg_0x4) > ((int16_t)(uint32_t)arg3))
     {
         goto L_1011d416;
     }

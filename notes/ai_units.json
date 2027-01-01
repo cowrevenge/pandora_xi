@@ -4140,6 +4140,19 @@
   "ts": "2026-12-31T15:18:59",
   "was": "eax"
  },
+ "1011d380": {
+  "attempt": 1,
+  "file": "src/native/free/NetCellFont_MeasureTextWidth_1011d380.c",
+  "hsha": "ff7d2f84e275e952c0da50a73a83bd0796a76a3b",
+  "inc": {
+   "font_usgaiji_shape_find_1011cec0.h": "2568b0d2bb3f5d2c76455eb82d82fe292f50576f",
+   "menu_cnqframe_fn_1011c900_1011c900.h": "7008f392752575990870dc99c63945c36ca41497"
+  },
+  "model": "glimmer",
+  "sha": "14e37b94440e198ef4a15542b83d540b6506927c",
+  "ts": "2027-01-01T18:09:00",
+  "was": "eax"
+ },
  "1011d7f0": {
   "attempt": 1,
   "file": "src/native/free/CIwHnListNew_OnDrawPrimitive_shared_step_1011d7f0.c",
@@ -9292,6 +9305,19 @@
   "model": "rule:fault_ours_only_calls_ef6464",
   "sha": "7d6581369a7129e9bcc334ed3c6f68447f5af52b",
   "ts": "2026-12-29T23:16:09",
+  "was": "fault"
+ },
+ "101e4920": {
+  "attempt": 4,
+  "file": "src/native/YkWndClinkItem/YkWndClinkItem_fn_101e4920_101e4920.c",
+  "hsha": "543729fece4ef9dc1f44cc78f495eb9bd6a078d1",
+  "inc": {
+   "forward_to_CTkObject_dtor_stub_g_101e4940.h": "96696b0634c7d650a687cdc5613fe6e2acba1dbd",
+   "operator_delete_10311bf0.h": "49625bae3f226f5d934736f9669b51c924eac5f5"
+  },
+  "model": "nano",
+  "sha": "f94ee4306675d6cee08de3b13533eae77258bc0e",
+  "ts": "2027-01-01T18:47:46",
   "was": "fault"
  },
  "101e4940": {

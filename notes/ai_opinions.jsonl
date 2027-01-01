@@ -26593,3 +26593,12 @@
 {"e": "10286a80", "model": "nano", "says": "fix", "ts": "2027-01-01T17:47:32", "why": "call args"}
 {"e": "101e9010", "model": "glimmer", "reason": "The first differing call to 0x101cb040 is made through YkCommon_DrawFractionItem1A, whose 64-bit signature does not expose the register/stack argument that REFERENCE passes differently, so the mismatch cannot be corrected inside the function body.", "says": "nochange", "ts": "2027-01-01T17:50:01", "why": "call args"}
 {"e": "101a6d60", "model": "glimmer", "reason": "The 0x10312031 call in UNIT passes the wrong stack arguments because the generated fn_10312031 wrapper expects register parameters that UNIT does not supply correctly, and fixing the call requires changing the wrapper's argument mapping outside the function body.", "says": "nochange", "ts": "2027-01-01T17:53:53", "why": "call args"}
+{"e": "1011d380", "model": "glimmer", "says": "fix", "ts": "2027-01-01T18:08:39", "why": "eax"}
+{"e": "10245c00", "model": "nano", "says": "fix", "ts": "2027-01-01T18:12:39", "why": "out-of-region write"}
+{"e": "10245c00", "model": "glimmer", "reason": "The shim does not copy out_edx back to g->edx, so the edx register argument required by cow_bridge_10039590 cannot be supplied to task_wait from UNIT.", "says": "nochange", "ts": "2027-01-01T18:13:22", "why": "out-of-region write"}
+{"e": "10161900", "model": "glimmer", "reason": "The shim does not copy out_ecx back to g->ecx, so the tail-called destructor's ecx result cannot be propagated to the guest even if UNIT passes out_ecx through.", "says": "nochange", "ts": "2027-01-01T18:33:57", "why": "fault"}
+{"e": "101e4920", "model": "nano", "says": "fix", "ts": "2027-01-01T18:47:20", "why": "fault"}
+{"e": "10315a44", "model": "glimmer", "reason": "The shim passes `pnx_sp0_src` (the guest stack pointer) as `out_ecx` and never copies `*out_ecx` back to `g->ecx`, so the callee's ecx argument is corrupted and the fault cannot be repaired inside the function body.", "says": "nochange", "ts": "2027-01-01T18:48:06", "why": "fault"}
+{"e": "103276d8", "model": "nano", "says": "fix", "ts": "2027-01-01T18:49:01", "why": "fault"}
+{"e": "103276d8", "model": "nano", "says": "fix", "ts": "2027-01-01T18:49:35", "why": "fault"}
+{"e": "103276d8", "model": "nano", "reason": "The shim never supplies ebp, so the body cannot reproduce REFERENCE's required tail-call argument ecx = ebp - 16.", "says": "nochange", "ts": "2027-01-01T18:50:06", "why": "fault"}

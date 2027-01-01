@@ -4694,7 +4694,7 @@ entry	state	tier	needs	file
 101152c0	true64	gold	-	free/game_noop_indirect_g_101152c0.c
 101152d0	true64	gold	-	POL/NetCellFont_ReturnOneA_101152d0.c
 101152e0	true64	gold	-	free/ntTcpDLLEnd_101152e0.c
-10115500	true64	gold	-	free/ntTcpDLLRequestCreateObject_10115500.c
+10115500	true64	fail	-	free/ntTcpDLLRequestCreateObject_10115500.c
 10115720	true64	fail	-	free/ntTcpDLLStart_do_nt_do_perror_fragment_10115720.c
 10116500	true64	gold	-	POL/ntTcpDLLSetGMWorld_10116500.c
 101165f0	true64	gold	-	free/ntTcpDLLRequestCreateChr_do_LocateCalc_inner_step_101165f0.c
@@ -4725,7 +4725,7 @@ entry	state	tier	needs	file
 101188e0	true64	silver	-	CTkMenuCtrlData/CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot_101188e0.c
 10118900	true64	gold	-	free/CTkMenuCtrlData_GetButtonLocate_10118900.c
 10118980	true64	gold	-	free/CTkMenuCtrlData_GetButtonScale_10118980.c
-101189e0	true64	gold	-	free/KaListBox_free_buffers_wrapper_a_step_GetDrawCtrlButton_101189e0.c
+101189e0	true64	silver	-	free/KaListBox_free_buffers_wrapper_a_step_GetDrawCtrlButton_101189e0.c
 10118a20	true64	gold	-	free/CTkMenuCtrlData_GetCursolLocate_10118a20.c
 10118b60	true64	gold	-	free/CTkMenuCtrlData_SetButtonStatus_10118b60.c
 10118bc0	true64	timeout	-	free/CTkMenuCtrlData_GetButtonStatus_10118bc0.c
@@ -9390,7 +9390,7 @@ entry	state	tier	needs	file
 10245b70	true64	gold	-	free/Frame_Render_touch_globals_helper_10245b70.c
 10245b80	true64	gold	-	free/IwReleaseDemo_10245b80.c
 10245bd0	true64	silver	-	free/LobbyThread_ResetZone_10245bd0.c
-10245c00	true64	gold	-	free/LobbyThread_IsSystemState1_10245c00.c
+10245c00	true64	fail	-	free/LobbyThread_IsSystemState1_10245c00.c
 10245c10	true64	gold	-	free/LobbyThread_fade_out_and_exit_10245c10.c
 10245d50	true64	gold	-	free/YmSoundElem_shutdown_stream_step_sound_stream_thread_stop_10245d50.c
 10245db0	true64	gold	-	free/sound_stream_thread_stop_10245db0.c
@@ -10938,7 +10938,7 @@ entry	state	tier	needs	file
 10298bf0	true64	gold	-	free/SqgxTexture_FreeSlot_wrapper_10298bf0.c
 10298c30	true64	timeout	-	free/sqrdTexturePrint_10298c30.c
 10298c70	true64	fail	-	free/Texture_BindFromObject_10298c70.c
-10298dc0	true64	timeout	-	free/sqmdParseTextureTag_step_sqimImageNew_10298dc0.c
+10298dc0	true64	gold	-	free/sqmdParseTextureTag_step_sqimImageNew_10298dc0.c
 10298eb0	true64	gold	-	free/Texture_set_global_indirect_10298eb0.c
 10298ef0	true64	gold	-	free/sqsdSamplingValidate_10298ef0.c
 10298f00	true64	gold	-	free/sqsdSamplingDestroy_10298f00.c
@@ -12352,7 +12352,7 @@ entry	state	tier	needs	file
 10321864	true64	gold	-	free/terminate_seh_filter_10321864.c
 103218d2	true64	gold	-	free/free_inconsistency_seh_filter_103218d2_103218d2.c
 10321a3d	true64	gold	-	free/parse_cmdline_10321a3d.c
-10321bf1	true64	fail	-	free/free_crtGetEnvironmentStringsA_10321bf1_10321bf1.c
+10321bf1	true64	noisy	-	free/free_crtGetEnvironmentStringsA_10321bf1_10321bf1.c
 10321d23	true64	silver	-	free/free_FF_MSGBANNER_10321d23_10321d23.c
 10321ee0	true64	fail	-	free/free_frnd_10321ee0_10321ee0.c
 10322005	true64	fail	-	free/free_get_lc_time_10322005_10322005.c

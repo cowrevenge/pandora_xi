@@ -1,18 +1,18 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T17:53:56. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T18:38:07. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 10428 |
-| fail for their own reason | 1287 |
+| gold, true 64-bit | 10426 |
+| fail for their own reason | 1289 |
 | waits for a function it calls | 301 |
 | changed since it was judged | 19 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
 | fault.ours-only.calls | 404 | 12 | 3 |
-| no-clean-state.calls | 163 | 0 | 0 |
+| no-clean-state.calls | 164 | 0 | 0 |
 | memory.calls | 118 | 6 | 2 |
 | call-args.calls | 102 | 6 | 2 |
 | eax.ours-is-0.calls | 64 | 6 | 0 |
@@ -27,11 +27,11 @@ Written by tools/pnx_rules.py at 2027-01-01T17:53:56. Do not edit.
 | no-clean-state.no-calls | 18 | 0 | 0 |
 | st0.calls.float | 13 | 3 | 0 |
 | eax.other-value.calls.float | 10 | 3 | 0 |
-| call-args.calls.float | 8 | 2 | 0 |
-| eax.ours-is-0.calls.float | 8 | 2 | 2 |
-| memory.no-calls | 8 | 2 | 2 |
+| call-args.calls.float | 8 | 3 | 0 |
+| eax.ours-is-0.calls.float | 8 | 3 | 2 |
+| memory.no-calls | 8 | 3 | 2 |
 | no-clean-state.calls.float | 4 | 0 | 0 |
-| st0.no-calls.float | 4 | 1 | 0 |
+| st0.no-calls.float | 4 | 3 | 0 |
 | call-count.no-calls | 3 | 0 | 0 |
 | eax.original-is-0.calls.float | 3 | 0 | 0 |
 | call-count.calls.float | 3 | 0 | 0 |
@@ -40,6 +40,7 @@ Written by tools/pnx_rules.py at 2027-01-01T17:53:56. Do not edit.
 | esp.calls.float | 2 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 2 | 0 | 0 |
 | callee-saved-register.esi.other-value.calls.signature-has-no-way-out | 2 | 0 | 0 |
+| out-of-region-write.calls | 2 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
 | edx.other-value.calls | 1 | 0 | 0 |
 | eax.original-is-0.calls.signature-has-no-way-out | 1 | 0 | 0 |
@@ -50,7 +51,6 @@ Written by tools/pnx_rules.py at 2027-01-01T17:53:56. Do not edit.
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
 | callee-saved-register.ebp.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
 | callee-saved-register.esi.other-value.calls | 1 | 0 | 0 |
-| callee-saved-register.edi.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
 
 Rules that made gold: 39, in notes/rules. Every try: notes/rules.tsv.
 
@@ -58,7 +58,7 @@ Rules that made gold: 39, in notes/rules. Every try: notes/rules.tsv.
 
 The function has no parameter to hand the register back, or the test found no clean input. The converter has to change. Report the numbers, do not work on them.
 
-- no-clean-state.calls: 163 units, for example 101a07d0, 102dc580, 1019c5b0, 10216460
+- no-clean-state.calls: 164 units, for example 101a07d0, 102dc580, 1019c5b0, 10216460
 - eax.ours-is-0.calls.signature-has-no-way-out: 36 units, for example 1006cc60, 1006cc70, 1006cc80, 10200150
 - no-clean-state.no-calls: 18 units, for example 10316dae, 1031e14e, 1031e531, 1031e512
 - no-clean-state.calls.float: 4 units, for example 100172d0, 100d04c0, 10181ba0, 102e232a
@@ -566,5 +566,127 @@ def fix(unit, ref, shim, ev):
             continue
         indent, lhs, call = m.group(1), m.group(2), m.group(3).strip()
         if not call.
+```
+
+### call-args.calls.float, 8 units
+
+for example 10317fb9, 10130d00, 10044590, 1028d930, 10064010, 101e2a60
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    # Reference calls that use a register (this) argument.
+    # cow_thiscall(g, fn, this, n, stack...)  and
+    # cow_call_regs(g, fn, r0, r1, r2, ?, n, stack...)
+    # In the unit these become XI_CALL_AT / pnx_gcall_at with
+    # all register slots 0, n+1 stack arguments, first stack
+    # argument == the register/this value.
+    if not re.search(r'cow_(?:thiscall|call_regs)\s*\(', ref):
+        return None
+
+    def split_top(s):
+        parts, depth, cur, q = [], 0, '', None
+        for ch in s:
+            if q:
+                cur += ch
+                if ch == q:
+                    q = None
+                continue
+            if ch in ('"', "'"):
+                q = ch; cur += ch; continue
+            if ch in '([{':
+                depth += 1
+            elif ch in ')]}':
+                depth -= 1
+            if ch == ',' and depth == 0:
+                parts.append(cur.strip()); cur = ''
+            else:
+                cur += ch
+        if cur.strip():
+            parts.append(cur.strip())
+        return parts
+
+    def find_calls(text, name):
+        out = []
+        for m in re.finditer(re.escape(name) + r'\s*\(', text):
+            i = m.end() - 1; depth = 0; j = i
+            while j < len(text):
+                if text[j] == '(':
+                    depth += 1
+                elif text[j] == ')':
+                    depth -= 1
+                    if depth == 0:
+                        break
+           
+```
+
+### st0.no-calls.float, 4 units
+
+for example 10321ee0, 1031adb8, 10019480, 1031b0f6
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if "xi_fpush" not in unit or "fpush(g" not in ref:
+        return None
+    if "pnx_st" not in unit or "pnx_top" not in unit:
+        return None
+
+    # Locate the function body: opening brace after the signature.
+    m = re.search(r'^[^\n]*\)\s*\n\{', unit, re.M)
+    if not m:
+        return None
+    start = m.end() - 1
+    depth = 0
+    end = None
+    for i in range(start, len(unit)):
+        if unit[i] == '{':
+            depth += 1
+        elif unit[i] == '}':
+            depth -= 1
+            if depth == 0:
+                end = i
+                break
+    if end is None:
+        return None
+
+    body = unit[start + 1:end]
+    if "xi_fpush" not in body:
+        return None
+
+    out = []
+    i = 0
+    changed = False
+    counter = 0
+    while True:
+        j = body.find("xi_fpush", i)
+        if j < 0:
+            out.append(body[i:])
+            break
+        k = j + len("xi_fpush")
+        while k < len(body) and body[k] in " \t":
+            k += 1
+        if k >= len(body) or body[k] != "(":
+            out.append(body[i:k])
+            i = k
+            continue
+        # Find matching close parenthesis.
+        depth = 0
+        p = k
+        while p < len(body):
+            if body[p] == "(":
+                depth += 1
+            elif body[p] == ")":
+                depth -= 1
+                if depth == 0:
+                    break
+            p += 1
+        if p >= len(body):
+            return None
+ 
 ```
 
