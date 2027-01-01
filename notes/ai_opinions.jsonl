@@ -28191,3 +28191,36 @@
 {"e": "10233b20", "model": "glimmer", "says": "fix", "ts": "2027-01-02T07:22:07", "why": "call count"}
 {"e": "101c6dc0", "model": "glimmer", "reason": "The fault occurs inside the unproven callee TextInputFiles_FileMngSubmitPathKind3 (0x101c4920), which UNIT calls with a null dereference, and its return value is not handed out to UNIT, so no change inside album_write_index_header can fix it.", "says": "nochange", "ts": "2027-01-02T07:26:45", "why": "fault"}
 {"e": "102aef20", "model": "glimmer", "says": "fix", "ts": "2027-01-02T07:27:52", "why": "callee-saved register"}
+{"e": "100ab9a0", "model": "nano", "says": "fix", "ts": "2027-01-02T07:29:13", "why": "call args"}
+{"e": "10227680", "model": "glimmer", "reason": "The fault occurs inside the unproven callee forward_to_XiString_Assign_cstr_stub_a (0x10258990), which UNIT calls from L_102276d0, and that callee does not hand back a register/stack value that UNIT can correct.", "says": "nochange", "ts": "2027-01-02T07:34:41", "why": "fault"}
+{"e": "101772e0", "model": "nano", "reason": "The first differing write occurs inside the unproven D3DXAssembleShader call at 0x102daa2d, so it cannot be fixed inside Gfx_CompilePixelShader.", "says": "nochange", "ts": "2027-01-02T07:35:39", "why": "memory"}
+{"e": "102a8960", "model": "glimmer", "reason": "The inner_step header declares only 2 parameters, so the 3 additional stack arguments required by the original 5-argument call cannot be passed from inside the function body.", "says": "nochange", "ts": "2027-01-02T07:35:50", "why": "call args"}
+{"e": "1026d2f9", "model": "nano", "reason": "The XI_CALL_AT invocation faults through a null target and leaves the native stack unbalanced, and no statement inside the function body can correct that shim-level failure.", "says": "nochange", "ts": "2027-01-02T07:37:28", "why": "fault"}
+{"e": "102997c0", "model": "nano", "reason": "The fault occurs inside the unproven sqDrawableDraw call at 0x10285870.", "says": "nochange", "ts": "2027-01-02T07:37:28", "why": "fault"}
+{"e": "101cd150", "model": "glimmer", "says": "fix", "ts": "2027-01-02T07:37:42", "why": "memory"}
+{"e": "1032518a", "model": "nano", "says": "fix", "ts": "2027-01-02T07:38:22", "why": "memory"}
+{"e": "101c11f0", "model": "glimmer", "reason": "The fault is inside the unproven callee FsFileThreadManager_FsFileThreadManager_checkFileEvent (0x1019f930), which UNIT calls with a null/incorrect this pointer derived from self->f_1f0, and a difference inside that unproven function cannot be fixed in UNIT.", "says": "nochange", "ts": "2027-01-02T07:39:14", "why": "fault"}
+{"e": "101cd150", "model": "nano", "reason": "The differing store to self+0x1c occurs inside the unproven YkMyroom_YkMyroom_GetGridHeight call at 0x101d5df0, so it cannot be fixed in UNIT.", "says": "nochange", "ts": "2027-01-02T07:40:28", "why": "memory"}
+{"e": "1028bec0", "model": "nano", "says": "fix", "ts": "2027-01-02T07:43:08", "why": "call args"}
+{"e": "1032518a", "model": "glimmer", "says": "fix", "ts": "2027-01-02T07:43:54", "why": "memory"}
+{"e": "1025a0e0", "model": "glimmer", "reason": "The SHIM passes pnx_sp0_src as the 8th argument where UNIT expects out_eax, shifting all out_ pointers so UNIT writes through a stack address instead of the register out-parameters.", "says": "nochange", "ts": "2027-01-02T07:48:35", "why": "fault"}
+{"e": "10119ad0", "model": "glimmer", "says": "fix", "ts": "2027-01-02T07:48:35", "why": "memory"}
+{"e": "100f1e70", "model": "nano", "says": "fix", "ts": "2027-01-02T07:49:05", "why": "call args"}
+{"e": "10119ad0", "model": "nano", "says": "fix", "ts": "2027-01-02T07:51:12", "why": "memory"}
+{"e": "102b53d0", "model": "glimmer", "says": "fix", "ts": "2027-01-02T07:57:46", "why": "call args"}
+{"e": "10119ad0", "model": "nano", "says": "fix", "ts": "2027-01-02T07:58:06", "why": "memory"}
+{"e": "102b53d0", "model": "glimmer", "says": "fix", "ts": "2027-01-02T07:58:55", "why": "call args"}
+{"e": "100f5160", "model": "glimmer", "says": "fix", "ts": "2027-01-02T08:00:14", "why": "call args"}
+{"e": "100730e0", "model": "glimmer", "reason": "The SHIM passes pnx_sp0_src as an extra argument shifting all out_ pointers, so UNIT writes through the wrong out_ parameters and cannot be fixed inside the function body.", "says": "nochange", "ts": "2027-01-02T08:01:25", "why": "fault"}
+{"e": "1028bec0", "model": "glimmer", "reason": "The earlier l_c/l_8/l_4 substitution was already tested and rejected with identical call-args evidence, and the remaining mismatch is in how sqSQOReadHeader's XI_AT wrapper marshals its stack arguments, not in statements inside the function body.", "says": "nochange", "ts": "2027-01-02T08:03:27", "why": "call args"}
+{"e": "100f1e70", "model": "glimmer", "says": "fix", "ts": "2027-01-02T08:03:29", "why": "call args"}
+{"e": "100f5160", "model": "nano", "says": "fix", "ts": "2027-01-02T08:03:30", "why": "call args"}
+{"e": "1000cb20", "model": "glimmer", "reason": "The shim copies back only eax, ebx and edx, but REFERENCE leaves the return value in eax via rt_return while UNIT returns it as a C return value and never stores it to *out_eax on the taken path, so the missing copy-back cannot be fixed inside the body.", "says": "nochange", "ts": "2027-01-02T08:09:00", "why": "eax"}
+{"e": "10299630", "model": "glimmer", "reason": "The fault occurs inside the unproven callee sqDrawableDraw (0x10285870), which UNIT calls with a null-derived argument, so it cannot be fixed in this function body.", "says": "nochange", "ts": "2027-01-02T08:09:04", "why": "fault"}
+{"e": "100f1e70", "model": "glimmer", "says": "fix", "ts": "2027-01-02T08:09:23", "why": "call args"}
+{"e": "102b70c0", "model": "nano", "says": "fix", "ts": "2027-01-02T08:13:07", "why": "call args"}
+{"e": "10289a4e", "model": "glimmer", "reason": "The SHIM does not copy back the callee-saved register values that the loop call at 0x10289a9f must preserve, so the fault cannot be fixed inside the function body.", "says": "nochange", "ts": "2027-01-02T08:13:11", "why": "fault"}
+{"e": "102d98bd", "model": "glimmer", "says": "fix", "ts": "2027-01-02T08:16:42", "why": "call args"}
+{"e": "1026d568", "model": "glimmer", "reason": "The fault is caused by XI_CALL_AT calling through the IAT slot address g_10329484 instead of dereferencing it to obtain the closesocket function pointer, and the body has no permitted means to dereference that guest IAT entry.", "says": "nochange", "ts": "2027-01-02T08:20:10", "why": "fault"}
+{"e": "102d98bd", "model": "glimmer", "says": "fix", "ts": "2027-01-02T08:20:28", "why": "call args"}
+{"e": "100f5160", "model": "glimmer", "reason": "The SHIM and UNIT call sqPlayOnlineGetDirectoryName with only the ecx/edx register values, but REFERENCE passes four stack arguments (5, arg1+0xc48, 0x200, 0) and the callee header exposed to UNIT does not accept those arguments, so the call cannot be corrected inside the function body.", "says": "nochange", "ts": "2027-01-02T08:26:20", "why": "call args"}

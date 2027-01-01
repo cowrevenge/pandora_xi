@@ -18,7 +18,6 @@ void SqdfShape_in_file_sqdfShape_b(struct o_102aef20_0 *param_1, uintptr_t *out_
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_edi = 0u;
     if (param_1 != 0)
     {
         if (((param_1->f_34 & 1) != 0) && (param_1->f_18 != 0))

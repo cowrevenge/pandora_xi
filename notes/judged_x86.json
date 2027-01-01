@@ -2105,14 +2105,15 @@
   "ts": "2026-12-26T10:31:02+0900"
  },
  "10003710": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "15/62",
-  "clean": 102,
+  "tier": "gold",
+  "why": "",
+  "blocks": "62/62",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "9d62db4df5b687ec",
-  "cfp": "5c3bf04956691fea",
-  "ts": "2026-12-26T12:44:50+0900"
+  "fp": "4daaa537033a469a",
+  "cfp": "2ce38e5c80445c33",
+  "ts": "2027-01-02T07:51:58+0900",
+  "verified": true
  },
  "10003890": {
   "tier": "timeout",
@@ -4595,14 +4596,15 @@
   "ts": "2026-12-26T10:51:27+0900"
  },
  "1000bb90": {
-  "tier": "fail",
-  "why": "callee-saved register",
-  "blocks": "57/98",
-  "clean": 322,
+  "tier": "gold",
+  "why": "",
+  "blocks": "98/98",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "2862713fcb6382d8",
-  "cfp": "8638eb4a73044894",
-  "ts": "2026-12-26T15:43:01+0900"
+  "fp": "781d2f9789d88c1a",
+  "cfp": "e84ed71ecfa1899d",
+  "ts": "2027-01-02T07:26:10+0900",
+  "verified": true
  },
  "1000bd50": {
   "tier": "gold",
@@ -4679,23 +4681,24 @@
  },
  "1000cb20": {
   "tier": "fail",
-  "why": "no clean state",
-  "blocks": "0/77",
+  "why": "eax",
+  "blocks": "39/77",
   "clean": 0,
   "src": "native-x86",
-  "fp": "35ad66508376d374",
-  "cfp": "adde31899e5f8bea",
-  "ts": "2026-12-26T19:55:51+0900"
+  "fp": "acea9de82653abcc",
+  "cfp": "b46f33186f37e0ff",
+  "ts": "2027-01-02T08:07:40+0900"
  },
  "1000cc00": {
-  "tier": "timeout",
-  "why": "timeout",
-  "blocks": "0/89",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "89/89",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "33cb5bac76ee34f8",
-  "cfp": "11c255569f9f5130",
-  "ts": "2026-12-26T10:56:22+0900"
+  "fp": "3a752eb054843e5c",
+  "cfp": "fa4484ab07577a10",
+  "ts": "2027-01-02T07:28:48+0900",
+  "verified": true
  },
  "1000cd00": {
   "tier": "fail",
@@ -10139,14 +10142,15 @@
   "ts": "2026-12-26T02:20:58+0900"
  },
  "10018140": {
-  "tier": "fail",
-  "why": "call args",
-  "blocks": "12/21",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "21/21",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "e8f9e858b64951bf",
-  "cfp": "423ad2217abd6814",
-  "ts": "2027-01-01T17:37:46+0900"
+  "fp": "594f5775f3f82838",
+  "cfp": "7a994b2cf6f92c81",
+  "ts": "2027-01-02T08:07:42+0900",
+  "verified": true
  },
  "100181d0": {
   "tier": "error",
@@ -12262,14 +12266,15 @@
   "ts": "2026-12-25T16:35:33+0900"
  },
  "10021500": {
-  "tier": "fail",
-  "why": "memory",
+  "tier": "gold",
+  "why": "",
   "blocks": "12/12",
-  "clean": 20,
+  "clean": 100,
   "src": "native-x86",
-  "fp": "61e2fb149dc86be8",
-  "cfp": "5c8670bab560cb06",
-  "ts": "2027-01-01T16:25:09+0900"
+  "fp": "2acb1b982463e54e",
+  "cfp": "4c626a424ea5fe6b",
+  "ts": "2027-01-02T07:46:49+0900",
+  "verified": true
  },
  "10021520": {
   "tier": "fail",
@@ -16336,14 +16341,15 @@
   "verified": true
  },
  "10029450": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/32",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "32/32",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "423b0cec8c6f931a",
-  "cfp": "bfe217ca72154530",
-  "ts": "2027-01-01T15:58:17+0900"
+  "fp": "5cf4fb6adddc4976",
+  "cfp": "0a074a6d8edc1e79",
+  "ts": "2027-01-02T07:35:28+0900",
+  "verified": true
  },
  "100295a0": {
   "tier": "timeout",
@@ -18863,14 +18869,15 @@
   "ts": "2026-12-26T04:09:40+0900"
  },
  "10034620": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "23/93",
-  "clean": 331,
+  "tier": "gold",
+  "why": "",
+  "blocks": "93/93",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "85339cd4b7c9d5c7",
-  "cfp": "bced2f86d1b75c64",
-  "ts": "2026-12-26T02:42:10+0900"
+  "fp": "04f8a2c2437b8d02",
+  "cfp": "58f0710b599c0d70",
+  "ts": "2027-01-02T07:28:48+0900",
+  "verified": true
  },
  "10034760": {
   "tier": "fail",
@@ -20401,15 +20408,15 @@
   "verified": true
  },
  "100371c0": {
-  "tier": "error",
-  "why": "link_error",
-  "blocks": null,
-  "clean": null,
+  "tier": "gold",
+  "why": "",
+  "blocks": "55/55",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "7127d8ea2f0cb8a3",
-  "cfp": "5dfc63d63743fa30",
-  "ts": "2026-12-26T12:36:14+0900",
-  "na": 1
+  "fp": "71d2c25582eb02d9",
+  "cfp": "911107ec42552f5d",
+  "ts": "2027-01-02T07:35:23+0900",
+  "verified": true
  },
  "10037280": {
   "tier": "gold",
@@ -22350,14 +22357,14 @@
   "ts": "2026-12-26T03:31:48+0900"
  },
  "1003fbb0": {
-  "tier": "fail",
-  "why": "eax",
-  "blocks": "37/44",
-  "clean": 71,
+  "tier": "silver",
+  "why": "",
+  "blocks": "42/44",
+  "clean": 476,
   "src": "native-x86",
-  "fp": "b22125c5caad788f",
-  "cfp": "d0aa2521293c2bb6",
-  "ts": "2026-12-26T10:51:50+0900"
+  "fp": "eb545e5bf909840a",
+  "cfp": "50411086eeaf0ae9",
+  "ts": "2027-01-02T07:28:48+0900"
  },
  "1003fda0": {
   "tier": "silver",
@@ -24606,14 +24613,15 @@
   "ts": "2026-12-26T03:38:07+0900"
  },
  "10044950": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/12",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "12/12",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "a09ffa3cffbd3de5",
-  "cfp": "8e54f99fca3adef7",
-  "ts": "2026-12-28T07:27:26+0900"
+  "fp": "813b288873058c9c",
+  "cfp": "239184f74448f223",
+  "ts": "2027-01-02T07:35:28+0900",
+  "verified": false
  },
  "10044970": {
   "tier": "fail",
@@ -28216,13 +28224,13 @@
  },
  "10055ea0": {
   "tier": "fail",
-  "why": "fault",
-  "blocks": "0/65",
+  "why": "no clean state",
+  "blocks": "13/65",
   "clean": 0,
   "src": "native-x86",
-  "fp": "0cb666eccbb1dd34",
-  "cfp": "a958df49f84d656e",
-  "ts": "2026-12-25T17:50:52+0900"
+  "fp": "bac87f56b302984a",
+  "cfp": "ea38ee3a0eb36307",
+  "ts": "2027-01-02T07:42:47+0900"
  },
  "100571b0": {
   "tier": "gold",
@@ -33419,14 +33427,14 @@
   "verified": true
  },
  "10063b80": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "13/70",
-  "clean": 899,
+  "tier": "weak",
+  "why": "",
+  "blocks": "47/70",
+  "clean": 915,
   "src": "native-x86",
-  "fp": "79d84a68622d509d",
-  "cfp": "23a945b19d696d2d",
-  "ts": "2027-01-01T17:46:25+0900"
+  "fp": "9e3648589e4c3271",
+  "cfp": "d64f440e441db611",
+  "ts": "2027-01-02T07:34:41+0900"
  },
  "10064170": {
   "tier": "gold",
@@ -36651,12 +36659,12 @@
  "100730e0": {
   "tier": "fail",
   "why": "fault",
-  "blocks": "25/75",
-  "clean": 0,
+  "blocks": "67/75",
+  "clean": 449,
   "src": "native-x86",
-  "fp": "4a0a30cf0fbded19",
-  "cfp": "d8798b565ecca791",
-  "ts": "2026-12-18T13:27:33+0900"
+  "fp": "6ec95a96a6f5888b",
+  "cfp": "a922088ebb7e1c97",
+  "ts": "2027-01-02T08:01:09+0900"
  },
  "10073750": {
   "tier": "fail",
@@ -37979,14 +37987,15 @@
   "na": 1
  },
  "1007bc10": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/116",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "116/116",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "3c96a989ddc4c010",
-  "cfp": "e24ddc64d2b94a1f",
-  "ts": "2026-12-18T12:18:04+0900"
+  "fp": "15f7fefb517981de",
+  "cfp": "2afe843e596f92b5",
+  "ts": "2027-01-02T07:44:06+0900",
+  "verified": true
  },
  "1007ea40": {
   "tier": "nocompile",
@@ -38684,14 +38693,14 @@
   "verified": true
  },
  "100755a0": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "29/71",
-  "clean": 515,
+  "tier": "silver",
+  "why": "",
+  "blocks": "69/71",
+  "clean": 547,
   "src": "native-x86",
-  "fp": "53fbb78f37cd1cc5",
-  "cfp": "fdf5d18389d5b892",
-  "ts": "2026-12-25T03:22:35+0900"
+  "fp": "7539eccf29110890",
+  "cfp": "da22157bc081e96b",
+  "ts": "2027-01-02T08:12:52+0900"
  },
  "10075c30": {
   "tier": "gold",
@@ -40354,12 +40363,13 @@
  },
  "10076520": {
   "tier": "fail",
-  "why": "fault",
-  "blocks": "0/149",
+  "why": "no clean state",
+  "blocks": "7/149",
   "clean": 0,
   "src": "native-x86",
-  "fp": "191db29ba465f262",
-  "ts": "2026-12-18T07:41:11+0900"
+  "fp": "10eb4819f1777735",
+  "cfp": "dfc98d8c77a5c396",
+  "ts": "2027-01-02T08:01:09+0900"
  },
  "100767f0": {
   "tier": "error",
@@ -46879,14 +46889,14 @@
   "verified": true
  },
  "100929d0": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "57/102",
-  "clean": 362,
+  "tier": "silver",
+  "why": "",
+  "blocks": "78/102",
+  "clean": 1154,
   "src": "native-x86",
-  "fp": "68f13565e1dde6f7",
-  "cfp": "da23f251aac734ca",
-  "ts": "2026-12-18T14:15:26+0900"
+  "fp": "88809cf2e4ec3912",
+  "cfp": "a275ea4e0be95755",
+  "ts": "2027-01-02T08:02:00+0900"
  },
  "10093460": {
   "tier": "fail",
@@ -47467,14 +47477,14 @@
   "verified": true
  },
  "100aab70": {
-  "tier": "fail",
-  "why": "eax",
-  "blocks": "7/128",
-  "clean": 0,
+  "tier": "timeout",
+  "why": "timeout",
+  "blocks": "117/128",
+  "clean": 217,
   "src": "native-x86",
-  "fp": "ba15262870afc8df",
-  "cfp": "74af9fdfff7feae5",
-  "ts": "2026-12-18T15:35:38+0900"
+  "fp": "39fd3706b8cc7a69",
+  "cfp": "6931fd855b60c77c",
+  "ts": "2027-01-02T08:09:50+0900"
  },
  "100aaf50": {
   "tier": "gold",
@@ -52016,8 +52026,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "cb032bd24f0c5f6a",
-  "cfp": "6aebfac4ca8a3d72",
-  "ts": "2027-01-02T07:11:06+0900",
+  "cfp": "dacb12ca99021f6e",
+  "ts": "2027-01-02T07:24:40+0900",
   "verified": true
  },
  "100b34e0": {
@@ -52757,8 +52767,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "4494f771e4db445c",
-  "cfp": "c3411c38764775f1",
-  "ts": "2027-01-02T07:11:02+0900",
+  "cfp": "8d91f85afd20967a",
+  "ts": "2027-01-02T07:17:48+0900",
   "verified": true
  },
  "100b8b20": {
@@ -52773,14 +52783,15 @@
   "verified": true
  },
  "100b8fb0": {
-  "tier": "weak",
+  "tier": "gold",
   "why": "",
-  "blocks": "20/46",
-  "clean": 225,
+  "blocks": "46/46",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "021ee737df33e863",
-  "cfp": "88d1b42b8de0033b",
-  "ts": "2026-12-26T16:00:04+0900"
+  "fp": "0fbaf31e072ba4b5",
+  "cfp": "8e5fa6da7adcbfaa",
+  "ts": "2027-01-02T07:35:28+0900",
+  "verified": true
  },
  "100b9120": {
   "tier": "gold",
@@ -57616,14 +57627,16 @@
   "verified": true
  },
  "100ab9a0": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/128",
-  "clean": 0,
+  "blocks": "128/128",
+  "by": "pnx_ai",
+  "cfp": "50e1105ef5f49c50",
+  "clean": 100,
+  "fp": "9636802142d08a27",
   "src": "native-x86",
-  "fp": "7236e9c549896e32",
-  "cfp": "1e11d3968513acce",
-  "ts": "2026-12-18T09:56:51+0900"
+  "tier": "gold",
+  "ts": "2027-01-02T07:38:19+0900",
+  "verified": true,
+  "why": ""
  },
  "100abc90": {
   "tier": "gold",
@@ -57796,14 +57809,14 @@
   "verified": true
  },
  "100b5c50": {
-  "tier": "fail",
-  "why": "memory",
-  "blocks": "36/97",
-  "clean": 63,
+  "tier": "silver",
+  "why": "",
+  "blocks": "79/97",
+  "clean": 473,
   "src": "native-x86",
-  "fp": "749468d13be6c9f4",
-  "cfp": "ebe6dbecec210eb3",
-  "ts": "2026-12-18T09:57:37+0900"
+  "fp": "79f58c606439c0c8",
+  "cfp": "14c63c31affb28b5",
+  "ts": "2027-01-02T07:36:54+0900"
  },
  "100b6140": {
   "tier": "gold",
@@ -58982,15 +58995,14 @@
   "verified": true
  },
  "100cfa50": {
-  "tier": "error",
-  "why": "link_error",
-  "blocks": null,
-  "clean": null,
+  "tier": "silver",
+  "why": "",
+  "blocks": "36/49",
+  "clean": 490,
   "src": "native-x86",
-  "fp": "a7937c0f8f970181",
-  "cfp": "aef7edf954c9d777",
-  "ts": "2026-12-26T12:03:18+0900",
-  "na": 1
+  "fp": "5b2a179dc28b87b3",
+  "cfp": "32eb3d3dbb2e7a9c",
+  "ts": "2027-01-02T07:51:58+0900"
  },
  "100cfc10": {
   "tier": "fail",
@@ -59499,15 +59511,14 @@
   "ts": "2026-12-18T10:09:59+0900"
  },
  "100d6550": {
-  "tier": "nocompile",
-  "why": "compile_blocked",
-  "blocks": null,
-  "clean": null,
+  "tier": "silver",
+  "why": "",
+  "blocks": "31/32",
+  "clean": 626,
   "src": "native-x86",
-  "fp": "26759f97160ab069",
-  "cfp": "c915f4eed99d6528",
-  "ts": "2026-12-26T19:40:06+0900",
-  "na": 1
+  "fp": "b02bdb7f19f70a2b",
+  "cfp": "fe27e5818966e192",
+  "ts": "2027-01-02T08:12:52+0900"
  },
  "100d6780": {
   "tier": "gold",
@@ -65543,14 +65554,15 @@
   "ts": "2027-01-02T02:32:48+0900"
  },
  "100e3400": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "21/119",
-  "clean": 8,
+  "tier": "gold",
+  "why": "",
+  "blocks": "119/119",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "b66dd2ae6272450b",
-  "cfp": "2e26f29ee42509e5",
-  "ts": "2026-12-18T10:49:39+0900"
+  "fp": "33e6cf37a4723e2e",
+  "cfp": "815d809cae8f04e3",
+  "ts": "2027-01-02T07:34:41+0900",
+  "verified": true
  },
  "100e3750": {
   "tier": "gold",
@@ -69693,13 +69705,13 @@
  },
  "100f5160": {
   "tier": "fail",
-  "why": "fault",
-  "blocks": "0/27",
-  "clean": 0,
+  "why": "call args",
+  "blocks": "27/27",
+  "clean": 1769,
   "src": "native-x86",
-  "fp": "6a43485d2978ad9c",
-  "cfp": "545b38b773f21778",
-  "ts": "2026-12-18T11:13:08+0900"
+  "fp": "df2fa8390e3b2cdb",
+  "cfp": "647cb27d767984ce",
+  "ts": "2027-01-02T07:59:27+0900"
  },
  "100f53c0": {
   "tier": "weak",
@@ -70189,14 +70201,15 @@
   "why": ""
  },
  "10109fb0": {
-  "tier": "timeout",
-  "why": "timeout",
-  "blocks": "16/18",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "18/18",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "056b806df829adb8",
-  "cfp": "bbf9f3fd98bd6e80",
-  "ts": "2027-01-01T16:21:12+0900"
+  "fp": "f8d4df04761718ef",
+  "cfp": "7196c5d68b2ce57d",
+  "ts": "2027-01-02T07:46:49+0900",
+  "verified": true
  },
  "1010a110": {
   "tier": "fail",
@@ -74013,14 +74026,15 @@
   "ts": "2026-12-18T11:40:19+0900"
  },
  "1010c590": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/115",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "115/115",
+  "clean": 115,
   "src": "native-x86",
-  "fp": "888a0eed5ca9c5fa",
-  "cfp": "69b450ef18eeeef3",
-  "ts": "2026-12-18T11:40:32+0900"
+  "fp": "fe28c75f92cd0180",
+  "cfp": "299451dd83631399",
+  "ts": "2027-01-02T07:35:23+0900",
+  "verified": true
  },
  "1010c750": {
   "tier": "gold",
@@ -74251,9 +74265,9 @@
   "blocks": null,
   "clean": null,
   "src": "native-x86",
-  "fp": "8939899da5ffbed7",
-  "cfp": "cf64479531d0c9f2",
-  "ts": "2027-01-01T16:03:51+0900",
+  "fp": "3513f4dc65ed224d",
+  "cfp": "06aecadb267904c5",
+  "ts": "2027-01-02T07:39:41+0900",
   "na": 1
  },
  "10110140": {
@@ -74341,14 +74355,14 @@
   "verified": true
  },
  "1011fb60": {
-  "tier": "timeout",
-  "why": "timeout",
-  "blocks": "0/55",
-  "clean": 0,
+  "tier": "silver",
+  "why": "",
+  "blocks": "51/55",
+  "clean": 76,
   "src": "native-x86",
-  "fp": "33b6bbc64bf27821",
-  "cfp": "16b400b03e9b0880",
-  "ts": "2026-12-18T11:40:31+0900"
+  "fp": "262482c365b7e2af",
+  "cfp": "2c08a259920bd885",
+  "ts": "2027-01-02T07:34:41+0900"
  },
  "1011ff00": {
   "tier": "gold",
@@ -79459,15 +79473,15 @@
   "na": 1
  },
  "101271c0": {
-  "tier": "nocompile",
-  "why": "compile:C1083",
-  "blocks": null,
-  "clean": null,
+  "tier": "gold",
+  "why": "",
+  "blocks": "30/30",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "f9acb04b5db7c68b",
-  "cfp": "none235",
-  "ts": "2026-12-26T16:25:48+0900",
-  "na": 1
+  "fp": "a04531f3e9218d74",
+  "cfp": "8dce959e52845d7c",
+  "ts": "2027-01-02T07:39:41+0900",
+  "verified": true
  },
  "101273c0": {
   "tier": "fail",
@@ -83217,14 +83231,14 @@
   "verified": true
  },
  "10106f40": {
-  "tier": "weak",
+  "tier": "silver",
   "why": "",
-  "blocks": "26/46",
-  "clean": 617,
+  "blocks": "41/46",
+  "clean": 631,
   "src": "native-x86",
-  "fp": "3bf8d4f207bc6fcb",
-  "cfp": "2323f10ca12ba560",
-  "ts": "2027-01-01T17:53:48+0900"
+  "fp": "e2ac87cd6308153e",
+  "cfp": "15302dea7aae1222",
+  "ts": "2027-01-02T08:07:40+0900"
  },
  "101071a0": {
   "tier": "fail",
@@ -85561,14 +85575,15 @@
   "verified": true
  },
  "10134f00": {
-  "tier": "fail",
-  "why": "fault",
+  "tier": "gold",
+  "why": "",
   "blocks": "104/104",
-  "clean": 471,
+  "clean": 100,
   "src": "native-x86",
-  "fp": "fea6ecd29719fe5d",
-  "cfp": "b53d515556eb1639",
-  "ts": "2027-01-01T18:06:31+0900"
+  "fp": "fd5698237d5d532d",
+  "cfp": "b301498f29312cf4",
+  "ts": "2027-01-02T07:42:47+0900",
+  "verified": true
  },
  "10135120": {
   "tier": "fail",
@@ -86214,14 +86229,15 @@
   "ts": "2026-12-26T17:33:43+0900"
  },
  "1011fde0": {
-  "tier": "fail",
-  "why": "eax",
-  "blocks": "0/96",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "96/96",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "05ccad6ff40823c3",
-  "cfp": "4001ac4f32f71cb9",
-  "ts": "2026-12-19T14:31:19+0900"
+  "fp": "a62052e810e8257a",
+  "cfp": "061628d848399f5d",
+  "ts": "2027-01-02T07:44:06+0900",
+  "verified": true
  },
  "101200b0": {
   "tier": "gold",
@@ -91642,12 +91658,12 @@
  "100f1e70": {
   "tier": "fail",
   "why": "call args",
-  "blocks": "5/49",
-  "clean": 0,
+  "blocks": "49/49",
+  "clean": 469,
   "src": "native-x86",
-  "fp": "f07f463a393a1f6f",
-  "cfp": "5e3cb9e327155093",
-  "ts": "2027-01-01T18:23:58+0900"
+  "fp": "eadd85e8bab73c7b",
+  "cfp": "bd2f862bbf8cd99c",
+  "ts": "2027-01-02T07:48:35+0900"
  },
  "100f13d0": {
   "tier": "gold",
@@ -92013,8 +92029,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "ebebc4320deab24f",
-  "cfp": "8bf36f6122be1052",
-  "ts": "2027-01-02T07:11:05+0900",
+  "cfp": "521c520c346872d4",
+  "ts": "2027-01-02T07:24:40+0900",
   "verified": true
  },
  "100f87e0": {
@@ -93674,14 +93690,14 @@
   "verified": true
  },
  "1012a820": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "38/47",
-  "clean": 57,
+  "tier": "timeout",
+  "why": "timeout",
+  "blocks": "47/47",
+  "clean": 16,
   "src": "native-x86",
-  "fp": "0e16619a49702cf5",
-  "cfp": "05ee99c49675cc25",
-  "ts": "2026-12-25T05:35:58+0900"
+  "fp": "e55e3e56a6ffa265",
+  "cfp": "4039e63f99a337ed",
+  "ts": "2027-01-02T08:07:42+0900"
  },
  "1012aa50": {
   "tier": "gold",
@@ -94780,8 +94796,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "2a3fc1c62ecafca8",
-  "cfp": "901e86f17b946f94",
-  "ts": "2027-01-01T18:25:32+0900",
+  "cfp": "b755d3c930d5c972",
+  "ts": "2027-01-02T07:36:17+0900",
   "verified": true
  },
  "1014b750": {
@@ -94874,9 +94890,9 @@
   "blocks": "54/54",
   "clean": 100,
   "src": "native-x86",
-  "fp": "955dc77cb3022310",
-  "cfp": "2bc134cd3ca20bb4",
-  "ts": "2027-01-01T18:26:14+0900",
+  "fp": "5abac430d5c719ca",
+  "cfp": "45eaf14f2e6b020e",
+  "ts": "2027-01-02T07:53:39+0900",
   "verified": true
  },
  "1014dc80": {
@@ -96779,14 +96795,15 @@
   "ts": "2026-12-25T11:18:58+0900"
  },
  "1015f760": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/18",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "18/18",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "e5ef321d5141c500",
-  "cfp": "b6dff11711ccf89b",
-  "ts": "2026-12-19T17:02:30+0900"
+  "fp": "a7ba6406c825f617",
+  "cfp": "9d87aa0245b59684",
+  "ts": "2027-01-02T07:37:08+0900",
+  "verified": true
  },
  "1015f960": {
   "tier": "gold",
@@ -96972,13 +96989,13 @@
  },
  "10119ad0": {
   "tier": "fail",
-  "why": "eax",
-  "blocks": "52/64",
-  "clean": 22,
+  "why": "memory",
+  "blocks": "64/64",
+  "clean": 37,
   "src": "native-x86",
-  "fp": "f2092b1ed37655ad",
-  "cfp": "681b6ce6aaa7ce93",
-  "ts": "2026-12-25T03:33:31+0900"
+  "fp": "19733843b3630a21",
+  "cfp": "3144d876383e1384",
+  "ts": "2027-01-02T07:47:17+0900"
  },
  "1011c940": {
   "tier": "silver",
@@ -97519,9 +97536,9 @@
   "blocks": "6/6",
   "clean": 100,
   "src": "native-x86",
-  "fp": "8ad1063eb34e974a",
-  "cfp": "87208e492b45c0d8",
-  "ts": "2027-01-01T18:17:10+0900",
+  "fp": "b70ff1ec20b5daba",
+  "cfp": "45ad4627d3bdf2e4",
+  "ts": "2027-01-02T07:53:39+0900",
   "verified": true
  },
  "1014bc70": {
@@ -97551,8 +97568,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "f637bde364457a3f",
-  "cfp": "311e65148591be21",
-  "ts": "2027-01-01T22:17:45+0900",
+  "cfp": "f9a72e885ce82df0",
+  "ts": "2027-01-02T07:53:39+0900",
   "verified": true
  },
  "1014c260": {
@@ -97978,15 +97995,14 @@
   "verified": true
  },
  "101771b0": {
-  "tier": "nocompile",
-  "why": "compile:C1083",
-  "blocks": null,
-  "clean": null,
+  "tier": "weak",
+  "why": "",
+  "blocks": "33/49",
+  "clean": 1301,
   "src": "native-x86",
-  "fp": "0a4d37497d03653f",
-  "cfp": "none235",
-  "ts": "2026-12-26T16:28:35+0900",
-  "na": 1
+  "fp": "1f00238068b2d301",
+  "cfp": "a4ab0b85207d2cb7",
+  "ts": "2027-01-02T07:51:58+0900"
  },
  "101779c0": {
   "tier": "gold",
@@ -98767,9 +98783,9 @@
   "blocks": "40/40",
   "clean": 8,
   "src": "native-x86",
-  "fp": "45aaa957ed547c68",
-  "cfp": "19dda910b5bf23b9",
-  "ts": "2026-12-31T17:42:00+0900"
+  "fp": "b8ebecddc3d181fc",
+  "cfp": "4b20c441f5335258",
+  "ts": "2027-01-02T07:35:28+0900"
  },
  "101774e0": {
   "tier": "fail",
@@ -102377,9 +102393,9 @@
   "blocks": "45/45",
   "clean": 100,
   "src": "native-x86",
-  "fp": "3590314a1ba1f70a",
-  "cfp": "c7871ea5415886c3",
-  "ts": "2027-01-01T18:26:14+0900",
+  "fp": "aa743f75e582cd98",
+  "cfp": "403f533edf4f9c40",
+  "ts": "2027-01-02T07:53:39+0900",
   "verified": true
  },
  "1014dab0": {
@@ -103663,15 +103679,15 @@
   "ts": "2027-01-01T17:08:58+0900"
  },
  "10158d90": {
-  "tier": "nocompile",
-  "why": "compile_blocked",
-  "blocks": null,
-  "clean": null,
+  "tier": "gold",
+  "why": "",
+  "blocks": "14/14",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "901094d1908762ff",
-  "cfp": "693a5547880459a4",
-  "ts": "2026-12-28T07:16:11+0900",
-  "na": 1
+  "fp": "3c9a86aa8e59f875",
+  "cfp": "3cb8c7697d10d006",
+  "ts": "2027-01-02T07:59:27+0900",
+  "verified": true
  },
  "10159040": {
   "tier": "nocompile",
@@ -103969,14 +103985,15 @@
   "verified": true
  },
  "1015bd40": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "8/11",
-  "clean": 15,
+  "tier": "gold",
+  "why": "",
+  "blocks": "11/11",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "a46e84a3bf6b6304",
-  "cfp": "4d23fd260b2f62e8",
-  "ts": "2026-12-26T14:08:16+0900"
+  "fp": "3057e1733fe37426",
+  "cfp": "799f2069fb10ba42",
+  "ts": "2027-01-02T07:37:08+0900",
+  "verified": true
  },
  "1015be00": {
   "tier": "fail",
@@ -105902,14 +105919,15 @@
   "verified": true
  },
  "1018e780": {
-  "tier": "fail",
-  "why": "out-of-region write",
+  "tier": "gold",
+  "why": "",
   "blocks": "33/33",
-  "clean": 593,
+  "clean": 100,
   "src": "native-x86",
-  "fp": "b7324dd444b7812d",
-  "cfp": "721bd1a7343d91fb",
-  "ts": "2026-12-30T12:06:58+0900"
+  "fp": "2eab8b09369c29fe",
+  "cfp": "8a2cb6b1fb09b46f",
+  "ts": "2027-01-02T07:47:46+0900",
+  "verified": true
  },
  "1018e9d0": {
   "tier": "gold",
@@ -106387,8 +106405,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "584c644605703ebe",
-  "cfp": "1cf022034fcdde1f",
-  "ts": "2027-01-01T21:48:46+0900",
+  "cfp": "10b88b6d61d07ec7",
+  "ts": "2027-01-02T07:22:00+0900",
   "verified": true
  },
  "10196b80": {
@@ -106408,9 +106426,9 @@
   "blocks": "12/12",
   "clean": 100,
   "src": "native-x86",
-  "fp": "ba9647b3360f295b",
-  "cfp": "065098e518ebf350",
-  "ts": "2027-01-01T16:22:55+0900",
+  "fp": "02f1f783038f174c",
+  "cfp": "246c5d2fa5a4aab4",
+  "ts": "2027-01-02T07:47:02+0900",
   "verified": true
  },
  "10196c90": {
@@ -106495,7 +106513,7 @@
   "src": "native-x86",
   "fp": "a56e305280aee65c",
   "cfp": "none235",
-  "ts": "2027-01-01T22:16:20+0900",
+  "ts": "2027-01-02T07:47:02+0900",
   "verified": true
  },
  "10197b80": {
@@ -106588,9 +106606,9 @@
   "blocks": "14/14",
   "clean": 100,
   "src": "native-x86",
-  "fp": "c3a8bcee527dcfe2",
-  "cfp": "a140391877f2dc16",
-  "ts": "2027-01-01T16:01:13+0900",
+  "fp": "99c7b58df20c9731",
+  "cfp": "1ae7405a73947aae",
+  "ts": "2027-01-02T07:51:08+0900",
   "verified": true
  },
  "10198dd0": {
@@ -106651,9 +106669,9 @@
   "blocks": "12/12",
   "clean": 100,
   "src": "native-x86",
-  "fp": "9ef6b6f6073f8cec",
-  "cfp": "c24f4b2cd99c6155",
-  "ts": "2027-01-01T16:02:19+0900",
+  "fp": "468b0416f2385c89",
+  "cfp": "acd06b97db4b4836",
+  "ts": "2027-01-02T08:07:20+0900",
   "verified": true
  },
  "10199310": {
@@ -106684,9 +106702,9 @@
   "blocks": "12/12",
   "clean": 100,
   "src": "native-x86",
-  "fp": "f58ff960add87c70",
-  "cfp": "648133d93f8f0b41",
-  "ts": "2027-01-01T16:27:26+0900",
+  "fp": "eb965c5182b97472",
+  "cfp": "fc4112b540dec7fb",
+  "ts": "2027-01-02T07:26:48+0900",
   "verified": true
  },
  "101997a0": {
@@ -109783,13 +109801,13 @@
  },
  "101874f0": {
   "tier": "fail",
-  "why": "call args",
-  "blocks": "68/81",
-  "clean": 600,
+  "why": "call count",
+  "blocks": "74/81",
+  "clean": 551,
   "src": "native-x86",
-  "fp": "2168c8f76c1b05c9",
-  "cfp": "93a996bcc4e91e36",
-  "ts": "2026-12-30T13:10:06+0900"
+  "fp": "b216b0326a6927d8",
+  "cfp": "4dba53f821c8ddf7",
+  "ts": "2027-01-02T08:09:50+0900"
  },
  "101875e0": {
   "tier": "gold",
@@ -110528,8 +110546,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "8398f11788cf14dc",
-  "cfp": "b976cd8fd55d6c54",
-  "ts": "2027-01-01T22:36:44+0900",
+  "cfp": "a4b99cd4d5071f08",
+  "ts": "2027-01-02T07:37:53+0900",
   "verified": true
  },
  "1018ebc0": {
@@ -113063,9 +113081,9 @@
   "blocks": "16/16",
   "clean": 100,
   "src": "native-x86",
-  "fp": "e1ba4c3d4d220336",
-  "cfp": "c1b603b2747c1a23",
-  "ts": "2027-01-01T18:43:13+0900",
+  "fp": "b6f73485bdd3c640",
+  "cfp": "48e5ad15321ad98f",
+  "ts": "2027-01-02T07:11:31+0900",
   "verified": true
  },
  "102daf63": {
@@ -114496,14 +114514,14 @@
   "ts": "2026-12-24T07:22:29+0900"
  },
  "101c11f0": {
-  "tier": "hang",
-  "why": "hang",
-  "blocks": null,
-  "clean": null,
+  "tier": "fail",
+  "why": "fault",
+  "blocks": "52/52",
+  "clean": 131,
   "src": "native-x86",
-  "fp": "2285425009cc290a",
-  "cfp": "e09686664a466d1e",
-  "ts": "2026-12-24T07:22:29+0900"
+  "fp": "f3df9bb163f13251",
+  "cfp": "77322dbbf113380a",
+  "ts": "2027-01-02T07:38:38+0900"
  },
  "101c1460": {
   "tier": "hang",
@@ -114611,14 +114629,14 @@
   "verified": true
  },
  "101cc930": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/53",
-  "clean": 0,
+  "tier": "weak",
+  "why": "",
+  "blocks": "33/53",
+  "clean": 562,
   "src": "native-x86",
-  "fp": "ccdc6e726697cea9",
-  "cfp": "b3de722a3397285d",
-  "ts": "2026-12-24T07:27:59+0900"
+  "fp": "b3c5c728e47d72f0",
+  "cfp": "098ee56ab079d3ea",
+  "ts": "2027-01-02T07:38:38+0900"
  },
  "101ccba0": {
   "tier": "fail",
@@ -115381,14 +115399,15 @@
   "verified": true
  },
  "101d52d0": {
-  "tier": "noisy",
-  "why": "callee-saved register",
-  "blocks": "31/54",
-  "clean": 24,
+  "tier": "gold",
+  "why": "",
+  "blocks": "54/54",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "2e5e4e0689b040c0",
-  "cfp": "e844f94e51908075",
-  "ts": "2026-12-24T14:57:51+0900"
+  "fp": "76a86b9197bf6f93",
+  "cfp": "403b7dbad4e249c4",
+  "ts": "2027-01-02T08:02:00+0900",
+  "verified": true
  },
  "101dca80": {
   "tier": "error",
@@ -116256,12 +116275,12 @@
  "101c6dc0": {
   "tier": "fail",
   "why": "fault",
-  "blocks": "0/53",
-  "clean": 0,
+  "blocks": "33/53",
+  "clean": 303,
   "src": "native-x86",
-  "fp": "6011a912bf1b2a79",
-  "cfp": "8a6af56c8f230225",
-  "ts": "2026-12-26T17:30:20+0900"
+  "fp": "136a60fa77c503f5",
+  "cfp": "098ee56ab079d3ea",
+  "ts": "2027-01-02T07:26:10+0900"
  },
  "101c74b0": {
   "tier": "gold",
@@ -116434,13 +116453,13 @@
  },
  "101cd150": {
   "tier": "fail",
-  "why": "fault",
-  "blocks": "0/126",
+  "why": "memory",
+  "blocks": "48/126",
   "clean": 0,
   "src": "native-x86",
-  "fp": "448ee0ce4433e236",
-  "cfp": "b06d911ff40b7fde",
-  "ts": "2026-12-24T05:53:00+0900"
+  "fp": "7e788e9a9f00899d",
+  "cfp": "ada9699afcc6a226",
+  "ts": "2027-01-02T07:36:52+0900"
  },
  "101ce1e0": {
   "tier": "fail",
@@ -119979,12 +119998,12 @@
  "10233b20": {
   "tier": "fail",
   "why": "call count",
-  "blocks": "32/34",
-  "clean": 1046,
+  "blocks": "34/34",
+  "clean": 1068,
   "src": "native-x86",
-  "fp": "655149730abdae13",
-  "cfp": "8f13f0ec6c3bca25",
-  "ts": "2026-12-31T20:03:53+0900"
+  "fp": "be64999dd73e2a9c",
+  "cfp": "aefd2eb8f03f0299",
+  "ts": "2027-01-02T07:16:46+0900"
  },
  "10233c50": {
   "tier": "fail",
@@ -120029,14 +120048,15 @@
   "verified": true
  },
  "102342a0": {
-  "tier": "fail",
-  "why": "fault",
+  "tier": "gold",
+  "why": "",
   "blocks": "14/14",
-  "clean": 50,
+  "clean": 100,
   "src": "native-x86",
-  "fp": "3f0f90c5baa6ce99",
-  "cfp": "be5c6277b19260a9",
-  "ts": "2027-01-01T16:20:40+0900"
+  "fp": "2be020c68aededbf",
+  "cfp": "e136624812a2c7be",
+  "ts": "2027-01-02T07:46:49+0900",
+  "verified": true
  },
  "10234ab0": {
   "blocks": "238/238",
@@ -121095,9 +121115,9 @@
   "blocks": "22/26",
   "clean": 0,
   "src": "native-x86",
-  "fp": "d4559be0527bf659",
-  "cfp": "61ad2af264954db3",
-  "ts": "2027-01-01T16:45:22+0900"
+  "fp": "11cc42df2cc7f680",
+  "cfp": "e92d5c363691cc3d",
+  "ts": "2027-01-02T07:47:17+0900"
  },
  "1025a2c0": {
   "tier": "gold",
@@ -122718,9 +122738,9 @@
   "blocks": "21/21",
   "clean": 16,
   "src": "native-x86",
-  "fp": "bce273c6c122eae6",
-  "cfp": "73184d3fd42b975d",
-  "ts": "2027-01-01T16:26:07+0900"
+  "fp": "82e43d1da50c766c",
+  "cfp": "948fa2fd471c61d2",
+  "ts": "2027-01-02T07:36:46+0900"
  },
  "1026d5ac": {
   "tier": "fail",
@@ -123281,14 +123301,15 @@
   "ts": "2027-01-02T02:55:18+0900"
  },
  "10279ef0": {
-  "tier": "fail",
-  "why": "out-of-region write",
-  "blocks": "0/42",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "42/42",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "a6bdf4951e196079",
-  "cfp": "9911bddf1e595333",
-  "ts": "2026-12-28T07:18:41+0900"
+  "fp": "4e84e710d0ddf048",
+  "cfp": "9ec0ed44c214dbb5",
+  "ts": "2027-01-02T07:37:08+0900",
+  "verified": true
  },
  "1027a040": {
   "tier": "gold",
@@ -123939,14 +123960,15 @@
   "na": 1
  },
  "102895d0": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/26",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "26/26",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "87c34ca1e013d91a",
-  "cfp": "3f6cdfa5df1e68e4",
-  "ts": "2026-12-28T11:42:59+0900"
+  "fp": "24927781ddf98111",
+  "cfp": "b69d176d09df2ddb",
+  "ts": "2027-01-02T07:59:27+0900",
+  "verified": true
  },
  "10289720": {
   "tier": "fail",
@@ -124076,14 +124098,15 @@
   "verified": true
  },
  "1028bfa0": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/78",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "78/78",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "f730fce59c6e094b",
-  "cfp": "14923b0b1086e601",
-  "ts": "2026-12-26T19:52:33+0900"
+  "fp": "166b015300d34e7e",
+  "cfp": "40c718bacda701f3",
+  "ts": "2027-01-02T07:51:58+0900",
+  "verified": true
  },
  "1028c210": {
   "tier": "silver",
@@ -124319,9 +124342,9 @@
   "blocks": "36/36",
   "clean": 100,
   "src": "native-x86",
-  "fp": "19d719395fee8072",
-  "cfp": "e3d7400e0a0fc717",
-  "ts": "2027-01-01T17:14:34+0900",
+  "fp": "b2b1cb6f512c6a0b",
+  "cfp": "796d25a58d460de8",
+  "ts": "2027-01-02T08:04:46+0900",
   "verified": true
  },
  "10291280": {
@@ -124351,8 +124374,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "914bc3835225cedb",
-  "cfp": "2ae62b6052297f03",
-  "ts": "2027-01-01T22:06:49+0900",
+  "cfp": "a69270aade3a50b3",
+  "ts": "2027-01-02T08:04:46+0900",
   "verified": true
  },
  "10291450": {
@@ -124899,14 +124922,15 @@
   "verified": true
  },
  "1029a710": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "8/10",
-  "clean": 53,
+  "tier": "gold",
+  "why": "",
+  "blocks": "10/10",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "94867b1658cef3a0",
-  "cfp": "a0d5e395d753a26f",
-  "ts": "2026-12-24T09:36:48+0900"
+  "fp": "e1671d431f858ca6",
+  "cfp": "fec933197c889d46",
+  "ts": "2027-01-02T07:16:46+0900",
+  "verified": true
  },
  "1029aaa0": {
   "tier": "weak",
@@ -125222,14 +125246,15 @@
   "ts": "2026-12-24T09:42:35+0900"
  },
  "102a4860": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/9",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "9/9",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "766d1fc6e56ec447",
-  "cfp": "aa6c76bab5faf812",
-  "ts": "2027-01-01T16:38:28+0900"
+  "fp": "69980a4a5f3bbafa",
+  "cfp": "8fedf570fc965304",
+  "ts": "2027-01-02T07:16:46+0900",
+  "verified": true
  },
  "102a4960": {
   "tier": "gold",
@@ -125405,9 +125430,9 @@
   "blocks": "22/22",
   "clean": 100,
   "src": "native-x86",
-  "fp": "7da0c125915f97fc",
-  "cfp": "c16c8efc06a8c5d5",
-  "ts": "2027-01-01T18:46:32+0900",
+  "fp": "7341d83fc5096586",
+  "cfp": "dc74ed653f96a7ad",
+  "ts": "2027-01-02T07:25:11+0900",
   "verified": true
  },
  "102a9600": {
@@ -125458,8 +125483,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "e09bfecfe7dce001",
-  "cfp": "c6e9b728de7341f5",
-  "ts": "2027-01-01T18:48:31+0900",
+  "cfp": "3daa20b03ea48d32",
+  "ts": "2027-01-02T07:25:11+0900",
   "verified": true
  },
  "102aa440": {
@@ -125573,14 +125598,15 @@
   "ts": "2026-12-26T12:36:59+0900"
  },
  "102b2340": {
-  "tier": "fail",
-  "why": "out-of-region write",
-  "blocks": "0/75",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "75/75",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "caa248106e728a3b",
-  "cfp": "09aec808cde8e966",
-  "ts": "2026-12-28T07:56:04+0900"
+  "fp": "1e5870e5a4142398",
+  "cfp": "49b1d353b223372d",
+  "ts": "2027-01-02T07:36:54+0900",
+  "verified": true
  },
  "102b2670": {
   "tier": "fail",
@@ -125641,8 +125667,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "0f62983d3db7b268",
-  "cfp": "3daa20b03ea48d32",
-  "ts": "2027-01-01T15:55:52+0900",
+  "cfp": "4891f841ee10c907",
+  "ts": "2027-01-02T07:38:00+0900",
   "verified": true
  },
  "102b3a70": {
@@ -125964,9 +125990,9 @@
   "blocks": "12/12",
   "clean": 100,
   "src": "native-x86",
-  "fp": "290e94452af3a8c0",
-  "cfp": "2f1632715e6b1fd5",
-  "ts": "2027-01-01T18:56:17+0900",
+  "fp": "af96b5f89771a755",
+  "cfp": "2e14107209f4f5e6",
+  "ts": "2027-01-02T08:13:22+0900",
   "verified": true
  },
  "102bc7a0": {
@@ -129327,14 +129353,15 @@
   "ts": "2026-12-24T12:05:41+0900"
  },
  "10316d20": {
-  "tier": "fail",
-  "why": "call args",
+  "tier": "gold",
+  "why": "",
   "blocks": "52/52",
-  "clean": 1234,
+  "clean": 100,
   "src": "native-x86",
-  "fp": "324630601d6d692c",
-  "cfp": "66beb0ba11e08882",
-  "ts": "2027-01-01T16:57:29+0900"
+  "fp": "3400860a17f65d70",
+  "cfp": "209c1becd44c1efa",
+  "ts": "2027-01-02T07:44:06+0900",
+  "verified": true
  },
  "103170c4": {
   "tier": "fail",
@@ -132804,14 +132831,15 @@
   "ts": "2027-01-01T15:58:55+0900"
  },
  "1014a460": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "16/58",
-  "clean": 448,
+  "tier": "gold",
+  "why": "",
+  "blocks": "58/58",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "a92708e6a4171a71",
-  "cfp": "7180b1f7a60a534b",
-  "ts": "2027-01-01T17:42:58+0900"
+  "fp": "5ebd5a595023e709",
+  "cfp": "79b6410f221fd56a",
+  "ts": "2027-01-02T07:46:49+0900",
+  "verified": true
  },
  "1014a700": {
   "tier": "fail",
@@ -132861,9 +132889,9 @@
   "blocks": "10/10",
   "clean": 100,
   "src": "native-x86",
-  "fp": "90230d5ea5c023f7",
-  "cfp": "d066e94f29760419",
-  "ts": "2027-01-01T17:16:50+0900",
+  "fp": "aef2954b6d28d1d9",
+  "cfp": "ff26f6dd24f6970d",
+  "ts": "2027-01-02T07:36:17+0900",
   "verified": true
  },
  "1014b670": {
@@ -133240,15 +133268,15 @@
   "ts": "2026-12-25T03:36:10+0900"
  },
  "1014f250": {
-  "tier": "nocompile",
-  "why": "compile:C1083",
-  "blocks": null,
-  "clean": null,
+  "tier": "gold",
+  "why": "",
+  "blocks": "30/30",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "a2f526adcca25612",
-  "cfp": "none235",
-  "ts": "2026-12-26T16:37:56+0900",
-  "na": 1
+  "fp": "1feeddb22fcb2371",
+  "cfp": "25bd7b43892bddcc",
+  "ts": "2027-01-02T07:36:46+0900",
+  "verified": true
  },
  "1014f460": {
   "tier": "fail",
@@ -138172,14 +138200,15 @@
   "ts": "2026-12-24T06:38:01+0900"
  },
  "10204cd0": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "11/43",
-  "clean": 1702,
+  "tier": "gold",
+  "why": "",
+  "blocks": "43/43",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "f64dcfc753cf978c",
-  "cfp": "789861542ec4c6ed",
-  "ts": "2027-01-01T17:45:07+0900"
+  "fp": "73eeeb1c48f81978",
+  "cfp": "e00d0ebf1a5b23c4",
+  "ts": "2027-01-02T07:42:47+0900",
+  "verified": true
  },
  "10204e00": {
   "tier": "gold",
@@ -139585,9 +139614,9 @@
   "blocks": "57/64",
   "clean": 318,
   "src": "native-x86",
-  "fp": "4e8347ff414675fb",
-  "cfp": "89028271ae4d43ec",
-  "ts": "2027-01-01T16:46:20+0900"
+  "fp": "8f76bd47744e7a9d",
+  "cfp": "2354c9a0df278e82",
+  "ts": "2027-01-02T07:20:57+0900"
  },
  "10227850": {
   "tier": "fail",
@@ -141015,9 +141044,9 @@
   "blocks": "20/20",
   "clean": 100,
   "src": "native-x86",
-  "fp": "7dfbe56ae5da1868",
-  "cfp": "c0f3b36cbc7a387f",
-  "ts": "2026-12-31T15:41:45+0900",
+  "fp": "39e69e01688e01ad",
+  "cfp": "fa295a7f80e5e327",
+  "ts": "2027-01-02T07:26:10+0900",
   "verified": true
  },
  "1024c2b0": {
@@ -142092,14 +142121,15 @@
   "verified": true
  },
  "10262170": {
-  "tier": "fail",
-  "why": "memory",
-  "blocks": "21/56",
-  "clean": 488,
+  "tier": "gold",
+  "why": "",
+  "blocks": "56/56",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "bc3d66cd222da27f",
-  "cfp": "edba6dc63ba20dcc",
-  "ts": "2027-01-01T16:31:18+0900"
+  "fp": "2b73637d79141c80",
+  "cfp": "eb061dab5c354763",
+  "ts": "2027-01-02T07:20:57+0900",
+  "verified": true
  },
  "10262450": {
   "tier": "fail",
@@ -142155,14 +142185,15 @@
   "verified": true
  },
  "10262cd0": {
-  "tier": "fail",
-  "why": "memory",
-  "blocks": "20/55",
-  "clean": 492,
+  "tier": "gold",
+  "why": "",
+  "blocks": "55/55",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "f73f0826e031b1ef",
-  "cfp": "af4b89141ee2b02c",
-  "ts": "2027-01-01T16:45:11+0900"
+  "fp": "90d457f89f6d76ad",
+  "cfp": "8243555932fa91f4",
+  "ts": "2027-01-02T07:47:17+0900",
+  "verified": true
  },
  "10262e50": {
   "tier": "gold",
@@ -143477,8 +143508,8 @@
   "clean": 108,
   "src": "native-x86",
   "fp": "973c6657002a454f",
-  "cfp": "ba0c9dd56c882f55",
-  "ts": "2027-01-02T07:11:02+0900",
+  "cfp": "529986b186231a0a",
+  "ts": "2027-01-02T07:17:48+0900",
   "verified": true
  },
  "10278eb0": {
@@ -143580,14 +143611,15 @@
   "verified": true
  },
  "1027a0b0": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/47",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "47/47",
+  "clean": 1069,
   "src": "native-x86",
-  "fp": "d3470b956b03b8c9",
-  "cfp": "a0891705d1f8f237",
-  "ts": "2027-01-01T15:57:49+0900"
+  "fp": "31f4e596542d9d7e",
+  "cfp": "6ca65d388ed1b630",
+  "ts": "2027-01-02T07:59:27+0900",
+  "verified": true
  },
  "1027a1b0": {
   "tier": "gold",
@@ -143780,14 +143812,14 @@
   "verified": true
  },
  "1027d810": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/47",
-  "clean": 0,
+  "tier": "silver",
+  "why": "",
+  "blocks": "36/47",
+  "clean": 684,
   "src": "native-x86",
-  "fp": "99cbb4b05edbfaff",
-  "cfp": "11110fe514fb3dcc",
-  "ts": "2026-12-24T09:06:39+0900"
+  "fp": "249902583a827d62",
+  "cfp": "1b7fdc937c7460b9",
+  "ts": "2027-01-02T08:07:42+0900"
  },
  "1027d9a0": {
   "tier": "gold",
@@ -144228,14 +144260,15 @@
   "verified": true
  },
  "102897e0": {
-  "tier": "fail",
-  "why": "call args",
-  "blocks": "24/33",
-  "clean": 18,
+  "tier": "gold",
+  "why": "",
+  "blocks": "33/33",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "bdc6f20dc59b405e",
-  "cfp": "7ceff7036e0a2abe",
-  "ts": "2026-12-31T15:56:48+0900"
+  "fp": "291f0421cce99389",
+  "cfp": "720989ce3b3d947d",
+  "ts": "2027-01-02T07:47:17+0900",
+  "verified": true
  },
  "10289a30": {
   "tier": "fail",
@@ -144341,14 +144374,15 @@
   "verified": true
  },
  "1028be30": {
-  "tier": "fail",
-  "why": "edx",
-  "blocks": "0/50",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "50/50",
+  "clean": 236,
   "src": "native-x86",
-  "fp": "e874619dd471eac9",
-  "cfp": "61b8b67224e83a75",
-  "ts": "2026-12-28T07:36:29+0900"
+  "fp": "604b077cc3cea277",
+  "cfp": "953fe6a14386b3bd",
+  "ts": "2027-01-02T07:35:23+0900",
+  "verified": true
  },
  "1028c090": {
   "tier": "fail",
@@ -144683,8 +144717,8 @@
   "clean": null,
   "src": "native-x86",
   "fp": "5d28ddfc715b4976",
-  "cfp": "3109f7a2666a7c01",
-  "ts": "2027-01-02T07:11:05+0900",
+  "cfp": "790db46d5277b867",
+  "ts": "2027-01-02T07:24:40+0900",
   "na": 1
  },
  "10292320": {
@@ -144940,14 +144974,15 @@
   "ts": "2027-01-02T03:27:40+0900"
  },
  "10296de0": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "168/317",
-  "clean": 13,
+  "tier": "gold",
+  "why": "",
+  "blocks": "317/317",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "a1d94e1479015f17",
-  "cfp": "a0891705d1f8f237",
-  "ts": "2027-01-01T17:42:41+0900"
+  "fp": "79360f78690e3c4a",
+  "cfp": "73771c2ff1269051",
+  "ts": "2027-01-02T07:48:35+0900",
+  "verified": true
  },
  "10297340": {
   "tier": "fail",
@@ -145089,12 +145124,12 @@
  "102993d0": {
   "tier": "fail",
   "why": "fault",
-  "blocks": "23/211",
-  "clean": 145,
+  "blocks": "102/211",
+  "clean": 653,
   "src": "native-x86",
-  "fp": "0c9e7ea79d917dda",
-  "cfp": "e908b85115824f33",
-  "ts": "2026-12-24T09:40:18+0900"
+  "fp": "44a59a53a79a8846",
+  "cfp": "770a0f5efe41ab68",
+  "ts": "2027-01-02T08:09:50+0900"
  },
  "10299770": {
   "tier": "gold",
@@ -145141,15 +145176,14 @@
   "verified": true
  },
  "10299e60": {
-  "tier": "nocompile",
-  "why": "compile_blocked",
-  "blocks": null,
-  "clean": null,
+  "tier": "fail",
+  "why": "fault",
+  "blocks": "67/67",
+  "clean": 265,
   "src": "native-x86",
-  "fp": "5aed6bdd2bc5434c",
-  "cfp": "bfd684a04f09f147",
-  "ts": "2026-12-28T11:01:01+0900",
-  "na": 1
+  "fp": "e7b19ab446a14027",
+  "cfp": "6b2ad21b188db4f4",
+  "ts": "2027-01-02T07:48:35+0900"
  },
  "1029a080": {
   "tier": "gold",
@@ -145343,14 +145377,15 @@
   "verified": true
  },
  "102a1ee0": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "11/23",
-  "clean": 2,
+  "tier": "gold",
+  "why": "",
+  "blocks": "23/23",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "36444271b2cbbe6e",
-  "cfp": "40ce99808a954ed3",
-  "ts": "2027-01-01T16:18:46+0900"
+  "fp": "2ca24a3b8ff28918",
+  "cfp": "6ca65d388ed1b630",
+  "ts": "2027-01-02T07:36:46+0900",
+  "verified": true
  },
  "102a2090": {
   "tier": "gold",
@@ -145397,12 +145432,12 @@
  "102a2b30": {
   "tier": "fail",
   "why": "no clean state",
-  "blocks": "26/74",
+  "blocks": "16/74",
   "clean": 0,
   "src": "native-x86",
-  "fp": "dc1d742c96ee73af",
-  "cfp": "cc8ea722c55c74fe",
-  "ts": "2027-01-01T17:53:46+0900"
+  "fp": "e88fd6afbfb3a9ad",
+  "cfp": "7ec779f88f248a9e",
+  "ts": "2027-01-02T07:20:57+0900"
  },
  "102a2e50": {
   "tier": "fail",
@@ -145446,14 +145481,15 @@
   "ts": "2027-01-01T18:35:02+0900"
  },
  "102a3d40": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/37",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "37/37",
+  "clean": 162,
   "src": "native-x86",
-  "fp": "7c995616adbc4d07",
-  "cfp": "c6e9b728de7341f5",
-  "ts": "2026-12-24T09:48:43+0900"
+  "fp": "2e87c47a0eaffaf5",
+  "cfp": "197660f4fe42680d",
+  "ts": "2027-01-02T07:37:08+0900",
+  "verified": true
  },
  "102a3e70": {
   "tier": "gold",
@@ -145917,15 +145953,14 @@
   "verified": true
  },
  "102aef20": {
-  "tier": "gold",
-  "why": "",
-  "blocks": "71/71",
-  "clean": 121,
+  "tier": "fail",
+  "why": "callee-saved register",
+  "blocks": "47/71",
+  "clean": 0,
   "src": "native-x86",
-  "fp": "059644d521854a47",
-  "cfp": "c75f37632bc9c0d4",
-  "ts": "2027-01-01T15:54:18+0900",
-  "verified": true
+  "fp": "73f4b5f994a23d20",
+  "cfp": "26b25b2e4bbe326a",
+  "ts": "2027-01-02T07:36:15+0900"
  },
  "102af040": {
   "tier": "fail",
@@ -145949,14 +145984,15 @@
   "verified": true
  },
  "102af560": {
-  "tier": "fail",
-  "why": "memory",
-  "blocks": "0/14",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "14/14",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "380f2961d9545ffb",
-  "cfp": "c98004680b9c1dbd",
-  "ts": "2026-12-28T10:30:12+0900"
+  "fp": "c2375110c6b330f5",
+  "cfp": "8bd682d85cd832a9",
+  "ts": "2027-01-02T07:39:41+0900",
+  "verified": true
  },
  "102af600": {
   "tier": "gold",
@@ -146164,9 +146200,9 @@
   "blocks": "24/24",
   "clean": 100,
   "src": "native-x86",
-  "fp": "0efa036454ce9cc9",
-  "cfp": "216c92b22487e973",
-  "ts": "2027-01-01T16:07:30+0900",
+  "fp": "712f73c3314a3de6",
+  "cfp": "e3da0e87e4d19570",
+  "ts": "2027-01-02T07:38:00+0900",
   "verified": true
  },
  "102b3cd0": {
@@ -146181,14 +146217,14 @@
   "verified": true
  },
  "102b3e20": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/67",
-  "clean": 0,
+  "tier": "silver",
+  "why": "",
+  "blocks": "61/67",
+  "clean": 492,
   "src": "native-x86",
-  "fp": "82ee10957334bbaa",
-  "cfp": "7422dfeaf5d88dc4",
-  "ts": "2026-12-26T15:56:19+0900"
+  "fp": "9bc3bc389c2917d4",
+  "cfp": "af3407f4089bb07c",
+  "ts": "2027-01-02T07:36:52+0900"
  },
  "102b4090": {
   "tier": "fail",
@@ -146243,15 +146279,16 @@
   "ts": "2026-12-24T10:01:32+0900"
  },
  "102b53d0": {
-  "tier": "gold",
-  "why": "",
   "blocks": "15/15",
+  "by": "pnx_ai",
+  "cfp": "d508e0cc94223aa2",
   "clean": 100,
+  "fp": "2046d9f2846dbfb3",
   "src": "native-x86",
-  "fp": "d12a6085835268f8",
-  "cfp": "4770cd79c5f240cd",
-  "ts": "2027-01-01T15:57:41+0900",
-  "verified": true
+  "tier": "gold",
+  "ts": "2027-01-02T08:04:21+0900",
+  "verified": true,
+  "why": ""
  },
  "102b5580": {
   "tier": "silver",
@@ -147049,9 +147086,9 @@
   "blocks": "37/37",
   "clean": 100,
   "src": "native-x86",
-  "fp": "0e7bfc7867987d8e",
-  "cfp": "acac2dc53cb6336b",
-  "ts": "2027-01-01T16:17:30+0900",
+  "fp": "ac3e96f73c8cdee0",
+  "cfp": "4750b6d89c2311c5",
+  "ts": "2027-01-02T07:11:31+0900",
   "verified": true
  },
  "102d5f2a": {
@@ -149713,14 +149750,15 @@
   "ts": "2026-12-24T12:16:55+0900"
  },
  "1031b73a": {
-  "tier": "fail",
-  "why": "memory",
-  "blocks": "34/58",
-  "clean": 54,
+  "tier": "gold",
+  "why": "",
+  "blocks": "58/58",
+  "clean": 115,
   "src": "native-x86",
-  "fp": "5881b24fa2e407d6",
-  "cfp": "e0730d00d52c3055",
-  "ts": "2026-12-24T12:16:55+0900"
+  "fp": "abb229e4a706b462",
+  "cfp": "64ec8bc4a97a701d",
+  "ts": "2027-01-02T07:36:52+0900",
+  "verified": true
  },
  "1031cfaa": {
   "tier": "fail",
@@ -151358,8 +151396,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "472b9094fdba8e53",
-  "cfp": "ab4559f5a7268fbf",
-  "ts": "2027-01-01T19:03:07+0900",
+  "cfp": "3659d3f6c2af64c2",
+  "ts": "2027-01-02T07:21:11+0900",
   "verified": true
  },
  "101e3510": {
@@ -152787,8 +152825,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "82aefda38104eab8",
-  "cfp": "764de40af50e6aaa",
-  "ts": "2027-01-01T23:09:30+0900",
+  "cfp": "91e7c16dee444cf9",
+  "ts": "2027-01-02T07:25:11+0900",
   "verified": true
  },
  "102afe70": {
@@ -153292,8 +153330,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "ba87106af373f04f",
-  "cfp": "5799eed40f9c755c",
-  "ts": "2027-01-01T22:02:31+0900",
+  "cfp": "87c25db66e02b42f",
+  "ts": "2027-01-02T07:48:53+0900",
   "verified": true
  },
  "103282eb": {
@@ -154751,8 +154789,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "4e64e2368f0acef1",
-  "cfp": "c12846a5378e9870",
-  "ts": "2027-01-01T21:49:07+0900",
+  "cfp": "7bc522b3ec54f70e",
+  "ts": "2027-01-02T07:47:02+0900",
   "verified": true
  },
  "10196b10": {
@@ -154868,9 +154906,9 @@
   "blocks": "14/14",
   "clean": 100,
   "src": "native-x86",
-  "fp": "bfc15cd7ba360c45",
-  "cfp": "af5e6c92ee670cde",
-  "ts": "2027-01-01T16:27:47+0900",
+  "fp": "eadd4f426bbfd2da",
+  "cfp": "1ae7405a73947aae",
+  "ts": "2027-01-02T07:51:08+0900",
   "verified": true
  },
  "10197be0": {
@@ -154951,9 +154989,9 @@
   "blocks": "30/30",
   "clean": 100,
   "src": "native-x86",
-  "fp": "7912e698f5c97fa2",
-  "cfp": "39cfce6efda5b47d",
-  "ts": "2027-01-01T16:03:57+0900",
+  "fp": "69db4d2e149a4099",
+  "cfp": "9de501434e64a024",
+  "ts": "2027-01-02T07:55:33+0900",
   "verified": true
  },
  "10198da0": {
@@ -155005,9 +155043,9 @@
   "blocks": "12/12",
   "clean": 100,
   "src": "native-x86",
-  "fp": "feba1d75fef79f3b",
-  "cfp": "32b35cd06617131e",
-  "ts": "2027-01-01T16:03:57+0900",
+  "fp": "a9e2df580963410e",
+  "cfp": "9afa6daa5a91feab",
+  "ts": "2027-01-02T08:07:20+0900",
   "verified": true
  },
  "101992a0": {
@@ -155017,8 +155055,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "070871a0e6302ccc",
-  "cfp": "056313907d5b2dfb",
-  "ts": "2027-01-01T22:37:39+0900",
+  "cfp": "8f8e1df3616944d7",
+  "ts": "2027-01-02T07:55:33+0900",
   "verified": true
  },
  "101992f0": {
@@ -155027,9 +155065,9 @@
   "blocks": "10/10",
   "clean": 100,
   "src": "native-x86",
-  "fp": "57ec649605680cb6",
-  "cfp": "bc422f33cbe925b2",
-  "ts": "2027-01-01T16:03:57+0900",
+  "fp": "b5dfb4d76a3964dd",
+  "cfp": "9e18e3dc8fef9bd9",
+  "ts": "2027-01-02T07:26:48+0900",
   "verified": true
  },
  "10199360": {
@@ -155049,8 +155087,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "0fd4a14fb8221ab1",
-  "cfp": "62afeef4aa962f39",
-  "ts": "2027-01-01T23:00:19+0900",
+  "cfp": "a3b0c3347044ea99",
+  "ts": "2027-01-02T08:07:20+0900",
   "verified": true
  },
  "10199780": {
@@ -155524,9 +155562,9 @@
   "blocks": "3/3",
   "clean": 100,
   "src": "native-x86",
-  "fp": "d2135ab9810f2dd4",
-  "cfp": "77487fb3a052f6b3",
-  "ts": "2027-01-01T18:55:09+0900",
+  "fp": "297b2c00e875e9ac",
+  "cfp": "e6e3bd688d0bd738",
+  "ts": "2027-01-02T07:37:53+0900",
   "verified": false
  },
  "1018c060": {
@@ -155601,9 +155639,9 @@
   "blocks": "22/22",
   "clean": 100,
   "src": "native-x86",
-  "fp": "6b9721a4977383c3",
-  "cfp": "b58531c5e505b361",
-  "ts": "2027-01-01T16:02:30+0900",
+  "fp": "8301bd3d12c6fb70",
+  "cfp": "ee1876e38bfeb110",
+  "ts": "2027-01-02T07:47:02+0900",
   "verified": true
  },
  "10199350": {
@@ -155677,9 +155715,9 @@
   "blocks": "6/6",
   "clean": 100,
   "src": "native-x86",
-  "fp": "b5d6c659b69cff55",
+  "fp": "5a6306616b036c58",
   "cfp": "none235",
-  "ts": "2027-01-01T21:48:08+0900",
+  "ts": "2027-01-02T08:11:34+0900",
   "verified": true
  },
  "101a6560": {
@@ -157238,9 +157276,9 @@
   "blocks": "16/16",
   "clean": 100,
   "src": "native-x86",
-  "fp": "ea5e646cb73735aa",
+  "fp": "02a72747249deba1",
   "cfp": "none235",
-  "ts": "2026-12-31T14:25:46+0900",
+  "ts": "2027-01-02T07:11:31+0900",
   "verified": true
  },
  "1028f220": {
@@ -157390,9 +157428,9 @@
   "blocks": "19/19",
   "clean": 100,
   "src": "native-x86",
-  "fp": "81df7ea52aac4518",
+  "fp": "41e8384d29e042b2",
   "cfp": "none235",
-  "ts": "2026-12-31T15:28:25+0900",
+  "ts": "2027-01-02T07:36:15+0900",
   "verified": true
  },
  "102b2e00": {
@@ -157433,9 +157471,9 @@
   "blocks": "6/6",
   "clean": 100,
   "src": "native-x86",
-  "fp": "0898d5e35d29b051",
+  "fp": "ba362dd6668a8a45",
   "cfp": "none235",
-  "ts": "2026-12-31T15:31:48+0900",
+  "ts": "2027-01-02T08:13:22+0900",
   "verified": true
  },
  "102bcc09": {
@@ -160534,9 +160572,9 @@
   "blocks": "20/20",
   "clean": 100,
   "src": "native-x86",
-  "fp": "4c6c0d9740a21468",
-  "cfp": "f19f6c5e7764aea6",
-  "ts": "2027-01-01T17:11:53+0900",
+  "fp": "664ce0fe70a24e06",
+  "cfp": "839dab04b8b128f5",
+  "ts": "2027-01-02T07:36:17+0900",
   "verified": true
  },
  "1014b300": {
@@ -160611,8 +160649,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "8dc0a0018ba355d2",
-  "cfp": "af7ba86c06c9e5f7",
-  "ts": "2027-01-01T18:16:42+0900",
+  "cfp": "b755d3c930d5c972",
+  "ts": "2027-01-02T07:36:17+0900",
   "verified": true
  },
  "1014c1b0": {
@@ -161053,15 +161091,15 @@
   "ts": "2027-01-01T16:11:22+0900"
  },
  "10151ad0": {
-  "tier": "nocompile",
-  "why": "compile:C1083",
-  "blocks": null,
-  "clean": null,
+  "tier": "gold",
+  "why": "",
+  "blocks": "48/48",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "30cb38e8894cc884",
-  "cfp": "none235",
-  "ts": "2026-12-26T17:04:51+0900",
-  "na": 1
+  "fp": "491dc87a443b2081",
+  "cfp": "625c9c168185fb1b",
+  "ts": "2027-01-02T08:01:09+0900",
+  "verified": true
  },
  "10151bf0": {
   "tier": "gold",
@@ -162213,8 +162251,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "e4870ad2fac04a6b",
-  "cfp": "ff401a83e57b5293",
-  "ts": "2027-01-01T21:47:14+0900",
+  "cfp": "a2ea2630affe0921",
+  "ts": "2027-01-02T08:11:34+0900",
   "verified": true
  },
  "101a3840": {
@@ -162265,8 +162303,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "195772eb7922168a",
-  "cfp": "6197a012f5bf3be6",
-  "ts": "2027-01-01T21:50:02+0900",
+  "cfp": "b3db2240ce06d913",
+  "ts": "2027-01-02T08:11:34+0900",
   "verified": true
  },
  "101a3ec0": {
@@ -162307,8 +162345,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "a3adcb197cd2e96a",
-  "cfp": "f0b57320f8dd7f04",
-  "ts": "2027-01-01T21:04:21+0900",
+  "cfp": "fb61ed133c7cc31c",
+  "ts": "2027-01-02T08:11:34+0900",
   "verified": true
  },
  "101a4540": {
@@ -163905,8 +163943,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "93520c28ac8ae543",
-  "cfp": "f3cfe9005d9b9b3f",
-  "ts": "2027-01-02T07:11:02+0900",
+  "cfp": "a6dc8b5315ca6c86",
+  "ts": "2027-01-02T07:17:48+0900",
   "verified": true
  },
  "101becc0": {
@@ -165011,24 +165049,26 @@
   "verified": true
  },
  "101cf350": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "0/63",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "63/63",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "bdd7313600ad5042",
-  "cfp": "f67de7924ec431fd",
-  "ts": "2026-12-20T18:34:09+0900"
+  "fp": "d13ea41e39af62cf",
+  "cfp": "f51da13ed690fb35",
+  "ts": "2027-01-02T07:38:38+0900",
+  "verified": true
  },
  "101cf4d0": {
-  "tier": "fail",
-  "why": "call args",
-  "blocks": "14/27",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "27/27",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "322636456c75505f",
-  "cfp": "a7227aec825b9d6f",
-  "ts": "2027-01-01T17:48:05+0900"
+  "fp": "e665d5898784f31e",
+  "cfp": "1aa74beeb63e5f4f",
+  "ts": "2027-01-02T07:16:46+0900",
+  "verified": true
  },
  "101d0370": {
   "tier": "silver",
@@ -166511,8 +166551,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "53b93ea70ce88cf3",
-  "cfp": "2d60a9b309bf637f",
-  "ts": "2027-01-01T21:53:03+0900",
+  "cfp": "6b9b16fc80e76791",
+  "ts": "2027-01-02T07:21:11+0900",
   "verified": true
  },
  "101e35f0": {
@@ -167007,14 +167047,15 @@
   "verified": true
  },
  "101e8500": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "22/38",
-  "clean": 361,
+  "tier": "gold",
+  "why": "",
+  "blocks": "38/38",
+  "clean": 205,
   "src": "native-x86",
-  "fp": "d52a763e560f191f",
-  "cfp": "2073d9eaca9f0790",
-  "ts": "2026-12-25T06:06:15+0900"
+  "fp": "65a4f6e3f67863bf",
+  "cfp": "96257fc1038896dd",
+  "ts": "2027-01-02T07:47:46+0900",
+  "verified": true
  },
  "101e86b0": {
   "tier": "nocompile",
@@ -167933,14 +167974,15 @@
   "verified": true
  },
  "101f6980": {
-  "tier": "timeout",
-  "why": "timeout",
-  "blocks": "0/25",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "25/25",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "c012414242527b71",
-  "cfp": "8a27f01dea797c7c",
-  "ts": "2026-12-26T16:00:04+0900"
+  "fp": "7bf2bc92575232b3",
+  "cfp": "7823b23d7ff5b240",
+  "ts": "2027-01-02T07:39:41+0900",
+  "verified": true
  },
  "101f7120": {
   "tier": "gold",
@@ -168772,11 +168814,11 @@
   "tier": "gold",
   "why": "",
   "blocks": "83/83",
-  "clean": 217,
+  "clean": 224,
   "src": "native-x86",
-  "fp": "5819f30f11fafef5",
-  "cfp": "abfcd05da5f1573b",
-  "ts": "2027-01-01T16:01:35+0900",
+  "fp": "d252a7aa42ee090b",
+  "cfp": "df82617fbbd1610a",
+  "ts": "2027-01-02T07:51:08+0900",
   "verified": true
  },
  "10199500": {
@@ -169268,14 +169310,14 @@
   "verified": true
  },
  "101f08b0": {
-  "tier": "fail",
-  "why": "edx",
-  "blocks": "50/73",
-  "clean": 184,
+  "tier": "silver",
+  "why": "",
+  "blocks": "58/73",
+  "clean": 779,
   "src": "native-x86",
-  "fp": "b69364133a197d54",
-  "cfp": "b6d70dc95f7b055b",
-  "ts": "2026-12-30T17:20:35+0900"
+  "fp": "9088850f95490d97",
+  "cfp": "1fcd1f0c19cd6299",
+  "ts": "2027-01-02T08:02:00+0900"
  },
  "101f1c70": {
   "tier": "gold",
@@ -170334,7 +170376,7 @@
   "src": "native-x86",
   "fp": "7b0505e0146f2fa2",
   "cfp": "none235",
-  "ts": "2027-01-01T22:07:38+0900",
+  "ts": "2027-01-02T08:04:46+0900",
   "verified": true
  },
  "10291bc0": {
@@ -170956,8 +170998,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "fc5a7d61a2c73fd2",
-  "cfp": "91fb91d85d5344bc",
-  "ts": "2027-01-01T16:32:42+0900",
+  "cfp": "aed1eb1e12b6dd17",
+  "ts": "2027-01-02T07:48:53+0900",
   "verified": true
  },
  "103280ff": {
@@ -172625,14 +172667,15 @@
   "ts": "2026-12-20T01:43:51+0900"
  },
  "10308d6d": {
-  "tier": "fail",
-  "why": "call args",
-  "blocks": "9/23",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "23/23",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "05957fb7adfe2689",
-  "cfp": "da39136f916e8d57",
-  "ts": "2027-01-01T16:48:18+0900"
+  "fp": "965ba72f405e44c7",
+  "cfp": "0064c4836bc223bc",
+  "ts": "2027-01-02T08:07:42+0900",
+  "verified": true
  },
  "10311bfb": {
   "tier": "gold",
@@ -172881,14 +172924,15 @@
   "ts": "2026-12-20T01:48:21+0900"
  },
  "10319f33": {
-  "tier": "fail",
-  "why": "call args",
-  "blocks": "45/65",
-  "clean": 3,
+  "tier": "gold",
+  "why": "",
+  "blocks": "65/65",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "c4ed4250f6dce68e",
-  "cfp": "9313c5d5a018b5c2",
-  "ts": "2027-01-01T17:09:51+0900"
+  "fp": "687b761214a8b6bb",
+  "cfp": "37c62938dd329a82",
+  "ts": "2027-01-02T08:02:00+0900",
+  "verified": true
  },
  "1031bb89": {
   "tier": "fail",
@@ -173330,8 +173374,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "6af600802df86a3e",
-  "cfp": "93f5dc67c2e6cd16",
-  "ts": "2027-01-01T21:49:10+0900",
+  "cfp": "5a7dd378564935a7",
+  "ts": "2027-01-02T07:22:00+0900",
   "verified": true
  },
  "1018c5e0": {
@@ -174059,14 +174103,15 @@
   "verified": true
  },
  "101faff0": {
-  "tier": "nocompile",
-  "why": "compile:C1083",
-  "blocks": null,
-  "clean": null,
+  "tier": "gold",
+  "why": "",
+  "blocks": "43/43",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "7bd657f1a2134eaa",
-  "cfp": "none235",
-  "ts": "2026-12-24T22:40:47+0900"
+  "fp": "72df244a42fcb8c2",
+  "cfp": "bb06abd457c5d89d",
+  "ts": "2027-01-02T07:26:10+0900",
+  "verified": true
  },
  "101fcce0": {
   "tier": "gold",
@@ -175384,9 +175429,9 @@
   "blocks": "5/5",
   "clean": 100,
   "src": "native-x86",
-  "fp": "721f765fdca86a7b",
+  "fp": "8e9c655f9edaaf35",
   "cfp": "none235",
-  "ts": "2026-12-31T17:54:35+0900",
+  "ts": "2027-01-02T07:38:00+0900",
   "verified": true
  },
  "102b6cd0": {
@@ -175981,8 +176026,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "b0917fb33416c6e7",
-  "cfp": "affc42120159d8f9",
-  "ts": "2027-01-01T16:27:47+0900",
+  "cfp": "ee1876e38bfeb110",
+  "ts": "2027-01-02T07:55:33+0900",
   "verified": true
  },
  "1019a0a0": {
@@ -177338,8 +177383,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "a02a87177de49608",
-  "cfp": "5d641c3964f52274",
-  "ts": "2027-01-01T21:49:10+0900",
+  "cfp": "93bd3cede55a34fd",
+  "ts": "2027-01-02T07:26:48+0900",
   "verified": true
  },
  "1019c210": {
@@ -185835,9 +185880,9 @@
   "blocks": "35/35",
   "clean": 100,
   "src": "native-x86",
-  "fp": "1a7d42b1ee1315a8",
+  "fp": "cc1d3a6b08ab1905",
   "cfp": "none235",
-  "ts": "2026-12-31T16:11:18+0900",
+  "ts": "2027-01-02T07:37:53+0900",
   "verified": true
  },
  "1018c500": {
@@ -185891,8 +185936,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "a8179f93a1909bae",
-  "cfp": "639044403ac5c9da",
-  "ts": "2027-01-01T16:02:19+0900",
+  "cfp": "033ed2eae5b5067b",
+  "ts": "2027-01-02T08:07:20+0900",
   "verified": true
  },
  "1019c5d0": {
@@ -187889,14 +187934,15 @@
   "verified": true
  },
  "1011e6d0": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "9/96",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "96/96",
+  "clean": 115,
   "src": "native-x86",
-  "fp": "91810af61e089842",
-  "cfp": "be2952b4a04415f4",
-  "ts": "2026-12-31T17:49:36+0900"
+  "fp": "fdb9a08981e879bb",
+  "cfp": "7c0400c381e7234a",
+  "ts": "2027-01-02T08:07:40+0900",
+  "verified": true
  },
  "1011fbf0": {
   "tier": "timeout",
@@ -189189,9 +189235,9 @@
   "blocks": "5/5",
   "clean": 100,
   "src": "native-x86",
-  "fp": "1208c2848f62d4a3",
+  "fp": "3fdee7b0fedb9d2f",
   "cfp": "none235",
-  "ts": "2026-12-31T14:28:04+0900",
+  "ts": "2027-01-02T07:26:48+0900",
   "verified": true
  },
  "1019bb40": {
@@ -190501,9 +190547,9 @@
   "blocks": "19/19",
   "clean": 100,
   "src": "native-x86",
-  "fp": "3e3a0de69864b8ba",
-  "cfp": "cf64479531d0c9f2",
-  "ts": "2027-01-01T18:43:07+0900",
+  "fp": "9de90a609cfa0b13",
+  "cfp": "3659d3f6c2af64c2",
+  "ts": "2027-01-02T07:21:11+0900",
   "verified": true
  },
  "101e3610": {
@@ -193689,8 +193735,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "0959ae8698950bdb",
-  "cfp": "181a949a2dd6fbaa",
-  "ts": "2027-01-02T07:11:05+0900",
+  "cfp": "5e238fea6ce50048",
+  "ts": "2027-01-02T07:24:40+0900",
   "verified": true
  },
  "1022ed30": {
@@ -197785,14 +197831,15 @@
   "ts": "2026-12-30T17:36:51+0900"
  },
  "10279fd0": {
-  "tier": "fail",
-  "why": "out-of-region write",
-  "blocks": "0/42",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "42/42",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "ffc970634eeaa2da",
-  "cfp": "92251bf9afdea889",
-  "ts": "2026-12-28T07:31:16+0900"
+  "fp": "cdac01b5c6bc2226",
+  "cfp": "52b00d2fad8ad3d1",
+  "ts": "2027-01-02T07:47:46+0900",
+  "verified": true
  },
  "1027a150": {
   "tier": "gold",
@@ -198491,9 +198538,9 @@
   "blocks": "9/52",
   "clean": 0,
   "src": "native-x86",
-  "fp": "af595c0c46ee9023",
-  "cfp": "839dcba007d3a3de",
-  "ts": "2027-01-01T18:12:17+0900"
+  "fp": "4cb976a61a58591e",
+  "cfp": "f290e8a014302393",
+  "ts": "2027-01-02T08:12:52+0900"
  },
  "10289bf0": {
   "tier": "fail",
@@ -198581,11 +198628,13 @@
  },
  "1028bec0": {
   "tier": "fail",
-  "blocks": "0/79",
-  "clean": 0,
-  "src": "proof-rescue",
-  "ts": "2026-12-24T22:41:04+0900",
-  "why": "fault"
+  "why": "call args",
+  "blocks": "67/79",
+  "clean": 1516,
+  "src": "native-x86",
+  "fp": "37a3cd74b71799de",
+  "cfp": "925b681a83fe113e",
+  "ts": "2027-01-02T07:42:47+0900"
  },
  "1028c0e0": {
   "tier": "fail",
@@ -199278,21 +199327,23 @@
  },
  "10299630": {
   "tier": "fail",
-  "blocks": "15/74",
+  "why": "fault",
+  "blocks": "44/74",
   "clean": 359,
-  "src": "proof-rescue",
-  "ts": "2026-12-24T22:41:04+0900",
-  "why": "fault"
+  "src": "native-x86",
+  "fp": "bb17de76f6559403",
+  "cfp": "6116e41b5db0030d",
+  "ts": "2027-01-02T08:07:40+0900"
  },
  "102997c0": {
-  "tier": "weak",
-  "why": "",
-  "blocks": "29/53",
-  "clean": 365,
+  "tier": "fail",
+  "why": "fault",
+  "blocks": "35/53",
+  "clean": 147,
   "src": "native-x86",
-  "fp": "d1b7a80c5c1a506b",
-  "cfp": "1af38706665d50b4",
-  "ts": "2027-01-01T17:45:07+0900"
+  "fp": "7c332e4920fa0ef7",
+  "cfp": "f2e38027d301beab",
+  "ts": "2027-01-02T07:36:54+0900"
  },
  "102998f0": {
   "tier": "gold",
@@ -199765,8 +199816,8 @@
   "clean": 695,
   "src": "native-x86",
   "fp": "2ac4bfb55b4539af",
-  "cfp": "c45fc06c2812de96",
-  "ts": "2027-01-02T07:11:02+0900",
+  "cfp": "8767c218a3c7ba97",
+  "ts": "2027-01-02T07:17:48+0900",
   "verified": true
  },
  "102a6450": {
@@ -199830,19 +199881,22 @@
  "102a8960": {
   "tier": "fail",
   "why": "call args",
-  "blocks": "93/136",
-  "clean": 425,
+  "blocks": "136/136",
+  "clean": 535,
   "src": "native-x86",
-  "fp": "dc908b48382a496e",
-  "cfp": "f0f96ae0e4699f24",
-  "ts": "2026-12-31T18:06:56+0900"
+  "fp": "faf24b5a1e9c6731",
+  "cfp": "5b574da24e3c2b3c",
+  "ts": "2027-01-02T07:34:41+0900"
  },
  "102a8d50": {
-  "tier": "weak",
-  "blocks": "57/103",
-  "clean": 821,
-  "src": "proof-rescue",
-  "ts": "2026-12-24T22:41:04+0900"
+  "tier": "fail",
+  "why": "memory",
+  "blocks": "66/103",
+  "clean": 940,
+  "src": "native-x86",
+  "fp": "4e5918e6dd54564b",
+  "cfp": "96ab4266cc47a25c",
+  "ts": "2027-01-02T07:44:06+0900"
  },
  "102a95c0": {
   "tier": "gold",
@@ -200013,14 +200067,15 @@
   "verified": true
  },
  "102add50": {
-  "tier": "fail",
-  "why": "fault",
-  "blocks": "61/115",
-  "clean": 8,
+  "tier": "gold",
+  "why": "",
+  "blocks": "115/115",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "5c1ef5ae2399a48f",
-  "cfp": "722dd411d9e8b384",
-  "ts": "2027-01-01T17:09:51+0900"
+  "fp": "1984a2df7c58955f",
+  "cfp": "048c771096e5525d",
+  "ts": "2027-01-02T08:01:09+0900",
+  "verified": true
  },
  "102ae180": {
   "tier": "fail",
@@ -200109,8 +200164,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "979f030b27be8e88",
-  "cfp": "036e965c12956710",
-  "ts": "2027-01-01T22:40:26+0900",
+  "cfp": "508e4933812d23fe",
+  "ts": "2027-01-02T07:36:15+0900",
   "verified": true
  },
  "102af630": {
@@ -200174,14 +200229,15 @@
   "verified": true
  },
  "102b09c0": {
-  "tier": "silver",
+  "tier": "gold",
   "why": "",
-  "blocks": "25/30",
-  "clean": 1132,
+  "blocks": "30/30",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "fe03a1585d4b43a6",
-  "cfp": "df97f935360f459e",
-  "ts": "2027-01-01T18:16:14+0900"
+  "fp": "942b009ce2042a75",
+  "cfp": "e19eab047be5c42b",
+  "ts": "2027-01-02T07:35:23+0900",
+  "verified": true
  },
  "102b0b90": {
   "tier": "gold",
@@ -200330,9 +200386,9 @@
   "blocks": "78/78",
   "clean": 100,
   "src": "native-x86",
-  "fp": "e226d82b0ee55f4a",
-  "cfp": "4c32ff1286466664",
-  "ts": "2027-01-01T18:53:42+0900",
+  "fp": "a62bf433637fce2b",
+  "cfp": "97cb3c75d38a2329",
+  "ts": "2027-01-02T07:38:00+0900",
   "verified": true
  },
  "102b4250": {
@@ -200424,8 +200480,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "c2d92e40a320324e",
-  "cfp": "4f81c03c12705622",
-  "ts": "2027-01-01T21:59:49+0900",
+  "cfp": "0ff128c9d4acecb0",
+  "ts": "2027-01-02T07:57:03+0900",
   "verified": true
  },
  "102b5ee0": {
@@ -200437,14 +200493,14 @@
   "why": "memory"
  },
  "102b62c0": {
-  "tier": "weak",
+  "tier": "silver",
   "why": "",
-  "blocks": "50/102",
-  "clean": 424,
+  "blocks": "82/102",
+  "clean": 532,
   "src": "native-x86",
-  "fp": "2eedc8d01cd2001d",
-  "cfp": "b1930b415720e625",
-  "ts": "2027-01-01T16:56:16+0900"
+  "fp": "2dc7fb25ed2359bf",
+  "cfp": "a932776358d03cac",
+  "ts": "2027-01-02T08:09:50+0900"
  },
  "102b64e0": {
   "tier": "fail",
@@ -200471,8 +200527,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "2654c36b7210cbf8",
-  "cfp": "c6e9b728de7341f5",
-  "ts": "2027-01-01T18:54:48+0900",
+  "cfp": "4891f841ee10c907",
+  "ts": "2027-01-02T07:57:03+0900",
   "verified": true
  },
  "102b70c0": {
@@ -200481,19 +200537,19 @@
   "blocks": "0/131",
   "clean": 0,
   "src": "native-x86",
-  "fp": "1d192fc9dbb91aea",
-  "cfp": "5d2f8affa560f898",
-  "ts": "2027-01-01T17:45:03+0900"
+  "fp": "5dbb6e88855b8af7",
+  "cfp": "4e97adf934345bff",
+  "ts": "2027-01-02T08:12:52+0900"
  },
  "102b7320": {
   "tier": "fail",
-  "why": "callee-saved register",
+  "why": "call args",
   "blocks": "92/99",
-  "clean": 366,
+  "clean": 391,
   "src": "native-x86",
-  "fp": "bbcbeb1157c157f5",
-  "cfp": "cfbaa685edbc8492",
-  "ts": "2027-01-01T18:23:58+0900"
+  "fp": "a68532d12bb9ace6",
+  "cfp": "aa4fe9adbc862785",
+  "ts": "2027-01-02T07:48:35+0900"
  },
  "102b7920": {
   "tier": "gold",
@@ -200890,14 +200946,14 @@
   "why": "fault"
  },
  "102c845a": {
-  "tier": "fail",
-  "why": "call args",
+  "tier": "silver",
+  "why": "",
   "blocks": "40/43",
-  "clean": 600,
+  "clean": 611,
   "src": "native-x86",
-  "fp": "2cba30344e2768bb",
-  "cfp": "1675fa3b2ec8778d",
-  "ts": "2027-01-01T17:47:57+0900"
+  "fp": "8e40e9f8dba6e30c",
+  "cfp": "143ff15154dc81eb",
+  "ts": "2027-01-02T07:36:54+0900"
  },
  "102c868d": {
   "tier": "fail",
@@ -203189,12 +203245,15 @@
   "verified": true
  },
  "10311fa1": {
-  "tier": "fail",
-  "blocks": "24/31",
-  "clean": 70,
-  "src": "proof-rescue",
-  "ts": "2026-12-24T22:41:04+0900",
-  "why": "out-of-region write"
+  "tier": "gold",
+  "why": "",
+  "blocks": "31/31",
+  "clean": 100,
+  "src": "native-x86",
+  "fp": "4a4df0a16824ed0e",
+  "cfp": "cda72a850e9feb2c",
+  "ts": "2027-01-02T07:38:38+0900",
+  "verified": true
  },
  "103122d6": {
   "tier": "gold",
@@ -203364,12 +203423,12 @@
  "1031592e": {
   "tier": "silver",
   "why": "",
-  "blocks": "45/52",
-  "clean": 1701,
+  "blocks": "48/52",
+  "clean": 1865,
   "src": "native-x86",
-  "fp": "1fa07126b94bfd71",
-  "cfp": "15fbf8f1b026bc00",
-  "ts": "2027-01-01T17:45:29+0900"
+  "fp": "2af3ba8c95e55935",
+  "cfp": "b486cf62ac49b186",
+  "ts": "2027-01-02T07:20:57+0900"
  },
  "103159ff": {
   "tier": "fail",
@@ -203981,12 +204040,15 @@
   "why": "eax"
  },
  "10323863": {
-  "tier": "fail",
-  "blocks": "0/46",
-  "clean": 0,
-  "src": "proof-rescue",
-  "ts": "2026-12-24T22:41:04+0900",
-  "why": "fault"
+  "tier": "gold",
+  "why": "",
+  "blocks": "46/46",
+  "clean": 100,
+  "src": "native-x86",
+  "fp": "2079b80bc2bfd2c9",
+  "cfp": "67f63c04772d3146",
+  "ts": "2027-01-02T07:36:46+0900",
+  "verified": true
  },
  "10323938": {
   "tier": "gold",
@@ -204056,11 +204118,13 @@
  },
  "1032518a": {
   "tier": "fail",
-  "blocks": "0/97",
-  "clean": 0,
-  "src": "proof-rescue",
-  "ts": "2026-12-24T22:41:04+0900",
-  "why": "memory"
+  "why": "memory",
+  "blocks": "88/97",
+  "clean": 1087,
+  "src": "native-x86",
+  "fp": "d15d61d4b983fdf2",
+  "cfp": "cf4d90afb3f5c203",
+  "ts": "2027-01-02T07:36:52+0900"
  },
  "10325c27": {
   "tier": "gold",
@@ -207705,7 +207769,7 @@
   "src": "native-x86",
   "fp": "f348458d9744dfed",
   "cfp": "none235",
-  "ts": "2027-01-01T22:06:49+0900",
+  "ts": "2027-01-02T08:13:22+0900",
   "verified": true
  },
  "102c1700": {
@@ -207799,9 +207863,9 @@
   "blocks": "26/26",
   "clean": 100,
   "src": "native-x86",
-  "fp": "b77a9b65e6082190",
-  "cfp": "511fbd9eb3677d3c",
-  "ts": "2027-01-01T18:44:24+0900",
+  "fp": "99e41ff4e8a95be3",
+  "cfp": "1d5bad13be2533f3",
+  "ts": "2027-01-02T07:11:31+0900",
   "verified": true
  },
  "102d7d5c": {
@@ -208819,9 +208883,9 @@
   "blocks": "38/38",
   "clean": 100,
   "src": "native-x86",
-  "fp": "e941a06935ded131",
-  "cfp": "b51484dd28ae636e",
-  "ts": "2027-01-01T16:24:33+0900",
+  "fp": "4c8916153e3d945f",
+  "cfp": "54935001c7273ea1",
+  "ts": "2027-01-02T07:51:08+0900",
   "verified": true
  },
  "1019cd10": {
@@ -210256,9 +210320,9 @@
   "blocks": "10/10",
   "clean": 100,
   "src": "native-x86",
-  "fp": "054b9052cf4f7ef4",
+  "fp": "557d8a99274cfcd1",
   "cfp": "none235",
-  "ts": "2026-12-27T18:17:36+0900",
+  "ts": "2027-01-02T07:57:03+0900",
   "verified": true
  },
  "102b9310": {
@@ -210780,8 +210844,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "1f9d6a1b763ee49b",
-  "cfp": "8f50a4e26478ddf5",
-  "ts": "2027-01-01T21:48:23+0900",
+  "cfp": "c1b8313ac6243606",
+  "ts": "2027-01-02T07:55:33+0900",
   "verified": true
  },
  "1019d4d0": {
@@ -211463,9 +211527,9 @@
   "blocks": "8/8",
   "clean": 100,
   "src": "native-x86",
-  "fp": "2ac2803d4855953c",
-  "cfp": "d20bb39ae9786b81",
-  "ts": "2027-01-01T18:37:21+0900",
+  "fp": "5a7647f5a093b168",
+  "cfp": "5a7dd378564935a7",
+  "ts": "2027-01-02T07:22:00+0900",
   "verified": true
  },
  "1018c790": {
@@ -214715,14 +214779,15 @@
   "verified": true
  },
  "1027b5a0": {
-  "tier": "fail",
-  "why": "memory",
-  "blocks": "0/14",
-  "clean": 0,
+  "tier": "gold",
+  "why": "",
+  "blocks": "14/14",
+  "clean": 100,
   "src": "native-x86",
-  "fp": "da537eed2db9f205",
-  "cfp": "1e67ad0f153b4001",
-  "ts": "2026-12-26T17:48:36+0900"
+  "fp": "95f48f7a1d545aa4",
+  "cfp": "d41ba07b2c118cbe",
+  "ts": "2027-01-02T07:47:46+0900",
+  "verified": true
  },
  "1027df90": {
   "tier": "gold",
@@ -215157,9 +215222,9 @@
   "blocks": "11/11",
   "clean": 100,
   "src": "native-x86",
-  "fp": "1e73b3c11ea40bfb",
-  "cfp": "c21a366600ff847b",
-  "ts": "2027-01-01T15:59:41+0900",
+  "fp": "b4fcd42e3218492d",
+  "cfp": "5b0467d5d4ad19c5",
+  "ts": "2027-01-02T07:31:38+0900",
   "verified": true
  },
  "102e62e4": {
@@ -215455,8 +215520,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "1f30411c96329e92",
-  "cfp": "f638bfdbf1cbd576",
-  "ts": "2027-01-01T16:32:42+0900",
+  "cfp": "c53f0964fb0f346e",
+  "ts": "2027-01-02T07:48:53+0900",
   "verified": true
  },
  "103284c6": {
@@ -217010,8 +217075,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "4d9d6e0e6577e894",
-  "cfp": "d2634342ff436d2d",
-  "ts": "2027-01-01T22:05:13+0900",
+  "cfp": "16d859baca79d5f3",
+  "ts": "2027-01-02T08:13:22+0900",
   "verified": true
  },
  "102be319": {
@@ -217752,8 +217817,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "1bfaa3ec9fb17db9",
-  "cfp": "d9478d972055c41e",
-  "ts": "2027-01-01T16:02:30+0900",
+  "cfp": "65bccf015a301bc5",
+  "ts": "2027-01-02T07:22:00+0900",
   "verified": true
  },
  "101ad190": {
@@ -219921,8 +219986,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "ac9c4cd31f0b5ca9",
-  "cfp": "91fb91d85d5344bc",
-  "ts": "2027-01-01T16:32:42+0900",
+  "cfp": "aed1eb1e12b6dd17",
+  "ts": "2027-01-02T07:48:53+0900",
   "verified": true
  },
  "1032831b": {
@@ -220522,8 +220587,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "013e3167b3c7911f",
-  "cfp": "5a7dd378564935a7",
-  "ts": "2027-01-01T22:18:14+0900",
+  "cfp": "a4b99cd4d5071f08",
+  "ts": "2027-01-02T07:37:53+0900",
   "verified": true
  },
  "1018cec0": {
@@ -224537,9 +224602,9 @@
   "blocks": "11/11",
   "clean": 100,
   "src": "native-x86",
-  "fp": "ad3bee0888ba23c3",
-  "cfp": "c21a366600ff847b",
-  "ts": "2027-01-01T16:02:00+0900",
+  "fp": "5d952d3afa8d4ea6",
+  "cfp": "5b0467d5d4ad19c5",
+  "ts": "2027-01-02T07:31:38+0900",
   "verified": true
  },
  "102e66fb": {
@@ -224658,9 +224723,9 @@
   "blocks": "12/12",
   "clean": 100,
   "src": "native-x86",
-  "fp": "0adb7efb8f911390",
+  "fp": "d5e108995f3d75b0",
   "cfp": "none235",
-  "ts": "2026-12-31T17:26:54+0900",
+  "ts": "2027-01-02T07:25:11+0900",
   "verified": true
  },
  "102aec70": {
@@ -224907,9 +224972,9 @@
   "blocks": "11/11",
   "clean": 100,
   "src": "native-x86",
-  "fp": "ff8ed316f29951dd",
-  "cfp": "c21a366600ff847b",
-  "ts": "2027-01-01T16:02:00+0900",
+  "fp": "1e8d6c18b144cb03",
+  "cfp": "5b0467d5d4ad19c5",
+  "ts": "2027-01-02T07:31:38+0900",
   "verified": true
  },
  "102e7067": {
@@ -225282,9 +225347,9 @@
   "blocks": "11/11",
   "clean": 100,
   "src": "native-x86",
-  "fp": "0d53918d698f67ed",
-  "cfp": "c21a366600ff847b",
-  "ts": "2027-01-01T15:59:41+0900",
+  "fp": "8abe0d8d92135aae",
+  "cfp": "5b0467d5d4ad19c5",
+  "ts": "2027-01-02T07:31:38+0900",
   "verified": true
  },
  "102e6321": {
@@ -225394,9 +225459,9 @@
   "blocks": "12/12",
   "clean": 100,
   "src": "native-x86",
-  "fp": "273d87f5aad4668f",
-  "cfp": "40663f03afa72625",
-  "ts": "2027-01-01T19:04:31+0900",
+  "fp": "500058a27096a2c1",
+  "cfp": "ff3d194b7f20f715",
+  "ts": "2027-01-02T07:21:11+0900",
   "verified": true
  },
  "10207130": {
@@ -225822,9 +225887,9 @@
   "blocks": "17/17",
   "clean": 100,
   "src": "native-x86",
-  "fp": "79d11d9167746055",
-  "cfp": "0c1a01f93b830721",
-  "ts": "2027-01-01T15:54:19+0900",
+  "fp": "a57a5d1237bb92b3",
+  "cfp": "e120f87eaa72aa1d",
+  "ts": "2027-01-02T07:36:15+0900",
   "verified": true
  },
  "102c2baa": {
@@ -226751,7 +226816,7 @@
   "src": "native-x86",
   "fp": "32f8e245e4712e51",
   "cfp": "none235",
-  "ts": "2027-01-01T22:04:19+0900",
+  "ts": "2027-01-02T08:04:46+0900",
   "verified": true
  },
  "1026dfe0": {

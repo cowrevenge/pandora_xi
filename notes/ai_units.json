@@ -2666,6 +2666,21 @@
   "ts": "2026-12-29T21:27:45",
   "was": "fpu control word"
  },
+ "100ab9a0": {
+  "attempt": 1,
+  "file": "src/native/XiDancerActor/XiDancerActor_CXiDancerActor_ApplyStateBlock_100ab9a0.c",
+  "hsha": "63d73c70d46155b6fcb94b6c8ab394793b8233cf",
+  "inc": {
+   "Acter_CopySixDwordsTo7C_10093430.h": "0c54b758f76f2b304d7fe76ce00a7d8273e89f1a",
+   "CopyPair_CopyReturnZ_100abc70.h": "610f1466a34333212921e8957d33642dad47b212",
+   "XiDancerActor_CXiDancerActor_SetAnglesWrapped_100ab880.h": "22d24e2e892603c399843923591e6bd22e6bc5d9",
+   "XiDancerActor_CXiDancerActor_SetPosition_100ab830.h": "4f8a5d0656cf844141bc68a703dd6b6872fe3155"
+  },
+  "model": "nano",
+  "sha": "7cecc806d512887ef9ca737b69b295b5213b92b6",
+  "ts": "2027-01-02T07:38:19",
+  "was": "call args"
+ },
  "100ae180": {
   "attempt": 1,
   "file": "src/native/free/ElemIdle_do_GetGlobalDword_wrapper_100ae180.c",
@@ -13717,6 +13732,18 @@
   "ts": "2027-01-01T23:38:20",
   "was": "call count"
  },
+ "102aef20": {
+  "attempt": 1,
+  "file": "src/native/free/SqdfShape_in_file_sqdfShape_b_102aef20.c",
+  "hsha": "d1d40429f17081b5197f0af5328b46f0e05783a2",
+  "inc": {
+   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857"
+  },
+  "model": "glimmer",
+  "sha": "41b03675aa7b093b722e6219d8b22ec7bcb1781a",
+  "ts": "2027-01-02T07:29:43",
+  "was": "callee-saved register"
+ },
  "102aeff0": {
   "attempt": 1,
   "file": "src/native/free/sqdfShapeRepValidate_102aeff0.c",
@@ -13790,6 +13817,19 @@
   "sha": "02d27efa84dade5a17fedb4552926af792fee61b",
   "ts": "2027-01-02T05:56:11",
   "was": "fault"
+ },
+ "102b53d0": {
+  "attempt": 2,
+  "file": "src/native/free/sqshTriMeshLoad_in_file_sqshTriMesh_102b53d0.c",
+  "hsha": "6421473c5b485bcdb9ef37268c3a693556693861",
+  "inc": {
+   "game_in_file_sqshTriMesh_a_102b5400.h": "e03bf53e9b94d176b03dcb9e0ab4b2dc3db05e55",
+   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857"
+  },
+  "model": "glimmer",
+  "sha": "5993dbed420d4a4a0afaf8aecf3d4bf5e77726d0",
+  "ts": "2027-01-02T08:04:22",
+  "was": "call args"
  },
  "102b5400": {
   "attempt": 2,
