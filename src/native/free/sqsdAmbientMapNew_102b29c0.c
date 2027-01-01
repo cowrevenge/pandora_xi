@@ -25,6 +25,7 @@ void sqsdAmbientMapNew(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uin
     uintptr_t pnx_callee_esi = 0u;
     struct o_102b29c0_v13 *uVar1;
     uVar1 = ((struct o_102b29c0_v13 *)sqMemPoolAlloc(-24, 0x0u, 30u, 1u, 280u, (uintptr_t)(&g_103bfc80), 30u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = (uintptr_t)uVar1;
     (sqsdAmbientMapNew_step_Init((struct o_102b2a30_0 *)uVar1, (struct o_10298f30_1 *)(*out_eax), &pnx_callee_ecx, out_edx), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;

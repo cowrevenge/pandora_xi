@@ -140,6 +140,18 @@
   "ts": "2026-12-26T13:09:32",
   "was": "eax"
  },
+ "100089d0": {
+  "attempt": 1,
+  "file": "src/native/free/DirectInput_PollMouse_100089d0.c",
+  "hsha": "6dbdaaaee55d304504ad384da24a47b1d6a830c1",
+  "inc": {
+   "DirectInput_InstallMouse_10007ef0.h": "c9806b22e2828de1dbe56d3eeef353ccd20f5bf8"
+  },
+  "model": "rule:call_args_calls_e49fb3",
+  "sha": "3d5b26d4d936c5cde4244a411fda8724208eb8a8",
+  "ts": "2027-01-01T11:10:12",
+  "was": "call args"
+ },
  "10008e70": {
   "attempt": 1,
   "file": "src/native/free/CApp_ctor_inner_step_inner_step_10008e70.c",
@@ -4932,6 +4944,19 @@
   "ts": "2026-12-31T15:54:21",
   "was": "eax"
  },
+ "10141a20": {
+  "attempt": 3,
+  "file": "src/native/free/AbilitySortMenuSubH_OnDrawCalc_10141a20.c",
+  "hsha": "6001129e7af9ae90d5df14a4407df73719ea7df9",
+  "inc": {
+   "TargetMenu_DestroyDrawMenu_10141ad0.h": "56cedfad895ad7f36a0597ac0da59ff7b3c8b5ab",
+   "ntGameTimeGet_101039e0.h": "be77b109fa24d3b080751ea0ab504cf3d50a6a37"
+  },
+  "model": "glimmer",
+  "sha": "0ddb3259dbf0335653e9a40c7a6951ffe510f63c",
+  "ts": "2027-01-01T11:27:01",
+  "was": "fault"
+ },
  "10141c20": {
   "attempt": 1,
   "file": "src/native/menu_mp/menu_mp_fn_10141c20_10141c20.c",
@@ -7161,9 +7186,9 @@
   "inc": {
    "CTkMenuCtrlData_EnableDrawButton_101192e0.h": "95800ee74b59227d662e3243a23fd3dd9d06e8c2"
   },
-  "model": "qwen4",
-  "sha": "ad3153d1bf883527081f0909affa0c7fdea6f0fb",
-  "ts": "2026-12-30T13:08:16",
+  "model": "nano",
+  "sha": "5bf2b33309c6049441398eade54a8c678d6de866",
+  "ts": "2027-01-01T11:55:28",
   "was": "fault"
  },
  "10192ea0": {
@@ -11276,10 +11301,13 @@
  "10257e30": {
   "attempt": 1,
   "file": "src/native/free/DmsgText_GetDwordCell_wrapper_10257e30.c",
-  "hsha": "70581dbb9131e39458ff3348f8cdde2ced19f621",
-  "model": "qwen4",
-  "sha": "be3116b0049b0b65bb6a24fb429fd9f07e29b076",
-  "ts": "2026-12-26T12:31:57",
+  "hsha": "2823aadb5b9f64674ced84279ac6a4ef87dbb37e",
+  "inc": {
+   "DmsgText_GetDwordCell_10257940.h": "4e39ef891b5770456c67e654b39f16a1522082f0"
+  },
+  "model": "nano",
+  "sha": "0f6bf951092af0703463c9bcb696fb026f295072",
+  "ts": "2027-01-01T11:35:25",
   "was": "edx"
  },
  "10258840": {
@@ -11926,6 +11954,18 @@
   "sha": "f8a25f014485f4270e3f3774fea78013502a3ca1",
   "ts": "2026-12-30T00:08:45",
   "was": "memory"
+ },
+ "10267530": {
+  "attempt": 1,
+  "file": "src/native/free/CPosPassThru_ConvertTimeFormat_10267530.c",
+  "hsha": "6c0a48a5a95d9eb70e6b54830f939e45f11cfa80",
+  "inc": {
+   "CPosPassThru_GetPeerSeeking_10267300.h": "f4945631ea0c8a7501d9f46acca91ff68c4bfc38"
+  },
+  "model": "rule:call_args_calls_1626e9",
+  "sha": "42b201bc57ed1d7aaa4104e6152ed11458b16f36",
+  "ts": "2027-01-01T11:14:01",
+  "was": "call args"
  },
  "10267580": {
   "attempt": 1,
@@ -12801,6 +12841,19 @@
   "ts": "2026-12-31T14:14:36",
   "was": "fault"
  },
+ "102b29c0": {
+  "attempt": 1,
+  "file": "src/native/free/sqsdAmbientMapNew_102b29c0.c",
+  "hsha": "f50ed8823dd1533a0d03f79a0f1246c71fe43b08",
+  "inc": {
+   "sqMemPoolAlloc_10275da0.h": "eeb82bb3d17e57948a9ad23aa34a3299b77638e4",
+   "sqsdAmbientMapNew_step_Init_102b2a30.h": "ad7f2e4967ec06b6c23f714ec7fa5ad2438960ba"
+  },
+  "model": "glimmer",
+  "sha": "bbce462e7dc3fb0e32985f8db6b305ea5c9b8b7f",
+  "ts": "2027-01-01T11:47:25",
+  "was": "memory"
+ },
  "102b2aa0": {
   "attempt": 1,
   "file": "src/native/free/sqsdAmbientMapSetMaps_102b2aa0.c",
@@ -13548,6 +13601,18 @@
   "sha": "e239718b7f28b4232ae91038573c6abfc63de393",
   "ts": "2026-12-30T12:07:55",
   "was": "fault"
+ },
+ "1031a01c": {
+  "attempt": 1,
+  "file": "src/native/free/free_mtterm_1031a01c_1031a01c.c",
+  "hsha": "b2abde86a177c28e90cca9cd448555ec4e74f7f3",
+  "inc": {
+   "free_mtdeletelocks_1031cfaa_1031cfaa.h": "794298748925dceacf04999777e65b96adb1ba11"
+  },
+  "model": "rule:call_args_calls_e49fb3",
+  "sha": "607a0c2965c7de9e1d6f6f12bd935098a8b40bb1",
+  "ts": "2027-01-01T11:17:46",
+  "was": "call args"
  },
  "1031a0b4": {
   "attempt": 1,

@@ -37,7 +37,7 @@ L_10141a41:;
     self->f_20 = 0u;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = ((XI_AT(-8) TargetMenu_DestroyDrawMenu(eax, out_edx)), 0u);
+    t4 = ((XI_AT(-8) TargetMenu_DestroyDrawMenu((uintptr_t)self, out_edx)), 0u);
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     return t4;

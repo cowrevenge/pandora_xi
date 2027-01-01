@@ -25,7 +25,7 @@ void FsCSKSelect_OnDestroyPrimitive(struct o_1000f790_v123 *self, uint32_t in_ed
         *out_edi = (uintptr_t)self;
         *out_eax = eax;
         *out_edx = edx;
-        t1 = ((XI_AT(-8) CTkMenuCtrlData_EnableDrawButton(self->f_8, esi, out_eax, out_edx)), (*out_eax));
+        t1 = ((XI_AT(-8) CTkMenuCtrlData_EnableDrawButton(self->f_8, 1u, out_eax, out_edx)), (*out_eax));
         t2 = (*out_edx);
         if (((int32_t)((uint32_t)esi + 1u)) < 11)
         {

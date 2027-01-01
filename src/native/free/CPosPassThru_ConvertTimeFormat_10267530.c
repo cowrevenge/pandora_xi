@@ -73,12 +73,12 @@ uintptr_t CPosPassThru_ConvertTimeFormat(uint32_t arg4, uint32_t arg5, uintptr_t
         *out_eax = arg3;
         *out_edx = arg2;
         t3 = arg1->f_0;
-        t4 = XI_CALL_AT(0, (uintptr_t)t3->f_34, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)t3, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5, (uintptr_t)arg6);
+        t4 = XI_CALL_AT(0, (uintptr_t)t3->f_34, 0x10u, (uintptr_t)t3, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5, (uintptr_t)arg6);
         t5 = (uint32_t)(*out_ecx);
         t6 = (uint32_t)(*out_edx);
         l_c = (uintptr_t)arg1;
         *out_edx = t6;
-        XI_CALL_AT(0, (uintptr_t)arg1->f_0->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)arg1);
+        XI_CALL_AT(0, (uintptr_t)arg1->f_0->f_8, 0x10u, (uintptr_t)t5, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
         t7 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t7;

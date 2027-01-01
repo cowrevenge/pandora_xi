@@ -111,7 +111,7 @@ entry	state	tier	needs	file
 10008890	true64	gold	-	free/Input_logic_small_a_10008890.c
 100088b0	true64	gold	-	free/Input_logic_small_b_100088b0.c
 100088d0	true64	gold	-	free/Input_logic_small_c_100088d0.c
-100089d0	true64	fail	-	free/DirectInput_PollMouse_100089d0.c
+100089d0	true64	gold	-	free/DirectInput_PollMouse_100089d0.c
 10008aa0	true64	gold	-	free/DirectInput_set_global_indirect_10008aa0.c
 10008e10	true64	weak	-	free/xinput_load_functions_10008e10.c
 10008e70	true64	gold	-	free/CApp_ctor_inner_step_inner_step_10008e70.c
@@ -1730,7 +1730,7 @@ entry	state	tier	needs	file
 10068ae0	true64	fail	-	free/script_value_mul_10068ae0.c
 10068ce0	true64	fail	-	free/script_value_div_10068ce0.c
 10068f80	true64	gold	-	free/script_value_greater_10068f80.c
-10069010	true64	gold	-	free/script_value_less_equal_10069010.c
+10069010	true64	fail	-	free/script_value_less_equal_10069010.c
 100690a0	true64	gold	-	free/script_value_greater_equal_100690a0.c
 10069130	true64	gold	-	free/script_value_equal_10069130.c
 100691c0	true64	gold	-	free/script_value_not_equal_100691c0.c
@@ -3169,7 +3169,7 @@ entry	state	tier	needs	file
 100b6140	true64	gold	-	free/XiEvent_CodeSetEventDir_100b6140.c
 100b6180	true64	gold	-	free/XiEvent_CodeSetEventModeLocal_100b6180.c
 100b61a0	true64	gold	-	free/XiEvent_CodeMod_100b61a0.c
-100b61e0	true64	gold	-	free/XiEvent_CodeSETBITWORK_100b61e0.c
+100b61e0	true64	fail	-	free/XiEvent_CodeSETBITWORK_100b61e0.c
 100b6250	true64	gold	-	free/XiEvent_CodeGETBITWORK_100b6250.c
 100b6df0	true64	gold	-	free/XiEvent_CodeWaitMusicServer_100b6df0.c
 100b7040	true64	gold	-	free/XiEvent_CodeMusicVolume_100b7040.c
@@ -5498,7 +5498,7 @@ entry	state	tier	needs	file
 101444f0	true64	gold	-	free/YkWndListItem_do_GetItemDataMenber_wrapper_101444f0.c
 10144670	true64	gold	-	free/YkWndListItem_DrawColor_compute_helper_10144670.c
 10144680	true64	gold	-	free/StatusLevelMenu_ctor_10144680.c
-101446c0	true64	gold	-	free/StatusLevelMenu_deleting_dtor_101446c0.c
+101446c0	true64	fail	-	free/StatusLevelMenu_deleting_dtor_101446c0.c
 101446e0	true64	gold	-	menu_level/menu_level_fn_101446e0_101446e0.c
 10144800	true64	gold	-	menu_level/menu_level_fn_10144800_10144800.c
 10144c80	true64	gold	-	menu_level/menu_level_fn_10144c80_10144c80.c
@@ -7908,7 +7908,7 @@ entry	state	tier	needs	file
 101d91d0	true64	gold	-	free/auction_do_send_0x04E_auc_a_wrapper_101d91d0.c
 101d9200	true64	gold	-	free/YkWndAuctionMain_OnInitialUpdatePrimitive_101d9200.c
 101d92d0	true64	gold	-	free/YkWndAuctionMain_OnDrawCalc_101d92d0.c
-101d9670	true64	gold	-	free/YkWndItemCtrlAuction_OnDestroy_101d9670.c
+101d9670	true64	fail	-	free/YkWndItemCtrlAuction_OnDestroy_101d9670.c
 101d9ac0	true64	fail	-	free/PriceYnCallBack_101d9ac0.c
 101d9e60	true64	gold	-	YkWndAuctionMain/YkWndAuctionMain_YkWndAuctionMain_deleting_dtor_101d9e60.c
 101d9e90	true64	gold	-	YkWndAuctionMain/YkWndAuctionMain_YkWndAuctionMain_call_helper_for_ctor_101d9e90.c
@@ -9593,7 +9593,7 @@ entry	state	tier	needs	file
 10257b40	true64	gold	-	free/file_buffer_release_data_10257b40.c
 10257b80	true64	gold	-	free/DmsgText_Clear_10257b80.c
 10257b90	true64	gold	-	free/DmsgText_return_constant_indirect_10257b90.c
-10257bc0	true64	gold	-	free/DmsgText_BindSource_10257bc0.c
+10257bc0	true64	fail	-	free/DmsgText_BindSource_10257bc0.c
 10257bf0	true64	gold	-	free/DmsgText_BindDataAndMark_10257bf0.c
 10257c70	true64	gold	-	free/DmsgText_read_members_indirect_a_10257c70.c
 10257c80	true64	gold	-	free/file_read_whole_now_read_members_helper_10257c80.c
@@ -10127,7 +10127,7 @@ entry	state	tier	needs	file
 10267470	true64	gold	-	free/CPosPassThru_SetTimeFormat_10267470.c
 102674b0	true64	gold	-	free/CPosPassThru_GetTimeFormatA_102674b0.c
 102674f0	true64	gold	-	free/CPosPassThru_IsUsingTimeFormat_102674f0.c
-10267530	true64	fail	-	free/CPosPassThru_ConvertTimeFormat_10267530.c
+10267530	true64	gold	-	free/CPosPassThru_ConvertTimeFormat_10267530.c
 10267580	true64	gold	-	free/CPosPassThru_SetPositions_10267580.c
 102675d0	true64	gold	-	free/CPosPassThru_GetPositions_102675d0.c
 10267610	true64	gold	-	free/CPosPassThru_GetSeekingLongLong_10267610.c
@@ -11228,7 +11228,7 @@ entry	state	tier	needs	file
 102b53c0	true64	gold	-	free/sqshTriMeshValidate_102b53c0.c
 102b53d0	true64	gold	-	free/sqshTriMeshLoad_in_file_sqshTriMesh_102b53d0.c
 102b5400	true64	gold	-	free/game_in_file_sqshTriMesh_a_102b5400.c
-102b5460	true64	timeout	-	free/sqshTriMeshPrint_102b5460.c
+102b5460	true64	fail	-	free/sqshTriMeshPrint_102b5460.c
 102b5880	true64	weak	-	free/game_do_sqshIndex_BuildSpatialGrid_a_102b5880.c
 102b5930	true64	fail	-	free/game_do_sqshTriMeshLoad_in_file_sqshTriMesh_a_102b5930.c
 102b5cc0	true64	gold	-	free/sqshQuadMeshLoad_in_file_sqshQuadMesh_a_step_Reset_102b5cc0.c
@@ -12262,7 +12262,7 @@ entry	state	tier	needs	file
 10319c9b	true64	weak	-	free/free_loctotime_t_10319c9b_10319c9b.c
 10319f33	true64	fail	-	free/free_mbspbrk_10319f33_10319f33.c
 10319fc8	true64	noisy	-	free/free_mtinit_10319fc8_10319fc8.c
-1031a01c	true64	fail	-	free/free_mtterm_1031a01c_1031a01c.c
+1031a01c	true64	gold	-	free/free_mtterm_1031a01c_1031a01c.c
 1031a03a	true64	gold	-	free/free_initptd_1031a03a_1031a03a.c
 1031a0b4	true64	gold	-	free/free_freeptd_1031a0b4_1031a0b4.c
 1031aceb	true64	fail	-	free/free_hextodec_fragment_1031aceb_1031aceb.c
@@ -12452,7 +12452,7 @@ entry	state	tier	needs	file
 10327628	true64	fail	-	free/CBaseRenderer_Pause_eh_handler_10327628.c
 10327640	true64	gold	-	free/CBaseRenderer_Run_eh_unwind_10327640.c
 10327648	true64	fail	-	free/CBaseRenderer_Run_eh_handler_10327648.c
-10327660	true64	gold	-	free/CBaseRenderer_GetPin_eh_unwind_0_10327660.c
+10327660	true64	fail	-	free/CBaseRenderer_GetPin_eh_unwind_0_10327660.c
 10327668	true64	fail	-	free/CBaseRenderer_GetPin_eh_unwind_1_10327668.c
 10327673	true64	fail	-	free/CBaseRenderer_GetPin_eh_handler_10327673.c
 10327680	true64	gold	-	free/CBaseRenderer_GetCurrentSample_eh_unwind_10327680.c
@@ -12460,12 +12460,12 @@ entry	state	tier	needs	file
 103276a0	true64	gold	-	free/CBaseRenderer_PrepareReceive_eh_unwind_0_103276a0.c
 103276a8	true64	gold	-	free/CBaseRenderer_PrepareReceive_eh_unwind_1_103276a8.c
 103276b0	true64	fail	-	free/CBaseRenderer_PrepareReceive_eh_handler_103276b0.c
-103276c0	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_0_103276c0.c
+103276c0	true64	fail	-	free/CBaseRenderer_Receive_eh_unwind_0_103276c0.c
 103276c8	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_1_103276c8.c
 103276d0	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_2_103276d0.c
 103276d8	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_3_103276d8.c
 103276e0	true64	fail	-	free/CBaseRenderer_Receive_eh_handler_103276e0.c
-103276f0	true64	gold	-	free/CBaseRenderer_ClearPendingSample_eh_unwind_103276f0.c
+103276f0	true64	fail	-	free/CBaseRenderer_ClearPendingSample_eh_unwind_103276f0.c
 103276f8	true64	fail	-	free/CBaseRenderer_ClearPendingSample_eh_handler_103276f8.c
 10327710	true64	gold	-	free/CBaseRenderer_TimerCallback_eh_unwind_10327710.c
 10327718	true64	fail	-	free/CBaseRenderer_TimerCallback_eh_handler_10327718.c

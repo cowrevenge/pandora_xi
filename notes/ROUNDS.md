@@ -1,21 +1,21 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T11:01:17. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T11:50:59. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 10403 |
-| fail for their own reason | 1309 |
+| gold, true 64-bit | 10402 |
+| fail for their own reason | 1311 |
 | waits for a function it calls | 303 |
 | changed since it was judged | 19 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 401 | 2 | 0 |
+| fault.ours-only.calls | 404 | 6 | 0 |
 | no-clean-state.calls | 163 | 0 | 0 |
-| memory.calls | 120 | 0 | 0 |
-| call-args.calls | 112 | 0 | 0 |
-| eax.ours-is-0.calls | 64 | 0 | 0 |
+| memory.calls | 120 | 2 | 0 |
+| call-args.calls | 110 | 1 | 2 |
+| eax.ours-is-0.calls | 64 | 1 | 0 |
 | fault.ours-only.calls.float | 60 | 0 | 0 |
 | eax.other-value.calls | 57 | 0 | 0 |
 | memory.no-calls.float | 39 | 0 | 0 |
@@ -46,13 +46,13 @@ Written by tools/pnx_rules.py at 2027-01-01T11:01:17. Do not edit.
 | eax.original-is-0.calls.signature-has-no-way-out | 1 | 0 | 0 |
 | edx.ours-is-0.calls.float | 1 | 0 | 0 |
 | out-of-region-write.calls.float | 1 | 0 | 0 |
+| fpu-control-word.calls.float | 1 | 0 | 0 |
 | callee-saved-register.ebx.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls | 1 | 0 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
 | callee-saved-register.edi.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
-| callee-saved-register.esi.other-value.calls | 1 | 0 | 0 |
 
-Rules that made gold: 27, in notes/rules. Every try: notes/rules.tsv.
+Rules that made gold: 29, in notes/rules. Every try: notes/rules.tsv.
 
 ## Groups no change inside a function can fix
 
