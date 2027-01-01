@@ -3,19 +3,34 @@
 #include "heap_get_largest_free_10029150.h"
 #include "MemBlock_FindLargestFreeSize_100289f0.h"
 
-void heap_get_largest_free(uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t heap_get_largest_free(uint32_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = 0u;
+    uint32_t eax;
+    uintptr_t edx;
     uint32_t t1;
-    uintptr_t t10;
-    uint32_t t11;
-    uint32_t t12;
+    uint32_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uint32_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
+    uint32_t t17;
+    uintptr_t t18;
+    uintptr_t t19;
     uintptr_t t2;
-    uintptr_t t3;
+    uint32_t t20;
+    uintptr_t t21;
+    uintptr_t t22;
+    uint32_t t23;
+    uintptr_t t24;
+    uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
-    uintptr_t t7;
+    uintptr_t t6;
+    uint32_t t7;
     uintptr_t t8;
     uintptr_t t9;
     if (arg1 > 6u)
@@ -39,56 +54,82 @@ void heap_get_largest_free(uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx)
         case 4:
             goto L_100291ea;
         default:
-            XI_TRAP(0x02915du, "switch");
+            XI_TRAP(0u, "switch");
     }
-    return;
+    return 0;
 L_10029164:;
+    reg_eax = (uintptr_t)g_104570b8;
     *out_edx = in_edx;
-    MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)g_104570b4, (uintptr_t)g_104570b8, (*out_edx), &pnx_callee_eax, out_edx);
-    t11 = (uint32_t)(*out_edx);
-    *out_edx = t11;
-    return;
+    t19 = (uintptr_t)g_104570b8;
+    t20 = MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)g_104570b4, t19, (*out_edx), &pnx_callee_eax, out_edx);
+    t21 = (*out_edx);
+    eax = t20;
+    edx = t21;
+    *out_edx = edx;
+    return eax;
 L_1002917a:;
+    reg_eax = g_104570b4;
     *out_edx = (uintptr_t)g_104570b8;
-    t9 = (uintptr_t)g_104570b8;
-    MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)g_104570b4, t9, (*out_edx), &pnx_callee_eax, out_edx);
-    t10 = (*out_edx);
-    *out_edx = t10;
-    return;
+    t15 = g_104570b4;
+    t16 = (uintptr_t)g_104570b8;
+    t17 = MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)t15, t16, (*out_edx), &pnx_callee_eax, out_edx);
+    t18 = (*out_edx);
+    eax = t17;
+    edx = t18;
+    *out_edx = edx;
+    return eax;
 L_10029190:;
+    reg_eax = arg1;
     *out_edx = g_104570bc;
-    t7 = g_104570bc;
-    MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)t7, (uintptr_t)g_104570c0, (*out_edx), &pnx_callee_eax, out_edx);
-    t8 = (*out_edx);
-    *out_edx = t8;
-    return;
+    t12 = g_104570bc;
+    t13 = MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)t12, (uintptr_t)g_104570c0, (*out_edx), &pnx_callee_eax, out_edx);
+    t14 = (*out_edx);
+    eax = t13;
+    edx = t14;
+    *out_edx = edx;
+    return eax;
 L_100291a7:;
+    reg_eax = (uintptr_t)g_104570c0;
     *out_edx = in_edx;
-    MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)g_104570bc, (uintptr_t)g_104570c0, (*out_edx), &pnx_callee_eax, out_edx);
-    t6 = (uint32_t)(*out_edx);
-    *out_edx = t6;
-    return;
+    t9 = (uintptr_t)g_104570c0;
+    t10 = MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)g_104570bc, t9, (*out_edx), &pnx_callee_eax, out_edx);
+    t11 = (*out_edx);
+    eax = t10;
+    edx = t11;
+    *out_edx = edx;
+    return eax;
 L_100291bd:;
+    reg_eax = g_104570cc;
     *out_edx = (uintptr_t)g_104570d0;
-    t4 = (uintptr_t)g_104570d0;
-    MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)g_104570cc, t4, (*out_edx), &pnx_callee_eax, out_edx);
-    t5 = (*out_edx);
-    *out_edx = t5;
-    return;
+    t5 = g_104570cc;
+    t6 = (uintptr_t)g_104570d0;
+    t7 = MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)t5, t6, (*out_edx), &pnx_callee_eax, out_edx);
+    t8 = (*out_edx);
+    eax = t7;
+    edx = t8;
+    *out_edx = edx;
+    return eax;
 L_100291d3:;
+    reg_eax = arg1;
     *out_edx = g_104570d4;
     t2 = g_104570d4;
-    MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)t2, (uintptr_t)g_104570d8, (*out_edx), &pnx_callee_eax, out_edx);
-    t3 = (*out_edx);
-    *out_edx = t3;
-    return;
+    t3 = MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)t2, (uintptr_t)g_104570d8, (*out_edx), &pnx_callee_eax, out_edx);
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    *out_edx = edx;
+    return eax;
 L_100291ea:;
+    reg_eax = (uintptr_t)g_104570c8;
     *out_edx = in_edx;
-    MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)g_104570c4, (uintptr_t)g_104570c8, (*out_edx), &pnx_callee_eax, out_edx);
-    t12 = (uint32_t)(*out_edx);
-    *out_edx = t12;
-    return;
+    t22 = (uintptr_t)g_104570c8;
+    t23 = MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)g_104570c4, t22, (*out_edx), &pnx_callee_eax, out_edx);
+    t24 = (*out_edx);
+    eax = t23;
+    edx = t24;
+    *out_edx = edx;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define heap_get_largest_free(a0, a1, a2, a3) heap_get_largest_free((a0), (a1), (uintptr_t *)(uintptr_t)(a3))
+#define heap_get_largest_free(a0, a1, a2, a3) heap_get_largest_free((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))

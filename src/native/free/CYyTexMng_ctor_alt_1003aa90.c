@@ -5,8 +5,8 @@
 void CYyTexMng_ctor_alt(struct o_1003aa90_0 *self)
 {
     XI_ENTER
-    struct o_10001cc0_1 **ecx;
-    struct o_10001cc0_1 **t1;
+    struct o_100013c0_v172 **ecx;
+    struct o_100013c0_v172 **t1;
     t1 = self->f_8;
     self->f_0 = (uintptr_t)c_1032aa90;
     if (t1 != 0)

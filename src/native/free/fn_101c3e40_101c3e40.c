@@ -19,30 +19,33 @@ uint32_t fn_101c3e40(uint32_t pnx_entry, uint32_t arg4, uintptr_t arg1, uintptr_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_220 (*(uintptr_t *)(uintptr_t)(xi_my + (-544)))
-#define l_21c (*(uintptr_t *)(uintptr_t)(xi_my + (-540)))
-#define l_218 (*(uintptr_t *)(uintptr_t)(xi_my + (-536)))
-#define l_214 (*(uintptr_t *)(uintptr_t)(xi_my + (-532)))
-#define l_210 (*(uintptr_t *)(uintptr_t)(xi_my + (-528)))
-#define l_20c (*(uintptr_t *)(uintptr_t)(xi_my + (-524)))
-#define l_208 (*(uint32_t *)(uintptr_t)(xi_my + (-520)))
-#define l_204 (*(uint32_t *)(uintptr_t)(xi_my + (-516)))
+#define l_220 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-544)))
+#define l_21c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-540)))
+#define l_218 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-536)))
+#define l_214 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-532)))
+#define l_210 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-528)))
+#define l_20c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-524)))
+#define l_208 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-520)))
+#define l_204 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-516)))
 #define l_200 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-512)))
 #else
-    uintptr_t l_220;
-    uintptr_t l_21c;
-    uintptr_t l_218;
-    uintptr_t l_214;
-    uintptr_t l_210;
-    uintptr_t l_20c;
-    uint32_t l_208;
-    uint32_t l_204;
+    struct o_10010020_4 l_220;
+    struct o_10010020_4 l_21c;
+    struct o_10010020_4 l_218;
+    struct o_10010020_4 l_214;
+    struct o_10010020_4 l_210;
+    struct o_10010020_4 l_20c;
+    struct o_100013c0_t3 l_208;
+    struct o_100013c0_t3 l_204;
     struct x_YmMcb l_200;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_edx = in_edx;
+    uintptr_t reg_esi = in_esi;
     switch (pnx_entry)
     {
         case 1:
@@ -52,21 +55,25 @@ uint32_t fn_101c3e40(uint32_t pnx_entry, uint32_t arg4, uintptr_t arg1, uintptr_
         default:
             break;
     }
-E_101c3e40:;
-    l_204 = arg4;
-    l_208 = 0x1ffu;
-    l_20c = (uintptr_t)(&l_200);
-    l_210 = arg2;
-    (sqPlayOnlineGetDirectoryName(((void *)(*out_ecx)), in_edx), 0u);
+    l_204.f_0 = arg4;
+    l_208.f_0 = 0x1ffu;
+    l_20c.f_0 = (uintptr_t)(&l_200);
+    l_210.f_0 = arg2;
+    sqPlayOnlineGetDirectoryName(((void *)(*out_ecx)), reg_edx);
 E_101c3e5f:;
-    l_214 = arg1;
-    l_218 = (uintptr_t)(&l_200);
-    l_21c = (uintptr_t)(&g_10350ff8);
-    l_220 = arg3;
-    ((uint32_t)fn_10312031(-548, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg3, (uintptr_t)(&g_10350ff8), in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, arg3, (uintptr_t)(&g_10350ff8)));
+    l_214.f_0 = arg1;
+    l_218.f_0 = (uintptr_t)(&l_200);
+    l_21c.f_0 = (uintptr_t)(&g_10350ff8);
+    l_220.f_0 = arg3;
+    {
+        l_218.f_0 = (uintptr_t)(&l_200);
+        l_214.f_0 = arg1;
+        l_210.f_0 = arg2;
+        pnx_callee_eax = reg_eax;
+        ((uint32_t)fn_10312031(-548, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg3, (uintptr_t)(&g_10350ff8), reg_ebp, reg_edx, reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &reg_edx, &pnx_callee_esi, arg3, (uintptr_t)(&g_10350ff8)));
+    }
 E_101c3e7e:;
     return 1u;
-    return 0u;
 }
 
 #undef fn_10312031

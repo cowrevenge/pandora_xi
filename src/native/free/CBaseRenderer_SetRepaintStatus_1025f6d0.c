@@ -8,11 +8,11 @@ uintptr_t CBaseRenderer_SetRepaintStatus(struct o_1025f6d0_0 *self, uintptr_t ar
     uintptr_t t1;
     uintptr_t t2;
     *out_edx = in_edx;
-    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->f_94));
+    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&self->a_0[4].a_0[5]));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     self->f_b0 = arg1;
-    return XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->f_94));
+    return XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)(&self->a_0[4].a_0[5]));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

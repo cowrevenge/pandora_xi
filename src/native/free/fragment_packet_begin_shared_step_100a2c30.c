@@ -18,20 +18,20 @@ uintptr_t fragment_packet_begin_shared_step(struct o_100a2c30_0 *self, uintptr_t
         goto L_100a2c67;
     }
     edx = ((struct o_100a2c30_1 *)arg1)->f_c;
-    if (((struct o_100a2c30_1 *)arg1)->f_4 != self->f_58)
+    if (((struct o_100a2c30_1 *)arg1)->f_4 != self->f_58_1)
     {
         eax = arg1;
         goto L_100a2c67;
     }
     edx = (edx & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_4;
-    ebx = ((uint32_t)in_ebx & 0xffffff00u) | self->f_58;
-    if (((struct o_100a2c30_1 *)arg1)->f_6 != self->f_5a)
+    ebx = ((uint32_t)in_ebx & 0xffffff00u) | self->f_58_1;
+    if (((struct o_100a2c30_1 *)arg1)->f_6 != self->f_5a_1)
     {
         eax = arg1;
         goto L_100a2c67;
     }
     edx = (edx & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_6;
-    if (((struct o_100a2c30_1 *)arg1)->f_7 != self->f_5b)
+    if (((struct o_100a2c30_1 *)arg1)->f_7 != self->f_5b_1)
     {
         eax = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_7;
         goto L_100a2c67;

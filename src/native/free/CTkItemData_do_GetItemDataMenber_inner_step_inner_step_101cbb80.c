@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkItemData_do_GetItemDataMenber_inner_step_inner_step_101cbb80.h"
 
-uint32_t CTkItemData_do_GetItemDataMenber_inner_step_inner_step(struct o_101cbb80_0 *arg1, uint32_t arg2)
+uintptr_t CTkItemData_do_GetItemDataMenber_inner_step_inner_step(struct o_101cbb80_0 *arg1, uintptr_t arg2)
 {
     uint32_t t1;
     if (arg1 == 0)
@@ -21,4 +21,4 @@ L_101cbbd7:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkItemData_do_GetItemDataMenber_inner_step_inner_step(a0, a1) CTkItemData_do_GetItemDataMenber_inner_step_inner_step((struct o_101cbb80_0 *)(uintptr_t)(a0), (a1))
+#define CTkItemData_do_GetItemDataMenber_inner_step_inner_step(a0, a1) ((uint32_t)(uintptr_t)CTkItemData_do_GetItemDataMenber_inner_step_inner_step((struct o_101cbb80_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

@@ -5,20 +5,25 @@
 
 void FsMacroEditor_ctor(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_edx = 0u;
-    *out_eax = param_1;
-    if (param_1 == 1)
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (param_1 == 1u)
     {
-        *out_eax = (CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), g_106627ac->f_8, 0, (*out_edx), &pnx_callee_edx), 0u);
+        goto L_101a6122;
     }
-    else
+    if (param_1 != 2u)
     {
-        if (param_1 == 2)
-        {
-            *out_eax = (CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), g_106627b0->f_8, 0, (*out_edx), &pnx_callee_edx), 0u);
-            return;
-        }
+        goto L_101a6138;
     }
+    t1 = g_106627b0->f_8;
+    CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t1, 0u, in_edx, out_edx);
+    return;
+L_101a6122:;
+    t2 = g_106627ac->f_8;
+    CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t2, 0u, (uintptr_t)g_106627ac, out_edx);
+L_101a6138:;
     return;
 }
 

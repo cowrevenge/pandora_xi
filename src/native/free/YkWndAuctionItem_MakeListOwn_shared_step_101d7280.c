@@ -27,8 +27,7 @@ L_101d7290:;
 L_101d72a5:;
     return 0u;
 L_101d72a8:;
-    return (uint32_t)((uint32_t)((uint32_t)((int16_t)((struct o_1037ed6a *)((unsigned char *)&g_1037ed68.f_0 + 2))->a_0[(int32_t)ecx].f_0)));
-    return eax;
+    return (uint32_t)((int16_t)((struct o_1037ed6a *)((unsigned char *)&g_1037ed68.f_0 + 2))->a_0[(int32_t)ecx].f_0);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -6,10 +6,11 @@
 
 uintptr_t TextInputFiles_RunPairB(uint32_t pnx_entry, void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t eax = in_eax;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
-    uint32_t t1;
+    uintptr_t edx;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     switch (pnx_entry)
@@ -27,19 +28,18 @@ uintptr_t TextInputFiles_RunPairB(uint32_t pnx_entry, void *self, uintptr_t in_e
         default:
             break;
     }
-E_1019c4f0:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqPolconSetNonOperationTimeEnable(((void *)(*out_ecx)), edx), 0u);
+    t1 = sqPolconSetNonOperationTimeEnable(((void *)(*out_ecx)), (*out_edx));
     t2 = (uintptr_t)((void *)(*out_ecx));
     t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
 E_1019c4f7:;
-    (sqPolconSetNonOperationFunc(((void *)(*out_ecx)), edx), 0u);
+    sqPolconSetNonOperationFunc(((void *)(*out_ecx)), (*out_edx));
 E_1019c500:;
-    return eax;
+    return reg_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -9,8 +9,8 @@ uint32_t SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_a(uin
     uintptr_t edx;
     uintptr_t esi;
     uint32_t t1;
-    arg1->f_4 = (uint16_t)((struct o_101e26b0_0 *)self)->f_6;
-    arg1->f_6 = (uint16_t)(((struct o_101e26b0_0 *)self)->f_8 & 0x7fffu);
+    arg1->f_4 = (uint16_t)((struct o_101e26b0_0 *)self)->f_6_2;
+    arg1->f_6 = (uint16_t)(((struct o_101e26b0_0 *)self)->f_8_2 & 0x7fffu);
     eax = 0u;
     ecx = self;
     edx = self + 0xau;

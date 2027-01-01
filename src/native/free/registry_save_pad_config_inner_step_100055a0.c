@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "registry_save_pad_config_inner_step_100055a0.h"
 
-void registry_save_pad_config_inner_step(uint32_t arg4, uintptr_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uintptr_t in_edi, uint32_t in_esi)
+void registry_save_pad_config_inner_step(uint32_t arg4, uintptr_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_esi)
 {
-    uintptr_t l_8;
-    uint32_t l_4;
-    struct o_10001e70_v183 a_4;
-    *(uint32_t *)((unsigned char *)&a_4 + 0) = arg1;
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
+    struct o_10001e70_v187 a_4;
+    a_4.f_0_4 = arg1;
     uint32_t af;
     uint32_t cf;
     uint32_t ecx;
@@ -17,8 +17,8 @@ void registry_save_pad_config_inner_step(uint32_t arg4, uintptr_t arg5, uint32_t
     uint32_t pf;
     uint32_t sf;
     uint32_t zf;
-    l_4 = in_esi;
-    l_8 = in_edi;
+    l_4.f_0 = in_esi;
+    l_8.f_0 = in_edi;
     esi = (uintptr_t)(&g_10455b10);
     edi = (uintptr_t)(&a_4);
     ecx = 4u;
@@ -64,4 +64,4 @@ void registry_save_pad_config_inner_step(uint32_t arg4, uintptr_t arg5, uint32_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define registry_save_pad_config_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8) registry_save_pad_config_inner_step((a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7))
+#define registry_save_pad_config_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8) registry_save_pad_config_inner_step((a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7))

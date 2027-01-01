@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t VCalibrate2_fn_1017ac40(struct o_1017ac40_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t *out_edx);
+uint32_t VCalibrate2_fn_1017ac40(struct o_1017ac40_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define VCalibrate2_fn_1017ac40(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)VCalibrate2_fn_1017ac40((struct o_1017ac40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define VCalibrate2_fn_1017ac40(a0, a1, a2, a3, a4) VCalibrate2_fn_1017ac40((struct o_1017ac40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))
 #endif

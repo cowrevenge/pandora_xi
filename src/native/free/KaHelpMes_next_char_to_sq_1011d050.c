@@ -17,7 +17,7 @@ uintptr_t KaHelpMes_next_char_to_sq(uintptr_t self, uintptr_t *arg1, uintptr_t i
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
-    uintptr_t t8;
+    uint32_t t8;
     *out_ecx = self;
     *out_edx = in_edx;
     t1 = *arg1;
@@ -26,14 +26,13 @@ uintptr_t KaHelpMes_next_char_to_sq(uintptr_t self, uintptr_t *arg1, uintptr_t i
     t4 = (*out_edx);
     if (((uint8_t)t2) == 0u)
     {
-        eax = t2;
         ecx = t3;
         edx = t4;
         goto L_1011d072;
     }
     eax = t2;
     t5 = (*arg1) + 1u;
-    t6 = ((struct o_1007a150_t3 *)(*arg1))->f_0_1;
+    t6 = ((struct o_10114750_2 *)(*arg1))->f_0_1;
     *arg1 = t5;
     return ((((uint32_t)eax) & 0xffff0000u) | t6) - 0x20u;
 L_1011d072:;

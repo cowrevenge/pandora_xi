@@ -1,26 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a4e30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a4e30 */
+#define XI_TYPED
 #include "FsMacroEditTwo_dtor_101a4e30.h"
 #include "CTkObject_dtor_10126330.h"
 
-void FsMacroEditTwo_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void FsMacroEditTwo_dtor(struct o_101a4e30_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+    uintptr_t eax;
+    struct o_101a37a0_v0 *ecx;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    struct o_101a37a0_v0 *t1;
+    struct o_100013c0_t3 *t2;
+    uintptr_t t3;
     uint32_t t4;
-    xi_st32(self + (0), (uint32_t)(0x10337418u));
-    xi_st32(self + (20), (uint32_t)(0x10337410u));
-    xi_st32(self + (28), (uint32_t)(0x1033740cu));
-    xi_st32(self + (28), (uint32_t)(0x10337364u));
-    t1 = xi_ld32(self + (24));
-    xi_st32(self + (20), (uint32_t)(0x10337368u));
-    if (t1 == 0u)
+    self->f_0 = (struct o_100013c0_v172 *)c_10337418;
+    self->f_14 = (uintptr_t)c_10337410;
+    self->f_1c = (uintptr_t)c_1033740c;
+    self->f_1c = (uintptr_t)c_10337364;
+    t1 = self->f_18;
+    self->f_14 = (uintptr_t)c_10337368;
+    if (t1 == 0)
     {
         eax = in_eax;
         edx = in_edx;
@@ -28,18 +27,19 @@ uint32_t eax;
     else
     {
         ecx = t1;
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        *out_eax = (uintptr_t)ecx->f_0;
         *out_edx = in_edx;
-        t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        t4 = (*out_edx);
+        t2 = ecx->f_0;
+        t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t4 = (uint32_t)(*out_edx);
         eax = t3;
         edx = t4;
     }
-    xi_st32(self + (0), (uint32_t)(0x10333360u));
-    pnx_esp = pnx_sp0_src - 0x4u;
+    self->f_0 = (struct o_100013c0_v172 *)c_10333360;
     *out_edx = edx;
-    CTkObject_dtor(); return;
+    *out_eax = CTkObject_dtor();
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMacroEditTwo_dtor(a0, a1, a2, a3, a4, a5) (XI_SP(a3) FsMacroEditTwo_dtor((struct o_101a4e30_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

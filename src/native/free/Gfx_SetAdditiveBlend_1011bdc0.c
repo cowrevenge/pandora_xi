@@ -1,44 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011bdc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011bdc0 */
+#define XI_TYPED
 #include "Gfx_SetAdditiveBlend_1011bdc0.h"
 
-uint32_t Gfx_SetAdditiveBlend(uint32_t pnx_entry, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t Gfx_SetAdditiveBlend(uint32_t pnx_entry, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    ;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     switch (pnx_entry)
     {
-    case 0x1011bdd5u: eax = (*out_eax); edx = (*out_edx); goto E_1011bdd5;
-    case 0x1011bdebu: eax = (*out_eax); edx = (*out_edx); goto E_1011bdeb;
-    case 0x1011be01u: eax = (*out_eax); edx = (*out_edx); goto E_1011be01;
-    default: break;
+        case 1:
+            eax = (*out_eax);
+            edx = (*out_edx);
+            goto E_1011bdd5;
+        case 2:
+            eax = (*out_eax);
+            edx = (*out_edx);
+            goto E_1011bdeb;
+        case 3:
+            eax = (*out_eax);
+            edx = (*out_edx);
+            goto E_1011be01;
+        default:
+            break;
     }
-E_1011bdc0:
-    t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), (uint32_t)(uintptr_t)(t1), 0x1bu, 1u);
-E_1011bdd5:
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), (uint32_t)(uintptr_t)(t2), 0x13u, 2u);
-E_1011bdeb:
-    t3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
+    t1 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t1)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0x1bu, (uintptr_t)1u);
+E_1011bdd5:;
+    t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t2)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)0x13u, (uintptr_t)2u);
+E_1011bdeb:;
+    t3 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_eax = t3;
-    *out_edx = (XI_GLOBAL(uint32_t, 0x1045666cu));
-    t4 = (XI_GLOBAL(uint32_t, 0x1045666cu));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (0))), (uint32_t)(uintptr_t)(t3), 0x14u, 2u);
+    *out_edx = g_1045666c;
+    t4 = g_1045666c;
+    t5 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t3)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t3)), (uintptr_t)0u, 3u, (uintptr_t)t3, (uintptr_t)0x14u, (uintptr_t)2u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
-E_1011be01:
+E_1011be01:;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Gfx_SetAdditiveBlend(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) Gfx_SetAdditiveBlend(((a0) == 0x1011bdd5u ? 1u : (a0) == 0x1011bdebu ? 2u : (a0) == 0x1011be01u ? 3u : 0u), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

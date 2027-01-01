@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 
-uintptr_t YmCameraManager_fn_100274b0(struct o_1001e6d0_1 *arg1, uintptr_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t YmCameraManager_fn_100274b0(struct o_1001e6d0_1 *arg1, uintptr_t in_eax, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -17,13 +17,13 @@ uintptr_t YmCameraManager_fn_100274b0(struct o_1001e6d0_1 *arg1, uintptr_t in_ea
     d3 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg1->f_0) * ((double)arg1->f_0)) + xi_fr(pnx_fcw, d1 * d1)) + xi_fr(pnx_fcw, d2 * d2))));
     if (d3 == ((double)g_103295d8))
     {
-        eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d3, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
+        eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d3, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx));
         x0 = d3;
         x0 = (double)g_1032a4cc;
     }
     else
     {
-        eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d3, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
+        eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d3, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx));
         x0 = d3;
         x0 = xi_fr(pnx_fcw, ((double)g_1032961c) / x0);
     }
@@ -37,4 +37,4 @@ uintptr_t YmCameraManager_fn_100274b0(struct o_1001e6d0_1 *arg1, uintptr_t in_ea
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmCameraManager_fn_100274b0(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5)))
+#define YmCameraManager_fn_100274b0(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5)))

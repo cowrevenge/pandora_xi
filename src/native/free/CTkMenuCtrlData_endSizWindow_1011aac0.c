@@ -18,11 +18,16 @@ uintptr_t CTkMenuCtrlData_endSizWindow(uintptr_t in_eax, uintptr_t in_edi, uintp
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_ecx = g_1045666c;
-    return KO_MapLocation_fn_10009dc0(-8, 0x0u, (*out_ecx), (uintptr_t)((&g_104e1958.a_0[0].f_218)), (uintptr_t)((&g_104e1958.a_0[0].f_218)), in_edi, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    {
+        pnx_callee_eax = reg_eax;
+        KO_MapLocation_fn_10009dc0(-8, 0x0u, g_1045666c, (uintptr_t)(((struct o_104e1b70 *)&g_104e1958.a_0[0].p_218)), 0u, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, &pnx_callee_esi);
+    }
+    return reg_eax;
 }
 
 #undef KO_MapLocation_fn_10009dc0

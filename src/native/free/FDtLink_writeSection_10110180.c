@@ -20,7 +20,7 @@ uint32_t FDtLink_writeSection(struct o_10110180_0 *self, void *arg1, uintptr_t *
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    t1 = self->a_0[1].a_0[0].f_0;
+    t1 = self->f_4;
     (XI_AT(-32) FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810((uintptr_t)(&g_1036bf2c), t1, arg1, 1u, (uintptr_t)(&g_1036bf24), 0u, 0u, (uint32_t)(*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     if (self->f_8 != 1u)
     {

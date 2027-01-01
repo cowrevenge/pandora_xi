@@ -1,15 +1,18 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10068500 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10068500.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_value_assign_float_10068500.h"
 #include "ScriptMacro_AssignTyped_10068590.h"
 
-void script_value_assign_float(uintptr_t *in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void script_value_assign_float(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_edx = 0u;
-    (XI_AT(-12) ScriptMacro_AssignTyped((struct o_100683d0_0 *)((struct o_100556e0_1 *)(*out_ecx)), in_eax, 2u, (uintptr_t)in_eax, (*out_edx), &pnx_callee_edx));
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t reg_eax = in_eax;
+    uint32_t in0_ecx = (*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(2u));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    ScriptMacro_AssignTyped(XI_CAST(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 2u, reg_eax, in_edx, (pnx_sp0_src - 0xcu), out_edx);
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define script_value_assign_float(a0, a1, a2, a3) (XI_SP(a1) script_value_assign_float((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

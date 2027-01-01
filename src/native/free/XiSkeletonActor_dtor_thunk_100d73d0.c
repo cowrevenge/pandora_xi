@@ -1,22 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d73d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d73d0 */
+#define XI_TYPED
 #include "XiSkeletonActor_dtor_thunk_100d73d0.h"
 #include "XiSkeletonActor_dtor_100c5c00.h"
 
-uint32_t XiSkeletonActor_dtor_thunk(uint32_t *param_1, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t XiSkeletonActor_dtor_thunk(struct o_100ab290_0 *param_1, struct o_10054360_0 **in_eax, uint32_t in_edi, uint32_t in_esi, uintptr_t in_fswx, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x103313e8u);
-;
-      return (uint32_t)((XiSkeletonActor_dtor(0u, (*out_ecx), (*out_ecx), in_edi, (*out_edx), in_esi, in_fswx, in_pf, in_sf, in_zf, in_edi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax));
-      return 0u;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = (uintptr_t)in_eax;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    param_1->f_0 = (struct o_100d4560_v312 *)c_103313e8;
+    {
+        pnx_callee_eax = (uintptr_t)in_eax;
+        reg_eax = ((XI_AT(0) XiSkeletonActor_dtor(0u, (struct o_100c5c00_1 *)param_1, reg_ebx, reg_edi, in_edx, reg_esi, in_fswx, in_pf, in_sf, in_zf, (struct o_10054360_0 *)reg_edi, (struct o_100c5c00_1 *)reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    }
+    return reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_dtor_thunk(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) XiSkeletonActor_dtor_thunk((struct o_100ab290_0 *)(uintptr_t)(a0), (struct o_10054360_0 **)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

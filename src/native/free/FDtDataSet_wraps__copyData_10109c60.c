@@ -26,7 +26,7 @@ extern uintptr_t GNString__copyData(uintptr_t, uintptr_t, uintptr_t, uintptr_t, 
 extern uintptr_t FDtDataSet_do__copyData(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FDtDataSet_do__copyData(sp, ...) (FDtDataSet_do__copyData)(__VA_ARGS__)
 #endif
-void FDtDataSet_wraps__copyData(struct o_10109570_0 *param_1, struct o_10109c60_1 *param_2, uint32_t param_3, uintptr_t param_4, uintptr_t param_5, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
+void FDtDataSet_wraps__copyData(struct o_10109c60_0 *param_1, uintptr_t *param_2, uint32_t param_3, uintptr_t param_4, uint32_t param_5, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -41,7 +41,7 @@ void FDtDataSet_wraps__copyData(struct o_10109570_0 *param_1, struct o_10109c60_
     }
     else
     {
-        uVar1 = (uintptr_t)param_1->f_4->f_4;
+        uVar1 = param_1->f_4->f_4;
     }
     *out_eax = GNString__copyData(-12, param_4, uVar1, 0u, (*out_eax), in_ebx, (*out_edx), out_eax, &pnx_callee_ecx, out_edx);
     *out_eax = FDtDataSet_do__copyData(-20, 0x0u, param_4, (uintptr_t)param_2, param_3, param_5, param_5, in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
@@ -52,4 +52,4 @@ void FDtDataSet_wraps__copyData(struct o_10109570_0 *param_1, struct o_10109c60_
 #undef FDtDataSet_do__copyData
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtDataSet_wraps__copyData(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a9) FDtDataSet_wraps__copyData((struct o_10109570_0 *)(uintptr_t)(a0), (struct o_10109c60_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define FDtDataSet_wraps__copyData(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a9) FDtDataSet_wraps__copyData((struct o_10109c60_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

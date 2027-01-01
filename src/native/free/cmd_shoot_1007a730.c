@@ -16,7 +16,7 @@
 extern uintptr_t SeekIdByString(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define SeekIdByString(sp, ...) (SeekIdByString)(__VA_ARGS__)
 #endif
-uint32_t cmd_shoot(uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t cmd_shoot(uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,6 +24,11 @@ uint32_t cmd_shoot(uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
@@ -39,11 +44,14 @@ uint32_t cmd_shoot(uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in
     uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
+    t1 = ((struct o_10078260_v92 *)g_103551e0)->f_4;
     *out_ecx = t1;
     *out_edx = in_edx;
     t2 = g_103551e0;
-    t3 = SeekIdByString(-24, 0x0u, (*out_ecx), 0u, t1, 0u, 0u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t1, 0u, 0u, 0u);
+    {
+        pnx_callee_eax = t2;
+        t3 = SeekIdByString(-24, 0x0u, (*out_ecx), 0u, t1, 0u, 0u, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, reg_edi, reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t1, 0u, 0u, 0u);
+    }
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != 0)
@@ -65,24 +73,26 @@ L_1007a756:;
     }
     eax = ((uint32_t)eax & 0xffffff00u) | g_1047d498;
     *out_edx = edx;
-    ((XI_AT(-12) TargetMenu_SetValues3_wrapper(1u, 1u, 0u, 0u, 0u)), 0u);
+    (XI_AT(-12) TargetMenu_SetValues3_wrapper(eax, 1u, 1u >> 8, 1u >> 16, 1u >> 24));
     t6 = (*out_edx);
     *out_edx = t6;
     return -arg3;
 L_1007a771:;
     *out_ecx = ecx;
-    ((XI_AT(-12) TargetMenu_SetValues3_wrapper(0xffffffffu, 0xffffffffu, 0u, 0u, 0u)), 0u);
+    (XI_AT(-12) TargetMenu_SetValues3_wrapper(eax, 0xffffffffu, 0xffffffffu >> 8, 0xffffffffu >> 16, 0xffffffffu >> 24));
     t7 = (*out_ecx);
-    t8 = ((struct o_1007a150_v29 *)esi)->f_4;
+    t8 = ((struct o_100037d0_3 *)esi)->f_4;
     *out_edx = t8;
-    (send_0x01A_action_wrapper(((struct o_1007a150_v29 *)esi)->f_0, t8, 0x10u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        ((XI_AT(-32) send_0x01A_action_wrapper(((struct o_100037d0_3 *)esi)->f_0, t8, 0x10u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t9 = (uint32_t)(*out_edx);
     *out_edx = t9;
     return arg3;
-    return (uint32_t)eax;
 }
 
 #undef SeekIdByString
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_shoot(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a13) cmd_shoot((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define cmd_shoot(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a13) cmd_shoot((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

@@ -43,7 +43,7 @@ L_102a83c7:;
         case 0:
             goto L_102a845a;
         default:
-            XI_TRAP(0x2a83ccu, "switch");
+            XI_TRAP(0u, "switch");
     }
     return 0;
 L_102a83d3:;

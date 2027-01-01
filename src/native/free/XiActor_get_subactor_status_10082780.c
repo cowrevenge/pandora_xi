@@ -4,7 +4,7 @@
 
 void XiActor_get_subactor_status(struct o_10082780_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->a_34[28];
+    *out_eax = param_1->f_a4;
     return;
 }
 

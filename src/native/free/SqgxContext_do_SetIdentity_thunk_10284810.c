@@ -1,44 +1,58 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10284810.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10284810 */
+#define XI_TYPED
 #include "SqgxContext_do_SetIdentity_thunk_10284810.h"
-#include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 
-uint32_t SqgxContext_do_SetIdentity_thunk(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: SqMatrixConnect_SetIdentity */
+#ifdef XI_JUDGE32
+#include "SqMatrixConnect_SetIdentity_1027ebf0.h"
+#define SqMatrixConnect_SetIdentity(a0, a1, a2, a3) (SqMatrixConnect_SetIdentity)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void SqMatrixConnect_SetIdentity(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uint32_t SqgxContext_do_SetIdentity_thunk(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    t1 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x188u;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    t1 = g_1099d200 + 0x188u;
     *out_eax = t1;
     *out_edx = in_edx;
-    t2 = (SqMatrixConnect_SetIdentity(t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    {
+        pnx_callee_eax = (*out_eax);
+        t2 = (SqMatrixConnect_SetIdentity(t1, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
     t3 = (*out_edx);
-    t4 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x1c8u;
+    t4 = g_1099d200 + 0x1c8u;
     *out_ecx = t4;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (SqMatrixConnect_SetIdentity(t4, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    {
+        pnx_callee_eax = (*out_eax);
+        t5 = (SqMatrixConnect_SetIdentity(t4, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
     t6 = (*out_ecx);
-    t7 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x2ecu;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    SqMatrixConnect_SetIdentity(t7, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (808), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (792), (uint32_t)(0xbf800000u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (1868), (uint32_t)(0x3f800000u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (1872), (uint32_t)(0x3f800000u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (688), (uint32_t)(0x44200000u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (692), (uint32_t)(0x43f00000u));
-    t8 = (XI_GLOBAL(uint32_t, 0x1099d200u));
-    xi_st32(XI_PTR(unsigned char *, t8) + (732), (uint32_t)(0x3f800000u));
+    t7 = g_1099d200 + 0x2ecu;
+    {
+        pnx_callee_eax = (*out_eax);
+        (SqMatrixConnect_SetIdentity(t7, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
+    ((struct o_1024d2e0_v104 *)g_1099d200)->f_328 = 0u;
+    ((struct o_1024d2e0_v104 *)g_1099d200)->f_318 = 0xbf800000u;
+    *(uint32_t *)&((struct o_1024d2e0_v104 *)g_1099d200)->a_72c[8] = 0x3f800000u;
+    *(uint32_t *)&((struct o_1024d2e0_v104 *)g_1099d200)->a_72c[9] = 0x3f800000u;
+    *(uint32_t *)&((struct o_1024d2e0_v104 *)g_1099d200)->f_2b0 = 0x44200000u;
+    *(uint32_t *)&((struct o_1024d2e0_v104 *)g_1099d200)->f_2b4 = 0x43f00000u;
+    t8 = g_1099d200;
+    *(uint32_t *)&((struct o_1024d2e0_v104 *)t8)->f_2dc = 0x3f800000u;
     *out_edx = t8;
     return 0x3f800000u;
 }
+
+#undef SqMatrixConnect_SetIdentity
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqgxContext_do_SetIdentity_thunk(a0, a1, a2, a3, a4) SqgxContext_do_SetIdentity_thunk((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

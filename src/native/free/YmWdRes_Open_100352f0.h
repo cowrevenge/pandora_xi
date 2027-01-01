@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmWdRes_Open(struct o_100352f0_0 *param_1, uint32_t *in_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx);
+void YmWdRes_Open(struct o_100352f0_0 *param_1, struct o_100013c0_t3 *in_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmWdRes_Open(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YmWdRes_Open((struct o_100352f0_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YmWdRes_Open(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YmWdRes_Open((struct o_100352f0_0 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
 #endif

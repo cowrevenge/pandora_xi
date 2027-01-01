@@ -4,7 +4,7 @@
 
 void CXiControlActor_IsControlLock(struct o_100a46c0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->a_34[50];
+    *out_eax = param_1->f_fc;
     return;
 }
 

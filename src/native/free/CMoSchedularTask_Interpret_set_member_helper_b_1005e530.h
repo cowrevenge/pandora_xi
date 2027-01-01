@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CMoSchedularTask_Interpret_set_member_helper_b(struct o_100574a0_v132 *param_1, uint32_t param_2);
+void CMoSchedularTask_Interpret_set_member_helper_b(struct o_100574a0_v130 *param_1, uint32_t param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CMoSchedularTask_Interpret_set_member_helper_b(a0, a1) CMoSchedularTask_Interpret_set_member_helper_b((struct o_100574a0_v132 *)(uintptr_t)(a0), (a1))
+#define CMoSchedularTask_Interpret_set_member_helper_b(a0, a1) CMoSchedularTask_Interpret_set_member_helper_b((struct o_100574a0_v130 *)(uintptr_t)(a0), (a1))
 #endif

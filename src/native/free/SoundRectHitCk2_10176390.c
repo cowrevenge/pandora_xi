@@ -6,53 +6,53 @@
 #ifdef XI_JUDGE32
 #include "KO_Rid_HitCheckAndReturnPtr_101768a0.h"
 #ifdef XI_STACK
-#define KO_Rid_HitCheckAndReturnPtr(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(KO_Rid_HitCheckAndReturnPtr)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (a9), (a10), (a11)))
+#define KO_Rid_HitCheckAndReturnPtr(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(KO_Rid_HitCheckAndReturnPtr)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (a9), (a10), (a11)))
 #else
-#define KO_Rid_HitCheckAndReturnPtr(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(KO_Rid_HitCheckAndReturnPtr)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (a9), (a10), (a11)))
+#define KO_Rid_HitCheckAndReturnPtr(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(KO_Rid_HitCheckAndReturnPtr)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a9), (a10), (a11)))
 #endif
 #else
-extern uintptr_t KO_Rid_HitCheckAndReturnPtr(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, ...);
+extern uintptr_t KO_Rid_HitCheckAndReturnPtr(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
 #define KO_Rid_HitCheckAndReturnPtr(sp, ...) (KO_Rid_HitCheckAndReturnPtr)(__VA_ARGS__)
 #endif
-uint32_t SoundRectHitCk2(void *self, struct o_1016cc50_5 *arg1, struct o_1016cc50_5 *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t SoundRectHitCk2(void *self, struct o_100c4c20_v7 *arg1, struct o_100c4c20_v7 *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(uintptr_t *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(uint32_t *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(uint32_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(uintptr_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_101d5140_v275 *)(uintptr_t)(xi_my + (-60)))
-#define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
-#define l_20 (*(float *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(float *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(float *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10036c70_13 *)(uintptr_t)(xi_my + (-12)))
+#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_1006bb60_0 *)(uintptr_t)(xi_my + (-60)))
+#define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
+#define l_20 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_101768a0_v76 *)(uintptr_t)(xi_my + (-12)))
 #else
-    uintptr_t l_5c;
-    uintptr_t l_58;
-    uintptr_t l_54;
-    uint32_t l_50;
-    uint32_t l_4c;
-    uint32_t l_48;
-    uint32_t l_44;
-    uintptr_t l_40;
-    struct o_101d5140_v275 l_3c;
-    uint32_t l_30;
-    uint32_t l_2c;
-    uint32_t l_28;
-    float l_20;
-    float l_1c;
-    float l_14;
-    float l_10;
-    struct o_10036c70_13 l_c;
+    struct o_10010020_4 l_5c;
+    struct o_10010020_4 l_58;
+    struct o_10010020_4 l_54;
+    struct o_100013c0_t3 l_50;
+    struct o_100013c0_t3 l_4c;
+    struct o_100013c0_t3 l_48;
+    struct o_100013c0_t3 l_44;
+    struct o_10010020_4 l_40;
+    struct o_1006bb60_0 l_3c;
+    struct o_100013c0_t3 l_30;
+    struct o_100013c0_t3 l_2c;
+    struct o_100013c0_t3 l_28;
+    struct o_10014390_v713 l_20;
+    struct o_10014390_v713 l_1c;
+    struct o_10014390_v713 l_14;
+    struct o_10014390_v713 l_10;
+    struct o_101768a0_v76 l_c;
 #endif
     double d10;
     double d11;
@@ -86,11 +86,11 @@ uint32_t SoundRectHitCk2(void *self, struct o_1016cc50_5 *arg1, struct o_1016cc5
     uint32_t t4;
     double x0;
     double x1;
-    l_44 = in_ebx;
-    l_48 = in_ebp;
-    l_4c = in_esi;
-    l_50 = in_edi;
-    l_40 = (uintptr_t)self;
+    l_44.f_0 = in_ebx;
+    l_48.f_0 = in_ebp;
+    l_4c.f_0 = in_esi;
+    l_50.f_0 = in_edi;
+    l_40.f_0 = (uintptr_t)self;
     if (g_10621a10 == 0u)
     {
         eax = g_10621a10;
@@ -99,20 +99,20 @@ uint32_t SoundRectHitCk2(void *self, struct o_1016cc50_5 *arg1, struct o_1016cc5
     }
     l_3c.f_0 = arg1->f_0;
     t1 = arg1->f_8;
-    *((uint32_t *)&l_3c.p_8) = t1;
+    ((struct o_100013c0_t3 *)&l_3c.p_8)->f_0 = t1;
     t2 = arg1->f_4;
-    *((uint32_t *)&l_3c.p_4) = t2;
-    l_30 = arg2->f_0;
+    ((struct o_100013c0_t3 *)&l_3c.p_4)->f_0 = t2;
+    l_30.f_0 = arg2->f_0;
     t3 = arg2->f_4;
-    l_2c = t3;
+    l_2c.f_0 = t3;
     t4 = arg2->f_8;
-    l_28 = t4;
+    l_28.f_0 = t4;
     d5 = (double)((float)xi_fr(pnx_fcw, cow_bits2f(arg2->f_0) - cow_bits2f(arg1->f_0)));
     l_c.f_0 = (float)((float)d5);
     d6 = (double)((float)xi_fr(pnx_fcw, cow_bits2f(t3) - cow_bits2f(t2)));
-    *((float *)&l_c.p_4) = (float)((float)d6);
+    ((struct o_10014390_v713 *)&l_c.p_4)->f_0 = (float)((float)d6);
     d7 = (double)((float)xi_fr(pnx_fcw, cow_bits2f(t4) - cow_bits2f(t1)));
-    *((float *)&l_c.p_8) = (float)((float)d7);
+    ((struct o_10014390_v713 *)&l_c.p_8)->f_0 = (float)((float)d7);
     if (g_10621a08 == 0)
     {
         eax = t4;
@@ -137,33 +137,33 @@ L_1017640a:;
     ebp = 0u;
     esi = (uintptr_t)((struct o_101747f0_v0 *)ebx)->f_c;
 L_1017641a:;
-    if (((struct o_101747f0_v5 *)esi)->f_40_1 == 0x53u)
+    if (((struct o_10173c10_v93 *)esi)->f_40_1 == 0x53u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_101747f0_v5 *)esi)->f_40_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10173c10_v93 *)esi)->f_40_1;
         goto L_10176429;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_101747f0_v5 *)esi)->f_40_1;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10173c10_v93 *)esi)->f_40_1;
     if (((uint8_t)((uint32_t)eax)) != 0x73u)
     {
         goto L_101765e8;
     }
 L_10176429:;
-    d8 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_3c) * ((double)((struct o_101747f0_v5 *)esi)->f_4)) + xi_fr(pnx_fcw, cow_bits2f(loc_34) * ((double)((struct o_101747f0_v5 *)esi)->f_24))) + xi_fr(pnx_fcw, cow_bits2f(loc_38) * ((double)((struct o_101747f0_v5 *)esi)->f_14))) + ((double)((struct o_101747f0_v5 *)esi)->f_34)));
-    l_14 = (float)((float)d8);
-    d9 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_3c) * ((double)((struct o_101747f0_v5 *)esi)->f_8)) + xi_fr(pnx_fcw, cow_bits2f(loc_34) * ((double)((struct o_101747f0_v5 *)esi)->f_28))) + xi_fr(pnx_fcw, cow_bits2f(loc_38) * ((double)((struct o_101747f0_v5 *)esi)->f_18))) + ((double)((struct o_101747f0_v5 *)esi)->f_38)));
-    l_10 = (float)((float)d9);
-    d10 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_30) * ((double)((struct o_101747f0_v5 *)esi)->f_4)) + xi_fr(pnx_fcw, cow_bits2f(loc_28) * ((double)((struct o_101747f0_v5 *)esi)->f_24))) + xi_fr(pnx_fcw, cow_bits2f(loc_2c) * ((double)((struct o_101747f0_v5 *)esi)->f_14))) + ((double)((struct o_101747f0_v5 *)esi)->f_34)));
-    l_20 = (float)((float)d10);
-    d11 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_30) * ((double)((struct o_101747f0_v5 *)esi)->f_8)) + xi_fr(pnx_fcw, cow_bits2f(loc_28) * ((double)((struct o_101747f0_v5 *)esi)->f_28))) + xi_fr(pnx_fcw, cow_bits2f(loc_2c) * ((double)((struct o_101747f0_v5 *)esi)->f_18))) + ((double)((struct o_101747f0_v5 *)esi)->f_38)));
-    l_1c = (float)((float)d11);
-    d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_30) * ((double)((struct o_101747f0_v5 *)esi)->f_0)) + xi_fr(pnx_fcw, cow_bits2f(loc_28) * ((double)((struct o_101747f0_v5 *)esi)->f_20))) + xi_fr(pnx_fcw, cow_bits2f(loc_2c) * ((double)((struct o_101747f0_v5 *)esi)->f_10))) + ((double)((struct o_101747f0_v5 *)esi)->f_30));
+    d8 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_3c) * ((double)((struct o_10173c10_v93 *)esi)->f_4)) + xi_fr(pnx_fcw, cow_bits2f(loc_34) * ((double)((struct o_10173c10_v93 *)esi)->f_24))) + xi_fr(pnx_fcw, cow_bits2f(loc_38) * ((double)((struct o_10173c10_v93 *)esi)->f_14))) + ((double)((struct o_10173c10_v93 *)esi)->f_34)));
+    l_14.f_0 = (float)((float)d8);
+    d9 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_3c) * ((double)((struct o_10173c10_v93 *)esi)->f_8)) + xi_fr(pnx_fcw, cow_bits2f(loc_34) * ((double)((struct o_10173c10_v93 *)esi)->f_28))) + xi_fr(pnx_fcw, cow_bits2f(loc_38) * ((double)((struct o_10173c10_v93 *)esi)->f_18))) + ((double)((struct o_10173c10_v93 *)esi)->f_38)));
+    l_10.f_0 = (float)((float)d9);
+    d10 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_30) * ((double)((struct o_10173c10_v93 *)esi)->f_4)) + xi_fr(pnx_fcw, cow_bits2f(loc_28) * ((double)((struct o_10173c10_v93 *)esi)->f_24))) + xi_fr(pnx_fcw, cow_bits2f(loc_2c) * ((double)((struct o_10173c10_v93 *)esi)->f_14))) + ((double)((struct o_10173c10_v93 *)esi)->f_34)));
+    l_20.f_0 = (float)((float)d10);
+    d11 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_30) * ((double)((struct o_10173c10_v93 *)esi)->f_8)) + xi_fr(pnx_fcw, cow_bits2f(loc_28) * ((double)((struct o_10173c10_v93 *)esi)->f_28))) + xi_fr(pnx_fcw, cow_bits2f(loc_2c) * ((double)((struct o_10173c10_v93 *)esi)->f_18))) + ((double)((struct o_10173c10_v93 *)esi)->f_38)));
+    l_1c.f_0 = (float)((float)d11);
+    d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_30) * ((double)((struct o_10173c10_v93 *)esi)->f_0)) + xi_fr(pnx_fcw, cow_bits2f(loc_28) * ((double)((struct o_10173c10_v93 *)esi)->f_20))) + xi_fr(pnx_fcw, cow_bits2f(loc_2c) * ((double)((struct o_10173c10_v93 *)esi)->f_10))) + ((double)((struct o_10173c10_v93 *)esi)->f_30));
     if ((xi_fsw(d12, (double)g_1032a3d0, (*pnx_top), 2u, in_fswx) & 0x100u) != 0u)
     {
         eax = xi_fsw(d12, (double)g_1032a3d0, (*pnx_top), 2u, in_fswx) & 0x100u;
         loc_14_f = d8;
         loc_10_f = d9;
         x1 = d12;
-        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_3c) * ((double)((struct o_101747f0_v5 *)esi)->f_0)) + xi_fr(pnx_fcw, cow_bits2f(loc_34) * ((double)((struct o_101747f0_v5 *)esi)->f_20))) + xi_fr(pnx_fcw, cow_bits2f(loc_38) * ((double)((struct o_101747f0_v5 *)esi)->f_10))) + ((double)((struct o_101747f0_v5 *)esi)->f_30));
+        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_3c) * ((double)((struct o_10173c10_v93 *)esi)->f_0)) + xi_fr(pnx_fcw, cow_bits2f(loc_34) * ((double)((struct o_10173c10_v93 *)esi)->f_20))) + xi_fr(pnx_fcw, cow_bits2f(loc_38) * ((double)((struct o_10173c10_v93 *)esi)->f_10))) + ((double)((struct o_10173c10_v93 *)esi)->f_30));
         goto L_10176552;
     }
     eax = xi_fsw(d12, (double)g_1032a3d0, (*pnx_top), 2u, in_fswx) & 0x100u;
@@ -172,7 +172,7 @@ L_10176429:;
     loc_20_f = d10;
     loc_1c_f = d11;
     x1 = d12;
-    x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_3c) * ((double)((struct o_101747f0_v5 *)esi)->f_0)) + xi_fr(pnx_fcw, cow_bits2f(loc_34) * ((double)((struct o_101747f0_v5 *)esi)->f_20))) + xi_fr(pnx_fcw, cow_bits2f(loc_38) * ((double)((struct o_101747f0_v5 *)esi)->f_10))) + ((double)((struct o_101747f0_v5 *)esi)->f_30));
+    x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(loc_3c) * ((double)((struct o_10173c10_v93 *)esi)->f_0)) + xi_fr(pnx_fcw, cow_bits2f(loc_34) * ((double)((struct o_10173c10_v93 *)esi)->f_20))) + xi_fr(pnx_fcw, cow_bits2f(loc_38) * ((double)((struct o_10173c10_v93 *)esi)->f_10))) + ((double)((struct o_10173c10_v93 *)esi)->f_30));
     if (!(x1 <= ((double)g_10329a08)))
     {
         eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(x1, (double)g_10329a08, (*pnx_top), 1u, in_fswx));
@@ -204,7 +204,7 @@ L_10176429:;
     }
 L_10176545:;
     *out_edx = edx;
-    return ((struct o_101747f0_v5 *)esi)->f_40_4;
+    return ((struct o_10173c10_v93 *)esi)->f_40_4;
 L_10176552:;
 L_10176554:;
     if ((xi_fsw(x0, (double)g_1032a3d0, (*pnx_top), 1u, in_fswx) & 0x100u) != 0u)
@@ -239,11 +239,11 @@ L_10176554:;
 L_101765bc:;
     edi = (uintptr_t)(&g_10376bc0);
 L_101765c1:;
-    l_54 = (uintptr_t)((struct o_10174830_v68 *)edi);
-    l_58 = (uintptr_t)(&l_c);
-    l_5c = (uintptr_t)(&l_3c);
+    l_54.f_0 = (uintptr_t)((struct o_10174830_v68 *)edi);
+    l_58.f_0 = (uintptr_t)(&l_c);
+    l_5c.f_0 = (uintptr_t)(&l_3c);
     *out_edx = (uintptr_t)(&l_3c);
-    t13 = ((uint32_t)KO_Rid_HitCheckAndReturnPtr(-96, (uintptr_t)(&l_3c), (uintptr_t)(&l_c), (uintptr_t)((struct o_10174830_v68 *)edi), ebp, (uintptr_t)((struct o_101747f0_v0 *)ebx), (uintptr_t)((struct o_10174830_v68 *)edi), (uintptr_t)((struct o_101747f0_v5 *)esi), 0u, pnx_st, pnx_top, 0u, (uintptr_t)(&l_3c), (uintptr_t)(&l_c), (uintptr_t)((struct o_10174830_v68 *)edi)));
+    t13 = ((uint32_t)KO_Rid_HitCheckAndReturnPtr(-96, (uintptr_t)(&l_3c), (uintptr_t)(&l_c), (uintptr_t)((struct o_10174830_v68 *)edi), ebp, (uintptr_t)((struct o_101747f0_v0 *)ebx), (uintptr_t)((struct o_10174830_v68 *)edi), (uintptr_t)((struct o_10173c10_v93 *)esi), 0u, pnx_st, pnx_top, 0u));
     t14 = (*out_edx);
     if (t13 != 0u)
     {
@@ -261,7 +261,7 @@ L_101765e8:;
     {
         eax = ((struct o_101747f0_v0 *)ebx)->f_10;
         ebp = (uint32_t)ebp + 1u;
-        esi = (uintptr_t)((((struct o_101747f0_v5 *)esi) + (1)));
+        esi = (uintptr_t)((((struct o_10173c10_v93 *)esi) + (1)));
         goto L_1017641a;
     }
     eax = ((struct o_101747f0_v0 *)ebx)->f_10;
@@ -299,4 +299,4 @@ L_101765ba:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SoundRectHitCk2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) SoundRectHitCk2((void *)(uintptr_t)(a0), (struct o_1016cc50_5 *)(uintptr_t)(a1), (struct o_1016cc50_5 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13)))
+#define SoundRectHitCk2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) SoundRectHitCk2((void *)(uintptr_t)(a0), (struct o_100c4c20_v7 *)(uintptr_t)(a1), (struct o_100c4c20_v7 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13)))

@@ -8,8 +8,8 @@
 void CTkMenuMng_CTkMenuMng_RemoveFromDrawList(struct CTkMenuMng *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t ebx;
     uint32_t edi;
     uint32_t edx;
@@ -19,12 +19,11 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
+
+    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(uintptr_t)(self)));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t1 = (CTkObList_GetHeadPosition(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+    { pnx_callee_eax = (*out_eax); t1 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self)), &pnx_callee_eax), pnx_callee_eax); }
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
     if (t1 == 0u)
@@ -43,8 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
 L_1015dbe7: ;
         xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t3 = CTkObList_GetNext((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edx, (uint32_t *)(uintptr_t)(out_edx));
+        t3 = CTkObList_GetNext((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edx, out_edx);
         t4 = (*out_edx);
         if (t3 != arg1)
         {
@@ -57,8 +55,7 @@ L_1015dbe7: ;
             eax = t3;
             xi_st32(pnx_sp0 + (-20), (uint32_t)(edi));
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x10u;
-            (CTkMenuMng_fn_10126580(XI_CAST(struct CTkMenuMng *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), edi, edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            CTkMenuMng_fn_10126580(XI_CAST(struct CTkMenuMng *, (uint32_t)(uintptr_t)(self)), (pnx_sp0_src - 0x18u), edi, out_edx);
             t5 = (*out_edx);
             edx = t5;
         }

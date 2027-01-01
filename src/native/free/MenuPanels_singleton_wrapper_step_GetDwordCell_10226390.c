@@ -59,10 +59,10 @@ L_102263b6:;
     }
     goto L_102263b8;
 L_102263bf:;
-    t3 = DmsgText_GetDwordCell((struct o_10257940_0 *)self, arg1, 1u, &pnx_callee_ecx, &pnx_callee_edx);
+    t3 = DmsgText_GetDwordCell(self, arg1, 1u, &pnx_callee_ecx, &pnx_callee_edx);
     return t3;
 L_102263ce:;
-    t2 = DmsgText_GetDwordCell((struct o_10257940_0 *)self, arg1, 1u, &pnx_callee_ecx, &pnx_callee_edx);
+    t2 = DmsgText_GetDwordCell(self, arg1, 1u, &pnx_callee_ecx, &pnx_callee_edx);
     return t2;
 L_102263dd:;
     return 0u;

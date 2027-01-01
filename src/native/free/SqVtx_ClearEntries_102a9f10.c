@@ -1,53 +1,106 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a9f10 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a9f10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqVtx_ClearEntries_102a9f10.h"
 #include "sqVtxAllocateField_102a99a0.h"
 
-void SqVtx_ClearEntries(void *self, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t edx, uintptr_t esi, uint32_t in_edi, struct o_102a9f10_7 *in_esi, uintptr_t *out_edi, uintptr_t *out_esi)
+void SqVtx_ClearEntries(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_esi)
 {
-    XI_ENTER
-#ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
-#else
-    uint32_t l_8;
-    uintptr_t l_4;
-#endif
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t param_1 = 0u;
-    l_4 = (uintptr_t)in_esi;
-    *out_esi = (uintptr_t)self;
-    l_8 = in_edi;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
+/* Emulate the original pushes so that callees / later stores can observe
+       and modify the same stack locations, and so the final pops return;
+    const unsigned char *edi_slot = pnx_sp0 + (-8);
+    /* push esi */
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
+
+    /* mov esi, dword ptr [esp + 8]  (with esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), this is [(uint32_t)(pnx_sp0_src + (uint32_t)(4))]) */
+    *out_esi = (uint32_t)(uintptr_t)(self);
+
+    /* push edi */
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
+
+    /* xor edi, edi */
     *out_edi = 0u;
-    if (in_esi->f_58 == 0u)
+
+    /* Current esp after the two pushes. */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+
+    /* cmp dword ptr [esi + 0x58], edi / jne */
+    if (xi_ld32(XI_PTR(unsigned char *, in_esi) + (88)) == 0u)
     {
-        ((XI_AT(-24) sqVtxAllocateField((struct o_102a99a0_0 *)in_esi, 1u, 3u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
+        /*
+           push 3
+           push 1
+           push esi
+           call 0x102a99a0
+           add esp, 0xc
+
+           cow_cdecl receives arguments in source order:
+             param_1 = esi, param_2 = 1, param_3 = 3
+        */
+        (sqVtxAllocateField(in_esi, 1u, 3u, 0u, (pnx_sp0_src - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+
+        /* add esp, 0xc: restore esp to the position after the two saved pushes. */
+        pnx_esp = pnx_sp0_src - 0x8u;
     }
-    uintptr_t count = (int32_t)in_esi->f_14;
-    uint32_t base = in_esi->f_58;
-    if ((uint32_t)count > 0)
+
+    /*
+       mov edx, dword ptr [esi + 0x14]
+       mov eax, dword ptr [esi + 0x58]
+       xor ecx, ecx
+       cmp edx, edi
+       jle done
+
+       edi is zero. jle is signed.
+    */
+    int32_t count = (int32_t)xi_ld32(XI_PTR(unsigned char *, in_esi) + (20));
+    uint32_t base = xi_ld32(XI_PTR(unsigned char *, in_esi) + (88));
+
+    if (count > 0)
     {
-        uintptr_t p = base + 8u;
+        /* add eax, 8 */
+        uint32_t p = base + 8u;
         uint32_t ecx = 0u;
+
         do
         {
-            ((uint32_t *)p)[-2] = 0u;
-            ((uint32_t *)p)[-1] = 0u;
-            *((uint32_t *)p) = 0u;
-            count = (int32_t)in_esi->f_14;
+            /* mov dword ptr [eax - 8], edi */
+            xi_st32(XI_PTR(unsigned char *, p) + (-8), (uint32_t)(0u));
+
+            /* mov dword ptr [eax - 4], edi */
+            xi_st32(XI_PTR(unsigned char *, p) + (-4), (uint32_t)(0u));
+
+            /* mov dword ptr [eax], edi */
+            xi_st32(XI_PTR(unsigned char *, p) + (0), (uint32_t)(0u));
+
+            /* mov edx, dword ptr [esi + 0x14] */
+            count = (int32_t)xi_ld32(XI_PTR(unsigned char *, in_esi) + (20));
+
+            /* inc ecx */
             ++ecx;
-            p = (uint32_t)p + (12u);
-        }
-        while (((int32_t)ecx) < (uint32_t)count);
+
+            /* add eax, 0xc */
+            p += 12u;
+
+            /* cmp ecx, edx / jl */
+        } while ((int32_t)ecx < count);
     }
-    *out_edi = l_8;
-    *out_esi = l_4;
+
+    /*
+       pop edi
+       pop esi
+       ret
+
+       The values are read from the stack slots that were pushed, not from
+       saved local copies, because callees or stores may have overwritten them.
+    */
+    *out_edi = xi_ld32(pnx_sp0 + (-8));
+    *out_esi = xi_ld32(pnx_sp0 + (-4));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    /* (closed by tools/nativeize.py: a rewrite removed the end of this vendor comment) */
+
 }
-
-#undef l_4
-#undef l_8
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVtx_ClearEntries(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) SqVtx_ClearEntries((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (struct o_102a9f10_7 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

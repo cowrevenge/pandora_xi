@@ -7,16 +7,23 @@ uint32_t CharMakeProcess_shared_step(uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t ecx = (uintptr_t)g_10662db8;
-    if (ecx == 0)
+    uintptr_t reg_edx = 0u;
+    uint32_t in_eax = 0u;
+    uint32_t in_edx = 0u;
+    uintptr_t ecx;
+    if (g_10662db8 != 0)
     {
-        return 0xFFFFFFFFu;
+        ecx = g_10662db8;
+        goto L_101ba26e;
     }
-    *out_ecx = ecx;
-    return ((XI_AT(-4) vulgar_call_helper_indirect(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
-    return 0u;
+    return 0xffffffffu;
+L_101ba26e:;
+    {
+        pnx_callee_eax = in_eax;
+        *out_ecx = ecx;
+        reg_edx = in_edx;
+        return ((XI_AT(0) vulgar_call_helper_indirect(&pnx_callee_eax, out_ecx, &reg_edx)), (uint32_t)pnx_callee_eax);
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

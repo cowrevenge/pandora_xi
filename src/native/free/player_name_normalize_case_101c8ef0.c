@@ -4,7 +4,7 @@
 
 void player_name_normalize_case(uint32_t arg1, uint32_t in_df)
 {
-unsigned af;
+    unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ecx;
@@ -24,7 +24,7 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     if ((int32_t)(~ecx - 1u) <= 1) goto L_101c8f20;
     ecx = ~ecx - 1u;
     edx = 1u;
@@ -48,12 +48,12 @@ L_101c8f0b: ;
         goto L_101c8f0b;
     }
 L_101c8f20: ;
-    if ((int8_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) >= 97)
+    if ((int8_t)xi_ld8(XI_PTR(unsigned char *, arg1)) >= 97)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
+        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1));
         if ((int8_t)eax <= 122)
         {
-            xi_st8(XI_PTR(unsigned char *, arg1) + (0), (uint8_t)((uint8_t)((uint8_t)eax - 0x20u)));
+            xi_st8(XI_PTR(unsigned char *, arg1), (uint8_t)((uint8_t)((uint8_t)eax - 0x20u)));
         }
     }
     return;

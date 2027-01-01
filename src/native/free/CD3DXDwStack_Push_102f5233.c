@@ -4,7 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXDwStack_Push(struct o_102f5233_0 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t CD3DXDwStack_Push(struct o_102f5233_0 *self, uintptr_t arg1, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -55,7 +55,7 @@ L_102f525d:;
         ecx = t4 & 3u;
         while (ecx)
         {
-            ((struct o_102f5233_v19 *)edi)->f_0_1 = (uint8_t)((struct o_102f5233_v19 *)esi)->f_0_1;
+            ((struct o_1027ba20_v1563 *)edi)->f_0_1 = (uint8_t)((struct o_1027ba20_v1563 *)esi)->f_0_1;
             esi = (uint32_t)esi + (in_df ? (-1) : 1u);
             edi = (uint32_t)edi + (in_df ? (-1) : 1u);
             ecx--;
@@ -74,4 +74,4 @@ L_102f528b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXDwStack_Push(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) CD3DXDwStack_Push((struct o_102f5233_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define CD3DXDwStack_Push(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) CD3DXDwStack_Push((struct o_102f5233_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

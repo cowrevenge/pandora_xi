@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "rect_clear_10257880.h"
 
-void rect_clear(struct o_10257880_0 *param_1)
+uintptr_t rect_clear(struct o_10257880_0 *param_1)
 {
-    param_1->f_0 = 0;
-    param_1->f_4 = 0;
-    param_1->a_8[0].f_0 = 0;
-    param_1->a_8[0].f_4 = 0;
-    return;
+    param_1->f_0 = 0u;
+    param_1->f_4 = 0u;
+    param_1->f_8 = 0u;
+    param_1->f_c = 0u;
+    return (uintptr_t)param_1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define rect_clear(a0) rect_clear((struct o_10257880_0 *)(uintptr_t)(a0))
+#define rect_clear(a0) ((uint32_t)(uintptr_t)rect_clear((struct o_10257880_0 *)(uintptr_t)(a0)))

@@ -1,8 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a2f70 */
 #define XI_TYPED
 #include "recv_0x04D_fragments_100a2f70.h"
-#include "fragment_packet_begin_100a2d20.h"
 
+/* not converted yet: fragment_packet_begin */
+#ifdef XI_JUDGE32
+#include "fragment_packet_begin_100a2d20.h"
+#ifdef XI_STACK
+#define fragment_packet_begin(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(fragment_packet_begin)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#else
+#define fragment_packet_begin(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(fragment_packet_begin)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#endif
+#else
+extern uintptr_t fragment_packet_begin(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define fragment_packet_begin(sp, ...) (fragment_packet_begin)(__VA_ARGS__)
+#endif
 /* not converted yet: recv_0x04D_fragments_step_getMOTDSigForLang */
 #ifdef XI_JUDGE32
 #include "recv_0x04D_fragments_step_getMOTDSigForLang_100a2dd0.h"
@@ -92,7 +103,7 @@ L_100a2fa1:;
     else
     {
         ecx = g_10487f08;
-        t2 = (XI_AT(-8) fragment_packet_begin(0u, (struct o_100a2d20_1 *)ecx, (struct o_100a2d20_2 *)arg3, in_df, in_ebp, in_ebx, in_edi, (uintptr_t)arg3, in_esi, (struct o_100a2d20_1 *)in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t2 = ((uint32_t)fragment_packet_begin(-8, 0x0u, ecx, (uintptr_t)arg3, in_df, in_ebp, in_ebx, in_edi, (uintptr_t)arg3, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
@@ -103,6 +114,7 @@ L_100a2fb1:;
     return eax;
 }
 
+#undef fragment_packet_begin
 #undef recv_0x04D_fragments_step_getMOTDSigForLang
 
 /* the judge's shim includes this file and calls it with 32-bit words */

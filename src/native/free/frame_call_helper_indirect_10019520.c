@@ -2,15 +2,15 @@
 #define XI_TYPED
 #include "frame_call_helper_indirect_10019520.h"
 
-uint32_t frame_call_helper_indirect(struct o_10001cc0_1 *self, uint32_t eax, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t frame_call_helper_indirect(struct o_100013c0_v172 *self, uint32_t eax, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uint32_t target = g_10329400;
     *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     *out_edx = edx;
-    self->f_18 = *out_eax;
-    return *out_eax;
+    self->f_18 = eax;
+    return eax;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define frame_call_helper_indirect(a0, a1, a2, a3, a4) frame_call_helper_indirect((struct o_10001cc0_1 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define frame_call_helper_indirect(a0, a1, a2, a3, a4) frame_call_helper_indirect((struct o_100013c0_v172 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

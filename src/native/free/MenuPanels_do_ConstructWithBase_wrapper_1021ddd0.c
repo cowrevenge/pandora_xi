@@ -14,7 +14,7 @@
 extern uintptr_t MenuPanels_do_ConstructWithBase(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define MenuPanels_do_ConstructWithBase(sp, ...) (MenuPanels_do_ConstructWithBase)(__VA_ARGS__)
 #endif
-void MenuPanels_do_ConstructWithBase_wrapper(struct o_1021d930_1 *param_1, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void MenuPanels_do_ConstructWithBase_wrapper(struct o_1021d3d0_0 *param_1, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -23,7 +23,7 @@ void MenuPanels_do_ConstructWithBase_wrapper(struct o_1021d930_1 *param_1, uintp
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (uintptr_t)param_1;
     uintptr_t iVar1;
-    iVar1 = MenuPanels_do_ConstructWithBase(-8, 0x0u, (uintptr_t)((struct o_1021ddd0_5 *)(*out_ecx)), (uintptr_t)((struct o_1021d930_1 *)(*out_eax)), (uintptr_t)((struct o_1021d930_1 *)(*out_eax)), in_edi, (*out_edx), in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    iVar1 = MenuPanels_do_ConstructWithBase(-8, 0x0u, (uintptr_t)((struct o_1021ddd0_5 *)(*out_ecx)), (uintptr_t)((struct o_1021d3d0_0 *)(*out_eax)), (uintptr_t)((struct o_1021d3d0_0 *)(*out_eax)), in_edi, (*out_edx), in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     *out_eax = (uint32_t)((((-1) < (uint32_t)iVar1) - 1) & 0x80004005);
     return;
 }
@@ -31,4 +31,4 @@ void MenuPanels_do_ConstructWithBase_wrapper(struct o_1021d930_1 *param_1, uintp
 #undef MenuPanels_do_ConstructWithBase
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_do_ConstructWithBase_wrapper(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) MenuPanels_do_ConstructWithBase_wrapper((struct o_1021d930_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define MenuPanels_do_ConstructWithBase_wrapper(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) MenuPanels_do_ConstructWithBase_wrapper((struct o_1021d3d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqxfXformM_noop_indirect_1028a0c0.h"
 
-void SqxfXformM_noop_indirect(void)
+uint32_t SqxfXformM_noop_indirect(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

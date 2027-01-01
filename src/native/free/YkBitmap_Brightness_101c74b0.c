@@ -110,7 +110,7 @@ uint32_t YkBitmap_Brightness(struct o_101c74b0_0 *self, uint32_t in_edx, float a
             eax = 0xffu;
         }
         t15 = (((((uint8_t)eax) << 8u) | ((uint8_t)ebx)) << 8u) | ((uint8_t)edi);
-        *((uint32_t *)ebp) = t15;
+        ((struct o_100013c0_t3 *)ebp)->f_0 = t15;
         if (((int32_t)(loc_24 + 1u)) < ((int32_t)self->f_4))
         {
             eax = self->f_4;
@@ -128,7 +128,6 @@ uint32_t YkBitmap_Brightness(struct o_101c74b0_0 *self, uint32_t in_edx, float a
     }
     *out_edx = edx;
     return 0u;
-    return eax;
 }
 
 #undef free_ftol_10311c6c

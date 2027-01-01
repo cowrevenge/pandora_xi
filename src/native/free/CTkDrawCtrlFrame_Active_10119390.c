@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CTkDrawCtrlFrame_Active_10119390.h"
 
-void CTkDrawCtrlFrame_Active(struct o_1004e3a0_0 *param_1)
+uint32_t CTkDrawCtrlFrame_Active(struct o_1004e3a0_0 *param_1, uint32_t in_eax)
 {
-    param_1->f_34 = 0;
-    return;
+    param_1->f_34 = 0u;
+    return in_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDrawCtrlFrame_Active(a0) CTkDrawCtrlFrame_Active((struct o_1004e3a0_0 *)(uintptr_t)(a0))
+#define CTkDrawCtrlFrame_Active(a0, a1) CTkDrawCtrlFrame_Active((struct o_1004e3a0_0 *)(uintptr_t)(a0), (a1))

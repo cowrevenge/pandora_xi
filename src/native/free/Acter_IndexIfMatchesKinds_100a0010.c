@@ -1,47 +1,66 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a0010.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a0010 */
+#define XI_TYPED
 #include "Acter_IndexIfMatchesKinds_100a0010.h"
 
-uint32_t Acter_IndexIfMatchesKinds(uint32_t arg1, uint32_t in_eax)
+uint32_t Acter_IndexIfMatchesKinds(uintptr_t arg1, uintptr_t in_eax)
 {
-uint32_t eax;
-    uint32_t ecx;
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)arg1 * 4u)) == 0u) goto L_100a0079;
-    ecx = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)arg1 * 4u));
-    if (!(xi_ld32(XI_PTR(unsigned char *, ecx) + (288)) >> 9u & 1u)) goto L_100a0079;
-    if ((xi_ld32(XI_PTR(unsigned char *, ecx) + (120)) & 0xff000000u) != 0x1000000u) goto L_100a0079;
-    edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (120)) & 0xff000000u;
-    if (xi_ld8(XI_PTR(unsigned char *, ecx) + (238)) == 1u) goto L_100a0057;
-    edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ecx) + (238));
-    if ((uint8_t)edx == 2u) goto L_100a0057;
-    if ((uint8_t)edx != 7u) goto L_100a0079;
-L_100a0057: ;
-    if (xi_ld16(XI_PTR(unsigned char *, ecx) + (252)) == 0x52u)
+    if (g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)arg1))] == 0)
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)arg1;
+        goto L_100a0079;
+    }
+    ecx = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)arg1))];
+    if (!(((uint32_t)((struct o_10077cf0_v12 *)ecx)->f_120_4 >> 9u) & 1u))
+    {
+        goto L_100a0079;
+    }
+    if (((uint32_t)((struct o_10077cf0_v12 *)ecx)->f_78 & 0xff000000u) != 0x1000000u)
+    {
+        goto L_100a0079;
+    }
+    edx = (uint32_t)((struct o_10077cf0_v12 *)ecx)->f_78 & 0xff000000u;
+    if (((struct o_10077cf0_v12 *)ecx)->f_ee == 1u)
+    {
+        goto L_100a0057;
+    }
+    edx = (edx & 0xffffff00u) | ((struct o_10077cf0_v12 *)ecx)->f_ee;
+    if (((uint8_t)edx) == 2u)
+    {
+        goto L_100a0057;
+    }
+    if (((uint8_t)edx) != 7u)
+    {
+        goto L_100a0079;
+    }
+L_100a0057:;
+    if (((struct o_10077cf0_v12 *)ecx)->a_fc[0] == 0x52u)
+    {
+        eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)arg1);
         goto L_100a007c;
     }
-    ecx = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ecx) + (252));
-    if ((uint16_t)ecx == 0x3d5u)
+    ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_10077cf0_v12 *)ecx)->a_fc[0];
+    if (((uint16_t)((uint32_t)ecx)) == 0x3d5u)
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)arg1;
+        eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)arg1);
         goto L_100a007c;
     }
-    if ((uint16_t)ecx == 0x58au)
+    if (((uint16_t)((uint32_t)ecx)) == 0x58au)
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)arg1;
+        eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)arg1);
         goto L_100a007c;
     }
-    if ((uint16_t)ecx == 0x939u)
+    if (((uint16_t)((uint32_t)ecx)) == 0x939u)
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)arg1;
+        eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)arg1);
         goto L_100a007c;
     }
-L_100a0079: ;
-    eax = in_eax & 0xffff0000u;
-L_100a007c: ;
-    return eax;
+L_100a0079:;
+    eax = (uint32_t)in_eax & 0xffff0000u;
+L_100a007c:;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Acter_IndexIfMatchesKinds(a0, a1) Acter_IndexIfMatchesKinds((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

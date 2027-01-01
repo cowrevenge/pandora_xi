@@ -1,38 +1,40 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101587b0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101587b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TargetMenu_FindActiveCommand_101587b0.h"
-
-/* not converted yet: CTkInputCtrl_fn_10123a70 */
-#ifdef XI_JUDGE32
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
-#ifdef XI_STACK
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
-#endif
-void TargetMenu_FindActiveCommand(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void TargetMenu_FindActiveCommand(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uint32_t iVar1;
-    char cVar2;
-    iVar1 = ((struct o_101587b0_0 *)param_1)->a_0[0].f_c;
-    while ((iVar1 != 0) && (cVar2 = CTkInputCtrl_fn_10123a70(-24, ((struct o_101587b0_v2 *)param_1)->f_8, (*out_eax), ((struct o_101587b0_v2 *)param_1)->f_8, (*out_edx), ((struct o_101587b0_v2 *)param_1)->f_4, 0xffffffff, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), cVar2 != '\x01'))
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t eax;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+
+    if (xi_ld32(XI_PTR(unsigned char *, param_1 + 0xcu)) == 0u)
     {
-        iVar1 = ((struct o_101587b0_v2 *)param_1)[1].f_c;
-        param_1 = (uintptr_t)((((struct o_101587b0_v2 *)param_1) + (1)));
+        esi = param_1;
+        goto L_101587df;
     }
-    *out_eax = ((struct o_101587b0_v2 *)param_1)->f_c;
-    return;
+    esi = param_1;
+L_101587bc: ;
+    t1 = xi_ld32(XI_PTR(unsigned char *, esi + 8u));
+    t2 = xi_ld32(XI_PTR(unsigned char *, esi + 4u));
+    { xi_st32(pnx_sp0 + (-20), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); t3 = CTkInputCtrl_fn_10123a70(t1, t1, reg_ebx, (*out_edx), (pnx_sp0_src - 0x18u), t2, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx); }
+    eax = t3;
+    if ((uint8_t)eax == 1u) goto L_101587df;
+    if (xi_ld32(XI_PTR(unsigned char *, esi + 0x1cu)) != 0u)
+    {
+        esi = esi + 0x10u;
+        goto L_101587bc;
+    }
+    esi = esi + 0x10u;
+L_101587df: ;
+    reg_esi = in_esi;
+    { *out_eax = xi_ld32(XI_PTR(unsigned char *, esi + 0xcu)); return; }
 }
-
-#undef CTkInputCtrl_fn_10123a70
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_FindActiveCommand(a0, a1, a2, a3, a4) (XI_SP(a1) TargetMenu_FindActiveCommand((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -14,27 +14,29 @@
 extern uintptr_t KO_CharaCollision(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define KO_CharaCollision(sp, ...) (KO_CharaCollision)(__VA_ARGS__)
 #endif
-uint32_t KO_GetCrossedPosition(struct o_10177cd0_1 *self, struct o_10003640_1 *arg1, struct o_10003640_1 *arg2, uintptr_t arg3, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_edx)
+uint32_t KO_GetCrossedPosition(struct o_10177cd0_1 *self, struct x_menu_lnowin *arg1, struct x_menu_lnowin *arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t t1;
     uint32_t t2;
     *out_edx = (uintptr_t)arg2;
-    t1 = KO_CharaCollision(-16, 0x0u, (uintptr_t)(&self->p_178), (uintptr_t)arg1, (uintptr_t)arg2, arg3, in_edi, (*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)arg2, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t1 = KO_CharaCollision(-16, 0x0u, (uintptr_t)(&self->p_178), arg3, (uintptr_t)arg1, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, (uintptr_t)arg1, (uintptr_t)arg2, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return (uint8_t)t1;
-    return 0u;
 }
 
 #undef KO_CharaCollision
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KO_GetCrossedPosition(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) KO_GetCrossedPosition((struct o_10177cd0_1 *)(uintptr_t)(a0), (struct o_10003640_1 *)(uintptr_t)(a1), (struct o_10003640_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9)))
+#define KO_GetCrossedPosition(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) KO_GetCrossedPosition((struct o_10177cd0_1 *)(uintptr_t)(a0), (struct x_menu_lnowin *)(uintptr_t)(a1), (struct x_menu_lnowin *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9)))

@@ -4,7 +4,7 @@
 
 uint32_t DmsgText_bit_math_routine_a(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
 {
-uint32_t ecx;
+    uint32_t ecx;
 
     if (arg1 == 0u)
     {
@@ -43,5 +43,4 @@ L_102590dd: ;
 L_102590e9: ;
     *out_edx = arg2 << 4u;
     return xi_ld32(XI_PTR(unsigned char *, arg2 * 0x10u + ecx));
-    return 0u;
 }

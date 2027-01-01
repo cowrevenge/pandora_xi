@@ -37,7 +37,6 @@ uint32_t CDynamicOutputPin_WaitEvent(uint32_t pnx_entry, void *self, uintptr_t a
         default:
             break;
     }
-E_10264ba0:;
     *out_eax = arg1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
@@ -65,7 +64,6 @@ E_10264bbc:;
 L_10264bc1:;
 E_10264bc1:;
     return 0u;
-    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

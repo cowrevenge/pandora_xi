@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiSchStatus_GetCasterAtelBuf_1018c890.h"
 
-struct o_1018c890_v12 *CXiSchStatus_GetCasterAtelBuf(struct o_100a8fb0_v270 *self, uintptr_t in_edx, uintptr_t *out_edx)
+struct o_1018c890_v12 *CXiSchStatus_GetCasterAtelBuf(struct o_100a8fb0_v268 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -40,4 +40,4 @@ L_1018c8b2:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSchStatus_GetCasterAtelBuf(a0, a1, a2) ((uint32_t)(uintptr_t)CXiSchStatus_GetCasterAtelBuf((struct o_100a8fb0_v270 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))
+#define CXiSchStatus_GetCasterAtelBuf(a0, a1, a2) ((uint32_t)(uintptr_t)CXiSchStatus_GetCasterAtelBuf((struct o_100a8fb0_v268 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

@@ -5,9 +5,7 @@
 
 uint32_t CD3DXCodec_X4R4G4B4_Decode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d2;
+    double d2;
     double d4;
     double d6;
     uint32_t eax;
@@ -22,32 +20,33 @@ double d2;
     uint32_t t8;
     uint32_t t9;
     double x0;
-    if (xi_ld32(self + (24)) + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2 >= xi_ld32(self + (24)) + xi_ld32(self + (4184)) * 2u + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2)
+
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u)) + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1050u)) * arg1 + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1054u)) * arg2 >= xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u)) + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1058u)) * 2u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1050u)) * arg1 + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1054u)) * arg2)
     {
-        eax = xi_ld32(self + (24)) + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2;
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u)) + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1050u)) * arg1 + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1054u)) * arg2;
         edx = arg_0xc;
     }
     else
     {
-        eax = xi_ld32(self + (24)) + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2;
-        ecx = xi_ld32(self + (4184));
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u)) + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1050u)) * arg1 + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1054u)) * arg2;
+        ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1058u));
         edx = arg_0xc;
-        edi = xi_ld32(self + (24)) + xi_ld32(self + (4184)) * 2u + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2;
+        edi = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u)) + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1058u)) * 2u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1050u)) * arg1 + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1054u)) * arg2;
         x0 = (double)(XI_GLOBAL(float, 0x1033976cu));
 L_102e49cd: ;
-        t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (1)) & 0xfu;
-        arg_0xc = (uint32_t)(t1);
+        t1 = xi_ld8(XI_PTR(unsigned char *, eax + 1u)) & 0xfu;
+        arg_0xc = t1;
         d2 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * x0);
-        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (float)((float)d2));
-        t3 = xi_ld8(XI_PTR(unsigned char *, eax) + (0)) >> 4u;
-        arg_0xc = (uint32_t)(t3);
+        xi_stf32(XI_PTR(unsigned char *, edx), (float)((float)d2));
+        t3 = xi_ld8(XI_PTR(unsigned char *, eax)) >> 4u;
+        arg_0xc = t3;
         d4 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * x0);
-        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (float)((float)d4));
-        t5 = xi_ld8(XI_PTR(unsigned char *, eax) + (0)) & 0xfu;
-        arg_0xc = (uint32_t)(t5);
+        xi_stf32(XI_PTR(unsigned char *, edx + 4u), (float)((float)d4));
+        t5 = xi_ld8(XI_PTR(unsigned char *, eax)) & 0xfu;
+        arg_0xc = t5;
         d6 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * x0);
-        xi_stf32(XI_PTR(unsigned char *, edx) + (8), (float)((float)d6));
-        xi_stf32(XI_PTR(unsigned char *, edx) + (12), (float)((float)1.0));
+        xi_stf32(XI_PTR(unsigned char *, edx + 8u), (float)((float)d6));
+        xi_stf32(XI_PTR(unsigned char *, edx + 0xcu), (float)((float)1.0));
         if (eax + 2u < edi)
         {
             eax = eax + 2u;
@@ -58,14 +57,13 @@ L_102e49cd: ;
         eax = eax + 2u;
         edx = edx + 0x10u;
     }
-    if (xi_ld32(self + (16)) != 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)) != 0u)
     {
-        t7 = edx - (xi_ld32(self + (4184)) << 4u);
-        *out_eax = xi_ld32(self + (4184)) << 4u;
+        t7 = edx - (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1058u)) << 4u);
+        *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1058u)) << 4u;
         *out_edx = t7;
-        t8 = xi_ld32(self + (4184));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t9 = (uint32_t)(uintptr_t)((CD3DXCodec_ColorKey((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t7, 0u, pnx_st, pnx_top, 0u), 0u));
+        t8 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1058u));
+        t9 = CD3DXCodec_ColorKey(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), t7, 0u, pnx_st, pnx_top, pnx_fcw);
         t10 = (*out_edx);
         eax = t9;
         edx = t10;

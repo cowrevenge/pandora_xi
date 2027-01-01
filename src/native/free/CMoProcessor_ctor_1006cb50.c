@@ -7,7 +7,7 @@
 #include "Processor_InitIdentityMatrices_1006ef70.h"
 #include "VectorCtorIterator_CallForEachElement_10001070.h"
 
-uintptr_t CMoProcessor_ctor(void *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CMoProcessor_ctor(void *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -20,15 +20,15 @@ uintptr_t CMoProcessor_ctor(void *self, uint32_t in_ebp, uint32_t in_ebx, uint32
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t10;
-    uintptr_t t11;
+    uint32_t t11;
     uintptr_t t12;
     uintptr_t t13;
     uint32_t t14;
     uintptr_t t15;
-    uintptr_t t16;
+    uint32_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    uintptr_t t19;
+    uint32_t t19;
     uintptr_t t2;
     uintptr_t t3;
     struct o_1006cb50_v13 *t4;
@@ -66,8 +66,8 @@ uintptr_t CMoProcessor_ctor(void *self, uint32_t in_ebp, uint32_t in_ebx, uint32
     edx = t6;
     esi = (uintptr_t)t4;
     ((struct o_1006cb50_v13 *)esi)->f_0 = (struct o_1003b980_v6 *)c_1032c434;
-    *out_eax = (uintptr_t)(&((struct o_1006cb50_v13 *)esi)->a_10[56].f_20);
-    t7 = (XI_AT(-24) VectorCtorIterator_CallForEachElement(0u, (uintptr_t)c_1006cc30, (uintptr_t)(&((struct o_1006cb50_v13 *)esi)->a_10[56].f_20), 0x40u, 4u, in_ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_1006cb50_v13 *)esi), in_ebp, in_ebx, in_edi, (uintptr_t)((struct o_1006cb50_v13 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = (uintptr_t)(&((struct o_1006cb50_v13 *)esi)->p_810);
+    t7 = (XI_AT(-24) VectorCtorIterator_CallForEachElement(0u, (uintptr_t)c_1006cc30, (uintptr_t)(&((struct o_1006cb50_v13 *)esi)->p_810), 0x40u, 4u, in_ebp, in_ebx, in_edi, edx, (uintptr_t)((struct o_1006cb50_v13 *)esi), in_ebp, in_ebx, in_edi, (uintptr_t)((struct o_1006cb50_v13 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t8 = (*out_edx);
     ((struct o_1006cb50_v13 *)esi)->f_0 = (struct o_1003b980_v6 *)c_1032c368;
     t9 = (XI_AT(-8) CMoProcessor_InitRotationMatrices((uintptr_t)((struct o_1006cb50_v13 *)esi), 0u, t7, t8, out_edx));
@@ -125,4 +125,4 @@ L_1006cc19:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) CMoProcessor_ctor((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define CMoProcessor_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) CMoProcessor_ctor((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

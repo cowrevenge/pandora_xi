@@ -8,9 +8,9 @@ void game_do_SetXyz(uint32_t param_1, uintptr_t param_2, uintptr_t in_eax, uintp
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    (SqVec_SetXyz((struct o_10026e50_0 *)in_eax, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (SqVec_SetXyz((struct o_10274690_0 *)in_eax, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     *out_edx = 0x3f800000;
-    (SqVec_SetXyz((struct o_10026e50_0 *)param_2, 0x3f800000, 0x3f800000, 0x3f800000, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (SqVec_SetXyz((struct o_10274690_0 *)param_2, 0x3f800000, 0x3f800000, 0x3f800000, &pnx_callee_eax, &pnx_callee_edx), 0u);
     XI_CALL_AT(0, (uintptr_t)c_1027a710, 0x7u, (uintptr_t)param_1, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 1u, (uintptr_t)param_2);
     return;
 }

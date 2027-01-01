@@ -17,11 +17,11 @@ extern uintptr_t YkWndConquestMain_OnZoneChange(uintptr_t, uintptr_t, uintptr_t 
 uint32_t YkWndConquestMain_YkWndConquestMain_request_region_data_on_open(struct o_101e8000_0 *self, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
-    *(&g_10662e98.f_6f4) = 0u;
+    g_1066358c = 0u;
     t1 = self->f_160;
     t2 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c350_4;
     *out_eax = t1;

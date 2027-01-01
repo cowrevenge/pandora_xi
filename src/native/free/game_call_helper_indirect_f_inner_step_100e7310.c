@@ -1,14 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e7310.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e7310 */
+#define XI_TYPED
 #include "game_call_helper_indirect_f_inner_step_100e7310.h"
 
 void game_call_helper_indirect_f_inner_step(uint32_t arg1, uint32_t arg2)
 {
-uint32_t t1;
-
-    t1 = (XI_GLOBAL(uint32_t, 0x104df770u));
-    xi_st8(XI_PTR(unsigned char *, t1) + (666), (uint8_t)((uint8_t)arg1));
-    xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (922), (uint8_t)((uint8_t)arg2));
-    xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (452), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (452)) | 8u));
+    uintptr_t t1;
+    t1 = g_104df770;
+    ((struct o_100e19a0_v0 *)t1)->f_29a = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e19a0_v0 *)g_104df770)->f_39a = (uint8_t)((uint8_t)arg2);
+    ((struct o_100e19a0_v0 *)g_104df770)->f_1c4 = (uint8_t)(((struct o_100e19a0_v0 *)g_104df770)->f_1c4 | 8u);
     return;
 }

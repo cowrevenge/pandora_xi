@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkWndConquestMain_fn_101e8310(void);
+uint32_t YkWndConquestMain_fn_101e8310(uint32_t in_eax);

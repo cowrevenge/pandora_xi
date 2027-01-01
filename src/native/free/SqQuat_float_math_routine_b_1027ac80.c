@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqQuat_float_math_routine_b_1027ac80.h"
 
-uintptr_t SqQuat_float_math_routine_b(struct o_10026ef0_0 *arg1, struct o_1001e6d0_1 *arg2, float *arg3, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t SqQuat_float_math_routine_b(struct o_10026ef0_0 *arg1, struct o_1001e6d0_1 *arg2, struct o_10014390_v713 *arg3, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -30,10 +30,10 @@ uintptr_t SqQuat_float_math_routine_b(struct o_10026ef0_0 *arg1, struct o_1001e6
     d7 = xi_fr(pnx_fcw, d4 * ((double)arg1->f_8));
     arg2->f_8 = (float)((float)d7);
     d8 = xi_fr(pnx_fcw, atan2(x0, (double)arg1->f_c));
-    *arg3 = (float)((float)xi_fr(pnx_fcw, d8 + d8));
+    arg3->f_0 = (float)((float)xi_fr(pnx_fcw, d8 + d8));
     return (uintptr_t)arg3;
 L_1027ace1:;
-    *(uint32_t *)&(*arg3) = 0u;
+    *(uint32_t *)&arg3->f_0 = 0u;
     *(uint32_t *)&arg2->f_0 = 0u;
     *(uint32_t *)&arg2->f_4 = 0u;
     *(uint32_t *)&arg2->f_8 = 0x3f800000u;
@@ -41,4 +41,4 @@ L_1027ace1:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqQuat_float_math_routine_b(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)SqQuat_float_math_routine_b((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (float *)(uintptr_t)(a2), (a3), (a4), (a5), (a6)))
+#define SqQuat_float_math_routine_b(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)SqQuat_float_math_routine_b((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_10014390_v713 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6)))

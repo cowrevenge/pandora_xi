@@ -3,17 +3,17 @@
 #include "FFWCaInitQueryExInfo_10103f20.h"
 #include "FFWCaInitQueryInfo_10103ec0.h"
 
-void FFWCaInitQueryExInfo(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FFWCaInitQueryExInfo(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
+    uint32_t reg_esi = 0u;
+    uint32_t in0_ecx = (*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in_esi = 0u;
     FFWCaInitQueryInfo(param_1);
-      xi_st16(XI_PTR(unsigned char *, param_1) + (104), (uint16_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (108), (uint32_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (908), (uint16_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (912), (uint8_t)(0));
-      return;
-/* COW_LIFTED END */
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x68u), (uint16_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x6cu), (uint32_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x38cu), (uint16_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x390u), (uint8_t)(0u));
+    reg_esi = in_esi;
+    return 0u;
 }

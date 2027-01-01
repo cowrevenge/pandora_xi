@@ -5,22 +5,24 @@
 
 uint32_t YkWndMapMain_ShowMark(unsigned char *self, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edx = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d3;
+    double d3;
     double d5;
     uint32_t t1;
     uint32_t t2;
     uint32_t t4;
-    t1 = (uint32_t)(int16_t)xi_ld16(XI_PTRP(unsigned char *, arg2 * 0x20u + (uint32_t)(uintptr_t)(self) + arg_0x4 * 0x140u + 0x17cu));
+
+    t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2 * 0x20u + (uint32_t)(uintptr_t)(self) + arg_0x4 * 0x140u + 0x17cu));
     t2 = arg_0x4;
-    arg_0x4 = (uint32_t)(t1);
+    arg_0x4 = t1;
     d3 = (double)(float)(double)(int32_t)arg_0x4;
-    t4 = (uint32_t)(int16_t)xi_ld16(XI_PTRP(unsigned char *, arg2 * 0x20u + (uint32_t)(uintptr_t)(self) + t2 * 0x140u + 0x17au));
-    arg_0x4 = (uint32_t)(t4);
+    t4 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2 * 0x20u + (uint32_t)(uintptr_t)(self) + t2 * 0x140u + 0x17au));
+    arg_0x4 = t4;
     d5 = (double)(float)(double)(int32_t)arg_0x4;
-    return (uint32_t)(YkWndImage_SetPosAuto((unsigned char *)(uintptr_t)(uintptr_t)(self), cow_f2bits(d5), cow_f2bits(d3), cow_f2bits(d5), cow_f2bits(d3), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx));
+    YkWndImage_SetPosAuto(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), 0u, (pnx_sp0_src - 0xcu), cow_f2bits(d5), cow_f2bits(d3), pnx_callee_st, &pnx_callee_top, 0x27fu, &reg_ecx, &reg_edx);
+    return reg_eax;
 }

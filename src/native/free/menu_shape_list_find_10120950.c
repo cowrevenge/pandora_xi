@@ -8,8 +8,8 @@
 uint32_t menu_shape_list_find(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax = (*out_eax);
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t edi;
     uint32_t edx;
     uint32_t loc_4;
@@ -20,14 +20,13 @@ uint32_t eax = (*out_eax);
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
+
+    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(uintptr_t)(self)));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
     *out_edx = in_edx;
-    t1 = xi_ld32(self + (16));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-    t2 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u));
+    { pnx_callee_eax = (*out_eax); t2 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self)), &pnx_callee_eax), pnx_callee_eax); }
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t2));
     if ((int32_t)t1 <= 0)
@@ -42,11 +41,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
 L_10120965: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = CTkObList_GetNext((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = CTkObList_GetNext((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edx, out_edx);
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = sprite_composite_release(XI_CAST(unsigned char *, t4), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = sprite_composite_release(XI_CAST(unsigned char *, t4), (*out_eax), (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_edx);
     t7 = (*out_edx);
     if (edi != 1u)
     {

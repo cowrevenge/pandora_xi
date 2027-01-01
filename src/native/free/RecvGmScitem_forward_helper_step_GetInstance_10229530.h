@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void RecvGmScitem_forward_helper_step_GetInstance(uintptr_t arg0);
+uintptr_t RecvGmScitem_forward_helper_step_GetInstance(uintptr_t arg0, uint32_t in_ecx, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define RecvGmScitem_forward_helper_step_GetInstance(a0, a1) (XI_SP(a1) RecvGmScitem_forward_helper_step_GetInstance((uintptr_t)(uintptr_t)(a0)))
+#define RecvGmScitem_forward_helper_step_GetInstance(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) RecvGmScitem_forward_helper_step_GetInstance((uintptr_t)(uintptr_t)(a0), (a2), (a3))))
 #endif

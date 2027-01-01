@@ -20,17 +20,26 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 uintptr_t sqmdIOFindShapeForSkin(void *self, struct o_10279fd0_1 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#else
+    struct o_10010020_4 l_28;
+    struct o_10010020_4 l_18;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
-    struct o_1028ce40_v6 *ebx;
+    struct o_1028ce40_v7 *ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    struct o_1028ce40_v6 *t1;
+    struct o_1028ce40_v7 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_1028ce40_v22 *t4;
+    struct o_1028ce40_v24 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -38,7 +47,10 @@ uintptr_t sqmdIOFindShapeForSkin(void *self, struct o_10279fd0_1 *arg1, uintptr_
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-28) SqmdModel_GetItemKind2((struct o_10279850_0 *)arg1, arg2, out_eax, out_ecx, out_edx)), ((struct o_1028ce40_v6 *)(*out_eax)));
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = ((XI_AT(-28) SqmdModel_GetItemKind2((struct o_10279850_0 *)arg1, arg2, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_1028ce40_v7 *)pnx_callee_eax));
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((int32_t)arg1->f_58) <= 0)
@@ -56,19 +68,22 @@ uintptr_t sqmdIOFindShapeForSkin(void *self, struct o_10279fd0_1 *arg1, uintptr_
 L_1028ce61:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = ((XI_AT(-28) SqmdModel_GetItemKind3((struct o_10279850_0 *)arg1, edi, out_eax, out_ecx, out_edx)), ((struct o_1028ce40_v22 *)(*out_eax)));
+    {
+        pnx_callee_eax = (*out_eax);
+        t4 = ((XI_AT(-28) SqmdModel_GetItemKind3((struct o_10279850_0 *)arg1, edi, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_1028ce40_v24 *)pnx_callee_eax));
+    }
     t5 = (*out_edx);
     if (t4->f_0 != 0xa000bu)
     {
         eax = (uintptr_t)t4;
         edx = t5;
-        eax = ((struct o_1028ce40_v22 *)eax)->f_34;
+        eax = ((struct o_1028ce40_v24 *)eax)->f_34;
     }
     else
     {
         eax = (uintptr_t)t4;
         edx = t5;
-        eax = ((struct o_1028ce40_v22 *)eax)->f_44;
+        eax = ((struct o_1028ce40_v24 *)eax)->f_44;
     }
     if (ebx->f_24->f_38 == eax)
     {
@@ -86,22 +101,32 @@ L_1028ce8d:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t6 = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_18.f_0 = (uintptr_t)(&g_103b98f8);
+        t6 = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t7 = (*out_ecx);
     t8 = (*out_edx);
     *out_ecx = t7;
     *out_edx = t8;
-    t9 = ((XI_AT(-40) sqmdModel_GetItemName_wrapper_b((uintptr_t)arg1, arg2, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t9 = (sqmdModel_GetItemName_wrapper_b((uintptr_t)arg1, arg2, reg_esi, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    }
     t10 = (*out_ecx);
     t11 = (*out_edx);
-    sq_debug_printf(-48, (uintptr_t)(&g_103ba25c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103ba25c));
+    {
+        l_28.f_0 = t9;
+        sq_debug_printf(-48, (uintptr_t)(&g_103ba25c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103ba25c));
+    }
     return 0u;
 L_1028cebd:;
     return edi;
-    return eax;
 }
 
 #undef sq_debug_printf
+#undef l_18
+#undef l_28
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqmdIOFindShapeForSkin(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) sqmdIOFindShapeForSkin((void *)(uintptr_t)(a0), (struct o_10279fd0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

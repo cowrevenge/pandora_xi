@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ba2b0 */
 #define XI_TYPED
 #include "FsTextInput_fn_101ba2b0_101ba2b0.h"
+#include "FsTextInputSubA_wraps_ClearBufferA_101ba330.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: FsTextInputSubA_wraps_ClearBufferA */
-#ifdef XI_JUDGE32
-#include "FsTextInputSubA_wraps_ClearBufferA_101ba330.h"
-#ifdef XI_STACK
-#define FsTextInputSubA_wraps_ClearBufferA(sp, a0, a1, a3) (FsTextInputSubA_wraps_ClearBufferA)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3))
-#else
-#define FsTextInputSubA_wraps_ClearBufferA(sp, a0, a1, a3) (FsTextInputSubA_wraps_ClearBufferA)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3))
-#endif
-#else
-extern void FsTextInputSubA_wraps_ClearBufferA(uintptr_t, uintptr_t, uintptr_t *);
-#define FsTextInputSubA_wraps_ClearBufferA(sp, ...) (FsTextInputSubA_wraps_ClearBufferA)(__VA_ARGS__)
-#endif
-uintptr_t FsTextInput_fn_101ba2b0(struct o_101a8b50_v2 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t FsTextInput_fn_101ba2b0(struct o_101ba280_1 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -27,7 +16,7 @@ uintptr_t FsTextInput_fn_101ba2b0(struct o_101a8b50_v2 *self, uint32_t arg1, uin
     uint32_t t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = (FsTextInputSubA_wraps_ClearBufferA(-8, (uintptr_t)self, edx, out_edx), 0u);
+    t1 = ((XI_AT(-8) FsTextInputSubA_wraps_ClearBufferA((struct o_101ba330_0 *)self, edx, out_edx)), 0u);
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (!(arg1 & 1u))
@@ -48,7 +37,5 @@ uintptr_t FsTextInput_fn_101ba2b0(struct o_101a8b50_v2 *self, uint32_t arg1, uin
     return eax;
 }
 
-#undef FsTextInputSubA_wraps_ClearBufferA
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInput_fn_101ba2b0(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) FsTextInput_fn_101ba2b0((struct o_101a8b50_v2 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define FsTextInput_fn_101ba2b0(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) FsTextInput_fn_101ba2b0((struct o_101ba280_1 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

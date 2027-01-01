@@ -1,74 +1,148 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102375a0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102375a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwRaceMenu_DispRace_102375a0.h"
+#include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-/* not converted yet: CTkMenuMng_CreateDrawMenu */
-#ifdef XI_JUDGE32
-#include "CTkMenuMng_CreateDrawMenu_1015e350.h"
-#ifdef XI_STACK
-#define CTkMenuMng_CreateDrawMenu(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, ...) ((uintptr_t)(uint32_t)(CTkMenuMng_CreateDrawMenu)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#else
-#define CTkMenuMng_CreateDrawMenu(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, ...) ((uintptr_t)(uint32_t)(CTkMenuMng_CreateDrawMenu)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#endif
-#else
-extern uintptr_t CTkMenuMng_CreateDrawMenu(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define CTkMenuMng_CreateDrawMenu(sp, ...) (CTkMenuMng_CreateDrawMenu)(__VA_ARGS__)
-#endif
-void CIwRaceMenu_DispRace(struct o_102375a0_0 *param_1, uintptr_t param_2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+void CIwRaceMenu_DispRace(uint32_t *param_1, uint32_t param_2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    *out_edi = (*out_ecx);
-    *out_eax = (XI_AT(-16) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_103880b4), in_esi, out_edx));
-    *out_eax = (XI_AT(-16) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_103880a0), in_esi, out_edx));
-    *out_eax = (XI_AT(-16) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_1038808c), in_esi, out_edx));
-    *out_eax = (XI_AT(-16) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_10388078), in_esi, out_edx));
-    *out_eax = (XI_AT(-16) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_10388064), in_esi, out_edx));
-    *out_eax = (XI_AT(-16) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_10388050), in_esi, out_edx));
-    *out_eax = (XI_AT(-16) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_1038803c), in_esi, out_edx));
-    *out_eax = (XI_AT(-16) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_10388028), in_esi, out_edx));
-    switch ((uint32_t)param_2)
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_esi = in_esi;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+
+    *out_edx = in_edx;
+    t1 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103880b4u, reg_esi, (pnx_sp0_src - 0x10u), out_edx);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_eax = eax;
+    *out_edx = edx;
+    t3 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103880a0u, reg_esi, (pnx_sp0_src - 0x10u), out_edx);
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    *out_eax = eax;
+    *out_edx = edx;
+    t5 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1038808cu, reg_esi, (pnx_sp0_src - 0x10u), out_edx);
+    t6 = (*out_edx);
+    eax = t5;
+    edx = t6;
+    *out_eax = eax;
+    *out_edx = edx;
+    t7 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388078u, reg_esi, (pnx_sp0_src - 0x10u), out_edx);
+    t8 = (*out_edx);
+    eax = t7;
+    edx = t8;
+    *out_eax = eax;
+    *out_edx = edx;
+    t9 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388064u, reg_esi, (pnx_sp0_src - 0x10u), out_edx);
+    t10 = (*out_edx);
+    eax = t9;
+    edx = t10;
+    *out_eax = eax;
+    *out_edx = edx;
+    t11 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388050u, reg_esi, (pnx_sp0_src - 0x10u), out_edx);
+    t12 = (*out_edx);
+    eax = t11;
+    edx = t12;
+    *out_eax = eax;
+    *out_edx = edx;
+    t13 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1038803cu, reg_esi, (pnx_sp0_src - 0x10u), out_edx);
+    t14 = (*out_edx);
+    eax = t13;
+    edx = t14;
+    *out_eax = eax;
+    *out_edx = edx;
+    t15 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388028u, reg_esi, (pnx_sp0_src - 0x10u), out_edx);
+    t16 = (*out_edx);
+    eax = t15;
+    edx = t16;
+    if (param_2 > 7u) goto L_10237700;
+    switch (param_2)
     {
-        case 0:
-            *out_eax = CTkMenuMng_CreateDrawMenu(-24, 0x0u, (uintptr_t)(&g_10621838), (uintptr_t)(&g_10621838), (uintptr_t)(&g_103880b4), 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (uintptr_t)(&g_103880b4), 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_103880b4), 1u, 0u);
-            param_1->a_0[0].f_1c = param_2;
-            return;
-        case 1:
-            *out_eax = CTkMenuMng_CreateDrawMenu(-24, 0x0u, (uintptr_t)(&g_10621838), (uintptr_t)(&g_10621838), (uintptr_t)(&g_103880a0), 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (uintptr_t)(&g_103880a0), 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_103880a0), 1u, 0u);
-            param_1->a_0[0].f_1c = param_2;
-            return;
-        case 2:
-            *out_eax = CTkMenuMng_CreateDrawMenu(-24, 0x0u, (uintptr_t)(&g_10621838), (uintptr_t)(&g_10621838), (uintptr_t)(&g_1038808c), 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (uintptr_t)(&g_1038808c), 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1038808c), 1u, 0u);
-            param_1->a_0[0].f_1c = param_2;
-            return;
-        case 3:
-            *out_eax = CTkMenuMng_CreateDrawMenu(-24, 0x0u, (uintptr_t)(&g_10621838), (uintptr_t)(&g_10621838), (uintptr_t)(&g_10388078), 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (uintptr_t)(&g_10388078), 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10388078), 1u, 0u);
-            param_1->a_0[0].f_1c = param_2;
-            return;
-        case 4:
-            *out_eax = CTkMenuMng_CreateDrawMenu(-24, 0x0u, (uintptr_t)(&g_10621838), (uintptr_t)(&g_10621838), (uintptr_t)(&g_10388064), 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (uintptr_t)(&g_10388064), 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10388064), 1u, 0u);
-            param_1->a_0[0].f_1c = param_2;
-            return;
-        case 5:
-            *out_eax = CTkMenuMng_CreateDrawMenu(-24, 0x0u, (uintptr_t)(&g_10621838), (uintptr_t)(&g_10621838), (uintptr_t)(&g_10388050), 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (uintptr_t)(&g_10388050), 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10388050), 1u, 0u);
-            param_1->a_0[0].f_1c = param_2;
-            return;
-        case 6:
-            *out_eax = CTkMenuMng_CreateDrawMenu(-24, 0x0u, (uintptr_t)(&g_10621838), (uintptr_t)(&g_10621838), (uintptr_t)(&g_1038803c), 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (uintptr_t)(&g_1038803c), 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1038803c), 1u, 0u);
-            param_1->a_0[0].f_1c = param_2;
-            return;
-        case 7:
-            *out_eax = CTkMenuMng_CreateDrawMenu(-24, 0x0u, (uintptr_t)(&g_10621838), (uintptr_t)(&g_10621838), (uintptr_t)(&g_10388028), 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (uintptr_t)(&g_10388028), 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10388028), 1u, 0u);
+    case 0: goto L_10237630;
+    case 1: goto L_1023764b;
+    case 2: goto L_10237666;
+    case 3: goto L_10237681;
+    case 4: goto L_1023769c;
+    case 5: goto L_102376b7;
+    case 6: goto L_102376d2;
+    case 7: goto L_102376ed;
+    default: XI_TRAP(0u, "switch");
     }
-    param_1->a_0[0].f_1c = param_2;
+    return;
+L_10237630: ;
+    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, in_zf, reg_ebx, (*out_edi), reg_esi, (pnx_sp0_src - 0x18u), 0x103880b4u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu), (uint32_t)(param_2));
+    reg_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_1023764b: ;
+    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, in_zf, reg_ebx, (*out_edi), reg_esi, (pnx_sp0_src - 0x18u), 0x103880a0u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu), (uint32_t)(param_2));
+    reg_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_10237666: ;
+    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, in_zf, reg_ebx, (*out_edi), reg_esi, (pnx_sp0_src - 0x18u), 0x1038808cu, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu), (uint32_t)(param_2));
+    reg_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_10237681: ;
+    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, in_zf, reg_ebx, (*out_edi), reg_esi, (pnx_sp0_src - 0x18u), 0x10388078u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu), (uint32_t)(param_2));
+    reg_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_1023769c: ;
+    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, in_zf, reg_ebx, (*out_edi), reg_esi, (pnx_sp0_src - 0x18u), 0x10388064u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu), (uint32_t)(param_2));
+    reg_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_102376b7: ;
+    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, in_zf, reg_ebx, (*out_edi), reg_esi, (pnx_sp0_src - 0x18u), 0x10388050u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu), (uint32_t)(param_2));
+    reg_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_102376d2: ;
+    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, in_zf, reg_ebx, (*out_edi), reg_esi, (pnx_sp0_src - 0x18u), 0x1038803cu, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu), (uint32_t)(param_2));
+    reg_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_102376ed: ;
+    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, in_zf, reg_ebx, (*out_edi), reg_esi, (pnx_sp0_src - 0x18u), 0x10388028u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+L_10237700: ;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu), (uint32_t)(param_2));
+    reg_esi = in_esi;
+    *out_edi = in_edi;
     return;
 }
-
-#undef CTkMenuMng_CreateDrawMenu
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CIwRaceMenu_DispRace(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) CIwRaceMenu_DispRace((struct o_102375a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

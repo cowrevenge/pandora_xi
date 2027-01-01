@@ -1,15 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101164b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101164b0 */
+#define XI_TYPED
 #include "ntTcpDLLGetError_101164b0.h"
 
-void ntTcpDLLGetError(uint32_t param_1, uint32_t *param_2, uint32_t *out_eax)
+void ntTcpDLLGetError(struct o_100ef8f0_4 *param_1, struct o_10004ed0_0 *param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (324012))) + (316)));
-;
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    uintptr_t t1;
+    t1 = param_1->f_4f1ac->f_13c;
+    param_2->f_0 = t1;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpDLLGetError(a0, a1, a2) ntTcpDLLGetError((struct o_100ef8f0_4 *)(uintptr_t)(a0), (struct o_10004ed0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

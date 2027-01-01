@@ -20,11 +20,11 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
     XI_ENTER
 #ifdef XI_STACK
 #define l_28 (*(double *)(uintptr_t)(xi_my + (-40)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     double l_28;
-    uint32_t l_8;
+    struct o_100013c0_t3 l_8;
     uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
@@ -75,9 +75,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10280d3c;
         case 2:
@@ -85,9 +85,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             loc_28_d = l_28;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10280d67;
         case 3:
@@ -95,9 +95,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             loc_28_d = l_28;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10280d6d;
         case 4:
@@ -105,9 +105,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             loc_28_d = l_28;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10280d95;
         case 5:
@@ -115,9 +115,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             loc_28_d = l_28;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10280d9b;
         case 6:
@@ -125,9 +125,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             loc_28_d = l_28;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10280dc3;
         case 7:
@@ -135,9 +135,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             loc_28_d = l_28;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10280dc9;
         case 8:
@@ -145,9 +145,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             loc_28_d = l_28;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10280df1;
         default:

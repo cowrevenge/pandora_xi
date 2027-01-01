@@ -1,33 +1,99 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027c920.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027c920 */
+#define XI_TYPED
 #include "sqskSkeletonFindBone_1027c920.h"
-#include "sq_debug_printf_102858b0.h"
 
-void sqskSkeletonFindBone(uint32_t *param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#ifdef XI_STACK
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
+#endif
+void sqskSkeletonFindBone(struct o_1027c920_0 *param_1, struct o_1027c920_1 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_2) + (104)) != 0) {
-        iVar1 = 0;
-        if (((int32_t)(0) < (int32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 40u))))) {
-    iVar2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 32u)));
-          do {
-            if (iVar2 == param_2) {
-              *out_eax = (uint32_t)(iVar1); return;
-            }
-            iVar1 = iVar1 + 1;
-            iVar2 = iVar2 + 0xf8;
-          } while (((int32_t)(iVar1) < (int32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 40u)))));
-        }
-        *out_eax = sq_debug_printf(272316316u, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, out_edx)
-        ;
-        *out_eax = sq_debug_printf(272319740u, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, out_edx);
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_100013c0_t3 l_8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if (param_2->f_68 == 0)
+    {
+        goto L_1027c96c;
+    }
+    if (((int32_t)param_1->f_28) <= 0)
+    {
+        eax = 0u;
+        ecx = (uintptr_t)param_1;
+        edx = param_1->f_28;
+        goto L_1027c94b;
+    }
+    edx = param_1->f_28;
+    eax = 0u;
+    ecx = param_1->f_20;
+L_1027c93c:;
+    if (ecx == (uintptr_t)param_2)
+    {
+        goto L_1027c96e;
+    }
+    if (((int32_t)(((uint32_t)eax) + 1u)) < ((int32_t)((uint32_t)edx)))
+    {
+        eax = ((uint32_t)eax) + 1u;
+        ecx = (uint32_t)ecx + 0xf8u;
+        goto L_1027c93c;
+    }
+    eax = ((uint32_t)eax) + 1u;
+    ecx = (uint32_t)ecx + 0xf8u;
+L_1027c94b:;
+    *out_eax = (uint32_t)eax;
+    *out_ecx = ecx;
+    *out_edx = (uint32_t)edx;
+    {
+        l_c.f_0 = (uintptr_t)(&g_103b40ec);
+        l_8.f_0 = 0x381u;
+        t1 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    {
+        l_10.f_0 = (uintptr_t)(&g_103b379c);
+        sq_debug_printf(-24, (uintptr_t)(&g_103b44fc), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b44fc));
+    }
+L_1027c96c:;
+    eax = 0u;
+L_1027c96e:;
+    reg_esi = in_esi;
+    {
+        *out_eax = (uint32_t)eax;
+        return;
+    }
 }
+
+#undef sq_debug_printf
+#undef l_10
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqskSkeletonFindBone(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqskSkeletonFindBone((struct o_1027c920_0 *)(uintptr_t)(a0), (struct o_1027c920_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -3,13 +3,13 @@
 #include "CXiDollActor_unlink_caster_attachments_body_100ac070.h"
 #include "CXiAtelActor_UnlinkCasterAttachments_10085c90.h"
 
-void CXiDollActor_unlink_caster_attachments_body(uint32_t pnx_entry, struct o_100ac070_1 *self, struct o_100ac070_2 *arg1, uint32_t in_eax, uintptr_t in_esi, struct o_100ac070_1 *machine_esi, uintptr_t *out_esi)
+void CXiDollActor_unlink_caster_attachments_body(uint32_t pnx_entry, struct o_100ac070_1 *self, struct o_100ac070_2 *arg1, uint32_t in_eax, uint32_t in_esi, struct o_100ac070_1 *machine_esi, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
@@ -20,31 +20,31 @@ void CXiDollActor_unlink_caster_attachments_body(uint32_t pnx_entry, struct o_10
         case 1:
             eax = in_eax;
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100ac07d;
         case 2:
             eax = in_eax;
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100ac084;
         case 3:
             eax = in_eax;
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100ac08b;
         case 4:
             eax = in_eax;
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100ac095;
         case 5:
             eax = in_eax;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100ac09e;
         default:
             break;
@@ -67,11 +67,11 @@ E_100ac07d:;
         }
     }
 E_100ac09e:;
-    *out_esi = (uint32_t)in_esi;
+    *out_esi = in_esi;
     return;
 }
 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiDollActor_unlink_caster_attachments_body(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) CXiDollActor_unlink_caster_attachments_body(((a0) == 0x100ac07du ? 1u : (a0) == 0x100ac084u ? 2u : (a0) == 0x100ac08bu ? 3u : (a0) == 0x100ac095u ? 4u : (a0) == 0x100ac09eu ? 5u : 0u), (struct o_100ac070_1 *)(uintptr_t)(a1), (struct o_100ac070_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_100ac070_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7)))
+#define CXiDollActor_unlink_caster_attachments_body(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) CXiDollActor_unlink_caster_attachments_body(((a0) == 0x100ac07du ? 1u : (a0) == 0x100ac084u ? 2u : (a0) == 0x100ac08bu ? 3u : (a0) == 0x100ac095u ? 4u : (a0) == 0x100ac09eu ? 5u : 0u), (struct o_100ac070_1 *)(uintptr_t)(a1), (struct o_100ac070_2 *)(uintptr_t)(a2), (a3), (a4), (struct o_100ac070_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7)))

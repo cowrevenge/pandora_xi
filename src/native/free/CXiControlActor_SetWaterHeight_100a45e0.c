@@ -4,7 +4,7 @@
 
 void CXiControlActor_SetWaterHeight(struct o_100a45e0_0 *param_1, uintptr_t param_2)
 {
-    param_1->a_34[81] = param_2;
+    param_1->f_178 = param_2;
     return;
 }
 

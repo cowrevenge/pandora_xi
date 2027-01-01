@@ -1,27 +1,23 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011e200 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011e200.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_shape_sheet_create_inner_step_1011e200.h"
 
-void menu_shape_sheet_create_inner_step(uintptr_t param_1, struct o_10065bd0_v146 **param_2, uint32_t param_3)
+uint32_t menu_shape_sheet_create_inner_step(uint32_t param_1, uint32_t *param_2, uint32_t param_3)
 {
-    uint32_t uVar1;
-    uintptr_t puVar2;
-    puVar2 = (uintptr_t)(*param_2);
-    for (uVar1 = param_3 >> 2; uVar1 != 0; uVar1 = uVar1 - 1)
-    {
-        *((uint32_t *)param_1) = *((uint32_t *)puVar2);
-        puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
-        param_1 = (uintptr_t)(((uint32_t *)param_1) + (1));
-    }
-    for (uVar1 = param_3 & 3; uVar1 != 0; uVar1 = uVar1 - 1)
-    {
-        *((uint8_t *)param_1) = (uint8_t)(*((uint8_t *)puVar2));
-        puVar2 = (uintptr_t)(((uint8_t *)puVar2) + (1));
-        param_1 = (uintptr_t)(((uint8_t *)param_1) + (1));
-    }
-    *(uint32_t *)param_2 = (uint32_t)((uintptr_t)*(uint32_t *)param_2 + param_3);
-    return;
-}
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_shape_sheet_create_inner_step(a0, a1, a2) menu_shape_sheet_create_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10065bd0_v146 **)(uintptr_t)(a1), (a2))
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2)));
+    esi = t1;
+    edi = param_1;
+    ecx = param_3 >> 2u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (0u ? (uint32_t)-4 : 4u); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+    ecx = param_3 & 3u;
+    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi)))); esi += (0u ? (uint32_t)-1 : 1u); edi += (0u ? (uint32_t)-1 : 1u); ecx--; }
+    t2 = param_3 + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2)));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2)), (uint32_t)(t2));
+    return (uint32_t)(uintptr_t)(param_2);
+}

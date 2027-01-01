@@ -8,15 +8,15 @@
 void FsLanguageConfigMenu_ctor(struct o_1019bfe0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    *out_esi = (uintptr_t)((struct o_10023290_v51 *)(*out_ecx));
+    *out_esi = (uintptr_t)((struct o_10023290_v50 *)(*out_ecx));
     uintptr_t iVar1;
     uintptr_t uVar2;
-    *out_eax = (NetCellFont_ClearWords(((struct o_10023290_v51 *)(*out_ecx))), 0u);
+    *out_eax = (NetCellFont_ClearWords(((struct o_10023290_v50 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;
     param_1->f_0 = (uintptr_t)c_10336f30;
-    iVar1 = (XI_AT(-16) menu_conf3win_fn_101addc0(1684957559u, 387u, (uintptr_t)((struct o_10023290_v51 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
+    iVar1 = (XI_AT(-16) menu_conf3win_fn_101addc0(1684957559u, 387u, (uintptr_t)((struct o_10023290_v50 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
     param_1->f_14 = iVar1;
     if (iVar1 == 0)
     {

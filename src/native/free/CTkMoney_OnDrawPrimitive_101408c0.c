@@ -16,7 +16,7 @@ uintptr_t CTkMoney_OnDrawPrimitive(uintptr_t self, uint32_t in_edx, uintptr_t *o
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_1007a1c0_v615 *t1;
+    struct o_100213e0_2 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -26,7 +26,7 @@ uintptr_t CTkMoney_OnDrawPrimitive(uintptr_t self, uint32_t in_edx, uintptr_t *o
     uintptr_t t8;
     *out_ecx = self;
     *out_edx = in_edx;
-    t1 = ((struct o_1007a1c0_v615 *)CTkInspect_fn_100eb490(0u, 0u, out_edx));
+    t1 = ((struct o_100213e0_2 *)CTkInspect_fn_100eb490(0u, 0u, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -41,7 +41,7 @@ uintptr_t CTkMoney_OnDrawPrimitive(uintptr_t self, uint32_t in_edx, uintptr_t *o
         edx = t3;
         t4 = ((uint32_t)ecx & 0xffff0000u) | ((uint16_t)(((struct o_101408c0_0 *)self)->f_16_2 + 0x1fu));
         t5 = ((uint32_t)edx & 0xffff0000u) | ((uint16_t)(((struct o_101408c0_0 *)self)->f_14_2 + 0x67u));
-        t6 = ((struct o_1007a1c0_v615 *)eax)->f_4;
+        t6 = ((struct o_100213e0_2 *)eax)->f_4;
         *out_eax = t6;
         *out_edx = t5;
         t7 = (XI_AT(-24) CTkMoney_DrawMoneyStringRA(1u, t6, t5, t4, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx));

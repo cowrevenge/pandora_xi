@@ -4,7 +4,7 @@
 
 uint32_t KmItem_KmItem_container_is_sorted(struct KmItem *self, uint32_t arg1, uint32_t arg2)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t esi;
     uint32_t t1;
@@ -17,9 +17,9 @@ uint32_t eax;
         eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         goto L_1021caaf;
     }
-    if ((uint8_t)arg1 >= xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (self->field_0xc) + 0x18u))) goto L_1021ca74;
-    ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (self->field_0xc) + 0x18u));
-    esi = (self->field_0xc);
+    if ((uint8_t)arg1 >= xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu)) + 0x18u))) goto L_1021ca74;
+    ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu)) + 0x18u));
+    esi = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu));
     if ((uint8_t)arg2 < (uint8_t)ecx) goto L_1021ca7b;
 L_1021ca74: ;
     return arg1 & 0xffffff00u;
@@ -35,5 +35,4 @@ L_1021ca7b: ;
     eax = esi * 0x288u + (uint32_t)(uintptr_t)(self) + (uint8_t)arg1 * 8u + 0x804u;
 L_1021caaf: ;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }

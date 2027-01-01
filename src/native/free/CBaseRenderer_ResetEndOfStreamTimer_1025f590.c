@@ -6,9 +6,9 @@ void CBaseRenderer_ResetEndOfStreamTimer(uint32_t pnx_entry, struct o_1025f590_1
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     switch (pnx_entry)
@@ -16,13 +16,13 @@ void CBaseRenderer_ResetEndOfStreamTimer(uint32_t pnx_entry, struct o_1025f590_1
         case 1:
             eax = in_eax;
             self = ((struct o_1025f590_1 *)(*out_ecx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1025f59d;
         case 2:
             eax = in_eax;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1025f5ae;
         default:
             break;

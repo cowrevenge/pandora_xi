@@ -16,7 +16,7 @@ void png_read_transform_info(uintptr_t arg1, struct o_102bf550_1 *arg2, uint32_t
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    if ((((struct o_102bf550_0 *)arg1)->f_71 & 0x10u) == 0u)
+    if ((((struct o_102bf550_0 *)arg1)->f_71_1 & 0x10u) == 0u)
     {
         edx = in_edx;
     }
@@ -28,7 +28,7 @@ void png_read_transform_info(uintptr_t arg1, struct o_102bf550_1 *arg2, uint32_t
             goto L_102bf57d;
         }
         edx = ((uint32_t)in_edx & 0xffffff00u) | arg2->f_19;
-        t1 = ((struct o_102bf550_0 *)arg1)->f_11a;
+        t1 = ((struct o_102bf550_0 *)arg1)->f_11a_2;
         arg2->f_19 = (uint8_t)((uint8_t)((((((uint32_t)edx) & 0xffffff00u) | (t1 != 0u)) * 4u) + 2u));
         edx = (((((uint32_t)edx) & 0xffffff00u) | (t1 != 0u)) * 4u) + 2u;
     L_102bf593:;
@@ -36,23 +36,23 @@ void png_read_transform_info(uintptr_t arg1, struct o_102bf550_1 *arg2, uint32_t
     L_102bf597:;
         arg2->f_16 = (uint16_t)0u;
     }
-    if ((((struct o_102bf550_0 *)arg1)->f_70 & 0x80u) != 0u)
+    if ((((struct o_102bf550_0 *)arg1)->f_70_1 & 0x80u) != 0u)
     {
         arg2->f_19 = (uint8_t)(arg2->f_19 & 0xfbu);
         arg2->f_16 = (uint16_t)0u;
         esi = arg1 + 0x138u;
         edi = (uintptr_t)(&arg2->p_5a);
-        ((struct o_1012c980_buf *)edi)->f_0_4 = ((struct o_1012c980_buf *)esi)->f_0_4;
+        ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-        ((struct o_1012c980_buf *)edi)->f_0_4 = ((struct o_1012c980_buf *)esi)->f_0_4;
+        ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-        ((struct o_1012c980_buf *)edi)->f_0_2 = (uint16_t)((struct o_1012c980_buf *)esi)->f_0_2;
+        ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((struct o_10015cb0_v964 *)esi)->f_0_2;
         esi = (uint32_t)esi + (in_df ? (-2) : 2u);
         edi = (uint32_t)edi + (in_df ? (-2) : 2u);
     }
-    if ((((struct o_102bf550_0 *)arg1)->f_71 & 0x20u) != 0u)
+    if ((((struct o_102bf550_0 *)arg1)->f_71_1 & 0x20u) != 0u)
     {
         t2 = ((struct o_102bf550_0 *)arg1)->f_15c;
         arg2->f_28 = t2;
@@ -60,14 +60,14 @@ void png_read_transform_info(uintptr_t arg1, struct o_102bf550_1 *arg2, uint32_t
         arg2->f_fc = t3;
         edx = t3;
     }
-    if ((((struct o_102bf550_0 *)arg1)->f_71 & 4u) != 0u)
+    if ((((struct o_102bf550_0 *)arg1)->f_71_1 & 4u) != 0u)
     {
         if (arg2->f_18 == 0x10u)
         {
             arg2->f_18 = (uint8_t)8u;
         }
     }
-    if ((((struct o_102bf550_0 *)arg1)->f_70 & 0x40u) != 0u)
+    if ((((struct o_102bf550_0 *)arg1)->f_70_1 & 0x40u) != 0u)
     {
         if (arg2->f_19 == 2u)
         {
@@ -89,18 +89,18 @@ void png_read_transform_info(uintptr_t arg1, struct o_102bf550_1 *arg2, uint32_t
         }
     }
 L_102bf60d:;
-    if ((((struct o_102bf550_0 *)arg1)->f_70 & 4u) != 0u)
+    if ((((struct o_102bf550_0 *)arg1)->f_70_1 & 4u) != 0u)
     {
         if (arg2->f_18 < 8u)
         {
             arg2->f_18 = (uint8_t)8u;
         }
     }
-    if ((((struct o_102bf550_0 *)arg1)->f_71 & 0x40u) != 0u)
+    if ((((struct o_102bf550_0 *)arg1)->f_71_1 & 0x40u) != 0u)
     {
         arg2->f_19 = (uint8_t)(arg2->f_19 | 2u);
     }
-    if ((((struct o_102bf550_0 *)arg1)->f_72 & 0x60u) != 0u)
+    if ((((struct o_102bf550_0 *)arg1)->f_72_1 & 0x60u) != 0u)
     {
         arg2->f_19 = (uint8_t)(arg2->f_19 & 0xfdu);
     }
@@ -116,7 +116,7 @@ L_102bf60d:;
     }
     arg2->f_1d = (uint8_t)3u;
 L_102bf648:;
-    if ((((struct o_102bf550_0 *)arg1)->f_72 & 4u) != 0u)
+    if ((((struct o_102bf550_0 *)arg1)->f_72_1 & 4u) != 0u)
     {
         arg2->f_19 = (uint8_t)(((uint32_t)edx) & 0xfbu);
         edx = (((uint32_t)edx) & 0xffffff00u) | (((uint32_t)edx) & 0xfbu);
@@ -130,7 +130,7 @@ L_102bf648:;
         edx = (((uint32_t)edx) & 0xffffff00u) | arg2->f_19;
         arg2->f_1d = (uint8_t)((uint8_t)(arg2->f_1d + 1u));
     }
-    if ((((struct o_102bf550_0 *)arg1)->f_71 & 0x80u) != 0u)
+    if ((((struct o_102bf550_0 *)arg1)->f_71_1 & 0x80u) != 0u)
     {
         if (((uint8_t)((uint32_t)edx)) == 2u)
         {
@@ -144,7 +144,7 @@ L_102bf648:;
         arg2->f_1d = (uint8_t)((uint8_t)(arg2->f_1d + 1u));
     }
 L_102bf671:;
-    if ((((struct o_102bf550_0 *)arg1)->f_72 & 0x10u) == 0u)
+    if ((((struct o_102bf550_0 *)arg1)->f_72_1 & 0x10u) == 0u)
     {
         eax = arg1;
         cf = 0u;
@@ -187,7 +187,7 @@ L_102bf671:;
     ecx->f_c = t5;
     return;
 L_102bf57d:;
-    if (((struct o_102bf550_0 *)arg1)->f_11a != 0u)
+    if (((struct o_102bf550_0 *)arg1)->f_11a_2 != 0u)
     {
         arg2->f_19 = (uint8_t)((uint8_t)((uint32_t)edx | 4u));
         edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)((uint32_t)edx | 4u));

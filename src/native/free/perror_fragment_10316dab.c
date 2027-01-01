@@ -3,13 +3,19 @@
 #include "perror_fragment_10316dab.h"
 #include "perror_fragment_b_10316dae.h"
 
-void perror_fragment(uintptr_t in_zf)
+uintptr_t perror_fragment(uintptr_t in_zf)
 {
+    uintptr_t in_eax = 0u;
+    uint32_t self = 0u;
+    uint32_t in_edx = 0u;
     if (!in_zf)
     {
-        perror_fragment_b();
+        goto L_10010316dae;
     }
+    return in_eax;
+L_10010316dae:;
+    return perror_fragment_b();
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define perror_fragment(a0) perror_fragment((uintptr_t)(uintptr_t)(a0))
+#define perror_fragment(a0) ((uint32_t)(uintptr_t)perror_fragment((uintptr_t)(uintptr_t)(a0)))

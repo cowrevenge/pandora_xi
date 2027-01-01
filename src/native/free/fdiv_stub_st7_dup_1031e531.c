@@ -4,8 +4,7 @@
 
 uint32_t fdiv_stub_st7_dup(void)
 {
-    XI_TRAP(0x31e534u, "int 6 reached");
-    XI_TRAP(0x31e534u, "no way on");
+    XI_TRAP(0u, "switch");
+    XI_TRAP(0u, "switch");
     return 0;
-    return 0u;
 }

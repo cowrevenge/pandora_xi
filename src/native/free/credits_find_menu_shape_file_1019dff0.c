@@ -38,7 +38,7 @@ void credits_find_menu_shape_file(struct o_10039410_0 *param_1, uintptr_t *out_e
         }
         pcVar2 = (uintptr_t)(&g_1037a854);
     }
-    uVar1 = ShapeMng_FindShape(-12, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].f_2a0)), pcVar2, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    uVar1 = ((uint32_t)ShapeMng_FindShape(-12, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), pcVar2, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     param_1->f_4 = uVar1;
 L_1019e01c:;
     *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(((int32_t)param_1->f_4) != 0)) * 2) + (-1))));

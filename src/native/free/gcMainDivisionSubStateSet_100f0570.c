@@ -1,16 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f0570.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f0570 */
+#define XI_TYPED
 #include "gcMainDivisionSubStateSet_100f0570.h"
 
-uint32_t gcMainDivisionSubStateSet(uint32_t *param)
+uint32_t gcMainDivisionSubStateSet(uint8_t *param)
 {
-const uint32_t p = (XI_GLOBAL(uint32_t, 0x104DF770u));
-    if (p == 0u)
+    uintptr_t eax;
+    if (g_104df770 != 0)
     {
-        return 0u;
+        eax = g_104df770;
+        goto L_100f057c;
     }
-
-    xi_st8(XI_PTR(unsigned char *, p) + (86293), (uint8_t)((*(uint8_t *)((char *)(param) + 0u))));
-    return (p & 0xFFFFFF00u) | 1u;
-    return 0u;
+    eax = g_104df770;
+    return (uint32_t)eax & 0xffffff00u;
+L_100f057c:;
+    ((struct o_100e19a0_v0 *)eax)->a_15110[5] = (uint8_t)(*param);
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcMainDivisionSubStateSet(a0) gcMainDivisionSubStateSet((uint8_t *)(uintptr_t)(a0))

@@ -3,26 +3,15 @@
 #include "Mdl_do_sqmdModelShow_10273830.h"
 #include "sqmdModelHide_10278d20.h"
 #include "sqmdModelShow_10278c10.h"
-
-/* not converted yet: sqmdModelUpdate */
-#ifdef XI_JUDGE32
 #include "sqmdModelUpdate_102784b0.h"
-#ifdef XI_STACK
-#define sqmdModelUpdate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20) (sqmdModelUpdate)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
-#else
-#define sqmdModelUpdate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20) (sqmdModelUpdate)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
-#endif
-#else
-extern void sqmdModelUpdate(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqmdModelUpdate(sp, ...) (sqmdModelUpdate)(__VA_ARGS__)
-#endif
+
 void Mdl_do_sqmdModelShow(uint32_t pnx_entry, void *self, struct o_10273830_2 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t machine_esi, struct o_10273830_11 *arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -46,15 +35,15 @@ void Mdl_do_sqmdModelShow(uint32_t pnx_entry, void *self, struct o_10273830_2 *a
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10273848;
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1027384e;
         case 4:
             eax = (*out_eax);
@@ -83,7 +72,7 @@ E_10273838:;
     ecx = t2;
     edx = t3;
 E_10273848:;
-    (sqmdModelUpdate(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, in_ebx, in_edi, edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    ((XI_AT(-20) sqmdModelUpdate(0u, ((void *)(*out_ecx)), (uintptr_t)arg1, in_ebx, in_edi, edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
 E_1027384e:;
     *out_esi = in_esi;
     return;
@@ -96,7 +85,6 @@ E_10273853:;
     return;
 }
 
-#undef sqmdModelUpdate
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

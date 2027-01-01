@@ -4,6 +4,6 @@
 
 void reset_g_sqgxViewportDirty_used_by_StAvatarRender(void)
 {
-    g_109a2730.f_0_4 = 1;
+    g_109a2730.a_0[0].f_0_4 = 1;
     return;
 }

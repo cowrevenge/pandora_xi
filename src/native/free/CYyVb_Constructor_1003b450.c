@@ -5,11 +5,11 @@
 
 void CYyVb_Constructor(struct o_1003b450_0 *param_1, uintptr_t param_2, uint32_t param_3, uint32_t param_4, uintptr_t param_5, struct o_1003b210_t3 *param_6, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (uint32_t)(*out_ecx);
+    *out_esi = (*out_ecx);
     *out_edx = param_4;
-    param_1->f_0 = (struct o_1003b1c0_v4 *)c_1032aae0;
+    param_1->f_0 = (struct o_100108b0_v493 *)c_1032aae0;
     param_1->f_8 = 0;
-    (VertexBufferList_Register((struct o_1003b210_15 *)param_1, out_eax), (*out_eax));
+    (VertexBufferList_Register((struct o_100108b0_v490 *)param_1, out_eax), (*out_eax));
     param_1->f_c = param_2;
     param_1->f_10 = param_3;
     param_1->f_18 = param_5;

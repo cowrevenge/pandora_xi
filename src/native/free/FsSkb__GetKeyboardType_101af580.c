@@ -1,14 +1,20 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101af580 */
 #define XI_TYPED
 #include "FsSkb__GetKeyboardType_101af580.h"
-#include "FsSkb__GetCurrentKeyTableData_101af630.h"
 
+/* not converted yet: FsSkb__GetCurrentKeyTableData */
+#ifdef XI_JUDGE32
+#include "FsSkb__GetCurrentKeyTableData_101af630.h"
+#define FsSkb__GetCurrentKeyTableData(a0) ((uintptr_t)(uint32_t)(FsSkb__GetCurrentKeyTableData)((unsigned char *)(uintptr_t)(a0)))
+#else
+extern uintptr_t FsSkb__GetCurrentKeyTableData(uintptr_t);
+#endif
 uintptr_t FsSkb__GetKeyboardType(struct o_101af580_0 *self, uintptr_t arg1, uintptr_t arg2)
 {
-    struct o_101aedc0_v182 *eax;
-    struct o_101aedc0_v182 *t1;
+    struct o_101aedc0_v193 *eax;
+    struct o_101aedc0_v193 *t1;
     uint32_t t2;
-    t1 = ((struct o_101aedc0_v182 *)FsSkb__GetCurrentKeyTableData((struct o_101aebe0_0 *)self));
+    t1 = ((struct o_101aedc0_v193 *)FsSkb__GetCurrentKeyTableData((uintptr_t)self));
     if (arg1 == 1u)
     {
         goto L_101af59e;
@@ -60,8 +66,10 @@ L_101af5ed:;
     return ((((struct o_10001240_v326 *)g_10456a28)->f_8_4 != 0) * 8u) + 3u;
 L_101af608:;
     return self->f_2c;
-    return (uintptr_t)(eax);
+    return (uintptr_t)((uintptr_t)(eax));
 }
+
+#undef FsSkb__GetCurrentKeyTableData
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsSkb__GetKeyboardType(a0, a1, a2, a3) ((uint32_t)(uintptr_t)FsSkb__GetKeyboardType((struct o_101af580_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

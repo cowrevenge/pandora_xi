@@ -1,32 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10228b10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10228b10 */
+#define XI_TYPED
 #include "cig_dat_filename_10228b10.h"
 #include "FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v_101b9f20.h"
 #include "menu_conf1_fn_10228b40_10228b40.h"
 
-uint32_t cig_dat_filename(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t cig_dat_filename(uint8_t *self, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#else
+    struct o_100013c0_t3 l_20;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
+    struct o_1018d640_v6 *ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    xi_st8(self + (0), (uint8_t)(0u));
+    *self = (uint8_t)0u;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((menu_conf1_fn_10228b40((struct menu_conf1 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
-    t2 = (*out_edx);
-    if ((XI_GLOBAL(uint32_t, 0x10662db0u)) != 0u)
+    menu_conf1_fn_10228b40(self);
+    t1 = 0u;
+    t2 = (uint32_t)(*out_edx);
+    if (g_10662db0 != 0)
     {
         eax = t1;
-        ecx = (XI_GLOBAL(uint32_t, 0x10662db0u));
+        ecx = g_10662db0;
         edx = t2;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), 1u, 0u, 0u, 1u, 3u, 0x103862a0u, 0u, (pnx_esp - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+        {
+            l_20.f_0 = 0u;
+            ((XI_AT(-40) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)ecx, (uintptr_t)self, 1u, 0u, 0u, 1u, 3u, (uintptr_t)(&g_103862a0), reg_esi, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
+        }
     }
-    return (uint32_t)(uintptr_t)(self);
-    return eax;
+    return (uintptr_t)self;
 }
+
+#undef l_20
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define cig_dat_filename(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) cig_dat_filename((uint8_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))))

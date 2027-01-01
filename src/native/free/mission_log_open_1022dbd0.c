@@ -6,6 +6,7 @@
 void mission_log_open(struct o_1022dbd0_0 *self, uint32_t arg1)
 {
     uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -28,7 +29,7 @@ void mission_log_open(struct o_1022dbd0_0 *self, uint32_t arg1)
         case 4:
             goto L_1022dc32;
         default:
-            XI_TRAP(0x22dbddu, "switch");
+            XI_TRAP(0u, "switch");
     }
     return;
 L_1022dbe4:;
@@ -44,7 +45,10 @@ L_1022dc05:;
     self->f_70 = 8u;
     return;
 L_1022dc10:;
-    t2 = (mission_log_get_data(&pnx_callee_eax), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        t2 = (mission_log_get_data(&pnx_callee_eax), pnx_callee_eax);
+    }
     if ((uint32_t)t2 < 0x154u)
     {
         goto L_1022dc27;

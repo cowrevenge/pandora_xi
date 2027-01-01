@@ -15,7 +15,7 @@
 extern void debug_hex_dump(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define debug_hex_dump(sp, ...) (debug_hex_dump)(__VA_ARGS__)
 #endif
-uintptr_t FDtXiInit_step_debug_hex_dump(struct o_10108300_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t FDtXiInit_step_debug_hex_dump(struct o_10003710_t3 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -31,7 +31,7 @@ uintptr_t FDtXiInit_step_debug_hex_dump(struct o_10108300_0 *self, uint32_t arg1
     t1 = (*out_ecx);
     t2 = (uint32_t)(*out_edx);
     t3 = ((struct o_10108300_t3 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x14u), &pnx_callee_eax, out_ecx, out_edx)));
-    g_104e0b00 = (struct o_101085c0_t3 *)t3;
+    g_104e0b00 = (uintptr_t)t3;
     if (t3 != 0)
     {
         eax = (uintptr_t)t3;
@@ -48,4 +48,4 @@ uintptr_t FDtXiInit_step_debug_hex_dump(struct o_10108300_0 *self, uint32_t arg1
 #undef debug_hex_dump
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtXiInit_step_debug_hex_dump(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a9) FDtXiInit_step_debug_hex_dump((struct o_10108300_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define FDtXiInit_step_debug_hex_dump(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a9) FDtXiInit_step_debug_hex_dump((struct o_10003710_t3 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

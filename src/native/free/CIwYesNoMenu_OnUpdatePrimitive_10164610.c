@@ -26,7 +26,7 @@ uintptr_t CIwYesNoMenu_OnUpdatePrimitive(struct o_10164610_0 *self, uint32_t in_
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    t1 = self->f_14_2;
+    t1 = self->f_14;
     t2 = self->f_8;
     ((struct o_10118980_0 *)t2)->f_4c = (uint16_t)((uint16_t)(t1 + 1u));
     t3 = (in_eax & 0xffff0000u) | ((struct o_10118980_0 *)self->f_8)->f_4c;

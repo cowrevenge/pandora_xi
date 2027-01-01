@@ -9,7 +9,7 @@ uintptr_t YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step(uintptr_t arg1,
     uintptr_t t1;
     uint32_t t2;
     *out_eax = arg1;
-    t1 = YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step(arg1, arg2, (uint32_t)eax);
+    t1 = YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step(arg1, (struct o_100013c0_t3 *)arg2, (uint32_t)eax);
     if (((uint8_t)t1) != 0u)
     {
         goto L_100a3559;

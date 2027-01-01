@@ -1,45 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100843b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100843b0 */
+#define XI_TYPED
 #include "XiActor_XiActor_get_buff_height_100843b0.h"
 
-uint32_t XiActor_XiActor_get_buff_height(struct XiActor *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t XiActor_XiActor_get_buff_height(struct o_100843b0_0 *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d1;
+    double d1;
     double d2;
-    uint32_t eax;
-    uint32_t ecx;
-
-    if ((self->atel_work) == 0u)
+    uintptr_t eax;
+    struct o_100843b0_v10 *ecx;
+    if (self->f_70 == 0)
     {
-        eax = (self->atel_work);
+        eax = self->f_70;
         goto L_100843f3;
     }
-    eax = (self->atel_work);
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (212)) == 0u)
+    eax = self->f_70;
+    if (((struct o_100843b0_v0 *)eax)->f_d4 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (212));
+        eax = ((struct o_100843b0_v0 *)eax)->f_d4;
         goto L_100843f3;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (212));
-    d1 = (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (608))) + (336));
-    if (d1 == (double)(XI_GLOBAL(float, 0x103295d8u)))
+    eax = ((struct o_100843b0_v0 *)eax)->f_d4;
+    d1 = (double)((struct o_100843b0_v3 *)eax)->f_260->f_150;
+    if (d1 == ((double)g_103295d8))
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (608));
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        ecx = ((struct o_100843b0_v3 *)eax)->f_260;
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
         goto L_100843dd;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
-    return (eax & 0xffffff00u) | 1u;
-L_100843dd: ;
-    d2 = (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (344));
-    if (d2 == (double)(XI_GLOBAL(float, 0x103295d8u)))
+    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
+L_100843dd:;
+    d2 = (double)ecx->f_158;
+    if (d2 == ((double)g_103295d8))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
         goto L_100843f3;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
-    return (eax & 0xffffff00u) | 1u;
-L_100843f3: ;
-    return eax & 0xffffff00u;
-    return eax;
+    eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
+L_100843f3:;
+    return (uint32_t)eax & 0xffffff00u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_XiActor_get_buff_height(a0, a1, a2, a3, a4) XiActor_XiActor_get_buff_height((struct o_100843b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))

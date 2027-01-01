@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void lobby_thread_clear_handle(void);
+uint32_t lobby_thread_clear_handle(void);

@@ -6,19 +6,30 @@
 void YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper(uintptr_t param_1, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_ecx = (uintptr_t)g_10662db8;
-    uintptr_t uVar1;
-    if (g_10662db8 == 0)
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uint32_t eax;
+    uintptr_t ecx;
+    uint32_t t1;
+    if (g_10662db8 != 0)
     {
-        *out_eax = 0xffffffff;
+        ecx = g_10662db8;
+        goto L_101ba20e;
+    }
+    {
+        *out_eax = 0xffffffffu;
         return;
     }
-    uVar1 = (XI_AT(-8) sqPlayOnlineVulgarReplaceOffensiveWord_wrapper(0u, (struct o_101ba350_1 *)((struct o_101a8b50_v15 *)(*out_ecx)), (struct x_menu_conf1 *)param_1, param_1, in_cf, in_df, (*out_eax), in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    *out_eax = uVar1;
-    return;
+L_101ba20e:;
+    *out_eax = param_1;
+    t1 = (XI_AT(-8) sqPlayOnlineVulgarReplaceOffensiveWord_wrapper(0u, (struct o_101ba350_1 *)ecx, (struct x_menu_conf1 *)param_1, 0u, in_cf, in_df, (*out_eax), reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, reg_edi, reg_esi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    eax = t1;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

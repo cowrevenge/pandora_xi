@@ -4,7 +4,7 @@
 #include "Acter_IsEvent_10087060.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-void Acter_UpdateFrame_forward_helper_step_IsEvent(void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void Acter_UpdateFrame_forward_helper_step_IsEvent(void *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -14,7 +14,7 @@ void Acter_UpdateFrame_forward_helper_step_IsEvent(void *self, uintptr_t in_eax,
     struct o_10087230_v3 *t1;
     uintptr_t t2;
     uintptr_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
@@ -32,7 +32,7 @@ void Acter_UpdateFrame_forward_helper_step_IsEvent(void *self, uintptr_t in_eax,
         {
             eax = esi->f_120 >> 9u;
             *out_eax = eax;
-            t4 = ((XI_AT(-8) Acter_IsEvent(out_eax, out_ecx, out_edx)), (*out_eax));
+            t4 = (Acter_IsEvent(out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
             if (((uint8_t)t4) == 0u)
             {
                 if (((int32_t)(((g_104807ec.f_0_4 >> 3u) & 1u) - 1u)) >= 0)
@@ -60,7 +60,7 @@ void Acter_UpdateFrame_forward_helper_step_IsEvent(void *self, uintptr_t in_eax,
                         }
                     L_10087286:;
                         t5 = (uintptr_t)esi->f_a0;
-                        t6 = ((struct o_n18109 *)&g_1035b53c.a_0[(int32_t)((uint32_t)eax)])->a_0[(int32_t)((uint32_t)edx)];
+                        t6 = ((struct o_n17787 *)&g_1035b53c.a_0[(int32_t)((uint32_t)eax)])->a_0[(int32_t)((uint32_t)edx)];
                         XI_CALL_AT(-4, (uintptr_t)(*esi->f_a0)->f_2c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t5, (uintptr_t)t6, (uintptr_t)t5, (uintptr_t)0x6e69616du, (uintptr_t)0u, (uintptr_t)0u);
                         t7 = (g_104807ec.f_0_4 & 0xffffff00u) | (g_104807ec.f_0_4 & 0xf7u);
                         g_104807ec.f_0_4 = t7;
@@ -73,4 +73,4 @@ void Acter_UpdateFrame_forward_helper_step_IsEvent(void *self, uintptr_t in_eax,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Acter_UpdateFrame_forward_helper_step_IsEvent(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) Acter_UpdateFrame_forward_helper_step_IsEvent((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define Acter_UpdateFrame_forward_helper_step_IsEvent(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) Acter_UpdateFrame_forward_helper_step_IsEvent((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

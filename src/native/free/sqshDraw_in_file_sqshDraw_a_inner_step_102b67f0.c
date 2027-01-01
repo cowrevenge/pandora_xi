@@ -1,46 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b67f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b67f0 */
+#define XI_TYPED
 #include "sqshDraw_in_file_sqshDraw_a_inner_step_102b67f0.h"
 
-void sqshDraw_in_file_sqshDraw_a_inner_step(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+void sqshDraw_in_file_sqshDraw_a_inner_step(struct o_102b67f0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-*out_eax = param_1;
-*out_edx = 3u;
-*out_eax = (uint32_t)(param_1);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    xi_st32(XI_PTR(unsigned char *, param_1) + (84), (uint32_t)(0x109aef58u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(3));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(0x109aee08u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(3));
-      if ((XI_GLOBAL(uint32_t, 0x1099d200u)) == -0x920) {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      }
-      else {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)(0x109aeeb0u));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(2));
-      }
-      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2352)) == 0) {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
-      }
-      else {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(0x109aed08u));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(3));
-      }
-      iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2344));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0x15));
-      if (iVar1 == 0) {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0));
-        return;
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0x109af058u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(6));
-      return;
-/* COW_LIFTED END */
+    uintptr_t t1;
+    param_1->f_54 = (uintptr_t)(&g_109aef58);
+    param_1->f_18 = 3u;
+    param_1->f_58 = (uintptr_t)(&g_109aee08);
+    param_1->f_1c = 3u;
+    if ((g_1099d200 + 0x920u) == 0)
+    {
+        param_1->f_5c = 0u;
+        param_1->f_20 = 0u;
+    }
+    else
+    {
+        param_1->f_5c = (uintptr_t)(&g_109aeeb0);
+        param_1->f_20 = 2u;
+    }
+    if (((struct o_1024d2e0_v104 *)g_1099d200)->f_930 == 0)
+    {
+        param_1->f_60 = 0u;
+        param_1->f_24 = 0u;
+    }
+    else
+    {
+        param_1->f_60 = (uintptr_t)(&g_109aed08);
+        param_1->f_24 = 3u;
+    }
+    t1 = ((struct o_1024d2e0_v104 *)g_1099d200)->f_928;
+    param_1->f_14 = 0x15u;
+    if (t1 == 0)
+    {
+        goto L_102b6881;
+    }
+    param_1->f_64 = (uintptr_t)(&g_109af058);
+    param_1->f_28 = 6u;
+    return;
+L_102b6881:;
+    param_1->f_64 = 0u;
+    param_1->f_28 = 0u;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqshDraw_in_file_sqshDraw_a_inner_step(a0, a1, a2) sqshDraw_in_file_sqshDraw_a_inner_step((struct o_102b67f0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

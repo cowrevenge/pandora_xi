@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "frame_get_delta_time_1004e300.h"
 
-void frame_get_delta_time(uintptr_t *param_1)
+void frame_get_delta_time(struct o_10010020_4 *param_1)
 {
-    *param_1 = *(uint32_t *)&g_1065cb18.f_0_4;
+    param_1->f_0 = *(uint32_t *)&g_1065cb18;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define frame_get_delta_time(a0) frame_get_delta_time((uintptr_t *)(uintptr_t)(a0))
+#define frame_get_delta_time(a0) frame_get_delta_time((struct o_10010020_4 *)(uintptr_t)(a0))

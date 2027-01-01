@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void TargetMenu_SetString_wrapper_shared_step(struct o_1011a5a0_v180 *param_1);
+uintptr_t TargetMenu_SetString_wrapper_shared_step(struct o_10112550_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TargetMenu_SetString_wrapper_shared_step(a0) TargetMenu_SetString_wrapper_shared_step((struct o_1011a5a0_v180 *)(uintptr_t)(a0))
+#define TargetMenu_SetString_wrapper_shared_step(a0) ((uint32_t)(uintptr_t)TargetMenu_SetString_wrapper_shared_step((struct o_10112550_0 *)(uintptr_t)(a0)))
 #endif

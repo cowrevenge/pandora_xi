@@ -3,29 +3,29 @@
 #include "CRendererInputPin_BeginFlush_1025fa20.h"
 #include "CBaseInputPin_BeginFlush_10263810.h"
 
-uintptr_t CRendererInputPin_BeginFlush(void *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CRendererInputPin_BeginFlush(void *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_1008a350_v69 *)(uintptr_t)(xi_my + (-4)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10078260_v172 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_24;
-    uint32_t l_20;
-    uint32_t l_1c;
-    uint32_t l_18;
-    uint32_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
-    struct o_1008a350_v69 l_4;
+    struct o_10010020_4 l_24;
+    struct o_100013c0_t3 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10078260_v172 l_4;
 #endif
     uintptr_t t1;
     void *t10;
@@ -54,63 +54,62 @@ uintptr_t CRendererInputPin_BeginFlush(void *self, uint32_t in_ebp, uint32_t in_
     uintptr_t t8;
     uintptr_t t9;
     l_4.f_0_4 = 0xffffffffu;
-    l_8 = (uintptr_t)c_10327800;
-    l_c = *in_fs_base;
-    t1 = *in_fs_base;
-    *in_fs_base = (uintptr_t)(&l_c);
-    l_10 = (uintptr_t)self;
-    l_14 = in_ebx;
-    l_18 = in_ebp;
-    l_1c = in_esi;
-    l_20 = in_edi;
+    l_8.f_0 = (uintptr_t)c_10327800;
+    l_c.f_0 = in_fs_base->f_0;
+    t1 = in_fs_base->f_0;
+    in_fs_base->f_0 = (uintptr_t)(&l_c);
+    l_10.f_0 = (uintptr_t)self;
+    l_14.f_0 = in_ebx;
+    l_18.f_0 = in_ebp;
+    l_1c.f_0 = in_esi;
+    l_20.f_0 = in_edi;
     t2 = (uintptr_t)(&((struct o_1025fa20_8 *)arg_0x4)->f_cc->p_7c);
-    l_24 = t2;
+    l_24.f_0 = t2;
     t3 = g_1032918c;
     t4 = ((struct o_1025fa20_8 *)arg_0x4);
     arg_0x4 = t2;
     *out_eax = t1;
     *out_edx = in_edx;
-    t5 = XI_CALL_AT(40, (uintptr_t)t3, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t2);
+    t5 = XI_CALL_AT(-32, (uintptr_t)t3, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)t2);
     t6 = (uintptr_t)((void *)(*out_ecx));
     t7 = (uint32_t)(*out_edx);
     l_4.f_0_4 = 0u;
     t8 = (uintptr_t)(&t4->f_cc->p_94);
-    l_24 = t8;
-    l_10 = t8;
+    l_24.f_0 = t8;
+    l_10.f_0 = t8;
     *out_edx = t7;
-    t9 = XI_CALL_AT(40, (uintptr_t)t3, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t6, (uintptr_t)t8);
+    t9 = XI_CALL_AT(-32, (uintptr_t)t3, 0x12u, (uintptr_t)0u, (uintptr_t)t6, (uintptr_t)0u, 1u, (uintptr_t)t8);
     t10 = ((void *)(*out_ecx));
     t11 = (uint32_t)(*out_edx);
-    l_24 = (uintptr_t)t4;
+    l_24.f_0 = (uintptr_t)t4;
     l_4.f_0_1 = (uint8_t)1u;
-    (XI_AT(32) CBaseInputPin_BeginFlush(t10, (struct o_10263810_1 *)t4, t11, out_ecx, out_edx));
+    (XI_AT(-40) CBaseInputPin_BeginFlush(t10, (struct o_10263810_1 *)t4, t11, out_ecx, out_edx));
     t12 = (uint32_t)(*out_edx);
     *out_eax = (uintptr_t)t4->f_cc->f_0;
     *out_edx = t12;
     t13 = t4->f_cc->f_0;
     t14 = (uintptr_t)t4->f_cc;
-    t15 = XI_CALL_AT(40, (uintptr_t)t13->f_84, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t14);
+    t15 = XI_CALL_AT(-32, (uintptr_t)t13->f_84, 0x12u, (uintptr_t)0u, (uintptr_t)t14, (uintptr_t)0u, 0u);
     t16 = (*out_ecx);
     t17 = (uint32_t)(*out_edx);
-    l_24 = t8;
+    l_24.f_0 = t8;
     t18 = g_10329188;
     l_4.f_0_1 = (uint8_t)0u;
-    t19 = XI_CALL_AT(40, (uintptr_t)t18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t16, (uintptr_t)t8);
+    t19 = XI_CALL_AT(-32, (uintptr_t)t18, 0x12u, (uintptr_t)0u, (uintptr_t)t16, (uintptr_t)0u, 1u, (uintptr_t)t8);
     *out_edx = (uintptr_t)t4->f_cc->f_0;
     t20 = (uintptr_t)t4->f_cc;
     t21 = t4->f_cc->f_0;
-    t22 = XI_CALL_AT(40, (uintptr_t)t21->f_64, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t20);
+    t22 = XI_CALL_AT(-32, (uintptr_t)t21->f_64, 0x12u, (uintptr_t)0u, (uintptr_t)t20, (uintptr_t)0u, 0u);
     t23 = (*out_ecx);
     t24 = (*out_edx);
-    l_24 = t2;
+    l_24.f_0 = t2;
     *out_edx = t24;
-    XI_CALL_AT(40, (uintptr_t)t18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t23, (uintptr_t)t2);
+    XI_CALL_AT(-32, (uintptr_t)t18, 0x12u, (uintptr_t)0u, (uintptr_t)t23, (uintptr_t)0u, 1u, (uintptr_t)t2);
     t25 = (*out_edx);
-    t26 = l_c;
-    *in_fs_base = t26;
+    t26 = l_c.f_0;
+    in_fs_base->f_0 = t26;
     *out_edx = t25;
     return t22;
-    return 0u;
 }
 
 #undef l_10
@@ -124,4 +123,4 @@ uintptr_t CRendererInputPin_BeginFlush(void *self, uint32_t in_ebp, uint32_t in_
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CRendererInputPin_BeginFlush(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) CRendererInputPin_BeginFlush((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define CRendererInputPin_BeginFlush(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) CRendererInputPin_BeginFlush((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (struct o_10010020_4 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

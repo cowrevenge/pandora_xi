@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void ThreadPool_CreateSuspendedThread(uint32_t pnx_entry, struct o_10039670_1 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_esi, struct o_10039670_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_esi);
+void ThreadPool_CreateSuspendedThread(uint32_t pnx_entry, struct o_10039670_1 *self, uintptr_t arg1, uint32_t arg2, uintptr_t in_esi, struct o_10039670_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define ThreadPool_CreateSuspendedThread(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) ThreadPool_CreateSuspendedThread(((a0) == 0x10039694u ? 1u : (a0) == 0x1003969cu ? 2u : 0u), (struct o_10039670_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10039670_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define ThreadPool_CreateSuspendedThread(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) ThreadPool_CreateSuspendedThread(((a0) == 0x10039694u ? 1u : (a0) == 0x1003969cu ? 2u : 0u), (struct o_10039670_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10039670_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
 #endif

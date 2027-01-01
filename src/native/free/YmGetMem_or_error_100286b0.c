@@ -1,36 +1,25 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100286b0 */
 #define XI_TYPED
 #include "YmGetMem_or_error_100286b0.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "XiErrDispose_100182e0.h"
 
-/* not converted yet: Mem_AllocFromArea */
-#ifdef XI_JUDGE32
-#include "Mem_AllocFromArea_10028fd0.h"
-#ifdef XI_STACK
-#define Mem_AllocFromArea(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(Mem_AllocFromArea)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define Mem_AllocFromArea(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(Mem_AllocFromArea)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t Mem_AllocFromArea(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define Mem_AllocFromArea(sp, ...) (Mem_AllocFromArea)(__VA_ARGS__)
-#endif
 uintptr_t YmGetMem_or_error(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi = in_esi;
     uint32_t t1;
-    uintptr_t t2;
+    void *t2;
     uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
@@ -40,61 +29,61 @@ uintptr_t YmGetMem_or_error(uint32_t pnx_entry, void *self, uintptr_t arg1, uint
     {
         case 1:
             eax = (*out_eax);
-            ecx = (*out_ecx);
+            ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100286ca;
         case 2:
             eax = (*out_eax);
-            ecx = (*out_ecx);
+            ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100286cf;
         case 3:
             eax = (*out_eax);
-            ecx = (*out_ecx);
+            ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100286d4;
         case 4:
             eax = (*out_eax);
-            ecx = (*out_ecx);
+            ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100286e7;
         case 5:
             eax = (*out_eax);
-            ecx = (*out_ecx);
+            ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100286f4;
         case 6:
             eax = (*out_eax);
-            ecx = (*out_ecx);
+            ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100286f6;
         default:
             break;
@@ -102,8 +91,8 @@ uintptr_t YmGetMem_or_error(uint32_t pnx_entry, void *self, uintptr_t arg1, uint
 E_100286b0:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((uint32_t)Mem_AllocFromArea(-12, (*out_ecx), arg1, arg2, 0u, 0u, esi, out_eax, out_ecx, out_edx));
-    t2 = (*out_ecx);
+    t1 = (uint32_t)(XI_AT(-24) Mem_AllocFromArea(((void *)(*out_ecx)), arg1, arg2, 0u, 0u, esi, out_eax, out_ecx, out_edx));
+    t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     if (t1 != 0u)
     {
@@ -113,7 +102,7 @@ E_100286b0:;
     else
     {
         eax = t1;
-        ecx = t2;
+        ecx = (uintptr_t)t2;
         edx = t3;
     E_100286ca:;
         if (arg2 == 2u)
@@ -128,9 +117,9 @@ E_100286b0:;
     L_100286d4:;
     E_100286d4:;
         *out_eax = eax;
-        *out_ecx = ecx;
+        *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        t4 = ((uint32_t)Mem_AllocFromArea(-24, (*out_ecx), arg1, 0u, 0u, 0u, esi, out_eax, out_ecx, out_edx));
+        t4 = (uint32_t)(XI_AT(-24) Mem_AllocFromArea(((void *)(*out_ecx)), arg1, 0u, 0u, 0u, esi, out_eax, out_ecx, out_edx));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if (t4 != 0u)
@@ -162,7 +151,6 @@ E_100286f6:;
     return eax;
 }
 
-#undef Mem_AllocFromArea
 #undef l_4
 #undef l_8
 

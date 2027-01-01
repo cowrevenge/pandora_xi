@@ -4,20 +4,19 @@
 
 uint32_t free_ms_p5_test_fdiv_10317f7b(uint32_t pnx_entry, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp)
 {
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
     double d1;
     switch (pnx_entry)
     {
         case 1:
-            *out_ebp = l_4;
+            *out_ebp = l_4.f_0;
             goto E_10317fb0;
         case 2:
-            *out_ebp = l_4;
+            *out_ebp = l_4.f_0;
             goto E_10317fb5;
         default:
             break;
     }
-E_10317f7b:;
     d1 = xi_fr(pnx_fcw, g_1034a2c8 - xi_fr(pnx_fcw, xi_fr(pnx_fcw, g_1034a2c8 / g_1034a2d0) * g_1034a2d0));
     if (!(d1 > g_1034a1e0))
     {
@@ -27,7 +26,6 @@ E_10317fb0:;
     return 1u;
 L_10317fb5:;
 E_10317fb5:;
-    return 0u;
     return 0u;
 }
 

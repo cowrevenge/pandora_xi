@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "get_job_master_level_100f0ff0.h"
 
-uint32_t get_job_master_level(uintptr_t arg1, uintptr_t in_eax)
+uint32_t get_job_master_level(uint32_t arg1, uint32_t in_eax)
 {
-    uintptr_t eax;
+    uint32_t eax;
     uintptr_t ecx;
     if (g_104dfd98 == 0)
     {
@@ -17,11 +17,8 @@ uint32_t get_job_master_level(uintptr_t arg1, uintptr_t in_eax)
         eax = arg1;
         goto L_100f100f;
     }
-    return ((struct o_10014220_v6 *)ecx)->a_1a67c_1[(uint8_t)arg1];
+    return ((struct o_10014220_v6 *)ecx)->a_1a67c[(uint8_t)arg1];
 L_100f100f:;
-    return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax & 0xffffff00u;
+    return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define get_job_master_level(a0, a1) get_job_master_level((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

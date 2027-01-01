@@ -29,7 +29,6 @@ void CApp_start_worker_thread(uint32_t pnx_entry, struct o_10001c40_1 *self, uin
         default:
             break;
     }
-E_10001c40:;
     t1 = (uint32_t)arg_0x4;
     self->f_3d = (uint8_t)0u;
     self->f_3c = (uint8_t)1u;
@@ -52,8 +51,7 @@ E_10001c6e:;
     arg_0x4 = eax;
     *out_esi = in_esi;
     *out_edx = edx;
-    XI_CALL_AT(0, (uintptr_t)g_103290fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx);
-    return;
+    *out_eax = XI_CALL_AT(0, (uintptr_t)g_103290fc, 0x17u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx, 1u, (uintptr_t)arg_0x4);
     return;
 L_10001c78:;
 E_10001c78:;

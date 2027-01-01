@@ -3,16 +3,41 @@
 #include "DynVB_Unlock_100441a0.h"
 #include "DynVBCtor_ReturnZero_10043de0.h"
 
-void DynVB_Unlock(unsigned char *self)
+uint32_t DynVB_Unlock(unsigned char *self)
 {
     uint32_t pnx_callee_eax = 0u;
-uint32_t idx = (DynVBCtor_ReturnZero(&pnx_callee_eax), 0u);
-    uint32_t obj = xi_ld32(XI_PTRP(unsigned char *, (idx << 5) + (uint32_t)(uintptr_t)(self) + 4u));
+    uint32_t reg_eax = 0u;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edx = 0u;
+    uint32_t in_edx = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
 
-    if (obj != 0u)
+    reg_ecx = (uint32_t)(uintptr_t)(self);
+    reg_edx = in_edx;
+    { pnx_callee_eax = reg_eax; t1 = (DynVBCtor_ReturnZero(&pnx_callee_eax), pnx_callee_eax); }
+    t2 = reg_ecx;
+    t3 = reg_edx;
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (xi_ld32(XI_PTR(unsigned char *, eax * 0x20u + ecx + 4u)) == 0u)
     {
-        uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, obj) + (0));
-        uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (48));
-        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(obj));
+        eax = eax << 5u;
     }
+    else
+    {
+        ecx = xi_ld32(XI_PTR(unsigned char *, eax * 0x20u + ecx + 4u));
+        reg_eax = xi_ld32(XI_PTR(unsigned char *, ecx));
+        t4 = xi_ld32(XI_PTR(unsigned char *, ecx));
+        t5 = pnx_gcall(xi_ld32(XI_PTR(unsigned char *, t4 + 0x30u)), 0x12u, 0u, ecx, 0u, 1u, ecx);
+        eax = t5;
+    }
+    return eax;
 }

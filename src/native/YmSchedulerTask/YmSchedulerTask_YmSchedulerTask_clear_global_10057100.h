@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmSchedulerTask_YmSchedulerTask_clear_global(void);
+uint32_t YmSchedulerTask_YmSchedulerTask_clear_global(uint32_t in_eax);

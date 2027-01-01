@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsTinyString_dtor_reset_member_helper(uintptr_t *param_1);
+void FsTinyString_dtor_reset_member_helper(struct o_10004ed0_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsTinyString_dtor_reset_member_helper(a0) FsTinyString_dtor_reset_member_helper((uintptr_t *)(uintptr_t)(a0))
+#define FsTinyString_dtor_reset_member_helper(a0) FsTinyString_dtor_reset_member_helper((struct o_10004ed0_0 *)(uintptr_t)(a0))
 #endif

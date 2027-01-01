@@ -9,13 +9,12 @@
 
 uint32_t sqmdDMBResolveShaders(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = (*out_eax);
-    uint32_t ebx = in_ebx;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
+    uint32_t eax;
+    uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -86,9 +85,10 @@ uint32_t eax = (*out_eax);
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     if ((XI_GLOBAL(uint32_t, 0x109a2788u)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uint32_t)(uintptr_t)(self);
         edx = (XI_GLOBAL(uint32_t, 0x109a2788u));
         esi = arg_0x8;
     }
@@ -98,26 +98,23 @@ uint32_t eax = (*out_eax);
         esi = arg_0x8;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+        { pnx_callee_eax = (*out_eax); t1 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), pnx_callee_eax); }
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_ecx = t2;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t3, 0x103b90b0u, ebx, in_edi, t3, esi, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        { xi_st32(pnx_sp0 + (-20), (uint32_t)(t1)); xi_st32(pnx_sp0 + (-16), (uint32_t)(esi)); xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t3, 0x103b90b0u, (*out_ebx), reg_edi, t3, reg_esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, out_ecx, out_edx); }
         t4 = (*out_ecx);
         t5 = (*out_edx);
         ecx = t4;
         edx = t5;
     }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = sqmdDMBAlignMem(XI_CAST(unsigned char *, (*out_ecx)), esi, eax, esi, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    { xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi)); t6 = sqmdDMBAlignMem(XI_CAST(unsigned char *, (*out_ecx)), esi, (*out_eax), reg_esi, (pnx_sp0_src - 0x14u), out_ecx, out_edx); }
     t7 = (*out_edx);
-    t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
-    t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
-    t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
-    arg_0x8 = (uint32_t)(t8);
+    t8 = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x38u));
+    t9 = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x34u));
+    t10 = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x38u));
+    arg_0x8 = t8;
     if ((int32_t)t10 > (int32_t)t9)
     {
         ecx = t9;
@@ -129,14 +126,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ecx = t9;
         edx = t7;
         esi = t6;
-        arg_0x8 = (uint32_t)(ecx);
+        arg_0x8 = ecx;
     }
     if ((int32_t)arg_0x8 <= 0) goto L_10288b73;
     ebx = 0u;
 L_102889c5: ;
-    xi_st32(XI_PTR(unsigned char *, ebx * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (44))), (uint32_t)(esi));
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == 0xf0001u) goto L_10288aa1;
-    eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0)) - 0xf0001u;
+    xi_st32(XI_PTR(unsigned char *, ebx * 4u + xi_ld32(XI_PTR(unsigned char *, arg1 + 0x2cu))), (uint32_t)(esi));
+    if (xi_ld32(XI_PTR(unsigned char *, esi)) == 0xf0001u) goto L_10288aa1;
+    eax = xi_ld32(XI_PTR(unsigned char *, esi)) - 0xf0001u;
     if (eax == 1u) goto L_10288a41;
     eax = eax - 1u;
     if (eax != 3u)
@@ -144,21 +141,19 @@ L_102889c5: ;
         eax = eax - 3u;
         goto L_10288b79;
     }
-    t11 = xi_ld32(XI_PTR(unsigned char *, esi) + (96));
-    xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0x10299300u));
-    xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(0x10299310u));
-    xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(0x102993b0u));
+    t11 = xi_ld32(XI_PTR(unsigned char *, esi + 0x60u));
+    xi_st32(XI_PTR(unsigned char *, esi + 8u), (uint32_t)(0x10299300u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0xcu), (uint32_t)(0x10299310u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x10u), (uint32_t)(0x102993b0u));
     *out_ecx = t11;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t12 = (sqmdDMBTextureLink(arg1, t11, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi)); pnx_callee_eax = (*out_eax); t12 = (sqmdDMBTextureLink(arg1, t11, reg_esi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t13 = (*out_ecx);
-    t14 = xi_ld32(XI_PTR(unsigned char *, esi) + (100));
-    xi_st32(XI_PTR(unsigned char *, esi) + (96), (uint32_t)(t12));
+    t14 = xi_ld32(XI_PTR(unsigned char *, esi + 0x64u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x60u), (uint32_t)(t12));
     *out_ecx = t13;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t15 = (sqmdDMBTextureLink(arg1, t14, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1)); xi_st32(pnx_sp0 + (-16), (uint32_t)(t11)); pnx_callee_eax = (*out_eax); t15 = (sqmdDMBTextureLink(arg1, t14, reg_esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t16 = (*out_ecx);
-    xi_st32(XI_PTR(unsigned char *, esi) + (100), (uint32_t)(t15));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x64u), (uint32_t)(t15));
     if ((XI_GLOBAL(uint32_t, 0x109a2788u)) == 0u)
     {
         ecx = t16;
@@ -170,14 +165,12 @@ L_102889c5: ;
         edx = (XI_GLOBAL(uint32_t, 0x109a2788u));
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        t17 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+        { pnx_callee_eax = (*out_eax); t17 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), pnx_callee_eax); }
         t18 = (*out_ecx);
         t19 = (*out_edx);
         *out_ebx = ebx;
         *out_ecx = t18;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t19, 0x103b9094u, ebx, in_edi, t19, esi, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        { xi_st32(pnx_sp0 + (-20), (uint32_t)(t17)); xi_st32(pnx_sp0 + (-16), (uint32_t)(ebx)); xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t19, 0x103b9094u, (*out_ebx), reg_edi, t19, reg_esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, out_ecx, out_edx); }
         t20 = (*out_ecx);
         t21 = (*out_edx);
         ecx = t20;
@@ -194,21 +187,19 @@ L_10288b73: ;
     *out_ebx = in_ebx;
     return esi;
 L_10288a41: ;
-    t22 = xi_ld32(XI_PTR(unsigned char *, esi) + (80));
-    xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0x10298ef0u));
-    xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(0x10298f00u));
-    xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(0x10298fc0u));
+    t22 = xi_ld32(XI_PTR(unsigned char *, esi + 0x50u));
+    xi_st32(XI_PTR(unsigned char *, esi + 8u), (uint32_t)(0x10298ef0u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0xcu), (uint32_t)(0x10298f00u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x10u), (uint32_t)(0x10298fc0u));
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t23 = (sqmdDMBTextureLink(arg1, t22, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi)); pnx_callee_eax = (*out_eax); t23 = (sqmdDMBTextureLink(arg1, t22, reg_esi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t24 = (*out_edx);
-    t25 = xi_ld32(XI_PTR(unsigned char *, esi) + (84));
-    xi_st32(XI_PTR(unsigned char *, esi) + (80), (uint32_t)(t23));
+    t25 = xi_ld32(XI_PTR(unsigned char *, esi + 0x54u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x50u), (uint32_t)(t23));
     *out_ecx = t25;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t26 = (sqmdDMBTextureLink(arg1, t25, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1)); xi_st32(pnx_sp0 + (-16), (uint32_t)(t22)); pnx_callee_eax = (*out_eax); t26 = (sqmdDMBTextureLink(arg1, t25, reg_esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t27 = (*out_ecx);
-    xi_st32(XI_PTR(unsigned char *, esi) + (84), (uint32_t)(t26));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x54u), (uint32_t)(t26));
     if ((XI_GLOBAL(uint32_t, 0x109a2788u)) == 0u)
     {
         ecx = t27;
@@ -220,14 +211,12 @@ L_10288a41: ;
         edx = (XI_GLOBAL(uint32_t, 0x109a2788u));
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        t28 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+        { pnx_callee_eax = (*out_eax); t28 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), pnx_callee_eax); }
         t29 = (*out_ecx);
         t30 = (*out_edx);
         *out_ebx = ebx;
         *out_ecx = t29;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t30, 0x103b9074u, ebx, in_edi, t30, esi, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        { xi_st32(pnx_sp0 + (-20), (uint32_t)(t28)); xi_st32(pnx_sp0 + (-16), (uint32_t)(ebx)); xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t30, 0x103b9074u, (*out_ebx), reg_edi, t30, reg_esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, out_ecx, out_edx); }
         t31 = (*out_ecx);
         t32 = (*out_edx);
         ecx = t31;
@@ -236,69 +225,60 @@ L_10288a41: ;
     esi = esi + 0x16cu;
     goto L_10288b66;
 L_10288aa1: ;
-    t33 = xi_ld32(XI_PTR(unsigned char *, esi) + (76));
-    xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0x102908f0u));
-    xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(0x10290900u));
-    xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(0x10290aa0u));
+    t33 = xi_ld32(XI_PTR(unsigned char *, esi + 0x4cu));
+    xi_st32(XI_PTR(unsigned char *, esi + 8u), (uint32_t)(0x102908f0u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0xcu), (uint32_t)(0x10290900u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x10u), (uint32_t)(0x10290aa0u));
     *out_ecx = ecx;
     *out_edx = t33;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t34 = (sqmdDMBTextureLink(arg1, t33, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi)); pnx_callee_eax = (*out_eax); t34 = (sqmdDMBTextureLink(arg1, t33, reg_esi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t35 = (*out_ecx);
     t36 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, esi) + (76), (uint32_t)(t34));
-    t37 = xi_ld32(XI_PTR(unsigned char *, esi) + (80));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x4cu), (uint32_t)(t34));
+    t37 = xi_ld32(XI_PTR(unsigned char *, esi + 0x50u));
     *out_edx = t36;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t38 = (sqmdDMBTextureLink(arg1, t37, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1)); xi_st32(pnx_sp0 + (-16), (uint32_t)(t33)); pnx_callee_eax = (*out_eax); t38 = (sqmdDMBTextureLink(arg1, t37, reg_esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t39 = (*out_edx);
-    t40 = xi_ld32(XI_PTR(unsigned char *, esi) + (84));
-    xi_st32(XI_PTR(unsigned char *, esi) + (80), (uint32_t)(t38));
+    t40 = xi_ld32(XI_PTR(unsigned char *, esi + 0x54u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x50u), (uint32_t)(t38));
     *out_ecx = t40;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t41 = (sqmdDMBTextureLink(arg1, t40, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1)); xi_st32(pnx_sp0 + (-24), (uint32_t)(t37)); pnx_callee_eax = (*out_eax); t41 = (sqmdDMBTextureLink(arg1, t40, reg_esi, (pnx_sp0_src - 0x28u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t42 = (*out_ecx);
-    t43 = xi_ld32(XI_PTR(unsigned char *, esi) + (88));
-    xi_st32(XI_PTR(unsigned char *, esi) + (84), (uint32_t)(t41));
+    t43 = xi_ld32(XI_PTR(unsigned char *, esi + 0x58u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x54u), (uint32_t)(t41));
     *out_ecx = t42;
     *out_edx = t43;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t44 = (sqmdDMBTextureLink(arg1, t43, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1)); xi_st32(pnx_sp0 + (-32), (uint32_t)(t40)); pnx_callee_eax = (*out_eax); t44 = (sqmdDMBTextureLink(arg1, t43, reg_esi, (pnx_sp0_src - 0x30u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t45 = (*out_ecx);
     t46 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, esi) + (88), (uint32_t)(t44));
-    t47 = xi_ld32(XI_PTR(unsigned char *, esi) + (92));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x58u), (uint32_t)(t44));
+    t47 = xi_ld32(XI_PTR(unsigned char *, esi + 0x5cu));
     *out_edx = t46;
-    pnx_esp = pnx_sp0_src - 0x1cu;
-    t48 = (sqmdDMBTextureLink(arg1, t47, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1)); xi_st32(pnx_sp0 + (-40), (uint32_t)(t43)); pnx_callee_eax = (*out_eax); t48 = (sqmdDMBTextureLink(arg1, t47, reg_esi, (pnx_sp0_src - 0x38u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t49 = (*out_edx);
-    t50 = xi_ld32(XI_PTR(unsigned char *, esi) + (96));
-    xi_st32(XI_PTR(unsigned char *, esi) + (92), (uint32_t)(t48));
+    t50 = xi_ld32(XI_PTR(unsigned char *, esi + 0x60u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x5cu), (uint32_t)(t48));
     *out_ecx = t50;
-    pnx_esp = pnx_sp0_src - 0x24u;
-    t51 = (sqmdDMBTextureLink(arg1, t50, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-52), (uint32_t)(arg1)); xi_st32(pnx_sp0 + (-48), (uint32_t)(t47)); pnx_callee_eax = (*out_eax); t51 = (sqmdDMBTextureLink(arg1, t50, reg_esi, (pnx_sp0_src - 0x40u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t52 = (*out_ecx);
-    t53 = xi_ld32(XI_PTR(unsigned char *, esi) + (100));
-    xi_st32(XI_PTR(unsigned char *, esi) + (96), (uint32_t)(t51));
+    t53 = xi_ld32(XI_PTR(unsigned char *, esi + 0x64u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x60u), (uint32_t)(t51));
     *out_ecx = t52;
     *out_edx = t53;
-    pnx_esp = pnx_sp0_src - 0x2cu;
-    t54 = (sqmdDMBTextureLink(arg1, t53, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-60), (uint32_t)(arg1)); xi_st32(pnx_sp0 + (-56), (uint32_t)(t50)); pnx_callee_eax = (*out_eax); t54 = (sqmdDMBTextureLink(arg1, t53, reg_esi, (pnx_sp0_src - 0x48u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t55 = (*out_ecx);
     t56 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, esi) + (100), (uint32_t)(t54));
-    t57 = xi_ld32(XI_PTR(unsigned char *, esi) + (172));
+    xi_st32(XI_PTR(unsigned char *, esi + 0x64u), (uint32_t)(t54));
+    t57 = xi_ld32(XI_PTR(unsigned char *, esi + 0xacu));
     *out_edx = t56;
-    pnx_esp = pnx_sp0_src - 0x34u;
-    t58 = (sqmdDMBTextureLink(arg1, t57, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-68), (uint32_t)(arg1)); xi_st32(pnx_sp0 + (-64), (uint32_t)(t53)); pnx_callee_eax = (*out_eax); t58 = (sqmdDMBTextureLink(arg1, t57, reg_esi, (pnx_sp0_src - 0x50u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t59 = (*out_edx);
-    t60 = xi_ld32(XI_PTR(unsigned char *, esi) + (176));
-    xi_st32(XI_PTR(unsigned char *, esi) + (172), (uint32_t)(t58));
+    t60 = xi_ld32(XI_PTR(unsigned char *, esi + 0xb0u));
+    xi_st32(XI_PTR(unsigned char *, esi + 0xacu), (uint32_t)(t58));
     *out_ecx = t60;
-    pnx_esp = pnx_sp0_src - 0x3cu;
-    t61 = (sqmdDMBTextureLink(arg1, t60, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi)); pnx_callee_eax = (*out_eax); t61 = (sqmdDMBTextureLink(arg1, t60, reg_esi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t62 = (*out_ecx);
-    xi_st32(XI_PTR(unsigned char *, esi) + (176), (uint32_t)(t61));
+    xi_st32(XI_PTR(unsigned char *, esi + 0xb0u), (uint32_t)(t61));
     if ((XI_GLOBAL(uint32_t, 0x109a2788u)) == 0u)
     {
         ecx = t62;
@@ -310,14 +290,12 @@ L_10288aa1: ;
         edx = (XI_GLOBAL(uint32_t, 0x109a2788u));
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t63 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+        { pnx_callee_eax = (*out_eax); t63 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), pnx_callee_eax); }
         t64 = (*out_ecx);
         t65 = (*out_edx);
         *out_ebx = ebx;
         *out_ecx = t64;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t65, 0x103b9058u, ebx, in_edi, t65, esi, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        { xi_st32(pnx_sp0 + (-20), (uint32_t)(t63)); xi_st32(pnx_sp0 + (-16), (uint32_t)(ebx)); xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t65, 0x103b9058u, (*out_ebx), reg_edi, t65, reg_esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, out_ecx, out_edx); }
         t66 = (*out_ecx);
         t67 = (*out_edx);
         ecx = t66;
@@ -326,9 +304,7 @@ L_10288aa1: ;
     esi = esi + 0x180u;
     goto L_10288b66;
 L_10288b79: ;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    *out_eax = sq_debug_printf(0x103b9028u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    { xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); sq_debug_printf(0x103b9028u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx); }
     *out_ebx = in_ebx;
     return 0u;
-    return eax;
 }

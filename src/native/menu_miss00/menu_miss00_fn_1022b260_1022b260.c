@@ -2,16 +2,20 @@
 #define XI_TYPED
 #include "menu_miss00_fn_1022b260_1022b260.h"
 
-void menu_miss00_fn_1022b260(void)
+uint32_t menu_miss00_fn_1022b260(void)
 {
-    uint32_t iVar1;
-    uintptr_t puVar2;
-    puVar2 = (uintptr_t)(&g_106671e0);
-    for (iVar1 = 0x200; iVar1 != 0; iVar1 = iVar1 + (-1))
+    uint32_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    edi = (uintptr_t)(&g_106671e0);
+    eax = 0u;
+    ecx = 0x200u;
+    while (ecx)
     {
-        ((struct o_1022b260_v2 *)puVar2)->f_0_4 = 0;
-        puVar2 = (uintptr_t)(((unsigned char *)&((struct o_1022b260_v2 *)puVar2)->f_0_4 + 1));
+        ((struct o_10015cb0_v964 *)edi)->f_0_4 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
     }
-    ((struct o_1022b260_v2 *)puVar2)->f_0_2 = (uint16_t)0;
-    return;
+    ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)eax));
+    return eax;
 }

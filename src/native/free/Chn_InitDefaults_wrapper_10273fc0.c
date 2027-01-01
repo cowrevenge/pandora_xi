@@ -10,13 +10,13 @@ void Chn_InitDefaults_wrapper(void *self, struct o_10273fc0_1 *arg1, uintptr_t i
     uintptr_t t3;
     arg1->f_0 = 0xffffffffu;
     arg1->f_4 = 0xffffffffu;
-    *out_eax = (uintptr_t)(&arg1->f_8);
+    *out_eax = (uintptr_t)(&arg1->a_8[0]);
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (Chn_InitDefaults((uintptr_t)(&arg1->f_8), (uintptr_t)(&arg1->f_8)), 0u);
+    t1 = (Chn_InitDefaults((uintptr_t)(&arg1->a_8[0]), (uintptr_t)(&arg1->a_8[0])), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    (Chn_InitDefaults((uintptr_t)(&arg1->a_28[4].f_8), (uintptr_t)(&arg1->a_28[4].f_8)), 0u);
+    (Chn_InitDefaults((uintptr_t)(&arg1->a_8[26]), (uintptr_t)(&arg1->a_8[26])), 0u);
     return;
 }
 

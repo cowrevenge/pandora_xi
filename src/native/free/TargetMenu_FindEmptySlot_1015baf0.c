@@ -4,7 +4,7 @@
 
 uint32_t TargetMenu_FindEmptySlot(uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
 
@@ -18,7 +18,7 @@ uint32_t eax;
     edx = (XI_GLOBAL(uint32_t, 0x10621810u));
     eax = 0x1057b1e8u + ecx * 0x15acu;
 L_1015bb13: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u) goto L_1015bb43;
+    if (xi_ld32(XI_PTR(unsigned char *, eax)) == 0u) goto L_1015bb43;
     if ((int32_t)(eax + 0x15acu) < (int32_t)0x10602918u)
     {
         eax = eax + 0x15acu;
@@ -31,7 +31,7 @@ L_1015bb25: ;
     eax = 0u;
     edx = 0x1057b1e8u;
 L_1015bb30: ;
-    if (xi_ld32(XI_PTR(unsigned char *, edx) + (0)) == 0u) goto L_1015bb5a;
+    if (xi_ld32(XI_PTR(unsigned char *, edx)) == 0u) goto L_1015bb5a;
     if ((int32_t)(eax + 1u) < (int32_t)ecx)
     {
         eax = eax + 1u;
@@ -50,5 +50,4 @@ L_1015bb5a: ;
 L_1015bb71: ;
     *out_edx = edx;
     return 0u;
-    return eax;
 }

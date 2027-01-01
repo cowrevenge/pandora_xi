@@ -45,10 +45,10 @@ uintptr_t gcZoneSendClientGameStatus(void *self, uintptr_t in_edx, uintptr_t *ou
 L_100fc80e:;
     return (uint32_t)eax & 0xffffff00u;
 L_100fc812:;
-    *out_eax = esi + 4u;
+    *out_eax = (uint32_t)esi + 4u;
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = (ntGameGetStatus(esi + 4u, 0x20u), 0u);
+    t4 = (ntGameGetStatus((uint32_t)esi + 4u, 0x20u), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     t7 = enQueSet((struct o_100ddd20_0 *)esi, 0x24u, 0u, out_edx);

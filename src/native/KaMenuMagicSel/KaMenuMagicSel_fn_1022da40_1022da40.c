@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "menu_miss00_fn_1022dad0_1022dad0.h"
 
-uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1003b4e0_v34 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1012e6d0_v172 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
@@ -152,4 +152,4 @@ uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1003b4e0_v34 *self, uintptr_t in_e
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuMagicSel_fn_1022da40(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) KaMenuMagicSel_fn_1022da40((struct o_1003b4e0_v34 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define KaMenuMagicSel_fn_1022da40(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) KaMenuMagicSel_fn_1022da40((struct o_1012e6d0_v172 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

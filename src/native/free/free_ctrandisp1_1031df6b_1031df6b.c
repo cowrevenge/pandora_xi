@@ -19,19 +19,19 @@ uint32_t free_ctrandisp1_1031df6b(uint32_t pnx_entry, void *self, uintptr_t in_e
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2e0 (*(uintptr_t *)(uintptr_t)(xi_my + (-736)))
-#define l_2dc (*(uintptr_t *)(uintptr_t)(xi_my + (-732)))
-#define l_2d8 (*(uint32_t *)(uintptr_t)(xi_my + (-728)))
+#define l_2e0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-736)))
+#define l_2dc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-732)))
+#define l_2d8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-728)))
 #define l_2cc (*(uint8_t *)(uintptr_t)(xi_my + (-716)))
 #define l_a8 (*(uint16_t *)(uintptr_t)(xi_my + (-168)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_2e0;
-    uintptr_t l_2dc;
-    uint32_t l_2d8;
+    struct o_10010020_4 l_2e0;
+    struct o_10010020_4 l_2dc;
+    struct o_100013c0_t3 l_2d8;
     uint8_t l_2cc;
     uint16_t l_a8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     double d12;
     double d6;
@@ -59,10 +59,10 @@ uint32_t free_ctrandisp1_1031df6b(uint32_t pnx_entry, void *self, uintptr_t in_e
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_ebx = machine_ebx;
-            in_ebp = l_4;
+            in_ebp = l_4.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-            *out_ebp = l_4;
+            *out_ebp = l_4.f_0;
             goto E_1031df80;
         case 2:
             eax = (uint32_t)(*out_eax);
@@ -84,12 +84,12 @@ uint32_t free_ctrandisp1_1031df6b(uint32_t pnx_entry, void *self, uintptr_t in_e
             break;
     }
 E_1031df6b:;
-    l_4 = in_ebp;
-    l_2d8 = in_ebx;
+    l_4.f_0 = in_ebp;
+    l_2d8.f_0 = in_ebx;
     t1 = arg_0x8;
-    l_2dc = t1;
+    l_2dc.f_0 = t1;
     t2 = arg_0x4;
-    l_2e0 = t2;
+    l_2e0.f_0 = t2;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t3 = ((uint32_t)free_fload_1031df9e(-740, t2, t1, in_eax, 0u, ebx, t2, pnx_st, pnx_top, 0u));
@@ -126,8 +126,8 @@ E_1031df96:;
     eax = t13;
     edx = t14;
 E_1031df9b:;
-    *out_ebx = l_2d8;
-    *out_ebp = l_4;
+    *out_ebx = l_2d8.f_0;
+    *out_ebp = l_4.f_0;
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     return (uint32_t)eax;

@@ -20,11 +20,11 @@ void free_endthreadex_10315dad(uint32_t pnx_entry, void *self, uintptr_t arg1, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -101,7 +101,7 @@ E_10315dad:;
         edx = t3;
     }
 E_10315db8:;
-    l_4 = in_esi;
+    l_4.f_0 = in_esi;
     *out_eax = eax;
     t4 = ((uint32_t)free_getptd_1031a04d(-8, ecx, in_ebp, in_ebx, in_edi, edx, esi, 0u, out_eax, out_ecx, out_edx));
     t5 = (*out_ecx);
@@ -116,20 +116,20 @@ E_10315dbe:;
         goto L_10315dcc;
     }
 E_10315dc4:;
-    l_8 = 0x10u;
+    l_8.f_0 = 0x10u;
     *out_eax = (XI_AT(-12) free_amsg_exit_1031680c(0u, (*out_ecx), 0x10u, in_ebp, in_ebx, in_edi, edx, esi, out_eax, out_ecx, out_edx));
     XI_TRAP(0x315dc6u, "no way on");
 L_10315dcc:;
 E_10315dcc:;
-    l_8 = esi;
+    l_8.f_0 = esi;
     *out_eax = eax;
-    t7 = ((XI_AT(-12) free_freeptd_1031a0b4((void *)ecx, (struct o_1031a0b4_1 *)esi, edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    t7 = ((XI_AT(-12) free_freeptd_1031a0b4((void *)ecx, (struct o_10035250_v10 *)esi, edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t8 = (uint32_t)(*out_edx);
     eax = t7;
     edx = t8;
 E_10315dd2:;
-    t9 = l_8;
-    l_8 = arg1;
+    t9 = l_8.f_0;
+    l_8.f_0 = arg1;
     *out_eax = XI_CALL_AT(-4, (uintptr_t)g_103291dc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
     XI_TRAP(0x315dd7u, "no way on");
 }

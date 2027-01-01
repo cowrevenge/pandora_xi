@@ -6,9 +6,7 @@
 void party_set_anonymous_flag(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = param_1;
-    *out_eax = gcConfSet2(6u, (*out_eax), &pnx_callee_eax, &pnx_callee_ecx);
+    gcConfSet2(6u, param_1, &pnx_callee_eax, out_ecx);
     return;
 }
 

@@ -4,20 +4,20 @@
 
 uint32_t CIwHnListNew_OnDrawCalc(unsigned char *self, uint32_t *out_edx)
 {
-uint32_t edx;
+    uint32_t edx;
     uint32_t t1;
     uint32_t t2;
 
-    if (xi_ld32(self + (24)) == 0u) goto L_1023eb93;
-    edx = xi_ld32(self + (24));
-    t1 = xi_ld32(self + (8));
-    xi_st8(XI_PTR(unsigned char *, t1) + (105), (uint8_t)(1u));
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u)) == 0u) goto L_1023eb93;
+    edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u));
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+    xi_st8(XI_PTR(unsigned char *, t1 + 0x69u), (uint8_t)(1u));
     *out_edx = edx;
     return t1;
 L_1023eb93: ;
-    t2 = xi_ld32(self + (8));
-    xi_st8(XI_PTR(unsigned char *, t2) + (105), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (104), (uint8_t)(0u));
+    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+    xi_st8(XI_PTR(unsigned char *, t2 + 0x69u), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) + 0x68u), (uint8_t)(0u));
     *out_edx = t2;
     return 0u;
 }

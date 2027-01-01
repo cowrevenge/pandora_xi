@@ -19,31 +19,31 @@ uintptr_t YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(struct o_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_3c (*(uint32_t *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(uintptr_t *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uint32_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n18407 *)(uintptr_t)(xi_my + (-16)))
+#define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_n18433 *)(uintptr_t)(xi_my + (-16)))
 #else
-    uint32_t l_3c;
-    uintptr_t l_38;
-    uint32_t l_34;
-    uint32_t l_30;
-    uint32_t l_2c;
-    uint32_t l_28;
-    uint32_t l_24;
-    uintptr_t l_20;
-    uint32_t l_1c;
-    uint32_t l_18;
-    uintptr_t l_14;
-    struct o_n18407 l_10;
+    struct o_100013c0_t3 l_3c;
+    struct o_10010020_4 l_38;
+    struct o_100013c0_t3 l_34;
+    struct o_100013c0_t3 l_30;
+    struct o_100013c0_t3 l_2c;
+    struct o_100013c0_t3 l_28;
+    struct o_100013c0_t3 l_24;
+    struct o_10010020_4 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_10010020_4 l_14;
+    struct o_n18433 l_10;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -58,9 +58,9 @@ uintptr_t YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(struct o_
     uint32_t t5;
     uint32_t t6;
     uintptr_t t7;
-    l_14 = in_esi;
-    l_18 = in_edi;
-    l_1c = (uint32_t)arg1;
+    l_14.f_0 = in_esi;
+    l_18.f_0 = in_edi;
+    l_1c.f_0 = (uint32_t)arg1;
     t1 = ((uint32_t)YmIcon_do_sqPlayOnlineGetIconFileNameEx(-32, 0x0u, (uintptr_t)self, arg1, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (t1 == 0u)
     {
@@ -69,25 +69,25 @@ uintptr_t YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(struct o_
     else
     {
         edx = t1;
-        l_1c = 0u;
-        l_20 = (uintptr_t)(&l_10);
-        l_24 = (uint32_t)arg1;
+        l_1c.f_0 = 0u;
+        l_20.f_0 = (uintptr_t)(&l_10);
+        l_24.f_0 = (uint32_t)arg1;
         *out_edx = (uint32_t)edx;
         YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested_inner_step(arg1, (struct o_101c7a90_1 *)(&l_10), 0u);
         t2 = (uint32_t)(*out_edx);
-        l_1c = 0x80808080u;
-        t3 = *(&l_10.f_c);
-        l_20 = t3;
-        t4 = *((uint32_t *)&l_10.p_8);
-        l_24 = t4;
-        t5 = *((uint32_t *)&l_10.p_4);
-        l_28 = t5;
+        l_1c.f_0 = 0x80808080u;
+        t3 = ((struct o_10002780_0 *)&l_10.f_c)->f_0;
+        l_20.f_0 = t3;
+        t4 = ((struct o_100013c0_t3 *)&l_10.p_8)->f_0;
+        l_24.f_0 = t4;
+        t5 = ((struct o_100013c0_t3 *)&l_10.p_4)->f_0;
+        l_28.f_0 = t5;
         t6 = l_10.f_0;
-        l_2c = t6;
-        l_30 = 0xfu;
-        l_34 = 0x1fu;
-        l_38 = arg3;
-        l_3c = arg2;
+        l_2c.f_0 = t6;
+        l_30.f_0 = 0xfu;
+        l_34.f_0 = 0x1fu;
+        l_38.f_0 = arg3;
+        l_3c.f_0 = arg2;
         *out_eax = arg2;
         t7 = XI_CALL_AT(-24, (uintptr_t)c_10253f80, 0x6u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)t2, 9u, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)0x1fu, (uintptr_t)0xfu, (uintptr_t)t6, (uintptr_t)t5, (uintptr_t)t4, (uintptr_t)t3, (uintptr_t)0x80808080u);
         eax = t7;

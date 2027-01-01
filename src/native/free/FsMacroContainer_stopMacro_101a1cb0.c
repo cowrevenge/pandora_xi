@@ -2,10 +2,11 @@
 #define XI_TYPED
 #include "FsMacroContainer_stopMacro_101a1cb0.h"
 
-void FsMacroContainer_stopMacro(struct o_101a1cb0_0 *param_1)
+uint32_t FsMacroContainer_stopMacro(struct o_101a1cb0_0 *param_1)
 {
-    param_1->f_21c4 = 0xffffffff;
-    return;
+    uint32_t in_eax = 0u;
+    param_1->f_21c4 = 0xffffffffu;
+    return in_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

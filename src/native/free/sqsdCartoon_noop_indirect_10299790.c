@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqsdCartoon_noop_indirect_10299790.h"
 
-void sqsdCartoon_noop_indirect(void)
+uint32_t sqsdCartoon_noop_indirect(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

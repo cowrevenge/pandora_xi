@@ -2,17 +2,33 @@
 #define XI_TYPED
 #include "YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a_101e1f20.h"
 
-void YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a(struct o_101e1e60_v9 **param_1)
+struct o_101e1d40_v3 *YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a(struct o_101e1d40_0 *param_1)
 {
-    uintptr_t iVar1;
-    if ((*param_1) != 0)
+    uintptr_t eax;
+    struct o_101e1b10_v1 *ecx;
+    if (param_1->f_0 == 0)
     {
-        for (iVar1 = (uintptr_t)(*param_1)->f_20; ((struct o_101e1e60_v9 *)iVar1) != 0; iVar1 = (uintptr_t)((struct o_101e1e60_v9 *)iVar1)->f_20)
-        {
-        }
+        eax = (uintptr_t)param_1->f_0;
     }
-    return;
+    else
+    {
+        eax = (uintptr_t)param_1->f_0;
+        if (((struct o_101e1b10_v1 *)eax)->f_20 == 0)
+        {
+            goto L_101e1f36;
+        }
+        ecx = ((struct o_101e1b10_v1 *)eax)->f_20;
+    L_101e1f2d:;
+        if (ecx->f_20 != 0)
+        {
+            ecx = ecx->f_20;
+            goto L_101e1f2d;
+        }
+        eax = (uintptr_t)ecx;
+    }
+L_101e1f36:;
+    return ((struct o_101e1d40_v3 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a(a0) YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a((struct o_101e1e60_v9 **)(uintptr_t)(a0))
+#define YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a(a0) ((uint32_t)(uintptr_t)YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a((struct o_101e1d40_0 *)(uintptr_t)(a0)))

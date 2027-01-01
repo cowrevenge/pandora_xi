@@ -14,38 +14,60 @@
 extern void CIwHnListNew_OnDrawPrimitive_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define CIwHnListNew_OnDrawPrimitive_shared_step(sp, ...) (CIwHnListNew_OnDrawPrimitive_shared_step)(__VA_ARGS__)
 #endif
-void CIwLicenceMenu_OnDrawPrimitive_shared_step(uintptr_t arg1, struct o_100f9220_1 *arg2)
+uintptr_t CIwLicenceMenu_OnDrawPrimitive_shared_step(uintptr_t arg1, struct o_100f9220_1 *arg2, uintptr_t in_eax)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    struct o_10001e70_v187 l_4;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t t1;
-    if (arg1 != 0)
+    uint32_t t2;
+    uint32_t t3;
+    if (arg1 == 0)
     {
-        l_c = 0u;
-        l_8 = arg2->f_0;
-        l_10 = (uintptr_t)(&l_8);
-        t1 = arg2->f_4;
-        l_4.f_0 = t1;
-        *((uint16_t *)((unsigned char *)&l_4.f_0 + 2)) = (uint16_t)((uint16_t)((t1 >> 0x10u) + 0xffe4u));
-        l_14 = arg1;
-        (CIwHnListNew_OnDrawPrimitive_shared_step(-24, arg1, (uintptr_t)(&l_8), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, arg1, (uintptr_t)(&l_8), 0u), 0u);
+        eax = in_eax;
     }
-    return;
+    else
+    {
+        ecx = arg1;
+        l_c.f_0 = 0u;
+        t1 = arg2->f_0;
+        l_8.f_0 = t1;
+        l_10.f_0 = (uintptr_t)(&l_8);
+        t2 = arg2->f_4;
+        l_4.f_0 = t2;
+        *((uint16_t *)((unsigned char *)&l_4.f_0 + 2)) = (uint16_t)((uint16_t)((t2 >> 0x10u) + 0xffe4u));
+        l_14.f_0 = ecx;
+        reg_eax = t2;
+        {
+            l_8.f_0 = t1;
+            l_4.f_0 = l_4.f_0;
+            CIwHnListNew_OnDrawPrimitive_shared_step(-24, ecx, (uintptr_t)(&l_8), 0u, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, &reg_ecx, &pnx_callee_edi, &reg_edx, ecx, (uintptr_t)(&l_8), 0u);
+            t3 = 0u;
+        }
+        eax = t3;
+    }
+    return eax;
 }
 
 #undef CIwHnListNew_OnDrawPrimitive_shared_step
@@ -56,4 +78,4 @@ void CIwLicenceMenu_OnDrawPrimitive_shared_step(uintptr_t arg1, struct o_100f922
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CIwLicenceMenu_OnDrawPrimitive_shared_step(a0, a1, a2) (XI_SP(a2) CIwLicenceMenu_OnDrawPrimitive_shared_step((uintptr_t)(uintptr_t)(a0), (struct o_100f9220_1 *)(uintptr_t)(a1)))
+#define CIwLicenceMenu_OnDrawPrimitive_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) CIwLicenceMenu_OnDrawPrimitive_shared_step((uintptr_t)(uintptr_t)(a0), (struct o_100f9220_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3))))

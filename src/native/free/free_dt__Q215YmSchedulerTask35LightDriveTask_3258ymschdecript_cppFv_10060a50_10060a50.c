@@ -6,10 +6,8 @@
 
 uint32_t free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_10060a50(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -22,7 +20,6 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    ;
     switch (pnx_entry)
     {
     case 0x10060a5du: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); in_ebp = machine_ebp; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10060a5d;
@@ -37,27 +34,26 @@ uint32_t eax;
     case 0x10060aadu: eax = machine_eax; ecx = (*out_ecx); edx = (*out_edx); in_ebp = machine_ebp; self = XI_CAST(unsigned char *, machine_esi); in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10060aad;
     default: break;
     }
-E_10060a50:
+
     if ((arg1 & 2u) == 0u) goto L_10060a98;
-E_10060a5d:
-    if ((int32_t)(xi_ld32(self + (-4)) - 1u) < 0)
+    E_10060a5d: ;
+    if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) - 1u) < 0)
     {
-        eax = xi_ld32(self + (-4)) - 1u;
-        ecx = xi_ld32(self + (-4)) * 9u;
-        edx = xi_ld32(self + (-4)) * 0x13u;
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) - 1u;
+        ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) * 9u;
+        edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) * 0x13u;
     }
     else
     {
-        eax = xi_ld32(self + (-4)) - 1u;
-        edx = xi_ld32(self + (-4)) * 0x13u;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (-4)) * 0x4cu);
-E_10060a70:
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) - 1u;
+        edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) * 0x13u;
+        esi = (uint32_t)(uintptr_t)(self) + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) * 0x4cu;
+    E_10060a70: ;
         edi = eax + 1u;
 L_10060a74: ;
-E_10060a74:
+    E_10060a74: ;
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t1 = free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_inner_step_10060960(XI_CAST(unsigned char *, esi - 0x4cu), eax, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+        t1 = free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_inner_step_10060960(XI_CAST(unsigned char *, esi - 0x4cu), eax, (*out_edx), (pnx_sp0_src - 0x14u), out_edx);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (edi != 1u)
@@ -71,30 +67,28 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         eax = t1;
         ecx = t2;
         edx = t3;
-E_10060a81: ;
+    E_10060a81: ;
     }
-E_10060a82:
+    E_10060a82: ;
     if (arg1 & 1u)
     {
-E_10060a87:
+    E_10060a87: ;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        Mem_FreeBlockMergeNeighbours(0u, pnx_esp, (uint32_t)(uintptr_t)(self - 4u), &pnx_callee_edx);
+        Mem_FreeBlockMergeNeighbours((*out_edx), (pnx_sp0_src - 0x14u), (uint32_t)(uintptr_t)(self) - 4u, out_edx);
         t4 = (*out_edx);
         edx = t4;
     }
-E_10060a90:
+    E_10060a90: ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 4u);
+    return (uint32_t)(uintptr_t)(self) - 4u;
 L_10060a98: ;
-E_10060a98:
+    E_10060a98: ;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = (uint32_t)(uintptr_t)(free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_inner_step_10060960((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
+    t5 = free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_inner_step_10060960(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), in_eax, (*out_edx), (pnx_sp0_src - 0xcu), out_edx);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (!(arg1 & 1u))
@@ -106,19 +100,17 @@ E_10060a98:
         eax = t5;
         ecx = t6;
         edx = t7;
-E_10060aa4:
+    E_10060aa4: ;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        Mem_FreeBlockMergeNeighbours(0u, pnx_esp, (uint32_t)(uintptr_t)(self), &pnx_callee_edx);
+        Mem_FreeBlockMergeNeighbours((*out_edx), (pnx_sp0_src - 0x10u), (uint32_t)(uintptr_t)(self), out_edx);
         t8 = (*out_edx);
         edx = t8;
     }
-E_10060aad:
+    E_10060aad: ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
     return (uint32_t)(uintptr_t)(self);
-    return eax;
 }

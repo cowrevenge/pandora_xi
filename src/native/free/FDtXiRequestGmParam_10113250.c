@@ -20,14 +20,14 @@ void FDtXiRequestGmParam(uintptr_t *out_eax, uintptr_t *out_ecx)
     {
         *counter_addr = (uint16_t)((uint16_t)1u);
     }
-    struct o_100f09d0_v11 *p = ((struct o_100f09d0_v11 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0xD4u, out_eax, out_ecx, &pnx_callee_edx, 0xD4u, 0u, 0u));
+    struct o_10010ce0_0 *p = ((struct o_10010ce0_0 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0xD4u, out_eax, out_ecx, &pnx_callee_edx, 0xD4u, 0u, 0u));
     if (p != 0)
     {
         uint16_t cx = *counter_addr;
         *out_ecx = ((uint32_t)(*out_ecx) & 0xFFFF0000u) | ((uint32_t)cx);
         *out_eax = (uintptr_t)p;
-        p->f_4_2 = (uint16_t)cx;
-        p->f_6_2 = (uint16_t)((uint16_t)0u);
+        p->f_4 = (uint16_t)cx;
+        p->f_6 = (uint16_t)((uint16_t)0u);
         enQueSet((struct o_100ddd20_0 *)p, 8u, 0u, &pnx_callee_edx);
     }
 }

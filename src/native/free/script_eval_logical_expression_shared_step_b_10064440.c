@@ -19,8 +19,8 @@ void script_eval_logical_expression_shared_step_b(uintptr_t param_1, uintptr_t *
             {
                 break;
             }
-            cVar1 = ((struct o_10004f10_v366 *)param_1)[1].f_0;
-            param_1 = (uintptr_t)((((struct o_10004f10_v366 *)param_1) + (1)));
+            cVar1 = ((struct o_10004f10_v370 *)param_1)[1].f_0;
+            param_1 = (uintptr_t)((((struct o_10004f10_v370 *)param_1) + (1)));
         }
     }
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));

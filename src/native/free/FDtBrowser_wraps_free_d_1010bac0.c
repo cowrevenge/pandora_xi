@@ -1,13 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010bac0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtBrowser_wraps_free_d_1010bac0.h"
+#include "GNHeap_free_filled_10108600.h"
 #include "FDtBrowser_wraps_free_d_1010bac0.h"
 
 void FDtBrowser_wraps_free_d(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -17,32 +23,31 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    if (xi_ld32(self + (0)) == 0u)
+
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self))) == 0u)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = xi_ld32(self + (0));
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
+        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx));
         *out_edx = in_edx;
-        t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        t1 = xi_ld32(XI_PTR(unsigned char *, ecx));
+        t2 = pnx_gcall_at((pnx_sp0_src - 0x4u), xi_ld32(XI_PTR(unsigned char *, t1)), 0x12u, 0u, ecx, 0u, 1u, 1u);
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }
-    xi_st32(self + (0), (uint32_t)(0xefefefefu));
-    if (xi_ld32(self + (8)) != 0u)
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(0xefefefefu));
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) != 0u)
     {
-        esi = xi_ld32(self + (8));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = (FDtBrowser_wraps_free_d(XI_CAST(unsigned char *, esi), eax, edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        esi = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+        t4 = (FDtBrowser_wraps_free_d(XI_CAST(unsigned char *, esi), eax, edx, (pnx_sp0_src - 0x8u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
         t5 = (*out_ecx);
         t6 = (*out_edx);
-        pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        { pnx_callee_eax = (*out_eax); GNHeap_free_filled(0u, esi, 0u, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
     }
     return;
 }

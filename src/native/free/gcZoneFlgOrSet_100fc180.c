@@ -19,12 +19,12 @@ uint32_t gcZoneFlgOrSet(uint32_t arg1, uintptr_t in_ebp, uintptr_t in_esi, uintp
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_108 (*(uintptr_t *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(uintptr_t *)(uintptr_t)(xi_my + (-260)))
+#define l_108 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-264)))
+#define l_104 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-256)))
 #else
-    uintptr_t l_108;
-    uintptr_t l_104;
+    struct o_10010020_4 l_108;
+    struct o_10010020_4 l_104;
     struct x_menu_conf1 l_100;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
@@ -54,18 +54,18 @@ L_100fc198:;
         goto L_100fc1c7;
     }
     edx = g_104dfd98;
-    l_104 = (uintptr_t)(&g_1036246c);
+    l_104.f_0 = (uintptr_t)(&g_1036246c);
     loc_104 = (uintptr_t)(&g_1036246c);
 L_100fc27f:;
-    l_108 = (uintptr_t)(&l_100);
+    l_108.f_0 = (uintptr_t)(&l_100);
     ecx = arg1;
 L_100fc284:;
     *out_edx = edx;
-    *out_eax = fn_10312031(-268, 0x0u, (*out_ecx), (uintptr_t)(&l_100), loc_104, in_ebp, edx, in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_100), loc_104);
+    *out_eax = ((uint32_t)fn_10312031(-268, 0x0u, (*out_ecx), (uintptr_t)(&l_100), loc_104, in_ebp, edx, in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_100), loc_104));
     t2 = (*out_edx);
     edx = t2;
 L_100fc28c:;
-    l_104 = (uintptr_t)(&l_100);
+    l_104.f_0 = (uintptr_t)(&l_100);
     t3 = gcMainDivisionStateSet((uintptr_t)((struct o_100fc180_5 *)(*out_ecx)), (uint8_t *)(&l_100), out_ecx, out_edx);
     t4 = (*out_edx);
     *out_edx = t4;
@@ -75,8 +75,8 @@ L_100fc1c7:;
     {
         goto L_100fc1da;
     }
-    l_104 = (uintptr_t)(&g_103514e4);
-    l_108 = (uintptr_t)(&l_100);
+    l_104.f_0 = (uintptr_t)(&g_103514e4);
+    l_108.f_0 = (uintptr_t)(&l_100);
     ecx = (uintptr_t)(&l_100);
     loc_104 = (uintptr_t)(&g_103514e4);
     goto L_100fc284;
@@ -85,8 +85,8 @@ L_100fc1da:;
     {
         goto L_100fc1ed;
     }
-    l_104 = (uintptr_t)(&g_10362468);
-    l_108 = (uintptr_t)(&l_100);
+    l_104.f_0 = (uintptr_t)(&g_10362468);
+    l_108.f_0 = (uintptr_t)(&l_100);
     ecx = arg1;
     edx = (uintptr_t)(&l_100);
     loc_104 = (uintptr_t)(&g_10362468);
@@ -96,7 +96,7 @@ L_100fc1ed:;
     {
         goto L_100fc1fb;
     }
-    l_104 = (uintptr_t)(&g_103514ec);
+    l_104.f_0 = (uintptr_t)(&g_103514ec);
     loc_104 = (uintptr_t)(&g_103514ec);
     goto L_100fc27f;
 L_100fc1fb:;
@@ -104,8 +104,8 @@ L_100fc1fb:;
     {
         goto L_100fc20b;
     }
-    l_104 = (uintptr_t)(&g_10362464);
-    l_108 = (uintptr_t)(&l_100);
+    l_104.f_0 = (uintptr_t)(&g_10362464);
+    l_108.f_0 = (uintptr_t)(&l_100);
     ecx = (uintptr_t)(&l_100);
     loc_104 = (uintptr_t)(&g_10362464);
     goto L_100fc284;
@@ -114,8 +114,8 @@ L_100fc20b:;
     {
         goto L_100fc21b;
     }
-    l_104 = (uintptr_t)(&g_1034f2a4);
-    l_108 = (uintptr_t)(&l_100);
+    l_104.f_0 = (uintptr_t)(&g_1034f2a4);
+    l_108.f_0 = (uintptr_t)(&l_100);
     ecx = arg1;
     edx = (uintptr_t)(&l_100);
     loc_104 = (uintptr_t)(&g_1034f2a4);
@@ -125,7 +125,7 @@ L_100fc21b:;
     {
         goto L_100fc226;
     }
-    l_104 = (uintptr_t)(&g_10362460);
+    l_104.f_0 = (uintptr_t)(&g_10362460);
     loc_104 = (uintptr_t)(&g_10362460);
     goto L_100fc27f;
 L_100fc226:;
@@ -133,8 +133,8 @@ L_100fc226:;
     {
         goto L_100fc236;
     }
-    l_104 = (uintptr_t)(&g_1036245c);
-    l_108 = (uintptr_t)(&l_100);
+    l_104.f_0 = (uintptr_t)(&g_1036245c);
+    l_108.f_0 = (uintptr_t)(&l_100);
     ecx = (uintptr_t)(&l_100);
     loc_104 = (uintptr_t)(&g_1036245c);
     goto L_100fc284;
@@ -143,8 +143,8 @@ L_100fc236:;
     {
         goto L_100fc247;
     }
-    l_104 = (uintptr_t)(&g_10362458);
-    l_108 = (uintptr_t)(&l_100);
+    l_104.f_0 = (uintptr_t)(&g_10362458);
+    l_108.f_0 = (uintptr_t)(&l_100);
     ecx = arg1;
     edx = (uintptr_t)(&l_100);
     loc_104 = (uintptr_t)(&g_10362458);
@@ -154,7 +154,7 @@ L_100fc247:;
     {
         goto L_100fc253;
     }
-    l_104 = (uintptr_t)(&g_10354010);
+    l_104.f_0 = (uintptr_t)(&g_10354010);
     loc_104 = (uintptr_t)(&g_10354010);
     goto L_100fc27f;
 L_100fc253:;
@@ -162,8 +162,8 @@ L_100fc253:;
     {
         goto L_100fc264;
     }
-    l_104 = (uintptr_t)(&g_10357ccc);
-    l_108 = (uintptr_t)(&l_100);
+    l_104.f_0 = (uintptr_t)(&g_10357ccc);
+    l_108.f_0 = (uintptr_t)(&l_100);
     ecx = (uintptr_t)(&l_100);
     loc_104 = (uintptr_t)(&g_10357ccc);
     goto L_100fc284;
@@ -172,8 +172,8 @@ L_100fc264:;
     {
         goto L_100fc275;
     }
-    l_104 = (uintptr_t)(&g_10357cc8);
-    l_108 = (uintptr_t)(&l_100);
+    l_104.f_0 = (uintptr_t)(&g_10357cc8);
+    l_108.f_0 = (uintptr_t)(&l_100);
     ecx = arg1;
     edx = (uintptr_t)(&l_100);
     loc_104 = (uintptr_t)(&g_10357cc8);
@@ -183,7 +183,7 @@ L_100fc275:;
     {
         goto L_100fc28c;
     }
-    l_104 = (uintptr_t)(&g_10357cc4);
+    l_104.f_0 = (uintptr_t)(&g_10357cc4);
     loc_104 = (uintptr_t)(&g_10357cc4);
     goto L_100fc27f;
     return (uint32_t)eax;

@@ -26,7 +26,7 @@ extern void YkWndClinkItem_YkWndClinkItem_do_free_lists(uint32_t, uintptr_t, uin
 extern void YkWndClinkItem_MakeList(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkWndClinkItem_MakeList(sp, ...) (YkWndClinkItem_MakeList)(__VA_ARGS__)
 #endif
-uint32_t YkWndClinkItem_OnCalc(struct o_101e35f0_0 *self, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
+uintptr_t YkWndClinkItem_OnCalc(struct o_101e35f0_0 *self, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -36,8 +36,8 @@ uint32_t YkWndClinkItem_OnCalc(struct o_101e35f0_0 *self, uint32_t in_df, uintpt
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax = 0u;
-    if (self->f_68 == 0u)
+    uintptr_t eax = 0u;
+    if (self->f_68 == 0)
     {
         eax = self->f_68;
         goto L_101e3600;
@@ -47,9 +47,9 @@ uint32_t YkWndClinkItem_OnCalc(struct o_101e35f0_0 *self, uint32_t in_df, uintpt
     {
         goto L_101e3605;
     }
-    eax = eax - 1u;
+    eax = (uint32_t)eax - 1u;
     YkWndClinkItem_YkWndClinkItem_do_free_lists(0, 0x0u, (uintptr_t)self, in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    return eax;
+    return (uint32_t)eax;
     return 0u;
 L_101e3600:;
     YkWndClinkItem_MakeList(0, 0x0u, (uintptr_t)self, in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
@@ -63,4 +63,4 @@ L_101e3605:;
 #undef YkWndClinkItem_MakeList
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndClinkItem_OnCalc(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a7) YkWndClinkItem_OnCalc((struct o_101e35f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6)))
+#define YkWndClinkItem_OnCalc(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a7) YkWndClinkItem_OnCalc((struct o_101e35f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6))))

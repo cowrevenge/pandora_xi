@@ -15,23 +15,53 @@
 extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemPoolAlloc(sp, ...) (sqMemPoolAlloc)(__VA_ARGS__)
 #endif
-void sqmdSortNew(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqmdSortNew(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_1029b120_v13 *uVar1;
-    uVar1 = ((struct o_1029b120_v13 *)sqMemPoolAlloc(-24, 0x0u, 29u, 1u, 60u, (uintptr_t)(&g_103bc66c), 29u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    (SqmdSort_Init((struct o_1029b140_0 *)uVar1, &pnx_callee_eax, &pnx_callee_ecx), 0u);
-    *out_eax = (uintptr_t)uVar1;
-    return;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    struct o_1029b120_v26 *eax;
+    uint32_t ecx;
+    uintptr_t edx;
+    struct o_1029b120_v26 *esi;
+    struct o_1029b120_v26 *t1;
+    uint32_t t2;
+    uintptr_t t3;
+    *out_ecx = self;
+    *out_edx = in_edx;
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = ((struct o_1029b120_v26 *)sqMemPoolAlloc(-24, 0x0u, 0x1du, 1u, 0x3cu, (uintptr_t)(&g_103bc66c), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    {
+        pnx_callee_eax = (*out_eax);
+        (SqmdSort_Init((struct o_1029b140_0 *)eax, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+    }
+    esi = eax;
+    reg_esi = in_esi;
+    {
+        *out_eax = (uintptr_t)esi;
+        return;
+    }
 }
 
 #undef sqMemPoolAlloc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdSortNew(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) sqmdSortNew((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define sqmdSortNew(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) sqmdSortNew((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -2,15 +2,9 @@
 #define XI_TYPED
 #include "CTkEquip_dtor_10131b00.h"
 #include "FFwTextLabel_set_base_vtable_10130fc0.h"
+#include "YkWndItemCtrlEquip_dtor_101315b0.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: YkWndItemCtrlEquip_dtor */
-#ifdef XI_JUDGE32
-#include "YkWndItemCtrlEquip_dtor_101315b0.h"
-#define YkWndItemCtrlEquip_dtor(a0, a1, a2, a3) (YkWndItemCtrlEquip_dtor)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void YkWndItemCtrlEquip_dtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
 void CTkEquip_dtor(struct o_10131b00_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -39,15 +33,13 @@ void CTkEquip_dtor(struct o_10131b00_0 *self, uint32_t in_edx, uintptr_t *out_ea
     }
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (uint32_t)((uint32_t)(FFwTextLabel_set_base_vtable((uintptr_t *)(&self->a_34[16])), 0u));
+    t3 = (uint32_t)((uint32_t)(FFwTextLabel_set_base_vtable((struct o_10002780_0 *)(&self->a_34[16])), 0u));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    YkWndItemCtrlEquip_dtor((uintptr_t)self, t3, &pnx_callee_ecx, out_edx);
+    YkWndItemCtrlEquip_dtor((struct o_1012ac00_0 *)self, t3, &pnx_callee_ecx, out_edx);
     return;
     return;
 }
-
-#undef YkWndItemCtrlEquip_dtor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkEquip_dtor(a0, a1, a2, a3, a4) (XI_SP(a2) CTkEquip_dtor((struct o_10131b00_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

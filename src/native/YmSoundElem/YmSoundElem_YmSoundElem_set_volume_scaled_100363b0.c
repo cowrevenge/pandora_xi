@@ -36,10 +36,10 @@ void YmSoundElem_YmSoundElem_set_volume_scaled(struct o_100363b0_0 *self, struct
     {
         eax = t2;
         ecx = (uintptr_t)self->f_104;
-        if (((struct o_100363b0_v10 *)ecx)->f_0 != 0)
+        if (((struct o_10004ed0_0 *)ecx)->f_0 != 0)
         {
-            ecx = (uintptr_t)((struct o_100363b0_v10 *)ecx)->f_0;
-            t6 = (XI_AT(-24) SoundVolume_SetVolumeVector((struct o_10036f50_0 *)((struct o_100363b0_v12 *)ecx), (struct o_10001e70_v183 *)arg1, eax, (*out_edx), out_edx));
+            ecx = ((struct o_10004ed0_0 *)ecx)->f_0;
+            t6 = (XI_AT(-24) SoundVolume_SetVolumeVector((struct o_10036f50_0 *)ecx, (struct o_10001e70_v187 *)arg1, eax, (*out_edx), out_edx));
             self->f_1e0 = t6;
         }
     }

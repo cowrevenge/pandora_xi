@@ -3,34 +3,63 @@
 #include "YkWndMapMain_request_map_markers_101f93d0.h"
 #include "send_0x114_map_markers_wrapper_10099680.h"
 
-void YkWndMapMain_request_map_markers(struct o_101f93d0_0 *param_1, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YkWndMapMain_request_map_markers(struct o_101f93d0_0 *param_1, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t in_eax)
 {
-    *out_esi = (*out_ecx);
-    uint32_t iVar1;
-    uintptr_t puVar2;
-    if ((param_1->f_6b4 != 0) && (param_1->f_6bc != 0))
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_edi = 0u;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t t1;
+    uint32_t t2;
+    if (param_1->f_6b4 == 0)
     {
-        puVar2 = (uintptr_t)param_1->f_6b4;
-        for (iVar1 = 0x80; iVar1 != 0; iVar1 = iVar1 + (-1))
+        eax = in_eax;
+    }
+    else
+    {
+        edi = (uintptr_t)param_1->f_6b4;
+        if (param_1->f_6bc == 0)
         {
-            *((uint32_t *)puVar2) = 0;
-            puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
+            eax = param_1->f_6bc;
         }
-        puVar2 = (uintptr_t)param_1->f_6bc;
-        for (iVar1 = 0xc80; iVar1 != 0; iVar1 = iVar1 + (-1))
+        else
         {
-            *((uint32_t *)puVar2) = 0;
-            puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
-        }
-        send_0x114_map_markers_wrapper();
-        if (((int16_t)param_1->f_104) == 6)
-        {
-            param_1->f_b8 = 0xffffffff;
-            param_1->f_b4 = 0xffffffff;
+            eax = 0u;
+            ecx = 0x80u;
+            while (ecx)
+            {
+                ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
+                edi = (uint32_t)edi + (0u ? (-4) : 4u);
+                ecx--;
+            }
+            edi = param_1->f_6bc;
+            ecx = 0xc80u;
+            while (ecx)
+            {
+                ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
+                edi = (uint32_t)edi + (0u ? (-4) : 4u);
+                ecx--;
+            }
+            reg_eax = (uint32_t)eax;
+            t1 = send_0x114_map_markers_wrapper();
+            eax = t1;
+            t2 = param_1->f_104;
+            if (((uint16_t)t2) == 6u)
+            {
+                param_1->f_b8 = 0xffffffffu;
+                param_1->f_b4 = 0xffffffffu;
+                eax = 0xffffffffu;
+            }
         }
     }
-    return;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMapMain_request_map_markers(a0, a1, a2, a3) YkWndMapMain_request_map_markers((struct o_101f93d0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define YkWndMapMain_request_map_markers(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YkWndMapMain_request_map_markers((struct o_101f93d0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4)))

@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "YkCommon_do_GetWinCoefficient_101c95f0.h"
 #include "CTkMenuMng_CTkMenuMng_GetWinCoefficient_101601d0.h"
-
-/* not converted yet: get_font_by_index */
-#ifdef XI_JUDGE32
 #include "get_font_by_index_101c8c30.h"
-#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void get_font_by_index(uintptr_t, uintptr_t *);
-#endif
+
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -17,30 +11,31 @@ extern void get_font_by_index(uintptr_t, uintptr_t *);
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uintptr_t YkCommon_do_GetWinCoefficient(uint32_t pnx_entry, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, struct o_n18409 **machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YkCommon_do_GetWinCoefficient(uint32_t pnx_entry, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, struct o_n18435 **machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_24;
-    uintptr_t l_20;
-    uint32_t l_1c;
-    uint32_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    float l_8;
-    uintptr_t l_4;
+    struct o_10010020_4 l_24;
+    struct o_10010020_4 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_10014390_v713 l_8;
+    struct o_10001e70_v187 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     double d7;
     uintptr_t eax;
     uintptr_t ebp;
@@ -49,7 +44,7 @@ uintptr_t YkCommon_do_GetWinCoefficient(uint32_t pnx_entry, uintptr_t in_eax, ui
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_n18409 **t1;
+    struct o_n18435 **t1;
     uint32_t t2;
     uint32_t t3;
     uintptr_t t4;
@@ -67,10 +62,10 @@ uintptr_t YkCommon_do_GetWinCoefficient(uint32_t pnx_entry, uintptr_t in_eax, ui
             in_ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_14;
-            in_esi = l_10;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_101c95fd;
         case 2:
             in_eax = (*out_eax);
@@ -79,10 +74,10 @@ uintptr_t YkCommon_do_GetWinCoefficient(uint32_t pnx_entry, uintptr_t in_eax, ui
             in_ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_14;
-            in_esi = l_10;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_101c9605;
         case 3:
             eax = (*out_eax);
@@ -249,9 +244,8 @@ uintptr_t YkCommon_do_GetWinCoefficient(uint32_t pnx_entry, uintptr_t in_eax, ui
         default:
             break;
     }
-E_101c95f0:;
-    l_10 = in_esi;
-    l_14 = in_edi;
+    l_10.f_0 = in_esi;
+    l_14.f_0 = in_edi;
     if (arg_0x4 != 0)
     {
         esi = arg_0x4;
@@ -265,10 +259,10 @@ E_101c95fd:;
     return 0u;
 L_101c9605:;
 E_101c9605:;
-    l_18 = 0u;
+    l_18.f_0 = 0u;
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t1 = (get_font_by_index(0u, out_eax), ((struct o_n18409 **)(*out_eax)));
+    t1 = (get_font_by_index(0u, &pnx_callee_eax), ((struct o_n18435 **)pnx_callee_eax));
     t2 = (uint32_t)(*out_edx);
     if (t1 != 0)
     {
@@ -280,20 +274,20 @@ E_101c9605:;
     edx = t2;
 E_101c9615:;
     *out_ebx = in_ebx;
-    *out_esi = l_10;
-    *out_edi = l_14;
+    *out_esi = l_10.f_0;
+    *out_edi = l_14.f_0;
     *out_ebp = in_ebp;
     *out_edx = (uint32_t)edx;
     return eax;
 L_101c961b:;
 E_101c961b:;
-    l_18 = in_ebx;
-    l_1c = in_ebp;
-    l_20 = (uintptr_t)(&l_4);
-    l_24 = (uintptr_t)(&l_8);
+    l_18.f_0 = in_ebx;
+    l_1c.f_0 = in_ebp;
+    l_20.f_0 = (uintptr_t)(&l_4);
+    l_24.f_0 = (uintptr_t)(&l_8);
     *out_eax = (uintptr_t)(&l_4);
     *out_edx = (uint32_t)edx;
-    t3 = (uint32_t)CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (float *)(&l_4), (uintptr_t)(&l_8), pnx_st, pnx_top, 0u, out_edx);
+    t3 = (uint32_t)CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&l_4), (uintptr_t)(&l_8), pnx_st, pnx_top, pnx_fcw, out_edx);
     t4 = (*out_edx);
     if ((*((uint8_t *)esi)) == 0u)
     {
@@ -315,10 +309,10 @@ E_101c963b:;
     else
     {
     E_101c963f:;
-        ecx = (uint32_t)((int8_t)((struct o_10004f10_v366 *)esi)[-1].f_0);
+        ecx = (uint32_t)((int8_t)((struct o_10004f10_v370 *)esi)[-1].f_0);
     }
 E_101c9647:;
-    arg_0x4 = (uint32_t)((uint8_t)eax);
+    arg_0x4 = ((uint32_t)arg_0x4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)((uint8_t)eax))) << 0);
     if (((uint8_t)eax) != 0x85u)
     {
     E_101c964f:;
@@ -332,18 +326,18 @@ E_101c9647:;
             goto L_101c9662;
         }
     E_101c9658:;
-        eax = (uintptr_t)(*((struct o_n18409 **)edi))->a_0[95];
-        edx = (uintptr_t)(*((struct o_n18409 **)edi));
+        eax = (uintptr_t)(*((struct o_n18435 **)edi))->a_0[95];
+        edx = (uintptr_t)(*((struct o_n18435 **)edi));
     L_101c968d:;
     E_101c968d:;
         if (eax != 0)
         {
         E_101c9691:;
-            t5 = (((uint32_t)((int16_t)((struct o_101177d0_v1302 *)eax)->f_22)) - ((uint32_t)((int16_t)((struct o_101177d0_v1302 *)eax)->f_20))) - 1u;
-            l_c = t5;
-            *out_edx = (uint32_t)((int16_t)((struct o_101177d0_v1302 *)eax)->f_20);
-            t6 = ((struct o_101177d0_v1302 *)eax)->f_20;
-            d7 = xi_fr(pnx_fcw, ((double)((int32_t)t5)) * ((double)l_8));
+            t5 = (((uint32_t)((int16_t)((struct o_10018d00_v90 *)eax)->f_22)) - ((uint32_t)((int16_t)((struct o_10018d00_v90 *)eax)->f_20))) - 1u;
+            l_c.f_0 = t5;
+            *out_edx = (uint32_t)((int16_t)((struct o_10018d00_v90 *)eax)->f_20);
+            t6 = ((struct o_10018d00_v90 *)eax)->f_20;
+            d7 = xi_fr(pnx_fcw, ((double)((int32_t)t5)) * ((double)l_8.f_0));
             xi_fpush(pnx_st, pnx_top, d7);
             t8 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
             t9 = (uint32_t)(*out_edx);
@@ -354,18 +348,18 @@ E_101c9647:;
     }
 L_101c96af:;
 E_101c96af:;
-    if (((struct o_10004f10_v366 *)esi)[1].f_0 != 0u)
+    if (((struct o_10004f10_v370 *)esi)[1].f_0 != 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v366 *)esi)[1].f_0;
-        esi = (uintptr_t)((((struct o_10004f10_v366 *)esi) + (1)));
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v370 *)esi)[1].f_0;
+        esi = (uintptr_t)((((struct o_10004f10_v370 *)esi) + (1)));
         goto L_101c963b;
     }
 L_101c96b7:;
 E_101c96b7:;
-    *out_ebx = l_18;
-    *out_esi = l_10;
-    *out_edi = l_14;
-    *out_ebp = l_1c;
+    *out_ebx = l_18.f_0;
+    *out_esi = l_10.f_0;
+    *out_edi = l_14.f_0;
+    *out_ebp = l_1c.f_0;
     *out_edx = edx;
     return ebx;
 L_101c9662:;
@@ -375,7 +369,7 @@ E_101c9662:;
         goto L_101c9670;
     }
 E_101c9666:;
-    eax = (uintptr_t)(*((struct o_n18409 **)edi))->a_0[96];
+    eax = (uintptr_t)(*((struct o_n18435 **)edi))->a_0[96];
     goto L_101c968d;
 L_101c9670:;
 E_101c9670:;
@@ -391,13 +385,12 @@ E_101c9681:;
         goto L_101c96af;
     }
 E_101c9688:;
-    eax = (uintptr_t)(*((struct o_n18409 **)edi))->a_0[(int32_t)((uint32_t)eax)];
-    edx = (uintptr_t)(*((struct o_n18409 **)edi));
+    eax = (uintptr_t)(*((struct o_n18435 **)edi))->a_0[(int32_t)((uint32_t)eax)];
+    edx = (uintptr_t)(*((struct o_n18435 **)edi));
     goto L_101c968d;
-    return eax;
+    return 0u;
 }
 
-#undef get_font_by_index
 #undef free_ftol_10311c6c
 #undef l_10
 #undef l_14
@@ -410,4 +403,4 @@ E_101c9688:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkCommon_do_GetWinCoefficient(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a11) YkCommon_do_GetWinCoefficient(((a0) == 0x101c95fdu ? 1u : (a0) == 0x101c9605u ? 2u : (a0) == 0x101c9615u ? 3u : (a0) == 0x101c961bu ? 4u : (a0) == 0x101c963bu ? 5u : (a0) == 0x101c963fu ? 6u : (a0) == 0x101c9645u ? 7u : (a0) == 0x101c9647u ? 8u : (a0) == 0x101c964fu ? 9u : (a0) == 0x101c9654u ? 10u : (a0) == 0x101c9658u ? 11u : (a0) == 0x101c9662u ? 12u : (a0) == 0x101c9666u ? 13u : (a0) == 0x101c9670u ? 14u : (a0) == 0x101c9681u ? 15u : (a0) == 0x101c9688u ? 16u : (a0) == 0x101c968du ? 17u : (a0) == 0x101c9691u ? 18u : (a0) == 0x101c96afu ? 19u : (a0) == 0x101c96b7u ? 20u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (struct o_n18409 **)(uintptr_t)(a9), (struct o_10004f10_18 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))
+#define YkCommon_do_GetWinCoefficient(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a11) YkCommon_do_GetWinCoefficient(((a0) == 0x101c95fdu ? 1u : (a0) == 0x101c9605u ? 2u : (a0) == 0x101c9615u ? 3u : (a0) == 0x101c961bu ? 4u : (a0) == 0x101c963bu ? 5u : (a0) == 0x101c963fu ? 6u : (a0) == 0x101c9645u ? 7u : (a0) == 0x101c9647u ? 8u : (a0) == 0x101c964fu ? 9u : (a0) == 0x101c9654u ? 10u : (a0) == 0x101c9658u ? 11u : (a0) == 0x101c9662u ? 12u : (a0) == 0x101c9666u ? 13u : (a0) == 0x101c9670u ? 14u : (a0) == 0x101c9681u ? 15u : (a0) == 0x101c9688u ? 16u : (a0) == 0x101c968du ? 17u : (a0) == 0x101c9691u ? 18u : (a0) == 0x101c96afu ? 19u : (a0) == 0x101c96b7u ? 20u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (struct o_n18435 **)(uintptr_t)(a9), (struct o_10004f10_18 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))

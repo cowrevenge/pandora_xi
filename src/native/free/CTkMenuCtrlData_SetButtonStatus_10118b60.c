@@ -21,14 +21,14 @@ uintptr_t CTkMenuCtrlData_SetButtonStatus(struct o_101181d0_0 *self, uintptr_t a
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
     uintptr_t l_4;
 #endif
     uintptr_t eax;
@@ -40,10 +40,10 @@ uintptr_t CTkMenuCtrlData_SetButtonStatus(struct o_101181d0_0 *self, uintptr_t a
     uintptr_t t4;
     uintptr_t t5;
     l_4 = (uintptr_t)self;
-    l_8 = in_esi;
-    l_c = in_edi;
+    l_8.f_0 = in_esi;
+    l_c.f_0 = in_edi;
     *out_edx = in_edx;
-    t1 = (CTkObList_GetHeadPosition((uint32_t *)(&self->p_14), out_eax), (*out_eax));
+    t1 = (CTkObList_GetHeadPosition((struct o_100013c0_t3 *)(&self->p_14), out_eax), (*out_eax));
     t2 = (*out_edx);
     l_4 = t1;
     if (t1 == 0)
@@ -55,7 +55,7 @@ uintptr_t CTkMenuCtrlData_SetButtonStatus(struct o_101181d0_0 *self, uintptr_t a
     edx = t2;
     loc_4 = t1;
 L_10118b79:;
-    l_10 = (uintptr_t)(&l_4);
+    l_10.f_0 = (uintptr_t)(&l_4);
     t3 = CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx);
     t4 = (*out_edx);
     if (((struct o_10118b60_t3 *)t3)->f_0 != 1u)
@@ -75,13 +75,13 @@ L_10118b93:;
         goto L_10118b79;
     }
     eax = l_4;
-    *out_esi = l_8;
-    *out_edi = l_c;
+    *out_esi = l_8.f_0;
+    *out_edi = l_c.f_0;
     return eax;
 L_10118ba1:;
-    l_10 = arg1;
+    l_10.f_0 = arg1;
     *out_eax = eax;
-    t5 = CTkDrawCtrlButton_SetMenuCtrlID((uintptr_t)((struct o_10118260_v570 *)(*out_ecx)), arg1, edx, out_edx);
+    t5 = CTkDrawCtrlButton_SetMenuCtrlID((uintptr_t)((struct o_10118260_v579 *)(*out_ecx)), arg1, edx, out_edx);
     eax = t5;
 L_10118bad:;
     return eax;

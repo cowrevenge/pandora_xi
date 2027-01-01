@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkItemData_do_GetEntryPtr_shared_step_102574f0.h"
 
-void CTkItemData_do_GetEntryPtr_shared_step(struct o_1007b1c0_v232 *param_1, uintptr_t *out_eax)
+void CTkItemData_do_GetEntryPtr_shared_step(struct o_101284f0_v13 *param_1, uintptr_t *out_eax)
 {
     if (param_1 == 0)
     {
@@ -14,4 +14,4 @@ void CTkItemData_do_GetEntryPtr_shared_step(struct o_1007b1c0_v232 *param_1, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkItemData_do_GetEntryPtr_shared_step(a0, a1) CTkItemData_do_GetEntryPtr_shared_step((struct o_1007b1c0_v232 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define CTkItemData_do_GetEntryPtr_shared_step(a0, a1) CTkItemData_do_GetEntryPtr_shared_step((struct o_101284f0_v13 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

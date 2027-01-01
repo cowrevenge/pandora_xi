@@ -12,9 +12,9 @@ uint32_t SqBounds_float_math_routine(uintptr_t arg1, uint32_t in_fswx, double *p
     double loc_8_f;
     double loc_c_f;
     double x0;
-    d1 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1028db60_0 *)arg1)->f_c) - ((double)((struct o_1028db60_0 *)arg1)->f_0)));
-    d2 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1028db60_0 *)arg1)->f_10) - ((double)((struct o_1028db60_0 *)arg1)->f_4)));
-    d3 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1028db60_0 *)arg1)->f_14) - ((double)((struct o_1028db60_0 *)arg1)->f_8)));
+    d1 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_100cfc10_v179 *)arg1)->f_c) - ((double)((struct o_100cfc10_v179 *)arg1)->f_0)));
+    d2 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_100cfc10_v179 *)arg1)->f_10) - ((double)((struct o_100cfc10_v179 *)arg1)->f_4)));
+    d3 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_100cfc10_v179 *)arg1)->f_14) - ((double)((struct o_100cfc10_v179 *)arg1)->f_8)));
     if (!(((double)g_103295d8) < d1))
     {
         eax = ((uint32_t)arg1 & 0xffff0000u) | ((uint16_t)xi_fsw((double)g_103295d8, d1, (*pnx_top), 1u, in_fswx));

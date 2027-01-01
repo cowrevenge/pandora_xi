@@ -17,6 +17,12 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 uintptr_t sqgxShaderRegisterCallback(uint32_t pnx_entry, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10010020_4 l_8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -64,7 +70,6 @@ uintptr_t sqgxShaderRegisterCallback(uint32_t pnx_entry, uint32_t in_edx, uintpt
         default:
             break;
     }
-E_102848c0:;
     if (((int32_t)g_109a273c) <= 0)
     {
         eax = 0u;
@@ -104,12 +109,19 @@ E_102848e5:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_8.f_0 = (uintptr_t)(&g_103b793c);
+        t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     arg_0x4 = (uintptr_t)(&g_103b7910);
     *out_edx = t3;
-    return sq_debug_printf(-16, t2, out_eax, out_ecx, out_edx, t2);
+    {
+        *out_ecx = t2;
+        *out_edx = t3;
+        return sq_debug_printf(0, arg_0x4, &pnx_callee_eax, out_ecx, out_edx, arg_0x4);
+    }
 L_10284906:;
 E_10284906:;
     g_109a273c = (uint32_t)(ecx + 1u);
@@ -122,6 +134,7 @@ E_1028490d:;
 }
 
 #undef sq_debug_printf
+#undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqgxShaderRegisterCallback(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a2) sqgxShaderRegisterCallback(((a0) == 0x102848ccu ? 1u : (a0) == 0x102848d7u ? 2u : (a0) == 0x102848dcu ? 3u : (a0) == 0x102848e0u ? 4u : (a0) == 0x102848e5u ? 5u : (a0) == 0x10284906u ? 6u : (a0) == 0x1028490du ? 7u : 0u), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

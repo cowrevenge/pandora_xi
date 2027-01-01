@@ -14,7 +14,7 @@
 extern uintptr_t fn_10312eed(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_10312eed(sp, ...) (fn_10312eed)(__VA_ARGS__)
 #endif
-void fn_1010c790(struct o_100030c0_v14 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void fn_1010c790(struct o_100030c0_v5 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -31,4 +31,4 @@ void fn_1010c790(struct o_100030c0_v14 *param_1, uintptr_t in_eax, uintptr_t *ou
 #undef fn_10312eed
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_1010c790(a0, a1, a2, a3, a4, a5) (XI_SP(a2) fn_1010c790((struct o_100030c0_v14 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define fn_1010c790(a0, a1, a2, a3, a4, a5) (XI_SP(a2) fn_1010c790((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

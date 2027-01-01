@@ -4,8 +4,9 @@
 
 uint32_t D3DX_isSSEprocessor_seh_handler(uint32_t ebp)
 {
-const uint32_t val = xi_ld32(XI_PTR(unsigned char *, ebp) + (-20));
-    xi_st32(XI_PTR(unsigned char *, ebp) + (-60), (uint32_t)(val));
+    uint32_t t1;
+
+    t1 = xi_ld32(XI_PTR(unsigned char *, ebp - 0x14u));
+    xi_st32(XI_PTR(unsigned char *, ebp - 0x3cu), (uint32_t)(t1));
     return 0x102e7563u;
-    return 0u;
 }

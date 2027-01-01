@@ -3,8 +3,9 @@
 #include "ElemOffset_GetOffsetVec_10047b80.h"
 #include "CMoSpline_GetData_10063b70.h"
 
-uintptr_t ElemOffset_GetOffsetVec(uint32_t pnx_entry, struct o_10047b80_1 *self, struct o_10001e70_v183 *in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t ElemOffset_GetOffsetVec(uint32_t pnx_entry, struct o_10047b80_1 *self, struct o_10001e70_v187 *in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     switch (pnx_entry)
     {
@@ -27,7 +28,6 @@ uintptr_t ElemOffset_GetOffsetVec(uint32_t pnx_entry, struct o_10047b80_1 *self,
         default:
             break;
     }
-E_10047b80:;
     if (self->f_4 == 0)
     {
         goto L_10047b9f;
@@ -39,15 +39,20 @@ E_10047b87:;
         goto L_10047b95;
     }
 E_10047b8b:;
-    return (CMoSpline_GetData((*((uint32_t *)eax)) + 0x30u, out_eax), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = ((struct o_100013c0_t3 *)eax)->f_0;
+        return (CMoSpline_GetData(((struct o_100013c0_t3 *)eax)->f_0 + 0x30u, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
 L_10047b95:;
 E_10047b95:;
-    return (CMoSpline_GetData(0x30u, out_eax), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = 0u;
+        return (CMoSpline_GetData(0x30u, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
 L_10047b9f:;
 E_10047b9f:;
     return (uintptr_t)(&g_10353718);
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ElemOffset_GetOffsetVec(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)ElemOffset_GetOffsetVec(((a0) == 0x10047b87u ? 1u : (a0) == 0x10047b8bu ? 2u : (a0) == 0x10047b95u ? 3u : (a0) == 0x10047b9fu ? 4u : 0u), (struct o_10047b80_1 *)(uintptr_t)(a1), (struct o_10001e70_v183 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define ElemOffset_GetOffsetVec(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)ElemOffset_GetOffsetVec(((a0) == 0x10047b87u ? 1u : (a0) == 0x10047b8bu ? 2u : (a0) == 0x10047b95u ? 3u : (a0) == 0x10047b9fu ? 4u : 0u), (struct o_10047b80_1 *)(uintptr_t)(a1), (struct o_10001e70_v187 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -5,12 +5,12 @@
 
 void FsTextInputDisplay_FsTextInputDisplay__openModeTag(struct FsTextInputDisplay *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t esi;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
+
     if (arg1 - 2u > 0xdu) goto L_101b8d2c;
     switch (arg1 - 2u)
     {
@@ -24,18 +24,16 @@ uint32_t esi;
     case 12: goto L_101b8d08;
     case 13: goto L_101b8d0f;
     case 5: case 6: case 7: case 8: case 11: goto L_101b8d2c;
-    default: XI_TRAP(0x1b8cd0u, "switch");
+    default: XI_TRAP(0u, "switch");
     }
     return;
 L_101b8cd7: ;
     esi = 0xbu;
 L_101b8d14: ;
     *out_eax = arg1 - 2u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (get_font_by_index(0xfu, out_eax), (*out_eax));
-    t3 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(XI_PTR(unsigned char *, t2) + (0)) - 4u));
-    self->field_0x30 = (uint32_t)(t3);
-;
+    t2 = (get_font_by_index(0xfu, &pnx_callee_eax), pnx_callee_eax);
+    t3 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(XI_PTR(unsigned char *, t2)) - 4u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x30u), (uint32_t)(t3));
     return;
 L_101b8cde: ;
     esi = 0xcu;
@@ -62,7 +60,6 @@ L_101b8d0f: ;
     esi = 0x1fu;
     goto L_101b8d14;
 L_101b8d2c: ;
-    self->field_0x30 = (uint32_t)(0u);
-;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x30u), (uint32_t)(0u));
     return;
 }

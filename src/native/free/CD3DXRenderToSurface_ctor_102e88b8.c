@@ -4,7 +4,7 @@
 
 void CD3DXRenderToSurface_ctor(struct o_102e88b8_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = (uint32_t)(*out_ecx);
+    *out_eax = (*out_ecx);
     *out_ecx = 0u;
     param_1->f_0 = (uintptr_t)c_103464bc;
     param_1->f_4 = 1;

@@ -1,25 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101158e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101158e0 */
+#define XI_TYPED
 #include "ntTcpDLLRequestKeyIncrement_101158e0.h"
 #include "debug_print_md5_10116d30.h"
 
-void ntTcpDLLRequestKeyIncrement(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void ntTcpDLLRequestKeyIncrement(struct o_101158a0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t uVar2;
-    iVar1 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 324012u)));
-      if ((int32_t)(*(uint32_t *)((char *)(param_1) + 324008u)) == 0) {
-        uVar2 = debug_print_md5(iVar1, xi_ld32(XI_PTR(unsigned char *, iVar1) + (312)), 0u, (*out_edx), 0u, (pnx_sp0_src - 0x14u), &pnx_callee_ecx);
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (312), (uint32_t)(uVar2));
-        *(uint32_t *)((char *)(param_1) + 324008u) = (uint32_t)(0xc);
-;
-        *out_eax = (uint32_t)(1); return;
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t reg_ebp = 0u;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
+    uintptr_t eax;
+    struct o_10115820_v20 *esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (param_1->f_4f1a8 == 0u)
+    {
+        esi = param_1->f_4f1ac;
+        goto L_101158fb;
+    }
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    {
+        *out_eax = 0u;
+        return;
+    }
+L_101158fb:;
+    t1 = esi->f_138;
+    *out_eax = t1;
+    t2 = (XI_AT(-20) debug_print_md5((struct o_10116d30_0 *)esi, t1, reg_ebp, (*out_edx), reg_esi, out_ecx));
+    eax = t2;
+    esi->f_138 = eax;
+    param_1->f_4f1a8 = 0xcu;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpDLLRequestKeyIncrement(a0, a1, a2, a3, a4) (XI_SP(a1) ntTcpDLLRequestKeyIncrement((struct o_101158a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

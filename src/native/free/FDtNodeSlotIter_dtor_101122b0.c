@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "FDtNodeSlotIter_dtor_101122b0.h"
 
-void FDtNodeSlotIter_dtor(struct o_101122b0_0 *param_1)
+uint32_t FDtNodeSlotIter_dtor(struct o_101122b0_0 *param_1, uint32_t in_eax)
 {
     param_1->f_8 = (uintptr_t)c_10332f3c;
-    return;
+    return in_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtNodeSlotIter_dtor(a0) FDtNodeSlotIter_dtor((struct o_101122b0_0 *)(uintptr_t)(a0))
+#define FDtNodeSlotIter_dtor(a0, a1) FDtNodeSlotIter_dtor((struct o_101122b0_0 *)(uintptr_t)(a0), (a1))

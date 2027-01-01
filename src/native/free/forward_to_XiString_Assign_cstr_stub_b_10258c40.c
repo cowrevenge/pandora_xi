@@ -7,14 +7,19 @@ uintptr_t forward_to_XiString_Assign_cstr_stub_b(struct o_101a2660_0 *self, uint
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t adjusted_self = 0u;
-    adjusted_self = (uintptr_t)(&self->p_4);
-    *out_ecx = adjusted_self;
-    uintptr_t result = ((XI_AT(-8) XiString_Assign_cstr(adjusted_self, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
-    return result;
-    return 0u;
+    uintptr_t reg_eax = eax;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = edx;
+    uintptr_t reg_esi = 0u;
+    {
+        pnx_callee_eax = eax;
+        *out_ecx = (uintptr_t)(&self->p_4);
+        reg_edx = edx;
+        reg_eax = ((XI_AT(0) XiString_Assign_cstr(arg_0x4, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, &reg_edx)), pnx_callee_eax);
+    }
+    return reg_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

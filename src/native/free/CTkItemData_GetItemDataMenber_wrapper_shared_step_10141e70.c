@@ -5,15 +5,27 @@
 
 void CTkItemData_GetItemDataMenber_wrapper_shared_step(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint16_t uVar1;
-    uVar1 = (CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a(out_eax), (uint32_t)(*out_eax));
-    if (uVar1 == 0)
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
+    uint32_t t1;
     {
-        *out_eax = 0;
+        pnx_callee_eax = (*out_eax);
+        t1 = (CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+    eax = t1;
+    if (((uint16_t)eax) != 0u)
+    {
+        goto L_10141e7d;
+    }
+    {
+        *out_eax = 0u;
         return;
     }
-    *out_eax = (uint32_t)(uVar1 + 0xf000);
-    return;
+L_10141e7d:;
+    {
+        *out_eax = ((uint16_t)eax) + 0xf000u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

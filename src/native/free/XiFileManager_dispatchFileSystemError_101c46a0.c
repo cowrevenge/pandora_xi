@@ -7,7 +7,7 @@ void XiFileManager_dispatchFileSystemError(uint32_t in_eax, uintptr_t *out_ecx, 
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    (XI_AT(0) XiFileImpl_dispatchFileSystemError((struct o_101beb90_0 *)((struct o_101c2030_3 *)(*out_ecx)), in_eax, &pnx_callee_ecx, out_edx));
+    (XI_AT(0) XiFileImpl_dispatchFileSystemError((struct o_101beb90_0 *)((struct o_101c46a0_2 *)(*out_ecx)), in_eax, &pnx_callee_ecx, out_edx));
     return;
     return;
 }

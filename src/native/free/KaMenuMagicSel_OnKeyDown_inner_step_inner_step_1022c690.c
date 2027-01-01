@@ -4,7 +4,7 @@
 
 void KaMenuMagicSel_OnKeyDown_inner_step_inner_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t edi;
     uint32_t edx;
     uint32_t esi;
@@ -30,12 +30,12 @@ L_1022c6e0: ;
 L_1022c6f7: ;
         if ((int32_t)esi >= 0)
         {
-            if ((int32_t)esi < (int32_t)xi_ld32(self + (68)))
+            if ((int32_t)esi < (int32_t)xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x44u)))
             {
-                if (esi * 8u + xi_ld32(self + (32)) != 0u)
+                if (esi * 8u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u)) != 0u)
                 {
-                    eax = esi * 8u + xi_ld32(self + (32));
-                    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(edi));
+                    eax = esi * 8u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u));
+                    xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(edi));
                     esi = esi + 1u;
                 }
             }

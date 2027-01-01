@@ -14,7 +14,7 @@ uintptr_t CSourcePosition_put_StopTime(void *self, struct o_102684d0_1 *arg1, ui
     XI_ENTER
     double d5;
     uint32_t t1;
-    struct o_10061240_v23 *t10;
+    struct o_10055780_v93 *t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t2;

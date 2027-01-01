@@ -11,7 +11,7 @@ void KzElemRef_fn_1002b5e0(struct o_1002b5e0_0 *param_1, uintptr_t *out_eax)
     {
         iVar1 = (uintptr_t)(&((struct o_10029eb0_v2 *)iVar2)->f_4);
     }
-    *out_eax = (uintptr_t)((uintptr_t *)iVar1);
+    *out_eax = (uintptr_t)((struct o_10002760_0 *)iVar1);
     return;
 }
 

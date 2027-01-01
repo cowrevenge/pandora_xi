@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_tskill2_fn_101e06c0(uint32_t param_1);
+uint32_t menu_tskill2_fn_101e06c0(uint32_t param_1);

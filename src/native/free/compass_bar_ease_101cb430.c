@@ -57,7 +57,7 @@ void compass_bar_ease(uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t 
     arg_0x20 = xi_as_u32((float)((float)d1));
     t2 = (uint32_t)arg_0x20;
     *out_ecx = arg1;
-    ((XI_AT(-56) compass_do_ExtraDraw((void *)(*out_ecx), arg4, arg5, arg6, arg10, arg11, arg12, arg1, (struct o_10137b80_v35 *)arg3, arg10, arg11, arg12, 0u, (uintptr_t)esi, 0u, arg2, t2, arg9, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    ((XI_AT(-56) compass_do_ExtraDraw((void *)(*out_ecx), arg4, arg5, arg6, arg10, arg11, arg12, arg1, (struct o_10018d00_v90 *)arg3, arg10, arg11, arg12, 0u, (uintptr_t)esi, 0u, arg2, t2, arg9, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     t3 = (*out_ecx);
     t4 = (in_ebx & 0xffffff00u) | (*esi);
     t5 = ((uint8_t)arg7) - ((uint8_t)t4);

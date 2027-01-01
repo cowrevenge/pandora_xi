@@ -4,46 +4,132 @@
 #include "free_doserrno_10319c92_10319c92.h"
 #include "free_errno_10319c89_10319c89.h"
 
-void free_dosmaperr_10319c16(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t free_dosmaperr_10319c16(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t puVar1;
-    uint32_t *puVar2;
-    uint32_t iVar3;
-    puVar1 = (uintptr_t)((XI_AT(-4) free_doserrno_10319c92(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uintptr_t *)pnx_callee_eax));
-    iVar3 = 0;
-    *((uintptr_t *)puVar1) = param_1;
-    puVar1 = (uintptr_t)(&g_103d0798);
-    do
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_esi = 0u;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uint32_t edx;
+    uint32_t esi;
+    struct o_10010020_4 *t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t2;
+    struct o_100013c0_t3 *t3;
+    uint32_t t4;
+    struct o_100013c0_t3 *t5;
+    uint32_t t6;
+    struct o_100013c0_t3 *t7;
+    uint32_t t8;
+    struct o_100013c0_t3 *t9;
     {
-        if (param_1 == ((struct o_10319c16_v6 *)puVar1)->f_0)
-        {
-            puVar2 = ((XI_AT(-4) free_errno_10319c89(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uint32_t *)pnx_callee_eax));
-            *puVar2 = *(uint32_t *)((uintptr_t)&g_103d0798 + 4u + (uintptr_t)(iVar3 * 8));
-            return;
-        }
-        puVar1 = (uintptr_t)((((struct o_10319c16_v6 *)puVar1) + (1)));
-        iVar3 = iVar3 + 1;
+        pnx_callee_eax = reg_eax;
+        *out_ecx = self;
+        *out_edx = in_edx;
+        t1 = ((XI_AT(-8) free_doserrno_10319c92(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_10010020_4 *)pnx_callee_eax));
     }
-    while (puVar1 < (uintptr_t)(&g_103d0900));
-    if ((0x12 < (uint32_t)param_1) && ((uint32_t)param_1 < 0x25))
+    t2 = (uint32_t)(*out_edx);
+    eax = (uintptr_t)t1;
+    edx = t2;
+    ((struct o_10010020_4 *)eax)->f_0 = param_1;
+    eax = (uintptr_t)(&g_103d0798);
+    esi = 0u;
+L_10319c29:;
+    if (param_1 == ((struct o_100fde50_v3 *)eax)->f_0)
     {
-        puVar2 = ((XI_AT(-4) free_errno_10319c89(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uint32_t *)pnx_callee_eax));
-        *puVar2 = 0xd;
-        return;
+        goto L_10319c4f;
     }
-    if (((uint32_t)param_1 < 0xbc) || (0xca < (uint32_t)param_1))
+    if ((uintptr_t)((((struct o_100fde50_v3 *)eax) + (1))) < (uintptr_t)(&g_103d0900))
     {
-        puVar2 = ((XI_AT(-4) free_errno_10319c89(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uint32_t *)pnx_callee_eax));
-        *puVar2 = 0x16;
-        return;
+        eax = (uintptr_t)((((struct o_100fde50_v3 *)eax) + (1)));
+        esi = esi + 1u;
+        goto L_10319c29;
     }
-    puVar2 = ((XI_AT(-4) free_errno_10319c89(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uint32_t *)pnx_callee_eax));
-    *puVar2 = 8;
-    return;
+    eax = (uintptr_t)((((struct o_100fde50_v3 *)eax) + (1)));
+    if ((uint32_t)param_1 < 0x13u)
+    {
+        goto L_10319c5f;
+    }
+    if ((uint32_t)param_1 > 0x24u)
+    {
+        goto L_10319c5f;
+    }
+    reg_eax = eax;
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = param_1;
+        *out_edx = edx;
+        t3 = ((XI_AT(-8) free_errno_10319c89(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_100013c0_t3 *)pnx_callee_eax));
+    }
+    t4 = (uint32_t)(*out_edx);
+    eax = (uintptr_t)t3;
+    edx = t4;
+    ((struct o_100013c0_t3 *)eax)->f_0 = 0xdu;
+    reg_esi = in_esi;
+    *out_edx = edx;
+    return (uintptr_t)((struct o_100013c0_t3 *)eax);
+L_10319c4f:;
+    reg_eax = (uintptr_t)((struct o_100fde50_v3 *)eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = param_1;
+        *out_edx = edx;
+        t9 = ((XI_AT(-8) free_errno_10319c89(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_100013c0_t3 *)pnx_callee_eax));
+    }
+    t10 = (uint32_t)(*out_edx);
+    eax = (uintptr_t)t9;
+    edx = t10;
+    t11 = ((struct o_103d079c *)&g_103d0798.p_4)->a_0[(int32_t)esi].f_0;
+    ((struct o_100013c0_t3 *)eax)->f_0 = t11;
+    reg_esi = in_esi;
+    *out_edx = edx;
+    return (uintptr_t)((struct o_100013c0_t3 *)eax);
+L_10319c5f:;
+    if ((uint32_t)param_1 < 0xbcu)
+    {
+        goto L_10319c7c;
+    }
+    if ((uint32_t)param_1 > 0xcau)
+    {
+        goto L_10319c7c;
+    }
+    reg_eax = eax;
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = param_1;
+        *out_edx = edx;
+        t5 = ((XI_AT(-8) free_errno_10319c89(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_100013c0_t3 *)pnx_callee_eax));
+    }
+    t6 = (uint32_t)(*out_edx);
+    eax = (uintptr_t)t5;
+    edx = t6;
+    ((struct o_100013c0_t3 *)eax)->f_0 = 8u;
+    reg_esi = in_esi;
+    *out_edx = edx;
+    return (uintptr_t)((struct o_100013c0_t3 *)eax);
+L_10319c7c:;
+    reg_eax = eax;
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = param_1;
+        *out_edx = edx;
+        t7 = ((XI_AT(-8) free_errno_10319c89(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_100013c0_t3 *)pnx_callee_eax));
+    }
+    t8 = (uint32_t)(*out_edx);
+    eax = (uintptr_t)t7;
+    edx = t8;
+    ((struct o_100013c0_t3 *)eax)->f_0 = 0x16u;
+    reg_esi = in_esi;
+    *out_edx = edx;
+    return (uintptr_t)((struct o_100013c0_t3 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_dosmaperr_10319c16(a0, a1, a2, a3, a4) (XI_SP(a2) free_dosmaperr_10319c16((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define free_dosmaperr_10319c16(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) free_dosmaperr_10319c16((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

@@ -2,11 +2,10 @@
 #define XI_TYPED
 #include "CMoProcessor_fn_1006cc90_1006cc90.h"
 
-void CMoProcessor_fn_1006cc90(struct o_1002b6e0_5 **self, uint32_t in_edx)
+uintptr_t CMoProcessor_fn_1006cc90(struct o_10085bf0_0 **self, uint32_t in_edx)
 {
-    (void)XI_CALL((uintptr_t)(*self)->f_bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*self), (uintptr_t)self, (uintptr_t)in_edx);
-    return;
+    return XI_CALL((uintptr_t)(*self)->f_bc, 0x17u, (uintptr_t)(*self), (uintptr_t)self, (uintptr_t)in_edx, 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_fn_1006cc90(a0, a1) CMoProcessor_fn_1006cc90((struct o_1002b6e0_5 **)(uintptr_t)(a0), (a1))
+#define CMoProcessor_fn_1006cc90(a0, a1) ((uint32_t)(uintptr_t)CMoProcessor_fn_1006cc90((struct o_10085bf0_0 **)(uintptr_t)(a0), (a1)))

@@ -4,18 +4,19 @@
 #include "script_define_list_pop_1006bb40.h"
 #include "script_dump_defines_reset_member_helper_1006bb10.h"
 
-struct o_10064230_v94 *script_do_script_define_list_pop(uint32_t pnx_entry, struct o_10064230_1 *self, uintptr_t arg1, uint32_t arg2, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10064230_1 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_10064230_v97 *script_do_script_define_list_pop(uint32_t pnx_entry, struct o_10064230_1 *self, uintptr_t arg1, uint32_t arg2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10064230_1 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -39,12 +40,12 @@ struct o_10064230_v94 *script_do_script_define_list_pop(uint32_t pnx_entry, stru
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1006424e;
         case 2:
             eax = (*out_eax);
@@ -52,12 +53,12 @@ struct o_10064230_v94 *script_do_script_define_list_pop(uint32_t pnx_entry, stru
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064252;
         case 3:
             eax = (*out_eax);
@@ -65,12 +66,12 @@ struct o_10064230_v94 *script_do_script_define_list_pop(uint32_t pnx_entry, stru
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064257;
         case 4:
             eax = (*out_eax);
@@ -78,12 +79,12 @@ struct o_10064230_v94 *script_do_script_define_list_pop(uint32_t pnx_entry, stru
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1006425d;
         case 5:
             eax = (*out_eax);
@@ -91,12 +92,12 @@ struct o_10064230_v94 *script_do_script_define_list_pop(uint32_t pnx_entry, stru
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064261;
         case 6:
             eax = (*out_eax);
@@ -104,12 +105,12 @@ struct o_10064230_v94 *script_do_script_define_list_pop(uint32_t pnx_entry, stru
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064265;
         case 7:
             eax = (*out_eax);
@@ -117,36 +118,36 @@ struct o_10064230_v94 *script_do_script_define_list_pop(uint32_t pnx_entry, stru
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064269;
         case 8:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064276;
         case 9:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064278;
         case 10:
             eax = (*out_eax);
@@ -154,12 +155,12 @@ struct o_10064230_v94 *script_do_script_define_list_pop(uint32_t pnx_entry, stru
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1006427e;
         case 11:
             eax = (*out_eax);
@@ -167,12 +168,12 @@ struct o_10064230_v94 *script_do_script_define_list_pop(uint32_t pnx_entry, stru
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064286;
         case 12:
             eax = (*out_eax);
@@ -180,36 +181,42 @@ struct o_10064230_v94 *script_do_script_define_list_pop(uint32_t pnx_entry, stru
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1006428c;
         case 13:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1006429d;
         default:
             break;
     }
-E_10064230:;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(script_dump_defines_reset_member_helper((struct o_10039410_0 *)self), 0u));
+    script_dump_defines_reset_member_helper((struct o_10039410_0 *)self);
+    t1 = 0u;
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (script_define_list_pop(self, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t3 = (script_define_list_pop(self, &pnx_callee_eax), pnx_callee_eax);
+    }
     t4 = (*out_edx);
-    t5 = (script_define_list_pop(self, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t5 = (script_define_list_pop(self, &pnx_callee_eax), pnx_callee_eax);
+    }
     if (t5 == 0)
     {
         goto L_10064276;
@@ -219,7 +226,7 @@ E_10064230:;
 E_1006424e:;
 L_10064252:;
 E_10064252:;
-    ecx = ((struct o_10009710_1 *)esi)->f_c;
+    ecx = ((struct o_100057d0_v234 *)esi)->f_c;
     edx = arg1;
 L_10064257:;
 E_10064257:;
@@ -246,7 +253,10 @@ E_10064265:;
 L_10064269:;
 E_10064269:;
     *out_eax = eax;
-    t6 = (script_define_list_pop(self, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t6 = (script_define_list_pop(self, &pnx_callee_eax), pnx_callee_eax);
+    }
     if (t6 != 0)
     {
         eax = t6;
@@ -261,7 +271,7 @@ E_10064278:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return ((struct o_10064230_v94 *)eax);
+    return ((struct o_10064230_v97 *)eax);
 L_1006427e:;
 E_1006427e:;
     if (((uint8_t)arg2) == 0u)
@@ -274,9 +284,12 @@ E_10064286:;
         goto L_1006429d;
     }
 E_1006428c:;
-    t7 = ((struct o_10064230_v97 *)esi)->f_18;
+    t7 = ((struct o_10064230_v100 *)esi)->f_18;
     *out_eax = t7;
-    t8 = (uintptr_t)(XI_AT(-24) script_do_script_define_list_pop(0u, self, t7, 1u, in_ebx, in_edi, edx, (uintptr_t)((struct o_10064230_v97 *)esi), (struct o_10064230_1 *)in_edi, (uintptr_t)((struct o_10064230_v97 *)esi), out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    {
+        pnx_callee_eax = (*out_eax);
+        t8 = (uintptr_t)(XI_AT(-24) script_do_script_define_list_pop(0u, self, t7, 1u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (struct o_10064230_1 *)(*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     if (t8 != 0)
     {
         eax = t8;
@@ -287,8 +300,7 @@ E_1006429d:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return ((struct o_10064230_v94 *)esi);
-    return ((struct o_10064230_v94 *)eax);
+    return ((struct o_10064230_v97 *)esi);
 }
 
 #undef l_4
@@ -296,4 +308,4 @@ E_1006429d:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_do_script_define_list_pop(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a10) script_do_script_define_list_pop(((a0) == 0x1006424eu ? 1u : (a0) == 0x10064252u ? 2u : (a0) == 0x10064257u ? 3u : (a0) == 0x1006425du ? 4u : (a0) == 0x10064261u ? 5u : (a0) == 0x10064265u ? 6u : (a0) == 0x10064269u ? 7u : (a0) == 0x10064276u ? 8u : (a0) == 0x10064278u ? 9u : (a0) == 0x1006427eu ? 10u : (a0) == 0x10064286u ? 11u : (a0) == 0x1006428cu ? 12u : (a0) == 0x1006429du ? 13u : 0u), (struct o_10064230_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_10064230_1 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))
+#define script_do_script_define_list_pop(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a10) script_do_script_define_list_pop(((a0) == 0x1006424eu ? 1u : (a0) == 0x10064252u ? 2u : (a0) == 0x10064257u ? 3u : (a0) == 0x1006425du ? 4u : (a0) == 0x10064261u ? 5u : (a0) == 0x10064265u ? 6u : (a0) == 0x10064269u ? 7u : (a0) == 0x10064276u ? 8u : (a0) == 0x10064278u ? 9u : (a0) == 0x1006427eu ? 10u : (a0) == 0x10064286u ? 11u : (a0) == 0x1006428cu ? 12u : (a0) == 0x1006429du ? 13u : 0u), (struct o_10064230_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_10064230_1 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))

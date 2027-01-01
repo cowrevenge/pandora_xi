@@ -1,39 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10176dd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10176dd0 */
+#define XI_TYPED
 #include "XiZone_request_indoor_change_shared_step_10176dd0.h"
 
-void XiZone_request_indoor_change_shared_step(unsigned char *self, uint32_t arg1)
+void XiZone_request_indoor_change_shared_step(void *self, uint32_t arg1)
 {
-uint32_t eax;
-    uint32_t ebp;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ebp;
+    uintptr_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t loc_4;
+    uintptr_t esi;
+    uintptr_t loc_4;
     uint32_t t1;
     uint32_t t2;
-
-    if ((XI_GLOBAL(uint32_t, 0x10621a08u)) == 0u)
+    if (g_10621a08 == 0)
     {
-    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        loc_4 = (uintptr_t)self;
     }
     else
     {
-        ebp = (XI_GLOBAL(uint32_t, 0x10621a08u));
-L_10176de3: ;
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ebp) + (16)) <= 0)
+        ebp = g_10621a08;
+    L_10176de3:;
+        if (((int32_t)((struct o_10176dd0_v0 *)ebp)->f_10) <= 0)
         {
             loc_4 = 0u;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, ebp) + (12));
-            ecx = xi_ld32(XI_PTR(unsigned char *, ebp) + (16));
-            esi = eax + 0xf0u;
+            eax = ((struct o_10176dd0_v0 *)ebp)->f_c;
+            ecx = ((struct o_10176dd0_v0 *)ebp)->f_10;
+            esi = (uint32_t)eax + 0xf0u;
             loc_4 = 0u;
-L_10176dfb: ;
-            if (xi_ld8(XI_PTR(unsigned char *, esi) + (-176)) == 0x5fu)
+        L_10176dfb:;
+            if (((struct o_10176dd0_v4 *)esi)[-1].f_44 == 0x5fu)
             {
                 if (arg1 == 0u)
                 {
@@ -41,39 +40,42 @@ L_10176dfb: ;
                 }
                 else
                 {
-                    t1 = xi_ld8(XI_PTR(unsigned char *, esi) + (0)) == 0u;
+                    t1 = ((struct o_10176dd0_v4 *)esi)->f_0_1 == 0u;
                     edi = t1;
                 }
-                if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (-28)) > 0)
+                if (((int32_t)((struct o_10176dd0_v4 *)esi)[-1].f_d8) > 0)
                 {
-                    eax = xi_ld32(XI_PTR(unsigned char *, esi) + (-24));
+                    eax = ((struct o_10176dd0_v4 *)esi)[-1].f_dc;
                     edx = 0u;
                     edi = edi << 0xdu;
-L_10176e28: ;
-                    t2 = ((xi_ld32(XI_PTR(unsigned char *, eax) + (0)) ^ edi) & 0x2000u) ^ xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-                    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(t2));
-                    if ((int32_t)(edx + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (-28)))
+                L_10176e28:;
+                    t2 = ((((struct o_10176dd0_v11 *)eax)->f_0 ^ edi) & 0x2000u) ^ ((struct o_10176dd0_v11 *)eax)->f_0;
+                    ((struct o_10176dd0_v11 *)eax)->f_0 = t2;
+                    if (((int32_t)(edx + 1u)) < ((int32_t)((struct o_10176dd0_v4 *)esi)[-1].f_d8))
                     {
-                        eax = eax + 0x1f0u;
+                        eax = (uintptr_t)((((struct o_10176dd0_v11 *)eax) + (1)));
                         edx = edx + 1u;
                         goto L_10176e28;
                     }
                 }
             }
-            if ((int32_t)(loc_4 + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, ebp) + (16)))
+            if (((int32_t)(((uint32_t)loc_4) + 1u)) < ((int32_t)((struct o_10176dd0_v0 *)ebp)->f_10))
             {
-                ecx = xi_ld32(XI_PTR(unsigned char *, ebp) + (16));
-                esi = esi + 0xf4u;
-                loc_4 = loc_4 + 1u;
+                ecx = ((struct o_10176dd0_v0 *)ebp)->f_10;
+                esi = (uintptr_t)((((struct o_10176dd0_v4 *)esi) + (1)));
+                loc_4 = ((uint32_t)loc_4) + 1u;
                 goto L_10176dfb;
             }
-            loc_4 = loc_4 + 1u;
+            loc_4 = ((uint32_t)loc_4) + 1u;
         }
-        if (xi_ld32(XI_PTR(unsigned char *, ebp) + (0)) != 0u)
+        if (((struct o_10176dd0_v0 *)ebp)->f_0 != 0)
         {
-            ebp = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
+            ebp = (uintptr_t)((struct o_10176dd0_v0 *)ebp)->f_0;
             goto L_10176de3;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiZone_request_indoor_change_shared_step(a0, a1) XiZone_request_indoor_change_shared_step((void *)(uintptr_t)(a0), (a1))

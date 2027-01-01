@@ -2,41 +2,48 @@
 #define XI_TYPED
 #include "Yk_ClearEntries_101e1a00.h"
 
-void Yk_ClearEntries(struct o_101e1a00_0 *param_1)
+uintptr_t Yk_ClearEntries(struct o_101e1a00_0 *param_1)
 {
-    uint32_t iVar1;
-    uintptr_t puVar2;
-    uint32_t iVar3;
-    uintptr_t puVar4;
-    uintptr_t puVar5;
-    puVar4 = (uintptr_t)(&param_1->p_4);
-    iVar3 = 10;
-    puVar2 = (uintptr_t)(&param_1->p_8);
-    do
+    uintptr_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    edx = (uintptr_t)(&param_1->a_4[1]);
+    ebx = 0xau;
+    esi = (uintptr_t)(&param_1->a_4[0]);
+L_101e1a13:;
+    ((struct o_101e1a00_v2 *)esi)->f_0 = 0u;
+    edi = (uintptr_t)((struct o_101e1a00_v3 *)edx);
+    eax = 0u;
+    ecx = 7u;
+    while (ecx)
     {
-        ((struct o_101e1a00_v3 *)puVar4)->f_0 = 0;
-        puVar5 = (uintptr_t)((struct o_101e1a00_v4 *)puVar2);
-        for (iVar1 = 7; iVar1 != 0; iVar1 = iVar1 + (-1))
-        {
-            *((uint32_t *)puVar5) = 0;
-            puVar5 = (uintptr_t)(((uint32_t *)puVar5) + (1));
-        }
-        ((struct o_101e1a00_v4 *)puVar2)->f_1c = 0;
-        ((struct o_101e1a00_v3 *)puVar4)->f_0 = 0;
-        puVar4 = (uintptr_t)((((struct o_101e1a00_v3 *)puVar4) + (1)));
-        iVar3 = iVar3 + (-1);
-        puVar5 = (uintptr_t)((struct o_101e1a00_v4 *)puVar2);
-        for (iVar1 = 7; iVar1 != 0; iVar1 = iVar1 + (-1))
-        {
-            *((uint32_t *)puVar5) = 0;
-            puVar5 = (uintptr_t)(((uint32_t *)puVar5) + (1));
-        }
-        puVar2 = (uintptr_t)((((struct o_101e1a00_v4 *)puVar2) + (1)));
+        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
     }
-    while (iVar3 != 0);
-    param_1->f_0 = 0;
-    return;
+    ((struct o_101e1a00_v3 *)edx)->f_1c = eax;
+    ((struct o_101e1a00_v2 *)esi)->f_0 = eax;
+    edi = (uintptr_t)((struct o_101e1a00_v3 *)edx);
+    ecx = 7u;
+    while (ecx)
+    {
+        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    if (ebx != 1u)
+    {
+        edx = (uintptr_t)((((struct o_101e1a00_v3 *)edx) + (1)));
+        ebx = ebx - 1u;
+        esi = (uintptr_t)((((struct o_101e1a00_v2 *)esi) + (1)));
+        goto L_101e1a13;
+    }
+    param_1->f_0 = 0u;
+    return (uintptr_t)param_1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Yk_ClearEntries(a0) Yk_ClearEntries((struct o_101e1a00_0 *)(uintptr_t)(a0))
+#define Yk_ClearEntries(a0) ((uint32_t)(uintptr_t)Yk_ClearEntries((struct o_101e1a00_0 *)(uintptr_t)(a0)))

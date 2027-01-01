@@ -14,34 +14,49 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void sqimImageSGIDestroy(void *self, struct o_102a8b50_1 *arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t sqimImageSGIDestroy(void *self, struct o_102a8b50_1 *arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t eax;
     uint32_t ecx;
+    uint32_t edx;
     uintptr_t t1;
     uint32_t t2;
-    uintptr_t t3;
-    uint32_t t4;
+    uint32_t t3;
+    uintptr_t t4;
     uint32_t t5;
-    uintptr_t t6;
+    uint32_t t6;
+    uintptr_t t7;
+    uint32_t t8;
     t1 = arg1->f_18;
+    reg_eax = t1;
     *out_ecx = (uintptr_t)self;
-    ((uint32_t)sqMemFree(-20, t1, (uintptr_t)(&g_103be560), 0xcfu, 0u, &pnx_callee_eax, out_ecx, out_edx));
-    t2 = (uint32_t)(*out_ecx);
+    t2 = ((uint32_t)sqMemFree(-20, t1, (uintptr_t)(&g_103be560), 0xcfu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+    t3 = (uint32_t)(*out_ecx);
+    eax = t2;
+    ecx = t3;
     if ((arg1->f_2 & 0xff00u) == 0x100u)
     {
         ecx = arg1->f_2 & 0xff00u;
-        t3 = arg1->f_20;
+        t4 = arg1->f_20;
         *out_ecx = ecx;
-        *out_edx = t3;
-        ((uint32_t)sqMemFree(-20, t3, (uintptr_t)(&g_103be560), 0xd1u, 0u, &pnx_callee_eax, out_ecx, out_edx));
-        t4 = (uint32_t)(*out_ecx);
-        t5 = (uint32_t)(*out_edx);
-        t6 = arg1->f_24;
-        ((uint32_t)sqMemFree(-32, t6, (uintptr_t)(&g_103be560), 0xd2u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        *out_edx = t4;
+        ((uint32_t)sqMemFree(-20, t4, (uintptr_t)(&g_103be560), 0xd1u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        t5 = (uint32_t)(*out_ecx);
+        t6 = (uint32_t)(*out_edx);
+        ecx = t5;
+        edx = t6;
+        t7 = arg1->f_24;
+        reg_eax = t7;
+        t8 = ((uint32_t)sqMemFree(-32, t7, (uintptr_t)(&g_103be560), 0xd2u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        eax = t8;
     }
-    return;
+    reg_esi = in_esi;
+    return eax;
 }
 
 #undef sqMemFree

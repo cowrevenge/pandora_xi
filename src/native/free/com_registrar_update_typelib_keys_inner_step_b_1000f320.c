@@ -5,18 +5,15 @@
 uint32_t com_registrar_update_typelib_keys_inner_step_b(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x34u;
-uint32_t t1;
-    ;
-;
+    uint32_t t1;
     switch (pnx_entry)
     {
     case 0x1000f351u:  goto E_1000f351;
     case 0x1000f357u:  goto E_1000f357;
     default: break;
     }
-E_1000f320:
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
+
+    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(uintptr_t)(self)));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
@@ -31,13 +28,11 @@ E_1000f320:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329014u)), 0x10u, 0u, 0u, 0u, 12u, (uint32_t)(uintptr_t)(arg1), 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 0u, 0u, 0u, 0u, 0u, 0u, 0u);   /* advapi32.dll!RegQueryInfoKeyA */
+    t1 = pnx_gcall_at((pnx_sp0_src - 0x4u), (XI_GLOBAL(uint32_t, 0x10329014u)), 0x10u, 0u, 0u, 0u, 12u, arg1, 0u, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0u, 0u, 0u, 0u, 0u, 0u, 0u);
     if ((int32_t)t1 >= 0) goto L_1000f357;
-E_1000f351:
+    E_1000f351: ;
     return 0u;
 L_1000f357: ;
-E_1000f357:
-    return 0u;
+    E_1000f357: ;
     return 0u;
 }

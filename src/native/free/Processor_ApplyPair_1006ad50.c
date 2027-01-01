@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Processor_ApplyPair_1006ad50.h"
 
-void Processor_ApplyPair(uintptr_t param_1, uintptr_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void Processor_ApplyPair(uintptr_t param_1, uintptr_t param_2, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     if (param_1 == param_2)
     {
@@ -16,4 +16,4 @@ void Processor_ApplyPair(uintptr_t param_1, uintptr_t param_2, uintptr_t in_esi,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Processor_ApplyPair(a0, a1, a2, a3, a4, a5) Processor_ApplyPair((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define Processor_ApplyPair(a0, a1, a2, a3, a4, a5) Processor_ApplyPair((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

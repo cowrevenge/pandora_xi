@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_png_memset_check_102f76a9.h"
 
-void D3DX_png_memset_check(uintptr_t param_1, struct o_10001e70_v183 *param_2, uint32_t param_3, uint32_t param_4, uintptr_t *out_eax)
+void D3DX_png_memset_check(uintptr_t param_1, struct o_10001e70_v187 *param_2, uint32_t param_3, uint32_t param_4, uintptr_t *out_eax)
 {
     uint32_t uVar1;
     uintptr_t puVar2;
@@ -22,4 +22,4 @@ void D3DX_png_memset_check(uintptr_t param_1, struct o_10001e70_v183 *param_2, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_memset_check(a0, a1, a2, a3, a4) D3DX_png_memset_check((uintptr_t)(uintptr_t)(a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define D3DX_png_memset_check(a0, a1, a2, a3, a4) D3DX_png_memset_check((uintptr_t)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

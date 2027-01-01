@@ -18,7 +18,7 @@
 extern uintptr_t XiEvent_Init(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiEvent_Init(sp, ...) (XiEvent_Init)(__VA_ARGS__)
 #endif
-uintptr_t XiEvent_CreateAndAddIfListNotEmpty(void *self, uintptr_t *arg4, uintptr_t arg5, uintptr_t arg7, struct o_100783c0_15 *arg1, struct o_10018a50_v5 *arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t machine_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiEvent_CreateAndAddIfListNotEmpty(void *self, struct o_100ad5e0_1 *arg4, uintptr_t arg5, uintptr_t arg7, struct o_10078260_15 *arg1, struct o_10001e70_v187 *arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t machine_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -26,10 +26,10 @@ uintptr_t XiEvent_CreateAndAddIfListNotEmpty(void *self, uintptr_t *arg4, uintpt
     uintptr_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10093720_v41 *t1;
-    struct o_100ad5e0_v28 *t10;
+    struct o_10093720_v43 *t1;
+    struct o_100ad5e0_v15 *t10;
     struct o_100ad5e0_v32 *t11;
-    uint32_t t12;
+    uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t2;
@@ -40,7 +40,7 @@ uintptr_t XiEvent_CreateAndAddIfListNotEmpty(void *self, uintptr_t *arg4, uintpt
     uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = ((XI_AT(-4) XiAtelMess_XiAtelMess_list_singleton(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_10093720_v41 *)pnx_callee_eax));
+    t1 = ((XI_AT(-4) XiAtelMess_XiAtelMess_list_singleton(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_10093720_v43 *)pnx_callee_eax));
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (XiAtelMess_list_has_tail((struct o_100c3200_0 *)t1, &pnx_callee_eax), pnx_callee_eax);
@@ -67,13 +67,13 @@ uintptr_t XiEvent_CreateAndAddIfListNotEmpty(void *self, uintptr_t *arg4, uintpt
             edx = t7;
             t8 = ((uint32_t)edx & 0xffff0000u) | g_104855aa;
             t9 = ((uint32_t)arg7 & 0xffff0000u) | g_10482f40.f_0_2;
-            t10 = ((struct o_100ad5e0_v28 *)XiEvent_Init(-32, (uintptr_t)((struct o_100ad5e0_v15 *)eax), t8, arg7, 0u, 0u, (uintptr_t)arg2, arg3, t9, 0u, out_ecx, out_edx));
+            t10 = ((struct o_100ad5e0_v15 *)XiEvent_Init(-32, (uintptr_t)((struct o_100ad5e0_v15 *)eax), t8, arg7, 0u, 0u, (uintptr_t)arg2, arg3, t9, 0u, out_ecx, out_edx));
             eax = (uintptr_t)t10;
         }
         t11 = ((XI_AT(-28) XiAtelMess_XiAtelMess_list_singleton(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_100ad5e0_v32 *)pnx_callee_eax));
-        t12 = (uint32_t)(*out_edx);
+        t12 = (*out_edx);
         *out_edx = t12;
-        t13 = (XI_AT(-28) XiAtelMess_fn_100c3300((struct o_100c3300_0 *)t11, 0u, arg5, 0u, arg1, arg4, 0u, 0u, edx, 0u, (uintptr_t)((struct o_100ad5e0_v28 *)eax), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+        t13 = (XI_AT(-28) XiAtelMess_fn_100c3300((struct o_100c3300_0 *)t11, 0u, arg5, 0u, arg1, arg4, 0u, 0u, edx, 0u, (uintptr_t)((struct o_100ad5e0_v41 *)eax), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
         t14 = (*out_edx);
         eax = t13;
         edx = t14;
@@ -85,4 +85,4 @@ uintptr_t XiEvent_CreateAndAddIfListNotEmpty(void *self, uintptr_t *arg4, uintpt
 #undef XiEvent_Init
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CreateAndAddIfListNotEmpty(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a10) XiEvent_CreateAndAddIfListNotEmpty((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_100783c0_15 *)(uintptr_t)(a4), (struct o_10018a50_v5 *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))
+#define XiEvent_CreateAndAddIfListNotEmpty(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a10) XiEvent_CreateAndAddIfListNotEmpty((void *)(uintptr_t)(a0), (struct o_100ad5e0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10078260_15 *)(uintptr_t)(a4), (struct o_10001e70_v187 *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

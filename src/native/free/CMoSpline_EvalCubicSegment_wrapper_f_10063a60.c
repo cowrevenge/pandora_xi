@@ -17,6 +17,10 @@ extern uintptr_t CMoSpline_EvalCubicSegment(uintptr_t, uintptr_t, uintptr_t, uin
 uintptr_t CMoSpline_EvalCubicSegment_wrapper_f(struct o_10063a10_0 *self, uintptr_t arg1, struct o_10063a60_2 *arg2, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
     double d11;
     double d4;
     double d7;
@@ -30,23 +34,22 @@ uintptr_t CMoSpline_EvalCubicSegment_wrapper_f(struct o_10063a10_0 *self, uintpt
     uintptr_t t9;
     t1 = self->f_c;
     *out_edx = in_edx;
-    t2 = CMoSpline_EvalCubicSegment(-24, (uintptr_t)self, t1, t1, 0u, 0u, 0u, 0u, 0u, arg1, pnx_st, pnx_top, 0u, out_edx);
+    t2 = CMoSpline_EvalCubicSegment(-24, (uintptr_t)self, t1, t1, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, xi_as_f32((uint32_t)arg1), pnx_st, pnx_top, pnx_fcw, out_edx);
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     arg2->f_0 = (float)((float)d4);
     t5 = self->f_10;
-    t6 = CMoSpline_EvalCubicSegment(-24, (uintptr_t)self, t5, t2, 0u, 0u, 0u, 0u, 0u, arg1, pnx_st, pnx_top, 0u, out_edx);
+    t6 = CMoSpline_EvalCubicSegment(-24, (uintptr_t)self, t5, t2, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, xi_as_f32((uint32_t)arg1), pnx_st, pnx_top, pnx_fcw, out_edx);
     d7 = xi_fpop(pnx_st, pnx_top);
     arg2->f_4 = (float)((float)d7);
     t8 = self->f_14;
     *out_edx = t8;
-    t9 = CMoSpline_EvalCubicSegment(-24, (uintptr_t)self, t8, t6, 0u, 0u, 0u, 0u, 0u, arg1, pnx_st, pnx_top, 0u, out_edx);
+    t9 = CMoSpline_EvalCubicSegment(-24, (uintptr_t)self, t8, t6, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, xi_as_f32((uint32_t)arg1), pnx_st, pnx_top, pnx_fcw, out_edx);
     t10 = (uint32_t)(*out_edx);
     d11 = xi_fpop(pnx_st, pnx_top);
     arg2->f_8 = (float)((float)d11);
     *out_edx = t10;
     return t9;
-    return 0u;
 }
 
 #undef CMoSpline_EvalCubicSegment

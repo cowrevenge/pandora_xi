@@ -6,9 +6,9 @@ void ntCacheReleasePacket(uint32_t pnx_entry, struct o_100d8ae0_1 *arg1, uintptr
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t edx;
@@ -21,37 +21,36 @@ void ntCacheReleasePacket(uint32_t pnx_entry, struct o_100d8ae0_1 *arg1, uintptr
         case 1:
             eax = (uint32_t)(*out_eax);
             in_edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100d8ae9;
         case 2:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100d8afc;
         case 3:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100d8b01;
         case 4:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100d8b07;
         case 5:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100d8b14;
         default:
             break;
     }
-E_100d8ae0:;
     if (arg1 != 0)
     {
     E_100d8ae9:;

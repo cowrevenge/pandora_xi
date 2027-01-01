@@ -1,41 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10187030.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10187030 */
+#define XI_TYPED
 #include "ZoneMap_ReleaseChain_10187030.h"
 #include "XiZone_DestroyChildList_10188a10.h"
-#include "ZoneMap_ReleaseChain_10187030.h"
 
-uint32_t ZoneMap_ReleaseChain(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
+uintptr_t ZoneMap_ReleaseChain(struct o_10187030_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = in_eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    if (xi_ld32(self + (4)) == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_edi = 0u;
+    uintptr_t eax;
+    struct o_10187030_v2 *ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if (self->f_4 == 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = xi_ld32(self + (4));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = ZoneMap_ReleaseChain(XI_CAST(unsigned char *, ecx), in_eax, in_edx, 0u, (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        ecx = self->f_4;
+        t1 = (XI_AT(-8) ZoneMap_ReleaseChain((struct o_10187030_0 *)ecx, in_eax, in_edx, (*out_esi), out_edx, &pnx_callee_esi));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
-    *out_esi = (uint32_t)(uintptr_t)(self);
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (uint32_t)(uintptr_t)(XiZone_DestroyChildList((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, 0u, edx, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
-    xi_st8(self + (328), (uint8_t)(0u));
+    *out_esi = (uintptr_t)self;
+    t3 = (XI_AT(-8) XiZone_DestroyChildList((uintptr_t)self, eax, reg_ebx, reg_edi, edx, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, out_edx));
+    self->f_148 = (uint8_t)0u;
     *out_esi = in_esi;
-    return (uint32_t)(eax);
+    return t3;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ZoneMap_ReleaseChain(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) ZoneMap_ReleaseChain((struct o_10187030_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

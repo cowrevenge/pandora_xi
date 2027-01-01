@@ -7,13 +7,13 @@ uintptr_t xiGetTime(uint32_t pnx_entry, void *self, uintptr_t in_edx, uintptr_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(void **)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_8;
+    struct o_10010020_4 l_8;
     void *l_4;
 #endif
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uintptr_t t1;
     switch (pnx_entry)
     {
@@ -24,17 +24,15 @@ uintptr_t xiGetTime(uint32_t pnx_entry, void *self, uintptr_t in_edx, uintptr_t 
         default:
             break;
     }
-E_100dbe10:;
     l_4 = self;
-    l_8 = (uintptr_t)(&l_4);
+    l_8.f_0 = (uintptr_t)(&l_4);
     *out_edx = in_edx;
-    (sqGetCalendarTime(((void *)(*out_ecx)), edx), 0u);
+    sqGetCalendarTime(((void *)(*out_ecx)), (*out_edx));
     t1 = (*out_edx);
     edx = t1;
 E_100dbe1b:;
     *out_edx = edx;
     return (uintptr_t)self;
-    return 0u;
 }
 
 #undef l_4

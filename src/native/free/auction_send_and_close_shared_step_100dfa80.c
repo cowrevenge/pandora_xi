@@ -2,34 +2,46 @@
 #define XI_TYPED
 #include "auction_send_and_close_shared_step_100dfa80.h"
 
-void auction_send_and_close_shared_step(uintptr_t param_1)
+uint32_t auction_send_and_close_shared_step(uintptr_t param_1)
 {
-    uint32_t uVar1;
-    if (param_1 == -1)
+    uint32_t in_eax = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
+    uint32_t t1;
+    if (param_1 != 0xffffffffu)
     {
-        uVar1 = 0xff;
+        goto L_100dfa90;
     }
-    else
-    {
-        if ((uint32_t)param_1 < 0)
-        {
-            return;
-        }
-        if (7 < (uint32_t)param_1)
-        {
-            return;
-        }
-        uVar1 = (1 << (((uint8_t)param_1) & 0x1f)) & 0xff;
-        if (uVar1 == 0)
-        {
-            return;
-        }
-    }
+    eax = 0xffu;
+L_100dfaa7:;
     if (g_104dfd98 != 0)
     {
-        ((struct o_10014220_v6 *)g_104dfd98)->f_2cc70 = (uint32_t)(((struct o_10014220_v6 *)g_104dfd98)->f_2cc70 & (~uVar1));
+        ecx = g_104dfd98;
+        t1 = ((struct o_10014220_v6 *)ecx)->f_2cc70 & (~eax);
+        ((struct o_10014220_v6 *)ecx)->f_2cc70 = t1;
+        eax = ~eax;
     }
-    return;
+L_100dfac1:;
+    return eax;
+L_100dfa90:;
+    if (((int32_t)param_1) < 0)
+    {
+        eax = in_eax;
+        goto L_100dfac1;
+    }
+    if (((int32_t)param_1) >= 8)
+    {
+        eax = in_eax;
+        goto L_100dfac1;
+    }
+    if (((uint8_t)(1u << ((uint32_t)param_1 & 0x1fu))) == 0u)
+    {
+        eax = (uint8_t)(1u << ((uint32_t)param_1 & 0x1fu));
+        goto L_100dfac1;
+    }
+    eax = (uint8_t)(1u << ((uint32_t)param_1 & 0x1fu));
+    goto L_100dfaa7;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

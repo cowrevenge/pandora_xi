@@ -25,62 +25,62 @@ uint32_t fn_100da440(uint32_t arg4, uint32_t arg5, uint32_t arg6, uintptr_t arg7
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_43c (*(uintptr_t *)(uintptr_t)(xi_my + (-1084)))
-#define l_438 (*(uint32_t *)(uintptr_t)(xi_my + (-1080)))
-#define l_434 (*(uint32_t *)(uintptr_t)(xi_my + (-1076)))
-#define l_430 (*(uint32_t *)(uintptr_t)(xi_my + (-1072)))
-#define l_42c (*(uint32_t *)(uintptr_t)(xi_my + (-1068)))
-#define l_428 (*(uintptr_t *)(uintptr_t)(xi_my + (-1064)))
-#define l_424 (*(uint32_t *)(uintptr_t)(xi_my + (-1060)))
-#define l_420 (*(uintptr_t *)(uintptr_t)(xi_my + (-1056)))
-#define l_41c (*(uint32_t *)(uintptr_t)(xi_my + (-1052)))
-#define l_418 (*(uintptr_t *)(uintptr_t)(xi_my + (-1048)))
-#define l_414 (*(uintptr_t *)(uintptr_t)(xi_my + (-1044)))
-#define l_410 (*(uintptr_t *)(uintptr_t)(xi_my + (-1040)))
-#define l_40c (*(uintptr_t *)(uintptr_t)(xi_my + (-1036)))
-#define l_408 (*(uint32_t *)(uintptr_t)(xi_my + (-1032)))
-#define l_404 (*(uintptr_t *)(uintptr_t)(xi_my + (-1028)))
+#define l_43c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1084)))
+#define l_438 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1080)))
+#define l_434 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1076)))
+#define l_430 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1072)))
+#define l_42c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1068)))
+#define l_428 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1064)))
+#define l_424 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1060)))
+#define l_420 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1056)))
+#define l_41c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1052)))
+#define l_418 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1048)))
+#define l_414 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1044)))
+#define l_410 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1040)))
+#define l_40c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1036)))
+#define l_408 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1032)))
+#define l_404 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1028)))
 #define l_400 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-1024)))
 #else
-    uintptr_t l_43c;
-    uint32_t l_438;
-    uint32_t l_434;
-    uint32_t l_430;
-    uint32_t l_42c;
-    uintptr_t l_428;
-    uint32_t l_424;
-    uintptr_t l_420;
-    uint32_t l_41c;
-    uintptr_t l_418;
-    uintptr_t l_414;
-    uintptr_t l_410;
-    uintptr_t l_40c;
-    uint32_t l_408;
-    uintptr_t l_404;
+    struct o_10010020_4 l_43c;
+    struct o_100013c0_t3 l_438;
+    struct o_100013c0_t3 l_434;
+    struct o_100013c0_t3 l_430;
+    struct o_100013c0_t3 l_42c;
+    struct o_10010020_4 l_428;
+    struct o_100013c0_t3 l_424;
+    struct o_10010020_4 l_420;
+    struct o_100013c0_t3 l_41c;
+    struct o_10010020_4 l_418;
+    struct o_10010020_4 l_414;
+    struct o_10010020_4 l_410;
+    struct o_10010020_4 l_40c;
+    struct o_100013c0_t3 l_408;
+    struct o_10010020_4 l_404;
     struct x_YmMcb l_400;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t t1;
     uint32_t t2;
-    l_40c = in_esi;
-    l_408 = (uint32_t)((uint16_t)arg1);
-    l_410 = arg7;
-    l_414 = arg2;
-    l_418 = (uintptr_t)(&g_1036023c);
-    l_41c = 0x400u;
-    l_420 = (uintptr_t)(&l_400);
-    l_404 = arg2;
+    l_40c.f_0 = in_esi;
+    l_408.f_0 = (uint32_t)((uint16_t)arg1);
+    l_410.f_0 = arg7;
+    l_414.f_0 = arg2;
+    l_418.f_0 = (uintptr_t)(&g_1036023c);
+    l_41c.f_0 = 0x400u;
+    l_420.f_0 = (uintptr_t)(&l_400);
+    l_404.f_0 = arg2;
     t1 = ((uint32_t)free_snprintf_10313507(-1060, (uintptr_t)(&l_400), 0x400u, (uintptr_t)(&g_1036023c), arg2, arg7, 0u, 0u, (*out_edx), in_esi, 0u, 0u, &pnx_callee_ecx, 0x400u, (uintptr_t)(&g_1036023c), arg2));
-    l_424 = arg8;
-    l_428 = (uintptr_t)(&l_400);
-    l_42c = arg6;
-    l_430 = arg5;
-    l_434 = arg4;
-    l_438 = arg3;
-    l_43c = (uintptr_t)(&l_408);
+    l_424.f_0 = arg8;
+    l_428.f_0 = (uintptr_t)(&l_400);
+    l_42c.f_0 = arg6;
+    l_430.f_0 = arg5;
+    l_434.f_0 = arg4;
+    l_438.f_0 = arg3;
+    l_43c.f_0 = (uintptr_t)(&l_408);
     *out_edx = arg3;
-    (debug_report_error_wrapper((uintptr_t)(&l_408), arg3, arg4, arg5, arg6, (uintptr_t)(&l_400), arg8, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    (debug_report_error_wrapper((uintptr_t)(&l_408), arg3, arg4, arg5, arg6, (uintptr_t)(&l_400), arg8, &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;

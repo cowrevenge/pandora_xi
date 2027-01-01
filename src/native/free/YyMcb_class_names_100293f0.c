@@ -8,11 +8,11 @@ void YyMcb_class_names(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = g_104570b4;
-    ((XI_AT(-12) YmExMcb_CreateMcb(g_104570b4, (uintptr_t)(&g_103514c8), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    ((XI_AT(-12) YmExMcb_CreateMcb(g_104570bc, (uintptr_t)(&g_103514bc), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    ((XI_AT(-12) YmExMcb_CreateMcb(g_104570c4, (uintptr_t)(&g_103514a4), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    ((XI_AT(-12) YmExMcb_CreateMcb(g_104570cc, (uintptr_t)(&g_103514b0), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    ((XI_AT(-12) YmExMcb_CreateMcb(g_104570d4, (uintptr_t)(&g_10351498), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    ((XI_AT(-16) YmExMcb_CreateMcb((struct o_10029450_0 *)g_104570b4, (uintptr_t)(&g_103514c8), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    ((XI_AT(-16) YmExMcb_CreateMcb((struct o_10029450_0 *)g_104570bc, (uintptr_t)(&g_103514bc), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    ((XI_AT(-16) YmExMcb_CreateMcb((struct o_10029450_0 *)g_104570c4, (uintptr_t)(&g_103514a4), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    ((XI_AT(-16) YmExMcb_CreateMcb((struct o_10029450_0 *)g_104570cc, (uintptr_t)(&g_103514b0), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    ((XI_AT(-16) YmExMcb_CreateMcb((struct o_10029450_0 *)g_104570d4, (uintptr_t)(&g_10351498), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     return;
 }
 

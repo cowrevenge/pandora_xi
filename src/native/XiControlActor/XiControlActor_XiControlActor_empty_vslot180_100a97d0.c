@@ -18,6 +18,10 @@ uint32_t XiControlActor_XiControlActor_empty_vslot180(uint32_t pnx_entry, void *
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
     uint32_t eax;
     switch (pnx_entry)
     {
@@ -34,7 +38,6 @@ uint32_t XiControlActor_XiControlActor_empty_vslot180(uint32_t pnx_entry, void *
         default:
             break;
     }
-E_100a97d0:;
     if (arg_0x4 < 0x64u)
     {
         eax = arg_0x4;
@@ -46,9 +49,8 @@ E_100a97d0:;
         eax = eax + 0xc975u;
     }
 E_100a97de:;
-    arg_0x4 = (uint32_t)(eax + 0x1330u);
-    XiControlActor_XiControlActor_start_magic_resource_read(0, (uintptr_t)self, arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, in_edx, 0u, &pnx_callee_eax, out_edx, arg_0x4, arg_0x8, arg_0xc);
-    return (uint32_t)pnx_callee_eax;
+    arg_0x4 = eax + 0x1330u;
+    return (XiControlActor_XiControlActor_start_magic_resource_read(0, (uintptr_t)self, arg_0x4, arg_0x8, arg_0xc, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, &pnx_callee_eax, out_edx, arg_0x4, arg_0x8, arg_0xc), (uint32_t)pnx_callee_eax);
 }
 
 #undef XiControlActor_XiControlActor_start_magic_resource_read

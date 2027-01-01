@@ -3,13 +3,12 @@
 #include "rect_clear_on_static_object_o_10152b80.h"
 #include "rect_clear_10257880.h"
 
-void rect_clear_on_static_object_o(uint32_t in_eax, uintptr_t *out_edx)
+uintptr_t rect_clear_on_static_object_o(uint32_t in_eax, uintptr_t *out_edx)
 {
-    void pnx_tail_10257880_10152b80(uintptr_t);
-    pnx_tail_10257880_10152b80((uintptr_t)((struct o_10257880_0 *)(((struct o_105784d8 *)&g_10578498.a_8[0].f_38))));
-    return;
-    return;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    return rect_clear((struct o_10257880_0 *)(&g_105784d8));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define rect_clear_on_static_object_o(a0, a1) rect_clear_on_static_object_o((a0), (uintptr_t *)(uintptr_t)(a1))
+#define rect_clear_on_static_object_o(a0, a1) ((uint32_t)(uintptr_t)rect_clear_on_static_object_o((a0), (uintptr_t *)(uintptr_t)(a1)))

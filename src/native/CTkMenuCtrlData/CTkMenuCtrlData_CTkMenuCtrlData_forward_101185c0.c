@@ -5,19 +5,22 @@
 void CTkMenuCtrlData_CTkMenuCtrlData_forward(struct o_101185c0_0 *self, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t obj = 0u;
-    obj = (uintptr_t)self->f_c;
-    if (((struct o_100446a0_v307 **)obj) == 0)
+    struct o_100446a0_v319 **ecx;
+    uintptr_t t1;
+    struct o_100446a0_v319 *t2;
+    if (self->f_c == 0)
     {
-        return;
+        goto L_101185d4;
     }
-    uintptr_t arg = arg_0x4;
-    struct o_100446a0_v307 *vtable = *((struct o_100446a0_v307 **)obj);
-    arg_0x4 = arg;
-    *out_ecx = (uintptr_t)((struct o_100446a0_v307 **)obj);
-    *out_edx = arg;
-    *out_eax = (uintptr_t)vtable;
-    XI_CALL_AT(0, (uintptr_t)vtable->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    ecx = self->f_c;
+    t1 = arg_0x4;
+    t2 = *ecx;
+    arg_0x4 = t1;
+    *out_edx = t1;
+    *out_eax = XI_CALL_AT(0, (uintptr_t)t2->f_1c, 0x17u, (uintptr_t)t2, (uintptr_t)ecx, (uintptr_t)t1, 1u, (uintptr_t)arg_0x4);
+    return;
+L_101185d4:;
+    return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

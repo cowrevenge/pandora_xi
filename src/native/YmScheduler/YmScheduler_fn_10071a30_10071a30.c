@@ -4,7 +4,7 @@
 
 uintptr_t YmScheduler_fn_10071a30(struct o_10071a30_0 *self, uintptr_t eax, uintptr_t *out_edx)
 {
-    uintptr_t ecx = (uintptr_t)(&self->a_0[12]);
+    uintptr_t ecx = (uintptr_t)(&self->f_30);
     uint32_t flag = ((struct o_10071a30_v0 *)ecx)->f_1c_1;
     eax = (((uint32_t)eax) & 0xFFFFFF00u) | flag;
     if (flag != 0u)

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqQuat_SetIdentity_1027ae70.h"
 
-void SqQuat_SetIdentity(struct o_1000f790_1 *param_1)
+void SqQuat_SetIdentity(struct o_1027ae70_0 *param_1)
 {
     param_1->f_0 = 0;
     param_1->f_4 = 0;
@@ -12,4 +12,4 @@ void SqQuat_SetIdentity(struct o_1000f790_1 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqQuat_SetIdentity(a0) SqQuat_SetIdentity((struct o_1000f790_1 *)(uintptr_t)(a0))
+#define SqQuat_SetIdentity(a0) SqQuat_SetIdentity((struct o_1027ae70_0 *)(uintptr_t)(a0))

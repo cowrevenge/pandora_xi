@@ -4,7 +4,7 @@
 
 uintptr_t showHelpText_inner_step(uint32_t pnx_entry, uint32_t arg1, uintptr_t in_eax, uintptr_t in_ecx, uintptr_t in_edx, uintptr_t machine_edx, uintptr_t *out_edi)
 {
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -13,44 +13,43 @@ uintptr_t showHelpText_inner_step(uint32_t pnx_entry, uint32_t arg1, uintptr_t i
         case 1:
             ecx = in_ecx;
             edx = machine_edx;
-            *out_edi = l_4;
+            *out_edi = l_4.f_0;
             goto E_10080309;
         case 2:
             ecx = in_ecx;
             edx = machine_edx;
-            *out_edi = l_4;
+            *out_edi = l_4.f_0;
             goto E_10080317;
         case 3:
             ecx = in_ecx;
             edx = machine_edx;
-            *out_edi = l_4;
+            *out_edi = l_4.f_0;
             goto E_10080322;
         case 4:
             ecx = in_ecx;
             edx = machine_edx;
-            *out_edi = l_4;
+            *out_edi = l_4.f_0;
             goto E_10080329;
         case 5:
             ecx = in_ecx;
             edx = machine_edx;
-            *out_edi = l_4;
+            *out_edi = l_4.f_0;
             goto E_10080332;
         case 6:
             eax = in_eax;
             ecx = in_ecx;
             edx = machine_edx;
-            *out_edi = l_4;
+            *out_edi = l_4.f_0;
             goto E_10080334;
         case 7:
             eax = in_eax;
             ecx = in_ecx;
             edx = machine_edx;
-            *out_edi = l_4;
+            *out_edi = l_4.f_0;
             goto E_1008033c;
         default:
             break;
     }
-E_10080300:;
     ecx = 0u;
     edx = in_edx;
 L_10080309:;
@@ -86,7 +85,6 @@ E_10080334:;
     eax = (uint32_t)((int16_t)((struct o_1032cbb2 *)&g_1032cbb0.a_0[0].p_2)->a_0[(int32_t)((uint32_t)ecx)].f_0);
 L_1008033c:;
 E_1008033c:;
-    return eax;
     return eax;
 }
 

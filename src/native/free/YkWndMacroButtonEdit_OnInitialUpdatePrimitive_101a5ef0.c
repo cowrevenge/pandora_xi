@@ -21,7 +21,7 @@ uintptr_t YkWndMacroButtonEdit_OnInitialUpdatePrimitive(struct o_101a5ef0_0 *sel
     *out_ecx = self->f_8;
     *out_eax = (XI_AT(-12) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)(*out_ecx), 5u, 2u, 0u, (*out_edx), 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return (*out_eax);
-    return (uintptr_t)(eax);
+    return (uintptr_t)((uintptr_t)(eax));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

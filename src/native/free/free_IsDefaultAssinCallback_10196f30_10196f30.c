@@ -6,8 +6,8 @@ void free_IsDefaultAssinCallback_10196f30(uint32_t arg2, uint32_t in_eax, uintpt
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_10196f30_v3 *ecx;
-    struct o_100859d0_v5 *t1;
+    uintptr_t ecx;
+    struct o_10055780_v86 *t1;
     uintptr_t t2;
     if (((uint8_t)arg2) == 0u)
     {
@@ -16,20 +16,20 @@ void free_IsDefaultAssinCallback_10196f30(uint32_t arg2, uint32_t in_eax, uintpt
     }
     if (g_10662770 == 0)
     {
-        eax = (uintptr_t)g_10662770;
+        eax = g_10662770;
         goto L_10196f5b;
     }
-    eax = (uintptr_t)g_10662770;
+    eax = g_10662770;
     if (g_10662774 == 0)
     {
         goto L_10196f5b;
     }
     ecx = g_10662774;
-    *out_eax = (uintptr_t)ecx->f_0;
-    t1 = ecx->f_0;
+    *out_eax = (uintptr_t)((struct o_10196f30_v3 *)ecx)->f_0;
+    t1 = ((struct o_10196f30_v3 *)ecx)->f_0;
     t2 = XI_CALL_AT(0, (uintptr_t)t1->f_48, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
-    *out_edx = (uintptr_t)g_10662770->f_0;
-    (void)XI_CALL_AT(0, (uintptr_t)g_10662770->f_0->f_48, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)g_10662770, (uintptr_t)g_10662770->f_0);
+    *out_edx = (uintptr_t)((struct o_1019d4d0_v6 *)g_10662770)->f_0;
+    (void)XI_CALL_AT(0, (uintptr_t)((struct o_1019d4d0_v6 *)g_10662770)->f_0->f_48, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)g_10662770, (uintptr_t)((struct o_1019d4d0_v6 *)g_10662770)->f_0);
     return;
 L_10196f5b:;
     return;

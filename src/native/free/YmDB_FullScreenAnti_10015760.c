@@ -6,7 +6,7 @@ uint32_t YmDB_FullScreenAnti(void)
 {
     uint32_t t1;
     uint32_t t2;
-    g_10456984 = 0u;
+    g_10456984.f_0 = 0u;
     g_10456990 = 0u;
     t1 = g_1045699c;
     g_1045698c = 0xffffffffu;

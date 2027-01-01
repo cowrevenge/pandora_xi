@@ -5,30 +5,30 @@
 
 void menu_actionm1_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-*out_esi = (*out_ecx);
-*out_ecx = (uint32_t)(6u);
+    uint32_t reg_edi = 0u;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0xffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(1));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (86), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (88), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (90), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (92), (uint16_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333318u));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (84), (uint8_t)(0));
-      puVar2 = (uint32_t)((int)param_1 + 0x36);
-      for (iVar1 = 6; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      xi_st16(XI_PTR(unsigned char *, puVar2) + (0), (uint16_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    NetCellFont_ClearWords(XI_CAST(uint32_t *, param_1 + 4u));
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0xeu), (uint16_t)(0xffffu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 8u), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0xcu), (uint8_t)(1u));
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x56u), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x58u), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x5au), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x5cu), (uint16_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x10333318u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x54u), (uint8_t)(0u));
+    edi = param_1 + 0x36u;
+    eax = 0u;
+    ecx = 6u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+    xi_st16(XI_PTR(unsigned char *, edi), (uint16_t)((uint16_t)(uint16_t)eax));
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    { *out_eax = param_1; return; }
 }

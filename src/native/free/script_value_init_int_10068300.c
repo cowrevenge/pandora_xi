@@ -1,13 +1,10 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10068300 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10068300.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_value_init_int_10068300.h"
 
-void script_value_init_int(struct o_10062900_1 *param_1, uintptr_t param_2)
+uint32_t script_value_init_int(uint32_t *param_1, uint32_t param_2)
 {
-    param_1->a_0[0].f_0 = param_2;
-    param_1->a_0[0].f_4 = 0;
-    return;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1)), (uint32_t)(param_2));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 4u), (uint32_t)(0u));
+    return (uint32_t)(uintptr_t)(param_1);
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define script_value_init_int(a0, a1) script_value_init_int((struct o_10062900_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

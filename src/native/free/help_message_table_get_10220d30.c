@@ -5,7 +5,7 @@
 void help_message_table_get(uint32_t param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1;
-    *out_eax = (uintptr_t)g_10666e88.a_0[(int32_t)param_1];
+    *out_eax = (uintptr_t)g_10666e88[(int32_t)param_1];
     return;
 }
 

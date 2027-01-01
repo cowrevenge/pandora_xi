@@ -2,24 +2,32 @@
 #define XI_TYPED
 #include "LockConstrainDriveTaskSubA_kill_self_on_attachment_delete_10061d70.h"
 
-uint32_t LockConstrainDriveTaskSubA_kill_self_on_attachment_delete(void *self, uintptr_t eax, uintptr_t *out_eax, uintptr_t *out_ecx)
+uint32_t LockConstrainDriveTaskSubA_kill_self_on_attachment_delete(uintptr_t self, uintptr_t eax, uintptr_t *out_eax, uintptr_t *out_ecx, uint32_t in_edx)
 {
-    uintptr_t ecx = 0u;
-    ecx = (uintptr_t)(((struct x_YmMusicLoadTask *)((unsigned char *)self - XI_BY(52, 56))));
-    *out_ecx = (uintptr_t)((struct x_YmMusicLoadTask *)ecx);
-    if (((struct x_YmMusicLoadTask *)ecx) != 0)
+    uint32_t reg_edx = in_edx;
+    uintptr_t v_eax;
+    uint32_t edx;
+    struct o_100013c0_v172 *t1;
+    uintptr_t t2;
+    uint32_t t3;
+    if (self == 0x34u)
     {
-        eax = (uintptr_t)((struct x_YmMusicLoadTask *)ecx)->f_0;
-        uint32_t target = ((struct o_10001cc0_1 *)eax)->f_18;
-        *out_eax = (uintptr_t)((struct o_10001cc0_1 *)eax);
-        *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmMusicLoadTask *)ecx), (uintptr_t)1u);
-        eax = (*out_eax);
+        v_eax = eax;
+        edx = in_edx;
     }
-    eax = ((uint32_t)eax & 0xFFFFFF00u) | 1u;
-    *out_eax = (uint32_t)eax;
-    return (uint32_t)eax;
-    return (uint32_t)eax;
+    else
+    {
+        *out_eax = (uintptr_t)((struct o_100013c0_v172 **)self)[-13];
+        reg_edx = in_edx;
+        t1 = ((struct o_100013c0_v172 **)self)[-13];
+        t2 = XI_CALL((uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t3 = reg_edx;
+        v_eax = t2;
+        edx = t3;
+    }
+    reg_edx = edx;
+    return ((uint32_t)v_eax & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define LockConstrainDriveTaskSubA_kill_self_on_attachment_delete(a0, a1, a2, a3) LockConstrainDriveTaskSubA_kill_self_on_attachment_delete((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define LockConstrainDriveTaskSubA_kill_self_on_attachment_delete(a0, a1, a2, a3, a4) LockConstrainDriveTaskSubA_kill_self_on_attachment_delete((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4))

@@ -1,21 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1005e070.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1005e070 */
+#define XI_TYPED
 #include "YmSchedulerTime_subtract_1005e070.h"
 #include "Time_SetNormalized_1018bbc0.h"
 
-uint32_t YmSchedulerTime_subtract(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
+uint32_t YmSchedulerTime_subtract(uint32_t *self, struct o_100013c0_t3 *arg_0x4, uint32_t arg_0x8)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax = xi_ld32(self + (0));
-    uint32_t edx = arg_0x8;
-    eax = eax - edx;
-
-    (Time_SetNormalized((uint32_t)(pnx_sp0_src + (uint32_t)(8)), eax, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
-
-    eax = arg_0x4;
-    edx = arg_0x8;
-    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(edx));
-    return (uint32_t)(eax);
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define a_8 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (8)))
+#else
+    struct o_10010020_4 l_4;
+    struct x_XiDateTime a_8;
+    a_8.tick_count = arg_0x8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_edx = 0u;
+    uintptr_t t1;
+    uint32_t t2;
+    t1 = (*self) - arg_0x8;
+    l_4.f_0 = t1;
+    {
+        pnx_callee_eax = reg_eax;
+        (Time_SetNormalized(&a_8, t1, &pnx_callee_eax, &reg_edx), pnx_callee_eax);
+    }
+    t2 = arg_0x8;
+    arg_0x4->f_0 = t2;
+    return reg_eax;
 }
+
+#undef a_8
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSchedulerTime_subtract(a0, a1, a2, a3) (XI_SP(a1) YmSchedulerTime_subtract((uint32_t *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a2), (a3)))

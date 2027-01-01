@@ -17,7 +17,7 @@
 extern uintptr_t TextInputFiles_AssignCStr(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define TextInputFiles_AssignCStr(sp, ...) (TextInputFiles_AssignCStr)(__VA_ARGS__)
 #endif
-uintptr_t DmsgText_AppendString(struct o_10259340_1 *self, struct o_101334c0_v154 *arg1, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t DmsgText_AppendString(struct o_10259340_1 *self, struct o_10154bf0_v69 *arg1, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -33,14 +33,14 @@ uintptr_t DmsgText_AppendString(struct o_10259340_1 *self, struct o_101334c0_v15
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    struct o_102593b0_v19 *t1;
+    struct o_102593b0_v23 *t1;
     uintptr_t t2;
-    uintptr_t *t3;
+    struct o_1018a760_0 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t zf;
     *out_edx = in_edx;
-    t1 = ((struct o_102593b0_v19 *)(XI_AT(0) Allocator_Generic(XI_ROOM(0x18u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)));
+    t1 = ((struct o_102593b0_v23 *)(XI_AT(0) Allocator_Generic(XI_ROOM(0x18u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)));
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -50,12 +50,12 @@ uintptr_t DmsgText_AppendString(struct o_10259340_1 *self, struct o_101334c0_v15
     {
         edx = t2;
         edi = (uintptr_t)t1;
-        ((struct o_102593b0_v19 *)edi)->f_4 = 0u;
-        ((struct o_102593b0_v19 *)edi)->f_8 = 1u;
-        ((struct o_102593b0_v19 *)edi)->f_0 = (uintptr_t)c_1033ceac;
-        TextInputFiles_AssignCStr(-20, (uintptr_t)(&((struct o_102593b0_v19 *)edi)->f_c), (uintptr_t)arg1, in_df, edx, &pnx_callee_eax, out_ecx, out_edx);
-        ((struct o_102593b0_v19 *)edi)->f_0 = (uintptr_t)c_1033cebc;
-        eax = (uintptr_t)((struct o_102593b0_v19 *)edi);
+        ((struct o_102593b0_v23 *)edi)->f_4 = 0u;
+        ((struct o_102593b0_v23 *)edi)->f_8 = 1u;
+        ((struct o_102593b0_v23 *)edi)->f_0 = (uintptr_t)c_1033ceac;
+        TextInputFiles_AssignCStr(-20, (uintptr_t)(&((struct o_102593b0_v23 *)edi)->f_c), (uintptr_t)arg1, in_df, edx, &pnx_callee_eax, out_ecx, out_edx);
+        ((struct o_102593b0_v23 *)edi)->f_0 = (uintptr_t)c_1033cebc;
+        eax = (uintptr_t)((struct o_102593b0_v23 *)edi);
     }
     esi = (uintptr_t)arg1;
     edi = (uintptr_t)(&g_1034f2b8);
@@ -69,8 +69,8 @@ uintptr_t DmsgText_AppendString(struct o_10259340_1 *self, struct o_101334c0_v15
     while (ecx)
     {
         {
-            uint8_t a = ((struct o_100bdb80_2 *)esi)->f_0_1;
-            uint8_t b = ((struct o_100e3650_v70 *)edi)->f_0_1;
+            uint8_t a = ((struct o_10155040_v3 *)esi)->a_0[0].f_0_1;
+            uint8_t b = *((uint8_t *)edi);
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -89,20 +89,20 @@ uintptr_t DmsgText_AppendString(struct o_10259340_1 *self, struct o_101334c0_v15
     }
     if (zf)
     {
-        ((struct o_102593b0_v32 *)eax)->f_8 = 7u;
+        ((struct o_100c3200_0 *)eax)->f_8 = 7u;
     }
     *out_edx = 0u;
-    (DmsgText_Append((struct o_10259120_0 *)self, (struct o_10259120_1 *)((struct o_102593b0_v32 *)eax), out_ecx), 0u);
-    t3 = ((uintptr_t *)(*out_ecx));
+    (DmsgText_Append((struct o_10259120_0 *)self, (struct o_100141c0_0 *)((struct o_100c3200_0 *)eax), out_edx), 0u);
+    t3 = ((struct o_1018a760_0 *)(*out_ecx));
     t4 = (*out_edx);
     *out_edx = t4;
-    (DmsgText_IsEmpty(t3, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    (DmsgText_IsEmpty((uint32_t *)t3, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t5 = (*out_edx);
     *out_edx = t5;
-    return (uintptr_t)((struct o_102593b0_v32 *)eax);
+    return (uintptr_t)((struct o_100c3200_0 *)eax);
 }
 
 #undef TextInputFiles_AssignCStr
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_AppendString(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) DmsgText_AppendString((struct o_10259340_1 *)(uintptr_t)(a0), (struct o_101334c0_v154 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define DmsgText_AppendString(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) DmsgText_AppendString((struct o_10259340_1 *)(uintptr_t)(a0), (struct o_10154bf0_v69 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

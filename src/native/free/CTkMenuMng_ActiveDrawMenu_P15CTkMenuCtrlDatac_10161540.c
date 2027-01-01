@@ -5,7 +5,7 @@
 uintptr_t CTkMenuMng_ActiveDrawMenu_P15CTkMenuCtrlDatac(struct o_10161540_0 *self, uintptr_t arg1, uintptr_t in_eax)
 {
     uintptr_t eax;
-    uint16_t *ecx;
+    struct o_10040220_v766 *ecx;
     if (self->f_20 == 0)
     {
         eax = in_eax;
@@ -17,7 +17,7 @@ uintptr_t CTkMenuMng_ActiveDrawMenu_P15CTkMenuCtrlDatac(struct o_10161540_0 *sel
         eax = arg1;
         goto L_1016155d;
     }
-    return ecx[(uint16_t)arg1];
+    return ecx->a_0[(uint16_t)arg1];
 L_1016155d:;
     return (uint32_t)eax & 0xffff0000u;
     return eax;

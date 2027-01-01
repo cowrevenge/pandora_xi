@@ -47,7 +47,7 @@ L_1026309d:;
     {
         eax = (uintptr_t)self->f_9c;
         *out_edx = edx;
-        XI_CALL_AT(-4, (uintptr_t)(*((struct o_n17917 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n17917 **)eax)), (uintptr_t)((struct o_n17917 **)eax));
+        XI_CALL_AT(-4, (uintptr_t)(*((struct o_101bc8b0_v3 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_101bc8b0_v3 **)eax)), (uintptr_t)((struct o_101bc8b0_v3 **)eax));
         t8 = (*out_edx);
         self->f_9c = 0;
         edx = t8;

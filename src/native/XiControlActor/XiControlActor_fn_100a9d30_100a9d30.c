@@ -23,18 +23,18 @@ void XiControlActor_fn_100a9d30(struct o_100a9d30_0 *self, uintptr_t in_eax, uin
     uintptr_t eax;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    t1 = self->a_34[18];
-    self->f_0 = (struct o_10071d80_3 *)c_1032e808;
-    self->a_34[0] = (uintptr_t)c_1032e7ec;
-    if (t1 == 0)
+    t1 = self->f_7c;
+    self->f_0 = (struct o_1007dd40_10 *)c_1032e808;
+    self->f_34 = (uintptr_t)c_1032e7ec;
+    if (t1 == 0u)
     {
         eax = in_eax;
         edx = in_edx;
@@ -44,7 +44,7 @@ void XiControlActor_fn_100a9d30(struct o_100a9d30_0 *self, uintptr_t in_eax, uin
         edi = t1;
         *out_edx = in_edx;
         t2 = CXiSchStatus_Destructor(-16, edi, in_eax, (*out_edx), out_eax, out_ecx, out_edx);
-        t3 = (uint32_t)(*out_ecx);
+        t3 = (*out_ecx);
         t4 = (*out_edx);
         t5 = (uint32_t)(XI_AT(-20) operator_delete(edi, out_eax, out_ecx));
         t6 = (*out_edx);
@@ -53,7 +53,7 @@ void XiControlActor_fn_100a9d30(struct o_100a9d30_0 *self, uintptr_t in_eax, uin
     }
     *out_eax = eax;
     *out_edx = edx;
-    t7 = ((XI_AT(-16) YmResource_dtor((struct o_1003b5c0_0 *)(&self->a_34[0]), edx, out_edx)), 0u);
+    t7 = ((XI_AT(-16) YmResource_dtor((struct o_1003b5c0_0 *)(&self->f_34), edx, out_edx)), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
     (XI_AT(-12) CMoTask_Destructor((uintptr_t)self, t7, out_edx));

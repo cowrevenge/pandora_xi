@@ -3,7 +3,7 @@
 #include "YmResourceFile_do_Sub_10072c90.h"
 #include "YmResourceFile_Sub_10073b80.h"
 
-uintptr_t YmResourceFile_do_Sub(uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
+uintptr_t YmResourceFile_do_Sub(uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -21,7 +21,7 @@ uintptr_t YmResourceFile_do_Sub(uint32_t in_edx, uintptr_t in_esi, uintptr_t *ou
     else
     {
         eax = (uintptr_t)g_1047d124;
-        eax = (uintptr_t)(*((struct o_n17719 **)eax));
+        eax = (uintptr_t)(*((struct o_n17938 **)eax));
     }
     if (eax == 0)
     {
@@ -74,4 +74,4 @@ uintptr_t YmResourceFile_do_Sub(uint32_t in_edx, uintptr_t in_esi, uintptr_t *ou
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_do_Sub(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) YmResourceFile_do_Sub((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))
+#define YmResourceFile_do_Sub(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) YmResourceFile_do_Sub((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

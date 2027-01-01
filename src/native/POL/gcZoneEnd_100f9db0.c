@@ -33,7 +33,7 @@ L_100f9dbc:;
     edx = in_edx;
     esi = 0u;
 L_100f9dc9:;
-    t1 = (uintptr_t)((struct o_100f9db0_v6 *)eax)->a_0[(int32_t)esi].f_0;
+    t1 = ((uint32_t *)eax)[(int32_t)esi];
     (XI_AT(-12) gcZoneDelete(t1, (*out_eax), ecx, out_eax, out_ecx));
     t2 = (*out_ecx);
     t3 = (*out_edx);

@@ -8,11 +8,7 @@
 void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_Set(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uint32_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t2;
@@ -23,21 +19,21 @@ uint32_t t1;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    *out_eax = xi_ld32(self + (4)) * 0x15u;
-    t1 = xi_ld32(self + (4));
-    t2 = xi_ld32(self + (12));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (get_font_by_index(4u, out_eax), (*out_eax));
+
+    *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) * 0x15u;
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu));
+    t3 = (get_font_by_index(4u, &pnx_callee_eax), pnx_callee_eax);
     t4 = t2 + t1 * 0x54u;
-    t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (636));
+    t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3)) + 0x27cu));
     *out_eax = t5;
-    t6 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
-    t7 = YkWndListItem_Set(XI_CAST(unsigned char *, t4), 0x80808080u, 0u, 0xeu, t5, t6, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = xi_ld32(XI_PTR(unsigned char *, t3));
+    t7 = YkWndListItem_Set(XI_CAST(unsigned char *, t4), 0x80808080u, 0u, 0xeu, t5, t6, out_edx);
     t8 = (*out_ecx);
     t9 = (*out_edx);
-    t10 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), 0x2a4u, 0u, pnx_esp, 0xeu, 0x2a4u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    xi_st32(XI_PTR(unsigned char *, t4) + (76), (uint32_t)(t10));
-    t11 = xi_ld32(self + (4)) + 1u;
-    xi_st32(self + (4), (uint32_t)(t11));
+    t10 = StringPageDestroyAll(XI_CAST(unsigned char *, (*out_ecx)), 0x2a4u, (*out_edx), (pnx_sp0_src - 0x14u), 0xeu, 0x2a4u, &pnx_callee_eax, out_ecx, out_edx);
+    xi_st32(XI_PTR(unsigned char *, t4 + 0x4cu), (uint32_t)(t10));
+    t11 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) + 1u;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u), (uint32_t)(t11));
     return;
 }

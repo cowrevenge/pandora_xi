@@ -7,21 +7,33 @@
 void CTkTrade_dtor(struct o_10151100_0 *param_1, uint32_t esi, uint32_t arg_0x0, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
-    param_1->f_0 = (struct o_10001cc0_1 *)c_10335060;
-    if (g_10578488 != 0)
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uintptr_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    param_1->f_0 = (struct o_100013c0_v172 *)c_10335060;
+    if (g_10578488 == 0)
     {
-        *out_eax = (XI_AT(-12) operator_delete(g_10578488, out_eax, &pnx_callee_ecx));
-        g_10578488 = 0;
+        eax = g_10578488;
+        edx = in_edx;
     }
-    param_1->f_0 = (struct o_10001cc0_1 *)c_10333360;
+    else
     {
-        uint32_t v = arg_0x0;
-        *out_esi = v;
+        eax = g_10578488;
+        *out_eax = eax;
+        t1 = (uint32_t)(XI_AT(-12) operator_delete(eax, &pnx_callee_eax, out_ecx));
+        t2 = (uint32_t)(*out_edx);
+        eax = t1;
+        edx = t2;
+        g_10578488 = 0u;
     }
-    (CTkObject_dtor(), 0u);
-    return;
+    param_1->f_0 = (struct o_100013c0_v172 *)c_10333360;
+    *out_esi = esi;
+    *out_edx = edx;
+    *out_eax = CTkObject_dtor();
     return;
 }
 

@@ -1,41 +1,83 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a0080 */
 #define XI_TYPED
 #include "YkMyroom_fn_100a0080_100a0080.h"
+#include "Acter_IndexIfMatchesKinds_100a0010.h"
 #include "YkMyroom_fn_100fc300_100fc300.h"
 
-/* not converted yet: Acter_IndexIfMatchesKinds */
-#ifdef XI_JUDGE32
-#include "Acter_IndexIfMatchesKinds_100a0010.h"
-#define Acter_IndexIfMatchesKinds(a0, a1) ((uintptr_t)(uint32_t)(Acter_IndexIfMatchesKinds)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t Acter_IndexIfMatchesKinds(uintptr_t, uintptr_t);
-#endif
-void YkMyroom_fn_100a0080(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkMyroom_fn_100a0080(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    short sVar1;
-    uint32_t uVar2;
-    uint32_t iVar3;
-    uVar2 = (YkMyroom_fn_100fc300(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
-    if ((((short)uVar2) != 0) && (sVar1 = ((uint32_t)Acter_IndexIfMatchesKinds(uVar2, in_eax)), sVar1 != 0))
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_esi = 0u;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    *out_ecx = self;
+    *out_edx = in_edx;
     {
-        return;
+        pnx_callee_eax = reg_eax;
+        t1 = (YkMyroom_fn_100fc300(&pnx_callee_eax), pnx_callee_eax);
     }
-    iVar3 = 0;
-    do
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (((uint16_t)eax) == 0u)
     {
-        sVar1 = ((uint32_t)Acter_IndexIfMatchesKinds(iVar3, in_eax));
-        if (sVar1 != 0)
-        {
-            return;
-        }
-        iVar3 = iVar3 + 1;
+        goto L_100a0099;
     }
-    while (iVar3 < 0x900);
-    return;
+    *out_ecx = ecx;
+    *out_edx = edx;
+    t4 = Acter_IndexIfMatchesKinds(eax, eax);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
+    eax = t4;
+    ecx = t5;
+    edx = t6;
+    if (((uint16_t)eax) != 0u)
+    {
+        goto L_100a00b2;
+    }
+L_100a0099:;
+    esi = 0u;
+L_100a009b:;
+    *out_ecx = ecx;
+    *out_edx = edx;
+    t7 = Acter_IndexIfMatchesKinds(esi, eax);
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
+    eax = t7;
+    ecx = t8;
+    edx = t9;
+    if (((uint16_t)eax) != 0u)
+    {
+        goto L_100a00b2;
+    }
+    if (((int32_t)((uint32_t)esi + 1u)) < 2304)
+    {
+        esi = (uint32_t)esi + 1u;
+        goto L_100a009b;
+    }
+L_100a00b2:;
+    reg_esi = in_esi;
+    return eax;
 }
 
-#undef Acter_IndexIfMatchesKinds
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkMyroom_fn_100a0080(a0, a1, a2) YkMyroom_fn_100a0080((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define YkMyroom_fn_100a0080(a0, a1, a2) ((uint32_t)(uintptr_t)YkMyroom_fn_100a0080((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

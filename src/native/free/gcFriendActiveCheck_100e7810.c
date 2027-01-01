@@ -4,7 +4,7 @@
 
 void gcFriendActiveCheck(struct o_100e76c0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)param_1->f_8 >> 0x10) & 0xffffff01) | ((uint32_t)param_1->f_c << 0x10))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((param_1->f_8 >> 0x10) & 0xffffff01) | (param_1->f_c << 0x10))));
     return;
 }
 

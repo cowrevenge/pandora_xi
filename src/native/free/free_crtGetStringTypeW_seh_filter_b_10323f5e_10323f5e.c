@@ -5,5 +5,4 @@
 uint32_t free_crtGetStringTypeW_seh_filter_b_10323f5e(void)
 {
     return 1u;
-    return 0u;
 }

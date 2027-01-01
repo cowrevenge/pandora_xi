@@ -1,21 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e4420.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e4420 */
+#define XI_TYPED
 #include "YkWndClinkItem_YkWndClinkItem_OnZoneChange_101e4420.h"
 
-void YkWndClinkItem_YkWndClinkItem_OnZoneChange()
+uint32_t YkWndClinkItem_YkWndClinkItem_OnZoneChange(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x10663514u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x10663518u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x1066351cu) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x1066351du) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    *((uint8_t *)&g_10663510.p_4) = (uint8_t)0u;
+    *(&g_10663510.f_8) = 0u;
+    *((uint8_t *)&g_10663510.p_c) = (uint8_t)0u;
+    *((uint8_t *)&g_10663510.p_d) = (uint8_t)0u;
+    return 0u;
 }

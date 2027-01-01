@@ -10,7 +10,7 @@ void D3DX_png_read_data(uint32_t pnx_entry, struct o_102f1f8f_1 *arg1, uintptr_t
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
-    uintptr_t t1;
+    uint32_t t1;
     switch (pnx_entry)
     {
         case 1:
@@ -32,9 +32,9 @@ E_102f1f8f:;
     }
     eax = arg1->f_50;
 E_102f1f9a:;
-    *out_edx = in_edx;
+    *out_edx = (uint32_t)in_edx;
     XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
-    t1 = (*out_edx);
+    t1 = (uint32_t)(*out_edx);
     *out_edx = t1;
     return;
 L_102f1fa9:;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsCSKLogic__shift_10191930.h"
 
-void FsCSKLogic__shift(struct o_10009710_1 *param_1, uint32_t param_2, uintptr_t *out_eax)
+void FsCSKLogic__shift(struct o_10191930_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     if (param_2 == 0)
     {
@@ -15,4 +15,4 @@ void FsCSKLogic__shift(struct o_10009710_1 *param_1, uint32_t param_2, uintptr_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsCSKLogic__shift(a0, a1, a2) FsCSKLogic__shift((struct o_10009710_1 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define FsCSKLogic__shift(a0, a1, a2) FsCSKLogic__shift((struct o_10191930_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

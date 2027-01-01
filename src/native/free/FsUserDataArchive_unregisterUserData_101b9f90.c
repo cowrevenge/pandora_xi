@@ -6,9 +6,9 @@ uint32_t FsUserDataArchive_unregisterUserData(uint32_t pnx_entry, struct o_101b9
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t edx;
@@ -21,53 +21,52 @@ uint32_t FsUserDataArchive_unregisterUserData(uint32_t pnx_entry, struct o_101b9
         case 1:
             eax = (*out_eax);
             self = ((struct o_101b9f90_1 *)(*out_ecx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b9f9a;
         case 2:
             eax = (*out_eax);
             self = ((struct o_101b9f90_1 *)(*out_ecx));
             edx = (uintptr_t)((struct o_101b9f90_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b9f9e;
         case 3:
             eax = (*out_eax);
             self = ((struct o_101b9f90_1 *)(*out_ecx));
             edx = (uintptr_t)((struct o_101b9f90_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b9fa6;
         case 4:
             eax = (*out_eax);
             edx = (uintptr_t)((struct o_101b9f90_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b9fb2;
         case 5:
             eax = (*out_eax);
             self = ((struct o_101b9f90_1 *)(*out_ecx));
             edx = (uintptr_t)((struct o_101b9f90_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b9fb8;
         case 6:
             eax = (*out_eax);
             edx = (uintptr_t)((struct o_101b9f90_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b9fbc;
         case 7:
             eax = (*out_eax);
             self = ((struct o_101b9f90_1 *)(*out_ecx));
             edx = (uintptr_t)((struct o_101b9f90_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b9fd6;
         default:
             break;
     }
-E_101b9f90:;
     if (self->f_4 == 0)
     {
         eax = self->f_4;
@@ -103,19 +102,18 @@ E_101b9fb8:;
 E_101b9fbc:;
     t1 = ((struct o_101b9f90_v27 *)eax)->f_120;
     ((struct o_101b9ec0_v16 *)edx)->f_120 = t1;
-    *out_eax = eax;
-    t2 = XI_CALL_AT(-4, (uintptr_t)(*((struct o_101b9f90_v27 *)eax)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)1u);
+    *out_eax = (uintptr_t)((struct o_101b9f90_v27 *)eax);
+    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_101b9f90_v27 *)eax)->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101b9f90_v27 *)eax), (uintptr_t)0u, 1u, (uintptr_t)1u);
     *out_esi = in_esi;
     return ((uint32_t)t2 & 0xffffff00u) | 1u;
 L_101b9fd6:;
 E_101b9fd6:;
     t3 = ((struct o_101b9f90_v35 *)eax)->f_120;
     self->f_4 = (uintptr_t)t3;
-    *out_eax = eax;
-    t4 = XI_CALL_AT(-4, (uintptr_t)(*((struct o_101b9f90_v35 *)eax)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)1u);
+    *out_eax = (uintptr_t)((struct o_101b9f90_v35 *)eax);
+    t4 = XI_CALL_AT(-4, (uintptr_t)((struct o_101b9f90_v35 *)eax)->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101b9f90_v35 *)eax), (uintptr_t)0u, 1u, (uintptr_t)1u);
     *out_esi = in_esi;
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
 }
 
 #undef l_4

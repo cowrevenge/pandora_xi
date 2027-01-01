@@ -14,23 +14,26 @@
 extern uintptr_t FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo(sp, ...) (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo)(__VA_ARGS__)
 #endif
-uintptr_t search_send_request_common_inner_step(uint32_t pnx_entry, struct o_10004f10_18 *arg4, struct o_100ab9a0_2 *arg5, uintptr_t arg6, uint32_t arg7, uintptr_t arg8, uintptr_t arg9, struct o_10106f40_7 *arg1, struct o_100e3180_v4 *arg2, uintptr_t arg3, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t search_send_request_common_inner_step(uint32_t pnx_entry, struct o_10004f10_18 *arg4, struct o_100ab0f0_2 *arg5, uintptr_t arg6, uint32_t arg7, uintptr_t arg8, uintptr_t arg9, struct o_10106f40_7 *arg1, struct o_100e3180_v2 *arg2, uintptr_t arg3, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = (*out_edx);
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -45,90 +48,92 @@ uintptr_t search_send_request_common_inner_step(uint32_t pnx_entry, struct o_100
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10106f65;
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10106f73;
         case 3:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10106f81;
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10106f8e;
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10106f94;
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10106f9a;
         case 7:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10106fa8;
         case 8:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10106fb8;
         case 9:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10106fc1;
         default:
             break;
     }
-E_10106f40:;
     *out_eax = arg3;
     *out_edx = (uintptr_t)arg4;
-    t1 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo(-36, 0x0u, (uintptr_t)arg2, (uintptr_t)arg4, (uintptr_t)arg5, (uintptr_t)arg2, arg3, arg6, in_edi, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uintptr_t)arg1, arg6, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)arg1, (uintptr_t)arg2, arg3, (uintptr_t)arg4, (uintptr_t)arg5, arg6);
+    {
+        l_8.f_0 = in_edi;
+        t1 = FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo(-36, 0x0u, (uintptr_t)arg2, (uintptr_t)arg4, (uintptr_t)arg5, (uintptr_t)arg2, arg3, 0u, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, reg_ebp, reg_ebx, (*out_edi), (*out_esi), (uintptr_t)arg1, arg6, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)arg1, (uintptr_t)arg2, arg3, (uintptr_t)arg4, (uintptr_t)arg5, arg6);
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -145,7 +150,7 @@ E_10106f65:;
     E_10106f73:;
         *out_eax = eax;
         *out_edx = (uintptr_t)(&arg1->p_6c);
-        t4 = XI_CALL_AT(-8, (uintptr_t)arg8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg7, (uintptr_t)(&arg1->p_6c), (uintptr_t)0xc8u);
+        t4 = XI_CALL_AT(-8, (uintptr_t)arg8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)arg7, (uintptr_t)(&arg1->p_6c), (uintptr_t)0xc8u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         eax = t4;
@@ -165,7 +170,7 @@ E_10106f94:;
     {
     E_10106f9a:;
         *out_eax = (uintptr_t)(&arg1->p_390);
-        t8 = XI_CALL_AT(-8, (uintptr_t)arg9, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg7, (uintptr_t)(&arg1->p_390), (uintptr_t)0x40u);
+        t8 = XI_CALL_AT(-8, (uintptr_t)arg9, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)arg7, (uintptr_t)(&arg1->p_390), (uintptr_t)0x40u);
         eax = t8;
     E_10106fa8:;
         arg1->f_38c = (uint16_t)((uint16_t)eax);
@@ -186,4 +191,4 @@ E_10106fc1:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define search_send_request_common_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a12) search_send_request_common_inner_step(((a0) == 0x10106f65u ? 1u : (a0) == 0x10106f73u ? 2u : (a0) == 0x10106f81u ? 3u : (a0) == 0x10106f8eu ? 4u : (a0) == 0x10106f94u ? 5u : (a0) == 0x10106f9au ? 6u : (a0) == 0x10106fa8u ? 7u : (a0) == 0x10106fb8u ? 8u : (a0) == 0x10106fc1u ? 9u : 0u), (struct o_10004f10_18 *)(uintptr_t)(a1), (struct o_100ab9a0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_10106f40_7 *)(uintptr_t)(a7), (struct o_100e3180_v4 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))
+#define search_send_request_common_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a12) search_send_request_common_inner_step(((a0) == 0x10106f65u ? 1u : (a0) == 0x10106f73u ? 2u : (a0) == 0x10106f81u ? 3u : (a0) == 0x10106f8eu ? 4u : (a0) == 0x10106f94u ? 5u : (a0) == 0x10106f9au ? 6u : (a0) == 0x10106fa8u ? 7u : (a0) == 0x10106fb8u ? 8u : (a0) == 0x10106fc1u ? 9u : 0u), (struct o_10004f10_18 *)(uintptr_t)(a1), (struct o_100ab0f0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_10106f40_7 *)(uintptr_t)(a7), (struct o_100e3180_v2 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

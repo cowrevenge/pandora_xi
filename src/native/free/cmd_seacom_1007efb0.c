@@ -1,40 +1,62 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007efb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007efb0 */
+#define XI_TYPED
 #include "cmd_seacom_1007efb0.h"
-#include "Arg_StripQuotes_10076a70.h"
-#include "YkWndBazarMessage_Clear_c_101ddb30.h"
 #include "fn_103128b2_103128b2.h"
 
-uint32_t cmd_seacom(uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: Arg_StripQuotes */
+#ifdef XI_JUDGE32
+#include "Arg_StripQuotes_10076a70.h"
+#define Arg_StripQuotes(a0, a1, a2) ((uintptr_t)(uint32_t)(Arg_StripQuotes)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
+#else
+extern uintptr_t Arg_StripQuotes(uintptr_t, uintptr_t, uintptr_t);
+#endif
+/* not converted yet: YkWndBazarMessage_Clear_c */
+#ifdef XI_JUDGE32
+#include "YkWndBazarMessage_Clear_c_101ddb30.h"
+#ifdef XI_STACK
+#define YkWndBazarMessage_Clear_c(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(YkWndBazarMessage_Clear_c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+#define YkWndBazarMessage_Clear_c(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(YkWndBazarMessage_Clear_c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#endif
+#else
+extern uintptr_t YkWndBazarMessage_Clear_c(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define YkWndBazarMessage_Clear_c(sp, ...) (YkWndBazarMessage_Clear_c)(__VA_ARGS__)
+#endif
+uint32_t cmd_seacom(uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t loc_4;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if ((int32_t)(XI_GLOBAL(uint32_t, 0x1047d490u)) >= 2) goto L_1007efc0;
+    uintptr_t t5;
+    struct o_1007efb0_v19 *t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (((int32_t)g_1047d490) >= 2)
+    {
+        goto L_1007efc0;
+    }
     return -arg3;
-L_1007efc0: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
-    *out_eax = (XI_GLOBAL(uint32_t, 0x103551e0u));
+L_1007efc0:;
+    t1 = ((struct o_10078260_v92 *)g_103551e0)->f_4;
+    *out_eax = g_103551e0;
     *out_edx = in_edx;
-    t2 = (XI_GLOBAL(uint32_t, 0x103551e0u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (fn_103128b2(t1, (pnx_esp - 0x8u), &pnx_callee_ecx), 0u);
-    t4 = (*out_edx);
-    if ((int32_t)(t3 - 1u) >= 0)
+    t2 = g_103551e0;
+    {
+        reg_ecx = t1;
+        t3 = (uint32_t)(XI_AT(-8) fn_103128b2(t1, &reg_ecx));
+    }
+    t4 = (uint32_t)(*out_edx);
+    if (((int32_t)(t3 - 1u)) >= 0)
     {
         eax = t3 - 1u;
         edx = t4;
@@ -43,32 +65,34 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t4;
     *out_edx = edx;
     return -arg3;
-L_1007efdb: ;
-    if ((int32_t)(XI_GLOBAL(uint32_t, 0x1047d490u)) >= 3)
+L_1007efdb:;
+    if (((int32_t)g_1047d490) >= 3)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1047d490u));
+        ecx = g_1047d490;
         loc_4 = eax;
         goto L_1007effc;
     }
     loc_4 = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    YkWndBazarMessage_Clear_c(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663484u))), 0x103d3c84u, loc_4, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    ((uint32_t)YkWndBazarMessage_Clear_c(-12, g_10663484, (uintptr_t)(&g_103d3c84), loc_4, &reg_ecx, out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
     return arg3;
-L_1007effc: ;
-    t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e4u))) + (8));
-    *out_edx = (XI_GLOBAL(uint32_t, 0x103551e4u));
-    t7 = (XI_GLOBAL(uint32_t, 0x103551e4u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t8 = Arg_StripQuotes(t6, 0u, 0u);
+L_1007effc:;
+    t6 = g_103551e4->f_8;
+    *out_edx = (uintptr_t)g_103551e4;
+    t7 = (uintptr_t)g_103551e4;
+    t8 = Arg_StripQuotes((uintptr_t)t6, 0u, reg_ebx);
     t9 = (*out_edx);
     *out_edx = t9;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    YkWndBazarMessage_Clear_c(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663484u))), t8, loc_4, (pnx_sp0_src - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    ((uint32_t)YkWndBazarMessage_Clear_c(-12, g_10663484, t8, loc_4, &reg_ecx, out_edx));
     t10 = (*out_edx);
     *out_edx = t10;
     return arg3;
-    return eax;
 }
+
+#undef Arg_StripQuotes
+#undef YkWndBazarMessage_Clear_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define cmd_seacom(a0, a1, a2, a3, a4) (XI_SP(a2) cmd_seacom((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

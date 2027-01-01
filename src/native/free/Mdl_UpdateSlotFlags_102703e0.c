@@ -2,22 +2,29 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Mdl_UpdateSlotFlags_102703e0.h"
 
-void Mdl_UpdateSlotFlags(uint32_t param_1, uint32_t param_2, uint32_t param_3)
+uint32_t Mdl_UpdateSlotFlags(uint32_t param_1, uint32_t param_2, uint32_t param_3)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    puVar1 = (uint32_t)((XI_GLOBAL(uint32_t, 0x1099aed0u)) + param_1 * 0xac);
-      if (param_3 == -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)) ^ param_2));
-        return;
-      }
-      if (param_3 == 0) {
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)) & ~param_2));
-        return;
-      }
-      xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)) | param_2));
-      return;
-/* COW_LIFTED END */
+    uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+
+    if (param_3 != 0xffffffffu)
+    {
+        eax = param_1 * 0xacu + (XI_GLOBAL(uint32_t, 0x1099aed0u));
+        goto L_10270410;
+    }
+    eax = param_1 * 0xacu + (XI_GLOBAL(uint32_t, 0x1099aed0u));
+    t1 = xi_ld32(XI_PTR(unsigned char *, eax)) ^ param_2;
+    xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(t1));
+    return eax;
+L_10270410: ;
+    if (param_3 == 0u) goto L_1027041f;
+    t2 = xi_ld32(XI_PTR(unsigned char *, eax)) | param_2;
+    xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(t2));
+    return eax;
+L_1027041f: ;
+    t3 = xi_ld32(XI_PTR(unsigned char *, eax)) & ~param_2;
+    xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(t3));
+    return eax;
 }

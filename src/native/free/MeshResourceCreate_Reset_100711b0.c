@@ -5,12 +5,12 @@
 void MeshResourceCreate_Reset(struct o_100711b0_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = 0u;
-    param_1->f_14 = (uint16_t)0x8000;
+    param_1->f_14_2 = (uint16_t)0x8000;
     param_1->f_0 = 0;
     param_1->f_4 = 0;
     param_1->f_8 = 0;
     param_1->f_c = 0;
-    param_1->f_16 = (uint16_t)0;
+    param_1->f_16_2 = (uint16_t)0;
     param_1->f_18 = 0;
     return;
 }

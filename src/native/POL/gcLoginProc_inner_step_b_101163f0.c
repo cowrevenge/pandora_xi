@@ -1,16 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101163f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101163f0 */
+#define XI_TYPED
 #include "gcLoginProc_inner_step_b_101163f0.h"
 
-void gcLoginProc_inner_step_b(uint32_t *param_1, uint32_t *param_2, uint32_t *out_eax)
+void gcLoginProc_inner_step_b(struct o_100ef8f0_4 *param_1, struct o_1000da80_t3 *param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 324012u)));
-      xi_st32(XI_PTR(unsigned char *, iVar1) + (2584), (uint32_t)((*(uint32_t *)((char *)(param_2) + 0u))));
-      xi_st32(XI_PTR(unsigned char *, iVar1) + (2588), (uint32_t)((*(uint32_t *)((char *)(param_2) + 4u))));
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    struct o_10115820_v20 *t1;
+    uint32_t t2;
+    t1 = param_1->f_4f1ac;
+    t1->f_a18 = param_2->f_0;
+    t2 = param_2->f_4;
+    t1->f_a1c = t2;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcLoginProc_inner_step_b(a0, a1, a2) gcLoginProc_inner_step_b((struct o_100ef8f0_4 *)(uintptr_t)(a0), (struct o_1000da80_t3 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

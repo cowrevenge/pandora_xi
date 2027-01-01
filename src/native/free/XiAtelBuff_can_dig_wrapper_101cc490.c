@@ -23,12 +23,12 @@ uint32_t XiAtelBuff_can_dig_wrapper(uint32_t in_eax, uint32_t in_edx, uintptr_t 
         goto L_101cc4b4;
     }
     eax = (in_eax & 0xffff0000u) | g_10485f7a.f_0_2;
-    if (g_10480af0[(int32_t)((uint32_t)((int16_t)eax))] == 0)
+    if (g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)eax))] == 0)
     {
         eax = (uint32_t)((int16_t)eax);
         goto L_101cc4b4;
     }
-    ecx = g_10480af0[(int32_t)((uint32_t)((int16_t)eax))];
+    ecx = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)eax))];
     *out_edx = in_edx;
     t1 = (XiAtelBuff_XiAtelBuff_can_dig(ecx, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);

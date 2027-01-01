@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e3070.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e3070 */
+#define XI_TYPED
 #include "gcCacheCollectFriendID_100e3070.h"
 #include "NetCellFont_GetRecordWordFwd_100db780.h"
 #include "YkWndFriendMain_fn_100e78d0_100e78d0.h"
@@ -10,55 +10,53 @@
 #include "gcFriendRealCheck_100e76a0.h"
 #include "gcFriendValidCheck_100e75f0.h"
 
-uint32_t gcCacheCollectFriendID(uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcCacheCollectFriendID(struct o_100e3070_0 *arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = in_eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     uint32_t ebx;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t loc_4;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t loc_4;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    uintptr_t t18;
+    uintptr_t t19;
+    uintptr_t t2;
     uint32_t t20;
-    uint32_t t21;
-    uint32_t t22;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if ((XI_GLOBAL(uint32_t, 0x103601bcu)) == 0u)
+    uintptr_t t21;
+    uintptr_t t22;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (g_103601bc == 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x103601bcu));
+        ecx = g_103601bc;
         eax = in_eax;
         edx = in_edx;
         loc_4 = 0u;
     }
     else
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x103601bcu));
-        t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (128));
+        ecx = g_103601bc;
+        t1 = ((struct o_10013ad0_v21 *)ecx)->f_80;
         *out_eax = t1;
         *out_ecx = ecx;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (NetCellFont_GetRecordWordFwd(t1, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = NetCellFont_GetRecordWordFwd(t1, (*out_eax), out_ecx, out_edx);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         eax = t2;
@@ -66,22 +64,24 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t4;
         loc_4 = t2;
     }
-    if ((uint16_t)arg3 == 0u)
+    if (((uint16_t)arg3) == 0u)
     {
         edi = 0u;
         goto L_100e3128;
     }
     ebx = 0u;
     edi = 0u;
-L_100e30a3: ;
-    if ((int16_t)ebx >= 300) goto L_100e3128;
+L_100e30a3:;
+    if (((int16_t)ebx) >= 300)
+    {
+        goto L_100e3128;
+    }
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
     t5 = gcFriendGet(ebx);
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    if (t5 == 0u)
+    if (t5 == 0)
     {
         eax = t5;
         ecx = t6;
@@ -94,11 +94,10 @@ L_100e30a3: ;
         esi = t5;
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x10u;
         t8 = gcFriendValidCheck(esi);
         t9 = (*out_ecx);
         t10 = (*out_edx);
-        if ((uint8_t)t8 == 0u)
+        if (((uint8_t)t8) == 0u)
         {
             eax = t8;
             ecx = t9;
@@ -110,11 +109,13 @@ L_100e30a3: ;
             edx = t10;
             *out_ecx = ecx;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x10u;
-            t11 = (gcFriendRealCheck(XI_CAST(uint32_t *, esi), out_eax), (*out_eax));
+            {
+                pnx_callee_eax = (*out_eax);
+                t11 = (gcFriendRealCheck((struct o_100e7680_0 *)esi, &pnx_callee_eax), pnx_callee_eax);
+            }
             t12 = (*out_ecx);
             t13 = (*out_edx);
-            if ((uint8_t)t11 == 0u)
+            if (((uint8_t)t11) == 0u)
             {
                 eax = t11;
                 ecx = t12;
@@ -126,11 +127,13 @@ L_100e30a3: ;
                 edx = t13;
                 *out_ecx = ecx;
                 *out_edx = edx;
-                pnx_esp = pnx_sp0_src - 0x10u;
-                t14 = (gcFriendActiveCheck(XI_CAST(uint32_t *, esi), out_eax), (*out_eax));
+                {
+                    pnx_callee_eax = (*out_eax);
+                    t14 = (gcFriendActiveCheck((struct o_100e76c0_0 *)esi, &pnx_callee_eax), pnx_callee_eax);
+                }
                 t15 = (*out_ecx);
                 t16 = (*out_edx);
-                if ((uint8_t)t14 == 0u)
+                if (((uint8_t)t14) == 0u)
                 {
                     eax = t14;
                     ecx = t15;
@@ -142,11 +145,10 @@ L_100e30a3: ;
                     edx = t16;
                     *out_ecx = ecx;
                     *out_edx = edx;
-                    pnx_esp = pnx_sp0_src - 0x10u;
-                    t17 = (gcFriendActiveCharContentsCheckFfxi(esi, out_eax), (*out_eax));
+                    t17 = (gcFriendActiveCharContentsCheckFfxi(esi, &pnx_callee_eax), pnx_callee_eax);
                     t18 = (*out_ecx);
                     t19 = (*out_edx);
-                    if ((uint8_t)t17 == 0u)
+                    if (((uint8_t)t17) == 0u)
                     {
                         eax = t17;
                         ecx = t18;
@@ -157,8 +159,7 @@ L_100e30a3: ;
                         ecx = t18;
                         edx = t19;
                         *out_edx = edx;
-                        pnx_esp = pnx_sp0_src - 0x10u;
-                        t20 = (gcFriendFfxiWorldNoGet(esi, out_eax), (*out_eax));
+                        t20 = (gcFriendFfxiWorldNoGet((struct o_100e78a0_0 *)esi, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
                         t21 = (*out_edx);
                         if ((uint16_t)t20 != loc_4)
                         {
@@ -170,12 +171,11 @@ L_100e30a3: ;
                         {
                             ecx = loc_4;
                             edx = t21;
-                            pnx_esp = pnx_sp0_src - 0x10u;
-                            t22 = (YkWndFriendMain_fn_100e78d0(esi, out_eax), (*out_eax));
-                            xi_st32(XI_PTR(unsigned char *, arg2 + (uint16_t)edi * 4u), (uint32_t)(t22));
+                            t22 = (YkWndFriendMain_fn_100e78d0((struct o_100e78d0_0 *)esi, &pnx_callee_eax), pnx_callee_eax);
+                            arg2->a_0[(uint16_t)edi] = (struct o_100e3070_v95 *)t22;
                             eax = t22;
                             ecx = (uint16_t)edi;
-                            edx = arg2;
+                            edx = (uintptr_t)arg2;
                             edi = edi + 1u;
                         }
                     }
@@ -183,12 +183,14 @@ L_100e30a3: ;
             }
         }
     }
-    if ((uint16_t)edi < (uint16_t)arg3)
+    if (((uint16_t)edi) < ((uint16_t)arg3))
     {
         ebx = ebx + 1u;
         goto L_100e30a3;
     }
-L_100e3128: ;
-    return (eax & 0xffff0000u) | (uint16_t)edi;
-    return eax;
+L_100e3128:;
+    return ((uint32_t)eax & 0xffff0000u) | ((uint16_t)edi);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcCacheCollectFriendID(a0, a1, a2, a3, a4, a5, a6, a7) gcCacheCollectFriendID((struct o_100e3070_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

@@ -1,24 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b0570.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b0570 */
+#define XI_TYPED
 #include "XiEvent_CodeCall_100b0570.h"
 #include "XiEvent_XiEvent_log_printf_100b0510.h"
-#include "XiEvent_eventgetcode_100afa90.h"
 
-void XiEvent_CodeCall(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: XiEvent_eventgetcode */
+#ifdef XI_JUDGE32
+#include "XiEvent_eventgetcode_100afa90.h"
+#define XiEvent_eventgetcode(a0, a1, a2) (XiEvent_eventgetcode)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void XiEvent_eventgetcode(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void XiEvent_CodeCall(struct o_100afcf0_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    t1 = (in_eax & 0xffff0000u) | (uint16_t)(xi_ld16(self + (598)) + 3u);
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    t1 = (in_eax & 0xffff0000u) | ((uint16_t)(self->f_256 + 3u));
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    XiEvent_eventgetcode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, &pnx_callee_eax);
-    t2 = pnx_callee_eax;
+    t2 = (XiEvent_eventgetcode((uintptr_t)self, 1u, &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x8u;
-    (XiEvent_XiEvent_log_printf((struct XiEvent *)(uintptr_t)(uintptr_t)(self), t2, t1, t2, (pnx_sp0_src - 0x10u)), 0u);
+    XiEvent_XiEvent_log_printf((struct o_100b0510_0 *)self, t2, t1, t2);
     return;
 }
+
+#undef XiEvent_eventgetcode
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeCall(a0, a1, a2, a3, a4) XiEvent_CodeCall((struct o_100afcf0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))

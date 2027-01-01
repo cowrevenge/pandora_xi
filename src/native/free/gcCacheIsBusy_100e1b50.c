@@ -1,27 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e1b50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e1b50 */
+#define XI_TYPED
 #include "gcCacheIsBusy_100e1b50.h"
 
-void gcCacheIsBusy(uint32_t *out_eax)
+void gcCacheIsBusy(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t piVar2;
-    int iVar3;
-    iVar1 = 0;
-      if (((XI_GLOBAL(uint32_t, 0x104df770u)) != 0) && ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79516)) != 0)) {
-        piVar2 = (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79516)) + 0x1f20);
-        iVar3 = 2;
-        do {
-          if (xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) != 0) {
-            iVar1 = iVar1 + 1;
-          }
-          piVar2 = piVar2 + 4u * (uint32_t)(0x1f5);
-          iVar3 = iVar3 + -1;
-        } while (iVar3 != 0);
-      }
-      *out_eax = (uint32_t)(iVar1); return;
-/* COW_LIFTED END */
+    uint32_t eax;
+    uintptr_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    if (g_104df770 == 0)
+    {
+        eax = 0u;
+    }
+    else
+    {
+        ecx = g_104df770;
+        if (((struct o_100e19a0_v0 *)ecx)->f_1369c == 0)
+        {
+            eax = 0u;
+        }
+        else
+        {
+            ecx = ((struct o_100e19a0_v0 *)ecx)->f_1369c;
+            eax = 0u;
+            ecx = (uint32_t)ecx + 0x1f20u;
+            edx = 2u;
+        L_100e1b71:;
+            t1 = ((struct o_100e1b50_v3 *)ecx)->f_0;
+            if (t1 != 0u)
+            {
+                eax = eax + 1u;
+            }
+            if (edx != 1u)
+            {
+                ecx = (uintptr_t)((((struct o_100e1b50_v3 *)ecx) + (1)));
+                edx = edx - 1u;
+                goto L_100e1b71;
+            }
+        }
+    }
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcCacheIsBusy(a0) gcCacheIsBusy((uintptr_t *)(uintptr_t)(a0))

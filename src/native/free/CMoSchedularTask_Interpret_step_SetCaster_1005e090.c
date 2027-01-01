@@ -1,24 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1005e090.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1005e090 */
+#define XI_TYPED
 #include "CMoSchedularTask_Interpret_step_SetCaster_1005e090.h"
 #include "CMoAttachments_SetCaster_1003b7b0.h"
 #include "CMoAttachments_SetTarget_1003b830.h"
 
-void CMoSchedularTask_Interpret_step_SetCaster(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t in_esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_esi)
+void CMoSchedularTask_Interpret_step_SetCaster(void *self, struct o_1003b7b0_1 *arg1, uintptr_t arg2, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t in_esi, uint32_t saved_esi, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-/* Original: mov eax, [esp+4]; push esi; push eax; mov esi, ecx; call ... */
-    *out_eax = arg1;
-    *out_esi = (uint32_t)(uintptr_t)(self);
-    CMoAttachments_SetCaster((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_edx);
-
-    /* Original: mov ecx, [esp+0xc]; push ecx; mov ecx, esi; call ... */
-    /* After the first call, esp is (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), so [esp+0xc] is the original second stack argument. */
-    arg2 = arg_0x8;
-    CMoAttachments_SetTarget(XI_CAST(unsigned char *, in_esi), arg2, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_edx);
-
-    /* Original: pop esi */
-    *out_esi = saved_esi;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_edx = 0u;
+    uintptr_t in_edx = 0u;
+    uintptr_t v_eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    *out_eax = (uintptr_t)arg1;
+    reg_edx = in_edx;
+    t1 = (XI_AT(-12) CMoAttachments_SetCaster((struct o_1003b7b0_0 *)self, arg1, reg_edx, &pnx_callee_eax, &reg_edx));
+    t2 = reg_edx;
+    v_eax = t1;
+    edx = t2;
+    (XI_AT(-12) CMoAttachments_SetTarget((uintptr_t)self, (struct o_1003b7b0_1 *)arg2, reg_edx, &pnx_callee_eax, &reg_edx));
+    *out_esi = esi;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoSchedularTask_Interpret_step_SetCaster(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) CMoSchedularTask_Interpret_step_SetCaster((void *)(uintptr_t)(a0), (struct o_1003b7b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

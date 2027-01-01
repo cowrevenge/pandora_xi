@@ -5,24 +5,31 @@
 
 uint32_t menu_lobbywin_fn_102421b0(struct menu_lobbywin *self, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    uint32_t edx = 0u;
-uint32_t eax = (XI_GLOBAL(uint32_t, 0x1066908cu));
-    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(uintptr_t)(self->field_0x8))));
-    eax = eax + 1u;                         /* inc eax */
-    xi_st16(XI_PTR(unsigned char *, edx) + (76), (uint16_t)((uint16_t)eax));       /* mov word ptr [edx + 0x4c], ax */
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
 
-    uint32_t ecx = ((uint32_t)(uintptr_t)(uintptr_t)(self->field_0x8));         /* mov ecx, dword ptr [ecx + 8] */
-    eax = (eax & 0xFFFF0000u) | (uint32_t)xi_ld16(XI_PTR(unsigned char *, ecx) + (76)); /* mov ax, word ptr [ecx + 0x4c] */
-
-    *out_eax = eax;
+    t1 = (XI_GLOBAL(uint32_t, 0x1066908cu));
+    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+    xi_st16(XI_PTR(unsigned char *, t2 + 0x4cu), (uint16_t)((uint16_t)(t1 + 1u)));
+    t3 = (t1 + 1u & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) + 0x4cu));
+    *out_eax = t3;
+    { pnx_callee_eax = (*out_eax); t4 = CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), reg_ebx, reg_edi, t2, reg_esi, reg_edi, reg_esi, (pnx_sp0_src - 0x8u), t3, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    t5 = (*out_edx);
+    eax = t4;
+    edx = t5;
     *out_edx = edx;
-    *out_eax = CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, ecx), eax, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-
-    return (*out_eax);
     return eax;
 }

@@ -1,57 +1,64 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bcac0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101bcac0 */
+#define XI_TYPED
 #include "TextInputFiles_ReserveZeroed_101bcac0.h"
 
-uint32_t TextInputFiles_ReserveZeroed(unsigned char *self, uint32_t param)
+uint32_t TextInputFiles_ReserveZeroed(struct o_101bca40_0 *self, uintptr_t param)
 {
-uint32_t edi = param;
-    uint32_t eax = edi & 0x8000001fu;
-
-    if ((int32_t)eax < 0)
+    uint32_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t zf;
+    if (((int32_t)((uint32_t)param & 0x8000001fu)) >= 0)
     {
-        eax = (eax - 1u) | 0xffffffe0u;
-        eax = eax + 1u;
+        eax = (uint32_t)param & 0x8000001fu;
+        zf = ((uint32_t)param & 0x8000001fu) == 0u;
     }
-
-    uint32_t edx = edi;
-    if (eax != 0u)
+    else
     {
-        edx = edx - eax + 0x20u;
+        eax = ((((uint32_t)param & 0x8000001fu) - 1u) | 0xffffffe0u) + 1u;
+        zf = (((((uint32_t)param & 0x8000001fu) - 1u) | 0xffffffe0u) + 1u) == 0u;
     }
-
-    uint32_t cur = xi_ld32(self + (8));
-    uint32_t limit = xi_ld32(self + (4));
-
-    uint32_t sum = cur + edx;
-    if ((int32_t)sum >= (int32_t)limit)
+    if (zf)
     {
-        return 0u;
+        edx = param;
     }
-
-    uint32_t base = xi_ld32(self + (0));
-    uint32_t ret = base + cur;
-
-    uint32_t countBytes = edx - edi;
-    uint32_t dwordCount = countBytes >> 2;
-    uint32_t tailCount = countBytes & 3u;
-
-    uint32_t dest = edi + ret;
-
-    for (uint32_t i = 0; i < dwordCount; ++i)
+    else
     {
-        xi_st32(XI_PTR(unsigned char *, dest) + (0), (uint32_t)(0u));
-        dest += 4u;
+        edx = ((uint32_t)param - eax) + 0x20u;
     }
-
-    for (uint32_t i = 0; i < tailCount; ++i)
+    if (((int32_t)((uint32_t)edx + self->f_8)) < ((int32_t)self->f_4))
     {
-        xi_st8(XI_PTR(unsigned char *, dest) + (0), (uint8_t)(0u));
-        dest += 1u;
+        eax = self->f_8;
+        goto L_101bcaf5;
     }
-
-    uint32_t cur_after = xi_ld32(self + (8));
-    xi_st32(self + (8), (uint32_t)(cur_after + edx));
-
-    return ret;
-    return eax;
+    return 0u;
+L_101bcaf5:;
+    t1 = self->f_0;
+    t2 = eax;
+    edi = ((uint32_t)param + (uint32_t)t1) + t2;
+    eax = 0u;
+    ecx = ((uint32_t)edx - (uint32_t)param) >> 2u;
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    ecx = ((uint32_t)edx - (uint32_t)param) & 3u;
+    while (ecx)
+    {
+        *((uint8_t *)edi) = (uint8_t)((uint8_t)((uint8_t)eax));
+        edi = (uint32_t)edi + (0u ? (-1) : 1u);
+        ecx--;
+    }
+    t3 = (uint32_t)edx + self->f_8;
+    self->f_8 = t3;
+    return (uint32_t)t1 + t2;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFiles_ReserveZeroed(a0, a1) TextInputFiles_ReserveZeroed((struct o_101bca40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

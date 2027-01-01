@@ -6,19 +6,17 @@
 
 uint32_t SortConfirmMenu_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
+
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x105781f8u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = KaHelpMes_IsEmpty(XI_CAST(unsigned char *, t1 + 0x20u));
     t3 = (*out_edx);
     if ((uint8_t)t2 == 0u)
@@ -29,17 +27,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     else
     {
         edx = t3;
-        if (xi_ld32(self + (28)) == 0u)
+        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu)) == 0u)
         {
-            eax = xi_ld32(self + (28));
+            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu));
         }
         else
         {
-            eax = xi_ld32(self + (28));
+            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu));
             *out_eax = eax;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x4u;
-            t4 = (CTkHelp_SetHelpString(eax, eax, eax, 1u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            { reg_ecx = (XI_GLOBAL(uint32_t, 0x105781f8u)); t4 = CTkHelp_SetHelpString((*out_eax), (pnx_sp0_src - 0x10u), eax, 1u, &reg_ecx, out_edx); }
             t5 = (*out_edx);
             eax = t4;
             edx = t5;

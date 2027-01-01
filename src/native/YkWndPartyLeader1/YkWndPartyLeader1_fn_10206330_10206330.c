@@ -15,7 +15,7 @@
 extern uintptr_t YkWndPartyMember_menu_prty(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define YkWndPartyMember_menu_prty(sp, ...) (YkWndPartyMember_menu_prty)(__VA_ARGS__)
 #endif
-uintptr_t YkWndPartyLeader1_fn_10206330(struct o_101b4660_2 *self, uint32_t arg, uint32_t ecx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx)
+uintptr_t YkWndPartyLeader1_fn_10206330(void *self, uint32_t arg, uint32_t ecx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
@@ -25,8 +25,8 @@ uintptr_t YkWndPartyLeader1_fn_10206330(struct o_101b4660_2 *self, uint32_t arg,
     {
         *out_eax = (uint32_t)(((uint32_t)eax) + 1);
         *out_ecx = (uintptr_t)self;
-        *out_eax = ((uint32_t)YkWndPartyMember_menu_prty(-4, (uintptr_t)((struct o_101b4660_2 *)(*out_ecx)), 0u, out_ecx, &pnx_callee_edx));
-        return (*out_eax);
+        *out_eax = ((uint32_t)YkWndPartyMember_menu_prty(-4, (uintptr_t)((void *)(*out_ecx)), 0u, out_ecx, &pnx_callee_edx));
+        return (uint32_t)(*out_eax);
     }
     eax = (int32_t)((uint32_t)(((uint32_t)eax) - 1));
     if (((uint32_t)eax) != 0)
@@ -34,15 +34,15 @@ uintptr_t YkWndPartyLeader1_fn_10206330(struct o_101b4660_2 *self, uint32_t arg,
         return (uint32_t)eax;
     }
     arg_0x4 = (uintptr_t)self;
-    eax = (int32_t)((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0;
+    eax = (int32_t)g_106643a8;
     if (eax == 0)
     {
         return eax;
     }
-    eax = (uintptr_t)((struct o_101b4660_2 *)arg_0x4);
-    *out_eax = (uintptr_t)((struct o_101b4660_2 *)eax);
+    eax = (int32_t)arg_0x4;
+    *out_eax = eax;
     *out_ecx = (uintptr_t)self;
-    *out_eax = ((XI_AT(-28) YkWndPartyLeader1_fn_10202d30((uintptr_t)c_10205350, ((struct o_101b4660_2 *)eax), 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edx)), (uint32_t)(*out_eax));
+    *out_eax = ((XI_AT(-28) YkWndPartyLeader1_fn_10202d30((uintptr_t)c_10205350, eax, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edx)), (*out_eax));
     return (*out_eax);
     return eax;
 }
@@ -50,4 +50,4 @@ uintptr_t YkWndPartyLeader1_fn_10206330(struct o_101b4660_2 *self, uint32_t arg,
 #undef YkWndPartyMember_menu_prty
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndPartyLeader1_fn_10206330(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndPartyLeader1_fn_10206330((struct o_101b4660_2 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define YkWndPartyLeader1_fn_10206330(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndPartyLeader1_fn_10206330((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

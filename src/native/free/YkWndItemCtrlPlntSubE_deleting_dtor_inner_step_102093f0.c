@@ -7,12 +7,12 @@ void YkWndItemCtrlPlntSubE_deleting_dtor_inner_step(struct o_102093f0_0 *self, u
 {
     XI_ENTER
     uintptr_t eax;
-    uint32_t **ecx;
+    struct o_102093f0_v2 *ecx;
     uint32_t edx;
-    uint32_t *t1;
+    struct o_100013c0_t3 *t1;
     uintptr_t t2;
     uint32_t t3;
-    self->a_0[0].f_0 = (uintptr_t)c_1033b340;
+    self->f_0 = (uintptr_t)c_1033b340;
     if (g_10664440 == 0)
     {
         eax = in_eax;
@@ -21,19 +21,18 @@ void YkWndItemCtrlPlntSubE_deleting_dtor_inner_step(struct o_102093f0_0 *self, u
     else
     {
         ecx = g_10664440;
-        *out_eax = (uintptr_t)(*ecx);
+        *out_eax = (uintptr_t)ecx->f_0;
         *out_edx = in_edx;
-        t1 = *ecx;
-        t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t1 = ecx->f_0;
+        t2 = XI_CALL_AT(-4, (uintptr_t)t1->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         g_10664440 = 0;
         eax = t2;
         edx = t3;
     }
-    self->a_0[0].f_0 = (uintptr_t)c_10333360;
+    self->f_0 = (uintptr_t)c_10333360;
     *out_edx = edx;
-    CTkObject_dtor();
-    return;
+    *out_eax = CTkObject_dtor();
     return;
 }
 

@@ -6,9 +6,9 @@ uint32_t CMoTaskMng_DrawAll(uint32_t pnx_entry, struct o_10074c30_1 *self, struc
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uint32_t ecx;
@@ -27,48 +27,48 @@ uint32_t CMoTaskMng_DrawAll(uint32_t pnx_entry, struct o_10074c30_1 *self, struc
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10074c4d;
         case 2:
             eax = (uintptr_t)in_eax;
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10074c63;
         case 3:
             eax = (uintptr_t)in_eax;
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10074c6a;
         case 4:
             eax = (uintptr_t)in_eax;
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10074c6d;
         case 5:
             eax = (uintptr_t)in_eax;
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10074c70;
         case 6:
             eax = (uintptr_t)in_eax;
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10074c8d;
         default:
             break;

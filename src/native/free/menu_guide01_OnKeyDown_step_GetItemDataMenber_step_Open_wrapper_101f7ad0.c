@@ -11,13 +11,13 @@ uint32_t menu_guide01_OnKeyDown_step_GetItemDataMenber_step_Open_wrapper(uint32_
     uintptr_t ecx;
     uint32_t t1;
     uintptr_t t2;
-    if ((*(&g_10662e98.f_9f0)) == 0)
+    if (g_10663888 == 0)
     {
         eax = in_eax;
     }
     else
     {
-        ecx = *(&g_10662e98.f_9f0);
+        ecx = g_10663888;
         if (((uint8_t)arg2) == 0u)
         {
             eax = in_eax;

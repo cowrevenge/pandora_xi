@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "LobbyThread_Proc_clear_global_helper_1012ad30.h"
 
-void LobbyThread_Proc_clear_global_helper(void)
+uintptr_t LobbyThread_Proc_clear_global_helper(uintptr_t in_eax)
 {
-    ((struct o_10578175 *)((unsigned char *)&g_10578174.f_0_4 + 1))->f_0_4 = 0;
-    return;
+    g_10578175 = (uint8_t)0u;
+    return in_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LobbyThread_Proc_clear_global_helper(a0) ((uint32_t)(uintptr_t)LobbyThread_Proc_clear_global_helper((uintptr_t)(uintptr_t)(a0)))

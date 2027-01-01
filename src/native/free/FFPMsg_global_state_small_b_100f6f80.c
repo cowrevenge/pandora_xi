@@ -6,7 +6,7 @@ void FFPMsg_global_state_small_b(void)
 {
     if (g_104df908 != 0)
     {
-        ((struct o_100f7020_v1 *)g_104df908)->f_12 = (uint16_t)0;
+        ((struct o_100f6ef0_v0 *)g_104df908)->f_12 = (uint16_t)0;
     }
     return;
 }

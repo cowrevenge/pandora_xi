@@ -4,16 +4,16 @@
 
 uint32_t DmsgText_GetCellData(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
 
-    if ((int32_t)arg3 < (int32_t)xi_ld16(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) * arg2 + 0x40u)))
+    if ((int32_t)arg3 < (int32_t)xi_ld16(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg1 + 0x20u)) * arg2 + 0x40u)))
     {
-        eax = arg1 + xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) * arg2 + 0x40u;
+        eax = arg1 + xi_ld32(XI_PTR(unsigned char *, arg1 + 0x20u)) * arg2 + 0x40u;
         goto L_10257592;
     }
-    edx = xi_ld16(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) * arg2 + 0x40u));
+    edx = xi_ld16(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg1 + 0x20u)) * arg2 + 0x40u));
     *out_edx = edx;
     return 0u;
 L_10257592: ;
@@ -36,5 +36,4 @@ L_1025759d: ;
 L_102575ac: ;
     *out_edx = edx;
     return ecx + 0x1cu;
-    return eax;
 }

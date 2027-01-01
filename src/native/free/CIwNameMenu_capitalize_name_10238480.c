@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CIwNameMenu_capitalize_name_10238480.h"
 
-void CIwNameMenu_capitalize_name(uint8_t *arg1, uintptr_t in_df, uintptr_t in_eax)
+uint32_t CIwNameMenu_capitalize_name(uint8_t *arg1, uintptr_t in_df, uintptr_t in_eax)
 {
     uint32_t af;
     uint32_t cf;
@@ -77,7 +77,7 @@ L_102384aa:;
         goto L_102384aa;
     }
 L_102384bf:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

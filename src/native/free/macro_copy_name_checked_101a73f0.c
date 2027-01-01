@@ -4,9 +4,10 @@
 
 uint32_t macro_copy_name_checked(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t *out_edx)
 {
-unsigned af;
+    uint32_t reg_eax = 0u;
+    unsigned af;
     unsigned cf;
-    uint32_t eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -37,21 +38,21 @@ unsigned af;
             zf = 1u;
             sf = 0u;
             of = 0u;
-            while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+            while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
             if (~ecx - 1u > 0xfu)
             {
                 edx = arg1;
             }
             else
             {
-                xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(eax));
-                xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(eax));
-                xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(eax));
-                xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(eax));
+                xi_st32(XI_PTR(unsigned char *, arg1), (uint32_t)(eax));
+                xi_st32(XI_PTR(unsigned char *, arg1 + 4u), (uint32_t)(eax));
+                xi_st32(XI_PTR(unsigned char *, arg1 + 8u), (uint32_t)(eax));
+                xi_st32(XI_PTR(unsigned char *, arg1 + 0xcu), (uint32_t)(eax));
                 eax = arg2;
                 ecx = arg1;
 L_101a7425: ;
-                t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
+                t1 = xi_ld8(XI_PTR(unsigned char *, eax));
                 xi_st8(XI_PTR(unsigned char *, arg1 + eax - arg2), (uint8_t)((uint8_t)t1));
                 if ((uint8_t)t1 != 0u)
                 {
@@ -64,5 +65,5 @@ L_101a7425: ;
         }
     }
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return reg_eax;
 }

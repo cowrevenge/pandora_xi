@@ -12,10 +12,12 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 uint32_t gcGroupBreakupSet(uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_edi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -62,7 +64,7 @@ L_100e90c9:;
 L_100e90d2:;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((*out_ecx), 0u, 0u, 0u, (*out_ecx), 0u, edx, edx, 0x70u, out_eax, out_ecx, out_edx, 0x70u, 0u, 0u);
+    t1 = gcZoneSendQueSearch((*out_ecx), 0u, 0u, reg_ebp, (*out_ecx), reg_edi, (*out_edx), (*out_edx), 0x70u, &pnx_callee_eax, out_ecx, out_edx, 0x70u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -73,11 +75,10 @@ L_100e90d2:;
     eax = t1;
     ecx = t2;
     edx = t3;
-    ((struct o_10097fd0_v12 *)eax)->f_4_1 = (uint8_t)((uint8_t)arg1);
+    ((struct o_1005e2b0_0 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
     *out_eax = eax;
-    t4 = enQueSet((struct o_100ddd20_0 *)eax, 6u, 0u, &pnx_callee_edx);
+    t4 = enQueSet((struct o_100ddd20_0 *)eax, 6u, 0u, out_edx);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
 }
 
 #undef gcZoneSendQueSearch

@@ -1,18 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007f8b0 */
 #define XI_TYPED
 #include "cmd_lockstyleset_1007f8b0.h"
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "fn_103128b2_103128b2.h"
 
 /* not converted yet: EquipSetMenuSubA_do_player_can_use_item_gate */
 #ifdef XI_JUDGE32
 #include "EquipSetMenuSubA_do_player_can_use_item_gate_101a7df0.h"
 #ifdef XI_STACK
-#define EquipSetMenuSubA_do_player_can_use_item_gate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26, ...) ((uintptr_t)(uint32_t)(EquipSetMenuSubA_do_player_can_use_item_gate)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26)))
+#define EquipSetMenuSubA_do_player_can_use_item_gate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26) ((uintptr_t)(uint32_t)(EquipSetMenuSubA_do_player_can_use_item_gate)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26)))
 #else
-#define EquipSetMenuSubA_do_player_can_use_item_gate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26, ...) ((uintptr_t)(uint32_t)(EquipSetMenuSubA_do_player_can_use_item_gate)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26)))
+#define EquipSetMenuSubA_do_player_can_use_item_gate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26) ((uintptr_t)(uint32_t)(EquipSetMenuSubA_do_player_can_use_item_gate)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26)))
 #endif
 #else
-extern uintptr_t EquipSetMenuSubA_do_player_can_use_item_gate(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+extern uintptr_t EquipSetMenuSubA_do_player_can_use_item_gate(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define EquipSetMenuSubA_do_player_can_use_item_gate(sp, ...) (EquipSetMenuSubA_do_player_can_use_item_gate)(__VA_ARGS__)
 #endif
 /* not converted yet: lockstyle_send_or_error */
@@ -27,27 +28,15 @@ extern uintptr_t EquipSetMenuSubA_do_player_can_use_item_gate(uint32_t, uintptr_
 extern uintptr_t lockstyle_send_or_error(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define lockstyle_send_or_error(sp, ...) (lockstyle_send_or_error)(__VA_ARGS__)
 #endif
-/* not converted yet: YkMyroom_fn_101cc0d0 */
-#ifdef XI_JUDGE32
-#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
-#ifdef XI_STACK
-#define YkMyroom_fn_101cc0d0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkMyroom_fn_101cc0d0)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define YkMyroom_fn_101cc0d0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkMyroom_fn_101cc0d0)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t YkMyroom_fn_101cc0d0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkMyroom_fn_101cc0d0(sp, ...) (YkMyroom_fn_101cc0d0)(__VA_ARGS__)
-#endif
 uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -63,7 +52,7 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t10;
     uint32_t t11;
     uintptr_t t12;
@@ -93,10 +82,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f8c6;
         case 2:
             eax = (*out_eax);
@@ -110,10 +99,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f8d2;
         case 3:
             eax = (*out_eax);
@@ -127,10 +116,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f8e3;
         case 4:
             eax = (*out_eax);
@@ -144,10 +133,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f8ec;
         case 5:
             ecx = (*out_ecx);
@@ -160,10 +149,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f8fe;
         case 6:
             eax = (*out_eax);
@@ -177,10 +166,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f903;
         case 7:
             eax = (*out_eax);
@@ -194,10 +183,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f907;
         case 8:
             eax = (*out_eax);
@@ -211,10 +200,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f915;
         case 9:
             eax = (*out_eax);
@@ -228,10 +217,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f91e;
         case 10:
             eax = (*out_eax);
@@ -245,10 +234,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f936;
         case 11:
             eax = (*out_eax);
@@ -261,10 +250,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f946;
         case 12:
             eax = (*out_eax);
@@ -278,10 +267,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f94b;
         case 13:
             eax = (*out_eax);
@@ -295,10 +284,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f94f;
         case 14:
             eax = (*out_eax);
@@ -312,10 +301,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f963;
         case 15:
             eax = (*out_eax);
@@ -329,10 +318,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f96c;
         case 16:
             eax = (*out_eax);
@@ -346,10 +335,10 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f97f;
         case 17:
             eax = (*out_eax);
@@ -363,17 +352,17 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007f988;
         default:
             break;
     }
 E_1007f8b0:;
     *out_ecx = (uintptr_t)self;
-    t1 = YkMyroom_fn_101cc0d0(-20, (uintptr_t)((void *)(*out_ecx)), 0x46u, 0u, in_eax, in_ebx, in_edx, &pnx_callee_ebx, out_ecx, out_edx);
+    t1 = (uint32_t)(XI_AT(-20) YkMyroom_fn_101cc0d0((uintptr_t)((void *)(*out_ecx)), 0x46u, 0u, in_eax, in_ebx, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -383,13 +372,13 @@ E_1007f8b0:;
     }
     ecx = t2;
 E_1007f8c6:;
-    if (((struct o_10078260_v91 *)g_103551e0)->f_4 != 0)
+    if (((struct o_10078260_v92 *)g_103551e0)->f_4 != 0)
     {
-        edx = ((struct o_10078260_v91 *)g_103551e0)->f_4;
+        edx = ((struct o_10078260_v92 *)g_103551e0)->f_4;
         goto L_1007f8ec;
     }
     eax = g_103551e0;
-    edx = ((struct o_10078260_v91 *)g_103551e0)->f_4;
+    edx = ((struct o_10078260_v92 *)g_103551e0)->f_4;
 E_1007f8d2:;
     *out_eax = eax;
     *out_edx = edx;
@@ -474,7 +463,7 @@ E_1007f91e:;
     *out_edx = edx;
     t8 = ((XI_AT(-16) fn_103128b2(edx, out_ecx)), 0u);
     t9 = (*out_edx);
-    if (((struct o_10078260_v91 *)g_103551e0)->f_8 == 0)
+    if (((struct o_10078260_v92 *)g_103551e0)->f_8 == 0)
     {
         eax = (t8 & 0xffffff00u) | ((uint8_t)(((uint8_t)t8) - 1u));
         ecx = g_103551e0;
@@ -482,7 +471,7 @@ E_1007f91e:;
         goto L_1007f96c;
     }
     eax = (t8 & 0xffffff00u) | ((uint8_t)(((uint8_t)t8) - 1u));
-    esi = ((struct o_10078260_v91 *)g_103551e0)->f_8;
+    esi = ((struct o_10078260_v92 *)g_103551e0)->f_8;
 E_1007f936:;
     edi = (uintptr_t)(&g_103580c0);
     ecx = 5u;
@@ -531,7 +520,7 @@ E_1007f94f:;
     t10 = ((uint32_t)edx & 0xffff0000u) | ((uint8_t)eax);
     *out_eax = eax;
     *out_edx = t10;
-    t11 = ((uint32_t)EquipSetMenuSubA_do_player_can_use_item_gate(-20, 0x0u, t10, 1u, af, cf, in_df, eax, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, in_ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t10, 1u));
+    t11 = ((uint32_t)EquipSetMenuSubA_do_player_can_use_item_gate(-20, 0x0u, t10, 1u, af, cf, in_df, eax, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, in_ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t12 = (*out_edx);
     if (((uint8_t)t11) != 0u)
     {
@@ -549,7 +538,7 @@ E_1007f96c:;
     t13 = ((uint32_t)eax & 0xffff0000u) | ((uint8_t)eax);
     *out_eax = t13;
     *out_edx = edx;
-    t14 = ((uint32_t)EquipSetMenuSubA_do_player_can_use_item_gate(-20, 0x0u, t13, 0u, af, cf, in_df, eax, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, in_ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t13, 0u));
+    t14 = ((uint32_t)EquipSetMenuSubA_do_player_can_use_item_gate(-20, 0x0u, t13, 0u, af, cf, in_df, eax, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, in_ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t15 = (*out_edx);
     if (((uint8_t)t14) != 0u)
     {
@@ -573,7 +562,6 @@ E_1007f988:;
 
 #undef EquipSetMenuSubA_do_player_can_use_item_gate
 #undef lockstyle_send_or_error
-#undef YkMyroom_fn_101cc0d0
 #undef l_4
 #undef l_8
 

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_inner_step_10225410.h"
 
-uint32_t KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_inner_step(uintptr_t param)
+uintptr_t KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_inner_step(uintptr_t param)
 {
     uintptr_t eax = param;
     if (eax == 0)
@@ -16,8 +16,8 @@ uint32_t KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_inner_step(uintptr_t param
         return ((uint32_t)eax) & 0xFFFFFF00u;
     }
     return (((uint32_t)eax) & 0xFFFFFF00u) | 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_inner_step(a0) KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_inner_step((uintptr_t)(uintptr_t)(a0))
+#define KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_inner_step(a0) ((uint32_t)(uintptr_t)KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_inner_step((uintptr_t)(uintptr_t)(a0)))

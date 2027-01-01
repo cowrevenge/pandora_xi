@@ -14,7 +14,7 @@
 extern uintptr_t map_collision_segment_test_step_SegmentHitWithObjects(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define map_collision_segment_test_step_SegmentHitWithObjects(sp, ...) (map_collision_segment_test_step_SegmentHitWithObjects)(__VA_ARGS__)
 #endif
-void VCalibrate2_fn_101815b0(uint32_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, struct o_100ab9a0_2 *arg_0x4, struct o_10003640_1 *arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
+void VCalibrate2_fn_101815b0(uintptr_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, struct o_100ab0f0_2 *arg_0x4, struct x_menu_lnowin *arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,7 +24,7 @@ void VCalibrate2_fn_101815b0(uint32_t in_eax, uintptr_t in_ebx, uint32_t in_edi,
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    map_collision_segment_test_step_SegmentHitWithObjects(0, 0x0u, (uintptr_t)((struct o_101815b0_8 *)(*out_ecx)), (uintptr_t)((struct o_101815b0_8 *)(*out_ecx)), in_eax, in_eax, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, (uintptr_t)arg_0x4, (uintptr_t)arg_0x8, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    ((uint32_t)map_collision_segment_test_step_SegmentHitWithObjects(0, 0x0u, (uintptr_t)((struct o_10168ff0_1 *)(*out_ecx)), (uintptr_t)((struct o_10168ff0_1 *)(*out_ecx)), in_eax, in_eax, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, (uintptr_t)arg_0x4, (uintptr_t)arg_0x8, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
     return;
 }
@@ -32,4 +32,4 @@ void VCalibrate2_fn_101815b0(uint32_t in_eax, uintptr_t in_ebx, uint32_t in_edi,
 #undef map_collision_segment_test_step_SegmentHitWithObjects
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_fn_101815b0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) VCalibrate2_fn_101815b0((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (struct o_100ab9a0_2 *)(uintptr_t)(a6), (struct o_10003640_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define VCalibrate2_fn_101815b0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) VCalibrate2_fn_101815b0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (struct o_100ab0f0_2 *)(uintptr_t)(a6), (struct x_menu_lnowin *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

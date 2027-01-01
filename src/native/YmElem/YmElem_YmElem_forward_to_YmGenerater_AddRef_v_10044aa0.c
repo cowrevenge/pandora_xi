@@ -16,7 +16,7 @@ uintptr_t YmElem_YmElem_forward_to_YmGenerater_AddRef_v(struct o_10044aa0_0 *sel
     ecx = ((struct o_10044aa0_2 *)arg_0x4);
     t1 = ecx->f_14;
     arg_0x4 = (uintptr_t)self;
-    self->a_0[63] = (uintptr_t)t1;
+    self->f_fc = (uintptr_t)t1;
     *out_edx = (uintptr_t)t1;
     YmGenerater_AddRef_v((struct o_10048100_0 *)ecx, (struct o_10048100_1 *)t1, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     return pnx_callee_eax;

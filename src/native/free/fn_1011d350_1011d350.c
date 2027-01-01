@@ -14,7 +14,7 @@
 extern uintptr_t fn_10315210(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_10315210(sp, ...) (fn_10315210)(__VA_ARGS__)
 #endif
-uint32_t fn_1011d350(void *self, uintptr_t arg1, uint32_t in_df, uintptr_t in_edi, uintptr_t *out_ecx)
+uintptr_t fn_1011d350(void *self, uintptr_t arg1, uint32_t in_df, uintptr_t in_edi, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -31,7 +31,7 @@ uint32_t fn_1011d350(void *self, uintptr_t arg1, uint32_t in_df, uintptr_t in_ed
     uint32_t sf;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t zf;
     t1 = ((uint32_t)fn_10315210(-16, 0x0u, (uintptr_t)self, arg1, 0xau, eax, 0u, 0u, 0u, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = (*out_ecx);
@@ -74,10 +74,10 @@ uint32_t fn_1011d350(void *self, uintptr_t arg1, uint32_t in_df, uintptr_t in_ed
     return t3;
 L_1011d370:;
     return (((uint32_t)eax) - (uint32_t)arg1) + 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef fn_10315210
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_1011d350(a0, a1, a2, a3, a4, a5) (XI_SP(a4) fn_1011d350((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))
+#define fn_1011d350(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) fn_1011d350((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))))

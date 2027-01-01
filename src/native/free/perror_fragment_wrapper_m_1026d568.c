@@ -7,15 +7,15 @@ void perror_fragment_wrapper_m(uint32_t pnx_entry, void *self, uint32_t arg1, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uintptr_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_10010020_4 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -35,10 +35,10 @@ void perror_fragment_wrapper_m(uint32_t pnx_entry, void *self, uint32_t arg1, ui
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_c;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026d587;
         case 2:
             eax = (*out_eax);
@@ -54,7 +54,7 @@ void perror_fragment_wrapper_m(uint32_t pnx_entry, void *self, uint32_t arg1, ui
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            loc_8 = l_8;
+            loc_8 = l_8.f_0;
             goto E_1026d59a;
         case 5:
             eax = (*out_eax);
@@ -65,13 +65,12 @@ void perror_fragment_wrapper_m(uint32_t pnx_entry, void *self, uint32_t arg1, ui
         default:
             break;
     }
-E_1026d568:;
-    l_4 = in_ebp;
-    l_8 = (uintptr_t)self;
-    l_c = in_esi;
-    l_8 = 0xccccccccu;
-    l_8 = 0u;
-    l_10 = arg1;
+    l_4.f_0 = in_ebp;
+    l_8.f_0 = (uintptr_t)self;
+    l_c.f_0 = in_esi;
+    l_8.f_0 = 0xccccccccu;
+    l_8.f_0 = 0u;
+    l_10.f_0 = arg1;
     *out_eax = arg1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
@@ -91,7 +90,7 @@ E_1026d587:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = (perror_fragment(0u), 0u);
+    t4 = (uint32_t)perror_fragment(0u);
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     eax = t4;
@@ -100,12 +99,12 @@ E_1026d587:;
 E_1026d58e:;
     if (eax != 0xffffffffu)
     {
-        loc_8 = l_8;
+        loc_8 = l_8.f_0;
     }
     else
     {
     E_1026d593:;
-        l_8 = 0xffffffffu;
+        l_8.f_0 = 0xffffffffu;
         loc_8 = 0xffffffffu;
     }
 E_1026d59a:;
@@ -115,12 +114,12 @@ E_1026d59a:;
     *out_zf = 1u;
     *out_sf = 0u;
     *out_of = 0u;
-    t7 = l_c;
-    (perror_fragment(0u), 0u);
+    t7 = l_c.f_0;
+    perror_fragment(0u);
     esi = t7;
 E_1026d5a8:;
     *out_esi = esi;
-    *out_ebp = l_4;
+    *out_ebp = l_4.f_0;
     return;
 }
 

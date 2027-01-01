@@ -4,7 +4,7 @@
 
 uint32_t atrac3_enc_reset_state(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
@@ -24,18 +24,17 @@ L_102ca8b2: ;
     }
     ecx = ecx + 1u;
 L_102ca8c1: ;
-    xi_st32(XI_PTR(unsigned char *, arg3) + (11612), (uint32_t)(ecx + 1u));
-    xi_st32(XI_PTR(unsigned char *, arg4) + (2916), (uint32_t)(0xffffffffu));
-    if (xi_ld32(XI_PTR(unsigned char *, arg3) + (11620)) != 0u)
+    xi_st32(XI_PTR(unsigned char *, arg3 + 0x2d5cu), (uint32_t)(ecx + 1u));
+    xi_st32(XI_PTR(unsigned char *, arg4 + 0xb64u), (uint32_t)(0xffffffffu));
+    if (xi_ld32(XI_PTR(unsigned char *, arg3 + 0x2d64u)) != 0u)
     {
         t3 = (uint32_t)((int32_t)(eax + (uint8_t)(uint32_t)((int32_t)(eax + 0xffu) >> 0x1fu) + 0xffu) >> 8u);
-        xi_st32(XI_PTR(unsigned char *, arg4) + (2916), (uint32_t)(t3));
+        xi_st32(XI_PTR(unsigned char *, arg4 + 0xb64u), (uint32_t)(t3));
         if ((int32_t)(uint32_t)((int32_t)(eax + (uint8_t)(uint32_t)((int32_t)(eax + 0xffu) >> 0x1fu) + 0xffu) >> 8u) < 1)
         {
-            xi_st32(XI_PTR(unsigned char *, arg4) + (2916), (uint32_t)(1u));
+            xi_st32(XI_PTR(unsigned char *, arg4 + 0xb64u), (uint32_t)(1u));
         }
     }
-    t4 = (uint32_t)((int32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10344dc8u + xi_ld32(XI_PTR(unsigned char *, arg3) + (11612)) * 4u)) * arg1 + ((uint32_t)((int32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10344dc8u + xi_ld32(XI_PTR(unsigned char *, arg3) + (11612)) * 4u)) * arg1) >> 0x1fu) & 0x3ffu)) >> 0xau) - (uint32_t)((int32_t)(uint32_t)((int32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10344dc8u + xi_ld32(XI_PTR(unsigned char *, arg3) + (11612)) * 4u)) * arg1 + ((uint32_t)((int32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10344dc8u + xi_ld32(XI_PTR(unsigned char *, arg3) + (11612)) * 4u)) * arg1) >> 0x1fu) & 0x3ffu)) >> 0xau) >> 0x1fu);
+    t4 = (uint32_t)((int32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10344dc8u + xi_ld32(XI_PTR(unsigned char *, arg3 + 0x2d5cu)) * 4u)) * arg1 + ((uint32_t)((int32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10344dc8u + xi_ld32(XI_PTR(unsigned char *, arg3 + 0x2d5cu)) * 4u)) * arg1) >> 0x1fu) & 0x3ffu)) >> 0xau) - (uint32_t)((int32_t)(uint32_t)((int32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10344dc8u + xi_ld32(XI_PTR(unsigned char *, arg3 + 0x2d5cu)) * 4u)) * arg1 + ((uint32_t)((int32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10344dc8u + xi_ld32(XI_PTR(unsigned char *, arg3 + 0x2d5cu)) * 4u)) * arg1) >> 0x1fu) & 0x3ffu)) >> 0xau) >> 0x1fu);
     return (uint32_t)((int32_t)t4 >> 1u);
-    return eax;
 }

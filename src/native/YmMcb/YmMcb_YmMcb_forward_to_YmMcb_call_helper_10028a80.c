@@ -10,7 +10,7 @@ uintptr_t YmMcb_YmMcb_forward_to_YmMcb_call_helper(uint32_t param_1, uint32_t ed
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     eax = param_1;
-    eax = (Mem_GetPtrMinus0x20((uint32_t)eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    eax = (Mem_GetPtrMinus0x20(eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     arg_0x4 = (uint32_t)eax;
     eax = (XI_AT(-8) YmMcb_YmMcb_call_helper(((void *)(*out_ecx)), (uint32_t)eax, (uint32_t)eax, (uint32_t)(*out_edx), out_edx));
     *out_edx = (uint32_t)(*out_edx);

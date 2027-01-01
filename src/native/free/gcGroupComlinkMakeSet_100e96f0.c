@@ -41,8 +41,8 @@ uint32_t gcGroupComlinkMakeSet(void *self, uintptr_t arg1, uint32_t arg2, uintpt
 L_100e970e:;
     return (uint32_t)eax & 0xffffff00u;
 L_100e9711:;
-    ((struct o_100e96f0_v11 *)eax)->f_5_1 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100e96f0_v11 *)eax)->f_4_1 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100e3570_v170 *)eax)->f_5 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e3570_v170 *)eax)->f_4 = (uint8_t)((uint8_t)arg2);
     *out_eax = eax;
     t4 = enQueSet((struct o_100ddd20_0 *)eax, 6u, 0u, &pnx_callee_edx);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

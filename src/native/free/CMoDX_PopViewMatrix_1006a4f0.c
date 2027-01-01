@@ -1,20 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006a4f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006a4f0 */
+#define XI_TYPED
 #include "CMoDX_PopViewMatrix_1006a4f0.h"
 #include "CMoDX_SetViewMatrix_1006a520.h"
 
-void CMoDX_PopViewMatrix(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
+void CMoDX_PopViewMatrix(struct o_1006a4f0_0 *param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (3748)) != 0) {
-        iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (3748)) + -1;
-        xi_st32(XI_PTR(unsigned char *, param_1) + (3748), (uint32_t)(iVar1));
-        (CMoDX_SetViewMatrix(param_1, iVar1 * 0x40 + 0x910 + param_1, in_eax, &pnx_callee_ecx, out_edx), 0u);
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)param_1;
+    uint32_t eax;
+    uintptr_t t1;
+    if (param_1->f_ea4 != 0u)
+    {
+        eax = param_1->f_ea4;
+        param_1->f_ea4 = (uint32_t)(eax - 1u);
+        t1 = (uintptr_t)(&param_1->a_8d0[(int32_t)eax]);
+        (CMoDX_SetViewMatrix((struct o_1006a480_0 *)param_1, t1, &pnx_callee_eax, &reg_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoDX_PopViewMatrix(a0, a1, a2) CMoDX_PopViewMatrix((struct o_1006a4f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

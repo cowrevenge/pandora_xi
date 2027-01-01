@@ -4,7 +4,7 @@
 
 void CTsZoneMap_InitZBiasPresets(struct o_101781d0_0 *self)
 {
-    *(&g_10631fd0.a_0[0].f_68) = 0u;
+    *((uintptr_t *)&g_10631fd0.a_0[0].p_68) = 0u;
     g_10631f18 = 8u;
     g_1065c4d0 = 0xfu;
     g_10631c88 = 0xfu;
@@ -12,7 +12,7 @@ void CTsZoneMap_InitZBiasPresets(struct o_101781d0_0 *self)
     self->f_3954c = 0x3f800000u;
     if (((struct o_10002be0_v0 *)g_1045666c)->f_920 != 0u)
     {
-        *(&g_10631fd0.a_0[0].f_68) = 0u;
+        *((uintptr_t *)&g_10631fd0.a_0[0].p_68) = 0u;
         g_10631f18 = 1u;
         g_1065c4d0 = 2u;
         g_10631c88 = 2u;

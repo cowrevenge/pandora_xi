@@ -58,10 +58,10 @@ uint32_t gcGmCommandSet(void *self, uintptr_t arg1, uint32_t in_df, uint32_t in_
 L_100e85e9:;
     *out_ecx = ecx;
     *out_edx = edx;
-    ((uint32_t)fn_10312090(esi + 4u, arg1, 0x96u, arg1, (*out_edx), out_edx));
+    fn_10312090(esi + 4u, arg1, 0x96u, arg1, (*out_edx), out_edx);
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
-    ((struct o_100e8580_v12 *)esi)->f_9a_1 = (uint8_t)0u;
+    ((struct o_100e8580_v12 *)esi)->f_9a = (uint8_t)0u;
     edi = esi + 4u;
     eax = 0u;
     ecx = 0xffffffffu;
@@ -75,7 +75,7 @@ L_100e85e9:;
     {
         {
             uint8_t a = (uint8_t)((uint32_t)eax);
-            uint8_t b = ((struct o_10004f10_v259 *)edi)->f_0_1;
+            uint8_t b = *((uint8_t *)edi);
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;

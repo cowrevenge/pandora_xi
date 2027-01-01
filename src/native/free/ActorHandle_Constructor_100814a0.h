@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void ActorHandle_Constructor(struct o_100814a0_0 *param_1);
+uintptr_t ActorHandle_Constructor(struct o_100814a0_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define ActorHandle_Constructor(a0) ActorHandle_Constructor((struct o_100814a0_0 *)(uintptr_t)(a0))
+#define ActorHandle_Constructor(a0) ((uint32_t)(uintptr_t)ActorHandle_Constructor((struct o_100814a0_0 *)(uintptr_t)(a0)))
 #endif

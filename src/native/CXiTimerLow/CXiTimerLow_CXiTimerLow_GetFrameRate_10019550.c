@@ -6,12 +6,12 @@ uint32_t CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct o_10019
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #else
-    uint32_t l_c;
+    struct o_100013c0_t3 l_c;
 #endif
     double d2;
-    uint32_t eax = in_eax;
+    uint32_t eax;
     uint32_t edx;
     uintptr_t t1;
     switch (pnx_entry)
@@ -20,20 +20,19 @@ uint32_t CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct o_10019
             eax = in_eax;
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_c;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            *out_esi = l_c.f_0;
             goto E_10019568;
         case 2:
             eax = in_eax;
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_c;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            *out_esi = l_c.f_0;
             goto E_1001956d;
         default:
             break;
     }
-E_10019550:;
     t1 = XI_CALL_AT(-12, (uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     if ((uint32_t)t1 - self->f_1c != self->f_c)
     {

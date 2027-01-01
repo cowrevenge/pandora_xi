@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CTkMenuMng_GetWinCoefficient640(struct o_10160210_0 *self, float *arg2, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+uintptr_t CTkMenuMng_GetWinCoefficient640(struct o_101601d0_0 *self, float *arg2, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkMenuMng_GetWinCoefficient640(a0, a1, a2, a3, a4, a5, a6) CTkMenuMng_GetWinCoefficient640((struct o_10160210_0 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6))
+#define CTkMenuMng_GetWinCoefficient640(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)CTkMenuMng_GetWinCoefficient640((struct o_101601d0_0 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6)))
 #endif

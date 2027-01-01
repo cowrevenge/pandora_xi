@@ -6,11 +6,12 @@
 
 void sqVtxDuplicate_step_sqVtxCheckFieldSize(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -25,15 +26,16 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    if (xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (20)) != 0u)
+
+    if (xi_ld32(XI_PTR(unsigned char *, arg_0x8 + 0x14u)) != 0u)
     {
         eax = arg_0x8;
         t1 = arg_0x4;
-        xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
-        t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
-        xi_st32(XI_PTR(unsigned char *, t1) + (20), (uint32_t)(t2));
-        arg_0x8 = (uint32_t)(eax + 0x54u);
-        arg_0x4 = (uint32_t)(eax - t1);
+        xi_st32(XI_PTR(unsigned char *, t1), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax))));
+        t2 = xi_ld32(XI_PTR(unsigned char *, eax + 0x14u));
+        xi_st32(XI_PTR(unsigned char *, t1 + 0x14u), (uint32_t)(t2));
+        arg_0x8 = eax + 0x54u;
+        arg_0x4 = eax - t1;
         ecx = eax + 0x54u;
         eax = eax - t1;
         edx = t2;
@@ -44,32 +46,29 @@ L_102a9685: ;
         if (xi_ld32(XI_PTR(unsigned char *, eax + ebp)) != 0u)
         {
             ebx = xi_ld32(XI_PTR(unsigned char *, eax + ebp));
-            if (xi_ld32(XI_PTR(unsigned char *, ebp) + (0)) != ebx)
+            if (xi_ld32(XI_PTR(unsigned char *, ebp)) != ebx)
             {
                 *out_ecx = ecx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                sqVtx_in_file_sqVtx(edi, esi, 0u, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
+                { xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi)); xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebp)); xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebx)); sqVtx_in_file_sqVtx(edi, esi, reg_eax, (pnx_sp0_src - 0x1cu), out_ecx, out_edx); }
                 t4 = (*out_ecx);
                 ecx = t4;
             }
-            t5 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (0));
+            t5 = xi_ld32(XI_PTR(unsigned char *, arg_0x8));
             *out_edx = arg_0x8;
             t6 = arg_0x8;
-            pnx_esp = pnx_sp0_src - 0x0u;
-            (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), ebx, edi, esi, t5, 0u, ebp, edi, edx, esi, (pnx_sp0_src - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), ebx, edi, esi, t5, 0u, reg_ebp, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x24u), out_ecx, out_edx);
             t7 = (*out_edx);
             edx = t7;
         }
         else
         {
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x10u;
-            sqVtx_in_file_sqVtx(edi, esi, 0u, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx);
+            { xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi)); xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebp)); xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebx)); sqVtx_in_file_sqVtx(edi, esi, reg_eax, (pnx_sp0_src - 0x1cu), out_ecx, out_edx); }
             t3 = (*out_edx);
             edx = t3;
         }
         t8 = arg_0x8 + 4u;
-        arg_0x8 = (uint32_t)(t8);
+        arg_0x8 = t8;
         if ((int32_t)(esi + 1u) < 12)
         {
             ecx = t8;
@@ -82,4 +81,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_102a9681: ;
     eax = arg_0x4;
     goto L_102a9685;
+    return;
 }

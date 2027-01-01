@@ -14,7 +14,7 @@ uint32_t mojishadow_wrapper_e(uintptr_t arg5, uint32_t arg1, uintptr_t arg2, uin
     if (arg1 == 1u)
     {
         *out_eax = arg5;
-        t1 = (XI_AT(-8) CTkMenuMng_fn_101614c0((struct o_101614c0_0 *)g_10621900, arg5, 0u, 0u, 0u, arg5, &pnx_callee_edx));
+        t1 = (XI_AT(-8) CTkMenuMng_fn_101614c0((uintptr_t)g_10621900, arg5, 0u, 0u, 0u, arg5, &pnx_callee_edx));
         if (t1 != 0)
         {
             eax = t1;

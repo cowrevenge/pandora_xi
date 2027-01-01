@@ -18,7 +18,16 @@ extern uintptr_t free_crtsetenv_10326b7e(uintptr_t, uintptr_t, uintptr_t, uintpt
 uint32_t free_wtomb_environ_10326637(void *self, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+#ifdef XI_STACK
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#else
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ebp;
     uint32_t ebx;
@@ -50,7 +59,7 @@ uint32_t free_wtomb_environ_10326637(void *self, uintptr_t in_ebx, uintptr_t in_
 L_10326650:;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t1 = XI_CALL_AT(0, (uintptr_t)ebx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 9u, (uintptr_t)ecx, (uintptr_t)1u, (uintptr_t)0u, (uintptr_t)((uint32_t)eax), (uintptr_t)0xffffffffu, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u);
+    t1 = XI_CALL_AT(-20, (uintptr_t)ebx, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 8u, (uintptr_t)1u, (uintptr_t)0u, (uintptr_t)((uint32_t)eax), (uintptr_t)0xffffffffu, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -63,7 +72,11 @@ L_10326650:;
     edx = t3;
     ebp = t1;
     *out_edx = edx;
-    t4 = (uint32_t)(XI_AT(-20) fn_10312fd6(ebp, &pnx_callee_ecx));
+    {
+        l_14.f_0 = in_edi;
+        l_10.f_0 = in_esi;
+        t4 = (uint32_t)(XI_AT(-28) fn_10312fd6(ebp, out_ecx));
+    }
     t5 = (*out_edx);
     if (t4 == 0u)
     {
@@ -78,7 +91,7 @@ L_10326650:;
     loc_4 = t4;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t6 = XI_CALL_AT(-12, (uintptr_t)ebx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 9u, (uintptr_t)ecx, (uintptr_t)1u, (uintptr_t)0u, (uintptr_t)((struct o_100ca9b0_v31 *)esi)->f_0, (uintptr_t)0xffffffffu, (uintptr_t)((uint32_t)eax), (uintptr_t)ebp, (uintptr_t)0u, (uintptr_t)0u);
+    t6 = XI_CALL_AT(-20, (uintptr_t)ebx, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 8u, (uintptr_t)1u, (uintptr_t)0u, (uintptr_t)((struct o_100ca9b0_v33 *)esi)->f_0, (uintptr_t)0xffffffffu, (uintptr_t)((uint32_t)eax), (uintptr_t)ebp, (uintptr_t)0u, (uintptr_t)0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 == 0)
@@ -91,14 +104,17 @@ L_10326650:;
     ecx = t7;
     edx = t8;
     *out_ebx = ebx;
-    ((uint32_t)free_crtsetenv_10326b7e(-36, ecx, loc_4, 0u, eax, in_edi, edx, (uintptr_t)((struct o_100ca9b0_v31 *)esi), out_eax, out_ecx, out_edx));
-    t9 = (uint32_t)(*out_edx);
-    if (((struct o_100ca9b0_v31 *)esi)[1].f_0 != 0u)
     {
-        eax = ((struct o_100ca9b0_v31 *)esi)[1].f_0;
+        l_14.f_0 = in_edi;
+        ((uint32_t)free_crtsetenv_10326b7e(-32, ecx, loc_4, 0u, eax, reg_edi, edx, reg_esi, &pnx_callee_eax, out_ecx, out_edx));
+    }
+    t9 = (uint32_t)(*out_edx);
+    if (((struct o_100ca9b0_v33 *)esi)[1].f_0 != 0u)
+    {
+        eax = ((struct o_100ca9b0_v33 *)esi)[1].f_0;
         ecx = 0u;
         edx = t9;
-        esi = (uintptr_t)((((struct o_100ca9b0_v31 *)esi) + (1)));
+        esi = (uintptr_t)((((struct o_100ca9b0_v33 *)esi) + (1)));
         goto L_10326650;
     }
     edx = t9;
@@ -111,10 +127,12 @@ L_1032669a:;
 L_103266a0:;
     eax = 0xffffffffu;
     goto L_1032669a;
-    return (uint32_t)eax;
+    return 0u;
 }
 
 #undef free_crtsetenv_10326b7e
+#undef l_10
+#undef l_14
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define free_wtomb_environ_10326637(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) free_wtomb_environ_10326637((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

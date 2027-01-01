@@ -6,7 +6,7 @@
 uint32_t CBaseRenderer_StopStreaming_eh_unwind(uint32_t in_ebp, uintptr_t *out_edx)
 {
     uintptr_t self = in_ebp - 0x10u;
-    uint32_t result = (CCritSec_Unlock((uint32_t *)self), 0u);
+    uint32_t result = (CCritSec_Unlock((struct o_100013c0_t3 *)self), 0u);
     *out_edx = (uint32_t)(*out_edx);
     return result;
     return 0u;

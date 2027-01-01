@@ -1,16 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10160650.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10160650 */
+#define XI_TYPED
 #include "CTkMenuMng_fn_10160650_10160650.h"
 
-void CTkMenuMng_fn_10160650(uint32_t *out_ecx, uint32_t *out_edx)
+void CTkMenuMng_fn_10160650(uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))), 0x1cu, 0u);
-      pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))), 0x1bu, 0u);
-      pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))), 0xabu, 1u);
-      return;
-/* COW_LIFTED END */
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    t1 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    XI_CALL((uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t1)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0x1cu, (uintptr_t)0u);
+    t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    XI_CALL((uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t2)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)0x1bu, (uintptr_t)0u);
+    t3 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    XI_CALL((uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t3)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t3)), (uintptr_t)0u, 3u, (uintptr_t)t3, (uintptr_t)0xabu, (uintptr_t)1u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_fn_10160650(a0, a1) CTkMenuMng_fn_10160650((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

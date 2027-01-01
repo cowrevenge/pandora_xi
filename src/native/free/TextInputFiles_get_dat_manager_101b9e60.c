@@ -7,17 +7,22 @@
 struct o_101b9e60_t3 *TextInputFiles_get_dat_manager(void *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    struct o_101b9e60_v1 *eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    struct o_101b9e60_t3 *eax;
     uint32_t edx;
-    struct o_101b9e60_v1 *t1;
+    struct o_101b9e60_t3 *t1;
     uint32_t t2;
     struct o_101b9e60_t3 *t3;
     if (g_10662db4 != 0)
     {
         goto L_101b9e8c;
     }
-    t1 = ((struct o_101b9e60_v1 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0xcu), out_eax, &pnx_callee_ecx, out_edx)));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        *out_edx = in_edx;
+        t1 = ((struct o_101b9e60_t3 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0xcu), &pnx_callee_eax, &reg_ecx, out_edx)));
+    }
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -26,7 +31,7 @@ struct o_101b9e60_t3 *TextInputFiles_get_dat_manager(void *self, uintptr_t in_ed
     eax = t1;
     edx = t2;
     *out_eax = (uintptr_t)eax;
-    t3 = (TextInputFiles_Construct((struct o_101ba180_0 *)eax), (struct o_101b9e60_t3 *)0);
+    t3 = ((struct o_101b9e60_t3 *)TextInputFiles_Construct((struct o_101ba180_0 *)eax));
     g_10662db4 = (uintptr_t)t3;
     return t3;
 L_101b9e84:;
@@ -34,7 +39,6 @@ L_101b9e84:;
     return 0;
 L_101b9e8c:;
     return 0;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

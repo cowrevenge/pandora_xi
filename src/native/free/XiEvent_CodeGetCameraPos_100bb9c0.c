@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "XiEvent_CodeGetCameraPos_100bb9c0.h"
 #include "XiEvent_setwork_100af310.h"
-
-/* not converted yet: camera_manager_get_current_camera */
-#ifdef XI_JUDGE32
 #include "camera_manager_get_current_camera_10015250.h"
-#define camera_manager_get_current_camera(a0) (camera_manager_get_current_camera)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void camera_manager_get_current_camera(uintptr_t *);
-#endif
+
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -21,6 +15,8 @@ void XiEvent_CodeGetCameraPos(struct o_100afee0_0 *self, double *pnx_st, unsigne
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_esi = 0u;
     double d13;
     double d24;
     double d32;
@@ -29,25 +25,25 @@ void XiEvent_CodeGetCameraPos(struct o_100afee0_0 *self, double *pnx_st, unsigne
     uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
-    struct o_100bb9c0_v26 *t10;
+    struct o_100bb9c0_v28 *t10;
     uintptr_t t11;
     uint32_t t12;
     uintptr_t t14;
     uint32_t t15;
     uintptr_t t16;
     uint32_t t17;
-    struct o_100bb9c0_v44 *t18;
+    struct o_100bb9c0_v48 *t18;
     uintptr_t t19;
     struct o_100bb9c0_v8 *t2;
     uint32_t t20;
-    struct o_100bb9c0_v62 *t21;
+    struct o_1008f740_v11156 *t21;
     uintptr_t t22;
     uint32_t t23;
     uintptr_t t25;
     uint32_t t26;
     uintptr_t t27;
     uint32_t t28;
-    struct o_100bb9c0_v80 *t29;
+    struct o_10014390_v724 *t29;
     uintptr_t t3;
     uintptr_t t30;
     uint32_t t31;
@@ -55,7 +51,7 @@ void XiEvent_CodeGetCameraPos(struct o_100afee0_0 *self, double *pnx_st, unsigne
     uint32_t t34;
     uintptr_t t35;
     uint32_t t36;
-    struct o_100bb9c0_v98 *t37;
+    struct o_10014390_v737 *t37;
     uintptr_t t38;
     uint32_t t39;
     uint32_t t4;
@@ -91,12 +87,16 @@ void XiEvent_CodeGetCameraPos(struct o_100afee0_0 *self, double *pnx_st, unsigne
     t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
-    ((XI_AT(-16) XiEvent_setwork(2u, t6, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = (uintptr_t)self;
+        ((XI_AT(-16) XiEvent_setwork(2u, t6, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t8 = (*out_ecx);
     t9 = (uint32_t)(*out_edx);
     *out_ecx = t8;
     *out_edx = t9;
-    t10 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_100bb9c0_v26 *)pnx_callee_eax));
+    t10 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_100bb9c0_v28 *)pnx_callee_eax));
     t11 = (*out_ecx);
     t12 = (uint32_t)(*out_edx);
     *out_edx = t12;
@@ -105,12 +105,16 @@ void XiEvent_CodeGetCameraPos(struct o_100afee0_0 *self, double *pnx_st, unsigne
     t14 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t15 = (uint32_t)(*out_edx);
     *out_edx = t15;
-    ((XI_AT(-16) XiEvent_setwork(6u, t14, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = (uintptr_t)self;
+        ((XI_AT(-16) XiEvent_setwork(6u, t14, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t16 = (*out_ecx);
     t17 = (uint32_t)(*out_edx);
     *out_ecx = t16;
     *out_edx = t17;
-    t18 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_100bb9c0_v44 *)pnx_callee_eax));
+    t18 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_100bb9c0_v48 *)pnx_callee_eax));
     t19 = (*out_ecx);
     t20 = (uint32_t)(*out_edx);
     eax = (uintptr_t)t18;
@@ -122,14 +126,18 @@ L_100bba51:;
     xi_fpush(pnx_st, pnx_top, x0);
     t40 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t41 = (uint32_t)(*out_edx);
-    ((XI_AT(-16) XiEvent_setwork(4u, t40, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = (uintptr_t)self;
+        ((XI_AT(-16) XiEvent_setwork(4u, t40, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 8u));
 L_100bba68:;
     return;
 L_100bba1b:;
     *out_ecx = ecx;
     *out_edx = edx;
-    t21 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_100bb9c0_v62 *)pnx_callee_eax));
+    t21 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_1008f740_v11156 *)pnx_callee_eax));
     t22 = (*out_ecx);
     t23 = (uint32_t)(*out_edx);
     *out_edx = t23;
@@ -138,12 +146,16 @@ L_100bba1b:;
     t25 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t26 = (uint32_t)(*out_edx);
     *out_edx = t26;
-    ((XI_AT(-16) XiEvent_setwork(2u, t25, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = (uintptr_t)self;
+        ((XI_AT(-16) XiEvent_setwork(2u, t25, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t27 = (*out_ecx);
     t28 = (uint32_t)(*out_edx);
     *out_ecx = t27;
     *out_edx = t28;
-    t29 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_100bb9c0_v80 *)pnx_callee_eax));
+    t29 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_10014390_v724 *)pnx_callee_eax));
     t30 = (*out_ecx);
     t31 = (uint32_t)(*out_edx);
     *out_edx = t31;
@@ -152,12 +164,16 @@ L_100bba1b:;
     t33 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t34 = (uint32_t)(*out_edx);
     *out_edx = t34;
-    ((XI_AT(-16) XiEvent_setwork(6u, t33, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = (uintptr_t)self;
+        ((XI_AT(-16) XiEvent_setwork(6u, t33, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t35 = (*out_ecx);
     t36 = (uint32_t)(*out_edx);
     *out_ecx = t35;
     *out_edx = t36;
-    t37 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_100bb9c0_v98 *)pnx_callee_eax));
+    t37 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_10014390_v737 *)pnx_callee_eax));
     t38 = (*out_ecx);
     t39 = (uint32_t)(*out_edx);
     eax = (uintptr_t)t37;
@@ -165,9 +181,9 @@ L_100bba1b:;
     edx = t39;
     x0 = (double)t37->f_4c;
     goto L_100bba51;
+    return;
 }
 
-#undef camera_manager_get_current_camera
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

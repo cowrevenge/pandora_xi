@@ -1,26 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10282370.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10282370 */
+#define XI_TYPED
 #include "sqgxZTest_10282370.h"
 
-void sqgxZTest(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqgxZTest(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
-*out_ecx = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_1 != (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2280))) {
-        xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2280), (uint32_t)(param_1));
-        XI_GLOBAL(uint32_t, 0x109a2618u) = (uint32_t)(1);
-;
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2280)) != 0) {
-          pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), 7u, 1u);
-          return;
-        }
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), 7u, 0u);
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    if (param_1 == ((struct o_1024d2e0_v104 *)g_1099d200)->f_8e8)
+    {
+        goto L_102823c0;
+    }
+    eax = g_1099d200;
+    ((struct o_1024d2e0_v104 *)eax)->f_8e8 = param_1;
+    t1 = g_1099d200;
+    g_109a2618 = 1u;
+    if (((struct o_1024d2e0_v104 *)t1)->f_8e8 == 0)
+    {
+        eax = *(&g_10669158.f_2c4);
+        ecx = ((struct o_1024d2e0_v104 *)t1)->f_8e8;
+        goto L_102823b3;
+    }
+    eax = *(&g_10669158.f_2c4);
+    XI_CALL((uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)eax)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)eax)), (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)7u, (uintptr_t)1u);
+    return;
+L_102823b3:;
+    XI_CALL((uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)eax)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)7u, (uintptr_t)0u);
+L_102823c0:;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqgxZTest(a0, a1, a2, a3) sqgxZTest((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

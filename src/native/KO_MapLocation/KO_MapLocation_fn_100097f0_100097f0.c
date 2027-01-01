@@ -3,15 +3,15 @@
 #include "KO_MapLocation_fn_100097f0_100097f0.h"
 #include "CTkMouse_fn_101245c0_101245c0.h"
 
-uintptr_t KO_MapLocation_fn_100097f0(uint32_t pnx_entry, struct o_100097f0_1 *self, uintptr_t arg1, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_100097f0_1 *machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t KO_MapLocation_fn_100097f0(uint32_t pnx_entry, struct o_100097f0_1 *self, uintptr_t arg1, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_100097f0_1 *machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -34,49 +34,49 @@ uintptr_t KO_MapLocation_fn_100097f0(uint32_t pnx_entry, struct o_100097f0_1 *se
             self = ((struct o_100097f0_1 *)(*out_ecx));
             in_edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100097fd;
         case 2:
             self = ((struct o_100097f0_1 *)(*out_ecx));
             in_edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10009808;
         case 3:
             eax = (*out_eax);
             self = ((struct o_100097f0_1 *)(*out_ecx));
             in_edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000980f;
         case 4:
             eax = (*out_eax);
             self = ((struct o_100097f0_1 *)(*out_ecx));
             in_edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10009813;
         case 5:
             ecx = (uintptr_t)((struct o_100097f0_1 *)(*out_ecx));
             in_edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000981a;
         case 6:
             eax = (*out_eax);
@@ -84,10 +84,10 @@ uintptr_t KO_MapLocation_fn_100097f0(uint32_t pnx_entry, struct o_100097f0_1 *se
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10009828;
         case 7:
             eax = (*out_eax);
@@ -95,30 +95,30 @@ uintptr_t KO_MapLocation_fn_100097f0(uint32_t pnx_entry, struct o_100097f0_1 *se
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10009833;
         case 8:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100097f0_1 *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10009846;
         case 9:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100097f0_1 *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000984d;
         default:
             break;
@@ -207,7 +207,7 @@ E_10009813:;
 L_1000981a:;
 E_1000981a:;
     *out_edx = in_edx;
-    t2 = *(&g_104e1958.a_0[0].f_3f4);
+    t2 = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
     t3 = (CTkMouse_fn_101245c0((struct o_101245c0_0 *)t2, out_eax), (uint32_t)(*out_eax));
     t4 = (uintptr_t)((struct o_100097f0_1 *)(*out_ecx));
     t5 = (*out_edx);
@@ -221,4 +221,4 @@ E_1000981a:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KO_MapLocation_fn_100097f0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) KO_MapLocation_fn_100097f0(((a0) == 0x100097fdu ? 1u : (a0) == 0x10009808u ? 2u : (a0) == 0x1000980fu ? 3u : (a0) == 0x10009813u ? 4u : (a0) == 0x1000981au ? 5u : (a0) == 0x10009828u ? 6u : (a0) == 0x10009833u ? 7u : (a0) == 0x10009846u ? 8u : (a0) == 0x1000984du ? 9u : 0u), (struct o_100097f0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (struct o_100097f0_1 *)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define KO_MapLocation_fn_100097f0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) KO_MapLocation_fn_100097f0(((a0) == 0x100097fdu ? 1u : (a0) == 0x10009808u ? 2u : (a0) == 0x1000980fu ? 3u : (a0) == 0x10009813u ? 4u : (a0) == 0x1000981au ? 5u : (a0) == 0x10009828u ? 6u : (a0) == 0x10009833u ? 7u : (a0) == 0x10009846u ? 8u : (a0) == 0x1000984du ? 9u : 0u), (struct o_100097f0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (struct o_100097f0_1 *)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

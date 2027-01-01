@@ -4,7 +4,7 @@
 
 uintptr_t YmResource_fn_100ac2f0(void *self, uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_ecx)
 {
-    uintptr_t new_ecx = (uintptr_t)(((void *)((unsigned char *)self - 196)));
+    uintptr_t new_ecx = (uintptr_t)(((void *)((unsigned char *)self - XI_BY(196, 268))));
     *out_ecx = new_ecx;
     return (uintptr_t)(&g_1032f910);
     return eax;

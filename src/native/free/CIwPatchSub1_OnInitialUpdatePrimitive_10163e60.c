@@ -2,15 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwPatchSub1_OnInitialUpdatePrimitive_10163e60.h"
 
-void CIwPatchSub1_OnInitialUpdatePrimitive(uint32_t param_1)
+uint32_t CIwPatchSub1_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t reg_edx = 0u;
+    uint32_t t1;
 
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (133), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (134), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (132), (uint8_t)(0));
-      return;
-/* COW_LIFTED END */
+    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x85u), (uint8_t)(0u));
+    t1 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
+    xi_st8(XI_PTR(unsigned char *, t1 + 0x86u), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x84u), (uint8_t)(0u));
+    reg_edx = t1;
+    return in_eax & 0xffffff00u;
 }

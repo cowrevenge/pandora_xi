@@ -1,21 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ecf50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ecf50 */
+#define XI_TYPED
 #include "LootPointClear_100ecf50.h"
 
-void LootPointClear(uint32_t param_1)
+uint32_t LootPointClear(uintptr_t param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    iVar2 = 3;
-      iVar1 = (param_1 & 0xff) * 2 + 0x5810;
-      do {
-        iVar2 = iVar2 + -1;
-        xi_st16(XI_PTR(unsigned char *, iVar1 + (XI_GLOBAL(uint32_t, 0x104dfd98u))), (uint16_t)(0));
-        iVar1 = iVar1 + 0x70;
-      } while (iVar2 != 0);
-      return;
-/* COW_LIFTED END */
+    uint32_t eax;
+    uint32_t ecx;
+    eax = (((uint8_t)param_1) * 2u) + 0x5810u;
+    ecx = 3u;
+L_100ecf65:;
+    *(uint16_t *)&((struct o_10014220_v6 *)g_104dfd98)->a_0[(int32_t)eax] = (uint16_t)0u;
+    if (ecx != 1u)
+    {
+        eax = eax + 0x70u;
+        ecx = ecx - 1u;
+        goto L_100ecf65;
+    }
+    eax = eax + 0x70u;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LootPointClear(a0) LootPointClear((uintptr_t)(uintptr_t)(a0))

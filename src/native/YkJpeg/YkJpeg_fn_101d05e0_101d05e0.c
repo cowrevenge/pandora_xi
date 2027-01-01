@@ -18,13 +18,40 @@ extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_
 void YkJpeg_fn_101d05e0(uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = ((XI_AT(-4) YkGetYear(out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
-    *out_eax = ((uint32_t)fn_10312031(-12, 0x0u, (*out_ecx), (uintptr_t)((&g_10662e98.f_e0)), (uintptr_t)(&g_1037e878), (uintptr_t)(&g_1037e878), (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)((&g_10662e98.f_e0)), (uintptr_t)(&g_1037e878)));
-    *out_eax = (uintptr_t)((&g_10662e98.f_e0));
-    return;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    *out_edx = in_edx;
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = self;
+        t1 = ((XI_AT(-4) YkGetYear(&pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    }
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    {
+        pnx_callee_eax = (*out_eax);
+        ((uint32_t)fn_10312031(-12, 0x0u, (*out_ecx), (uintptr_t)(&g_10662f78), (uintptr_t)(&g_1037e878), reg_ebp, (*out_edx), reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10662f78), (uintptr_t)(&g_1037e878)));
+    }
+    {
+        *out_eax = (uintptr_t)(&g_10662f78);
+        return;
+    }
 }
 
 #undef fn_10312031

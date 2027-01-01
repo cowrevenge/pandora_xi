@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void KaListBox_fn_10233fd0(struct o_10233f90_0 *self, uint32_t in_eax, uint32_t arg_0x4);
+uint32_t KaListBox_fn_10233fd0(struct o_10233f90_0 *self, uint32_t in_eax, uint32_t arg_0x4);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define KaListBox_fn_10233fd0(a0, a1, a2, a3) KaListBox_fn_10233fd0((struct o_10233f90_0 *)(uintptr_t)(a0), (a1), (a3))
 #endif

@@ -8,9 +8,8 @@
 
 void KzObject_GetColliObjPos(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -35,23 +34,23 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (xi_ld32(self + (4)) == 0u)
+
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uint32_t)(uintptr_t)(self);
         edx = in_edx;
         goto L_1003430b;
     }
-    eax = xi_ld32(self + (4));
+    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (YmResourceFile_fn_10072fb0(eax, out_eax), (*out_eax));
+    { pnx_callee_eax = (*out_eax); t1 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), pnx_callee_eax); }
     t2 = (*out_edx);
-    t3 = xi_ld16(XI_PTR(unsigned char *, t1) + (50)) * 0x40u + 0x40u;
-    t4 = xi_ld16(XI_PTR(unsigned char *, t1) + (50));
-    t5 = Mem_AllocObject(XI_CAST(unsigned char *, t3), t3, 2u, t2, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = xi_ld16(XI_PTR(unsigned char *, t1 + 0x32u)) * 0x40u + 0x40u;
+    t4 = xi_ld16(XI_PTR(unsigned char *, t1 + 0x32u));
+    t5 = Mem_AllocObject(XI_CAST(unsigned char *, t3), t3, 2u, t2, (pnx_sp0_src - 0x14u), out_ecx, out_edx);
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    xi_st32(self + (8), (uint32_t)(t5));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u), (uint32_t)(t5));
     if (t5 == 0u)
     {
         ecx = t6;
@@ -63,7 +62,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t7;
     edi = t4;
     t8 = (eax + 0xfu & 0xffffff00u) | (eax + 0xfu & 0xf0u);
-    xi_st32(self + (12), (uint32_t)(t8));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu), (uint32_t)(t8));
     if ((int32_t)edi <= 0)
     {
         eax = t8;
@@ -76,9 +75,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_100342e7: ;
         *out_eax = eax;
         *out_edx = edx;
-        t9 = xi_ld32(self + (12));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t10 = (matrix44_set_identity(XI_CAST(uint32_t *, ebx + t9)), 0u);
+        t9 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu));
+        t10 = matrix44_set_identity(XI_CAST(uint32_t *, ebx + t9));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         if (ebp != 1u)
@@ -93,38 +91,35 @@ L_100342e7: ;
         ecx = t11;
         edx = t12;
     }
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t13 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), edi, 2u, edx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), edi, 2u, edx, (pnx_sp0_src - 0x14u), out_ecx, out_edx);
     t14 = (*out_ecx);
     t15 = (*out_edx);
-    xi_st32(self + (20), (uint32_t)(t13));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t)(t13));
     if (t13 != 0u) goto L_1003432b;
     ecx = t14;
     edx = t15;
 L_1003430b: ;
-    if (xi_ld32(self + (8)) == 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) == 0u)
     {
-        eax = xi_ld32(self + (8));
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
     }
     else
     {
-        eax = xi_ld32(self + (8));
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t16 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax);
+        t16 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_sp0_src - 0x10u), eax);
         t17 = (*out_ecx);
         t18 = (*out_edx);
         eax = t16;
         ecx = t17;
         edx = t18;
     }
-    if (xi_ld32(self + (20)) != 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
     {
-        esi = xi_ld32(self + (20));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), esi, (pnx_esp - 0x8u), esi), 0u);
+        esi = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
+        YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_sp0_src - 0x10u), esi);
     }
 L_1003432b: ;
     return;

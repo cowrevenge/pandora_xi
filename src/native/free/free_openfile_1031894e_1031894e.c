@@ -18,20 +18,21 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -55,13 +56,13 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             in_edx = (*out_edx);
             esi = machine_esi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1031896d;
         case 2:
             eax = (*out_eax);
@@ -69,13 +70,13 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             in_edx = (*out_edx);
             esi = machine_esi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318971;
         case 3:
             eax = (*out_eax);
@@ -83,13 +84,13 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             edx = (*out_edx);
             esi = machine_esi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318979;
         case 4:
             eax = (*out_eax);
@@ -97,13 +98,13 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             edx = (*out_edx);
             esi = machine_esi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318980;
         case 5:
             eax = (*out_eax);
@@ -111,13 +112,13 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             edx = (*out_edx);
             esi = machine_esi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318987;
         case 6:
             eax = (*out_eax);
@@ -125,13 +126,13 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             edx = (*out_edx);
             esi = machine_esi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1031898c;
         case 7:
             eax = (*out_eax);
@@ -139,13 +140,13 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             edx = (*out_edx);
             esi = machine_esi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1031898f;
         case 8:
             eax = (*out_eax);
@@ -154,15 +155,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318992;
         case 9:
             eax = (*out_eax);
@@ -171,15 +172,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1031899e;
         case 10:
             eax = (*out_eax);
@@ -188,15 +189,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189a6;
         case 11:
             eax = (*out_eax);
@@ -205,15 +206,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189ae;
         case 12:
             eax = (*out_eax);
@@ -222,15 +223,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189b0;
         case 13:
             eax = (*out_eax);
@@ -239,15 +240,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189b5;
         case 14:
             eax = (*out_eax);
@@ -256,15 +257,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189ba;
         case 15:
             eax = (*out_eax);
@@ -273,15 +274,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189bf;
         case 16:
             eax = (*out_eax);
@@ -290,15 +291,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189c6;
         case 17:
             eax = (*out_eax);
@@ -307,15 +308,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189cf;
         case 18:
             eax = (*out_eax);
@@ -324,15 +325,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189db;
         case 19:
             eax = (*out_eax);
@@ -341,15 +342,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189e4;
         case 20:
             eax = (*out_eax);
@@ -358,15 +359,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189f0;
         case 21:
             eax = (*out_eax);
@@ -375,15 +376,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189f5;
         case 22:
             eax = (*out_eax);
@@ -392,15 +393,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189fa;
         case 23:
             eax = (*out_eax);
@@ -409,15 +410,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_103189ff;
         case 24:
             eax = (*out_eax);
@@ -426,15 +427,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a10;
         case 25:
             ecx = (*out_ecx);
@@ -442,15 +443,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a19;
         case 26:
             eax = (*out_eax);
@@ -459,15 +460,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a20;
         case 27:
             eax = (*out_eax);
@@ -476,15 +477,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a25;
         case 28:
             eax = (*out_eax);
@@ -493,15 +494,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a28;
         case 29:
             eax = (*out_eax);
@@ -510,15 +511,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a2d;
         case 30:
             eax = (*out_eax);
@@ -527,15 +528,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a32;
         case 31:
             eax = (*out_eax);
@@ -544,15 +545,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a37;
         case 32:
             eax = (*out_eax);
@@ -561,15 +562,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a3f;
         case 33:
             eax = (*out_eax);
@@ -578,15 +579,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a44;
         case 34:
             eax = (*out_eax);
@@ -595,15 +596,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a56;
         case 35:
             eax = (*out_eax);
@@ -612,15 +613,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a5b;
         case 36:
             eax = (*out_eax);
@@ -629,15 +630,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a6d;
         case 37:
             eax = (*out_eax);
@@ -646,15 +647,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a72;
         case 38:
             eax = (*out_eax);
@@ -663,15 +664,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a79;
         case 39:
             eax = (*out_eax);
@@ -680,15 +681,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a81;
         case 40:
             eax = (*out_eax);
@@ -697,15 +698,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a92;
         case 41:
             eax = (*out_eax);
@@ -714,15 +715,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a9b;
         case 42:
             eax = (*out_eax);
@@ -731,15 +732,15 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318a9f;
         case 43:
             eax = (*out_eax);
@@ -748,20 +749,19 @@ uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, 
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             zf = in_zf;
-            in_edi = l_18;
-            in_esi = l_14;
-            in_ebx = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            in_ebx = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_10318ab9;
         default:
             break;
     }
-E_1031894e:;
     if (arg2->f_0 == 0x61u)
     {
         eax = ((uint32_t)in_eax & 0xffffff00u) | arg2->f_0;
@@ -794,13 +794,13 @@ E_1031898f:;
     loc_c = 0u;
 L_10318992:;
 E_10318992:;
-    if (((struct o_10004f10_v366 *)edi)[1].f_0 == 0u)
+    if (((struct o_10004f10_v370 *)edi)[1].f_0 == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v366 *)edi)[1].f_0;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v370 *)edi)[1].f_0;
         goto L_10318a81;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v366 *)edi)[1].f_0;
-    edi = (uintptr_t)((((struct o_10004f10_v366 *)edi) + (1)));
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v370 *)edi)[1].f_0;
+    edi = (uintptr_t)((((struct o_10004f10_v370 *)edi) + (1)));
 E_1031899e:;
     if (edx == 0)
     {
@@ -979,7 +979,10 @@ E_10318a79:;
 L_10318a81:;
 E_10318a81:;
     *out_eax = eax;
-    t1 = free_sopen_10315ed6(-44, 0x0u, 0x1a4u, (*out_ecx), arg1, in_ebx, edi, edx, esi, in_sf, in_ebx, edi, esi, arg1, 0u, arg3, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, (*out_ecx), 0u, 0x1a4u);
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = free_sopen_10315ed6(-44, 0x0u, 0x1a4u, ecx, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_sf, (*out_ebx), (*out_edi), (*out_esi), arg1, (uint32_t)arg1 >> 24, arg3, (uint32_t)arg3 >> 24, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uint32_t)arg1 >> 24, ecx, (uint32_t)arg3 >> 24, 0x1a4u);
+    }
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
@@ -1011,7 +1014,7 @@ E_10318a9f:;
     arg4->f_10 = ecx;
     eax = (uintptr_t)arg4;
     goto L_10318ab9;
-    return eax;
+    return 0u;
 }
 
 #undef free_sopen_10315ed6

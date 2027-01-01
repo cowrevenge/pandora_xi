@@ -4,11 +4,11 @@
 
 uintptr_t YkWindows_GetEntryFieldA(uint32_t param)
 {
-    if (((struct o_106637a8 *)&g_10662e98.f_910)->f_0_1 == 0u)
+    if (g_106637a8.f_0_1 == 0u)
     {
         return 0u;
     }
-    return ((struct o_106637ac *)&g_10662e98.a_914[0])->a_0[(int32_t)param].f_0;
+    return g_106637ac.a_0[(int32_t)param].f_0;
     return 0u;
 }
 

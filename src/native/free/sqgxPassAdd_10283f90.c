@@ -1,19 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10283f90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10283f90 */
+#define XI_TYPED
 #include "sqgxPassAdd_10283f90.h"
 
-void sqgxPassAdd(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t sqgxPassAdd(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_1 != 0) {
-        xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (744), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (744)) + param_1));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), 0x2fu, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (744))));
-        XI_GLOBAL(uint32_t, 0x109a2730u) = (uint32_t)(1);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t reg_eax = in_eax;
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    if (param_1 == 0)
+    {
+        eax = in_eax;
+    }
+    else
+    {
+        t1 = (uint32_t)param_1 + (uint32_t)((struct o_1024d2e0_v104 *)g_1099d200)->f_2e8;
+        ((struct o_1024d2e0_v104 *)g_1099d200)->f_2e8 = t1;
+        t2 = ((struct o_1024d2e0_v104 *)g_1099d200)->f_2e8;
+        reg_eax = *(&g_10669158.f_2c4);
+        t3 = *(&g_10669158.f_2c4);
+        t4 = XI_CALL((uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)t3)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t3)), (uintptr_t)0u, 3u, (uintptr_t)t3, (uintptr_t)0x2fu, (uintptr_t)t2);
+        eax = t4;
+        g_109a2730.a_0[0].f_0_4 = 1u;
+    }
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqgxPassAdd(a0, a1, a2, a3) ((uint32_t)(uintptr_t)sqgxPassAdd((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

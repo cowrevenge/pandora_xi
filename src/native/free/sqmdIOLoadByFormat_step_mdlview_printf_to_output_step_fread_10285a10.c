@@ -16,7 +16,7 @@
 extern uintptr_t sqIOSwapBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqIOSwapBytes(sp, ...) (sqIOSwapBytes)(__VA_ARGS__)
 #endif
-uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(void *self, struct o_10285a10_1 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(uintptr_t self, struct o_10285a10_1 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -28,7 +28,7 @@ uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(void *self,
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
-    *out_ecx = (uintptr_t)self;
+    *out_ecx = self;
     t1 = ((XI_AT(-24) fn_103121bf((uintptr_t)arg1, 1u, 0x10u, arg2, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (uintptr_t)((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
@@ -51,7 +51,7 @@ uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(void *self,
         eax = t4;
         edx = t5;
         *out_eax = eax;
-        t6 = sqIOSwapBytes(-20, (uintptr_t)((void *)(*out_ecx)), 4u, 4u, 1u, (uintptr_t)(&arg1->a_4[0]), 1u, out_eax, out_ecx, out_edx);
+        t6 = sqIOSwapBytes(-20, (uintptr_t)((void *)(*out_ecx)), 4u, 4u, 1u, (uintptr_t)(&arg1->f_4), 1u, out_eax, out_ecx, out_edx);
         eax = t6;
     }
     if (arg1->f_0 != 0x44u)
@@ -81,4 +81,4 @@ L_10285a61:;
 #undef sqIOSwapBytes
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread((void *)(uintptr_t)(a0), (struct o_10285a10_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread((uintptr_t)(uintptr_t)(a0), (struct o_10285a10_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -14,16 +14,19 @@
 extern void free_mtdeletelocks_1031cfaa(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define free_mtdeletelocks_1031cfaa(sp, ...) (free_mtdeletelocks_1031cfaa)(__VA_ARGS__)
 #endif
-uintptr_t free_mtterm_1031a01c(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t free_mtterm_1031a01c(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    (free_mtdeletelocks_1031cfaa(-4, (uintptr_t)self, 0u, in_edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    (free_mtdeletelocks_1031cfaa(-4, (uintptr_t)self, reg_edi, in_edx, reg_esi, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
     t1 = (uint32_t)(*out_ecx);
     t2 = (uint32_t)(*out_edx);
     if (g_103d0900 != 0xffffffffu)
@@ -31,13 +34,13 @@ uintptr_t free_mtterm_1031a01c(void *self, uintptr_t in_edx, uintptr_t *out_ecx,
         eax = g_103d0900;
         ecx = t1;
         edx = t2;
-        XI_CALL_AT(0, (uintptr_t)g_103290c8, 0x10u, ((uintptr_t)ecx), (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
+        XI_CALL_AT(0, (uintptr_t)g_103290c8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)eax);
         g_103d0900 = 0xffffffffu;
     }
-    return eax;
+    return reg_eax;
 }
 
 #undef free_mtdeletelocks_1031cfaa
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_mtterm_1031a01c(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) free_mtterm_1031a01c((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))
+#define free_mtterm_1031a01c(a0, a1, a2, a3, a4) (XI_SP(a2) free_mtterm_1031a01c((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

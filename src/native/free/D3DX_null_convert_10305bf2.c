@@ -4,8 +4,7 @@
 
 uint32_t D3DX_null_convert(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x14, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax = 0u;
+    uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -18,10 +17,11 @@ uint32_t eax = 0u;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (32));
+
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x20u));
     t2 = arg_0x14;
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (92));
-    arg_0x4 = (uint32_t)(t1);
+    t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x5cu));
+    arg_0x4 = t1;
     if ((int32_t)(t2 - 1u) < 0)
     {
         eax = t2 - 1u;
@@ -42,18 +42,18 @@ L_10305c1c: ;
 L_10305c23: ;
         if (ebx == 0u)
         {
-            eax = esi + xi_ld32(XI_PTR(unsigned char *, edx) + (0));
+            eax = esi + xi_ld32(XI_PTR(unsigned char *, edx));
         }
         else
         {
-            eax = esi + xi_ld32(XI_PTR(unsigned char *, edx) + (0));
+            eax = esi + xi_ld32(XI_PTR(unsigned char *, edx));
             ecx = xi_ld32(XI_PTR(unsigned char *, edi + xi_ld32(XI_PTR(unsigned char *, arg2 + esi * 4u))));
-            arg_0x14 = (uint32_t)(ebx);
+            arg_0x14 = ebx;
 L_10305c37: ;
-            t4 = xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
-            xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)((uint8_t)t4));
+            t4 = xi_ld8(XI_PTR(unsigned char *, ecx));
+            xi_st8(XI_PTR(unsigned char *, eax), (uint8_t)((uint8_t)t4));
             t5 = arg_0x4;
-            arg_0x14 = (uint32_t)(arg_0x14 - 1u);
+            arg_0x14 = arg_0x14 - 1u;
             if (arg_0x14 != 1u)
             {
                 eax = eax + t5;
@@ -80,5 +80,5 @@ L_10305c4d: ;
         edx = edx + 4u;
     }
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }

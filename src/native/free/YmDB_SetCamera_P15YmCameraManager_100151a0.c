@@ -31,78 +31,85 @@ void YmDB_SetCamera_P15YmCameraManager(struct o_100151a0_0 *self, uintptr_t arg1
     XI_ENTER
 #ifdef XI_STACK
 #define l_50 (*(uint32_t *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(uint32_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(uint32_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(uint32_t *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(uint32_t *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uint32_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_50;
-    uint32_t l_4c;
-    uint32_t l_48;
-    uint32_t l_44;
-    uint32_t l_40;
-    uint32_t l_3c;
-    uint32_t l_38;
-    uint32_t l_34;
-    uint32_t l_30;
-    uint32_t l_2c;
-    uint32_t l_28;
-    uint32_t l_24;
-    uint32_t l_20;
-    uint32_t l_1c;
-    uint32_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4c;
+    struct o_100013c0_t3 l_48;
+    struct o_100013c0_t3 l_44;
+    struct o_100013c0_t3 l_40;
+    struct o_100013c0_t3 l_3c;
+    struct o_100013c0_t3 l_38;
+    struct o_100013c0_t3 l_34;
+    struct o_100013c0_t3 l_30;
+    struct o_100013c0_t3 l_2c;
+    struct o_100013c0_t3 l_28;
+    struct o_100013c0_t3 l_24;
+    struct o_100013c0_t3 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t ecx;
-    uintptr_t edi = in_edi;
-    uintptr_t esi = in_esi;
-    struct o_10001e70_v183 *t1;
-    uint32_t t2;
-    l_4 = in_ebx;
-    l_8 = in_ebp;
-    l_c = in_esi;
-    l_10 = in_edi;
+    uintptr_t edi;
+    uintptr_t esi;
+    struct o_10001e70_v187 *t1;
+    uintptr_t t2;
+    l_4.f_0 = in_ebx;
+    l_8.f_0 = in_ebp;
+    l_c.f_0 = in_esi;
+    l_10.f_0 = in_edi;
     *out_edx = in_edx;
-    t1 = ((struct o_10001e70_v183 *)YmCameraManager_MakeMatrix(-20, arg1, in_ebx, edi, (*out_edx), esi, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    t2 = (uint32_t)(*out_edx);
+    t1 = ((struct o_10001e70_v187 *)YmCameraManager_MakeMatrix(-20, arg1, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (*out_edx);
     esi = (uintptr_t)t1;
     edi = (uintptr_t)(&l_50);
     ecx = 0x10u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    (YmDB_SetCamera_PA4_f(-84, (uintptr_t)self, l_50, l_4c, l_48, l_44, l_40, l_3c, l_38, l_34, l_30, l_2c, l_28, l_24, l_20, l_1c, l_18, l_14, esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)self, l_50, l_4c, l_48, l_44, l_40, l_3c, l_38, l_34, l_30, l_2c, l_28, l_24, l_20, l_1c, l_18, l_14), (uint32_t)pnx_callee_eax);
-    self->a_0[0].f_50 = arg1;
+    {
+        pnx_callee_eax = reg_eax;
+        (YmDB_SetCamera_PA4_f(-84, (uintptr_t)self, l_50, l_4c.f_0, l_48.f_0, l_44.f_0, l_40.f_0, l_3c.f_0, l_38.f_0, l_34.f_0, l_30.f_0, l_2c.f_0, l_28.f_0, l_24.f_0, l_20.f_0, l_1c.f_0, l_18.f_0, l_14.f_0, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi, (uintptr_t)self, l_50, l_4c.f_0, l_48.f_0, l_44.f_0, l_40.f_0, l_3c.f_0, l_38.f_0, l_34.f_0, l_30.f_0, l_2c.f_0, l_28.f_0, l_24.f_0, l_20.f_0, l_1c.f_0, l_18.f_0, l_14.f_0), pnx_callee_eax);
+    }
+    self->f_50 = arg1;
     return;
 }
 

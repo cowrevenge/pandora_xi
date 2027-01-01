@@ -6,15 +6,15 @@
 
 uint32_t huffman_do_send_0x04E_auc(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t reg_ecx = 0u;
     uintptr_t eax;
     uint32_t edx;
     uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = (uintptr_t)send_0x04E_auc(1u, 0u, &pnx_callee_ecx);
+    t1 = send_0x04E_auc(1u, 0u, &reg_ecx);
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -26,20 +26,19 @@ uint32_t huffman_do_send_0x04E_auc(uint32_t in_edx, uintptr_t *out_eax, uintptr_
     edx = t2;
     ((struct o_100df8a0_v3 *)eax)->f_8_2 = (uint16_t)0x4254u;
     ((struct o_100df8a0_v3 *)eax)->f_a_2 = (uint16_t)0u;
-    ((struct o_100df8a0_v3 *)eax)->f_c_2 = (uint16_t)0u;
-    ((struct o_100df8a0_v3 *)eax)->f_e_2 = (uint16_t)0u;
-    ((struct o_100df8a0_v3 *)eax)->f_10_2 = (uint16_t)1u;
-    ((struct o_100df8a0_v3 *)eax)->f_12_2 = (uint16_t)1u;
+    ((struct o_100df8a0_v3 *)eax)->f_c = (uint16_t)0u;
+    ((struct o_100df8a0_v3 *)eax)->f_e = (uint16_t)0u;
+    ((struct o_100df8a0_v3 *)eax)->f_10 = (uint16_t)1u;
+    ((struct o_100df8a0_v3 *)eax)->f_12 = (uint16_t)1u;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (RecvClose((struct o_10098010_v11 *)eax, 0u, &pnx_callee_ecx, out_edx), 0u);
+    t3 = RecvClose(eax, 0u, &reg_ecx, out_edx);
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    return (t3 & 0xffffff00u) | 1u;
+    return ((uint32_t)t3 & 0xffffff00u) | 1u;
 L_100df8db:;
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

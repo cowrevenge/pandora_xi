@@ -15,27 +15,30 @@
 extern uintptr_t png_create_struct_2(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define png_create_struct_2(sp, ...) (png_create_struct_2)(__VA_ARGS__)
 #endif
-uintptr_t png_create_info_struct(void *self, uintptr_t in_eax, uintptr_t in_ebp, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t png_create_info_struct(void *self, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define a_4 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (4)))
 #else
-    uint32_t l_10;
-    uintptr_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
-    uintptr_t a_4;
-    a_4 = arg_0x4;
+    struct o_100013c0_t3 l_10;
+    struct o_10010020_4 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
+    struct o_10004eb0_0 a_4;
+    a_4.f_0 = (uint32_t)arg_0x4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     void *ecx;
     uintptr_t edx;
@@ -44,7 +47,7 @@ uintptr_t png_create_info_struct(void *self, uintptr_t in_eax, uintptr_t in_ebp,
     uintptr_t t3;
     void *t4;
     uintptr_t t5;
-    l_4 = (uint32_t)in_ebp;
+    l_4.f_0 = in_ebp;
     if (((struct o_102c369e_7 *)arg_0x4) != 0)
     {
         eax = (uintptr_t)((struct o_102c369e_7 *)arg_0x4);
@@ -54,11 +57,11 @@ uintptr_t png_create_info_struct(void *self, uintptr_t in_eax, uintptr_t in_ebp,
     return eax;
 L_102c36aa:;
     t1 = ((struct o_102c369e_7 *)eax)->f_244;
-    l_8 = t1;
+    l_8.f_0 = t1;
     t2 = ((struct o_102c369e_7 *)eax)->f_248;
-    l_c = t2;
-    l_10 = 2u;
-    t3 = png_create_struct_2(-20, 0x0u, (uintptr_t)self, 2u, t2, t1, in_eax, in_ebp, in_edi, in_edx, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    l_c.f_0 = t2;
+    l_10.f_0 = 2u;
+    t3 = png_create_struct_2(-20, 0x0u, (uintptr_t)self, 2u, t2, t1, reg_eax, (*out_ebp), reg_edi, in_edx, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t4 = ((void *)(*out_ecx));
     t5 = (*out_edx);
     arg_0x4 = t3;
@@ -66,13 +69,12 @@ L_102c36aa:;
     {
         ecx = t4;
         edx = t5;
-        l_8 = 0x120u;
-        l_c = (uintptr_t)(&a_4);
-        ((XI_AT(-16) png_info_init_3(ecx, &a_4, 0x120u, edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        l_8.f_0 = 0x120u;
+        l_c.f_0 = (uintptr_t)(&a_4);
+        ((XI_AT(-16) png_info_init_3(ecx, (struct o_10004ed0_0 *)(&a_4), 0x120u, edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
-    *out_ebp = l_4;
+    *out_ebp = l_4.f_0;
     return arg_0x4;
-    return eax;
 }
 
 #undef png_create_struct_2
@@ -83,4 +85,4 @@ L_102c36aa:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_create_info_struct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) png_create_info_struct((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define png_create_info_struct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) png_create_info_struct((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

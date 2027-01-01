@@ -1,86 +1,93 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10221e50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10221e50 */
+#define XI_TYPED
 #include "KaListBox_SetDrawIdx_10221e50.h"
 #include "KaListBox_KaListBox_SetCursorIndex_10221e10.h"
-#include "KaListBox_KaListBox_SetDrawIdx_inner_step_10221dc0.h"
 
-uint32_t KaListBox_SetDrawIdx(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: KaListBox_KaListBox_SetDrawIdx_inner_step */
+#ifdef XI_JUDGE32
+#include "KaListBox_KaListBox_SetDrawIdx_inner_step_10221dc0.h"
+#define KaListBox_KaListBox_SetDrawIdx_inner_step(a0, a1, a2) ((uintptr_t)(uint32_t)(KaListBox_KaListBox_SetDrawIdx_inner_step)((struct KaListBox *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t KaListBox_KaListBox_SetDrawIdx_inner_step(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uintptr_t KaListBox_SetDrawIdx(struct o_10221e50_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = 0u;
-    uint32_t ecx;
-    uint32_t edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t10;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if (xi_ld32(self + (60)) == 0u)
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (self->f_3c == 0)
     {
-        eax = xi_ld32(self + (60));
+        eax = self->f_3c;
         edx = in_edx;
         goto L_10221ec6;
     }
-    if ((int32_t)xi_ld32(self + (56)) >= (int32_t)xi_ld32(self + (48)))
+    if (((int32_t)self->f_38) >= ((int32_t)self->f_30))
     {
-        eax = xi_ld32(self + (48));
+        eax = self->f_30;
         goto L_10221e85;
     }
-    eax = xi_ld32(self + (48));
-    ecx = xi_ld32(self + (56));
-    if ((int32_t)(ecx + xi_ld32(self + (72))) > (int32_t)eax)
+    eax = self->f_30;
+    ecx = self->f_38;
+    if (((int32_t)((uint32_t)ecx + (uint32_t)self->f_48)) > ((int32_t)eax))
     {
-        edx = ecx + xi_ld32(self + (72));
+        edx = (uint32_t)ecx + (uint32_t)self->f_48;
         goto L_10221e96;
     }
-    edx = ecx + xi_ld32(self + (72));
-    t1 = eax + xi_ld32(self + (88));
-    *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(KaListBox_KaListBox_SetDrawIdx_inner_step((struct KaListBox *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, (uint32_t *)(uintptr_t)(out_edx)));
+    edx = (uint32_t)ecx + (uint32_t)self->f_48;
+    t1 = (uint32_t)eax + self->f_58;
+    *out_edx = (uint32_t)edx;
+    t2 = KaListBox_KaListBox_SetDrawIdx_inner_step((uintptr_t)self, t1, out_edx);
     t3 = (*out_edx);
-    (KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)(self), t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    eax = xi_ld32(self + (56));
-L_10221e85: ;
-    t4 = xi_divs(eax, xi_ld32(self + (88)));
-    t5 = xi_mods(eax, xi_ld32(self + (88)));
-    t6 = t4 * xi_ld32(self + (88));
+    KaListBox_KaListBox_SetCursorIndex((struct o_10221e10_0 *)self, t2, out_edx);
+    eax = self->f_38;
+L_10221e85:;
+    t4 = xi_divs((uint32_t)eax, self->f_58);
+    t5 = xi_mods((uint32_t)eax, self->f_58);
+    t6 = t4 * self->f_58;
     *out_edx = t5;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)(self), t6, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    KaListBox_KaListBox_SetCursorIndex((struct o_10221e10_0 *)self, t6, out_edx);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     ecx = t7;
     edx = t8;
-L_10221e96: ;
-    if (xi_ld32(self + (8)) == 0u)
+L_10221e96:;
+    if (self->f_8 == 0)
     {
-        eax = xi_ld32(self + (8));
+        eax = self->f_8;
         goto L_10221ec6;
     }
-    eax = xi_ld32(self + (8));
-    if (xi_ld8(self + (94)) == 0u)
+    eax = self->f_8;
+    if (self->f_5e == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (136));
+        eax = (uintptr_t)((struct o_10221c30_v0 *)eax)->f_88;
         goto L_10221eb8;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (136));
-    t9 = xi_ld32(self + (56));
-    xi_st32(XI_PTR(unsigned char *, eax) + (20), (uint32_t)(t9));
-    t10 = xi_ld32(self + (64));
-    xi_st32(XI_PTR(unsigned char *, eax) + (16), (uint32_t)(t10));
+    eax = (uintptr_t)((struct o_10221c30_v0 *)eax)->f_88;
+    t9 = self->f_38;
+    ((struct o_10221e50_v24 *)eax)->f_14 = t9;
+    t10 = self->f_40;
+    ((struct o_10221e50_v24 *)eax)->f_10 = t10;
     *out_edx = t9;
-    return (uint32_t)(eax);
-L_10221eb8: ;
-    xi_st32(XI_PTR(unsigned char *, eax) + (20), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (16), (uint32_t)(1u));
-L_10221ec6: ;
+    return (uintptr_t)((struct o_10221e50_v24 *)eax);
+L_10221eb8:;
+    ((struct o_10221e50_v24 *)eax)->f_14 = 0u;
+    ((struct o_10221e50_v24 *)eax)->f_10 = 1u;
+L_10221ec6:;
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }
+
+#undef KaListBox_KaListBox_SetDrawIdx_inner_step
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaListBox_SetDrawIdx(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)KaListBox_SetDrawIdx((struct o_10221e50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

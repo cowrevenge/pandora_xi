@@ -5,36 +5,47 @@
 
 void FsHistory_getString(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_edx = (*out_ecx);
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    uint32_t uVar3;
-    uint32_t uVar4;
-    iVar2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (1560));
-      uVar4 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x5ec + iVar2 * 4));
-      if (uVar4 == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      if (param_3 < (int)uVar4) {
-        iVar2 = FsHistory_do_GetCharLength(XI_CAST(unsigned char *, (*out_ecx)), param_1 + iVar2 * 0x97 + 4, param_2, param_3 + -1, 0u, (*out_edx), (pnx_sp0_src - 0x14u), out_eax);
-        xi_st8(XI_PTR(unsigned char *, iVar2 + (int)param_2), (uint8_t)(0));
-        *out_eax = (uint32_t)(iVar2); return;
-      }
-      puVar1 = (uint32_t)(iVar2 * 0x97 + param_1);
-      for (uVar3 = uVar4 >> 2; puVar1 = puVar1 + 4u * (uint32_t)(1), uVar3 != 0; uVar3 = uVar3 - 1) {
-        xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar1) + (0))));
-        param_2 = param_2 + 4u * (uint32_t)(1);
-      }
-      for (uVar4 = uVar4 & 3; uVar4 != 0; uVar4 = uVar4 - 1) {
-        xi_st8(XI_PTR(unsigned char *, param_2) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, puVar1) + (0))));
-        puVar1 = (uint32_t)((int)puVar1 + 1);
-        param_2 = (uint32_t)((int)param_2 + 1);
-      }
-      *out_eax = (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0x5ec + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (1560)) * 4)) + -1); return;
-/* COW_LIFTED END */
+    if (xi_ld32(XI_PTR(unsigned char *, param_1 + xi_ld32(XI_PTR(unsigned char *, param_1 + 0x618u)) * 4u + 0x5ecu)) != 0u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x618u));
+        ecx = xi_ld32(XI_PTR(unsigned char *, param_1 + xi_ld32(XI_PTR(unsigned char *, param_1 + 0x618u)) * 4u + 0x5ecu));
+        goto L_101a151a;
+    }
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    { *out_eax = 0u; return; }
+L_101a151a: ;
+    if ((int32_t)param_3 < (int32_t)ecx) goto L_101a1557;
+    t1 = ecx;
+    esi = eax * 0x97u + param_1 + 4u;
+    edi = param_2;
+    ecx = t1 >> 2u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (0u ? (uint32_t)-4 : 4u); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+    ecx = t1 & 3u;
+    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi)))); esi += (0u ? (uint32_t)-1 : 1u); edi += (0u ? (uint32_t)-1 : 1u); ecx--; }
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    { *out_eax = xi_ld32(XI_PTR(unsigned char *, param_1 + xi_ld32(XI_PTR(unsigned char *, param_1 + 0x618u)) * 4u + 0x5ecu)) - 1u; return; }
+L_101a1557: ;
+    t2 = eax * 0x97u + param_1 + 4u;
+    *out_eax = eax;
+    t3 = FsHistory_do_GetCharLength(XI_CAST(unsigned char *, eax * 0x4bu), t2, param_2, param_3 - 1u, 0u, (*out_edx), (pnx_sp0_src - 0x14u), &pnx_callee_eax);
+    eax = t3;
+    xi_st8(XI_PTR(unsigned char *, param_2 + eax), (uint8_t)(0u));
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    { *out_eax = eax; return; }
 }

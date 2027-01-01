@@ -26,14 +26,14 @@ extern uintptr_t SceneRecord_in_file_chasm_b(uintptr_t, uintptr_t, uintptr_t *, 
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-uint32_t SceneRecord_in_file_chasm(void *self, struct o_10273920_v13 **arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t SceneRecord_in_file_chasm(void *self, struct o_102504f0_v46 **arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    struct o_10273920_v13 *t1;
+    struct o_102504f0_v46 *t1;
     uint32_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     *out_ecx = (uintptr_t)self;
@@ -41,7 +41,7 @@ uint32_t SceneRecord_in_file_chasm(void *self, struct o_10273920_v13 **arg1, uin
     t1 = *arg1;
     t2 = ((uint32_t)SceneRecord_in_file_chasm_b(-16, (uintptr_t)t1, (*out_edx), out_ecx, out_edx));
     t3 = (*out_ecx);
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     *out_edx = t4;
     t5 = ((uint32_t)sqMemFree(-28, (uintptr_t)t1, (uintptr_t)(&g_103b24f4), 0x99u, 0u, &pnx_callee_eax, out_ecx, out_edx));
     t6 = (uint32_t)(*out_edx);
@@ -55,4 +55,4 @@ uint32_t SceneRecord_in_file_chasm(void *self, struct o_10273920_v13 **arg1, uin
 #undef sqMemFree
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SceneRecord_in_file_chasm(a0, a1, a2, a3, a4, a5) (XI_SP(a3) SceneRecord_in_file_chasm((void *)(uintptr_t)(a0), (struct o_10273920_v13 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define SceneRecord_in_file_chasm(a0, a1, a2, a3, a4, a5) (XI_SP(a3) SceneRecord_in_file_chasm((void *)(uintptr_t)(a0), (struct o_102504f0_v46 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

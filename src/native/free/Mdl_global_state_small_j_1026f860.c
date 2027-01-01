@@ -1,38 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026f860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026f860 */
+#define XI_TYPED
 #include "Mdl_global_state_small_j_1026f860.h"
 
-uint32_t Mdl_global_state_small_j(uint32_t arg1, uint32_t *out_edx)
+uintptr_t Mdl_global_state_small_j(struct o_100013c0_t3 *arg1, uintptr_t *out_edx)
 {
-uint32_t eax = 0u;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-
-    if ((int32_t)(XI_GLOBAL(uint32_t, 0x1099aed8u)) <= 0)
+    if (((int32_t)g_1099aed8) <= 0)
     {
         edx = 0u;
     }
     else
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1099aed8u));
-        eax = (XI_GLOBAL(uint32_t, 0x1099aedcu));
+        ecx = g_1099aed8;
+        eax = g_1099aedc;
         edx = 0u;
-L_1026f871: ;
-        if ((xi_ld8(XI_PTR(unsigned char *, eax) + (0)) & 0x20u) != 0u)
+    L_1026f871:;
+        if ((((struct o_1026f550_v0 *)eax)->f_0 & 0x20u) != 0u)
         {
             edx = edx + 1u;
         }
         if (ecx != 1u)
         {
-            eax = eax + 0xc0u;
-            ecx = ecx - 1u;
+            eax = (uintptr_t)((((struct o_1026f550_v0 *)eax) + (1)));
+            ecx = (uint32_t)ecx - 1u;
             goto L_1026f871;
         }
     }
-    if (arg1 != 0u)
+    if (arg1 != 0)
     {
-        xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(edx));
+        arg1->f_0 = edx;
     }
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return (uintptr_t)arg1;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Mdl_global_state_small_j(a0, a1) ((uint32_t)(uintptr_t)Mdl_global_state_small_j((struct o_100013c0_t3 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

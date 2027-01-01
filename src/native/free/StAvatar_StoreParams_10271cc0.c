@@ -4,14 +4,14 @@
 
 void StAvatar_StoreParams(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t param_8, uint32_t param_9)
 {
-    g_1099b104 = param_1;
-    g_1099b108 = param_2;
-    g_1099b10c = param_3;
-    g_1099b110 = param_4;
-    g_1099b114 = param_5;
-    g_1099b118 = param_6;
-    g_1099b11c = param_7;
-    g_1099b120 = param_8;
-    g_1099b124 = param_9;
+    *(uint32_t *)&g_1099b104 = param_1;
+    *(uint32_t *)&g_1099b108 = param_2;
+    *(uint32_t *)&g_1099b10c = param_3;
+    *(uint32_t *)&g_1099b110 = param_4;
+    *(uint32_t *)&g_1099b114 = param_5;
+    *(uint32_t *)&g_1099b118 = param_6;
+    *(uint32_t *)&g_1099b11c = param_7;
+    *(uint32_t *)&g_1099b120 = param_8;
+    *(uint32_t *)&g_1099b124 = param_9;
     return;
 }

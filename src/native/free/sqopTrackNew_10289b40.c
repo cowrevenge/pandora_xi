@@ -24,8 +24,8 @@ void sqopTrackNew(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10289940_v195 *uVar1;
-    uVar1 = ((struct o_10289940_v195 *)sqMemPoolAlloc(-24, 0x0u, 35u, 1u, 16u, (uintptr_t)(&g_103b9618), 35u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    struct o_10289ad0_t3 *uVar1;
+    uVar1 = ((struct o_10289ad0_t3 *)sqMemPoolAlloc(-24, 0x0u, 35u, 1u, 16u, (uintptr_t)(&g_103b9618), 35u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     (SqopTrack_Reset((struct o_10289b60_0 *)uVar1, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;

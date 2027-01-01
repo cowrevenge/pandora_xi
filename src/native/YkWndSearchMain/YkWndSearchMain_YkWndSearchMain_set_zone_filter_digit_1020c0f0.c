@@ -19,7 +19,6 @@ uintptr_t YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit(struct o_1020c0f
     return self->a_8fc[((int32_t)((uint32_t)arg1 & 0xfu) + ((uint8_t *)((unsigned char *)&g_10385a04.f_0_4 + 3))[(int32_t)(((uint32_t)(((int32_t)arg1) >> 4u)) & 0xfu)])];
 L_1020c127:;
     return self->a_8fc[1];
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

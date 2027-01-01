@@ -1,16 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101163a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101163a0 */
+#define XI_TYPED
 #include "ntTcpDLLCheckError_101163a0.h"
 
-void ntTcpDLLCheckError(uint32_t *param_1, uint32_t *out_eax)
+void ntTcpDLLCheckError(struct o_10115d50_v531 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((*(uint32_t *)((char *)(param_1) + 192760u)) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 192760u)) != 6)); return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    if (param_1->f_2f0f8 != 0)
+    {
+        eax = param_1->f_2f0f8;
+        goto L_101163af;
+    }
+    eax = param_1->f_2f0f8;
+    {
+        *out_eax = eax;
+        return;
+    }
+L_101163af:;
+    {
+        *out_eax = eax != 6u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpDLLCheckError(a0, a1) ntTcpDLLCheckError((struct o_10115d50_v531 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

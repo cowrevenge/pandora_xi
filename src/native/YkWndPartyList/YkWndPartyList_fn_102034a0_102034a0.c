@@ -11,16 +11,24 @@ extern uintptr_t YkWndPartyList_fn_102033c0(uintptr_t);
 #endif
 void YkWndPartyList_fn_102034a0(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    struct o_102034a0_v2 *eax;
+    struct o_102034a0_v2 *t1;
     *out_eax = param_1;
-    struct o_10084aa0_v3 *iVar1;
-    iVar1 = ((struct o_10084aa0_v3 *)YkWndPartyList_fn_102033c0((*out_eax)));
-    if (iVar1 == 0)
+    t1 = ((struct o_102034a0_v2 *)YkWndPartyList_fn_102033c0(param_1));
+    eax = t1;
+    if (eax == 0)
     {
-        *out_eax = 0;
+        goto L_102034b7;
+    }
+    {
+        *out_eax = eax->f_a0;
         return;
     }
-    *out_eax = iVar1->f_a0;
-    return;
+L_102034b7:;
+    {
+        *out_eax = 0u;
+        return;
+    }
 }
 
 #undef YkWndPartyList_fn_102033c0

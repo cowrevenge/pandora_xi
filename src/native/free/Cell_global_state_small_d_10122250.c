@@ -5,12 +5,13 @@
 
 uint32_t Cell_global_state_small_d(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
+    uint32_t reg_eax = 0u;
     uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     *out_edx = in_edx;
-    t1 = Cell_switch_routine(4u, eax);
+    t1 = Cell_switch_routine(4u, reg_eax);
     t2 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) == 0u)
     {
@@ -26,7 +27,6 @@ uint32_t Cell_global_state_small_d(uint32_t in_edx, double *pnx_st, unsigned *pn
 L_10122265:;
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
-    return eax;
     return eax;
 }
 

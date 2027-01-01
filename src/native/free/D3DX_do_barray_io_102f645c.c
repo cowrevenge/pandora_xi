@@ -2,9 +2,13 @@
 #define XI_TYPED
 #include "D3DX_do_barray_io_102f645c.h"
 
-void D3DX_do_barray_io(uintptr_t arg1, uint32_t arg2, struct o_102f63d4_2 *in_esi)
+uint32_t D3DX_do_barray_io(uintptr_t arg1, uint32_t arg2, struct o_102f63d4_2 *in_esi)
 {
     XI_ENTER
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t in_ebx = 0u;
+    uint32_t in_edi = 0u;
     uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -18,6 +22,7 @@ void D3DX_do_barray_io(uintptr_t arg1, uint32_t arg2, struct o_102f63d4_2 *in_es
     t1 = in_esi->f_8 << 7u;
     if (((int32_t)in_esi->f_10) <= 0)
     {
+        eax = in_esi->f_10;
         goto L_102f64e3;
     }
     eax = in_esi->f_10;
@@ -61,13 +66,13 @@ L_102f647b:;
     {
         loc_8 = eax * loc_c;
         t3 = in_esi->f_0[(int32_t)edi];
-        XI_CALL_AT(0, (uintptr_t)in_esi->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)in_esi->f_0, (uintptr_t)arg1, (uintptr_t)(&in_esi->f_28), (uintptr_t)t3);
+        XI_CALL_AT(-28, (uintptr_t)in_esi->f_28, 0x12u, (uintptr_t)0u, (uintptr_t)in_esi->f_0, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)(&in_esi->f_28), (uintptr_t)t3);
     }
     else
     {
         loc_8 = eax * loc_c;
         t2 = in_esi->f_0[(int32_t)edi];
-        XI_CALL_AT(-28, (uintptr_t)in_esi->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)ecx, (uintptr_t)arg1, (uintptr_t)(&in_esi->f_28), (uintptr_t)t2);
+        XI_CALL_AT(-28, (uintptr_t)in_esi->f_2c, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)(&in_esi->f_28), (uintptr_t)t2);
     }
     if (((int32_t)(edi + in_esi->f_14)) < ((int32_t)in_esi->f_10))
     {
@@ -76,8 +81,11 @@ L_102f647b:;
         edi = edi + in_esi->f_14;
         goto L_102f647b;
     }
+    eax = in_esi->f_10;
 L_102f64e3:;
-    return;
+    reg_ebx = in_ebx;
+    reg_edi = in_edi;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

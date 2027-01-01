@@ -4,7 +4,7 @@
 
 uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct o_100545a0_1 *self, uint32_t arg2, uint32_t in_eax, struct o_100545a0_1 *in_ecx, struct o_10003710_t3 *in_esi, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
     double d1;
     double d10;
     double d2;
@@ -29,7 +29,7 @@ uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct o_100545a0_1 *
             esi = (uintptr_t)in_esi;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100545be;
         case 2:
             eax = in_eax;
@@ -38,7 +38,7 @@ uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct o_100545a0_1 *
             esi = (uintptr_t)in_esi;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100545cf;
         case 3:
             eax = in_eax;
@@ -47,7 +47,7 @@ uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct o_100545a0_1 *
             esi = (uintptr_t)in_esi;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100545d4;
         case 4:
             eax = in_eax;
@@ -56,7 +56,7 @@ uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct o_100545a0_1 *
             esi = (uintptr_t)in_esi;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100545d6;
         case 5:
             eax = in_eax;
@@ -65,7 +65,7 @@ uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct o_100545a0_1 *
             esi = (uintptr_t)in_esi;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100545e3;
         case 6:
             eax = in_eax;
@@ -75,7 +75,7 @@ uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct o_100545a0_1 *
             x1 = xi_st(pnx_st, pnx_top, 0);
             x0 = xi_st(pnx_st, pnx_top, 1);
             (*pnx_top) = ((*pnx_top) + 2u) & 7u;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100545fc;
         case 7:
             eax = in_eax;
@@ -85,7 +85,7 @@ uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct o_100545a0_1 *
             x1 = xi_st(pnx_st, pnx_top, 0);
             x0 = xi_st(pnx_st, pnx_top, 1);
             (*pnx_top) = ((*pnx_top) + 2u) & 7u;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_1005461f;
         default:
             break;
@@ -108,31 +108,31 @@ E_100545a0:;
     x0 = d1;
 L_100545be:;
 E_100545be:;
-    if (!(((double)((struct o_10054500_v43 *)edx)->f_0) < ((double)g_1032961c)))
+    if (!(((double)((struct o_10034c70_v274 *)edx)->f_0) < ((double)g_1032961c)))
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10054500_v43 *)edx)->f_0, (double)g_1032961c, (*pnx_top), 1u, in_fswx));
-        esi = (uintptr_t)((struct o_10054500_v43 *)edx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10034c70_v274 *)edx)->f_0, (double)g_1032961c, (*pnx_top), 1u, in_fswx));
+        esi = (uintptr_t)((struct o_10034c70_v274 *)edx);
     E_100545d4:;
         edx = 0u;
     }
     else
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10054500_v43 *)edx)->f_0, (double)g_1032961c, (*pnx_top), 1u, in_fswx));
-        esi = (uintptr_t)((struct o_10054500_v43 *)edx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10034c70_v274 *)edx)->f_0, (double)g_1032961c, (*pnx_top), 1u, in_fswx));
+        esi = (uintptr_t)((struct o_10034c70_v274 *)edx);
     E_100545cf:;
         edx = (uint32_t)edx + 8u;
     }
 E_100545d6:;
     d4 = (double)arg_0x4;
-    if (((double)(*((float *)edx))) < d4)
+    if (((double)((struct o_10014390_v713 *)edx)->f_0) < d4)
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)edx)), d4, (*pnx_top), 1u, in_fswx));
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10014390_v713 *)edx)->f_0, d4, (*pnx_top), 1u, in_fswx));
         goto L_100545be;
     }
-    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)edx)), d4, (*pnx_top), 1u, in_fswx));
+    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10014390_v713 *)edx)->f_0, d4, (*pnx_top), 1u, in_fswx));
 L_100545e3:;
 E_100545e3:;
-    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x4) - ((double)(*((float *)esi)))) / xi_fr(pnx_fcw, ((double)(*((float *)edx))) - ((double)(*((float *)esi)))));
+    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x4) - ((double)((struct o_10014390_v713 *)esi)->f_0)) / xi_fr(pnx_fcw, ((double)((struct o_10014390_v713 *)edx)->f_0) - ((double)((struct o_10014390_v713 *)esi)->f_0)));
     if (!(d5 < ((double)g_10329a08)))
     {
         eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d5, (double)g_10329a08, (*pnx_top), 2u, in_fswx));

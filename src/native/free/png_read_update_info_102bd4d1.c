@@ -41,7 +41,7 @@ void png_read_update_info(void *self, struct o_102bd4d1_1 *arg1, struct o_102bd4
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    if ((arg1->f_6c & 0x40u) != 0u)
+    if ((arg1->f_6c_1 & 0x40u) != 0u)
     {
         *out_eax = in_eax;
         *out_edx = in_edx;

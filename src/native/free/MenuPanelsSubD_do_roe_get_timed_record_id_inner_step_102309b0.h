@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t MenuPanelsSubD_do_roe_get_timed_record_id_inner_step(void);
+uintptr_t MenuPanelsSubD_do_roe_get_timed_record_id_inner_step(void);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define MenuPanelsSubD_do_roe_get_timed_record_id_inner_step() ((uint32_t)(uintptr_t)MenuPanelsSubD_do_roe_get_timed_record_id_inner_step())
+#endif

@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fdb40 */
 #define XI_TYPED
 #include "BlueMagicSetListMenu_do_C_101fdb40.h"
-
-/* not converted yet: CTkMouse_fn_10037b30 */
-#ifdef XI_JUDGE32
 #include "CTkMouse_fn_10037b30_10037b30.h"
-#ifdef XI_STACK
-#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t CTkMouse_fn_10037b30(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define CTkMouse_fn_10037b30(sp, ...) (CTkMouse_fn_10037b30)(__VA_ARGS__)
-#endif
+
 uint32_t BlueMagicSetListMenu_do_C(struct o_101fdb40_0 *self, uint32_t arg_0x4, uint32_t arg_0x8)
 {
     XI_ENTER
@@ -103,12 +92,10 @@ uint32_t BlueMagicSetListMenu_do_C(struct o_101fdb40_0 *self, uint32_t arg_0x4, 
     }
     eax = (uint32_t)((int8_t)self->f_35);
 L_101fdbdf:;
-    (CTkMouse_fn_10037b30(-20, (uintptr_t)self, edx, esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    ((XI_AT(-20) CTkMouse_fn_10037b30((void *)self, edx, esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
 L_101fdbe4:;
     return eax;
 }
-
-#undef CTkMouse_fn_10037b30
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define BlueMagicSetListMenu_do_C(a0, a1, a2, a3) (XI_SP(a1) BlueMagicSetListMenu_do_C((struct o_101fdb40_0 *)(uintptr_t)(a0), (a2), (a3)))

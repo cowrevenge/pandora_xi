@@ -1,36 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100602d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100602d0 */
+#define XI_TYPED
 #include "free_dt__Q215YmSchedulerTask36LockActorStatus_3052ymschdecript_cppFv_100602d0_100602d0.h"
 #include "CMoTask_Destructor_100747c0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "XiActor_SubLockStatus_10083310.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmResource_dtor_1003b5c0.h"
 
-uint32_t free_dt__Q215YmSchedulerTask36LockActorStatus_3052ymschdecript_cppFv_100602d0(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t free_dt__Q215YmSchedulerTask36LockActorStatus_3052ymschdecript_cppFv_100602d0(struct o_100602d0_0 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edx = in_edx;
-    uint32_t t1;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t10;
-    uint32_t t11;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t11;
+    uintptr_t t2;
+    struct o_100601f0_v45 *t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    xi_st32(self + (0), (uint32_t)(0x1032bb0cu));
-    xi_st32(self + (52), (uint32_t)(0x1032baf0u));
+    uintptr_t t8;
+    uintptr_t t9;
+    self->f_0 = (struct o_100013c0_v172 *)c_1032bb0c;
+    self->f_34 = (uintptr_t)c_1032baf0;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), (*out_edx), out_edx));
     t2 = (*out_edx);
-    if (t1 == 0u)
+    if (t1 == 0)
     {
         eax = t1;
         edx = t2;
@@ -39,31 +38,33 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         edx = t2;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
+        t3 = ((struct o_100601f0_v45 *)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), (*out_edx), out_edx)));
         t4 = (*out_edx);
         *out_edx = t4;
-        t5 = XiActor_SubLockStatus(XI_CAST(uint32_t *, t3), t3, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t5 = XiActor_SubLockStatus((struct o_1003b740_v9 *)t3, (uintptr_t)t3, out_ecx, out_edx);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t7 = (uint32_t)(XI_AT(-12) YmResource_dtor((struct o_1003b5c0_0 *)(&self->f_34), (*out_edx), out_edx));
     t8 = (*out_edx);
-    t9 = (uint32_t)(uintptr_t)(CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
-    t10 = (*out_ecx);
+    {
+        *out_edx = t8;
+        t9 = (XI_AT(-12) CMoTask_Destructor((uintptr_t)self, (*out_eax), out_edx));
+    }
+    t10 = (uint32_t)(*out_ecx);
     t11 = (*out_edx);
-    if (arg1 & 1u)
+    if ((uint32_t)arg1 & 1u)
     {
         eax = t9;
         ecx = t10;
         edx = t11;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+        Mem_FreeBlockMergeNeighbours((*out_edx), (uintptr_t)self, out_edx);
     }
-    return (uint32_t)(uintptr_t)(self);
-    return eax;
+    return (uintptr_t)self;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_dt__Q215YmSchedulerTask36LockActorStatus_3052ymschdecript_cppFv_100602d0(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) free_dt__Q215YmSchedulerTask36LockActorStatus_3052ymschdecript_cppFv_100602d0((struct o_100602d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

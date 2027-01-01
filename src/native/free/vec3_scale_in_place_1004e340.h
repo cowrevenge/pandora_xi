@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void vec3_scale_in_place(struct o_1001e6d0_1 *param_1, uint32_t param_2);
+void vec3_scale_in_place(struct o_1001e6d0_1 *param_1, float param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define vec3_scale_in_place(a0, a1) vec3_scale_in_place((struct o_1001e6d0_1 *)(uintptr_t)(a0), (a1))
 #endif

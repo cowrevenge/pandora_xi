@@ -28,11 +28,11 @@ uintptr_t BlueMagicSetListMenu_do_OpenDrawMenu(uintptr_t in_ebp, uintptr_t in_eb
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    t1 = ((struct o_101d1e90_v300 *)(*(&g_10662e98.f_804)))->f_8;
+    t1 = ((struct o_101d1e90_v299 *)g_1066369c)->f_8;
     CTkMenuMng_CTkMenuMng_OpenDrawMenu(-8, 0x0u, (uintptr_t)(&g_10621838), t1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, t1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t1);
-    t2 = ((struct o_101d1e90_v300 *)(*(&g_10662e98.f_804)))->f_8;
+    t2 = ((struct o_101d1e90_v299 *)g_1066369c)->f_8;
     *out_eax = t2;
-    t3 = *(&g_10662e98.f_804);
+    t3 = g_1066369c;
     t4 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t2, 0u, t3, out_edx);
     t5 = (*out_edx);
     *out_edx = t5;

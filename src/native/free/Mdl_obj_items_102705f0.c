@@ -5,45 +5,59 @@
 
 void Mdl_obj_items(uint32_t param_1, uint32_t *param_2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-*out_ecx = param_1;
-*out_edx = (XI_GLOBAL(uint32_t, 0x1099aed0u));
+    uint32_t reg_eax = in_eax;
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    int iVar3;
-    iVar1 = (XI_GLOBAL(uint32_t, 0x1099aed0u)) + param_1 * 0xac;
-    iVar2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_2) + 88u)) * 0x14);
-      if (0 < iVar2) {
-        iVar2 = sqMemPoolAlloc(0u, 3686u, 1u, in_eax, 272309088u, 3686u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (164), (uint32_t)(iVar2));
-        if (iVar2 != 0) {
-    iVar2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_2) + 88u)));
-          iVar3 = 0;
-          xi_st32(XI_PTR(unsigned char *, iVar1) + (140), (uint32_t)(iVar2));
-          if (0 < iVar2) {
-            iVar2 = 0;
-            do {
-              iVar3 = iVar3 + 1;
-              xi_st32(XI_PTR(unsigned char *, iVar2 + (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (164))), (uint32_t)(0));
-              xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, iVar1) + (164)) + 4 + iVar2), (uint32_t)(0x3e4ccccd));
-              xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, iVar1) + (164)) + 8 + iVar2), (uint32_t)(0x3e4ccccd));
-              xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, iVar1) + (164)) + 0xc + iVar2), (uint32_t)(0x3e4ccccd));
-              xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, iVar1) + (164)) + 0x10 + iVar2), (uint32_t)(0x3f800000));
-              iVar2 = iVar2 + 0x14;
-            } while (((int32_t)(iVar3) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (140)))));
-          }
+    if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2) + 0x58u)) * 0x14u) > 0)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2) + 0x58u)) * 0x14u;
+        edx = (XI_GLOBAL(uint32_t, 0x1099aed0u));
+        esi = param_1 * 0xacu + (XI_GLOBAL(uint32_t, 0x1099aed0u));
+        reg_eax = eax;
+        { pnx_callee_eax = reg_eax; t1 = sqMemPoolAlloc(0u, 0xe66u, 1u, eax, 0x103b1b60u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_edi, reg_esi, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+        eax = t1;
+        xi_st32(XI_PTR(unsigned char *, esi + 0xa4u), (uint32_t)(eax));
+        if (eax != 0u)
+        {
+            t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2) + 0x58u));
+            t3 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2) + 0x58u));
+            xi_st32(XI_PTR(unsigned char *, esi + 0x8cu), (uint32_t)(t2));
+            if ((int32_t)t3 > 0)
+            {
+                eax = 0u;
+                ecx = 0u;
+L_1027065a: ;
+                xi_st32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, esi + 0xa4u))), (uint32_t)(0u));
+                xi_st32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, esi + 0xa4u)) + 4u), (uint32_t)(0x3e4ccccdu));
+                xi_st32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, esi + 0xa4u)) + 8u), (uint32_t)(0x3e4ccccdu));
+                xi_st32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, esi + 0xa4u)) + 0xcu), (uint32_t)(0x3e4ccccdu));
+                xi_st32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, esi + 0xa4u)) + 0x10u), (uint32_t)(0x3f800000u));
+                if ((int32_t)(ecx + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, esi + 0x8cu)))
+                {
+                    eax = eax + 0x14u;
+                    ecx = ecx + 1u;
+                    goto L_1027065a;
+                }
+            }
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    return;
 }

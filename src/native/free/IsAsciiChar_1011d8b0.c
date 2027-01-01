@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "IsAsciiChar_1011d8b0.h"
 
-uint32_t IsAsciiChar(uintptr_t param)
+uintptr_t IsAsciiChar(uintptr_t param)
 {
     if ((((int32_t)param) < 0x20) || (((int32_t)param) > 0x7e))
     {
@@ -13,4 +13,4 @@ uint32_t IsAsciiChar(uintptr_t param)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define IsAsciiChar(a0) IsAsciiChar((uintptr_t)(uintptr_t)(a0))
+#define IsAsciiChar(a0) ((uint32_t)(uintptr_t)IsAsciiChar((uintptr_t)(uintptr_t)(a0)))

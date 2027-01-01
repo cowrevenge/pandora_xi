@@ -6,7 +6,7 @@ uintptr_t CBaseOutputPin_Inactive(uint32_t pnx_entry, struct o_10263260_1 *self,
 {
     XI_ENTER
     uintptr_t ecx;
-    struct o_10001cc0_1 *t1;
+    struct o_100013c0_v172 *t1;
     uintptr_t t2;
     switch (pnx_entry)
     {
@@ -32,8 +32,7 @@ L_10263274:;
 E_10263274:;
     *out_eax = (uintptr_t)((struct x_YmMusicLoadTask *)ecx)->f_0;
     t1 = ((struct x_YmMusicLoadTask *)ecx)->f_0;
-    XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmMusicLoadTask *)ecx), (uintptr_t)((struct x_YmMusicLoadTask *)ecx));
-    t2 = (uint32_t)(*out_eax);
+    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmMusicLoadTask *)ecx), (uintptr_t)((struct x_YmMusicLoadTask *)ecx));
     return t2;
     return 0u;
 }

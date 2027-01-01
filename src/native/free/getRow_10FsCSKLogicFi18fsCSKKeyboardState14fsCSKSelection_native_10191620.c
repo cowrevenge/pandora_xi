@@ -61,7 +61,7 @@ void getRow_10FsCSKLogicFi18fsCSKKeyboardState14fsCSKSelection_native(uintptr_t 
                 *out_eax = (uintptr_t)(&g_10377fd0.a_0[(int32_t)iVar1]);
                 return;
             }
-            *out_eax = (uintptr_t)g_103783a8[(int32_t)iVar1];
+            *out_eax = g_103783a8[(int32_t)iVar1];
             return;
         default:
             *out_eax = 0x0;

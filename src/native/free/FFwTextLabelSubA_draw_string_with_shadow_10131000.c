@@ -3,7 +3,7 @@
 #include "FFwTextLabelSubA_draw_string_with_shadow_10131000.h"
 #include "mojishadow_10129f00.h"
 
-void FFwTextLabelSubA_draw_string_with_shadow(uint32_t pnx_entry, uint32_t arg1, uintptr_t arg2, uintptr_t arg3)
+void FFwTextLabelSubA_draw_string_with_shadow(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -23,4 +23,4 @@ E_1013101d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFwTextLabelSubA_draw_string_with_shadow(a0, a1, a2, a3, a4) (XI_SP(a4) FFwTextLabelSubA_draw_string_with_shadow(((a0) == 0x1013101du ? 1u : 0u), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))
+#define FFwTextLabelSubA_draw_string_with_shadow(a0, a1, a2, a3, a4) (XI_SP(a4) FFwTextLabelSubA_draw_string_with_shadow(((a0) == 0x1013101du ? 1u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))

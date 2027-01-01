@@ -40,7 +40,6 @@ uint32_t MenuPanelsSubC_do_game_get_global_indirect_f_inner_step(uint32_t pnx_en
         default:
             break;
     }
-E_100989b0:;
     if (((uint16_t)arg1) >= 0x200u)
     {
         goto L_100989e0;
@@ -67,7 +66,6 @@ E_100989d3:;
     return (g_1047fe48[(int32_t)(((uint16_t)arg1) >> 5u)] >> ((uint32_t)ecx & 0x1fu)) & 1u;
 L_100989e0:;
 E_100989e0:;
-    return 0u;
     return 0u;
 }
 

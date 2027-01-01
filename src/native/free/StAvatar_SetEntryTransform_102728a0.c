@@ -7,9 +7,7 @@
 
 void StAvatar_SetEntryTransform(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
+    uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -25,6 +23,7 @@ uint32_t ecx;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     if (arg1 != 0xffffffffu)
     {
         edx = arg1;
@@ -39,21 +38,21 @@ uint32_t ecx;
     }
     else
     {
-        t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (20));
+        t1 = xi_ld32(XI_PTR(unsigned char *, arg2 + 0x14u));
         xi_st32(XI_PTR(unsigned char *, 0x1099bbb0u + edx * 0x38u), (uint32_t)(t1));
-        t2 = xi_ld32(XI_PTR(unsigned char *, arg2) + (24));
+        t2 = xi_ld32(XI_PTR(unsigned char *, arg2 + 0x18u));
         xi_st32(XI_PTR(unsigned char *, 0x1099bbb4u + edx * 0x38u), (uint32_t)(t2));
-        t3 = xi_ld32(XI_PTR(unsigned char *, arg2) + (28));
+        t3 = xi_ld32(XI_PTR(unsigned char *, arg2 + 0x1cu));
         xi_st32(XI_PTR(unsigned char *, 0x1099bbb8u + edx * 0x38u), (uint32_t)(t3));
-        t4 = xi_ld32(XI_PTR(unsigned char *, arg2) + (32));
+        t4 = xi_ld32(XI_PTR(unsigned char *, arg2 + 0x20u));
         xi_st32(XI_PTR(unsigned char *, 0x1099bbbcu + edx * 0x38u), (uint32_t)(t4));
-        t5 = xi_ld32(XI_PTR(unsigned char *, arg2) + (36));
+        t5 = xi_ld32(XI_PTR(unsigned char *, arg2 + 0x24u));
         xi_st32(XI_PTR(unsigned char *, 0x1099bbc0u + edx * 0x38u), (uint32_t)(t5));
-        t6 = xi_ld32(XI_PTR(unsigned char *, arg2) + (40));
+        t6 = xi_ld32(XI_PTR(unsigned char *, arg2 + 0x28u));
         xi_st32(XI_PTR(unsigned char *, 0x1099bbc4u + edx * 0x38u), (uint32_t)(t6));
-        t7 = xi_ld32(XI_PTR(unsigned char *, arg2) + (44));
+        t7 = xi_ld32(XI_PTR(unsigned char *, arg2 + 0x2cu));
         xi_st32(XI_PTR(unsigned char *, 0x1099bbc8u + edx * 0x38u), (uint32_t)(t7));
-        t8 = xi_ld32(XI_PTR(unsigned char *, arg2) + (48));
+        t8 = xi_ld32(XI_PTR(unsigned char *, arg2 + 0x30u));
         xi_st32(XI_PTR(unsigned char *, 0x1099bbccu + edx * 0x38u), (uint32_t)(t8));
         ecx = t8;
     }
@@ -61,17 +60,14 @@ uint32_t ecx;
     {
         t9 = 0x1099bcd0u + edx * 0x7cu;
         *out_eax = t9;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t10 = (sq_matrix44_copy(t9, arg3 + 0x1cu, 0u), 0u);
+        t10 = sq_matrix44_copy(t9, arg3 + 0x1cu, 0u);
         t11 = 0x1099bd10u + edx * 0x7cu;
         *out_edx = t11;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        (sq_vec3_copy(XI_CAST(uint32_t *, t11), XI_CAST(uint32_t *, arg3 + 0x5cu)), 0u);
+        sq_vec3_copy(XI_CAST(uint32_t *, t11), XI_CAST(uint32_t *, arg3 + 0x5cu));
         t12 = (*out_edx);
         t13 = 0x1099bd1cu + edx * 0x7cu;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        (vec4_copy(XI_CAST(uint32_t *, t13), XI_CAST(uint32_t *, arg3 + 0x68u)), 0u);
-        t14 = xi_ld32(XI_PTR(unsigned char *, arg3) + (120));
+        vec4_copy(XI_CAST(uint32_t *, t13), XI_CAST(uint32_t *, arg3 + 0x68u));
+        t14 = xi_ld32(XI_PTR(unsigned char *, arg3 + 0x78u));
         xi_st32(XI_PTR(unsigned char *, 0x1099bd2cu + edx * 0x7cu), (uint32_t)(t14));
     }
     return;

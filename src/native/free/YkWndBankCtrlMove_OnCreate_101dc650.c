@@ -18,9 +18,19 @@ uintptr_t YkWndBankCtrlMove_OnCreate(uint32_t in_eax, uintptr_t *out_ecx, uintpt
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    return StringPageDestroyAll(0, (uintptr_t)((struct o_10078150_5 *)(*out_ecx)), 5u, (*out_edx), 14u, 5u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    *out_edx = in_edx;
+    t1 = StringPageDestroyAll(-12, (uintptr_t)((void *)(*out_ecx)), 5u, (*out_edx), 0xeu, 5u, &pnx_callee_eax, out_ecx, out_edx);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    return eax;
 }
 
 #undef StringPageDestroyAll

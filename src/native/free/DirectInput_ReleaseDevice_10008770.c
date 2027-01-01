@@ -6,9 +6,9 @@ uint32_t DirectInput_ReleaseDevice(uint32_t pnx_entry, struct o_10008770_1 *self
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t edx;
@@ -16,7 +16,7 @@ uint32_t DirectInput_ReleaseDevice(uint32_t pnx_entry, struct o_10008770_1 *self
     uint32_t t2;
     struct o_10005720_v10 *t3;
     uintptr_t t4;
-    struct o_100030c0_v14 **t5;
+    struct o_100030c0_v5 **t5;
     uintptr_t t6;
     switch (pnx_entry)
     {
@@ -24,28 +24,28 @@ uint32_t DirectInput_ReleaseDevice(uint32_t pnx_entry, struct o_10008770_1 *self
             eax = (*out_eax);
             in_edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000877b;
         case 2:
             eax = (*out_eax);
             in_edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10008784;
         case 3:
             eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000879f;
         case 4:
             eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100087bf;
         default:
             break;
@@ -82,7 +82,7 @@ E_10008770:;
         t6 = XI_CALL_AT(-4, (uintptr_t)(*t5)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*t5), (uintptr_t)t5);
         self->f_90 = 0;
         g_10455c28 = 0;
-        eax = (uintptr_t)(*out_eax);
+        eax = t6;
     }
 E_100087bf:;
     *out_esi = in_esi;

@@ -2,14 +2,19 @@
 #define XI_TYPED
 #include "YkWndAuctionMain_OnInitialUpdatePrimitive_101d9200.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
-#include "CTkMenuCtrlData_set_button_state_1011ae50.h"
-
-/* not converted yet: get_font_by_index */
-#ifdef XI_JUDGE32
 #include "get_font_by_index_101c8c30.h"
-#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+
+/* not converted yet: CTkMenuCtrlData_set_button_state */
+#ifdef XI_JUDGE32
+#include "CTkMenuCtrlData_set_button_state_1011ae50.h"
+#ifdef XI_STACK
+#define CTkMenuCtrlData_set_button_state(sp, a0, a1, a2, a4, a5, a6) (CTkMenuCtrlData_set_button_state)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
 #else
-extern void get_font_by_index(uintptr_t, uintptr_t *);
+#define CTkMenuCtrlData_set_button_state(sp, a0, a1, a2, a4, a5, a6) (CTkMenuCtrlData_set_button_state)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#endif
+#else
+extern void CTkMenuCtrlData_set_button_state(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkMenuCtrlData_set_button_state(sp, ...) (CTkMenuCtrlData_set_button_state)(__VA_ARGS__)
 #endif
 /* not converted yet: YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step */
 #ifdef XI_JUDGE32
@@ -50,28 +55,28 @@ uintptr_t YkWndAuctionMain_OnInitialUpdatePrimitive(struct o_101d9200_0 *self, u
     uintptr_t t4;
     uintptr_t *t5;
     uintptr_t t6;
-    uintptr_t t7;
+    uint32_t t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     *out_edx = in_edx;
-    t1 = ((struct o_10663428 *)&g_10662e98.f_590)->f_0;
+    t1 = g_10663428;
     t2 = ((struct o_101d9200_v5 *)YkWndSearchList_GetCurData(-16, t1));
     t3 = ((void *)(*out_ecx));
     t4 = (*out_edx);
-    if (((int32_t)((struct o_101d9200_v1 *)((struct o_10663428 *)&g_10662e98.f_590)->f_0)->f_8c8) < 1)
+    if (((int32_t)((struct o_101d9200_v1 *)g_10663428)->f_8c8) < 1)
     {
-        eax = ((struct o_10663428 *)&g_10662e98.f_590)->f_0;
+        eax = g_10663428;
         ecx = (uintptr_t)t3;
         edx = t4;
         ebx = (uintptr_t)t2;
-        esi = ((struct o_101d9200_v1 *)((struct o_10663428 *)&g_10662e98.f_590)->f_0)->f_8c8;
+        esi = ((struct o_101d9200_v1 *)g_10663428)->f_8c8;
         goto L_101d922a;
     }
-    eax = ((struct o_10663428 *)&g_10662e98.f_590)->f_0;
+    eax = g_10663428;
     ecx = (uintptr_t)t3;
     edx = t4;
     ebx = (uintptr_t)t2;
-    esi = ((struct o_101d9200_v1 *)((struct o_10663428 *)&g_10662e98.f_590)->f_0)->f_8c8;
+    esi = ((struct o_101d9200_v1 *)g_10663428)->f_8c8;
     if (((int32_t)esi) <= 14)
     {
         goto L_101d9287;
@@ -130,24 +135,24 @@ L_101d9244:;
     t5 = (get_font_by_index(1u, out_eax), ((uintptr_t *)(*out_eax)));
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step((uintptr_t)((void *)(*out_ecx)), esi, out_ecx, out_edx);
+    t7 = ((uint32_t)YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step((uintptr_t)((void *)(*out_ecx)), esi, out_ecx, out_edx));
     t8 = (*out_edx);
     if (((uint8_t)t7) == 0u)
     {
         ebp = t5;
-        eax = ((struct o_n18438 *)(*ebp))->f_864;
+        eax = ((struct o_n18471 *)(*ebp))->f_864;
         edx = *ebp;
     }
     else
     {
         edx = t8;
         ebp = t5;
-        eax = ((struct o_n18438 *)(*ebp))->f_25c;
+        eax = ((struct o_n18471 *)(*ebp))->f_25c;
     }
     *out_edi = (uintptr_t)self;
     *out_eax = eax;
     *out_edx = edx;
-    t9 = ((XI_AT(-28) CTkMenuCtrlData_set_button_state((struct o_101190f0_0 *)self->f_8, 3u, eax, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    t9 = (CTkMenuCtrlData_set_button_state(-28, self->f_8, 3u, eax, out_eax, out_ecx, out_edx), (*out_eax));
     t10 = (*out_edx);
     self->f_15 = (uint8_t)2u;
     eax = t9;
@@ -170,7 +175,7 @@ L_101d92c1:;
     return eax;
 }
 
-#undef get_font_by_index
+#undef CTkMenuCtrlData_set_button_state
 #undef YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step
 #undef YkWndSearchList_GetCurData
 

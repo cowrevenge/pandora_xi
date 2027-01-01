@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uint32_t Env_logic_small(uint32_t *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t Env_logic_small(struct o_100013c0_t3 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d1;
     uint32_t t2;
@@ -19,7 +19,7 @@ uint32_t Env_logic_small(uint32_t *arg1, uint32_t arg2, uint32_t arg3, uint32_t 
     xi_fpush(pnx_st, pnx_top, d1);
     t2 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     t3 = (uint32_t)(*out_edx);
-    *arg1 = (uint32_t)(arg3 + t2);
+    arg1->f_0 = (uint32_t)(arg3 + t2);
     *out_edx = t3;
     return (uint32_t)(arg3 + t2);
 }
@@ -27,4 +27,4 @@ uint32_t Env_logic_small(uint32_t *arg1, uint32_t arg2, uint32_t arg3, uint32_t 
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Env_logic_small(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) Env_logic_small((uint32_t *)(uintptr_t)(a0), (a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define Env_logic_small(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) Env_logic_small((struct o_100013c0_t3 *)(uintptr_t)(a0), (a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

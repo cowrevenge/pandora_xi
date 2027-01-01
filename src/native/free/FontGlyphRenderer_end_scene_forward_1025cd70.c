@@ -12,17 +12,16 @@ extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *)
 uint32_t FontGlyphRenderer_end_scene_forward(struct o_1025cd70_0 *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_1025cd70_v1 *t1;
+    struct o_100030c0_v5 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    *out_eax = (uintptr_t)self->f_4->f_0;
+    *out_eax = (uintptr_t)(*self->f_4);
     *out_edx = in_edx;
-    t1 = self->f_4->f_0;
+    t1 = *self->f_4;
     t2 = (uintptr_t)self->f_4;
-    XI_CALL_AT(0, (uintptr_t)t1->a_8[0].f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
-    t3 = (uint32_t)(*out_eax);
+    t3 = XI_CALL_AT(-8, (uintptr_t)t1->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 0u);
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;

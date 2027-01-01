@@ -24,7 +24,7 @@ uint32_t send_0x02C_itemsearch(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, u
     uintptr_t eax;
     uintptr_t esi;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
@@ -44,10 +44,10 @@ uint32_t send_0x02C_itemsearch(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, u
 L_100ec36e:;
     return (uint32_t)eax & 0xffffff00u;
 L_100ec372:;
-    ((struct o_100ec350_v7 *)esi)->f_4_1 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100999a0_1 *)esi)->f_4 = (uint8_t)((uint8_t)arg1);
     *out_ecx = arg2;
     *out_edx = esi + 8u;
-    t2 = ((uint32_t)fn_10312090(esi + 8u, arg2, 0x40u, ((uint32_t)eax & 0xffffff00u) | ((uint8_t)arg1), (*out_edx), out_edx));
+    t2 = fn_10312090(esi + 8u, arg2, 0x40u, ((uint32_t)eax & 0xffffff00u) | ((uint8_t)arg1), (*out_edx), out_edx);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     enQueSet((struct o_100ddd20_0 *)esi, 0x48u, 0u, &pnx_callee_edx);

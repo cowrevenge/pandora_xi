@@ -1,61 +1,68 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10251d00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10251d00 */
+#define XI_TYPED
 #include "StAvatar_ReleaseMemory_10251d00.h"
 #include "SqObject_Release_10285760.h"
-#include "SqgxContext_ResetHandles_102825b0.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-uint32_t StAvatar_ReleaseMemory(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: SqgxContext_ResetHandles */
+#ifdef XI_JUDGE32
+#include "SqgxContext_ResetHandles_102825b0.h"
+#ifdef XI_STACK
+#define SqgxContext_ResetHandles(sp, a0, a2, a3, a4) (SqgxContext_ResetHandles)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+#define SqgxContext_ResetHandles(sp, a0, a2, a3, a4) (SqgxContext_ResetHandles)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#endif
+#else
+extern void SqgxContext_ResetHandles(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define SqgxContext_ResetHandles(sp, ...) (SqgxContext_ResetHandles)(__VA_ARGS__)
+#endif
+uint32_t StAvatar_ReleaseMemory(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx = in_edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (SqgxContext_ResetHandles(edx, (pnx_sp0_src - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    t1 = (SqgxContext_ResetHandles(-8, (*out_edx), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;
     *out_edx = t3;
-    (SqObject_Release(0x1099d200u, (pnx_sp0_src - 0xcu), 0x1099d200u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t4 = (*out_ecx);
+    (XI_AT(-12) SqObject_Release((*out_edx), (uintptr_t)(&g_1099d200), out_ecx, out_edx));
+    t4 = (uintptr_t)((void *)(*out_ecx));
     t5 = (*out_edx);
-    if ((XI_GLOBAL(uint32_t, 0x10669404u)) != 0u)
+    if ((*(&g_10669158.f_2ac)) != 0)
     {
         ecx = t4;
         edx = t5;
-        t6 = (XI_GLOBAL(uint32_t, 0x10669408u));
-        XI_GLOBAL(uint32_t, 0x10669400u) = (uint32_t)(0u);
-;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), t6, (pnx_esp - 0x8u), t6), 0u);
-        XI_GLOBAL(uint32_t, 0x10669408u) = (uint32_t)(0u);
-;
-        XI_GLOBAL(uint32_t, 0x10669404u) = (uint32_t)(0u);
-;
+        t6 = *((uintptr_t *)&g_10669158.p_2b0);
+        *((uintptr_t *)&g_10669158.p_2a8) = 0u;
+        YmFreeMem_prefixed(((void *)(*out_ecx)), (*out_edx), t6);
+        *((uintptr_t *)&g_10669158.p_2b0) = 0u;
+        *(&g_10669158.f_2ac) = 0u;
     }
-    if ((XI_GLOBAL(uint32_t, 0x10669410u)) == 0u)
+    if ((*((uintptr_t *)&g_10669158.p_2b8)) == 0)
     {
-        eax = ((XI_GLOBAL(uint32_t, 0x10669410u)) & 0xffffff00u) | 1u;
+        eax = ((uint32_t)(*((uintptr_t *)&g_10669158.p_2b8)) & 0xffffff00u) | 1u;
     }
     else
     {
-        eax = ((XI_GLOBAL(uint32_t, 0x10669410u)) & 0xffffff00u) | 1u;
-        XI_GLOBAL(uint32_t, 0x1066940cu) = (uint32_t)(0u);
-;
-        XI_GLOBAL(uint32_t, 0x10669410u) = (uint32_t)(0u);
-;
+        eax = ((uint32_t)(*((uintptr_t *)&g_10669158.p_2b8)) & 0xffffff00u) | 1u;
+        *((uintptr_t *)&g_10669158.p_2b4) = 0u;
+        *((uintptr_t *)&g_10669158.p_2b8) = 0u;
     }
     return eax;
-    return eax;
 }
+
+#undef SqgxContext_ResetHandles
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StAvatar_ReleaseMemory(a0, a1, a2, a3, a4) (XI_SP(a2) StAvatar_ReleaseMemory((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -14,7 +14,7 @@
 extern uintptr_t atrac3_dec_decode_frame_impl(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define atrac3_dec_decode_frame_impl(sp, ...) (atrac3_dec_decode_frame_impl)(__VA_ARGS__)
 #endif
-uint32_t atrac3_dec_decode_frame(uint32_t *arg4, uint32_t *arg5, struct o_102ca210_2 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax)
+uint32_t atrac3_dec_decode_frame(struct o_100013c0_t3 *arg4, struct o_100013c0_t3 *arg5, struct o_102ca210_2 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -31,7 +31,7 @@ uint32_t atrac3_dec_decode_frame(uint32_t *arg4, uint32_t *arg5, struct o_102ca2
     uint32_t t3;
     arg1->f_1c = arg2;
     arg1->f_20 = arg3;
-    t1 = *arg4;
+    t1 = arg4->f_0;
     arg1->f_28 = t1;
     *out_eax = t1;
     t2 = ((uint32_t)atrac3_dec_decode_frame_impl(-12, 0x0u, (uintptr_t)arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
@@ -46,11 +46,11 @@ L_102ca240:;
     {
         goto L_102ca253;
     }
-    *arg5 = 0u;
+    arg5->f_0 = 0u;
     return 0u;
 L_102ca253:;
     t3 = arg1->f_2c;
-    *arg5 = t3;
+    arg5->f_0 = t3;
     return 0u;
     return eax;
 }
@@ -58,4 +58,4 @@ L_102ca253:;
 #undef atrac3_dec_decode_frame_impl
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define atrac3_dec_decode_frame(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) atrac3_dec_decode_frame((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (struct o_102ca210_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6)))
+#define atrac3_dec_decode_frame(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) atrac3_dec_decode_frame((struct o_100013c0_t3 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1), (struct o_102ca210_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6)))

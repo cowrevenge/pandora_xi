@@ -21,10 +21,10 @@ void ntSysSetLastTeller(uintptr_t param_1, uintptr_t in_eax, uintptr_t in_ebp, u
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_ecx = (uintptr_t)g_1066268c;
+    *out_ecx = g_1066268c;
     if (g_1066268c != 0)
     {
-        (FsAcquaintanceContainer_setRecvPerson(-8, 0x0u, (uintptr_t)((struct o_100d9ae0_v0 *)(*out_ecx)), param_1, param_1, in_eax, in_ebp, in_ebx, (uintptr_t)((struct o_100d9ae0_v0 *)(*out_ecx)), in_edi, (*out_edx), in_esi, in_eax, (*out_edx), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+        (FsAcquaintanceContainer_setRecvPerson(-8, 0x0u, (*out_ecx), param_1, param_1, in_eax, in_ebp, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, in_eax, (*out_edx), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
     }
     return;
 }

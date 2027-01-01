@@ -18,7 +18,7 @@ uintptr_t fn_102a4890(uint32_t arg1, uint32_t arg2, uintptr_t *out_edx)
 {
     XI_ENTER
     struct o_102a4890_v0 *t1;
-    uint32_t t2;
+    uintptr_t t2;
     t1 = ((struct o_102a4890_v0 *)fn_102a3dc0(-4));
     t1->f_1c = arg1;
     t1->f_24 = arg2;

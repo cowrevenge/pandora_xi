@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkMenuMng_fn_10161770_10161770.h"
 
-uintptr_t CTkMenuMng_fn_10161770(struct o_10056ce0_v72 *self, uintptr_t arg1)
+uintptr_t CTkMenuMng_fn_10161770(struct o_10161630_0 *self, uintptr_t arg1)
 {
     uintptr_t ecx;
     if (self->f_1c == 0)
@@ -21,4 +21,4 @@ L_1016178d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_fn_10161770(a0, a1) ((uint32_t)(uintptr_t)CTkMenuMng_fn_10161770((struct o_10056ce0_v72 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
+#define CTkMenuMng_fn_10161770(a0, a1) ((uint32_t)(uintptr_t)CTkMenuMng_fn_10161770((struct o_10161630_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

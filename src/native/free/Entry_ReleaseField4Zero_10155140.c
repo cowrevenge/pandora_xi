@@ -3,16 +3,26 @@
 #include "Entry_ReleaseField4Zero_10155140.h"
 #include "operator_delete_10311bf0.h"
 
-void Entry_ReleaseField4Zero(struct o_10019030_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t Entry_ReleaseField4Zero(struct o_1003b210_v268 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
-    (XI_AT(-8) operator_delete(param_1->f_4, &pnx_callee_eax, &pnx_callee_ecx));
-    param_1->f_4 = 0;
-    return;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in0_esi = (uint32_t)(*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t eax;
+    uintptr_t t1;
+    uint32_t t2;
+    t1 = param_1->f_4;
+    reg_eax = t1;
+    t2 = (uint32_t)(XI_AT(-12) operator_delete(t1, &pnx_callee_eax, out_ecx));
+    eax = t2;
+    param_1->f_4 = 0u;
+    *out_esi = in_esi;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Entry_ReleaseField4Zero(a0, a1, a2, a3, a4, a5) (XI_SP(a2) Entry_ReleaseField4Zero((struct o_10019030_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define Entry_ReleaseField4Zero(a0, a1, a2, a3, a4, a5) (XI_SP(a2) Entry_ReleaseField4Zero((struct o_1003b210_v268 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "menu_abisortw_fn_10221800_10221800.h"
 
-void menu_abisortw_fn_10221800(void)
+uint32_t menu_abisortw_fn_10221800(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

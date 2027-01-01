@@ -4,9 +4,9 @@
 
 uint32_t zone_get_current_id(uint32_t arg1)
 {
-uint32_t ecx;
+    uint32_t ecx;
 
-    if ((uint16_t)arg1 < xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd94u))) + (265792)))
+    if ((uint16_t)arg1 < xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd94u)) + 0x40e40u)))
     {
         ecx = (XI_GLOBAL(uint32_t, 0x104dfd94u));
         goto L_100f9cba;
@@ -14,5 +14,4 @@ uint32_t ecx;
     return 0u;
 L_100f9cba: ;
     return xi_ld32(XI_PTR(unsigned char *, ecx + (uint16_t)arg1 * 4u));
-    return 0u;
 }

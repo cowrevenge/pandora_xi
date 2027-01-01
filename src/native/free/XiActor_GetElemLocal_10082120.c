@@ -7,11 +7,11 @@ uint32_t XiActor_GetElemLocal(uintptr_t arg2, uintptr_t *out_edx)
     double d1;
     uint32_t t2;
     d1 = (double)g_1035822c;
-    ((struct o_10033490_1 *)arg2)->f_0 = (float)((float)d1);
-    ((struct o_10033490_1 *)arg2)->f_4 = g_10358230;
+    ((struct o_10026e30_0 *)arg2)->f_0 = (float)((float)d1);
+    ((struct o_10026e30_0 *)arg2)->f_4 = g_10358230;
     t2 = g_10358234;
-    ((struct o_10033490_1 *)arg2)->f_8 = t2;
-    ((struct o_10033490_1 *)arg2)->f_c = g_10358238;
+    ((struct o_10026e30_0 *)arg2)->f_8 = t2;
+    ((struct o_10026e30_0 *)arg2)->f_c = g_10358238;
     *out_edx = t2;
     return ((uint32_t)arg2 & 0xffffff00u) | 1u;
     return 0u;

@@ -7,17 +7,17 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(uint32_t *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(uint32_t *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(uintptr_t *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(uint32_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(uint32_t *)(uintptr_t)(xi_my + (-60)))
+#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
 #define l_38 ((uintptr_t *)(uintptr_t)(xi_my + (-56)))
 #define l_28 (*(uint32_t **)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
+#define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
@@ -25,19 +25,19 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_58;
-    uint32_t l_54;
-    uint32_t l_50;
-    uintptr_t l_4c;
-    uintptr_t l_48;
-    uint32_t l_44;
-    uint32_t l_40;
-    uint32_t l_3c;
+    struct o_10010020_4 l_58;
+    struct o_100013c0_t3 l_54;
+    struct o_100013c0_t3 l_50;
+    struct o_10010020_4 l_4c;
+    struct o_10010020_4 l_48;
+    struct o_100013c0_t3 l_44;
+    struct o_100013c0_t3 l_40;
+    struct o_100013c0_t3 l_3c;
     uintptr_t l_38[4];
     uint32_t *l_28;
-    uint32_t l_24;
+    struct o_100013c0_t3 l_24;
     uintptr_t l_20;
     uintptr_t l_1c;
     uint32_t l_18;
@@ -45,7 +45,7 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
     uint32_t l_10;
     uint32_t l_c;
     uintptr_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ebx;
@@ -96,14 +96,14 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_44;
-            in_esi = l_40;
-            in_ebx = l_3c;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_3c;
-            *out_edi = l_44;
-            *out_esi = l_40;
+            in_edi = l_44.f_0;
+            in_esi = l_40.f_0;
+            in_ebx = l_3c.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_3c.f_0;
+            *out_edi = l_44.f_0;
+            *out_esi = l_40.f_0;
             goto E_10303170;
         case 2:
             eax = (*out_eax);
@@ -112,16 +112,16 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            in_edi = l_44;
-            in_esi = l_40;
-            in_ebx = l_3c;
+            loc_48 = l_48.f_0;
+            in_edi = l_44.f_0;
+            in_esi = l_40.f_0;
+            in_ebx = l_3c.f_0;
             loc_8 = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_3c;
-            *out_edi = l_44;
-            *out_esi = l_40;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_3c.f_0;
+            *out_edi = l_44.f_0;
+            *out_esi = l_40.f_0;
             goto E_10303179;
         case 3:
             eax = (*out_eax);
@@ -130,16 +130,16 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            in_edi = l_44;
-            in_esi = l_40;
-            in_ebx = l_3c;
+            loc_48 = l_48.f_0;
+            in_edi = l_44.f_0;
+            in_esi = l_40.f_0;
+            in_ebx = l_3c.f_0;
             loc_8 = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_3c;
-            *out_edi = l_44;
-            *out_esi = l_40;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_3c.f_0;
+            *out_edi = l_44.f_0;
+            *out_esi = l_40.f_0;
             goto E_103031b6;
         case 4:
             eax = (*out_eax);
@@ -148,13 +148,13 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_20 = l_20;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103031be;
         case 5:
             eax = (*out_eax);
@@ -163,13 +163,13 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_20 = l_20;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103031d0;
         case 6:
             eax = (*out_eax);
@@ -178,13 +178,13 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_20 = l_20;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103031e4;
         case 7:
             eax = (*out_eax);
@@ -193,12 +193,12 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_28 = (uintptr_t)l_28;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = l_1c;
             loc_18 = l_18;
@@ -206,7 +206,7 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103031ed;
         case 8:
             eax = (*out_eax);
@@ -215,19 +215,19 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_28 = (uintptr_t)l_28;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = l_1c;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10303205;
         case 9:
             eax = (*out_eax);
@@ -236,12 +236,12 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_28 = (uintptr_t)l_28;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = l_1c;
             loc_18 = l_18;
@@ -249,7 +249,7 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_1030321b;
         case 10:
             eax = (*out_eax);
@@ -258,19 +258,19 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_28 = (uintptr_t)l_28;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = l_1c;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_1030322b;
         case 11:
             eax = (*out_eax);
@@ -279,12 +279,12 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_28 = (uintptr_t)l_28;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = l_1c;
             loc_18 = l_18;
@@ -292,7 +292,7 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10303234;
         case 12:
             eax = (*out_eax);
@@ -301,12 +301,12 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_28 = (uintptr_t)l_28;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = l_1c;
             loc_18 = l_18;
@@ -314,7 +314,7 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10303237;
         case 13:
             eax = (*out_eax);
@@ -323,12 +323,12 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_28 = (uintptr_t)l_28;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = l_1c;
             loc_18 = l_18;
@@ -336,7 +336,7 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10303253;
         case 14:
             eax = (*out_eax);
@@ -345,12 +345,12 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_28 = (uintptr_t)l_28;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = l_1c;
             loc_18 = l_18;
@@ -358,7 +358,7 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10303262;
         case 15:
             eax = (*out_eax);
@@ -367,12 +367,12 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_28 = (uintptr_t)l_28;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = l_1c;
             loc_18 = l_18;
@@ -380,7 +380,7 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10303278;
         case 16:
             eax = (*out_eax);
@@ -389,12 +389,12 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_28 = (uintptr_t)l_28;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = l_1c;
             loc_18 = l_18;
@@ -402,7 +402,7 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_1030327b;
         case 17:
             eax = (*out_eax);
@@ -428,13 +428,13 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_20 = l_20;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103032a2;
         case 20:
             eax = (*out_eax);
@@ -443,13 +443,13 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_20 = l_20;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103032a7;
         case 21:
             eax = (*out_eax);
@@ -458,13 +458,13 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_20 = l_20;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103032b3;
         case 22:
             eax = (*out_eax);
@@ -473,13 +473,13 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_20 = l_20;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103032c5;
         case 23:
             eax = (*out_eax);
@@ -496,13 +496,13 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_44 = l_44;
-            loc_40 = l_40;
-            loc_3c = l_3c;
+            loc_48 = l_48.f_0;
+            loc_44 = l_44.f_0;
+            loc_40 = l_40.f_0;
+            loc_3c = l_3c.f_0;
             loc_20 = l_20;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103032dd;
         case 25:
             eax = (*out_eax);
@@ -511,7 +511,7 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             goto E_103032ea;
         case 26:
             eax = (*out_eax);
@@ -520,18 +520,17 @@ uintptr_t D3DX_consume_data(uint32_t pnx_entry, void *self, uint32_t in_ebp, uin
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             goto E_103032eb;
         default:
             break;
     }
-E_10303151:;
-    l_4 = in_ebp;
-    l_3c = in_ebx;
-    l_40 = in_esi;
+    l_4.f_0 = in_ebp;
+    l_3c.f_0 = in_ebx;
+    l_40.f_0 = in_esi;
     t1 = ((struct o_10303151_11 *)arg_0x4);
     arg_0x4 = 0u;
-    l_44 = in_edi;
+    l_44.f_0 = in_edi;
     if (((int32_t)t1->f_120) <= 0)
     {
         ecx = (uintptr_t)self;
@@ -548,26 +547,26 @@ E_10303151:;
         loc_8 = (uint32_t)esi + 0x124u;
     L_10303179:;
     E_10303179:;
-        l_48 = 1u;
-        t2 = (*((struct o_102570f0_0 **)loc_8))->f_c;
-        l_4c = t2;
-        t3 = ((struct o_10303151_v171 *)esi)->f_80 * (*((struct o_102570f0_0 **)loc_8))->f_c;
-        l_50 = t3;
-        t4 = ((struct o_10303151_v173 *)edi)->a_48[(int32_t)((*((struct o_102570f0_0 **)loc_8))->f_4)];
-        l_54 = t4;
-        l_58 = (uintptr_t)((struct o_10303151_v171 *)esi);
-        *out_eax = (*((struct o_102570f0_0 **)loc_8))->f_4;
+        l_48.f_0 = 1u;
+        t2 = (*((struct o_10087480_v139 **)loc_8))->f_c;
+        l_4c.f_0 = t2;
+        t3 = ((struct o_10303151_v171 *)esi)->f_80 * (*((struct o_10087480_v139 **)loc_8))->f_c;
+        l_50.f_0 = t3;
+        t4 = ((struct o_10303151_v173 *)edi)->a_48[(int32_t)((*((struct o_10087480_v139 **)loc_8))->f_4)];
+        l_54.f_0 = t4;
+        l_58.f_0 = (uintptr_t)((struct o_10303151_v171 *)esi);
+        *out_eax = (*((struct o_10087480_v139 **)loc_8))->f_4;
         *out_edx = (uintptr_t)((struct o_10303151_v171 *)esi)->f_4;
-        t5 = (*((struct o_102570f0_0 **)loc_8))->f_4;
+        t5 = (*((struct o_10087480_v139 **)loc_8))->f_4;
         t6 = ((struct o_10303151_v171 *)esi)->f_4;
-        t7 = XI_CALL_AT(-68, (uintptr_t)t6->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t2, (uintptr_t)((struct o_10303151_v171 *)esi), (uintptr_t)t4, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)1u);
+        t7 = XI_CALL_AT(-68, (uintptr_t)t6->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 5u, (uintptr_t)((struct o_10303151_v171 *)esi), (uintptr_t)t4, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)1u);
         t8 = (*out_edx);
         t9 = l_8 + 4u;
         l_8 = t9;
         t10 = arg_0x4;
         l_38[(int32_t)((uint32_t)t10)] = t7;
         t11 = ((struct o_10303151_v171 *)esi)->f_120;
-        arg_0x4 = (uint32_t)((uint32_t)t10 + 1u);
+        arg_0x4 = (uint32_t)t10 + 1u;
         if (((int32_t)((uint32_t)t10 + 1u)) < ((int32_t)t11))
         {
             loc_8 = t9;
@@ -595,11 +594,11 @@ E_103032b3:;
     if (((struct o_10303151_v207 *)esi)->f_80 >= ((struct o_10303151_v207 *)esi)->f_118)
     {
     E_103032dd:;
-        l_48 = (uintptr_t)((struct o_10302f74_v198 *)esi);
+        l_48.f_0 = (uintptr_t)((struct o_10302f74_v198 *)esi);
         *out_edx = edx;
-        XI_CALL_AT(-68, (uintptr_t)((struct o_10302f74_v198 *)esi)->f_18c->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_10302f74_v198 *)esi));
+        XI_CALL_AT(-68, (uintptr_t)((struct o_10302f74_v198 *)esi)->f_18c->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10302f74_v198 *)esi));
         t13 = (*out_edx);
-        l_48 = 4u;
+        l_48.f_0 = 4u;
         edx = t13;
         loc_48 = 4u;
     }
@@ -608,9 +607,9 @@ E_103032b3:;
         eax = ((struct o_10303151_v207 *)esi)->f_80;
     E_103032c5:;
         *out_edx = edx;
-        (D3DX_start_iMCU_row((struct o_10302f25_0 *)((struct o_10302f74_v205 *)esi)), 0u);
+        D3DX_start_iMCU_row((struct o_10302f25_0 *)((struct o_10302f74_v205 *)esi));
         t12 = (*out_edx);
-        l_48 = 3u;
+        l_48.f_0 = 3u;
         edx = t12;
         loc_48 = 3u;
     }
@@ -618,10 +617,10 @@ E_103032ea:;
     eax = loc_48;
 L_103032eb:;
 E_103032eb:;
-    *out_ebx = l_3c;
-    *out_esi = l_40;
-    *out_edi = l_44;
-    *out_ebp = l_4;
+    *out_ebx = l_3c.f_0;
+    *out_esi = l_40.f_0;
+    *out_edi = l_44.f_0;
+    *out_ebp = l_4.f_0;
     *out_edx = edx;
     return eax;
 L_103031be:;
@@ -655,18 +654,18 @@ E_103031d0:;
     L_103031ed:;
     E_103031ed:;
         l_18 = 0u;
-        t16 = (*((struct o_n17815 **)loc_1c))->f_34;
-        if (((int32_t)(*((struct o_n17815 **)loc_1c))->f_38) <= 0)
+        t16 = (*((struct o_n18922 **)loc_1c))->f_34;
+        if (((int32_t)(*((struct o_n18922 **)loc_1c))->f_38) <= 0)
         {
             loc_18 = 0u;
         }
         else
         {
             eax = (uint32_t)t16 * (uint32_t)loc_20;
-            ecx = (uintptr_t)(*((struct o_n17815 **)loc_1c));
+            ecx = (uintptr_t)(*((struct o_n18922 **)loc_1c));
             ebx = t16;
         E_10303205:;
-            l_24 = (uint32_t)((uint32_t)eax << 7u);
+            l_24.f_0 = (uint32_t)((uint32_t)eax << 7u);
             t17 = ((uint32_t)loc_8 * 4u) + (uint32_t)l_38[(int32_t)((uint32_t)arg_0x4)];
             l_14 = t17;
             loc_18 = 0u;
@@ -677,12 +676,12 @@ E_103031d0:;
             l_10 = 0u;
             if (((int32_t)ebx) <= 0)
             {
-                edx = loc_24 + (*((uint32_t *)loc_14));
+                edx = loc_24 + ((struct o_100013c0_t3 *)loc_14)->f_0;
                 loc_10 = 0u;
             }
             else
             {
-                edx = loc_24 + (*((uint32_t *)loc_14));
+                edx = loc_24 + ((struct o_100013c0_t3 *)loc_14)->f_0;
             E_1030322b:;
                 ebx = (uintptr_t)(&((struct o_10303151_v205 *)edi)->a_20[(int32_t)loc_c]);
                 loc_10 = 0u;
@@ -717,7 +716,7 @@ E_103031d0:;
             loc_18 = loc_18 + 1u;
         }
     E_10303262:;
-        arg_0x4 = (uint32_t)((uint32_t)arg_0x4 + 1u);
+        arg_0x4 = (uint32_t)arg_0x4 + 1u;
         l_1c = (uint32_t)((uint32_t)loc_1c + 4u);
         if (((int32_t)arg_0x4) < ((int32_t)((struct o_10303151_v229 *)esi)->f_120))
         {
@@ -728,27 +727,27 @@ E_103031d0:;
         ebx = loc_20;
     }
 E_1030327b:;
-    l_48 = (uintptr_t)(&((struct o_10303151_v205 *)edi)->a_20[0]);
-    l_4c = (uintptr_t)((struct o_10303151_v229 *)esi);
+    l_48.f_0 = (uintptr_t)(&((struct o_10303151_v205 *)edi)->a_20[0]);
+    l_4c.f_0 = (uintptr_t)((struct o_10303151_v229 *)esi);
     *out_eax = (uintptr_t)(&((struct o_10303151_v205 *)edi)->a_20[0]);
     *out_edx = edx;
-    t18 = XI_CALL_AT(-68, (uintptr_t)((struct o_10303151_v229 *)esi)->f_194->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_10303151_v229 *)esi)->f_194, (uintptr_t)((struct o_10303151_v229 *)esi), (uintptr_t)(&((struct o_10303151_v205 *)edi)->a_20[0]));
+    t18 = XI_CALL_AT(-68, (uintptr_t)((struct o_10303151_v229 *)esi)->f_194->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10303151_v229 *)esi)->f_194, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10303151_v229 *)esi), (uintptr_t)(&((struct o_10303151_v205 *)edi)->a_20[0]));
     t19 = (*out_edx);
     if (((uint8_t)t18) == 0u)
     {
         edx = t19;
         goto L_103032d0;
     }
-    ecx = l_48;
+    ecx = l_48.f_0;
     edx = t19;
 E_1030328f:;
     l_20 = (uint32_t)((uint32_t)ebx + 1u);
     if (((uint32_t)ebx + 1u) < ((struct o_10303151_v229 *)esi)->f_134)
     {
-        loc_4 = l_4;
-        loc_3c = l_3c;
-        loc_40 = l_40;
-        loc_44 = l_44;
+        loc_4 = l_4.f_0;
+        loc_3c = l_3c.f_0;
+        loc_40 = l_40.f_0;
+        loc_44 = l_44.f_0;
         loc_8 = l_8;
         loc_20 = (uint32_t)ebx + 1u;
         ebx = (uint32_t)ebx + 1u;
@@ -756,10 +755,10 @@ E_1030328f:;
     }
 E_1030329f:;
     eax = l_8;
-    loc_4 = l_4;
-    loc_3c = l_3c;
-    loc_40 = l_40;
-    loc_44 = l_44;
+    loc_4 = l_4.f_0;
+    loc_3c = l_3c.f_0;
+    loc_40 = l_40.f_0;
+    loc_44 = l_44.f_0;
 L_103032a2:;
 E_103032a2:;
     ((struct o_10303151_v205 *)edi)->f_14 = 0u;
@@ -776,7 +775,7 @@ E_103032d0:;
     ((struct o_1026be32_1 *)edi)->f_14 = ebx;
     eax = 0u;
     goto L_103032eb;
-    return eax;
+    return 0u;
 }
 
 #undef l_10

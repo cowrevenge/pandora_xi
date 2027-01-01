@@ -1,16 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019bfa0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019bfa0 */
+#define XI_TYPED
 #include "ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper_1019bfa0.h"
 #include "cow_net_clock_seconds_100dc080.h"
 
-void ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+uintptr_t ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper(struct o_1019bfa0_0 *param_1, uint32_t in_eax, uintptr_t in_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = cow_net_clock_seconds();
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(uVar1));
-      return;
-/* COW_LIFTED END */
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    t1 = cow_net_clock_seconds();
+    eax = t1;
+    param_1->f_28 = eax;
+    reg_esi = in_esi;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper(a0, a1, a2) ((uint32_t)(uintptr_t)ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper((struct o_1019bfa0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2)))

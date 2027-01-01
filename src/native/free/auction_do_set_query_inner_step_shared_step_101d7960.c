@@ -25,26 +25,26 @@ uintptr_t auction_do_set_query_inner_step_shared_step(void *self, uintptr_t arg1
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_124 (*(uintptr_t *)(uintptr_t)(xi_my + (-292)))
-#define l_120 (*(uintptr_t *)(uintptr_t)(xi_my + (-288)))
-#define l_11c (*(uintptr_t *)(uintptr_t)(xi_my + (-284)))
+#define l_124 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-292)))
+#define l_120 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-288)))
+#define l_11c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-284)))
 #define l_118 (*(uintptr_t *)(uintptr_t)(xi_my + (-280)))
-#define l_114 (*(uintptr_t *)(uintptr_t)(xi_my + (-276)))
-#define l_110 (*(uint32_t *)(uintptr_t)(xi_my + (-272)))
-#define l_10c (*(uint32_t *)(uintptr_t)(xi_my + (-268)))
-#define l_108 (*(uint32_t *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(uint32_t *)(uintptr_t)(xi_my + (-260)))
+#define l_114 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-276)))
+#define l_110 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-272)))
+#define l_10c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-268)))
+#define l_108 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-264)))
+#define l_104 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-256)))
 #else
-    uintptr_t l_124;
-    uintptr_t l_120;
-    uintptr_t l_11c;
+    struct o_10010020_4 l_124;
+    struct o_10010020_4 l_120;
+    struct o_10010020_4 l_11c;
     uintptr_t l_118;
-    uintptr_t l_114;
-    uint32_t l_110;
-    uint32_t l_10c;
-    uint32_t l_108;
-    uint32_t l_104;
+    struct o_10010020_4 l_114;
+    struct o_100013c0_t3 l_110;
+    struct o_100013c0_t3 l_10c;
+    struct o_100013c0_t3 l_108;
+    struct o_100013c0_t3 l_104;
     struct x_YmMcb l_100;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -63,18 +63,18 @@ uintptr_t auction_do_set_query_inner_step_shared_step(void *self, uintptr_t arg1
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    l_108 = in_ebx;
-    l_10c = in_esi;
-    l_110 = in_edi;
-    l_114 = arg1;
+    l_108.f_0 = in_ebx;
+    l_10c.f_0 = in_esi;
+    l_110.f_0 = in_edi;
+    l_114.f_0 = arg1;
     l_118 = (uintptr_t)(&g_1037ee34);
-    l_11c = (uintptr_t)(&l_100);
+    l_11c.f_0 = (uintptr_t)(&l_100);
     *out_edx = in_edx;
     ((uint32_t)fn_10312031(-288, 0x0u, (*out_ecx), (uintptr_t)(&l_100), (uintptr_t)(&g_1037ee34), in_ebp, edx, esi, esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_100), (uintptr_t)(&g_1037ee34)));
     t1 = (uint32_t)(*out_edx);
-    l_114 = (uintptr_t)(&l_104);
+    l_114.f_0 = (uintptr_t)(&l_104);
     l_118 = 0u;
-    l_11c = arg1;
+    l_11c.f_0 = arg1;
     *out_ecx = (uintptr_t)self;
     *out_edx = t1;
     t2 = YkWndAuctionMarket_set_query_inner_step_shared_step((uintptr_t)((void *)(*out_ecx)), arg1, 0u, (uintptr_t)(&l_104), out_ecx, out_edx);
@@ -90,18 +90,18 @@ uintptr_t auction_do_set_query_inner_step_shared_step(void *self, uintptr_t arg1
     ecx = t3;
     esi = 0u;
 L_101d7999:;
-    t5 = l_104;
-    l_114 = t5;
+    t5 = l_104.f_0;
+    l_114.f_0 = t5;
     l_118 = eax;
-    l_11c = esi;
-    l_120 = (uintptr_t)(&g_1037ee28);
-    l_124 = (uintptr_t)(&l_100);
+    l_11c.f_0 = esi;
+    l_120.f_0 = (uintptr_t)(&g_1037ee28);
+    l_124.f_0 = (uintptr_t)(&l_100);
     *out_edx = t5;
     ((uint32_t)fn_10312031(-296, 0x0u, (*out_ecx), (uintptr_t)(&l_100), (uintptr_t)(&g_1037ee28), in_ebp, edx, esi, esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_100), (uintptr_t)(&g_1037ee28)));
     t6 = (uint32_t)(*out_edx);
-    l_114 = (uintptr_t)(&l_104);
+    l_114.f_0 = (uintptr_t)(&l_104);
     l_118 = (uint32_t)((uint32_t)esi + 1u);
-    l_11c = arg1;
+    l_11c.f_0 = arg1;
     *out_ecx = (uintptr_t)self;
     *out_edx = t6;
     t7 = YkWndAuctionMarket_set_query_inner_step_shared_step((uintptr_t)((void *)(*out_ecx)), arg1, (uint32_t)esi + 1u, (uintptr_t)(&l_104), out_ecx, out_edx);

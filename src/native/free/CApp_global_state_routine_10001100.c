@@ -6,11 +6,11 @@ uintptr_t CApp_global_state_routine(uint32_t pnx_entry, uint32_t arg1, uint32_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uint32_t ecx;
@@ -24,315 +24,315 @@ uintptr_t CApp_global_state_routine(uint32_t pnx_entry, uint32_t arg1, uint32_t 
         case 1:
             eax = (uint32_t)(*out_eax);
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001112;
         case 2:
             eax = (uint32_t)(*out_eax);
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000111f;
         case 3:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001134;
         case 4:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000113e;
         case 5:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001143;
         case 6:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000114d;
         case 7:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001152;
         case 8:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001156;
         case 9:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001160;
         case 10:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001167;
         case 11:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000116c;
         case 12:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001176;
         case 13:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000117b;
         case 14:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001180;
         case 15:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000118a;
         case 16:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001191;
         case 17:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001198;
         case 18:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011a2;
         case 19:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011a9;
         case 20:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011b0;
         case 21:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011ba;
         case 22:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011c1;
         case 23:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011c8;
         case 24:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011d2;
         case 25:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011d9;
         case 26:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011e0;
         case 27:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011ea;
         case 28:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011ef;
         case 29:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011f9;
         case 30:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100011fe;
         case 31:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001208;
         case 32:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000120d;
         case 33:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001217;
         case 34:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1000121c;
         case 35:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10001226;
         default:
             break;

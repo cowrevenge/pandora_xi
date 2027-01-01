@@ -14,7 +14,7 @@
 extern uintptr_t CTkItemData_LoadItemDataNow_NOICON(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkItemData_LoadItemDataNow_NOICON(sp, ...) (CTkItemData_LoadItemDataNow_NOICON)(__VA_ARGS__)
 #endif
-uintptr_t CTkEquip_fn_101317b0(uint16_t *arg1, uintptr_t arg2, uintptr_t in_edi, uintptr_t in_esi)
+uintptr_t CTkEquip_fn_101317b0(uint16_t *arg1, uint32_t arg2, uintptr_t in_edi, uintptr_t in_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -29,14 +29,14 @@ uintptr_t CTkEquip_fn_101317b0(uint16_t *arg1, uintptr_t arg2, uintptr_t in_edi,
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    struct o_101317b0_v12 *t1;
+    struct o_1007ffa0_v199 *t1;
     uint32_t zf;
     if (arg1 == 0)
     {
         eax = (uintptr_t)arg1;
         goto L_101317f0;
     }
-    t1 = ((struct o_101317b0_v12 *)CTkItemData_LoadItemDataNow_NOICON(-12, 0x0u, (uintptr_t)g_10621808, *arg1, in_edi, edx, in_esi, in_edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = ((struct o_1007ffa0_v199 *)CTkItemData_LoadItemDataNow_NOICON(-12, 0x0u, (uintptr_t)g_10621808, *arg1, in_edi, edx, in_esi, in_edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     if (t1 == 0)
     {
         eax = (uintptr_t)t1;
@@ -44,7 +44,7 @@ uintptr_t CTkEquip_fn_101317b0(uint16_t *arg1, uintptr_t arg2, uintptr_t in_edi,
     }
     eax = (uintptr_t)t1;
     ecx = 0u;
-    edx = ((struct o_101317b0_v12 *)eax)->f_14_2;
+    edx = ((struct o_1007ffa0_v199 *)eax)->f_14;
     eax = arg2;
     cf = 0u;
     pf = PARITY(0u);
@@ -56,11 +56,11 @@ L_101317da:;
     {
         goto L_101317ea;
     }
-    if (eax == 0)
+    if (((uint32_t)eax) == 0u)
     {
         goto L_101317f7;
     }
-    eax = (uint32_t)eax - 1u;
+    eax = ((uint32_t)eax) - 1u;
 L_101317ea:;
     if (((int32_t)(ecx + 1u)) < 16)
     {
@@ -82,4 +82,4 @@ L_101317f7:;
 #undef CTkItemData_LoadItemDataNow_NOICON
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkEquip_fn_101317b0(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a4) CTkEquip_fn_101317b0((uint16_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))))
+#define CTkEquip_fn_101317b0(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a4) CTkEquip_fn_101317b0((uint16_t *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))))

@@ -11,7 +11,7 @@ void gcEquipLookNext(uintptr_t *out_eax)
         uVar1 = ((struct o_10014220_v6 *)g_104dfd98)->f_19ad4;
         while ((uint32_t)uVar1 < 0x10)
         {
-            if ((((char)((struct o_10055ea0_v65 *)piVar2)->f_4) != '\0') && (((struct o_10055ea0_v65 *)piVar2)->f_0 != 0x10))
+            if ((((char)((struct o_10055ea0_v67 *)piVar2)->f_4) != '\0') && (((struct o_10055ea0_v67 *)piVar2)->f_0 != 0x10))
             {
                 ((struct o_10014220_v6 *)g_104dfd98)->f_19ad4 = (uint32_t)(((int32_t)((struct o_10014220_v6 *)g_104dfd98)->f_19ad4) + 1);
                 ((struct o_10014220_v6 *)g_104dfd98)->f_19ad8 = piVar2 + (4u * 2);

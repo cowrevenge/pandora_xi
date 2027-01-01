@@ -28,10 +28,10 @@ void TargetMenu_wraps_file_buffer_release_data(struct o_10154040_0 *self, uint32
     t5 = (uint32_t)(XI_AT(-16) operator_delete(t4, out_eax, &pnx_callee_ecx));
     t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
-    t7 = ((XI_AT(-8) file_buffer_release_data((struct o_10257b40_0 *)(&self->f_64), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
+    t7 = ((XI_AT(-8) file_buffer_release_data((struct o_10257b40_0 *)(&self->a_64[0]), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
-    (XI_AT(-4) MenuPanels_forward_indirect_f_shared_step((struct o_1022ed10_0 *)(&self->a_8[0]), t7, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    (XI_AT(-4) MenuPanels_forward_indirect_f_shared_step((struct o_10156430_0 *)(&self->a_8[0]), t7, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     return;
     return;
 }

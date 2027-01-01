@@ -9,12 +9,13 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
@@ -50,10 +51,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d6a7;
         case 2:
             eax = (*out_eax);
@@ -67,10 +68,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d6ac;
         case 3:
             eax = (*out_eax);
@@ -84,10 +85,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d6b5;
         case 4:
             eax = (*out_eax);
@@ -101,10 +102,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d6bf;
         case 5:
             eax = (*out_eax);
@@ -118,10 +119,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d6c6;
         case 6:
             eax = (*out_eax);
@@ -135,10 +136,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d6c9;
         case 7:
             eax = (*out_eax);
@@ -152,10 +153,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d6cd;
         case 8:
             eax = (*out_eax);
@@ -169,10 +170,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d6d4;
         case 9:
             ecx = (*out_ecx);
@@ -185,10 +186,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d6ee;
         case 10:
             eax = (*out_eax);
@@ -202,10 +203,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d6f3;
         case 11:
             eax = (*out_eax);
@@ -219,10 +220,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d6f7;
         case 12:
             eax = (*out_eax);
@@ -236,10 +237,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d700;
         case 13:
             eax = (*out_eax);
@@ -253,10 +254,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d705;
         case 14:
             ecx = (*out_ecx);
@@ -269,10 +270,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d717;
         case 15:
             eax = (*out_eax);
@@ -286,10 +287,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d71c;
         case 16:
             eax = (*out_eax);
@@ -303,10 +304,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d720;
         case 17:
             eax = (*out_eax);
@@ -320,10 +321,10 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d728;
         case 18:
             eax = (*out_eax);
@@ -337,18 +338,20 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007d72f;
         default:
             break;
     }
-E_1007d6a0:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-12) party_is_leader_or_solo(out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = ((XI_AT(-12) party_is_leader_or_solo(&pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -374,7 +377,7 @@ E_1007d6b5:;
 E_1007d6bf:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = gcConfSet(2u, edx);
+    t4 = gcConfSet(2u, (*out_edx));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -393,7 +396,7 @@ E_1007d6cd:;
     return arg3;
 L_1007d6d4:;
 E_1007d6d4:;
-    t6 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
+    t6 = ((struct o_10078260_v92 *)g_103551e0)->f_4;
     esi = t6;
     edi = (uintptr_t)(&g_10357d7c);
     ecx = 3u;
@@ -443,7 +446,7 @@ E_1007d6f3:;
 E_1007d6f7:;
     *out_eax = eax;
     *out_edx = edx;
-    t7 = gcConfSet2(2u, 1u, out_eax, out_ecx);
+    t7 = gcConfSet2(2u, 1u, &pnx_callee_eax, out_ecx);
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -498,7 +501,7 @@ E_1007d71c:;
 E_1007d720:;
     *out_eax = eax;
     *out_edx = edx;
-    t9 = gcConfSet2(2u, eax, out_eax, out_ecx);
+    t9 = gcConfSet2(2u, eax, &pnx_callee_eax, out_ecx);
     t10 = (*out_edx);
     eax = t9;
     edx = t10;
@@ -513,7 +516,6 @@ E_1007d72f:;
     *out_edi = in_edi;
     *out_edx = edx;
     return -arg3;
-    return (uint32_t)eax;
 }
 
 #undef l_4

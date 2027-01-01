@@ -1,16 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e67c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e67c0 */
+#define XI_TYPED
 #include "gcFriendChrUpdateTimingNextSet_100e67c0.h"
+#include "cow_net_clock_seconds_100dc080.h"
 
-uint32_t gcFriendChrUpdateTimingNextSet()
+uintptr_t gcFriendChrUpdateTimingNextSet(void)
 {
-uint32_t callee_result = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
-    uint32_t ecx = callee_result;
-    uint32_t eax = (XI_GLOBAL(uint32_t, 0x104df770u));
-
-    ecx += xi_ld32(XI_PTR(unsigned char *, eax) + (312));
-    xi_st32(XI_PTR(unsigned char *, eax) + (316), (uint32_t)(ecx));
-
-    return eax;
-    return eax;
+    uintptr_t eax;
+    uintptr_t t1;
+    uint32_t t2;
+    uintptr_t t3;
+    t1 = cow_net_clock_seconds();
+    eax = t1;
+    t2 = (uint32_t)eax + ((struct o_100e19a0_v0 *)g_104df770)->f_138;
+    t3 = g_104df770;
+    ((struct o_100e19a0_v0 *)t3)->f_13c = t2;
+    return t3;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcFriendChrUpdateTimingNextSet() ((uint32_t)(uintptr_t)gcFriendChrUpdateTimingNextSet())

@@ -14,17 +14,26 @@
 extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
 #endif
-void CTkEquip_OnKey(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CTkEquip_OnKey(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    StringPageDestroyAll(0, (uintptr_t)((struct o_100a36c0_3 *)(*out_ecx)), 3u, (*out_edx), 14u, 3u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    return;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    *out_edx = in_edx;
+    t1 = StringPageDestroyAll(-12, (uintptr_t)((void *)(*out_ecx)), 3u, (*out_edx), 0xeu, 3u, &pnx_callee_eax, out_ecx, out_edx);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    return eax;
 }
 
 #undef StringPageDestroyAll
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkEquip_OnKey(a0, a1, a2, a3) (XI_SP(a1) CTkEquip_OnKey((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define CTkEquip_OnKey(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) CTkEquip_OnKey((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

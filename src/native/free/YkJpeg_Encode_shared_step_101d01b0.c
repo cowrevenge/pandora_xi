@@ -4,7 +4,7 @@
 
 void YkJpeg_Encode_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t esi;
@@ -16,11 +16,11 @@ uint32_t eax;
 
     if (arg2 == 0u)
     {
-    ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x61cu);
+        ebp = (uint32_t)(uintptr_t)(self) + 0x61cu;
     }
     else
     {
-    ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x65cu);
+        ebp = (uint32_t)(uintptr_t)(self) + 0x65cu;
     }
     esi = 0u;
 L_101d01ce: ;
@@ -44,9 +44,9 @@ L_101d01ce: ;
         esi = esi + 1u;
         goto L_101d01ce;
     }
-    t4 = xi_ld32(XI_PTRP(unsigned char *, arg2 * 4u + (uint32_t)(uintptr_t)(self) + 0x10u));
-    xi_st32(XI_PTRP(unsigned char *, arg2 * 4u + (uint32_t)(uintptr_t)(self) + 0x10u), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
-    t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) - t4;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t5));
+    t4 = xi_ld32(XI_PTR(unsigned char *, arg2 * 4u + (uint32_t)(uintptr_t)(self) + 0x10u));
+    xi_st32(XI_PTR(unsigned char *, arg2 * 4u + (uint32_t)(uintptr_t)(self) + 0x10u), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1))));
+    t5 = xi_ld32(XI_PTR(unsigned char *, arg1)) - t4;
+    xi_st32(XI_PTR(unsigned char *, arg1), (uint32_t)(t5));
     return;
 }

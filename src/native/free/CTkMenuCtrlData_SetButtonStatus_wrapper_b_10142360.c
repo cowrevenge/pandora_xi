@@ -3,7 +3,7 @@
 #include "CTkMenuCtrlData_SetButtonStatus_wrapper_b_10142360.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void CTkMenuCtrlData_SetButtonStatus_wrapper_b(struct o_1006baf0_1 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void CTkMenuCtrlData_SetButtonStatus_wrapper_b(struct o_10028b90_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -39,4 +39,4 @@ void CTkMenuCtrlData_SetButtonStatus_wrapper_b(struct o_1006baf0_1 *self, uint32
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_SetButtonStatus_wrapper_b(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CTkMenuCtrlData_SetButtonStatus_wrapper_b((struct o_1006baf0_1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define CTkMenuCtrlData_SetButtonStatus_wrapper_b(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CTkMenuCtrlData_SetButtonStatus_wrapper_b((struct o_10028b90_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -3,25 +3,43 @@
 #include "DmsgTextSubH_wraps_dtor_10258b00.h"
 #include "XiString_dtor_1018d250.h"
 
-void DmsgTextSubH_wraps_dtor(struct o_10258b00_0 *self, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t DmsgTextSubH_wraps_dtor(struct o_10258b00_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     self->f_0 = (uintptr_t)c_1033ce9c;
-    *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-8) XiString_dtor((uintptr_t)(&self->p_10), 0u, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u));
-    t2 = (uint32_t)(*out_edx);
-    *out_edx = t2;
-    ((XI_AT(-8) XiString_dtor((uintptr_t)(&self->p_4), 0u, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
-    t3 = (uint32_t)(*out_edx);
+    {
+        *out_edx = in_edx;
+        pnx_callee_esi = reg_esi;
+        t1 = (XI_AT(-8) XiString_dtor((uintptr_t)(&self->p_10), reg_eax, &reg_ecx, out_edx, &pnx_callee_esi));
+    }
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    reg_eax = eax;
+    {
+        *out_edx = edx;
+        pnx_callee_esi = reg_esi;
+        t3 = (XI_AT(-8) XiString_dtor((uintptr_t)(&self->p_4), reg_eax, &reg_ecx, out_edx, &pnx_callee_esi));
+    }
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
     self->f_0 = (uintptr_t)c_1033ce88;
-    *out_edx = t3;
-    return;
+    reg_esi = in_esi;
+    *out_edx = edx;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgTextSubH_wraps_dtor(a0, a1, a2, a3) (XI_SP(a2) DmsgTextSubH_wraps_dtor((struct o_10258b00_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))
+#define DmsgTextSubH_wraps_dtor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) DmsgTextSubH_wraps_dtor((struct o_10258b00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

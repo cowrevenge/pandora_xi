@@ -32,7 +32,7 @@ uint32_t Cell_switch_routine_m(uint32_t arg1, uint32_t in_edx, uintptr_t *out_ed
     }
     return 0;
 L_10122a44:;
-    ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_23c;
+    ecx = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_23c;
     edx = in_edx;
 L_10122aec:;
     if (!(((uint32_t)ecx) & 1u))
@@ -42,20 +42,20 @@ L_10122aec:;
     *out_edx = edx;
     return 1u;
 L_10122a54:;
-    ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c;
+    ecx = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c;
     edx = in_edx;
     goto L_10122aec;
 L_10122a65:;
-    if (!(((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_23c & 1u))
+    if (!(((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_23c & 1u))
     {
-        eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_23c & 1u;
-        ecx = *(&g_104e1958.a_0[0].f_3ec);
+        eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_23c & 1u;
+        ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
         eax = eax & 0xffffff00u;
     }
     else
     {
-        eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_23c & 1u;
-        ecx = *(&g_104e1958.a_0[0].f_3ec);
+        eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_23c & 1u;
+        ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
         eax = (eax & 0xffffff00u) | 1u;
     }
     t2 = ((struct o_10122a30_v8 *)ecx)->f_22c;
@@ -64,16 +64,16 @@ L_10122a65:;
     *out_edx = t2 & 1u;
     return eax;
 L_10122a9a:;
-    if (!(((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c & 1u))
+    if (!(((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c & 1u))
     {
-        eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c & 1u;
-        ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c & 1u;
-        edx = *(&g_104e1958.a_0[0].f_3ec);
+        eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c & 1u;
+        ecx = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c & 1u;
+        edx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
         goto L_10122ac2;
     }
-    eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c & 1u;
-    ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c & 1u;
-    edx = *(&g_104e1958.a_0[0].f_3ec);
+    eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c & 1u;
+    ecx = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c & 1u;
+    edx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
     ((struct o_10120d70_v1 *)edx)->f_228 = 0u;
     ((struct o_10120d70_v1 *)edx)->f_22c = (uint32_t)ecx;
     *out_edx = edx;
@@ -84,12 +84,12 @@ L_10122ac2:;
     *out_edx = edx;
     return eax & 0xffffff00u;
 L_10122ad2:;
-    ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_224;
+    ecx = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_224;
     edx = in_edx;
     goto L_10122aec;
 L_10122ae0:;
-    ecx = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_234;
-    edx = *(&g_104e1958.a_0[0].f_3ec);
+    ecx = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_234;
+    edx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
     goto L_10122aec;
 L_10122afb:;
     *out_edx = edx;

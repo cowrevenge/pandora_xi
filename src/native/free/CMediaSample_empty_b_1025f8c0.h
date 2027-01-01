@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CMediaSample_empty_b(void);
+uint32_t CMediaSample_empty_b(uint32_t in_eax);

@@ -45,9 +45,9 @@ uint32_t StModelItem_Resolve(uint32_t pnx_entry, void *self, struct o_102528f0_2
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    uintptr_t l_4;
 #endif
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;

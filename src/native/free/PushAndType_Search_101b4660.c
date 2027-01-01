@@ -3,14 +3,14 @@
 #include "PushAndType_Search_101b4660.h"
 #include "PushAndType_Search_get_member_helper_101bc9d0.h"
 
-void PushAndType_Search(struct o_101b4660_0 *param_1, struct o_1005e020_0 *param_2, struct o_101b4660_2 *in_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void PushAndType_Search(struct o_101b4660_0 *param_1, struct o_1005e020_0 *param_2, struct o_1003b4e0_4 *in_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t iVar1;
     uintptr_t uVar2;
-    uVar2 = XI_CALL((uintptr_t)((struct o_10009710_1 *)(*out_eax))->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    uVar2 = XI_CALL((uintptr_t)((struct o_100057d0_v234 *)(*out_eax))->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     param_1->f_4 = uVar2;
-    uVar2 = (PushAndType_Search_get_member_helper((struct o_101bc9d0_0 *)in_edi, &pnx_callee_eax), 0u);
+    uVar2 = (PushAndType_Search_get_member_helper((struct o_100bbd80_v287 *)in_edi, &pnx_callee_eax), 0u);
     param_1->f_8 = (uint32_t)uVar2;
     iVar1 = param_2->f_14;
     param_1->f_c = (uint8_t)((char)iVar1);
@@ -22,4 +22,4 @@ void PushAndType_Search(struct o_101b4660_0 *param_1, struct o_1005e020_0 *param
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define PushAndType_Search(a0, a1, a2, a3, a4, a5) PushAndType_Search((struct o_101b4660_0 *)(uintptr_t)(a0), (struct o_1005e020_0 *)(uintptr_t)(a1), (struct o_101b4660_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define PushAndType_Search(a0, a1, a2, a3, a4, a5) PushAndType_Search((struct o_101b4660_0 *)(uintptr_t)(a0), (struct o_1005e020_0 *)(uintptr_t)(a1), (struct o_1003b4e0_4 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -15,7 +15,7 @@
 extern uintptr_t CTkItemData_GetItemDataMenber(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkItemData_GetItemDataMenber(sp, ...) (CTkItemData_GetItemDataMenber)(__VA_ARGS__)
 #endif
-uint32_t XiAtelMess_MesDecode_step_ctor_b_step_GetItemDataMenber(uint32_t *arg1, uintptr_t arg2, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiAtelMess_MesDecode_step_ctor_b_step_GetItemDataMenber(struct o_10004ed0_0 *arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -29,15 +29,15 @@ uint32_t XiAtelMess_MesDecode_step_ctor_b_step_GetItemDataMenber(uint32_t *arg1,
     uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     if (arg2 != 0)
     {
-        ebx = (in_ebx & 0xffffff00u) | 1u;
+        ebx = ((uint32_t)in_ebx & 0xffffff00u) | 1u;
     }
     else
     {
-        ebx = in_ebx & 0xffffff00u;
+        ebx = (uint32_t)in_ebx & 0xffffff00u;
     }
     *out_edx = in_edx;
     t1 = CTkItemData_GetItemDataMenber(-16, 0x0u, (uintptr_t)g_10621808, arg2, eax, in_ebp, ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
@@ -49,27 +49,27 @@ uint32_t XiAtelMess_MesDecode_step_ctor_b_step_GetItemDataMenber(uint32_t *arg1,
     }
     eax = t1;
     edx = t2;
-    t3 = (TargetMenu_GetObjectPtr((struct o_100be6a0_v23 *)eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t3 = (TargetMenu_GetObjectPtr((struct o_100be060_v811 *)eax, &pnx_callee_eax), pnx_callee_eax);
     t4 = (*out_ecx);
-    if (t3 != 0u)
+    if (t3 != 0)
     {
         eax = t3;
         goto L_100be6da;
     }
     eax = t3;
     ecx = t4;
-    *arg1 = (uint32_t)eax;
-    return ((uint32_t)eax) & 0xffffff00u;
+    arg1->f_0 = eax;
+    return (uint32_t)eax & 0xffffff00u;
 L_100be6da:;
-    *arg1 = (uint32_t)eax;
-    return (((uint32_t)eax) & 0xffffff00u) | ((uint8_t)ebx);
-L_100be6e7:;
-    *arg1 = 0u;
+    arg1->f_0 = eax;
     return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)ebx);
-    return (uint32_t)eax;
+L_100be6e7:;
+    arg1->f_0 = 0u;
+    return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)ebx);
+    return eax;
 }
 
 #undef CTkItemData_GetItemDataMenber
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_MesDecode_step_ctor_b_step_GetItemDataMenber(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) XiAtelMess_MesDecode_step_ctor_b_step_GetItemDataMenber((uint32_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define XiAtelMess_MesDecode_step_ctor_b_step_GetItemDataMenber(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) XiAtelMess_MesDecode_step_ctor_b_step_GetItemDataMenber((struct o_10004ed0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

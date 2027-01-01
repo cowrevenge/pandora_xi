@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseOutputPin_inner_add_ref_10265940.h"
 
-void CBaseOutputPin_inner_add_ref(uint32_t pnx_entry, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_edx)
+uintptr_t CBaseOutputPin_inner_add_ref(uint32_t pnx_entry, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t t1;
@@ -15,15 +15,13 @@ void CBaseOutputPin_inner_add_ref(uint32_t pnx_entry, uint32_t in_edx, uintptr_t
         default:
             break;
     }
-E_10265940:;
     t1 = arg_0x4;
-    arg_0x4 = (uint32_t)((uint32_t)t1 - 0x94u);
+    arg_0x4 = (uint32_t)t1 - 0x94u;
 E_102641d0:;
     t2 = ((struct o_1000be50_v51 ***)arg_0x4)[-2];
     arg_0x4 = (uintptr_t)t2;
-    (void)XI_CALL_AT(0, (uintptr_t)(*t2)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)(*t2), (uintptr_t)in_edx);
-    return;
+    return XI_CALL_AT(0, (uintptr_t)(*t2)->f_4, 0x17u, (uintptr_t)t2, (uintptr_t)(*t2), (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseOutputPin_inner_add_ref(a0, a1, a2, a3, a4) (XI_SP(a2) CBaseOutputPin_inner_add_ref(((a0) == 0x102641d0u ? 1u : 0u), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define CBaseOutputPin_inner_add_ref(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) CBaseOutputPin_inner_add_ref(((a0) == 0x102641d0u ? 1u : 0u), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

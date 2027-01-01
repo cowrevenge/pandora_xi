@@ -5,8 +5,8 @@
 
 uint32_t sqgxTextureGetSurface(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -16,7 +16,6 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    ;
     switch (pnx_entry)
     {
     case 0x10281c2bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10281c2b;
@@ -25,33 +24,30 @@ uint32_t eax;
     case 0x10281c3au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10281c3a;
     default: break;
     }
-E_10281c10:
+
     t1 = xi_ld32(XI_PTR(unsigned char *, 0x1099d638u + arg1 * 0x28u));
     *out_eax = t1;
     *out_edx = arg2;
-    t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
-
-    t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (60))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), 0u, (uint32_t)(uintptr_t)(arg2));
+    t2 = xi_ld32(XI_PTR(unsigned char *, t1));
+    t3 = pnx_gcall_at((pnx_sp0_src - 0x0u), xi_ld32(XI_PTR(unsigned char *, t2 + 0x3cu)), 0x12u, 0u, t2, 0u, 3u, t1, 0u, arg2);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;
     ecx = t4;
     edx = t5;
-E_10281c2b:
+    E_10281c2b: ;
     if (eax != 0u)
     {
-E_10281c2f:
+    E_10281c2f: ;
         *out_eax = eax;
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-
-        t6 = sq_debug_printf(0x103b48ecu, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = sq_debug_printf(0x103b48ecu, (pnx_sp0_src - 0x8u), &pnx_callee_eax, out_ecx, out_edx);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
-E_10281c39: ;
+    E_10281c39: ;
     }
-E_10281c3a:
+    E_10281c3a: ;
     *out_edx = edx;
     return eax;
 }

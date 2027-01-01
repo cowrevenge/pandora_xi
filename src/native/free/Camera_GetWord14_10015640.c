@@ -4,7 +4,7 @@
 
 void Camera_GetWord14(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)g_104568fc >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_10014cf0_v5 *)g_104568fc)->f_14_2) & 0xffffu));
+    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)g_104568fc >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_10014cf0_v5 *)g_104568fc)->f_14) & 0xffffu));
     return;
 }
 

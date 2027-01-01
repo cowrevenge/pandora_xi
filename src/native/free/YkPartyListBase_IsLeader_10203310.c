@@ -12,16 +12,16 @@ uint32_t YkPartyListBase_IsLeader(uint32_t arg1)
         goto L_10203347;
     }
     eax = g_104dfd98;
-    if (((struct o_10664390 *)&g_10662e98.f_14f8)->f_0 != ((struct o_10014220_v6 *)eax)->f_3c390)
+    if (g_10664390.f_0 != ((struct o_10014220_v6 *)eax)->f_3c390)
     {
         eax = ((struct o_10014220_v6 *)eax)->f_3c390;
-        ecx = ((struct o_10664390 *)&g_10662e98.f_14f8)->f_0;
+        ecx = g_10664390.f_0;
         goto L_1020332e;
     }
     eax = ((struct o_10014220_v6 *)eax)->f_3c390;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_1020332e:;
-    if (((struct o_10664394 *)&g_10662e98.f_14fc)->f_0 != eax)
+    if ((&g_10664390.a_4[0])[0] != eax)
     {
         goto L_10203347;
     }

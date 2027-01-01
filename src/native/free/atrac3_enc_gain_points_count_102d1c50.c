@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "atrac3_enc_gain_points_count_102d1c50.h"
 
-uint32_t atrac3_enc_gain_points_count(uint32_t pnx_entry, struct o_102d1c50_1 *arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, struct o_10001e70_v183 *in_esi, uintptr_t *out_ebp, uintptr_t *out_edi, uintptr_t *out_esi)
+uint32_t atrac3_enc_gain_points_count(uint32_t pnx_entry, struct o_102d1c50_1 *arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, struct o_10001e70_v187 *in_esi, uintptr_t *out_ebp, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
     uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -32,87 +32,86 @@ uint32_t atrac3_enc_gain_points_count(uint32_t pnx_entry, struct o_102d1c50_1 *a
             ecx = in_ecx;
             esi = (uintptr_t)in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102d1c79;
         case 5:
             eax = in_eax;
             ecx = in_ecx;
             esi = (uintptr_t)in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102d1c7f;
         case 6:
             eax = in_eax;
             ecx = in_ecx;
             esi = (uintptr_t)in_esi;
             edi = in_edi;
-            *out_ebp = l_c;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_ebp = l_c.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102d1c8c;
         case 7:
             eax = in_eax;
             ecx = in_ecx;
             esi = (uintptr_t)in_esi;
             edi = in_edi;
-            *out_ebp = l_c;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_ebp = l_c.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102d1c99;
         case 8:
             eax = in_eax;
             ecx = in_ecx;
             esi = (uintptr_t)in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102d1c9d;
         case 9:
             eax = in_eax;
             ecx = in_ecx;
             esi = (uintptr_t)in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102d1ca0;
         case 10:
             eax = in_eax;
             ecx = in_ecx;
             esi = (uintptr_t)in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102d1ca3;
         case 11:
             eax = in_eax;
             ecx = in_ecx;
             esi = (uintptr_t)in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102d1cae;
         case 12:
             eax = in_eax;
             ecx = in_ecx;
             esi = (uintptr_t)in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102d1cb5;
         case 13:
             eax = in_eax;
             ecx = in_ecx;
             esi = (uintptr_t)in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102d1cbc;
         default:
             break;
     }
-E_102d1c50:;
     eax = 1u;
 L_102d1c59:;
 E_102d1c59:;
@@ -183,8 +182,7 @@ E_102d1cbc:;
     arg1->a_0[3] = 0u;
     arg1->a_0[4] = (uint32_t)(eax + t2);
     return eax;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define atrac3_enc_gain_points_count(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) atrac3_enc_gain_points_count(((a0) == 0x102d1c59u ? 1u : (a0) == 0x102d1c5fu ? 2u : (a0) == 0x102d1c65u ? 3u : (a0) == 0x102d1c79u ? 4u : (a0) == 0x102d1c7fu ? 5u : (a0) == 0x102d1c8cu ? 6u : (a0) == 0x102d1c99u ? 7u : (a0) == 0x102d1c9du ? 8u : (a0) == 0x102d1ca0u ? 9u : (a0) == 0x102d1ca3u ? 10u : (a0) == 0x102d1caeu ? 11u : (a0) == 0x102d1cb5u ? 12u : (a0) == 0x102d1cbcu ? 13u : 0u), (struct o_102d1c50_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_10001e70_v183 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define atrac3_enc_gain_points_count(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) atrac3_enc_gain_points_count(((a0) == 0x102d1c59u ? 1u : (a0) == 0x102d1c5fu ? 2u : (a0) == 0x102d1c65u ? 3u : (a0) == 0x102d1c79u ? 4u : (a0) == 0x102d1c7fu ? 5u : (a0) == 0x102d1c8cu ? 6u : (a0) == 0x102d1c99u ? 7u : (a0) == 0x102d1c9du ? 8u : (a0) == 0x102d1ca0u ? 9u : (a0) == 0x102d1ca3u ? 10u : (a0) == 0x102d1caeu ? 11u : (a0) == 0x102d1cb5u ? 12u : (a0) == 0x102d1cbcu ? 13u : 0u), (struct o_102d1c50_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_10001e70_v187 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

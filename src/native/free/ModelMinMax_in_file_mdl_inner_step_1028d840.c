@@ -5,18 +5,18 @@
 void ModelMinMax_in_file_mdl_inner_step(struct o_1028d840_0 *arg1, uint32_t in_df)
 {
     XI_ENTER
-    uint32_t ecx;
+    uintptr_t ecx;
     uintptr_t edi;
     uintptr_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
-    struct o_10001e70_v183 *t3;
-    uint32_t t4;
-    if (arg1->f_14 == 0u)
+    struct o_10001e70_v187 *t3;
+    uintptr_t t4;
+    if (arg1->f_14_1 == 0u)
     {
         goto L_1028d887;
     }
-    if (arg1->f_28 == 0u)
+    if (arg1->f_28 == 0)
     {
         goto L_1028d868;
     }
@@ -34,16 +34,16 @@ L_1028d868:;
         {
             esi = (uintptr_t)arg1->f_1c;
             t4 = arg1->f_24;
-            ecx = t4 >> 2u;
-            while (ecx)
+            ecx = (uint32_t)t4 >> 2u;
+            while ((uint32_t)ecx)
             {
-                *((uint32_t *)edi) = *((uint32_t *)esi);
+                ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
                 esi = (uint32_t)esi + (in_df ? (-4) : 4u);
                 edi = (uint32_t)edi + (in_df ? (-4) : 4u);
                 ecx--;
             }
-            ecx = t4 & 3u;
-            while (ecx)
+            ecx = (uint32_t)t4 & 3u;
+            while ((uint32_t)ecx)
             {
                 *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
                 esi = (uint32_t)esi + (in_df ? (-1) : 1u);

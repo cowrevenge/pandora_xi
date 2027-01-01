@@ -7,10 +7,11 @@ struct o_10262a10_4 *CreateMediaType(uint32_t pnx_entry, void *self, struct o_10
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
@@ -34,8 +35,8 @@ struct o_10262a10_4 *CreateMediaType(uint32_t pnx_entry, void *self, struct o_10
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1026a66f;
         case 2:
             eax = (uintptr_t)((struct o_10262a10_4 *)(*out_eax));
@@ -45,8 +46,8 @@ struct o_10262a10_4 *CreateMediaType(uint32_t pnx_entry, void *self, struct o_10
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1026a673;
         case 3:
             eax = (uintptr_t)((struct o_10262a10_4 *)(*out_eax));
@@ -56,8 +57,8 @@ struct o_10262a10_4 *CreateMediaType(uint32_t pnx_entry, void *self, struct o_10
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1026a682;
         case 4:
             eax = (uintptr_t)((struct o_10262a10_4 *)(*out_eax));
@@ -67,13 +68,12 @@ struct o_10262a10_4 *CreateMediaType(uint32_t pnx_entry, void *self, struct o_10
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1026a68f;
         default:
             break;
     }
-E_1026a660:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = XI_CALL_AT(-4, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0x48u);
@@ -103,7 +103,7 @@ E_1026a673:;
     *out_of = 0u;
     *out_eax = (uintptr_t)arg1;
     *out_ecx = ecx;
-    t4 = (XI_AT(-16) CopyMediaType((struct o_1026a6a0_0 *)((struct o_10262a10_4 *)esi), (uintptr_t)arg1, 0u, edx, out_eax, out_edx));
+    t4 = (XI_AT(-16) CopyMediaType((struct o_1026a6a0_0 *)((struct o_10262a10_4 *)esi), (uintptr_t)arg1, 0u, edx, &pnx_callee_eax, out_edx));
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     if (((int32_t)t4) >= 0)
@@ -121,7 +121,6 @@ L_1026a68f:;
 E_1026a68f:;
     *out_esi = in_esi;
     return ((struct o_10262a10_4 *)esi);
-    return ((struct o_10262a10_4 *)eax);
 }
 
 #undef l_4

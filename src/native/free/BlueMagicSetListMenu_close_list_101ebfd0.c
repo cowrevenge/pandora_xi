@@ -6,19 +6,27 @@
 
 void BlueMagicSetListMenu_close_list(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ecx = param_1;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in_esi = 0u;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
 
-    *out_eax = YkWndList_SetItem(XI_CAST(unsigned char *, param_1), 0, 0, 1, (*out_edx), 0u, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, out_edx);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (68), (uint8_t)(0x20));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (69), (uint8_t)(0x18));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (73), (uint8_t)(1));
-      *out_eax = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 1, (*out_eax), (*out_edx), (pnx_sp0_src - 0x10u), out_eax, out_edx);
-      return;
-/* COW_LIFTED END */
+    reg_esi = param_1;
+    YkWndList_SetItem(XI_CAST(unsigned char *, param_1), 0u, 0u, 1u, in_edx, reg_esi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &reg_ecx, out_edx);
+    t1 = (*out_edx);
+    edx = t1;
+    t2 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x3cu), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x44u), (uint8_t)(0x20u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x45u), (uint8_t)(0x18u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x34u), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x49u), (uint8_t)(1u));
+    CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t2, 1u, t2, (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_edx);
+    reg_esi = in_esi;
+    return;
 }

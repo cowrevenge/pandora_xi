@@ -6,6 +6,8 @@
 uintptr_t YkWndMessageReply1_do_do_StartCallbacks_a(struct o_100f2500_0 *self, uint32_t arg4, uint32_t arg5, uintptr_t arg1, uint32_t arg2, uint32_t arg3)
 {
     XI_ENTER
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     struct x_FFMsg *ecx;
     uint32_t t1;
     uintptr_t t2;
@@ -22,9 +24,8 @@ L_100f25b1:;
         self->f_8 = (uint16_t)1u;
     }
     t1 = ((uint32_t)arg1 & 0xffff0000u) | self->f_8;
-    t2 = (XI_AT(-32) FFMsg_do_StartCallbacks_a((struct o_100f3430_0 *)ecx, arg2, arg3, arg4, arg5, (uintptr_t)self, t1, (struct o_1000da80_t3 *)arg1, 0u, 0u));
+    t2 = (XI_AT(-32) FFMsg_do_StartCallbacks_a((struct o_100f3430_0 *)ecx, arg2, arg3, arg4, arg5, (uintptr_t)self, t1, (struct o_1000da80_t3 *)arg1, reg_edi, reg_esi));
     return t2;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

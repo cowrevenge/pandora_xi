@@ -7,19 +7,44 @@
 
 void menu_do_mog_locker_lease_valid(uint32_t param_1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    cVar1 = (mog_locker_lease_valid(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      if (cVar1 == '\0') {
-        *out_eax = (YkWndItem_Open(0u, (*out_ecx), param_1, param_1, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-        *out_eax = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (*out_eax), 182u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 182u, 0u, 0u, out_eax, out_edx);
-        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
-      }
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-/* COW_LIFTED END */
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+
+    *out_edx = in_edx;
+    { pnx_callee_eax = (*out_eax); t1 = (mog_locker_lease_valid(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    if ((uint8_t)eax != 0u) goto L_101dae01;
+    *out_eax = param_1;
+    *out_edx = edx;
+    { pnx_callee_eax = (*out_eax); t3 = (YkWndItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), param_1, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_esi, (pnx_sp0_src - 0x8u), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax); }
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    *out_eax = eax;
+    *out_edx = edx;
+    t5 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, in_zf, (pnx_sp0_src - 0x8u), 0xb6u, (0xb6u >> 8), (0xb6u >> 16), &pnx_callee_eax, out_edx);
+    t6 = (*out_edx);
+    eax = t5;
+    edx = t6;
+    *out_edx = edx;
+    { *out_eax = (eax & 0xffffff00u) | 1u; return; }
+L_101dae01: ;
+    *out_edx = edx;
+    { *out_eax = eax & 0xffffff00u; return; }
 }

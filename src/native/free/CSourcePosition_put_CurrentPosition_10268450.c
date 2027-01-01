@@ -14,7 +14,7 @@ uintptr_t CSourcePosition_put_CurrentPosition(void *self, struct o_10268450_1 *a
     XI_ENTER
     double d5;
     uint32_t t1;
-    struct o_100859d0_v5 *t10;
+    struct o_10055780_v86 *t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t2;

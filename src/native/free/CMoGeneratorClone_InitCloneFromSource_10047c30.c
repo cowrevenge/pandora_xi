@@ -1,55 +1,108 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10047c30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10047c30 */
+#define XI_TYPED
 #include "CMoGeneratorClone_InitCloneFromSource_10047c30.h"
 #include "YmAttachments_fn_1003b640_1003b640.h"
 
-void CMoGeneratorClone_InitCloneFromSource(uint32_t param_1, uint32_t *param_2, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void CMoGeneratorClone_InitCloneFromSource(struct o_10047c30_0 *param_1, struct o_10047c30_1 *param_2, uint32_t in_ebx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_edx = (*out_ecx);
-*out_ecx = 20u;
-*out_eax = 0u;
-*out_edi = in_ebx;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    uint32_t puVar3;
-    puVar2 = (uint32_t)(param_1 + 0x70);
-      for (iVar1 = 0x14; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)((*(uint32_t *)((char *)(param_2) + 0u))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)((*(uint32_t *)((char *)(param_2) + 4u))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)((*(uint32_t *)((char *)(param_2) + 8u))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)((*(uint32_t *)((char *)(param_2) + 12u))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)((*(uint32_t *)((char *)(param_2) + 16u))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)((*(uint32_t *)((char *)(param_2) + 20u))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)((*(uint32_t *)((char *)(param_2) + 24u))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)((*(uint32_t *)((char *)(param_2) + 28u))));
-    puVar2 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(param_2) + 4u * (uint32_t)(0x18));
-      puVar3 = (uint32_t)(param_1 + 0xc0);
-      for (iVar1 = (((uint32_t)(*(uint32_t *)((char *)(param_2) + 4u)) >> 7 & 0x7ffff) - 6 & 0xfffffff) << 2; iVar1 != 0;
-          iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar3) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar2) + (0))));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-        puVar3 = puVar3 + 4u * (uint32_t)(1);
-      }
-      for (iVar1 = 0; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st8(XI_PTR(unsigned char *, puVar3) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, puVar2) + (0))));
-        puVar2 = (uint32_t)((int)puVar2 + 1);
-        puVar3 = (uint32_t)((int)puVar3 + 1);
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (156), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (112), (uint32_t)((*(uint32_t *)((char *)(param_2) + 32u))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (116), (uint32_t)((*(uint32_t *)((char *)(param_2) + 36u))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (152), (uint32_t)((*(uint32_t *)((char *)(param_2) + 44u))));
-      (YmAttachments_fn_1003b640(((*out_edx) + 48u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t in0_edi = (uint32_t)(*out_edi);
+    uint32_t in_edi = in0_edi;
+    uint32_t in_ebp = 0u;
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uint32_t t12;
+    uintptr_t t13;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uint32_t t8;
+    uintptr_t t9;
+    edi = (uintptr_t)(&param_1->f_70);
+    eax = 0u;
+    ecx = 0x14u;
+    while (ecx)
+    {
+        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    param_1->f_20 = param_2->f_0;
+    t1 = param_2->f_4;
+    param_1->f_24 = t1;
+    t2 = param_2->f_8;
+    param_1->f_28 = t2;
+    t3 = param_2->f_c;
+    param_1->f_2c = t3;
+    t4 = param_2->f_10;
+    param_1->f_34 = t4;
+    t5 = param_2->f_14;
+    param_1->f_38 = t5;
+    t6 = param_2->f_18;
+    param_1->f_3c = t6;
+    t7 = param_2->f_1c;
+    param_1->f_40 = t7;
+    t8 = (((param_2->f_4 >> 7u) & 0x7ffffu) * 0x10u) - 0x60u;
+    esi = (uintptr_t)(&param_2->f_60);
+    edi = (uintptr_t)(&param_1->p_c0);
+    ecx = t8 >> 2u;
+    while (ecx)
+    {
+        ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
+        esi = (uint32_t)esi + (0u ? (-4) : 4u);
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    ecx = t8 & 3u;
+    while (ecx)
+    {
+        ((struct o_10038720_v130 *)edi)->f_0_1 = (uint8_t)((struct o_10038720_v130 *)esi)->f_0_1;
+        esi = (uint32_t)esi + (0u ? (-1) : 1u);
+        edi = (uint32_t)edi + (0u ? (-1) : 1u);
+        ecx--;
+    }
+    param_1->f_9c = 0u;
+    t9 = param_2->f_20;
+    param_1->f_70 = t9;
+    t10 = param_2->f_24;
+    param_1->f_74 = t10;
+    t11 = param_2->f_2c;
+    param_1->f_98 = t11;
+    *out_eax = t11;
+    *out_edx = (uintptr_t)param_1;
+    {
+        pnx_callee_edi = (uint32_t)(*out_edi);
+        pnx_callee_esi = reg_esi;
+        t12 = (YmAttachments_fn_1003b640((uintptr_t)(&param_1->f_30), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    }
+    t13 = (*out_edx);
+    eax = t12;
+    edx = t13;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    *out_edi = in_edi;
+    reg_ebp = in_ebp;
+    *out_edx = edx;
+    {
+        *out_eax = (uint32_t)eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoGeneratorClone_InitCloneFromSource(a0, a1, a2, a3, a4, a5, a6) CMoGeneratorClone_InitCloneFromSource((struct o_10047c30_0 *)(uintptr_t)(a0), (struct o_10047c30_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

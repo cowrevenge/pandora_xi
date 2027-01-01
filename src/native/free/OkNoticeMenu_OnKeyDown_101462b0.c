@@ -1,36 +1,37 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101462b0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101462b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OkNoticeMenu_OnKeyDown_101462b0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-uintptr_t OkNoticeMenu_OnKeyDown(struct o_101462b0_0 *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t OkNoticeMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    XI_ENTER
-    uint32_t af;
-    uint32_t cf;
-    uintptr_t eax;
-    uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
-    uint32_t of;
-    uint32_t pf;
-    uint32_t sf;
-    uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    uint32_t *t5;
-    uintptr_t t6;
-    uintptr_t t7;
-    uint32_t zf;
-    if (((uint16_t)arg1) != 5u)
+    uint32_t reg_esi = 0u;
+    unsigned af;
+    unsigned cf;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    unsigned of;
+    unsigned pf;
+    unsigned sf;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    unsigned zf;
+
+    if ((uint16_t)arg1 != 5u)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        edi = (uintptr_t)(&self->a_0[0].f_14);
+        edi = (uint32_t)(uintptr_t)(self) + 0x14u;
         eax = 0u;
         ecx = 0xffffffffu;
         cf = 0u;
@@ -39,65 +40,43 @@ uintptr_t OkNoticeMenu_OnKeyDown(struct o_101462b0_0 *self, uint32_t arg1, uint3
         zf = 1u;
         sf = 0u;
         of = 0u;
-        while ((uint32_t)ecx)
+        while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+        if (~ecx == 1u)
         {
-            {
-                uint8_t a = (uint8_t)eax;
-                uint8_t b = ((struct o_10004f10_v259 *)edi)->f_0_1;
-                uint8_t r = (uint8_t)(a - b);
-                cf = a < b;
-                of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
-                af = (((a ^ b) ^ r) >> 4) & 1u;
-                zf = r == 0;
-                sf = (r >> 7) & 1u;
-                pf = PARITY(r);
-            }
-            edi = (uint32_t)edi + (in_df ? (-1) : 1u);
-            ecx--;
-            if (zf)
-            {
-                break;
-            }
-        }
-        if ((~((uint32_t)ecx)) == 1u)
-        {
-            edx = (uintptr_t)(&self->a_0[0].f_14);
+            edx = (uint32_t)(uintptr_t)(self) + 0x14u;
         }
         else
         {
-            ecx = (~((uint32_t)ecx)) - 1u;
-            *out_edx = (uintptr_t)(&self->a_0[0].f_14);
-            t1 = XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(&self->a_0[0].f_14), (uintptr_t)eax);
+            ecx = ~ecx - 1u;
+            *out_edx = (uint32_t)(uintptr_t)(self) + 0x14u;
+            t1 = pnx_gcall_at((pnx_sp0_src - 0x0u), 0x10080dc0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(self) + 0x14u, eax);
             t2 = (*out_edx);
             eax = t1;
             edx = t2;
         }
         *out_eax = eax;
         *out_edx = edx;
-        t3 = (XI_AT(-8) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(((struct o_10350334 *)&g_1034f7e0.f_b54)), 0u, out_edx));
+        t3 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10350334u, reg_esi, (pnx_sp0_src - 0x8u), out_edx);
         t4 = (*out_edx);
-        if (g_105782d8 == 0)
+        if ((XI_GLOBAL(uint32_t, 0x105782d8u)) == 0u)
         {
             eax = t3;
             edx = t4;
         }
         else
         {
-            ecx = (uintptr_t)g_105782d8;
+            ecx = (XI_GLOBAL(uint32_t, 0x105782d8u));
             edx = t4;
-            *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+            *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx));
             *out_edx = edx;
-            t5 = *((uint32_t **)ecx);
-            t6 = XI_CALL_AT(0, (uintptr_t)(*t5), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+            t5 = xi_ld32(XI_PTR(unsigned char *, ecx));
+            t6 = pnx_gcall_at((pnx_sp0_src - 0x0u), xi_ld32(XI_PTR(unsigned char *, t5)), 0x12u, 0u, ecx, 0u, 1u, 1u);
             t7 = (*out_edx);
             eax = t6;
             edx = t7;
         }
-        g_105782d8 = 0;
+        XI_GLOBAL(uint32_t, 0x105782d8u) = (uint32_t)(0u);
     }
     *out_edx = edx;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define OkNoticeMenu_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) OkNoticeMenu_OnKeyDown((struct o_101462b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

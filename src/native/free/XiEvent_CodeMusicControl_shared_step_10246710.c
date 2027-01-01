@@ -4,31 +4,68 @@
 
 void XiEvent_CodeMusicControl_shared_step(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-*out_edx = param_1;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x106690b8u));
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = -1;
-      if (param_1 == 0) {
-        iVar1 = 0;
-        if ((((int32_t)(-1) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u))) + (148))))) &&
-           ((param_2 < 0 || ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u))) + (148)) == param_2)))) {
-          iVar1 = 1;
+    if (param_1 == 0u)
+    {
+        ecx = (XI_GLOBAL(uint32_t, 0x106690b8u));
+        goto L_10246768;
+    }
+    ecx = (XI_GLOBAL(uint32_t, 0x106690b8u));
+    if (param_1 == 1u) goto L_10246748;
+    if (param_1 - 1u != 2u)
+    {
+        eax = 0xffffffffu;
+        goto L_10246785;
+    }
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx + 0x94u)) < 0)
+    {
+        eax = 0xffffffffu;
+        goto L_10246785;
+    }
+    edx = xi_ld32(XI_PTR(unsigned char *, ecx + 0x94u));
+    if ((int32_t)param_2 < 0) goto L_10246741;
+    if (edx != param_2)
+    {
+        eax = 0xffffffffu;
+        goto L_10246785;
+    }
+L_10246741: ;
+    { *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx + 0x48u)); return; }
+L_10246748: ;
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx + 0x94u)) < 0)
+    {
+        eax = 0xffffffffu;
+        goto L_10246785;
+    }
+    edx = xi_ld32(XI_PTR(unsigned char *, ecx + 0x94u));
+    if ((int32_t)param_2 < 0) goto L_1024675e;
+    if (edx != param_2)
+    {
+        eax = 0xffffffffu;
+        goto L_10246785;
+    }
+L_1024675e: ;
+    { *out_eax = (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx + 0x4cu)) >> 0xcu); return; }
+L_10246768: ;
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx + 0x94u)) < 0)
+    {
+        eax = 0u;
+    }
+    else
+    {
+        ecx = xi_ld32(XI_PTR(unsigned char *, ecx + 0x94u));
+        if ((int32_t)param_2 < 0) goto L_10246780;
+        if (ecx != param_2)
+        {
+            eax = 0u;
+            goto L_10246785;
         }
-      }
-      else if (param_1 == 1) {
-        if ((((int32_t)(-1) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u))) + (148))))) &&
-           ((param_2 < 0 || ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u))) + (148)) == param_2)))) {
-          *out_eax = (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u))) + (76)) >> 0xc); return;
-        }
-      }
-      else if (((param_1 == 3) && (((int32_t)(-1) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u))) + (148)))))) &&
-              ((param_2 < 0 || ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u))) + (148)) == param_2)))) {
-        *out_eax = (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u))) + (72))); return;
-      }
-      *out_eax = (uint32_t)(iVar1); return;
-/* COW_LIFTED END */
+L_10246780: ;
+        eax = 1u;
+    }
+L_10246785: ;
+    { *out_eax = eax; return; }
 }

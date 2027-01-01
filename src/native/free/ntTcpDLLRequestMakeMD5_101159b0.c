@@ -1,25 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101159b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101159b0 */
+#define XI_TYPED
 #include "ntTcpDLLRequestMakeMD5_101159b0.h"
 #include "ntTcpDLLRequestMakeMD5_shared_step_10116d80.h"
 
-void ntTcpDLLRequestMakeMD5(uint32_t *param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void ntTcpDLLRequestMakeMD5(struct o_101158a0_0 *param_1, struct x_KzFQuat *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 324012u)));
-      if ((int32_t)(*(uint32_t *)((char *)(param_1) + 324008u)) == 0) {
-        (ntTcpDLLRequestMakeMD5_shared_step(iVar1, xi_ld32(XI_PTR(unsigned char *, iVar1) + (312)), iVar1 + 0x10, param_2, (pnx_sp0_src - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), 0u);
-        *(uint32_t *)((char *)(param_1) + 324008u) = (uint32_t)(0xe);
-;
-        *out_eax = (uint32_t)(1); return;
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    struct o_10115820_v20 *eax;
+    uintptr_t t1;
+    if (param_1->f_4f1a8 == 0u)
+    {
+        eax = param_1->f_4f1ac;
+        goto L_101159c9;
+    }
+    reg_esi = in_esi;
+    {
+        *out_eax = 0u;
+        return;
+    }
+L_101159c9:;
+    t1 = eax->f_138;
+    ((XI_AT(-24) ntTcpDLLRequestMakeMD5_shared_step((struct o_10116d80_0 *)eax, t1, (struct o_1000f790_1 *)(&eax->f_10), (struct o_1000f790_1 *)param_2, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    param_1->f_4f1a8 = 0xeu;
+    reg_esi = in_esi;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpDLLRequestMakeMD5(a0, a1, a2, a3, a4, a5) (XI_SP(a2) ntTcpDLLRequestMakeMD5((struct o_101158a0_0 *)(uintptr_t)(a0), (struct x_KzFQuat *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

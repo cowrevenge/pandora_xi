@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "Acter_ClearCurrentName_10077d70.h"
 
-void Acter_ClearCurrentName(void)
+uint32_t Acter_ClearCurrentName(void)
 {
-    g_1047d49c = 0;
-    g_103553e8 = 0;
-    return;
+    g_1047d49c = 0u;
+    g_103553e8 = (uint8_t)0u;
+    return 0u;
 }

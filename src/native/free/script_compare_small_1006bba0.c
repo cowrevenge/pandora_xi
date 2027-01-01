@@ -12,11 +12,11 @@ void script_compare_small(uintptr_t param_1, uint32_t param_2, uint32_t param_3,
     iVar2 = ((struct o_1006bba0_0 *)param_1)->f_0;
     while ((iVar2 != param_3) && (iVar2 != param_2))
     {
-        piVar1 = (uintptr_t)((((struct o_100631b0_v34 *)param_1) + (1)));
-        param_1 = (uintptr_t)((((struct o_100631b0_v34 *)param_1) + (1)));
-        iVar2 = ((struct o_100631b0_v34 *)piVar1)->f_0;
+        piVar1 = (uintptr_t)((((struct o_1003f440_v384 *)param_1) + (1)));
+        param_1 = (uintptr_t)((((struct o_1003f440_v384 *)param_1) + (1)));
+        iVar2 = ((struct o_1003f440_v384 *)piVar1)->f_0;
     }
-    *out_eax = ((struct o_100631b0_v34 *)param_1)->f_4;
+    *out_eax = ((struct o_1003f440_v384 *)param_1)->f_4;
     return;
 }
 

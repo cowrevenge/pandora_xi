@@ -4,15 +4,15 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "FsSemaphore_ctor_101b94b0.h"
 
-struct o_101a07e0_v61 *FsFileQueue_ctor(uint32_t pnx_entry, struct o_101a1250_1 *self, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, struct o_101a1250_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_100108b0_v278 *FsFileQueue_ctor(uint32_t pnx_entry, struct o_101a1250_1 *self, uintptr_t in_df, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_edi, struct o_101a1250_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
@@ -21,7 +21,7 @@ struct o_101a07e0_v61 *FsFileQueue_ctor(uint32_t pnx_entry, struct o_101a1250_1 
     uintptr_t edx;
     struct o_101a07e0_11 *t1;
     uint32_t t2;
-    struct o_101a07e0_v145 *t3;
+    struct o_101a07e0_11 *t3;
     switch (pnx_entry)
     {
         case 1:
@@ -30,10 +30,10 @@ struct o_101a07e0_v61 *FsFileQueue_ctor(uint32_t pnx_entry, struct o_101a1250_1 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_101a1288;
         case 2:
             eax = (uintptr_t)((struct o_101a07e0_11 *)(*out_eax));
@@ -41,10 +41,10 @@ struct o_101a07e0_v61 *FsFileQueue_ctor(uint32_t pnx_entry, struct o_101a1250_1 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_101a129e;
         default:
             break;
@@ -56,7 +56,7 @@ E_101a1250:;
     ecx = 0x20u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -74,22 +74,22 @@ E_101a1250:;
     edx = t2;
 E_101a1288:;
     *out_eax = (uintptr_t)((struct o_101a07e0_11 *)eax);
-    t3 = ((struct o_101a07e0_v145 *)(XI_AT(-20) FsSemaphore_ctor(0u, (struct o_1001b4e0_0 *)((struct o_101a07e0_11 *)eax), 1u, 1u, edx, in_esi, (struct o_1001b4e0_0 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)));
+    t3 = ((struct o_101a07e0_11 *)(XI_AT(-20) FsSemaphore_ctor(0u, (struct o_1001b4e0_0 *)((struct o_101a07e0_11 *)eax), 1u, 1u, edx, in_esi, (struct o_1001b4e0_0 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)));
     self->f_90 = t3;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return (struct o_101a07e0_v61 *)self;
+    return (struct o_100108b0_v278 *)self;
 L_101a129e:;
 E_101a129e:;
     self->f_90 = 0;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return (struct o_101a07e0_v61 *)self;
-    return ((struct o_101a07e0_v61 *)eax);
+    return (struct o_100108b0_v278 *)self;
+    return ((struct o_100108b0_v278 *)eax);
 }
 
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsFileQueue_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) FsFileQueue_ctor(((a0) == 0x101a1288u ? 1u : (a0) == 0x101a129eu ? 2u : 0u), (struct o_101a1250_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_101a1250_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define FsFileQueue_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) FsFileQueue_ctor(((a0) == 0x101a1288u ? 1u : (a0) == 0x101a129eu ? 2u : 0u), (struct o_101a1250_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (struct o_101a1250_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

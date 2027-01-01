@@ -9,7 +9,7 @@ void CBaseInputPin_CheckStreaming(struct o_102638d0_0 *param_1, uintptr_t *out_e
         *out_eax = 0x80040227;
         return;
     }
-    if (((int8_t)param_1->f_a1) == '\0')
+    if (((int8_t)param_1->f_a1_1) == '\0')
     {
         *out_eax = (uint32_t)((-((uint32_t)(((int8_t)param_1->f_24) != '\0'))) & 0x8004020b);
         return;

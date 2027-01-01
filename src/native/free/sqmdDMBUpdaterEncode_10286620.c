@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10286620 */
 #define XI_TYPED
 #include "sqmdDMBUpdaterEncode_10286620.h"
+#include "sqmdDMBUpdaterEncode_inner_step_b_10286720.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -13,13 +14,6 @@
 #else
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmdDMBUpdaterEncode_inner_step_b */
-#ifdef XI_JUDGE32
-#include "sqmdDMBUpdaterEncode_inner_step_b_10286720.h"
-#define sqmdDMBUpdaterEncode_inner_step_b(a0, a1, a2) (sqmdDMBUpdaterEncode_inner_step_b)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void sqmdDMBUpdaterEncode_inner_step_b(uintptr_t, uintptr_t, uintptr_t *);
 #endif
 /* not converted yet: sqmdDMBUpdaterEncode_inner_step_a */
 #ifdef XI_JUDGE32
@@ -39,17 +33,19 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_18;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uint32_t ebp;
     uintptr_t ebx;
@@ -85,12 +81,12 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             self = ((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             goto E_10286636;
         case 2:
             eax = (*out_eax);
@@ -99,14 +95,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_10286637;
         case 3:
             eax = (*out_eax);
@@ -115,14 +111,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_10286645;
         case 4:
             eax = (*out_eax);
@@ -131,14 +127,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_10286652;
         case 5:
             eax = (*out_eax);
@@ -147,14 +143,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_10286659;
         case 6:
             eax = (*out_eax);
@@ -163,14 +159,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_10286660;
         case 7:
             eax = (*out_eax);
@@ -179,14 +175,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_1028667d;
         case 8:
             eax = (*out_eax);
@@ -195,14 +191,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_10286691;
         case 9:
             eax = (*out_eax);
@@ -211,14 +207,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_102866a0;
         case 10:
             eax = (*out_eax);
@@ -227,14 +223,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_102866b0;
         case 11:
             eax = (*out_eax);
@@ -243,14 +239,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_102866ce;
         case 12:
             eax = (*out_eax);
@@ -259,14 +255,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_102866d5;
         case 13:
             eax = (*out_eax);
@@ -275,14 +271,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_102866e9;
         case 14:
             eax = (*out_eax);
@@ -291,14 +287,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_102866f9;
         case 15:
             eax = (*out_eax);
@@ -307,14 +303,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_10286703;
         case 16:
             eax = (*out_eax);
@@ -323,14 +319,14 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_esi = l_10;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_1028670f;
         case 17:
             eax = (*out_eax);
@@ -339,17 +335,16 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
             ebx = machine_ebx;
             ebp = machine_ebp;
             in_esi = machine_esi;
-            in_edi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_edi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             goto E_10286710;
         default:
             break;
     }
-E_10286620:;
     if (((int32_t)arg1->f_44) <= 0)
     {
         eax = arg1->f_44;
@@ -367,7 +362,7 @@ E_10286620:;
         {
             esi = (uintptr_t)arg1->f_3c->a_0[(int32_t)((uint32_t)ebx)];
         E_10286645:;
-            if ((*((uint32_t *)esi)) == 0xb0001u)
+            if (((struct o_100013c0_t3 *)esi)->f_0 == 0xb0001u)
             {
             E_102866f9:;
                 t22 = arg1->f_40;
@@ -376,16 +371,19 @@ E_10286620:;
             }
             else
             {
-                eax = *((uint32_t *)esi);
+                eax = ((struct o_100013c0_t3 *)esi)->f_0;
             E_10286652:;
                 if (eax == 0x150001u)
                 {
                 E_102866b0:;
-                    t12 = ((struct o_100446a0_v307 *)esi)->f_1c;
+                    t12 = ((struct o_100446a0_v319 *)esi)->f_1c;
                     *out_eax = eax;
                     *out_ecx = ecx;
                     *out_edx = t12;
-                    t13 = (sqmdDMBUpdaterEncode_inner_step_a((uintptr_t)arg1, t12, out_eax, &pnx_callee_ecx), 0u);
+                    {
+                        pnx_callee_eax = (*out_eax);
+                        t13 = (sqmdDMBUpdaterEncode_inner_step_a((uintptr_t)arg1, t12, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+                    }
                     t14 = (*out_ecx);
                     t15 = (uint32_t)(*out_edx);
                     *out_ecx = t14;
@@ -420,11 +418,14 @@ E_10286620:;
                     if (eax == 0x1c0003u)
                     {
                     E_1028667d:;
-                        t4 = ((struct o_1006d9c0_v116 *)esi)->f_24;
+                        t4 = ((struct o_1006d9c0_v114 *)esi)->f_24;
                         *out_eax = eax;
                         *out_ecx = ecx;
                         *out_edx = t4;
-                        t5 = (sqmdDMBUpdaterEncode_inner_step_b((uintptr_t)arg1, t4, out_eax), (*out_eax));
+                        {
+                            pnx_callee_eax = (*out_eax);
+                            t5 = (sqmdDMBUpdaterEncode_inner_step_b((struct o_10286720_0 *)arg1, t4, &pnx_callee_eax), pnx_callee_eax);
+                        }
                         t6 = (*out_ecx);
                         t7 = (uint32_t)(*out_edx);
                         if (t5 != 0xefbeddbau)
@@ -432,7 +433,7 @@ E_10286620:;
                             eax = t5;
                             edx = t7;
                         E_102866a0:;
-                            t10 = ((uint32_t)eax << 8u) | ((struct o_10071f50_v1 *)esi)->f_1c;
+                            t10 = ((uint32_t)eax << 8u) | ((struct o_10071f80_v7 *)esi)->f_1c;
                             t11 = arg1->f_40;
                             t11[(int32_t)((uint32_t)ebx)] = t10;
                             ecx = (uintptr_t)t11;
@@ -446,7 +447,10 @@ E_10286620:;
                             *out_ebx = ebx;
                             *out_ecx = ecx;
                             *out_edx = (uint32_t)edx;
-                            sq_debug_printf(-24, (uintptr_t)(&g_103b8294), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b8294));
+                            {
+                                l_10.f_0 = in_esi;
+                                sq_debug_printf(-24, (uintptr_t)(&g_103b8294), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b8294));
+                            }
                             t8 = (*out_ecx);
                             t9 = (*out_edx);
                             ecx = t8;
@@ -456,11 +460,14 @@ E_10286620:;
                     else
                     {
                     E_10286660:;
-                        t1 = (uint32_t)((int16_t)((struct o_1008cd90_v762 *)esi)->f_2);
+                        t1 = (uint32_t)((int16_t)((struct o_1007b710_v97 *)esi)->f_2);
                         *out_ebx = ebx;
                         *out_ecx = t1;
                         *out_edx = edx;
-                        sq_debug_printf(-32, (uintptr_t)(&g_103b82d0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b82d0));
+                        {
+                            l_18.f_0 = t1;
+                            sq_debug_printf(-32, (uintptr_t)(&g_103b82d0), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b82d0));
+                        }
                         t2 = (*out_ecx);
                         t3 = (*out_edx);
                         ecx = t2;
@@ -490,21 +497,24 @@ E_102866e9:;
     *out_ebx = ebx;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    sq_debug_printf(-24, (uintptr_t)(&g_103b8254), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b8254));
+    {
+        l_10.f_0 = in_esi;
+        sq_debug_printf(-24, (uintptr_t)(&g_103b8254), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b8254));
+    }
     t20 = (*out_ecx);
     t21 = (*out_edx);
     ecx = t20;
     edx = t21;
     ebp = ebp + 1u;
     goto L_10286703;
-    return (uint32_t)eax;
+    return 0u;
 }
 
 #undef sq_debug_printf
-#undef sqmdDMBUpdaterEncode_inner_step_b
 #undef sqmdDMBUpdaterEncode_inner_step_a
 #undef sqmdDMBUpdaterEncode_inner_step
 #undef l_10
+#undef l_18
 #undef l_4
 #undef l_8
 #undef l_c

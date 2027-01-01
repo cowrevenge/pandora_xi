@@ -7,15 +7,15 @@ void shortsort(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, uintptr_t arg
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ebx;
@@ -36,10 +36,10 @@ void shortsort(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, uintptr_t arg
             in_ebx = machine_ebx;
             in_esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_8;
+            in_edi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_8.f_0;
             goto E_10315855;
         case 2:
             eax = (*out_eax);
@@ -48,14 +48,14 @@ void shortsort(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, uintptr_t arg
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_esi = l_10;
-            in_ebx = l_c;
-            in_edi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_8;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_edi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_10.f_0;
             goto E_1031585f;
         case 3:
             eax = (*out_eax);
@@ -64,14 +64,14 @@ void shortsort(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, uintptr_t arg
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_esi = l_10;
-            in_ebx = l_c;
-            in_edi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_8;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_edi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_10.f_0;
             goto E_10315865;
         case 4:
             eax = (*out_eax);
@@ -80,14 +80,14 @@ void shortsort(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, uintptr_t arg
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_esi = l_10;
-            in_ebx = l_c;
-            in_edi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_8;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_edi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_10.f_0;
             goto E_10315869;
         case 5:
             eax = (*out_eax);
@@ -96,14 +96,14 @@ void shortsort(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, uintptr_t arg
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_esi = l_10;
-            in_ebx = l_c;
-            in_edi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_8;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_edi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_10.f_0;
             goto E_10315874;
         case 6:
             eax = (*out_eax);
@@ -112,14 +112,14 @@ void shortsort(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, uintptr_t arg
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_esi = l_10;
-            in_ebx = l_c;
-            in_edi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_8;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_edi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_10.f_0;
             goto E_10315876;
         case 7:
             eax = (*out_eax);
@@ -128,14 +128,14 @@ void shortsort(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, uintptr_t arg
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_esi = l_10;
-            in_ebx = l_c;
-            in_edi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_8;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_edi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_10.f_0;
             goto E_1031587b;
         case 8:
             eax = (*out_eax);
@@ -144,14 +144,14 @@ void shortsort(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, uintptr_t arg
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_esi = l_10;
-            in_ebx = l_c;
-            in_edi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_8;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_edi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_10.f_0;
             goto E_10315890;
         case 9:
             eax = (*out_eax);
@@ -160,20 +160,19 @@ void shortsort(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, uintptr_t arg
             in_ebx = machine_ebx;
             in_esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_8;
+            in_edi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_8.f_0;
             goto E_10315892;
         default:
             break;
     }
-E_10315847:;
     if ((uint32_t)arg_0x8 > (uint32_t)arg1)
     {
         edi = arg_0x8;
     E_10315855:;
-        arg_0x8 = (uint32_t)((uint32_t)arg1 + (uint32_t)arg3);
+        arg_0x8 = (uint32_t)arg1 + (uint32_t)arg3;
         eax = (uint32_t)arg1 + (uint32_t)arg3;
         ecx = arg3;
         edx = in_edx;
@@ -190,7 +189,7 @@ E_10315847:;
     E_10315869:;
         *out_eax = eax;
         *out_edx = edx;
-        t1 = XI_CALL_AT(-16, (uintptr_t)arg4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)esi, (uintptr_t)ebx);
+        t1 = XI_CALL_AT(-16, (uintptr_t)arg4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)esi, (uintptr_t)ebx);
         t2 = (*out_edx);
         if (((int32_t)t1) <= 0)
         {
@@ -223,7 +222,8 @@ E_1031587b:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t3 = (swap((struct x_menu_conf1 *)ebx, (struct x_menu_conf1 *)edi, arg3, ebx), 0u);
+    swap((struct x_menu_conf1 *)ebx, (struct x_menu_conf1 *)edi, arg3, (*out_ebx));
+    t3 = 0u;
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (((uint32_t)edi - (uint32_t)arg3) > (uint32_t)arg1)
@@ -236,6 +236,7 @@ E_1031587b:;
     }
 E_10315890:;
     goto L_10315892;
+    return;
 }
 
 #undef l_10

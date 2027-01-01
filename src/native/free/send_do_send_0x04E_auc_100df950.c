@@ -8,8 +8,8 @@ void send_do_send_0x04E_auc(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out
 {
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_1;
-    struct o_10098010_v11 *iVar1;
-    iVar1 = ((struct o_10098010_v11 *)send_0x04E_auc((uint32_t)(*out_eax), 0u, &pnx_callee_ecx));
+    uintptr_t iVar1;
+    iVar1 = send_0x04E_auc((uint32_t)(*out_eax), 0u, &pnx_callee_ecx);
     if (iVar1 == 0)
     {
         *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));

@@ -6,9 +6,9 @@ uint32_t FsSleeper_sleep(uint32_t pnx_entry, struct o_1000be50_v51 *self, uint32
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t edx;
@@ -24,20 +24,19 @@ uint32_t FsSleeper_sleep(uint32_t pnx_entry, struct o_1000be50_v51 *self, uint32
         case 1:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b95e1;
         case 2:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b95e8;
         default:
             break;
     }
-E_101b95d0:;
     t1 = self->f_4;
     *out_eax = t1;
     *out_edx = in_edx;
@@ -65,7 +64,6 @@ E_101b95e8:;
     *out_esi = in_esi;
     *out_edx = t6;
     return t7;
-    return (uint32_t)eax;
 }
 
 #undef l_4

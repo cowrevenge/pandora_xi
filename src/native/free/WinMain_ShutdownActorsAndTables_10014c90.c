@@ -26,28 +26,49 @@ extern void CAtelIdleTask_class_name(uintptr_t, uintptr_t *, uintptr_t *);
 extern uintptr_t Acter_ShutdownGlobals(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define Acter_ShutdownGlobals(sp, ...) (Acter_ShutdownGlobals)(__VA_ARGS__)
 #endif
-void WinMain_ShutdownActorsAndTables(uintptr_t param_1, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void WinMain_ShutdownActorsAndTables(uintptr_t param_1, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (*out_ecx);
-    char cVar1;
-    cVar1 = ((uint32_t)Acter_ShutdownGlobals(-8, 0x0u, 0u, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    if (cVar1 == '\0')
+    uint32_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    uint32_t t3;
+    t1 = ((uint32_t)Acter_ShutdownGlobals(-8, 0x0u, (*out_eax), reg_ebp, reg_ebx, reg_edi, in_edx, (*out_esi), in_fswx, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    if (((uint8_t)eax) != 0u)
     {
-        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+        goto L_10014c9e;
+    }
+    *out_esi = in_esi;
+    {
+        *out_eax = eax;
         return;
     }
-    *out_eax = (CAtelIdleTask_class_name(-8, (*out_edx), out_eax, out_edx), (*out_eax));
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
-    return;
+L_10014c9e:;
+    *out_eax = eax;
+    t3 = (CAtelIdleTask_class_name(-8, (*out_edx), &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
+    eax = t3;
+    *out_esi = in_esi;
+    {
+        *out_eax = (eax & 0xffffff00u) | 1u;
+        return;
+    }
 }
 
 #undef CAtelIdleTask_class_name
 #undef Acter_ShutdownGlobals
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define WinMain_ShutdownActorsAndTables(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) WinMain_ShutdownActorsAndTables((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define WinMain_ShutdownActorsAndTables(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) WinMain_ShutdownActorsAndTables((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

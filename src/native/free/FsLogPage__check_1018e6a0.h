@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsLogPage__check(unsigned char *self, uint32_t in_ebx, uint32_t *out_edx);
+uint32_t FsLogPage__check(unsigned char *self, uint32_t in_ebx, uint32_t *out_edx);

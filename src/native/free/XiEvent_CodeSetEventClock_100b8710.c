@@ -14,11 +14,14 @@
 void XiEvent_CodeSetEventClock(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = in_edi;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi = in_edi;
+    uint32_t edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -42,21 +45,20 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-;
+
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = (XiDateTime_ctor_v(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)))), 0u);
+    t1 = XiDateTime_ctor_v(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    { pnx_callee_eax = (*out_eax); *out_ecx = (uint32_t)(uintptr_t)(self); t3 = (XiEvent_getwork(1u, (*out_esi), (pnx_sp0_src - 0x1cu), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(3u));
     *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)((XiEvent_getwork(3u, 0u, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    { pnx_callee_eax = (*out_eax); *out_ecx = (uint32_t)(uintptr_t)(self); t5 = (XiEvent_getwork(3u, (*out_esi), (pnx_sp0_src - 0x1cu), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t3 == 0xffu)
@@ -74,37 +76,35 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
         ebp = t5;
         edi = t3;
         XI_GLOBAL(uint8_t, 0x104886dau) = (uint8_t)(1u);
-;
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x14u;
-        (XiDateTime_DisableGameTimer(), 0u);
+        XiDateTime_DisableGameTimer((*out_eax));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
         *out_edx = t9;
-        t10 = (XiDateTime_GetCurrentDateTime(XI_CAST(unsigned char *, t8), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_sp0_src - 0x1cu)), 0u);
+        t10 = XiDateTime_GetCurrentDateTime(XI_CAST(unsigned char *, t8), (pnx_sp0_src - 0x1cu), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)));
         t11 = (*out_edx);
-        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-24), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (0))));
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, t10) + (0));
+        xi_st32(pnx_sp0 + (-24), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t10))));
+        *out_eax = xi_ld32(XI_PTR(unsigned char *, t10));
         *out_edx = t11;
-        t12 = xi_ld32(XI_PTR(unsigned char *, t10) + (0));
-        t13 = Time_Normalize(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), t12, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t12 = xi_ld32(XI_PTR(unsigned char *, t10));
+        t13 = Time_Normalize(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), t12, (*out_eax), (*out_edx), out_edx);
         t14 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(edi));
         *out_edx = t14;
-        t15 = (Time_FromHours(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edi, (pnx_esp - 0x8u)), 0u);
+        t15 = Time_FromHours(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edi, (pnx_sp0_src - 0x1cu));
         t16 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
         *out_edx = t16;
-        t17 = (XiDateTime_SetMinute(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, (pnx_esp - 0x8u)), 0u);
+        t17 = XiDateTime_SetMinute(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, (pnx_sp0_src - 0x1cu));
         t18 = (*out_edx);
         t19 = xi_ld32(pnx_sp0 + (-8));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t19));
         *out_ecx = t19;
         *out_edx = t18;
-        t20 = (XiDateTime_SetCurrentDateTime(t19, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        XiDateTime_SetCurrentDateTime(t19, (*out_eax), out_ecx, out_edx); t20 = 0u;
         t21 = (*out_ecx);
         t22 = (*out_edx);
         eax = t20;
@@ -115,12 +115,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     {
         xi_st32(pnx_sp0 + (-24), (uint32_t)(ebp));
         XI_GLOBAL(uint8_t, 0x104886dbu) = (uint8_t)(1u);
-;
         *out_esi = (uint32_t)(uintptr_t)(self);
-        pnx_esp = pnx_sp0_src - 0x14u;
-        (XiEvent_set_area_weather(XI_CAST(unsigned char *, ecx), ebp, ebp, 0u, edi, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        XiEvent_set_area_weather(XI_CAST(unsigned char *, ecx), ebp, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), (pnx_sp0_src - 0x1cu), out_ecx, out_edx);
     }
-    xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 5u)));
+    xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x256u), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x256u)) + 5u)));
     *out_esi = in_esi;
     return;
 }

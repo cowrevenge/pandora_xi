@@ -55,7 +55,7 @@ uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag(uintptr_
             ebx = t2;
             ebp = t1;
             *out_ecx = (uintptr_t)(&arg2->p_10);
-            t5 = RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b((uintptr_t)((struct o_100f8080_v5 *)eax), (struct o_100f80f0_1 *)(&arg2->p_10), arg1, ebx, ebp, 0u);
+            t5 = RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b((struct o_100f80f0_0 *)((struct o_100f8080_v5 *)eax), (struct o_100f80f0_1 *)(&arg2->p_10), arg1, ebx, ebp, 0u);
             t6 = (*out_ecx);
             t7 = (uint32_t)((int8_t)arg2->f_d);
             t8 = (uint32_t)((int8_t)arg2->f_5);

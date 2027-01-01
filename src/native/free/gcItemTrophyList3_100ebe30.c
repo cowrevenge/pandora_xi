@@ -4,7 +4,7 @@
 
 uint32_t gcItemTrophyList3(uint32_t arg1)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
 
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u) goto L_100ebe59;
@@ -19,6 +19,5 @@ uint32_t eax;
 L_100ebe59: ;
     eax = 0u;
 L_100ebe5b: ;
-    return eax;
     return eax;
 }

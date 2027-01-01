@@ -26,27 +26,55 @@ extern uintptr_t ntSysChatPrint(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintp
 extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
 #endif
-void ntSysChatPrint_wrapper(uint32_t param_1, uintptr_t param_2, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void ntSysChatPrint_wrapper(uint32_t param_1, uintptr_t param_2, uintptr_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10010020_4 l_4;
+#endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uint32_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    t1 = g_10331820[(int32_t)((((struct o_100fb6f0_1 *)param_2)->f_a8 >> 1u) & 3u)];
     *out_eax = param_2;
-    uintptr_t iVar1;
-    iVar1 = StringPageDestroyAll(0, (uintptr_t)((struct o_100a36c0_3 *)(*out_ecx)), (*out_edx), (*out_edx), 9u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    if (iVar1 != 0)
+    *out_ecx = (((struct o_100fb6f0_1 *)param_2)->f_a8 >> 1u) & 3u;
+    *out_edx = t1;
+    t2 = ((struct o_100fb6f0_1 *)param_2)->f_a8;
+    t3 = StringPageDestroyAll(-12, (uintptr_t)((void *)(*out_ecx)), t1, (*out_edx), 9u, t1, &pnx_callee_eax, out_ecx, out_edx);
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
+    eax = t3;
+    ecx = t4;
+    edx = t5;
+    if (eax != 0)
     {
-        ((uint32_t)ntSysChatPrint(-32, 0x0u, 0x29, 0, 0, 0, 0, (uintptr_t)(&g_1034f7e0), in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0, 0, (uintptr_t)(&g_1034f7e0), 0x29, 0, 0));
+        {
+            l_4.f_0 = eax;
+            pnx_callee_eax = (*out_eax);
+            ntSysChatPrint(-32, 0x0u, 0u, 0u, (uintptr_t)(&g_1034f7e0), 0x29u, 0u, 0u, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0x29u, 0u, 0u, 0u, 0u, (uintptr_t)(&g_1034f7e0));
+        }
     }
     return;
 }
 
 #undef ntSysChatPrint
 #undef StringPageDestroyAll
+#undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ntSysChatPrint_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a13) ntSysChatPrint_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))
+#define ntSysChatPrint_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a13) ntSysChatPrint_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

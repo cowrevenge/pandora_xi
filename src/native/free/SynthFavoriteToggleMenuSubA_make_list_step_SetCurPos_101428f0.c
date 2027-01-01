@@ -1,61 +1,76 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101428f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101428f0 */
+#define XI_TYPED
 #include "SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos_101428f0.h"
 #include "CTkItemData_GetItemDataMenber_wrapper_shared_step_10141e70.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 
-uint32_t SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(uint32_t in_edi, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = 0u;
-    uint32_t ecx;
-    uint32_t edi = in_edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uint32_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        t1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(&pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+    }
     t2 = (*out_edx);
-    if ((int32_t)t1 <= 0)
+    if (((int32_t)t1) <= 0)
     {
         eax = t1;
-        ecx = (XI_GLOBAL(uint32_t, 0x10578280u));
+        ecx = (uintptr_t)g_10578280;
         edx = t2;
         goto L_10142924;
     }
     eax = t1;
-    ecx = (XI_GLOBAL(uint32_t, 0x10578280u));
+    ecx = (uintptr_t)g_10578280;
     edx = t2;
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (56)) == 0u) goto L_10142924;
-    esi = xi_ld32(XI_PTR(unsigned char *, ecx) + (56));
-    edi = (in_edi & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ecx) + (32));
-    if ((int16_t)edi <= 0)
+    if (((struct o_10142410_v76 *)ecx)->f_38 == 0u)
+    {
+        goto L_10142924;
+    }
+    esi = ((struct o_10142410_v76 *)ecx)->f_38;
+    edi = (in_edi & 0xffff0000u) | ((struct o_10142410_v76 *)ecx)->f_20;
+    if (((int16_t)edi) <= 0)
     {
         edx = 0u;
         goto L_10142924;
     }
-    edi = (uint32_t)(int16_t)edi;
+    edi = (uint32_t)((int16_t)edi);
     edx = 0u;
-    esi = esi + 0x48u;
-L_10142918: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == eax) goto L_10142930;
-    if ((int32_t)(edx + 1u) < (int32_t)edi)
+    esi = ((uint32_t)esi) + 0x48u;
+L_10142918:;
+    if (((struct o_101428f0_v20 *)esi)->f_0 == eax)
     {
-        edx = edx + 1u;
-        esi = esi + 0x54u;
+        goto L_10142930;
+    }
+    if (((int32_t)((uint32_t)edx + 1u)) < ((int32_t)edi))
+    {
+        edx = (uint32_t)edx + 1u;
+        esi = (uintptr_t)((((struct o_101428f0_v20 *)esi) + (1)));
         goto L_10142918;
     }
-    edx = edx + 1u;
-L_10142924: ;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    return (uint32_t)(YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)));
-L_10142930: ;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    return (uint32_t)(YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), edx, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)));
+    edx = (uint32_t)edx + 1u;
+L_10142924:;
+    (XI_AT(-20) YkWndList_SetCurPos(ecx, 0u, 0u, 0u, eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx));
+    return reg_eax;
+L_10142930:;
+    (XI_AT(-20) YkWndList_SetCurPos((uintptr_t)((struct o_10142410_v76 *)ecx), edx, 0u, 0u, eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx));
+    return reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(a0, a1, a2, a3) (XI_SP(a2) SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

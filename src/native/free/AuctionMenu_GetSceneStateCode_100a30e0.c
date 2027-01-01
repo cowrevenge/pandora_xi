@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "AuctionMenu_GetSceneStateCode_100a30e0.h"
 
-uint32_t AuctionMenu_GetSceneStateCode(uintptr_t in_eax)
+uintptr_t AuctionMenu_GetSceneStateCode(uintptr_t in_eax)
 {
     uint32_t cf;
     uint32_t eax;
@@ -66,4 +66,4 @@ L_100a311c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AuctionMenu_GetSceneStateCode(a0) AuctionMenu_GetSceneStateCode((uintptr_t)(uintptr_t)(a0))
+#define AuctionMenu_GetSceneStateCode(a0) ((uint32_t)(uintptr_t)AuctionMenu_GetSceneStateCode((uintptr_t)(uintptr_t)(a0)))

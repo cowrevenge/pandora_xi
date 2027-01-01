@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "menu_maplist_fn_101fcca0_101fcca0.h"
 
-void menu_maplist_fn_101fcca0(void)
+uint32_t menu_maplist_fn_101fcca0(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

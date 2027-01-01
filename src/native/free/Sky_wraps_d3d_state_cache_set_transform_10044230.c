@@ -5,9 +5,7 @@
 
 void Sky_wraps_d3d_state_cache_set_transform(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = g_1047bfa8;
-    (KO_MapLocation_fn_1000bd50((struct o_1000bd50_0 *)(*out_ecx), 2, param_1 + 0x90, &pnx_callee_ecx, out_edx), 0u);
+    KO_MapLocation_fn_1000bd50((struct o_1000bd50_0 *)((struct o_10040220_v657 *)g_1047bfa8)->f_dc8, 2u, param_1 + 0x90u, out_ecx, out_edx);
     return;
 }
 

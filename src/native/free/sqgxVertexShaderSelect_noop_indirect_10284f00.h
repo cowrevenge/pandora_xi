@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sqgxVertexShaderSelect_noop_indirect(void);
+uint32_t sqgxVertexShaderSelect_noop_indirect(uint32_t in_eax);

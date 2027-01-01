@@ -1,24 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f05c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f05c0 */
+#define XI_TYPED
 #include "gcMainDivisionInit_100f05c0.h"
 
-uint32_t gcMainDivisionInit()
+uint32_t gcMainDivisionInit(void)
 {
-uint32_t eax;
-
-    if ((XI_GLOBAL(uint32_t, 0x104df770u)) != 0u) goto L_100f05cc;
-    eax = (XI_GLOBAL(uint32_t, 0x104df770u));
-    return eax & 0xffffff00u;
-L_100f05cc: ;
-    eax = 0u;
-L_100f05d0: ;
-    xi_st8(XI_PTR(unsigned char *, eax + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0x15110u), (uint8_t)(0x20u));
-    if (eax + 1u < 8u)
+    uintptr_t eax;
+    if (g_104df770 != 0)
     {
-        eax = eax + 1u;
+        goto L_100f05cc;
+    }
+    eax = g_104df770;
+    return (uint32_t)eax & 0xffffff00u;
+L_100f05cc:;
+    eax = 0u;
+L_100f05d0:;
+    ((struct o_100e19a0_v0 *)g_104df770)->a_15110[(int32_t)((uint32_t)eax)] = (uint8_t)0x20u;
+    if ((((uint32_t)eax) + 1u) < 8u)
+    {
+        eax = ((uint32_t)eax) + 1u;
         goto L_100f05d0;
     }
-    eax = eax + 1u;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    eax = ((uint32_t)eax) + 1u;
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
 }

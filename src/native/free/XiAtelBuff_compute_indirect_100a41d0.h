@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiAtelBuff_compute_indirect(uint32_t *param_1);
+void XiAtelBuff_compute_indirect(struct o_100013c0_t3 *param_1);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define XiAtelBuff_compute_indirect(a0) XiAtelBuff_compute_indirect((struct o_100013c0_t3 *)(uintptr_t)(a0))
+#endif

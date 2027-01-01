@@ -4,7 +4,7 @@
 
 uint32_t recv_0x05C_pendingnum(uint32_t arg3, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -12,8 +12,8 @@ uint32_t eax;
     eax = 0x10488800u;
     ecx = arg3 + 4u;
 L_100a00fc: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(t1));
+    t1 = xi_ld32(XI_PTR(unsigned char *, ecx));
+    xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(t1));
     if ((int32_t)(eax + 4u) < (int32_t)0x10488820u)
     {
         eax = eax + 4u;
@@ -24,5 +24,4 @@ L_100a00fc: ;
     edx = t1;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }

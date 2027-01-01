@@ -6,7 +6,7 @@ uint32_t YmSchedulerTask_YmSchedulerTask_read_members_for_TimeOffset(struct o_10
 {
     uintptr_t ptr = 0u;
     ptr = (uintptr_t)self->f_0;
-    return *((uint32_t *)ptr);
+    return ((struct o_100013c0_t3 *)ptr)->f_0;
     return 0u;
 }
 

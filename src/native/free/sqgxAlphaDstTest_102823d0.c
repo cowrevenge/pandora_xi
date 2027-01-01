@@ -1,23 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102823d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102823d0 */
+#define XI_TYPED
 #include "sqgxAlphaDstTest_102823d0.h"
 
-void sqgxAlphaDstTest(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqgxAlphaDstTest(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
-*out_ecx = param_1;
-*out_edx = (uint32_t)(param_2);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((param_1 != (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2288))) || (param_2 != (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2292)))) {
-        xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2288), (uint32_t)(param_1));
-        xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2292), (uint32_t)(param_2));
-        XI_GLOBAL(uint32_t, 0x109a2618u) = (uint32_t)(1);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    if (param_1 != ((struct o_1024d2e0_v104 *)g_1099d200)->f_8f0)
+    {
+        eax = g_1099d200;
+        goto L_102823f3;
+    }
+    eax = g_1099d200;
+    if (param_2 == ((struct o_1024d2e0_v104 *)eax)->f_8f4)
+    {
+        goto L_1028240e;
+    }
+L_102823f3:;
+    ((struct o_102823d0_v3 *)eax)->a_8b0[16] = param_1;
+    ((struct o_1024d2e0_v104 *)g_1099d200)->f_8f4 = param_2;
+    g_109a2618 = 1u;
+L_1028240e:;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqgxAlphaDstTest(a0, a1, a2, a3, a4) sqgxAlphaDstTest((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

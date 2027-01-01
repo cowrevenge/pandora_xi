@@ -4,7 +4,7 @@
 
 void cpu_touch_globals_indirect_b(uintptr_t *out_eax)
 {
-    *out_eax = ((struct o_1000bb90_v17 *)g_104566e8)->a_0_148[0].f_10;
+    *out_eax = ((struct o_1000bb90_v17 *)g_104566e8)->f_10;
     return;
 }
 

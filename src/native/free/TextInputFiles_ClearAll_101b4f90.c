@@ -2,22 +2,26 @@
 #define XI_TYPED
 #include "TextInputFiles_ClearAll_101b4f90.h"
 
-void TextInputFiles_ClearAll(struct o_101b4bb0_0 *param_1)
+uint32_t TextInputFiles_ClearAll(uintptr_t param_1)
 {
-    uint32_t iVar1;
-    uintptr_t puVar2;
-    puVar2 = (uintptr_t)param_1;
-    for (iVar1 = 0x70; iVar1 != 0; iVar1 = iVar1 + (-1))
+    uint32_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    edi = param_1;
+    eax = 0u;
+    ecx = 0x70u;
+    while (ecx)
     {
-        ((struct o_101abb40_v6 *)puVar2)->f_0_4 = 0;
-        puVar2 = (uintptr_t)((((struct o_101abb40_v6 *)puVar2) + (1)));
+        ((struct o_10015cb0_v974 *)edi)->f_0_4 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
     }
-    ((struct o_101abb40_v6 *)puVar2)->f_0_2 = (uint16_t)0;
-    ((struct o_101abb40_v6 *)puVar2)->f_2_1 = (uint8_t)0;
-    param_1->f_1c4 = 0;
-    param_1->f_1c8 = 0;
-    return;
+    ((struct o_10015cb0_v974 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)eax));
+    ((struct o_10015cb0_v974 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)eax));
+    ((struct o_101b4bb0_0 *)param_1)->f_1c4 = 0u;
+    ((struct o_101b4bb0_0 *)param_1)->f_1c8 = 0u;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_ClearAll(a0) TextInputFiles_ClearAll((struct o_101b4bb0_0 *)(uintptr_t)(a0))
+#define TextInputFiles_ClearAll(a0) TextInputFiles_ClearAll((uintptr_t)(uintptr_t)(a0))

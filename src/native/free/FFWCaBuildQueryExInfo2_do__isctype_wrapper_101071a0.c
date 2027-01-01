@@ -1,45 +1,66 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101071a0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101071a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFWCaBuildQueryExInfo2_do__isctype_wrapper_101071a0.h"
-
-/* not converted yet: FFWCaBuildQueryExInfo2_do__isctype */
-#ifdef XI_JUDGE32
 #include "FFWCaBuildQueryExInfo2_do__isctype_10105520.h"
-#ifdef XI_STACK
-#define FFWCaBuildQueryExInfo2_do__isctype(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11) ((uintptr_t)(uint32_t)(FFWCaBuildQueryExInfo2_do__isctype)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define FFWCaBuildQueryExInfo2_do__isctype(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11) ((uintptr_t)(uint32_t)(FFWCaBuildQueryExInfo2_do__isctype)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t FFWCaBuildQueryExInfo2_do__isctype(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define FFWCaBuildQueryExInfo2_do__isctype(sp, ...) (FFWCaBuildQueryExInfo2_do__isctype)(__VA_ARGS__)
-#endif
-void FFWCaBuildQueryExInfo2_do__isctype_wrapper(struct o_100a0ef0_v197 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+
+void FFWCaBuildQueryExInfo2_do__isctype_wrapper(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (uintptr_t)(&g_10331d78);
-    uintptr_t *piVar1;
-    uintptr_t puVar2;
-    uint32_t iVar3;
-    uintptr_t puVar4;
-    puVar4 = (uintptr_t)(&g_10331d78);
-    if ((param_1 == 0) || (puVar2 = *(&g_10331d78.a_0[0].f_4), param_1->f_0_1 == '\0'))
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t in0_ecx = (*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+
+    if (param_1 == 0u) goto L_101071df;
+    t1 = xi_ld8(XI_PTR(unsigned char *, param_1));
+    if ((uint8_t)t1 == 0u) goto L_101071df;
+    if ((XI_GLOBAL(uint32_t, 0x10331d7cu)) == 0u)
     {
-        *out_eax = 0xffffffff;
-        return;
+        edx = in_edx;
+        esi = 0x10331d78u;
+        goto L_101071da;
     }
-    while ((puVar2 != 0) && (iVar3 = ((uint32_t)FFWCaBuildQueryExInfo2_do__isctype(-24, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_1, ((struct o_10105930_v3 *)puVar4)->f_4, (*out_eax), 0u, 0u, 0u, (*out_edx), (*out_eax), &pnx_callee_ecx, out_edx)), iVar3 == 0))
+    ecx = self;
+    edx = in_edx;
+    esi = 0x10331d78u;
+L_101071bd: ;
+    t2 = xi_ld32(XI_PTR(unsigned char *, esi + 4u));
+    *out_edx = edx;
+    { xi_st32(pnx_sp0 + (-20), (uint32_t)(0u)); t3 = FFWCaBuildQueryExInfo2_do__isctype(XI_CAST(unsigned char *, ecx), param_1, t2, t2, reg_ebp, reg_ebx, reg_edi, (*out_edx), t2, (pnx_sp0_src - 0x18u), out_ecx, out_edx); }
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
+    eax = t3;
+    ecx = t4;
+    edx = t5;
+    if (eax != 0u) goto L_101071da;
+    if (xi_ld32(XI_PTR(unsigned char *, esi + 0xcu)) != 0u)
     {
-        piVar1 = &(((struct o_10105930_v3 *)puVar4) + (1))->f_4;
-        puVar4 = (uintptr_t)((((struct o_10105930_v3 *)puVar4) + (1)));
-        puVar2 = *piVar1;
+        esi = esi + 8u;
+        goto L_101071bd;
     }
-    *out_eax = ((struct o_10105930_v3 *)puVar4)->f_0;
-    return;
+    esi = esi + 8u;
+L_101071da: ;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    *out_edx = edx;
+    { *out_eax = xi_ld32(XI_PTR(unsigned char *, esi)); return; }
+L_101071df: ;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    { *out_eax = 0xffffffffu; return; }
 }
-
-#undef FFWCaBuildQueryExInfo2_do__isctype
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaBuildQueryExInfo2_do__isctype_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a1) FFWCaBuildQueryExInfo2_do__isctype_wrapper((struct o_100a0ef0_v197 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

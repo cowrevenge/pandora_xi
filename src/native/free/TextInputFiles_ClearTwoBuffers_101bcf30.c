@@ -15,7 +15,7 @@ void TextInputFiles_ClearTwoBuffers(struct o_101bcf30_0 *self, uint32_t in_df)
     ecx = 0x9c4u;
     while (ecx)
     {
-        *((uint32_t *)edi) = eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -23,7 +23,7 @@ void TextInputFiles_ClearTwoBuffers(struct o_101bcf30_0 *self, uint32_t in_df)
     ecx = 0x9c4u;
     while (ecx)
     {
-        *((uint32_t *)edi) = eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

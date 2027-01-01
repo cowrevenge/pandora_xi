@@ -9,7 +9,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-struct o_10081550_v5 *send_0x04E_auc(uint32_t arg1, uint32_t in_df, uintptr_t *out_ecx)
+uintptr_t send_0x04E_auc(uint32_t arg1, uint32_t in_df, uintptr_t *out_ecx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
@@ -27,25 +27,25 @@ struct o_10081550_v5 *send_0x04E_auc(uint32_t arg1, uint32_t in_df, uintptr_t *o
     {
         eax = (uintptr_t)t1;
         edx = (uintptr_t)t1;
-        ((struct o_100df8e0_v8 *)edx)->f_4_1 = (uint8_t)((uint8_t)arg1);
-        ((struct o_100df8e0_v8 *)edx)->f_5_1 = (uint8_t)0u;
-        ((struct o_100df8e0_v8 *)edx)->f_6_1 = (uint8_t)0u;
-        ((struct o_100df8e0_v8 *)edx)->f_7_1 = (uint8_t)0u;
+        ((struct o_100df8e0_v8 *)edx)->f_4 = (uint8_t)((uint8_t)arg1);
+        ((struct o_100df8e0_v8 *)edx)->f_5 = (uint8_t)0u;
+        ((struct o_100df8e0_v8 *)edx)->f_6 = (uint8_t)0u;
+        ((struct o_100df8e0_v8 *)edx)->f_7 = (uint8_t)0u;
         ((struct o_100df8e0_v8 *)edx)->f_8 = 0u;
         ((struct o_100df8e0_v8 *)edx)->f_c = 0u;
         ((struct o_100df8e0_v8 *)edx)->f_10 = 0u;
-        edi = (uintptr_t)(&((struct o_100df8e0_v8 *)edx)->f_14);
+        edi = (uintptr_t)(&((struct o_100df8e0_v8 *)edx)->p_14);
         eax = 0u;
         ecx = 0xau;
         while (ecx)
         {
-            *((uintptr_t *)edi) = eax;
+            ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
     }
-    return ((struct o_10081550_v5 *)edx);
-    return ((struct o_10081550_v5 *)eax);
+    return (uintptr_t)((struct o_100df8e0_v27 *)edx);
+    return (uintptr_t)((struct o_100df8e0_v27 *)eax);
 }
 
 #undef gcZoneSendQueSearch

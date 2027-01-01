@@ -6,10 +6,11 @@
 void KaLBoxItem_Draw(uintptr_t *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = param_4;
-    *out_edx = param_3;
-    ((XI_AT(-24) mojishadow(param_2, param_3, *param_1, 0, param_4, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    uintptr_t pnx_callee_eax = 0u;
+    {
+        pnx_callee_eax = (*out_eax);
+        ((XI_AT(-24) mojishadow(param_2, param_3, *param_1, 0u, param_4, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    }
     return;
 }
 

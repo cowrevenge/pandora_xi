@@ -1,25 +1,27 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10118900 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10118900.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton_101181d0.h"
 
-uintptr_t CTkMenuCtrlData_GetButtonLocate(struct o_10118900_0 *self, uint32_t arg4, struct o_1003e450_2 *arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t CTkMenuCtrlData_GetButtonLocate(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
-    uintptr_t edi = in_edi;
-    uintptr_t edx = in_edx;
-    uintptr_t t1;
-    uintptr_t t2;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t t1;
+    uint32_t t2;
     *out_edx = in_edx;
-    t1 = (uintptr_t)(XI_AT(-12) CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton((struct o_101181d0_0 *)self, arg2, eax, edi, edx, 0u, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (uint32_t)(uintptr_t)(CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton((struct CTkMenuCtrlData *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, eax, edi, edx, 0u, (pnx_sp0_src - 0xcu), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t2 = (*out_edx);
-    if (t1 == 0)
+    if (t1 == 0u)
     {
         eax = t1;
         edx = t2;
@@ -27,57 +29,54 @@ uintptr_t CTkMenuCtrlData_GetButtonLocate(struct o_10118900_0 *self, uint32_t ar
     else
     {
         eax = t1;
-        if (((struct o_10118900_v12 *)eax)->f_3a_2 != self->f_4c)
+        if (xi_ld16(XI_PTR(unsigned char *, eax) + (58)) != xi_ld16(self + (76)))
         {
-            ecx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2a_2);
-            edx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2c_2);
-            edi = ((uint32_t)in_edi & 0xffff0000u) | ((struct o_10118900_v12 *)eax)->f_3a_2;
+            ecx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (42));
+            edx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (44));
+            edi = (in_edi & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (58));
         }
         else
         {
-            ecx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2a_2);
-            edx = (uint32_t)((int16_t)((struct o_10118900_v12 *)eax)->f_2c_2);
-            edi = ((uint32_t)in_edi & 0xffff0000u) | ((struct o_10118900_v12 *)eax)->f_3a_2;
-            if (self->f_63 != 0u)
+            ecx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (42));
+            edx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (44));
+            edi = (in_edi & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (58));
+            if (xi_ld8(self + (99)) != 0u)
             {
-                ebx = ((uint32_t)in_ebx & 0xffffff00u) | self->f_63;
-                if (((uint8_t)arg3) != 0u)
+                ebx = (in_ebx & 0xffffff00u) | xi_ld8(self + (99));
+                if ((uint8_t)arg3 != 0u)
                 {
-                    ebx = (ebx & 0xffffff00u) | ((uint8_t)arg3);
-                    if (((struct o_10118900_v12 *)eax)->f_10 == 5u)
+                    ebx = (ebx & 0xffffff00u) | (uint8_t)arg3;
+                    if (xi_ld32(XI_PTR(unsigned char *, eax) + (16)) == 5u)
                     {
                         ecx = ecx + 1u;
-                        edx = (uint32_t)edx + 1u;
+                        edx = edx + 1u;
                     }
                     else
                     {
-                        if (((uint8_t)arg4) == 0u)
+                        if ((uint8_t)arg4 == 0u)
                         {
                             ecx = ecx - 1u;
-                            edx = (uint32_t)edx - 1u;
+                            edx = edx - 1u;
                         }
                         else
                         {
                             ecx = ecx - 1u;
-                            edx = (uint32_t)edx - 1u;
-                            if (((int16_t)self->f_5e) > 0)
+                            edx = edx - 1u;
+                            if ((int16_t)xi_ld16(self + (94)) > 0)
                             {
                                 ecx = ecx + 2u;
-                                edx = (uint32_t)edx + 2u;
+                                edx = edx + 2u;
                             }
                         }
                     }
                 }
             }
         }
-        arg1->f_0 = (uint16_t)((uint16_t)ecx);
-        arg1->f_2 = (uint16_t)((uint16_t)edx);
-        arg1->f_4 = (uint16_t)((uint16_t)(((uint16_t)ecx) + ((struct o_10118900_v12 *)eax)->f_2e_2));
-        arg1->f_6 = (uint16_t)((uint16_t)(((uint16_t)edx) + ((struct o_10118900_v12 *)eax)->f_30_2));
+        xi_st16(XI_PTR(unsigned char *, arg1) + (0), (uint16_t)((uint16_t)ecx));
+        xi_st16(XI_PTR(unsigned char *, arg1) + (2), (uint16_t)((uint16_t)edx));
+        xi_st16(XI_PTR(unsigned char *, arg1) + (4), (uint16_t)((uint16_t)((uint16_t)ecx + xi_ld16(XI_PTR(unsigned char *, eax) + (46)))));
+        xi_st16(XI_PTR(unsigned char *, arg1) + (6), (uint16_t)((uint16_t)((uint16_t)edx + xi_ld16(XI_PTR(unsigned char *, eax) + (48)))));
     }
     *out_edx = edx;
-    return eax;
+    return (uint32_t)(eax);
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_GetButtonLocate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a8) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)(uintptr_t)(a0), (a1), (struct o_1003e450_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9))))

@@ -30,22 +30,23 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t cf;
-    uintptr_t eax = (*out_eax);
+    uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t of;
@@ -81,12 +82,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c80b9;
         case 2:
             self = (*out_ecx);
@@ -94,12 +95,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c80c4;
         case 3:
             self = (*out_ecx);
@@ -107,12 +108,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c80ca;
         case 4:
             self = (*out_ecx);
@@ -120,12 +121,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c80d0;
         case 5:
             eax = (*out_eax);
@@ -134,12 +135,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c80db;
         case 6:
             eax = (*out_eax);
@@ -148,12 +149,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c80dd;
         case 7:
             ecx = (*out_ecx);
@@ -161,12 +162,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c80e7;
         case 8:
             ecx = (*out_ecx);
@@ -174,12 +175,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c80ec;
         case 9:
             eax = (*out_eax);
@@ -188,12 +189,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c80f7;
         case 10:
             eax = (*out_eax);
@@ -202,12 +203,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c80f9;
         case 11:
             ecx = (*out_ecx);
@@ -215,12 +216,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8101;
         case 12:
             ecx = (*out_ecx);
@@ -228,12 +229,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8106;
         case 13:
             ecx = (*out_ecx);
@@ -241,12 +242,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c810b;
         case 14:
             ecx = (*out_ecx);
@@ -254,12 +255,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8110;
         case 15:
             ecx = (*out_ecx);
@@ -267,12 +268,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8115;
         case 16:
             eax = (*out_eax);
@@ -281,12 +282,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8120;
         case 17:
             eax = (*out_eax);
@@ -295,12 +296,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8122;
         case 18:
             eax = (*out_eax);
@@ -308,14 +309,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c812a;
         case 19:
             eax = (*out_eax);
@@ -323,14 +324,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c812f;
         case 20:
             eax = (*out_eax);
@@ -338,14 +339,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8134;
         case 21:
             eax = (*out_eax);
@@ -353,14 +354,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8139;
         case 22:
             eax = (*out_eax);
@@ -368,14 +369,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8144;
         case 23:
             eax = (*out_eax);
@@ -383,14 +384,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8146;
         case 24:
             eax = (*out_eax);
@@ -398,14 +399,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c814b;
         case 25:
             eax = (*out_eax);
@@ -413,14 +414,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8151;
         case 26:
             eax = (*out_eax);
@@ -428,14 +429,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8156;
         case 27:
             eax = (*out_eax);
@@ -443,14 +444,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c815b;
         case 28:
             eax = (*out_eax);
@@ -458,14 +459,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8160;
         case 29:
             eax = (*out_eax);
@@ -473,14 +474,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8166;
         case 30:
             eax = (*out_eax);
@@ -488,14 +489,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8171;
         case 31:
             eax = (*out_eax);
@@ -503,14 +504,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8173;
         case 32:
             eax = (*out_eax);
@@ -518,14 +519,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8179;
         case 33:
             eax = (*out_eax);
@@ -533,14 +534,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8184;
         case 34:
             eax = (*out_eax);
@@ -548,14 +549,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8186;
         case 35:
             eax = (*out_eax);
@@ -563,14 +564,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c818c;
         case 36:
             eax = (*out_eax);
@@ -578,14 +579,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8197;
         case 37:
             eax = (*out_eax);
@@ -593,42 +594,42 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8199;
         case 38:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81a6;
         case 39:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81af;
         case 40:
             eax = (*out_eax);
@@ -636,112 +637,112 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81ba;
         case 41:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81bf;
         case 42:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81c5;
         case 43:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81ce;
         case 44:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81d4;
         case 45:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81d9;
         case 46:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81de;
         case 47:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81e3;
         case 48:
             eax = (*out_eax);
@@ -749,42 +750,42 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81ee;
         case 49:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81f3;
         case 50:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c81f8;
         case 51:
             eax = (*out_eax);
@@ -792,14 +793,14 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8203;
         case 52:
             eax = (*out_eax);
@@ -807,98 +808,98 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8205;
         case 53:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8230;
         case 54:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8235;
         case 55:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c823b;
         case 56:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c823f;
         case 57:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8244;
         case 58:
             ecx = (*out_ecx);
             edx = (*out_edx);
             cf = in_cf;
             of = in_of;
-            in_ebx = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_10;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_10.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8247;
         case 59:
             eax = (*out_eax);
@@ -907,12 +908,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8269;
         case 60:
             eax = (*out_eax);
@@ -921,12 +922,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c8276;
         case 61:
             eax = (*out_eax);
@@ -935,12 +936,12 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c827e;
         case 62:
             eax = (*out_eax);
@@ -949,17 +950,16 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
             in_ebx = machine_ebx;
             cf = in_cf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102c828a;
         default:
             break;
     }
-E_102c80a9:;
     if (arg1 != 0)
     {
     E_102c80b9:;
@@ -979,7 +979,12 @@ E_102c80a9:;
             }
         L_102c80d0:;
         E_102c80d0:;
-            *out_eax = (png_error(-24, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c98a8), in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_103c98a8), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+            {
+                l_c.f_0 = in_edi;
+                l_8.f_0 = in_esi;
+                pnx_callee_eax = (*out_eax);
+                (png_error(-24, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), in_edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c98a8), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+            }
             t1 = (*out_edx);
             edx = t1;
         E_102c80db:;
@@ -997,7 +1002,12 @@ E_102c80a9:;
             }
         L_102c80ec:;
         E_102c80ec:;
-            *out_eax = (png_error(-24, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c988c), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_103c988c), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+            {
+                l_c.f_0 = in_edi;
+                l_8.f_0 = in_esi;
+                pnx_callee_eax = (*out_eax);
+                (png_error(-24, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c988c), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+            }
             t2 = (*out_edx);
             edx = t2;
         E_102c80f7:;
@@ -1040,7 +1050,12 @@ E_102c80a9:;
                             {
                             E_102c8115:;
                                 *out_eax = arg5;
-                                t3 = (png_error(-24, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9870), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_103c9870), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+                                {
+                                    l_c.f_0 = in_edi;
+                                    l_8.f_0 = in_esi;
+                                    pnx_callee_eax = (*out_eax);
+                                    t3 = (png_error(-24, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c9870), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                                }
                                 t4 = (*out_edx);
                                 eax = t3;
                                 edx = t4;
@@ -1074,7 +1089,12 @@ E_102c80a9:;
         L_102c8139:;
         E_102c8139:;
             *out_eax = eax;
-            t5 = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9854), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_103c9854), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+            {
+                l_10.f_0 = in_ebx;
+                l_c.f_0 = in_edi;
+                pnx_callee_eax = (*out_eax);
+                t5 = (png_error(-28, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c9854), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+            }
             t6 = (*out_edx);
             eax = t5;
             edx = t6;
@@ -1116,7 +1136,12 @@ E_102c80a9:;
         L_102c8166:;
         E_102c8166:;
             *out_eax = eax;
-            t7 = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9820), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_103c9820), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+            {
+                l_10.f_0 = in_ebx;
+                l_c.f_0 = in_edi;
+                pnx_callee_eax = (*out_eax);
+                t7 = (png_error(-28, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c9820), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+            }
             t8 = (*out_edx);
             eax = t7;
             edx = t8;
@@ -1128,7 +1153,12 @@ E_102c80a9:;
             {
             E_102c8179:;
                 *out_eax = eax;
-                t9 = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c97fc), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_103c97fc), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+                {
+                    l_10.f_0 = in_ebx;
+                    l_c.f_0 = in_edi;
+                    pnx_callee_eax = (*out_eax);
+                    t9 = (png_error(-28, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c97fc), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                }
                 t10 = (*out_edx);
                 eax = t9;
                 edx = t10;
@@ -1139,7 +1169,12 @@ E_102c80a9:;
             if (arg8 != 0)
             {
             E_102c818c:;
-                *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c97d8), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_103c97d8), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+                {
+                    l_10.f_0 = in_ebx;
+                    l_c.f_0 = in_edi;
+                    pnx_callee_eax = (*out_eax);
+                    (png_error(-28, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c97d8), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                }
                 t11 = (*out_edx);
                 edx = t11;
             E_102c8197:;
@@ -1155,7 +1190,7 @@ E_102c80a9:;
                 {
                 E_102c81af:;
                     *out_edx = edx;
-                    *out_eax = png_warning(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c97a4), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
+                    png_warning(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c97a4), (*out_eax), (*out_esi), (*out_esi), out_ecx, out_edx, &pnx_callee_esi);
                     t14 = (*out_edx);
                     edx = t14;
                 E_102c81ba:;
@@ -1194,7 +1229,12 @@ E_102c80a9:;
                 }
             L_102c81e3:;
             E_102c81e3:;
-                *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9784), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_103c9784), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+                {
+                    l_10.f_0 = in_ebx;
+                    l_c.f_0 = in_edi;
+                    pnx_callee_eax = (*out_eax);
+                    (png_error(-28, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c9784), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                }
                 t17 = (*out_edx);
                 edx = t17;
             E_102c81ee:;
@@ -1205,7 +1245,7 @@ E_102c80a9:;
                 if (((uint32_t)t18 & 0x1000u) != 0u)
                 {
                 E_102c81f8:;
-                    *out_eax = png_warning(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9764), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
+                    png_warning(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9764), (*out_eax), (*out_esi), (*out_esi), out_ecx, out_edx, &pnx_callee_esi);
                 E_102c8203:;
                     ecx = (uintptr_t)(&g_103c9764);
                 }
@@ -1267,7 +1307,7 @@ E_102c80a9:;
                 eax = t21 - 0x40u;
                 edx = t22;
             E_102c8269:;
-                *out_eax = png_warning(-24, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9724), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
+                png_warning(-24, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9724), (*out_eax), (*out_esi), (*out_esi), out_ecx, out_edx, &pnx_callee_esi);
             E_102c8276:;
                 t23 = arg2->f_c;
                 arg2->f_c = 0u;
@@ -1284,6 +1324,7 @@ L_102c823b:;
 E_102c823b:;
     arg2->f_1d = (uint8_t)1u;
     goto L_102c823f;
+    return;
 }
 
 #undef png_error

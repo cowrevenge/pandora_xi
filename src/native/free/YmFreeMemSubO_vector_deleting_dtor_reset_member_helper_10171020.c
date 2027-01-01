@@ -2,10 +2,11 @@
 #define XI_TYPED
 #include "YmFreeMemSubO_vector_deleting_dtor_reset_member_helper_10171020.h"
 
-void YmFreeMemSubO_vector_deleting_dtor_reset_member_helper(struct o_10171020_0 *param_1)
+uint32_t YmFreeMemSubO_vector_deleting_dtor_reset_member_helper(struct o_10171020_0 *param_1)
 {
+    uint32_t in_eax = 0u;
     param_1->f_0 = (uintptr_t)c_1033666c;
-    return;
+    return in_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

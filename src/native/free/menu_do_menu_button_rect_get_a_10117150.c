@@ -26,31 +26,31 @@ extern uintptr_t menu_button_rect_get(uintptr_t, uintptr_t, uintptr_t *);
 extern uintptr_t YmMenuShape_ExtraDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, float, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YmMenuShape_ExtraDraw(sp, ...) (YmMenuShape_ExtraDraw)(__VA_ARGS__)
 #endif
-uint32_t menu_do_menu_button_rect_get_a(struct o_10117020_0 *self, uintptr_t arg4, uintptr_t arg5, uint32_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx)
+uint32_t menu_do_menu_button_rect_get_a(struct o_101170f0_0 *self, uintptr_t arg4, uintptr_t arg5, uint32_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_1014f2b0_v29 *)(uintptr_t)(xi_my + (-20)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_1007eb60_v100 *)(uintptr_t)(xi_my + (-20)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint16_t *)(uintptr_t)(xi_my + (-8)))
 #define l_6 (*(uint16_t *)(uintptr_t)(xi_my + (-6)))
 #define l_4 (*(uint16_t *)(uintptr_t)(xi_my + (-4)))
 #define l_2 (*(uint16_t *)(uintptr_t)(xi_my + (-2)))
 #else
-    uintptr_t l_2c;
-    uintptr_t l_28;
-    uintptr_t l_24;
-    uintptr_t l_20;
-    uint32_t l_1c;
-    uint32_t l_18;
-    struct o_1014f2b0_v29 l_14;
-    uintptr_t l_c;
+    struct o_10010020_4 l_2c;
+    struct o_10010020_4 l_28;
+    struct o_10010020_4 l_24;
+    struct o_10010020_4 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_1007eb60_v100 l_14;
+    struct o_10010020_4 l_c;
     uint16_t l_8;
     uint16_t l_6;
     uint16_t l_4;
@@ -67,23 +67,23 @@ uint32_t menu_do_menu_button_rect_get_a(struct o_10117020_0 *self, uintptr_t arg
     uint32_t pnx_callee_top = 0u;
     uintptr_t t1;
     uintptr_t t2;
-    l_c = in_esi;
-    *(&l_14.f_4) = (uintptr_t)(&l_8);
+    l_c.f_0 = in_esi;
+    ((struct o_10002780_0 *)&l_14.f_4)->f_0 = (uintptr_t)(&l_8);
     l_8 = (uint16_t)0u;
     l_6 = (uint16_t)0u;
     l_4 = (uint16_t)0u;
     l_2 = (uint16_t)0u;
     (menu_button_rect_get(-108, (uintptr_t)self, (uintptr_t)(&l_14), &pnx_callee_edx), 0u);
-    *(&l_14.f_4) = 0u;
+    ((struct o_10002780_0 *)&l_14.f_4)->f_0 = 0u;
     l_14.f_0 = 0u;
-    l_18 = 0u;
-    l_1c = 0x80808080u;
-    l_20 = arg4;
-    l_24 = arg3;
+    l_18.f_0 = 0u;
+    l_1c.f_0 = 0x80808080u;
+    l_20.f_0 = arg4;
+    l_24.f_0 = arg3;
     t1 = arg2 + ((uint32_t)((int16_t)l_6));
-    l_28 = t1;
+    l_28.f_0 = t1;
     t2 = arg1 + ((uint32_t)((int16_t)l_8));
-    l_2c = t2;
+    l_2c.f_0 = t2;
     YmMenuShape_ExtraDraw(-48, 0x0u, arg5, arg4, 0x80808080u, 0u, 0u, t2, t1, arg3, 0u, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, arg3, arg4, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     return 0u;
     return 0u;
@@ -105,4 +105,4 @@ uint32_t menu_do_menu_button_rect_get_a(struct o_10117020_0 *self, uintptr_t arg
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_do_menu_button_rect_get_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a12) menu_do_menu_button_rect_get_a((struct o_10117020_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11)))
+#define menu_do_menu_button_rect_get_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a12) menu_do_menu_button_rect_get_a((struct o_101170f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11)))

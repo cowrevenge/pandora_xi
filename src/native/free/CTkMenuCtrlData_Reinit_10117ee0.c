@@ -15,7 +15,7 @@ uintptr_t CTkMenuCtrlData_Reinit(struct o_10117ee0_0 *self, uintptr_t in_eax, ui
     {
         edx = ((uint32_t)in_edx & 0xffffff00u) | self->f_6f;
         t1 = g_1057876c;
-        ((struct o_10079810_v26 *)t1)->f_6a = (uint16_t)((uint16_t)(((struct o_10079810_v26 *)t1)->f_6a - ((uint16_t)((uint32_t)((int8_t)edx)))));
+        ((struct o_10079810_v28 *)t1)->f_6a = (uint16_t)((uint16_t)(((struct o_10079810_v28 *)t1)->f_6a - ((uint16_t)((uint32_t)((int8_t)edx)))));
         self->f_6f = (uint8_t)0u;
         eax = t1;
     }

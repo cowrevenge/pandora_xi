@@ -4,7 +4,7 @@
 
 uint32_t cmd_chat_assist_e_shared_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df)
 {
-unsigned af;
+    unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ecx;
@@ -43,7 +43,7 @@ L_10078375: ;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     t1 = ~ecx - 1u;
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, t1 + xi_ld32(XI_PTR(unsigned char *, arg4 + arg1 * 4u)))) < 0)
     {
@@ -61,6 +61,5 @@ L_100783b1: ;
         eax = 0u;
     }
 L_100783b7: ;
-    return eax;
     return eax;
 }

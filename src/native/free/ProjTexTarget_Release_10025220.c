@@ -11,7 +11,7 @@ void ProjTexTarget_Release(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_
     }
     if (g_10456e70 != 0)
     {
-        XI_CALL((uintptr_t)(*g_10456e70)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)g_10456e70);
+        XI_CALL((uintptr_t)((struct o_1000c0b0_3 *)(*g_10456e70))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)g_10456e70);
         g_10456e70 = 0;
     }
     return;

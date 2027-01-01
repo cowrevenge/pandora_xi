@@ -22,12 +22,12 @@ void XiSkeletonActor_DeleteAllResp(struct o_100d44f0_0 *self, uintptr_t in_eax, 
     L_100d44ff:;
         *out_edx = edx;
         t1 = ((struct o_100d44f0_v3 *)esi)->f_4;
-        (ListUtil_PopHead((struct o_1002c800_0 *)((struct o_100d44f0_v3 *)esi), (uintptr_t *)(&self->f_7e4), out_edx), 0u);
+        ListUtil_PopHead((struct o_1002c800_0 *)((struct o_100d44f0_v3 *)esi), (struct o_10002780_0 *)(&self->f_7e4), out_edx);
         t2 = (*out_edx);
         *out_eax = (uintptr_t)((struct o_100d44f0_v3 *)esi)->f_0;
         *out_edx = t2;
         t3 = ((struct o_100d44f0_v3 *)esi)->f_0;
-        t4 = XI_CALL_AT(0, (uintptr_t)t3->a_0[6], 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100d44f0_v3 *)esi), (uintptr_t)1u);
+        t4 = XI_CALL_AT(-12, (uintptr_t)t3->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100d44f0_v3 *)esi), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t5 = (*out_edx);
         if (t1 != 0)
         {

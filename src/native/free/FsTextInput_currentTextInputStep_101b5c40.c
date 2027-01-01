@@ -5,18 +5,23 @@
 
 uint32_t FsTextInput_currentTextInputStep(uint32_t eax, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t EAX_new = 0u;
-    uint8_t al;
-    *out_eax = (FsTextInput_get_wordCompletionOn(0, out_eax), (uint32_t)(*out_eax));
-    eax = (uint32_t)(*out_eax);
-    al = (uint8_t)(al - 1u);
-    eax = (eax & 0xFFFFFF00u) | al;
-    al = (uint8_t)(0u - al);
-    eax = (eax & 0xFFFFFF00u) | al;
-    uint8_t al_val = (uint8_t)(((uint32_t)(*out_eax)) & 0xFFu);
-    uint32_t result = (al_val == 1u) ? 1u : 0u;
-    return result;
-    return eax;
+    uintptr_t pnx_callee_eax = 0u;
+    struct o_101b5c40_3 *in0_ecx = ((struct o_101b5c40_3 *)(*out_ecx));
+    struct o_101b5c40_3 *self = in0_ecx;
+    uint32_t v_eax;
+    uint32_t v_edx;
+    uint32_t t1;
+    uint32_t t2;
+    *out_edx = edx;
+    {
+        pnx_callee_eax = eax;
+        t1 = (FsTextInput_get_wordCompletionOn(self, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+    t2 = (uint32_t)(*out_edx);
+    v_eax = t1;
+    v_edx = t2;
+    *out_edx = v_edx;
+    return (-(((uint8_t)(((uint8_t)v_eax) - 1u)) != 0u)) + 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

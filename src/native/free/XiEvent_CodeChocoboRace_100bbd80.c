@@ -2,49 +2,26 @@
 #define XI_TYPED
 #include "XiEvent_CodeChocoboRace_100bbd80.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
+#include "XiEvent_CodeChocoboRace_inner_step_100f9850.h"
+#include "XiEvent_CodeChocoboRace_inner_step_a_100f9820.h"
+#include "XiEvent_CodeChocoboRace_inner_step_b_100f97f0.h"
+#include "XiEvent_CodeChocoboRace_inner_step_c_100f97c0.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_setwork_100af310.h"
 
-/* not converted yet: XiEvent_CodeChocoboRace_inner_step_c */
-#ifdef XI_JUDGE32
-#include "XiEvent_CodeChocoboRace_inner_step_c_100f97c0.h"
-#define XiEvent_CodeChocoboRace_inner_step_c(a0, a1) (XiEvent_CodeChocoboRace_inner_step_c)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void XiEvent_CodeChocoboRace_inner_step_c(uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: XiEvent_CodeChocoboRace_inner_step_b */
-#ifdef XI_JUDGE32
-#include "XiEvent_CodeChocoboRace_inner_step_b_100f97f0.h"
-#define XiEvent_CodeChocoboRace_inner_step_b(a0, a1) (XiEvent_CodeChocoboRace_inner_step_b)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void XiEvent_CodeChocoboRace_inner_step_b(uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: XiEvent_CodeChocoboRace_inner_step_a */
-#ifdef XI_JUDGE32
-#include "XiEvent_CodeChocoboRace_inner_step_a_100f9820.h"
-#define XiEvent_CodeChocoboRace_inner_step_a(a0, a1) (XiEvent_CodeChocoboRace_inner_step_a)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void XiEvent_CodeChocoboRace_inner_step_a(uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: XiEvent_CodeChocoboRace_inner_step */
-#ifdef XI_JUDGE32
-#include "XiEvent_CodeChocoboRace_inner_step_100f9850.h"
-#define XiEvent_CodeChocoboRace_inner_step(a0, a1) (XiEvent_CodeChocoboRace_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void XiEvent_CodeChocoboRace_inner_step(uintptr_t, uintptr_t *);
-#endif
-void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebx, struct o_10017520_4 *machine_edi, struct o_100afee0_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebx, struct o_1003b4e0_4 *machine_edi, struct o_100afee0_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
@@ -68,11 +45,11 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
     uintptr_t t23;
     uint32_t t24;
     uintptr_t t25;
-    struct o_100bbd80_v177 *t26;
+    struct o_100bbd80_v181 *t26;
     uintptr_t t27;
     uintptr_t t28;
     uintptr_t t29;
-    uintptr_t *t3;
+    struct o_10002760_0 *t3;
     uint32_t t30;
     uintptr_t t31;
     uintptr_t t4;
@@ -90,12 +67,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbda9;
         case 2:
             eax = (*out_eax);
@@ -104,12 +81,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbdb8;
         case 3:
             eax = (*out_eax);
@@ -117,12 +94,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbdcd;
         case 4:
             eax = (*out_eax);
@@ -130,12 +107,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbde0;
         case 5:
             eax = (*out_eax);
@@ -143,12 +120,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbde3;
         case 6:
             eax = (*out_eax);
@@ -157,12 +134,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbdf6;
         case 7:
             eax = (*out_eax);
@@ -171,12 +148,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbdfe;
         case 8:
             eax = (*out_eax);
@@ -184,12 +161,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe13;
         case 9:
             eax = (*out_eax);
@@ -197,12 +174,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe21;
         case 10:
             eax = (*out_eax);
@@ -210,12 +187,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe36;
         case 11:
             eax = (*out_eax);
@@ -223,12 +200,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe39;
         case 12:
             eax = (*out_eax);
@@ -236,12 +213,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe3c;
         case 13:
             eax = (*out_eax);
@@ -250,12 +227,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe44;
         case 14:
             eax = (*out_eax);
@@ -264,12 +241,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe49;
         case 15:
             eax = (*out_eax);
@@ -278,12 +255,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe4e;
         case 16:
             eax = (*out_eax);
@@ -291,12 +268,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe52;
         case 17:
             eax = (*out_eax);
@@ -305,12 +282,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe5a;
         case 18:
             eax = (*out_eax);
@@ -318,12 +295,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe6b;
         case 19:
             eax = (*out_eax);
@@ -331,12 +308,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe79;
         case 20:
             eax = (*out_eax);
@@ -344,12 +321,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe8e;
         case 21:
             eax = (*out_eax);
@@ -357,12 +334,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe91;
         case 22:
             eax = (*out_eax);
@@ -370,12 +347,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe94;
         case 23:
             eax = (*out_eax);
@@ -383,12 +360,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbe9c;
         case 24:
             eax = (*out_eax);
@@ -396,12 +373,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbea2;
         case 25:
             eax = (*out_eax);
@@ -410,12 +387,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbeaa;
         case 26:
             eax = (*out_eax);
@@ -424,12 +401,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbec0;
         case 27:
             eax = (*out_eax);
@@ -437,12 +414,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbed1;
         case 28:
             eax = (*out_eax);
@@ -450,12 +427,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbede;
         case 29:
             eax = (*out_eax);
@@ -464,12 +441,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbeee;
         case 30:
             eax = (*out_eax);
@@ -478,12 +455,12 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbef0;
         case 31:
             eax = (*out_eax);
@@ -491,18 +468,21 @@ void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uint
             edx = (*out_edx);
             ebx = machine_ebx;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100bbf02;
         default:
             break;
     }
-E_100bbd80:;
-    ((XI_AT(-20) XiEvent_getwork(2u, 0u, out_eax, out_ecx, out_edx)), 0u);
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = (uintptr_t)self;
+        ((XI_AT(-20) XiEvent_getwork(2u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t1 = self->f_20->a_1[self->f_256];
     if ((uint32_t)t1 > 0x60u)
     {
@@ -712,14 +692,17 @@ E_100bbda9:;
         case 95:
             goto L_100bbf02;
         default:
-            XI_TRAP(0x0bbdb1u, "switch");
+            XI_TRAP(0u, "switch");
     }
     return;
 L_100bbdb8:;
 E_100bbdb8:;
     *out_eax = eax;
     *out_edx = edx;
-    t26 = (XiEvent_CodeChocoboRace_inner_step_c(0u, out_eax), ((struct o_100bbd80_v177 *)(*out_eax)));
+    {
+        pnx_callee_eax = (*out_eax);
+        t26 = (XiEvent_CodeChocoboRace_inner_step_c(0, &pnx_callee_eax), ((struct o_100bbd80_v181 *)pnx_callee_eax));
+    }
     t27 = (*out_edx);
     if (t26 == 0)
     {
@@ -734,7 +717,11 @@ E_100bbdb8:;
 E_100bbdcd:;
     *out_eax = eax;
     *out_edx = edx;
-    t28 = ((XI_AT(-20) XiEvent_getwork(4u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = (uintptr_t)self;
+        t28 = ((XI_AT(-20) XiEvent_getwork(4u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t29 = (*out_edx);
     if (t28 == 0)
     {
@@ -749,7 +736,7 @@ E_100bbde0:;
     if (ecx == 1u)
     {
     E_100bbdf6:;
-        ebx = ((struct o_100bbd80_v199 *)edi)->f_4;
+        ebx = ((struct o_1003b210_v286 *)edi)->f_4;
     }
     else
     {
@@ -757,7 +744,7 @@ E_100bbde0:;
     E_100bbde3:;
         *out_eax = eax;
         *out_edx = edx;
-        t30 = (ErrorReport_NoOpVarargsA(), 0u);
+        t30 = (uint32_t)ErrorReport_NoOpVarargsA();
         t31 = (*out_edx);
         eax = t30;
         edx = t31;
@@ -765,7 +752,11 @@ E_100bbde0:;
     }
 L_100bbef0:;
 E_100bbef0:;
-    ((XI_AT(-24) XiEvent_setwork(6u, ebx, 0u, out_eax, out_ecx, out_edx)), 0u);
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = (uintptr_t)self;
+        ((XI_AT(-24) XiEvent_setwork(6u, ebx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 8u));
 L_100bbf02:;
 E_100bbf02:;
@@ -777,7 +768,10 @@ L_100bbdfe:;
 E_100bbdfe:;
     *out_eax = eax;
     *out_edx = edx;
-    t17 = (XiEvent_CodeChocoboRace_inner_step_b(0u, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t17 = (XiEvent_CodeChocoboRace_inner_step_b(0, &pnx_callee_eax), pnx_callee_eax);
+    }
     t18 = (*out_edx);
     if (t17 == 0)
     {
@@ -792,7 +786,11 @@ E_100bbdfe:;
 E_100bbe13:;
     *out_eax = eax;
     *out_edx = edx;
-    t19 = ((XI_AT(-20) XiEvent_getwork(4u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = (uintptr_t)self;
+        t19 = ((XI_AT(-20) XiEvent_getwork(4u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t20 = (*out_ecx);
     t21 = (*out_edx);
     if (((int32_t)t19) >= 8)
@@ -806,7 +804,11 @@ E_100bbe13:;
 E_100bbe21:;
     *out_eax = eax;
     *out_edx = (uint32_t)eax * 3u;
-    t22 = ((XI_AT(-20) XiEvent_getwork(6u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = (uintptr_t)self;
+        t22 = ((XI_AT(-20) XiEvent_getwork(6u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t23 = (*out_edx);
     if (t22 == 0)
     {
@@ -836,14 +838,18 @@ L_100bbea2:;
 E_100bbea2:;
     *out_eax = eax;
     *out_edx = edx;
-    t24 = (ErrorReport_NoOpVarargsA(), 0u);
+    t24 = (uint32_t)ErrorReport_NoOpVarargsA();
     t25 = (*out_edx);
     eax = t24;
     edx = t25;
     ebx = 0u;
 L_100bbeaa:;
 E_100bbeaa:;
-    ((XI_AT(-24) XiEvent_setwork(8u, ebx, 0u, out_eax, out_ecx, out_edx)), 0u);
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = (uintptr_t)self;
+        ((XI_AT(-24) XiEvent_setwork(8u, ebx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 0xau));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -851,11 +857,11 @@ E_100bbeaa:;
     return;
 L_100bbe44:;
 E_100bbe44:;
-    ebx = ((struct o_100bbd80_v270 *)edi)->f_8;
+    ebx = ((struct o_100bbd80_v287 *)edi)->f_8;
     goto L_100bbeaa;
 L_100bbe49:;
 E_100bbe49:;
-    ebx = ((struct o_100bbd80_v199 *)edi)->f_4;
+    ebx = ((struct o_1003b210_v286 *)edi)->f_4;
     goto L_100bbeaa;
 L_100bbe4e:;
 E_100bbe4e:;
@@ -868,7 +874,10 @@ L_100bbe5a:;
 E_100bbe5a:;
     *out_eax = eax;
     *out_edx = edx;
-    t10 = (XiEvent_CodeChocoboRace_inner_step_a(0u, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t10 = (XiEvent_CodeChocoboRace_inner_step_a(0, &pnx_callee_eax), pnx_callee_eax);
+    }
     t11 = (*out_edx);
     if (t10 == 0)
     {
@@ -883,7 +892,11 @@ E_100bbe5a:;
 E_100bbe6b:;
     *out_eax = eax;
     *out_edx = edx;
-    t12 = ((XI_AT(-20) XiEvent_getwork(4u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = (uintptr_t)self;
+        t12 = ((XI_AT(-20) XiEvent_getwork(4u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (((int32_t)t12) >= 32)
@@ -898,7 +911,11 @@ E_100bbe6b:;
 E_100bbe79:;
     *out_eax = (uint32_t)eax * 3u;
     *out_edx = edx;
-    t15 = ((XI_AT(-20) XiEvent_getwork(6u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        *out_ecx = (uintptr_t)self;
+        t15 = ((XI_AT(-20) XiEvent_getwork(6u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t16 = (*out_edx);
     if (t15 == 0)
     {
@@ -932,7 +949,10 @@ L_100bbec0:;
 E_100bbec0:;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (XiEvent_CodeChocoboRace_inner_step(0u, out_eax), ((uintptr_t *)(*out_eax)));
+    {
+        pnx_callee_eax = (*out_eax);
+        t3 = (XiEvent_CodeChocoboRace_inner_step(0, &pnx_callee_eax), ((struct o_10002760_0 *)pnx_callee_eax));
+    }
     t4 = (*out_edx);
     if (t3 == 0)
     {
@@ -947,7 +967,11 @@ E_100bbec0:;
 E_100bbed1:;
     *out_eax = eax;
     *out_edx = edx;
-    t5 = ((XI_AT(-20) XiEvent_getwork(4u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = (uintptr_t)self;
+        t5 = ((XI_AT(-20) XiEvent_getwork(4u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 == 0)
@@ -962,7 +986,7 @@ E_100bbed1:;
 E_100bbede:;
     *out_eax = eax;
     *out_edx = edx;
-    t8 = (ErrorReport_NoOpVarargsA(), 0u);
+    t8 = (uint32_t)ErrorReport_NoOpVarargsA();
     t9 = (*out_edx);
     eax = t8;
     edx = t9;
@@ -972,15 +996,12 @@ L_100bbeee:;
 E_100bbeee:;
     ebx = *((uintptr_t *)edi);
     goto L_100bbef0;
+    return;
 }
 
-#undef XiEvent_CodeChocoboRace_inner_step_c
-#undef XiEvent_CodeChocoboRace_inner_step_b
-#undef XiEvent_CodeChocoboRace_inner_step_a
-#undef XiEvent_CodeChocoboRace_inner_step
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeChocoboRace(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) XiEvent_CodeChocoboRace(((a0) == 0x100bbda9u ? 1u : (a0) == 0x100bbdb8u ? 2u : (a0) == 0x100bbdcdu ? 3u : (a0) == 0x100bbde0u ? 4u : (a0) == 0x100bbde3u ? 5u : (a0) == 0x100bbdf6u ? 6u : (a0) == 0x100bbdfeu ? 7u : (a0) == 0x100bbe13u ? 8u : (a0) == 0x100bbe21u ? 9u : (a0) == 0x100bbe36u ? 10u : (a0) == 0x100bbe39u ? 11u : (a0) == 0x100bbe3cu ? 12u : (a0) == 0x100bbe44u ? 13u : (a0) == 0x100bbe49u ? 14u : (a0) == 0x100bbe4eu ? 15u : (a0) == 0x100bbe52u ? 16u : (a0) == 0x100bbe5au ? 17u : (a0) == 0x100bbe6bu ? 18u : (a0) == 0x100bbe79u ? 19u : (a0) == 0x100bbe8eu ? 20u : (a0) == 0x100bbe91u ? 21u : (a0) == 0x100bbe94u ? 22u : (a0) == 0x100bbe9cu ? 23u : (a0) == 0x100bbea2u ? 24u : (a0) == 0x100bbeaau ? 25u : (a0) == 0x100bbec0u ? 26u : (a0) == 0x100bbed1u ? 27u : (a0) == 0x100bbedeu ? 28u : (a0) == 0x100bbeeeu ? 29u : (a0) == 0x100bbef0u ? 30u : (a0) == 0x100bbf02u ? 31u : 0u), (struct o_100afee0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10017520_4 *)(uintptr_t)(a6), (struct o_100afee0_0 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define XiEvent_CodeChocoboRace(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) XiEvent_CodeChocoboRace(((a0) == 0x100bbda9u ? 1u : (a0) == 0x100bbdb8u ? 2u : (a0) == 0x100bbdcdu ? 3u : (a0) == 0x100bbde0u ? 4u : (a0) == 0x100bbde3u ? 5u : (a0) == 0x100bbdf6u ? 6u : (a0) == 0x100bbdfeu ? 7u : (a0) == 0x100bbe13u ? 8u : (a0) == 0x100bbe21u ? 9u : (a0) == 0x100bbe36u ? 10u : (a0) == 0x100bbe39u ? 11u : (a0) == 0x100bbe3cu ? 12u : (a0) == 0x100bbe44u ? 13u : (a0) == 0x100bbe49u ? 14u : (a0) == 0x100bbe4eu ? 15u : (a0) == 0x100bbe52u ? 16u : (a0) == 0x100bbe5au ? 17u : (a0) == 0x100bbe6bu ? 18u : (a0) == 0x100bbe79u ? 19u : (a0) == 0x100bbe8eu ? 20u : (a0) == 0x100bbe91u ? 21u : (a0) == 0x100bbe94u ? 22u : (a0) == 0x100bbe9cu ? 23u : (a0) == 0x100bbea2u ? 24u : (a0) == 0x100bbeaau ? 25u : (a0) == 0x100bbec0u ? 26u : (a0) == 0x100bbed1u ? 27u : (a0) == 0x100bbedeu ? 28u : (a0) == 0x100bbeeeu ? 29u : (a0) == 0x100bbef0u ? 30u : (a0) == 0x100bbf02u ? 31u : 0u), (struct o_100afee0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_1003b4e0_4 *)(uintptr_t)(a6), (struct o_100afee0_0 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

@@ -4,7 +4,7 @@
 
 void YkWndSearchMenuZone_OnKey_test_member_helper(struct o_1020f230_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(param_1->f_6c == '\x04')) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(param_1->f_6c == '\x04')) & 0xffu))));
     return;
 }
 

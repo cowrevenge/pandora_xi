@@ -6,39 +6,36 @@
 
 void Mdl_SetSlotLock(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
+
     if (arg5 != 0xffffffffu)
     {
         eax = arg1 * 0xacu + (XI_GLOBAL(uint32_t, 0x1099aed0u));
         if (arg5 == 0u)
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+            ecx = xi_ld32(XI_PTR(unsigned char *, eax));
             ecx = (ecx & 0xffff00ffu) | (ecx >> 8u & 0xfdu) << 8u;
         }
         else
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+            ecx = xi_ld32(XI_PTR(unsigned char *, eax));
             ecx = (ecx & 0xffff00ffu) | (uint8_t)(ecx >> 8u | 2u) << 8u;
         }
     }
     else
     {
         eax = arg1 * 0xacu + (XI_GLOBAL(uint32_t, 0x1099aed0u));
-        ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0)) ^ 0x200u;
+        ecx = xi_ld32(XI_PTR(unsigned char *, eax)) ^ 0x200u;
     }
-    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(ecx));
-    xi_st32(XI_PTR(unsigned char *, eax) + (148), (uint32_t)(arg4));
+    xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(ecx));
+    xi_st32(XI_PTR(unsigned char *, eax + 0x94u), (uint32_t)(arg4));
     if ((ecx >> 8u & 2u) == 0u) goto L_1027023c;
-    xi_st32(XI_PTR(unsigned char *, eax) + (144), (uint32_t)(arg2));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (sq_vec3_copy(XI_CAST(uint32_t *, eax + 0x98u), XI_CAST(uint32_t *, arg3)), 0u);
+    xi_st32(XI_PTR(unsigned char *, eax + 0x90u), (uint32_t)(arg2));
+    sq_vec3_copy(XI_CAST(uint32_t *, eax + 0x98u), XI_CAST(uint32_t *, arg3));
     return;
 L_1027023c: ;
-    xi_st32(XI_PTR(unsigned char *, eax) + (144), (uint32_t)(0xffffffffu));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (SqVec_ZeroDwords(XI_CAST(uint32_t *, eax + 0x98u)), 0u);
+    xi_st32(XI_PTR(unsigned char *, eax + 0x90u), (uint32_t)(0xffffffffu));
+    SqVec_ZeroDwords(XI_CAST(uint32_t *, eax + 0x98u));
     return;
 }

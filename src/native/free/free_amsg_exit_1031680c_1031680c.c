@@ -18,14 +18,19 @@ extern void free_NMSG_WRITE_10321d5c(uint32_t, uintptr_t, uintptr_t, uintptr_t, 
 uint32_t free_amsg_exit_1031680c(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uint32_t t1;
-    struct o_10315084_v96 *t2;
+    struct o_10313448_t3 *t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -34,34 +39,33 @@ uint32_t free_amsg_exit_1031680c(uint32_t pnx_entry, uintptr_t self, uintptr_t a
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10315084_v96 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10313448_t3 *)(*out_eax));
             self = (*out_ecx);
             in_edx = (*out_edx);
             goto E_10316816;
         case 2:
-            eax = (uintptr_t)((struct o_10315084_v96 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10313448_t3 *)(*out_eax));
             self = (*out_ecx);
             in_edx = (*out_edx);
             goto E_1031681a;
         case 3:
-            eax = (uintptr_t)((struct o_10315084_v96 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10313448_t3 *)(*out_eax));
             self = (*out_ecx);
             in_edx = (*out_edx);
             goto E_10316823;
         case 4:
-            eax = (uintptr_t)((struct o_10315084_v96 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10313448_t3 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             goto E_10316828;
         case 5:
-            eax = (uintptr_t)((struct o_10315084_v96 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10313448_t3 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             goto E_10316831;
         default:
             break;
     }
-E_1031680c:;
     if (g_109b2714 == 1u)
     {
         eax = g_109b2714;
@@ -85,10 +89,10 @@ E_1031681a:;
     }
 L_10316823:;
 E_10316823:;
-    *out_eax = (uintptr_t)((struct o_10315084_v96 *)eax);
+    *out_eax = eax;
     *out_ecx = self;
     *out_edx = in_edx;
-    t2 = ((XI_AT(-4) free_FF_MSGBANNER_10321d23(0u, 0u, 0u, edx, 0u, out_eax, out_ecx, out_edx)), ((struct o_10315084_v96 *)(*out_eax)));
+    t2 = ((XI_AT(-4) free_FF_MSGBANNER_10321d23(reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_10313448_t3 *)pnx_callee_eax));
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     eax = (uintptr_t)t2;
@@ -96,20 +100,22 @@ E_10316823:;
     edx = t4;
 L_10316828:;
 E_10316828:;
-    *out_eax = (uintptr_t)((struct o_10315084_v96 *)eax);
+    *out_eax = (uintptr_t)((struct o_10313448_t3 *)eax);
     *out_ecx = ecx;
     *out_edx = edx;
-    t5 = (free_NMSG_WRITE_10321d5c(-8, 0x0u, arg1, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (uintptr_t)((struct o_10313448_t3 *)(*out_eax));
+        t5 = (free_NMSG_WRITE_10321d5c(-8, 0x0u, arg1, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1), (uint32_t)pnx_callee_eax);
+    }
     t6 = (uint32_t)(*out_ecx);
     t7 = (uint32_t)(*out_edx);
     eax = t5;
     ecx = t6;
     edx = t7;
 E_10316831:;
-    XI_CALL_AT(-4, (uintptr_t)g_103d0380, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)0xffu);
-    XI_TRAP(0x316836u, "no way on");
+    XI_CALL_AT(-4, (uintptr_t)g_103d0380, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)0xffu);
+    XI_TRAP(0u, "switch");
     return 0;
-    return (uint32_t)eax;
 }
 
 #undef free_NMSG_WRITE_10321d5c

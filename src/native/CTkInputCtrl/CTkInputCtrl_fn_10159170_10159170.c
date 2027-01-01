@@ -3,46 +3,63 @@
 #include "CTkInputCtrl_fn_10159170_10159170.h"
 #include "gcConfGmLevelGet_101cc350.h"
 
-void CTkInputCtrl_fn_10159170(struct o_10159170_0 *param_1, uintptr_t param_2, uintptr_t in_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CTkInputCtrl_fn_10159170(struct o_10159170_0 *param_1, uintptr_t param_2, uintptr_t in_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_edx = param_2;
-    *out_ebp = (uint32_t)(*out_ecx);
-    *out_ecx = g_103720c0;
-    *out_esi = 0u;
-    *out_edi = 0u;
-    char cVar1;
-    uintptr_t puVar2;
-    uint32_t uVar3;
-    uintptr_t uVar4;
-    uint32_t uVar5;
-    uVar4 = 0;
-    uVar5 = 0;
-    if (g_103720c0 != 0)
+    uint32_t in0_esi = (uint32_t)(*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t in0_edi = (uint32_t)(*out_edi);
+    uint32_t in_edi = in0_edi;
+    uint32_t in0_ebp = (uint32_t)(*out_ebp);
+    uint32_t in_ebp = in0_ebp;
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t esi;
+    uintptr_t t1;
+    if (g_103720c0 == 0u)
     {
-        puVar2 = (uintptr_t)(&g_103720c8);
-        uVar3 = g_103720c0;
-        do
+        eax = in_eax;
+        ecx = g_103720c0;
+        esi = 0u;
+        edi = 0u;
+    }
+    else
+    {
+        ecx = g_103720c0;
+        eax = (uintptr_t)(&g_103720c8);
+        esi = 0u;
+        edi = 0u;
+    L_1015918c:;
+        if (((uint32_t)param_2 & ecx) != 0u)
         {
-            if (((uint32_t)param_2 & uVar3) != 0)
-            {
-                uVar4 = (uint32_t)uVar4 | ((uint32_t *)puVar2)[-1];
-                uVar5 = uVar5 | (*((uint32_t *)puVar2));
-            }
-            uVar3 = ((uint32_t *)puVar2)[1];
-            puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (3));
+            esi = (uint32_t)esi | ((uint32_t *)eax)[-1];
+            edi = (uint32_t)edi | (*((uint32_t *)eax));
         }
-        while (uVar3 != 0);
+        if (((uint32_t *)eax)[1] != 0u)
+        {
+            ecx = ((uint32_t *)eax)[1];
+            eax = (uintptr_t)(((uint32_t *)eax) + (3));
+            goto L_1015918c;
+        }
+        ecx = ((uint32_t *)eax)[1];
+        eax = (uintptr_t)(((uint32_t *)eax) + (3));
     }
-    cVar1 = gcConfGmLevelGet(0u, 0u, in_eax, &pnx_callee_ecx, out_edx);
-    param_1->f_64 = uVar5;
-    if ((cVar1 != '\0') && (((uint32_t)param_2 & 4) != 0))
+    t1 = gcConfGmLevelGet(0u, 0u, eax, out_ecx, out_edx);
+    eax = t1;
+    param_1->f_64 = edi;
+    if (((uint8_t)eax) != 0u)
     {
-        uVar4 = (uint32_t)uVar4 | 8;
+        if (((uint32_t)param_2 & 4u) != 0u)
+        {
+            esi = (uint32_t)esi | 8u;
+        }
     }
-    param_1->f_60 = uVar4;
-    return;
+    param_1->f_60 = esi;
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    *out_ebp = in_ebp;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkInputCtrl_fn_10159170(a0, a1, a2, a3, a4, a5, a6, a7) CTkInputCtrl_fn_10159170((struct o_10159170_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define CTkInputCtrl_fn_10159170(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)CTkInputCtrl_fn_10159170((struct o_10159170_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

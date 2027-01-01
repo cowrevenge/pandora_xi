@@ -5,8 +5,11 @@
 
 void menu_lnowin_fn_1013f320(uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_edx = 0u;
-    (CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), ((struct o_1013f160_v0 *)g_10578214)->f_8, 0, (*out_edx), &pnx_callee_edx), 0u);
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t t1;
+    t1 = ((struct o_1013f420_v6 *)g_10578214)->f_8;
+    CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t1, 0u, in_edx, out_edx);
     return;
 }
 

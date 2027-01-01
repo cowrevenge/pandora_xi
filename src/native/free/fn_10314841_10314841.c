@@ -14,7 +14,7 @@
 extern uintptr_t free_isctype_10315180(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define free_isctype_10315180(sp, ...) (free_isctype_10315180)(__VA_ARGS__)
 #endif
-uint32_t fn_10314841(void *self, uintptr_t arg1)
+uintptr_t fn_10314841(void *self, uintptr_t arg1)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,7 +24,7 @@ uint32_t fn_10314841(void *self, uintptr_t arg1)
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t t1;
+    uintptr_t t1;
     if (((int32_t)g_103d023c) <= 1)
     {
         goto L_1031485b;
@@ -32,11 +32,11 @@ uint32_t fn_10314841(void *self, uintptr_t arg1)
     t1 = ((uint32_t)free_isctype_10315180(-12, 0x0u, (uintptr_t)self, 0x107u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, arg1));
     return t1;
 L_1031485b:;
-    return g_103d0030->a_0[(int32_t)((uint32_t)arg1)].f_0_2 & 0x107u;
+    return ((struct o_1032435e_v185 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_2 & 0x107u;
     return 0u;
 }
 
 #undef free_isctype_10315180
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_10314841(a0, a1, a2) (XI_SP(a2) fn_10314841((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
+#define fn_10314841(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a2) fn_10314841((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))))

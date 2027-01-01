@@ -8,9 +8,7 @@
 uint32_t recv_0x02F_dig(uint32_t arg3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -25,10 +23,11 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
+
+    t1 = xi_ld16(XI_PTR(unsigned char *, arg3 + 8u));
     *out_ecx = t1;
     *out_edx = arg3;
-    t2 = (spell_id_is_valid(t1, &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = in_eax; t2 = (spell_id_is_valid(t1, &pnx_callee_eax), pnx_callee_eax); }
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 != 0u)
@@ -45,16 +44,15 @@ uint32_t eax;
 L_1009fad8: ;
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + ecx * 4u)) == 0u) goto L_1009fb46;
     ecx = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + ecx * 4u));
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (120)) != xi_ld32(XI_PTR(unsigned char *, edx) + (4)))
+    if (xi_ld32(XI_PTR(unsigned char *, ecx + 0x78u)) != xi_ld32(XI_PTR(unsigned char *, edx + 4u)))
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (120));
+        eax = xi_ld32(XI_PTR(unsigned char *, ecx + 0x78u));
         goto L_1009fb46;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (120));
-    if ((xi_ld8(XI_PTR(unsigned char *, edx) + (10)) & 0xfu) != 1u) goto L_1009fb34;
-    edx = (edx & 0xffffff00u) | (xi_ld8(XI_PTR(unsigned char *, edx) + (10)) & 0xfu);
+    eax = xi_ld32(XI_PTR(unsigned char *, ecx + 0x78u));
+    if ((xi_ld8(XI_PTR(unsigned char *, edx + 0xau)) & 0xfu) != 1u) goto L_1009fb34;
+    edx = (edx & 0xffffff00u) | (xi_ld8(XI_PTR(unsigned char *, edx + 0xau)) & 0xfu);
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, ecx), 0xffu);
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -67,7 +65,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     ecx = t6;
     edx = t7;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t8 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, ecx), 0xffu);
     t9 = (*out_ecx);
     t10 = (*out_edx);
@@ -80,21 +77,20 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     ecx = t9;
     edx = t10;
 L_1009fb16: ;
-    if (!(xi_ld32(XI_PTR(unsigned char *, ecx) + (288)) >> 9u & 1u))
+    if (!(xi_ld32(XI_PTR(unsigned char *, ecx + 0x120u)) >> 9u & 1u))
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (288)) >> 9u;
+        eax = xi_ld32(XI_PTR(unsigned char *, ecx + 0x120u)) >> 9u;
         goto L_1009fb34;
     }
-    t11 = (xi_ld32(XI_PTR(unsigned char *, ecx) + (300)) & 0xffffff00u) | (uint8_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (300)) | 0x30u);
-    xi_st32(XI_PTR(unsigned char *, ecx) + (300), (uint32_t)(t11));
+    t11 = (xi_ld32(XI_PTR(unsigned char *, ecx + 0x12cu)) & 0xffffff00u) | (uint8_t)(xi_ld32(XI_PTR(unsigned char *, ecx + 0x12cu)) | 0x30u);
+    xi_st32(XI_PTR(unsigned char *, ecx + 0x12cu), (uint32_t)(t11));
     *out_edx = edx;
     return (t11 & 0xffffff00u) | 1u;
 L_1009fb34: ;
-    t12 = (xi_ld32(XI_PTR(unsigned char *, ecx) + (300)) & 0xffffffefu) | 0x20u;
-    xi_st32(XI_PTR(unsigned char *, ecx) + (300), (uint32_t)(t12));
+    t12 = (xi_ld32(XI_PTR(unsigned char *, ecx + 0x12cu)) & 0xffffffefu) | 0x20u;
+    xi_st32(XI_PTR(unsigned char *, ecx + 0x12cu), (uint32_t)(t12));
     edx = t12;
 L_1009fb46: ;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }

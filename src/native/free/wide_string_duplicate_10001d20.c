@@ -4,17 +4,17 @@
 #include "fn_10311eaa_10311eaa.h"
 #include "fn_10311ecf_10311ecf.h"
 
-void wide_string_duplicate(uint32_t pnx_entry, struct o_10001cc0_1 *self, uintptr_t arg1, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10001cc0_1 *machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void wide_string_duplicate(uint32_t pnx_entry, struct o_100013c0_v172 *self, uintptr_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_100013c0_v172 *machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -53,12 +53,12 @@ void wide_string_duplicate(uint32_t pnx_entry, struct o_10001cc0_1 *self, uintpt
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10001d2f;
         case 2:
             eax = (uint32_t)(*out_eax);
@@ -66,12 +66,12 @@ void wide_string_duplicate(uint32_t pnx_entry, struct o_10001cc0_1 *self, uintpt
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10001d42;
         case 3:
             eax = (uint32_t)(*out_eax);
@@ -79,12 +79,12 @@ void wide_string_duplicate(uint32_t pnx_entry, struct o_10001cc0_1 *self, uintpt
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10001d4b;
         case 4:
             eax = (uint32_t)(*out_eax);
@@ -92,12 +92,12 @@ void wide_string_duplicate(uint32_t pnx_entry, struct o_10001cc0_1 *self, uintpt
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10001d52;
         case 5:
             eax = (uint32_t)(*out_eax);
@@ -105,60 +105,60 @@ void wide_string_duplicate(uint32_t pnx_entry, struct o_10001cc0_1 *self, uintpt
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10001d5c;
         case 6:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10001d66;
         case 7:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10001d6c;
         case 8:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10001d75;
         case 9:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10001d7b;
         default:
             break;
@@ -255,4 +255,4 @@ E_10001d7b:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define wide_string_duplicate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a9) wide_string_duplicate(((a0) == 0x10001d2fu ? 1u : (a0) == 0x10001d42u ? 2u : (a0) == 0x10001d4bu ? 3u : (a0) == 0x10001d52u ? 4u : (a0) == 0x10001d5cu ? 5u : (a0) == 0x10001d66u ? 6u : (a0) == 0x10001d6cu ? 7u : (a0) == 0x10001d75u ? 8u : (a0) == 0x10001d7bu ? 9u : 0u), (struct o_10001cc0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (struct o_10001cc0_1 *)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define wide_string_duplicate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a9) wide_string_duplicate(((a0) == 0x10001d2fu ? 1u : (a0) == 0x10001d42u ? 2u : (a0) == 0x10001d4bu ? 3u : (a0) == 0x10001d52u ? 4u : (a0) == 0x10001d5cu ? 5u : (a0) == 0x10001d66u ? 6u : (a0) == 0x10001d6cu ? 7u : (a0) == 0x10001d75u ? 8u : (a0) == 0x10001d7bu ? 9u : 0u), (struct o_100013c0_v172 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (struct o_100013c0_v172 *)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

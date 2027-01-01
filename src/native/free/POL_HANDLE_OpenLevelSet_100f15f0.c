@@ -10,82 +10,82 @@ uintptr_t POL_HANDLE_OpenLevelSet(uint32_t pnx_entry, void *self, uintptr_t arg1
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_34 (*(uint32_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
+#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #else
-    uint32_t l_34;
-    uintptr_t l_30;
-    uint32_t l_2c;
+    struct o_10010020_4 l_34;
+    struct o_10010020_4 l_30;
+    struct o_100013c0_t3 l_2c;
     uint32_t l_28;
     uint32_t l_10;
 #endif
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
-    uint32_t esi;
+    uint32_t edx;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     void *t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_2c;
-            *out_esi = l_2c;
+            in_esi = l_2c.f_0;
+            *out_esi = l_2c.f_0;
             goto E_100f1602;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_2c;
-            *out_esi = l_2c;
+            in_esi = l_2c.f_0;
+            *out_esi = l_2c.f_0;
             goto E_100f160a;
         case 3:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_100f1615;
         case 4:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_100f161a;
         case 5:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_100f162c;
         case 6:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_100f1639;
         case 7:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_100f1641;
         case 8:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -93,12 +93,11 @@ uintptr_t POL_HANDLE_OpenLevelSet(uint32_t pnx_entry, void *self, uintptr_t arg1
         default:
             break;
     }
-E_100f15f0:;
-    l_2c = in_esi;
-    l_30 = 1u;
+    l_2c.f_0 = in_esi;
+    l_30.f_0 = 1u;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = POL_PossibleCheck(((void *)(*out_ecx)), 1u, edx, out_ecx, out_edx);
+    t1 = POL_PossibleCheck(((void *)(*out_ecx)), 1u, (*out_edx), out_ecx, out_edx);
     t2 = ((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) != 0u)
@@ -117,7 +116,7 @@ E_100f160a:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t4 = (sqPlayOnlineGetActiveHandleNameNumber(((void *)(*out_ecx)), edx), 0u);
+    t4 = sqPlayOnlineGetActiveHandleNameNumber(((void *)(*out_ecx)), (*out_edx));
     t5 = (uintptr_t)((void *)(*out_ecx));
     t6 = (uint32_t)(*out_edx);
     if (((int32_t)t4) >= 0)
@@ -129,14 +128,14 @@ E_100f160a:;
     }
     eax = t4;
 E_100f1615:;
-    *out_esi = l_2c;
+    *out_esi = l_2c.f_0;
     return eax;
 L_100f161a:;
 E_100f161a:;
-    l_30 = (uintptr_t)(&l_28);
-    l_34 = esi;
+    l_30.f_0 = (uintptr_t)(&l_28);
+    l_34.f_0 = esi;
     *out_eax = (uintptr_t)(&l_28);
-    t7 = (sqPlayOnlineGetHandleNameInfo(((void *)(*out_ecx)), edx), 0u);
+    t7 = sqPlayOnlineGetHandleNameInfo(((void *)(*out_ecx)), (*out_edx));
     if (((int32_t)t7) < 0)
     {
         eax = t7;
@@ -149,22 +148,21 @@ E_100f162c:;
     }
     eax = l_28 & 1u;
 E_100f1639:;
-    *out_esi = l_2c;
+    *out_esi = l_2c.f_0;
     return 0xffffffffu;
 L_100f1641:;
 E_100f1641:;
     t8 = l_10;
-    l_30 = (uintptr_t)(&l_28);
-    l_34 = esi;
+    l_30.f_0 = (uintptr_t)(&l_28);
+    l_34.f_0 = esi;
     t9 = t8 ^ ((t8 ^ (uint32_t)arg1) & 3u);
     l_10 = t9;
     *out_eax = t9;
-    t10 = (sqPlayOnlineSetHandleNameInfo(((void *)(*out_ecx)), (uint32_t)edx), 0u);
+    t10 = sqPlayOnlineSetHandleNameInfo(((void *)(*out_ecx)), (uint32_t)(*out_edx));
     eax = t10;
 L_100f1664:;
 E_100f1664:;
-    *out_esi = l_2c;
-    return eax;
+    *out_esi = l_2c.f_0;
     return eax;
 }
 

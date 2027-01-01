@@ -16,20 +16,20 @@ uintptr_t CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self)
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    t1 = (uint32_t)self->a_0_148[0].f_34 - ((uint32_t)((int16_t)((uintptr_t)self->f_54_2)));
-    t2 = self->f_54_2;
-    self->a_0_148[0].f_34 = t1;
-    if (((int32_t)t1) >= ((int32_t)(((uint32_t)((int16_t)((uintptr_t)self->f_50_2))) * ((uint32_t)((int16_t)t2)))))
+    t1 = (uint32_t)self->f_34 - ((uint32_t)((int16_t)((uintptr_t)self->f_54)));
+    t2 = self->f_54;
+    self->f_34 = t1;
+    if (((int32_t)t1) >= ((int32_t)(((uint32_t)((int16_t)((uintptr_t)self->f_50))) * ((uint32_t)((int16_t)t2)))))
     {
         edi = (uint32_t)((int16_t)t2);
     }
     else
     {
-        eax = ((uint32_t)((int16_t)((uintptr_t)self->f_50_2))) * ((uint32_t)((int16_t)t2));
+        eax = ((uint32_t)((int16_t)((uintptr_t)self->f_50))) * ((uint32_t)((int16_t)t2));
         edi = (uint32_t)((int16_t)t2);
-        self->a_0_148[0].f_34 = eax;
+        self->f_34 = eax;
     }
-    t3 = self->a_0_148[0].f_34;
+    t3 = self->f_34;
     t4 = xi_divs((uint32_t)t3, edi);
     t5 = xi_mods((uint32_t)t3, edi);
     if (t5 != 0u)
@@ -37,11 +37,11 @@ uintptr_t CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self)
         edx = t5;
         esi = t3;
         t6 = (edi + (uint32_t)esi) - edx;
-        self->a_0_148[0].f_34 = t6;
+        self->f_34 = t6;
     }
-    t7 = (uint32_t)self->a_0_148[0].f_3c - 0x14u;
-    t8 = self->a_0_148[0].f_3c;
-    self->a_0_148[0].f_3c = t7;
+    t7 = (uint32_t)self->f_3c - 0x14u;
+    t8 = self->f_3c;
+    self->f_3c = t7;
     if (((int32_t)((uint32_t)t8 - 0x14u)) >= 0)
     {
         eax = t7;
@@ -49,7 +49,7 @@ uintptr_t CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self)
     else
     {
         eax = t7;
-        self->a_0_148[0].f_3c = 0u;
+        self->f_3c = 0u;
     }
     return eax;
 }

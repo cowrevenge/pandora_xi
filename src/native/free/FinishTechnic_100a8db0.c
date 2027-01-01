@@ -1,40 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a8db0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a8db0 */
+#define XI_TYPED
 #include "FinishTechnic_100a8db0.h"
 #include "CXiSkeletonActor_ReleaseListEntriesMatching_100d44b0.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
 
-uint32_t FinishTechnic(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t FinishTechnic(uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    if (xi_ld32(XI_PTR(unsigned char *, arg2) + (104)) == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    if (((struct o_100a8db0_1 *)arg2)->f_68 == 0)
     {
         eax = arg2;
         edx = in_edx;
         goto L_100a8df6;
     }
-    edi = xi_ld32(XI_PTR(unsigned char *, arg2) + (104));
+    edi = (uintptr_t)((struct o_100a8db0_1 *)arg2)->f_68;
     eax = arg2;
-L_100a8dc2: ;
+L_100a8dc2:;
     *out_eax = eax;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
-    t1 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
+    *out_edx = ((struct o_100a8db0_v6 *)edi)->f_0;
+    t1 = ((struct o_100a8db0_v6 *)edi)->f_0;
+    t2 = XI_CALL_AT(-12, (uintptr_t)((struct o_100013c0_v172 *)t1)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100a8db0_v6 *)edi), (uintptr_t)0u, 0u);
     t3 = (*out_edx);
-    if (t2 == 0u)
+    if (t2 == 0)
     {
         eax = t2;
         edx = t3;
@@ -42,10 +41,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     edx = t3;
     esi = t2;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = CYyObject_IsKindOf(XI_CAST(unsigned char *, esi), 0x1032b7f8u, edx, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = CYyObject_IsKindOf((uintptr_t *)esi, (uintptr_t)(&g_1032b7f8), edx, &pnx_callee_eax, out_edx);
     t5 = (*out_edx);
-    if ((uint8_t)t4 == 0u)
+    if (((uint8_t)t4) == 0u)
     {
         eax = t4;
         edx = t5;
@@ -53,23 +51,31 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t4;
     edx = t5;
-    if (arg1 == esi) goto L_100a8def;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (172)) == 0x100a8db0u) goto L_100a8e01;
-L_100a8def: ;
-    if (xi_ld32(XI_PTR(unsigned char *, edi) + (44)) != 0u)
+    if (arg1 == esi)
     {
-        edi = xi_ld32(XI_PTR(unsigned char *, edi) + (44));
+        goto L_100a8def;
+    }
+    if (((struct o_100a8d60_v9 *)esi)->f_ac == (uintptr_t)c_100a8db0)
+    {
+        goto L_100a8e01;
+    }
+L_100a8def:;
+    if (((struct o_100a8db0_v6 *)edi)->f_2c != 0)
+    {
+        edi = (uintptr_t)((struct o_100a8db0_v6 *)edi)->f_2c;
         goto L_100a8dc2;
     }
-L_100a8df6: ;
+L_100a8df6:;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t6 = CXiSkeletonActor_ReleaseListEntriesMatching(XI_CAST(unsigned char *, arg2), 6u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (XI_AT(-20) CXiSkeletonActor_ReleaseListEntriesMatching((struct o_100d44b0_0 *)arg2, 6u, (*out_eax), (*out_edx), &pnx_callee_eax, out_edx));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
-L_100a8e01: ;
+L_100a8e01:;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FinishTechnic(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) FinishTechnic((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -17,37 +17,99 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 void SqmoUtil_MarkSlot(uint8_t *param_1, uintptr_t param_2, uintptr_t param_3, uint8_t *param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uint32_t iVar1;
-    if (((uint32_t)param_3 < 0) || ((uint32_t)param_2 <= (uint32_t)param_3))
+#ifdef XI_STACK
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
+    uint32_t in0_ecx = (uint32_t)(*out_ecx);
+    uint32_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    if (((int32_t)param_3) < 0)
     {
-        *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-        *out_eax = sq_debug_printf(-36, (uintptr_t)(&g_103b45b4), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b45b4));
+        goto L_1027d6ab;
     }
-    else
+    if (((int32_t)param_3) >= ((int32_t)param_2))
     {
-        iVar1 = 0;
-        param_1[(int32_t)((uint32_t)param_3)] = (uint8_t)0xff;
-        *param_4 = (uint8_t)0;
-        if (0 < (uint32_t)param_2)
-        {
-            do
-            {
-                if (((int8_t)param_1[(int32_t)iVar1]) == '\0')
-                {
-                    *param_4 = (uint8_t)0xff;
-                    return;
-                }
-                iVar1 = iVar1 + 1;
-            }
-            while (iVar1 < (uint32_t)param_2);
-            return;
-        }
+        goto L_1027d6ab;
     }
+    param_1[(int32_t)((uint32_t)param_3)] = (uint8_t)0xffu;
+    *param_4 = (uint8_t)0u;
+    if (((int32_t)param_2) <= 0)
+    {
+        goto L_1027d6ce;
+    }
+    eax = 0u;
+L_1027d697:;
+    t1 = param_1[(int32_t)((uint32_t)eax)];
+    if (((uint8_t)t1) == 0u)
+    {
+        goto L_1027d6a5;
+    }
+    if (((int32_t)(((uint32_t)eax) + 1u)) < ((int32_t)param_2))
+    {
+        eax = ((uint32_t)eax) + 1u;
+        goto L_1027d697;
+    }
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    return;
+L_1027d6a5:;
+    *param_4 = (uint8_t)0xffu;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    return;
+L_1027d6ab:;
+    *out_eax = in_eax;
+    *out_ecx = self;
+    *out_edx = in_edx;
+    {
+        l_10.f_0 = (uintptr_t)(&g_103b4584);
+        l_c.f_0 = 0x21eu;
+        t2 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
+    eax = t2;
+    ecx = t3;
+    edx = t4;
+    {
+        l_1c.f_0 = param_3;
+        l_18.f_0 = param_2;
+        sq_debug_printf(-36, (uintptr_t)(&g_103b45b4), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b45b4));
+    }
+L_1027d6ce:;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
     return;
 }
 
 #undef sq_debug_printf
+#undef l_10
+#undef l_18
+#undef l_1c
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define SqmoUtil_MarkSlot(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) SqmoUtil_MarkSlot((uint8_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uint8_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -4,7 +4,7 @@
 
 uint32_t sqParserProcessFile_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_df)
 {
-unsigned af;
+    unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ecx;
@@ -24,7 +24,7 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     if (~ecx == 1u) goto L_102b0614;
     ecx = ~ecx - 1u;
     edx = 0u;
@@ -39,7 +39,7 @@ L_102b05fb: ;
     zf = edx + 1u == 0u;
     sf = (int32_t)(edx + 1u) < 0;
     of = edx + 1u == 0x80000000u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     if (edx + 1u < ~ecx - 1u)
     {
         ecx = ~ecx - 1u;
@@ -50,5 +50,4 @@ L_102b0614: ;
     return 0u;
 L_102b061a: ;
     return arg1 + edx;
-    return eax;
 }

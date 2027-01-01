@@ -5,7 +5,7 @@
 
 void fn_1006b6b0(uint8_t *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_ebx = (uintptr_t)((struct x_menu_conf1 *)(*out_ecx));
+    *out_ebx = (uintptr_t)((struct o_10004f10_18 *)(*out_ecx));
     char cVar1;
     uint32_t iVar2;
     uint32_t uVar3;
@@ -30,7 +30,7 @@ void fn_1006b6b0(uint8_t *param_1, uintptr_t param_2, uintptr_t *out_eax, uintpt
             pcVar5 = pcVar7;
         }
         while (cVar1 != '\0');
-        *((uint16_t *)((unsigned char *)((void *)pcVar7) - 1)) = (uint16_t)((struct o_1034f8e0 *)&g_1034f7e0.f_100)->f_0_4;
+        *((uint16_t *)((unsigned char *)((void *)pcVar7) - 1)) = (uint16_t)g_1034f8e0;
     }
     uVar3 = 0xffffffff;
     do
@@ -76,7 +76,7 @@ void fn_1006b6b0(uint8_t *param_1, uintptr_t param_2, uintptr_t *out_eax, uintpt
         pcVar5 = (uintptr_t)(((uint8_t *)pcVar5) + (1));
         pcVar7 = (uintptr_t)(((uint8_t *)pcVar7) + (1));
     }
-    (fn_1006b630((uint8_t *)((struct x_menu_conf1 *)(*out_ecx))), 0u);
+    (fn_1006b630((struct o_1006b630_0 *)((struct o_10004f10_18 *)(*out_ecx))), 0u);
     *out_eax = (uintptr_t)param_1;
     return;
 }

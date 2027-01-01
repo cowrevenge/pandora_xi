@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "FsGlobalConfigMenu_GlobalConfigCallback_1019a7d0.h"
 
-void FsGlobalConfigMenu_GlobalConfigCallback(uintptr_t param_1, uintptr_t *out_eax)
+void FsGlobalConfigMenu_GlobalConfigCallback(uint32_t param_1, uintptr_t *out_eax)
 {
-    switch ((uint32_t)param_1)
+    switch (param_1)
     {
         case 0:
             *out_eax = (uintptr_t)(&g_10379ef8);
@@ -25,4 +25,4 @@ void FsGlobalConfigMenu_GlobalConfigCallback(uintptr_t param_1, uintptr_t *out_e
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsGlobalConfigMenu_GlobalConfigCallback(a0, a1) FsGlobalConfigMenu_GlobalConfigCallback((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define FsGlobalConfigMenu_GlobalConfigCallback(a0, a1) FsGlobalConfigMenu_GlobalConfigCallback((a0), (uintptr_t *)(uintptr_t)(a1))

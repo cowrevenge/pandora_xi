@@ -14,7 +14,7 @@ uintptr_t YkWndItemCtrlDelivery_DeliveryCallBack(uint32_t arg1, struct o_1000371
     {
         CTkDelivery_MoveToDelivery((struct o_1012f380_0 *)g_10578198, (struct o_1012f380_1 *)arg2, (uint32_t)((int8_t)arg1), 0u);
     }
-    t1 = (uintptr_t)((struct o_100964f0_v67 *)g_10578198)->f_8;
+    t1 = (uintptr_t)((struct o_100964f0_v74 *)g_10578198)->f_8;
     *out_eax = t1;
     t2 = g_10578198;
     t3 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t1, 0u, t2, out_edx);

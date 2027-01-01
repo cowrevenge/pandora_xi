@@ -5,7 +5,7 @@
 
 void CodeCHOCOBO_7XiEventFv_forward_helper(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    CodeCHOCOBO_7XiEventFv_forward_helper_shared_step((struct o_1009ac20_0 *)((struct o_1009ab40_v6 *)(*out_ecx)), (uintptr_t)((struct o_10003640_1 *)(*out_edx)), in_eax);
+    CodeCHOCOBO_7XiEventFv_forward_helper_shared_step((struct o_1009ac20_0 *)((struct o_10014390_v650 *)(*out_ecx)), (uintptr_t)((struct x_menu_lnowin *)(*out_edx)), in_eax);
     return;
     return;
 }

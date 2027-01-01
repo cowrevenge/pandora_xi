@@ -5,5 +5,4 @@
 uint32_t free_crtGetLocaleInfoA_seh_filter_10326877(void)
 {
     return 1u;
-    return 0u;
 }

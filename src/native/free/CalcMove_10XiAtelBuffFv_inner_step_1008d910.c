@@ -18,60 +18,59 @@ uint32_t CalcMove_10XiAtelBuffFv_inner_step(void *self, uintptr_t arg1, uintptr_
     double d5;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t10;
     uint32_t t13;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = enDirCli(arg1, 0u, arg1, pnx_st, pnx_top, 0u);
+    t1 = enDirCli(arg1, 0u, xi_as_f32((uint32_t)arg1), pnx_st, pnx_top, pnx_fcw);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t3;
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * ((double)g_1032d3d8)) * ((double)g_1032d6b4));
     xi_fpush(pnx_st, pnx_top, d5);
-    t6 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t7 = (uint32_t)(*out_edx);
     *out_ecx = arg2;
     *out_edx = t7;
-    t8 = enDirCli(arg2, 0u, arg2, pnx_st, pnx_top, 0u);
+    t8 = (uint32_t)enDirCli(t6, 0u, xi_as_f32((uint32_t)arg2), pnx_st, pnx_top, pnx_fcw);
     t9 = (*out_ecx);
     t10 = (uint32_t)(*out_edx);
     d11 = xi_fpop(pnx_st, pnx_top);
     d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d11 * ((double)g_1032d3d8)) * ((double)g_1032d6b4));
     xi_fpush(pnx_st, pnx_top, d12);
     t13 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
-    if (((int32_t)((t6 - t13) & 0xfffu)) >= 2048)
+    if (((int32_t)(((uint32_t)t6 - t13) & 0xfffu)) >= 2048)
     {
         eax = t13;
         esi = t6;
         goto L_1008d967;
     }
     eax = t13;
-    ecx = (t6 - t13) & 0xfffu;
+    ecx = ((uint32_t)t6 - t13) & 0xfffu;
     if (((int32_t)ecx) <= 16)
     {
         goto L_1008d977;
     }
     return (eax & 0xffffff00u) | 1u;
 L_1008d967:;
-    if (((int32_t)((eax - esi) & 0xfffu)) <= 16)
+    if (((int32_t)((eax - (uint32_t)esi) & 0xfffu)) <= 16)
     {
-        eax = (eax - esi) & 0xfffu;
+        eax = (eax - (uint32_t)esi) & 0xfffu;
         goto L_1008d977;
     }
-    eax = (eax - esi) & 0xfffu;
+    eax = (eax - (uint32_t)esi) & 0xfffu;
     return (eax & 0xffffff00u) | 1u;
 L_1008d977:;
     return eax & 0xffffff00u;
-    return eax;
 }
 
 #undef free_ftol_10311c6c

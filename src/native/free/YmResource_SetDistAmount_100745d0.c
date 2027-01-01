@@ -3,7 +3,7 @@
 #include "YmResource_SetDistAmount_100745d0.h"
 #include "YmResource_GetCameraDistance_10071180.h"
 
-void YmResource_SetDistAmount(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YmResource_SetDistAmount(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -14,4 +14,4 @@ void YmResource_SetDistAmount(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *o
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResource_SetDistAmount(a0, a1, a2, a3) (XI_SP(a1) YmResource_SetDistAmount((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define YmResource_SetDistAmount(a0, a1, a2, a3) (XI_SP(a1) YmResource_SetDistAmount((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

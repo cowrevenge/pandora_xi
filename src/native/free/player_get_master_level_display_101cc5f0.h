@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t player_get_master_level_display(void);
+uintptr_t player_get_master_level_display(void);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define player_get_master_level_display() ((uint32_t)(uintptr_t)player_get_master_level_display())
+#endif

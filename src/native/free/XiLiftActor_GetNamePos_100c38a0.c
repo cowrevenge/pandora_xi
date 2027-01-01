@@ -3,21 +3,21 @@
 #include "XiLiftActor_GetNamePos_100c38a0.h"
 #include "CXiActor_NameCalc_100830c0.h"
 
-uint32_t XiLiftActor_GetNamePos(struct o_100ac350_0 *self, uintptr_t arg1, struct o_10001e70_v183 *arg2, uintptr_t *arg3, uintptr_t *out_edx)
+uint32_t XiLiftActor_GetNamePos(struct o_100ac350_0 *self, uintptr_t arg1, struct o_10001e70_v187 *arg2, struct o_10004eb0_0 *arg3, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_1025e280_1 *)(uintptr_t)(xi_my + (-16)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct x_KzFQuat *)(uintptr_t)(xi_my + (-16)))
 #else
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    struct o_1025e280_1 l_10;
+    struct o_10010020_4 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct x_KzFQuat l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -25,10 +25,10 @@ uint32_t XiLiftActor_GetNamePos(struct o_100ac350_0 *self, uintptr_t arg1, struc
     uint32_t pnx_callee_top = 0u;
     uint32_t t1;
     uintptr_t t2;
-    l_14 = (uintptr_t)arg3;
-    l_18 = (uintptr_t)arg2;
-    l_1c = (uintptr_t)(&l_10);
-    l_20 = arg1;
+    l_14.f_0 = (uintptr_t)arg3;
+    l_18.f_0 = (uintptr_t)arg2;
+    l_1c.f_0 = (uintptr_t)(&l_10);
+    l_20.f_0 = arg1;
     *out_edx = arg1;
     t1 = (XI_AT(-36) CXiActor_NameCalc((struct o_100830c0_0 *)self, (struct o_100830c0_1 *)arg3, arg1, (struct o_100830c0_3 *)(&l_10), (uintptr_t)arg3, (uintptr_t)arg2, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     t2 = (*out_edx);
@@ -44,4 +44,4 @@ uint32_t XiLiftActor_GetNamePos(struct o_100ac350_0 *self, uintptr_t arg1, struc
 #undef l_20
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiLiftActor_GetNamePos(a0, a1, a2, a3, a4, a5) (XI_SP(a4) XiLiftActor_GetNamePos((struct o_100ac350_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10001e70_v183 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))
+#define XiLiftActor_GetNamePos(a0, a1, a2, a3, a4, a5) (XI_SP(a4) XiLiftActor_GetNamePos((struct o_100ac350_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10001e70_v187 *)(uintptr_t)(a2), (struct o_10004eb0_0 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

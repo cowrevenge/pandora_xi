@@ -4,7 +4,7 @@
 
 struct o_10003710_t3 *Menu_GetTableEntry(uint32_t arg1, uintptr_t arg2)
 {
-    return (struct o_10003710_t3 *)(*g_10666e88.a_0[(int32_t)arg1])[(int32_t)((uint32_t)arg2)];
+    return (struct o_10003710_t3 *)(*g_10666e88[(int32_t)arg1])[(int32_t)((uint32_t)arg2)];
     return 0;
 }
 

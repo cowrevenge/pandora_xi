@@ -12,17 +12,17 @@ extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 uintptr_t XiString_ctor_PCci(struct o_101567a0_0 *self, uintptr_t count, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_edx = 0u;
-    uintptr_t limit = self->a_8[3];
+    uintptr_t limit = self->f_14;
     if ((uint32_t)count <= (uint32_t)limit)
     {
         return 0u;
     }
-    uintptr_t source = self->a_8[2];
+    uintptr_t source = self->f_10;
     uintptr_t dest = arg_0x4;
     *out_eax = source;
     *out_ecx = dest;
     *out_esi = count;
-    ((uint32_t)fn_10312090(dest, source, count, 0u, 0u, &pnx_callee_edx));
+    fn_10312090(dest, source, count, 0u, 0u, &pnx_callee_edx);
     *out_esi = saved_esi;
     *out_eax = count;
     return count;

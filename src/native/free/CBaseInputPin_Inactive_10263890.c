@@ -5,8 +5,8 @@
 uintptr_t CBaseInputPin_Inactive(struct o_10263890_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_10001cc0_1 **eax;
-    struct o_10001cc0_1 **t1;
+    struct o_100013c0_v172 **eax;
+    struct o_100013c0_v172 **t1;
     uintptr_t t2;
     uint32_t t3;
     t1 = self->f_9c;
@@ -26,7 +26,7 @@ L_102638a5:;
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return t2;
-    return (uintptr_t)(eax);
+    return (uintptr_t)((uintptr_t)(eax));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

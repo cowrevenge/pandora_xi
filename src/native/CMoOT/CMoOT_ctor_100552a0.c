@@ -6,7 +6,7 @@
 void CMoOT_ctor(struct o_100552a0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     param_1->f_0 = (uintptr_t)c_1032b6f4;
-    (OtLink_ClearLink((struct o_10010120_0 *)param_1), 0u);
+    (OtLink_ClearLink((struct o_1000d400_0 *)param_1), 0u);
     *out_eax = (uintptr_t)param_1;
     return;
 }

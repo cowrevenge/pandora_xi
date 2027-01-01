@@ -1,23 +1,15 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a0970 */
 #define XI_TYPED
 #include "TextInputFiles_SignalMember18_101a0970.h"
-
-/* not converted yet: TextInputFiles_ReleaseSemaphoreAt4 */
-#ifdef XI_JUDGE32
 #include "TextInputFiles_ReleaseSemaphoreAt4_101b9530.h"
-#define TextInputFiles_ReleaseSemaphoreAt4(a0, a1) ((uintptr_t)(uint32_t)(TextInputFiles_ReleaseSemaphoreAt4)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t TextInputFiles_ReleaseSemaphoreAt4(uintptr_t, uintptr_t);
-#endif
+
 void TextInputFiles_SignalMember18(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t iVar1;
-    iVar1 = ((uint32_t)TextInputFiles_ReleaseSemaphoreAt4((uintptr_t)((struct o_101a0950_1 *)(*out_ecx)), (*out_eax)));
+    iVar1 = TextInputFiles_ReleaseSemaphoreAt4((struct o_1001b0f0_v31 *)((struct o_100141c0_0 *)(*out_ecx)), (*out_eax));
     *out_eax = (uint32_t)((((uint32_t)((-1) < iVar1)) * 2) + (-1));
     return;
 }
-
-#undef TextInputFiles_ReleaseSemaphoreAt4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define TextInputFiles_SignalMember18(a0, a1, a2) TextInputFiles_SignalMember18((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

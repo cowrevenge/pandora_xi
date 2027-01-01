@@ -23,15 +23,15 @@ uintptr_t gcPMsgDebug_inner_step_b(uintptr_t arg1, struct o_10024a70_8 *arg2, ui
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_100669d0_v1506 *t1;
+    struct o_100669d0_v1512 *t1;
     uint32_t t2;
     *out_eax = (uintptr_t)arg2;
-    t1 = ((struct o_100669d0_v1506 *)gcPMsgDebug_inner_step_b_shared_step(-12, 0x0u, (uintptr_t)arg2, (uintptr_t)arg2, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-    t1->f_0_4 = 0u;
-    t1->f_4 = 0u;
-    t2 = (t1->f_0_4 & 0xffff00ffu) | ((((((t1->f_0_4 >> 8u) & 0xe2u) << 8u) >> 8u) | 2u) << 8u);
-    t1->f_0_4 = t2;
-    return (uintptr_t)(&t1->a_0_4[(int32_t)((t2 >> 8u) & 0x1fu)]);
+    t1 = ((struct o_100669d0_v1512 *)gcPMsgDebug_inner_step_b_shared_step(-12, 0x0u, (uintptr_t)arg2, (uintptr_t)arg2, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1->a_0[0].f_0_4 = 0u;
+    t1->a_0[1].f_0_4 = 0u;
+    t2 = (t1->a_0[0].f_0_4 & 0xffff00ffu) | ((((((t1->a_0[0].f_0_4 >> 8u) & 0xe2u) << 8u) >> 8u) | 2u) << 8u);
+    t1->a_0[0].f_0_4 = t2;
+    return (uintptr_t)(&t1->a_0[(int32_t)((t2 >> 8u) & 0x1fu)]);
     return 0u;
 }
 

@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10230f60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10230f60 */
+#define XI_TYPED
 #include "get_do_get_job_level_wrapper_b_10230f60.h"
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_wrapper_10230db0.h"
 #include "get_do_get_job_level_wrapper_b_inner_step_10230ef0.h"
@@ -10,161 +10,183 @@
 #include "get_job_level_wrapper_b_10230de0.h"
 #include "menu_arealist_menu_arealist_shared_step_c_wrapper_10230e70.h"
 
-uint32_t get_do_get_job_level_wrapper_b(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t get_do_get_job_level_wrapper_b(void *self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_8;
+    struct o_10010020_4 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    void *ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
-    uint32_t t20;
-    uint32_t t21;
-    uint32_t t22;
-    uint32_t t23;
-    uint32_t t24;
-    uint32_t t25;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    uintptr_t t10;
+    uintptr_t t11;
+    void *t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    void *t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    void *t18;
+    uintptr_t t19;
+    uintptr_t t2;
+    uintptr_t t20;
+    void *t21;
+    uintptr_t t22;
+    uintptr_t t23;
+    void *t24;
+    uintptr_t t25;
+    void *t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    void *t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    void *t9;
+    ecx = self;
     edx = in_edx;
     esi = arg1;
     edi = 0u;
-L_10230f68: ;
-    if (xi_ld8(XI_PTR(unsigned char *, esi) + (3)) > 8u)
+L_10230f68:;
+    if (((struct o_10230f60_v4 *)esi)->f_3 > 8u)
     {
-        eax = xi_ld8(XI_PTR(unsigned char *, esi) + (3));
+        eax = ((struct o_10230f60_v4 *)esi)->f_3;
         goto L_10230fcc;
     }
-    eax = xi_ld8(XI_PTR(unsigned char *, esi) + (3));
-    switch (eax)
+    eax = ((struct o_10230f60_v4 *)esi)->f_3;
+    switch ((uint32_t)eax)
     {
-    case 1: goto L_10230f79;
-    case 2: goto L_10230f81;
-    case 3: goto L_10230f89;
-    case 4: goto L_10230f91;
-    case 5: goto L_10230f99;
-    case 6: goto L_10230fa1;
-    case 7: goto L_10230fa9;
-    case 8: goto L_10230fb1;
-    case 0: goto L_10230fbe;
-    default: XI_TRAP(0x230f72u, "switch");
+        case 1:
+            goto L_10230f79;
+        case 2:
+            goto L_10230f81;
+        case 3:
+            goto L_10230f89;
+        case 4:
+            goto L_10230f91;
+        case 5:
+            goto L_10230f99;
+        case 6:
+            goto L_10230fa1;
+        case 7:
+            goto L_10230fa9;
+        case 8:
+            goto L_10230fb1;
+        case 0:
+            goto L_10230fbe;
+        default:
+            XI_TRAP(0u, "switch");
     }
     return 0;
-L_10230f79: ;
-    *out_ecx = ecx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t23 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_wrapper(esi, in_eax, edx, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
-    t24 = (*out_ecx);
+L_10230f79:;
+    *out_ecx = (uintptr_t)ecx;
+    t23 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_wrapper((uintptr_t)((struct o_10230f60_v4 *)esi), reg_eax, edx, 0u, 0u, 0u, 0u, out_ecx);
+    t24 = ((void *)(*out_ecx));
     t25 = (*out_edx);
     eax = t23;
     ecx = t24;
     edx = t25;
-L_10230fb7: ;
-    if ((uint8_t)eax == 0u) goto L_10230fcc;
-L_10230fbe: ;
-    if ((int32_t)(edi + 1u) < 4)
+L_10230fb7:;
+    if (((uint8_t)eax) == 0u)
     {
-        esi = esi + 4u;
+        goto L_10230fcc;
+    }
+L_10230fbe:;
+    if (((int32_t)(edi + 1u)) < 4)
+    {
+        esi = (uintptr_t)((((struct o_10230f60_v4 *)esi) + (1)));
         edi = edi + 1u;
         goto L_10230f68;
     }
-    return (eax & 0xffffff00u) | 1u;
-L_10230f81: ;
-    *out_ecx = ecx;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_10230f81:;
+    *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t20 = get_job_level_wrapper_b(esi, eax, (pnx_esp - 0x8u), &pnx_callee_eax);
-    t21 = (*out_ecx);
+    t20 = get_job_level_wrapper_b((uint32_t *)((struct o_10230f60_v4 *)esi), reg_eax, &pnx_callee_eax);
+    t21 = ((void *)(*out_ecx));
     t22 = (*out_edx);
     eax = t20;
     ecx = t21;
     edx = t22;
     goto L_10230fb7;
-L_10230f89: ;
-    *out_ecx = ecx;
+L_10230f89:;
+    *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t17 = get_job_level_wrapper_a(esi, (pnx_sp0_src - 0x10u), esi);
-    t18 = (*out_ecx);
+    {
+        l_8.f_0 = in_edi;
+        l_4.f_0 = in_esi;
+        t17 = (XI_AT(-16) get_job_level_wrapper_a(eax, (struct o_10230e30_2 *)((struct o_10230f60_v4 *)esi)));
+    }
+    t18 = ((void *)(*out_ecx));
     t19 = (*out_edx);
     eax = t17;
     ecx = t18;
     edx = t19;
     goto L_10230fb7;
-L_10230f91: ;
-    *out_ecx = ecx;
+L_10230f91:;
+    *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t14 = menu_arealist_menu_arealist_shared_step_c_wrapper(esi, eax, ecx, esi, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x10u));
-    t15 = (*out_ecx);
+    t14 = menu_arealist_menu_arealist_shared_step_c_wrapper((uintptr_t)((struct o_10230f60_v4 *)esi), reg_eax, (uintptr_t)((void *)(*out_ecx)), reg_esi, 0u, 0u, 0u, 0u);
+    t15 = ((void *)(*out_ecx));
     t16 = (*out_edx);
     eax = t14;
     ecx = t15;
     edx = t16;
     goto L_10230fb7;
-L_10230f99: ;
-    *out_ecx = ecx;
+L_10230f99:;
+    *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = get_do_get_job_level_wrapper_b_inner_step_b(esi, eax);
-    t12 = (*out_ecx);
+    t11 = get_do_get_job_level_wrapper_b_inner_step_b((struct o_10230e90_0 *)((struct o_10230f60_v4 *)esi), eax);
+    t12 = ((void *)(*out_ecx));
     t13 = (*out_edx);
     eax = t11;
     ecx = t12;
     edx = t13;
     goto L_10230fb7;
-L_10230fa1: ;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = get_do_get_job_level_wrapper_b_inner_step_a(XI_CAST(unsigned char *, ecx), esi, edx, (pnx_esp - 0x8u));
-    t9 = (*out_ecx);
+L_10230fa1:;
+    t8 = get_do_get_job_level_wrapper_b_inner_step_a((uintptr_t)ecx, (uintptr_t)((struct o_10230f60_v4 *)esi), edx);
+    t9 = ((void *)(*out_ecx));
     t10 = (*out_edx);
     eax = t8;
     ecx = t9;
     edx = t10;
     goto L_10230fb7;
-L_10230fa9: ;
-    *out_ecx = ecx;
+L_10230fa9:;
+    *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = get_do_get_job_level_wrapper_b_inner_step(XI_CAST(unsigned char *, (*out_ecx)), esi, esi);
-    t6 = (*out_ecx);
+    t5 = get_do_get_job_level_wrapper_b_inner_step(((void *)(*out_ecx)), (uintptr_t)((struct o_10230f60_v4 *)esi));
+    t6 = ((void *)(*out_ecx));
     t7 = (*out_edx);
     eax = t5;
     ecx = t6;
     edx = t7;
     goto L_10230fb7;
-L_10230fb1: ;
-    *out_ecx = ecx;
+L_10230fb1:;
+    *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t2 = get_job_level_wrapper(XI_CAST(unsigned char *, (*out_ecx)), esi, (pnx_esp - 0x8u), esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t3 = (*out_ecx);
+    t2 = get_job_level_wrapper((uintptr_t)((void *)(*out_ecx)), (*out_edx), (uintptr_t)((struct o_10230f60_v4 *)esi), &pnx_callee_eax, out_ecx, out_edx);
+    t3 = ((void *)(*out_ecx));
     t4 = (*out_edx);
     eax = t2;
     ecx = t3;
     edx = t4;
     goto L_10230fb7;
-L_10230fcc: ;
-    return eax & 0xffffff00u;
-    return eax;
+L_10230fcc:;
+    return (uint32_t)eax & 0xffffff00u;
 }
+
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define get_do_get_job_level_wrapper_b(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) get_do_get_job_level_wrapper_b((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

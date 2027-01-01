@@ -17,7 +17,7 @@ uint32_t FsKeyLayoutMenu_menu_key_topu_shared_step_inner_step(uintptr_t arg1, ui
     ecx = 0x40u;
     while (ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

@@ -26,27 +26,43 @@ extern void CTkMouse_fn_10124bc0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uint
 extern void CTkMouse_CTkMouse_do_SetCursorShape(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMouse_CTkMouse_do_SetCursorShape(sp, ...) (CTkMouse_CTkMouse_do_SetCursorShape)(__VA_ARGS__)
 #endif
-uint32_t NetCellFont_CursorUpdateEdgeAxes_wrapper(uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t NetCellFont_CursorUpdateEdgeAxes_wrapper(uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    uintptr_t self = *(&g_104e1958.a_0[0].f_3f4);
-    *out_ecx = self;
-    *out_eax = (CTkMouse_fn_10124bc0(-4, 0x0u, self, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
-    *out_ecx = *(&g_104e1958.a_0[0].f_3f4);
-    *out_eax = (CTkMouse_CTkMouse_do_SetCursorShape(-4, 0x0u, (*out_ecx), in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
-    *out_edx = (uint32_t)(*out_edx);
-    return (uint32_t)(*out_eax);
-    return 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    *out_edx = in_edx;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t1 = (CTkMouse_fn_10124bc0(-4, 0x0u, *((uintptr_t *)&g_104e1958.a_0[0].p_3f4), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebp, reg_ebx, reg_edi, reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    }
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    {
+        pnx_callee_eax = eax;
+        return (CTkMouse_CTkMouse_do_SetCursorShape(0, 0x0u, *((uintptr_t *)&g_104e1958.a_0[0].p_3f4), in_df, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, in_fswx, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    }
 }
 
 #undef CTkMouse_fn_10124bc0
 #undef CTkMouse_CTkMouse_do_SetCursorShape
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_CursorUpdateEdgeAxes_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) NetCellFont_CursorUpdateEdgeAxes_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define NetCellFont_CursorUpdateEdgeAxes_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) NetCellFont_CursorUpdateEdgeAxes_wrapper((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

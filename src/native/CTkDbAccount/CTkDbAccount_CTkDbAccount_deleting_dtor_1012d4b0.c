@@ -11,7 +11,7 @@ void CTkDbAccount_CTkDbAccount_deleting_dtor(struct x_CTkDbAccount *param_1, uin
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = ((XI_AT(-8) CTkDbAccount_CTkDbAccount_dtor(0u, param_1, (uint32_t)(*out_eax), in_edi, (uint32_t)(*out_edx), in_esi, (struct x_CTkDbAccount *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    *out_eax = ((XI_AT(-8) CTkDbAccount_CTkDbAccount_dtor(0u, (struct o_1012d4d0_1 *)param_1, (uint32_t)(*out_eax), in_edi, (uint32_t)(*out_edx), in_esi, (struct o_1012d4d0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     if ((param_2 & 1) != 0)
     {
         *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));

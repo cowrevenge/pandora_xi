@@ -8,14 +8,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
     uint32_t l_4;
 #endif
     uint32_t cf;
@@ -25,10 +25,10 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     void *t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     void *t5;
     uintptr_t t6;
     switch (pnx_entry)
@@ -40,12 +40,12 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             in_ebx = machine_ebx;
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            *out_ebp = l_8;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            *out_ebp = l_8.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d00;
         case 2:
             in_eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -54,12 +54,12 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             in_ebx = machine_ebx;
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            *out_ebp = l_8;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            *out_ebp = l_8.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d09;
         case 3:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -67,14 +67,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             edx = (*out_edx);
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d13;
         case 4:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -82,56 +82,56 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             edx = (*out_edx);
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d21;
         case 5:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
             edx = (*out_edx);
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d30;
         case 6:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
             edx = (*out_edx);
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d34;
         case 7:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
             edx = (*out_edx);
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d40;
         case 8:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -140,14 +140,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d46;
         case 9:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -156,14 +156,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d4e;
         case 10:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -172,14 +172,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d52;
         case 11:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -188,14 +188,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d5c;
         case 12:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -204,14 +204,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d66;
         case 13:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -220,14 +220,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d6a;
         case 14:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -236,14 +236,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d6f;
         case 15:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -252,14 +252,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d73;
         case 16:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -267,14 +267,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             edx = (*out_edx);
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d77;
         case 17:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -282,14 +282,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             edx = (*out_edx);
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d80;
         case 18:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -298,14 +298,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebx = machine_ebx;
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d82;
         case 19:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -314,14 +314,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebx = machine_ebx;
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d90;
         case 20:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -329,14 +329,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebx = machine_ebx;
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6d9f;
         case 21:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -346,14 +346,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6da5;
         case 22:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -363,14 +363,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6daf;
         case 23:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -380,14 +380,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6db3;
         case 24:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -397,14 +397,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6dbf;
         case 25:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -414,14 +414,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6dc9;
         case 26:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -431,14 +431,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6dcd;
         case 27:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -448,14 +448,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6dd2;
         case 28:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -465,14 +465,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6dd6;
         case 29:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -481,14 +481,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebx = machine_ebx;
             ebp = machine_ebp;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6dda;
         case 30:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -498,14 +498,14 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6de0;
         case 31:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -515,19 +515,18 @@ uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t s
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             cf = in_cf;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
             in_ebx = l_4;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100f6de7;
         default:
             break;
     }
-E_100f6cf0:;
     if (arg1 == 0)
     {
         edx = (uint32_t)in_edx;
@@ -549,10 +548,10 @@ E_100f6d13:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t1 = (sqPlayOnlineGetFriendInfo(((void *)(*out_ecx)), edx), 0u);
+    t1 = sqPlayOnlineGetFriendInfo(((void *)(*out_ecx)), (*out_edx));
     t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
-    if (t1 != 0u)
+    if (t1 != 0)
     {
         eax = t1;
         ecx = (uintptr_t)t2;
@@ -642,10 +641,10 @@ E_100f6d82:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t4 = (sqPlayOnlineGetBlackInfo(((void *)(*out_ecx)), edx), 0u);
+    t4 = sqPlayOnlineGetBlackInfo(((void *)(*out_ecx)), (*out_edx));
     t5 = ((void *)(*out_ecx));
     t6 = (*out_edx);
-    if (t4 != 0u)
+    if (t4 != 0)
     {
         eax = t4;
         ecx = (uintptr_t)t5;
@@ -742,7 +741,6 @@ E_100f6de7:;
     *out_ebp = in_ebp;
     *out_edx = (uint32_t)edx;
     return (uintptr_t)arg3;
-    return eax;
 }
 
 #undef l_10

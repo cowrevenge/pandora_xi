@@ -24,8 +24,8 @@ void sqrdMaterialNew(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintp
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10298f30_1 *uVar1;
-    uVar1 = ((struct o_10298f30_1 *)sqMemPoolAlloc(-24, 0x0u, 32u, 1u, 56u, (uintptr_t)(&g_103bd640), 32u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    struct o_10290930_v48 *uVar1;
+    uVar1 = ((struct o_10290930_v48 *)sqMemPoolAlloc(-24, 0x0u, 32u, 1u, 56u, (uintptr_t)(&g_103bd640), 32u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     (SqrdMaterial_Init((struct o_102a33b0_0 *)uVar1, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;

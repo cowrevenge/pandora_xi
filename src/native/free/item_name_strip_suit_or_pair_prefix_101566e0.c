@@ -40,14 +40,14 @@ uint32_t item_name_strip_suit_or_pair_prefix(struct o_101566e0_0 *self, struct o
     loc_18 = (uintptr_t)(&g_10371eb0);
 L_1015671b:;
     *out_edx = in_edx;
-    ((uint32_t)fn_10312090((uintptr_t)arg1, loc_18, arg2, eax, (*out_edx), out_edx));
+    fn_10312090((uintptr_t)arg1, loc_18, arg2, eax, (*out_edx), out_edx);
     t1 = (uint32_t)(*out_edx);
     edx = t1;
     esi = 8u;
 L_10156724:;
-    if ((uint32_t)arg2 > (esi + (uint32_t)self->a_8[1]))
+    if ((uint32_t)arg2 > (esi + (uint32_t)self->f_c))
     {
-        eax = esi + (uint32_t)self->a_8[1];
+        eax = esi + (uint32_t)self->f_c;
         goto L_1015673a;
     }
     arg1->a_0[0].f_0 = (uint8_t)0u;
@@ -63,12 +63,12 @@ L_1015670c:;
     loc_18 = (uintptr_t)(&g_10371ea4);
     goto L_1015671b;
 L_1015673a:;
-    t2 = self->a_8[0];
+    t2 = self->f_8;
     *out_edx = (uintptr_t)(&arg1->a_0[(int32_t)esi]);
-    ((uint32_t)fn_10312090((uintptr_t)(&arg1->a_0[(int32_t)esi]), t2, (uint32_t)arg2 - esi, eax, (*out_edx), out_edx));
+    fn_10312090((uintptr_t)(&arg1->a_0[(int32_t)esi]), t2, (uint32_t)arg2 - esi, eax, (*out_edx), out_edx);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    return esi + (uint32_t)self->a_8[1];
+    return esi + (uint32_t)self->f_c;
     return (uint32_t)eax;
 }
 

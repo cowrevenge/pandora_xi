@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t FsPhraseConstructor_FsPhraseConstructor_hasLetters(struct o_101ac4d0_0 *self);
+uintptr_t FsPhraseConstructor_FsPhraseConstructor_hasLetters(struct o_101ac200_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsPhraseConstructor_FsPhraseConstructor_hasLetters(a0) FsPhraseConstructor_FsPhraseConstructor_hasLetters((struct o_101ac4d0_0 *)(uintptr_t)(a0))
+#define FsPhraseConstructor_FsPhraseConstructor_hasLetters(a0) ((uint32_t)(uintptr_t)FsPhraseConstructor_FsPhraseConstructor_hasLetters((struct o_101ac200_0 *)(uintptr_t)(a0)))
 #endif

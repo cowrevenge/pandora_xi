@@ -10,7 +10,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t gcItemUseSet(void *self, uint32_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx)
+uint32_t gcItemUseSet(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
@@ -36,11 +36,11 @@ uint32_t gcItemUseSet(void *self, uint32_t arg1, uintptr_t arg2, uint32_t arg3, 
 L_100eb67b:;
     return (uint32_t)eax & 0xffffff00u;
 L_100eb67e:;
-    ((struct o_100eb5e0_v7 *)eax)->f_c_2 = (uint16_t)((uint16_t)arg3);
-    ((struct o_100eb5e0_v7 *)eax)->f_4 = arg2;
-    ((struct o_100eb5e0_v7 *)eax)->f_e_1 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100eb5e0_v7 *)eax)->f_10 = 3u;
-    ((struct o_100eb5e0_v7 *)eax)->f_8 = 0u;
+    ((struct o_100eb660_v6 *)eax)->f_c = (uint16_t)((uint16_t)arg3);
+    ((struct o_100eb660_v6 *)eax)->f_4 = arg2;
+    ((struct o_100eb660_v6 *)eax)->f_e = (uint8_t)((uint8_t)arg1);
+    ((struct o_100eb660_v6 *)eax)->f_10 = 3u;
+    ((struct o_100eb660_v6 *)eax)->f_8 = 0u;
     *out_eax = eax;
     t3 = enQueSet((struct o_100ddd20_0 *)eax, 0x14u, 0u, &pnx_callee_edx);
     return ((uint32_t)t3 & 0xffffff00u) | 1u;
@@ -50,4 +50,4 @@ L_100eb67e:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcItemUseSet(a0, a1, a2, a3, a4, a5, a6) gcItemUseSet((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define gcItemUseSet(a0, a1, a2, a3, a4, a5, a6) gcItemUseSet((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

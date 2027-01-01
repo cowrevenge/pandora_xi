@@ -39,14 +39,14 @@ uintptr_t GNString_SubString(uintptr_t self, struct o_10109430_1 *arg1, uintptr_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_10109340_0 *)(uintptr_t)(xi_my + (-8)))
 #else
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
     struct o_10109340_0 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -60,7 +60,7 @@ uintptr_t GNString_SubString(uintptr_t self, struct o_10109430_1 *arg1, uintptr_
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    l_c = in_esi;
+    l_c.f_0 = in_esi;
     *out_edx = self;
     (GNString_fn_10109110((uintptr_t)(&l_8), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     t1 = (*out_edx);
@@ -101,9 +101,9 @@ uintptr_t GNString_SubString(uintptr_t self, struct o_10109430_1 *arg1, uintptr_
             L_1010946f:;
                 if (((int16_t)arg3) <= 0)
                 {
-                    l_10 = (uintptr_t)((struct o_10109340_t3 *)ecx);
+                    l_10.f_0 = (uintptr_t)((struct o_10109000_v5 *)ecx);
                     *out_edx = edx;
-                    GNString__copyData(-20, (uintptr_t)(&l_8), (uintptr_t)((struct o_10109340_t3 *)ecx), 0u, eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+                    GNString__copyData(-20, (uintptr_t)(&l_8), (uintptr_t)((struct o_10109000_v5 *)ecx), 0u, eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
                     t3 = (*out_edx);
                     edx = t3;
                 }
@@ -116,7 +116,7 @@ uintptr_t GNString_SubString(uintptr_t self, struct o_10109430_1 *arg1, uintptr_
                     }
                     eax = 0u;
                 L_1010947b:;
-                    if (((struct o_10109340_t3 *)ecx)->a_0[(int32_t)((uint32_t)((int16_t)eax))] == 0u)
+                    if (((struct o_10109000_v5 *)ecx)->a_0[(int32_t)((uint32_t)((int16_t)eax))] == 0u)
                     {
                         edx = (uint32_t)((int16_t)eax);
                         goto L_1010948a;
@@ -129,17 +129,17 @@ uintptr_t GNString_SubString(uintptr_t self, struct o_10109430_1 *arg1, uintptr_
                     }
                     eax = (uint32_t)eax + 1u;
                 L_1010948a:;
-                    l_10 = eax;
-                    l_14 = (uintptr_t)((struct o_10109340_t3 *)ecx);
+                    l_10.f_0 = eax;
+                    l_14.f_0 = (uintptr_t)((struct o_10109000_v5 *)ecx);
                     *out_edx = edx;
-                    (XI_AT(-24) GNString_assign_substring(&l_8, (struct o_10001e70_v183 *)((struct o_10109340_t3 *)ecx), eax, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, out_edx));
+                    (XI_AT(-24) GNString_assign_substring(&l_8, (struct o_10001e70_v187 *)((struct o_10109000_v5 *)ecx), eax, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, out_edx));
                     t2 = (*out_edx);
                     edx = t2;
                 }
             }
         }
     }
-    l_10 = (uintptr_t)(&l_8);
+    l_10.f_0 = (uintptr_t)(&l_8);
     *out_edx = edx;
     t4 = (GNString_ctor_RC8GNString(-20, (uintptr_t)arg1, (uintptr_t)(&l_8), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     t5 = (*out_edx);

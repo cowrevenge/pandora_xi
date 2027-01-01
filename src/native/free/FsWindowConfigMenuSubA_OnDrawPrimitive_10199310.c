@@ -1,43 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10199310.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10199310 */
+#define XI_TYPED
 #include "FsWindowConfigMenuSubA_OnDrawPrimitive_10199310.h"
 #include "FsConfigMenu_DrawButtonShape_10196a20.h"
 #include "FsKeyLayoutMenu_OnDrawPrimitive_10196a90.h"
 #include "FsWindowConfigMenu_OnDrawPrimitive_10199630.h"
 
-uint32_t FsWindowConfigMenuSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t FsWindowConfigMenuSubA_OnDrawPrimitive(struct o_10199310_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t10;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t t1;
+    uintptr_t t10;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    t1 = xi_ld32(self + (52));
+    uintptr_t t8;
+    uintptr_t t9;
+    t1 = self->f_34;
     *out_eax = t1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(FsKeyLayoutMenu_OnDrawPrimitive((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, t1, 3u, 1u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x18u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (uint32_t)(XI_AT(-24) FsKeyLayoutMenu_OnDrawPrimitive((struct o_10196a90_0 *)self, 2u, t1, 3u, 1u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_edi, out_edx));
     t3 = (*out_edx);
-    t4 = xi_ld32(self + (56));
-    t5 = (uint32_t)(uintptr_t)(FsKeyLayoutMenu_OnDrawPrimitive((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 5u, t4, 6u, 4u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x18u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)));
-    t6 = xi_ld32(self + (44));
+    t4 = self->f_38;
+    t5 = (uint32_t)(XI_AT(-24) FsKeyLayoutMenu_OnDrawPrimitive((struct o_10196a90_0 *)self, 5u, t4, 6u, 4u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_edi, out_edx));
+    t6 = self->f_2c;
     *out_edx = t6;
-    (FsWindowConfigMenu_OnDrawPrimitive((unsigned char *)(uintptr_t)(uintptr_t)(self), t6, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_sp0_src - 0xcu), &pnx_callee_edi), 0u);
-    t7 = (*out_edx);
-    t8 = xi_ld32(self + (48));
+    (XI_AT(-12) FsWindowConfigMenu_OnDrawPrimitive((struct o_10199630_0 *)self, t6, reg_ebp, reg_ebx, reg_edi, (uint32_t)(*out_edx), reg_esi, 0u, &pnx_callee_edi));
+    t7 = (uint32_t)(*out_edx);
+    t8 = self->f_30;
     *out_eax = t8;
     *out_edx = t7;
-    t9 = (uint32_t)(uintptr_t)(FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t8, 0xfu, 0x10u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)));
+    t9 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t8, 0xfu, 0x10u, (*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_edi, out_edx));
     t10 = (*out_edx);
     *out_edx = t10;
     return t9;
-    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsWindowConfigMenuSubA_OnDrawPrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) FsWindowConfigMenuSubA_OnDrawPrimitive((struct o_10199310_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

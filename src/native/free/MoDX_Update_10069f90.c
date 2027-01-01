@@ -3,22 +3,25 @@
 #include "MoDX_Update_10069f90.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-void MoDX_Update(struct o_10069f90_0 *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t MoDX_Update(struct o_10069f90_0 *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
     double d3;
     double d4;
     double d5;
-    double d6;
+    double d7;
     uintptr_t eax;
     uintptr_t t1;
     uint32_t t2;
-    t1 = XI_CALL_AT(0, (uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
-    if ((uint32_t)t1 >= (uint32_t)self->f_ea8)
-    {
-        eax = t1;
-    }
-    else
+    uintptr_t t6;
+    double x0;
+    t1 = XI_CALL_AT(-16, (uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    eax = t1;
+    if ((uint32_t)eax < (uint32_t)self->f_ea8)
     {
         self->f_ea8 = 0u;
         eax = 0x10u;
@@ -31,11 +34,15 @@ void MoDX_Update(struct o_10069f90_0 *self, double *pnx_st, unsigned *pnx_top, u
     self->f_eb0 = (float)((float)d4);
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_eac) * ((double)g_10329ce8)) + self->f_eb4);
     self->f_eb4 = (double)d5;
-    CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
-    d6 = xi_fpop(pnx_st, pnx_top);
-    self->f_eb0 = (float)((float)d6);
-    return;
+    t6 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, pnx_fcw);
+    d7 = xi_fpop(pnx_st, pnx_top);
+    eax = t6;
+    x0 = d7;
+    self->f_eb0 = (float)((float)x0);
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MoDX_Update(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a1) MoDX_Update((struct o_10069f90_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define MoDX_Update(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a1) MoDX_Update((struct o_10069f90_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

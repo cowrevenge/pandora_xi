@@ -39,7 +39,7 @@ uint32_t CTkEquip_CTkEquip_MakeListWorld(struct o_10130d30_0 *self, struct o_100
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uint32_t t9;
     if (arg2->f_14d0 == 0)
@@ -103,7 +103,7 @@ L_10130d9f:;
     return 0x80804020u;
 L_10130dbe:;
     t6 = self->f_c;
-    t7 = (((uint32_t)eax) & 0xffff0000u) | self->f_8;
+    t7 = (((uint32_t)eax) & 0xffff0000u) | self->f_8_2;
     t8 = ((uint32_t)ecx & 0xffffff00u) | arg1->f_2;
     *out_edx = t6;
     t9 = ((uint32_t)CTkInspect_CTkInspect_do_GetSlotForEntry(-24, 0x0u, g_105781b8, t8, t7, t6, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, t6, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));

@@ -17,7 +17,7 @@ extern uintptr_t RecvGroupAttr_shared_step(uintptr_t, uintptr_t, uintptr_t, uint
 void gc_call_helper_indirect(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    *out_eax = ((uint32_t)RecvGroupAttr_shared_step(-4, 0u, (uint32_t)(*out_eax), 0u, 0u, 0u, 0u));
+    *out_eax = ((uint32_t)RecvGroupAttr_shared_step(-4, 0u, (*out_eax), 0u, 0u, 0u, 0u));
     *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
     return;
 }

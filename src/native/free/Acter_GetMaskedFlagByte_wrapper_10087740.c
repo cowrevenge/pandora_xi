@@ -3,7 +3,7 @@
 #include "Acter_GetMaskedFlagByte_wrapper_10087740.h"
 #include "Acter_GetMaskedFlagByte_10087660.h"
 
-uint32_t Acter_GetMaskedFlagByte_wrapper(uint32_t eax, uintptr_t *out_eax)
+uintptr_t Acter_GetMaskedFlagByte_wrapper(uint32_t eax, uintptr_t *out_eax)
 {
     Acter_GetMaskedFlagByte(out_eax);
     uintptr_t ecx = g_1048080c;
@@ -14,4 +14,4 @@ uint32_t Acter_GetMaskedFlagByte_wrapper(uint32_t eax, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Acter_GetMaskedFlagByte_wrapper(a0, a1) Acter_GetMaskedFlagByte_wrapper((a0), (uintptr_t *)(uintptr_t)(a1))
+#define Acter_GetMaskedFlagByte_wrapper(a0, a1) ((uint32_t)(uintptr_t)Acter_GetMaskedFlagByte_wrapper((a0), (uintptr_t *)(uintptr_t)(a1)))

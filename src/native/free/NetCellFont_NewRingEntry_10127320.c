@@ -1,53 +1,92 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10127320.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10127320 */
+#define XI_TYPED
 #include "NetCellFont_NewRingEntry_10127320.h"
 
-void NetCellFont_NewRingEntry(uint32_t param_1, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_edx)
+void NetCellFont_NewRingEntry(struct o_10127320_0 *param_1, uintptr_t in_ecx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-*out_edx = in_ecx;
-*out_edx = (uint32_t)(param_1);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    int iVar3;
-    short sVar4;
-    int iVar5;
-    uint32_t puVar6;
-    iVar5 = (int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (22)) + -1;
-      if (iVar5 < 0) {
-        iVar5 = 99;
-      }
-      iVar1 = iVar5 * 0x800 + 0x20 + param_1;
-      if (((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (20)) == iVar5) && (((int16_t)(0x32) < (int16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (26)))))) {
-        iVar2 = iVar1;
-        iVar3 = iVar5;
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (12)) == (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (12))) {
-          do {
-            xi_st16(XI_PTR(unsigned char *, param_1) + (26), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (26)) + -1));
-            iVar3 = iVar3 + -1;
-            if (iVar3 < 0) {
-              iVar3 = 99;
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    uint32_t esi;
+    uintptr_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    if (((int32_t)(((uint32_t)((int16_t)param_1->f_16)) - 1u)) >= 0)
+    {
+        esi = ((uint32_t)((int16_t)param_1->f_16)) - 1u;
+    }
+    else
+    {
+        esi = 0x63u;
+    }
+    t1 = (uintptr_t)(&param_1->a_20[(int32_t)esi]);
+    if (((uint32_t)((int16_t)param_1->f_14)) != esi)
+    {
+        eax = t1;
+    }
+    else
+    {
+        eax = t1;
+        ecx = esi;
+        edi = t1;
+        t2 = param_1->f_1a;
+        if (((int16_t)t2) > 50)
+        {
+            if (((struct o_10127320_v6 *)edi)->f_c != ((struct o_10127320_v6 *)eax)->f_c)
+            {
+                goto L_10127376;
             }
-            iVar2 = iVar3 * 0x800 + 0x20 + param_1;
-          } while ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (12)) == (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar3 * 0x800 + 0x2c + param_1)));
+        L_10127356:;
+            t3 = param_1->f_1a;
+            param_1->f_1a = (uint16_t)((uint16_t)(t3 - 1u));
+            if (((int32_t)(ecx - 1u)) >= 0)
+            {
+                ecx = ecx - 1u;
+            }
+            else
+            {
+                ecx = 0x63u;
+            }
+            if (((struct o_10127320_v6 *)edi)->f_c == param_1->a_20[(int32_t)ecx].f_c)
+            {
+                goto L_10127356;
+            }
+            eax = (uintptr_t)(&param_1->a_20[(int32_t)ecx]);
+        L_10127376:;
+            param_1->f_14 = (uint16_t)((uint16_t)ecx);
+            t4 = ((struct o_100057d0_v234 *)eax)->f_c;
+            param_1->f_4 = t4;
         }
-        xi_st16(XI_PTR(unsigned char *, param_1) + (20), (uint16_t)((short)iVar3));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, iVar2) + (12))));
-      }
-      sVar4 = (short)iVar5;
-      xi_st16(XI_PTR(unsigned char *, param_1) + (22), (uint16_t)(sVar4));
-      if ((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (26)) == 0) {
-        xi_st16(XI_PTR(unsigned char *, param_1) + (20), (uint16_t)(sVar4));
-      }
-      xi_st16(XI_PTR(unsigned char *, param_1) + (26), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (26)) + 1));
-      puVar6 = (uint32_t)(sVar4 * 0x800 + 0x20 + param_1);
-      for (iVar5 = 0x200; iVar5 != 0; iVar5 = iVar5 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar6) + (0), (uint32_t)(0));
-        puVar6 = puVar6 + 4u * (uint32_t)(1);
-      }
-      *out_eax = (uint32_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (22)) * 0x800 + 0x20 + param_1); return;
-/* COW_LIFTED END */
+    }
+    t5 = param_1->f_1a;
+    param_1->f_16 = (uint16_t)((uint16_t)esi);
+    if (((uint16_t)t5) != 0u)
+    {
+        eax = ((uint32_t)eax & 0xffff0000u) | t5;
+    }
+    else
+    {
+        eax = ((uint32_t)eax & 0xffff0000u) | t5;
+        param_1->f_14 = (uint16_t)((uint16_t)esi);
+    }
+    param_1->f_1a = (uint16_t)((uint16_t)(((uint32_t)eax) + 1u));
+    edi = (uintptr_t)(&param_1->a_20[(int32_t)((uint32_t)((int16_t)esi))]);
+    eax = 0u;
+    ecx = 0x200u;
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    *out_edx = (uintptr_t)param_1;
+    {
+        *out_eax = (uintptr_t)(&param_1->a_20[(int32_t)((uint32_t)((int16_t)param_1->f_16))]);
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_NewRingEntry(a0, a1, a2, a3) NetCellFont_NewRingEntry((struct o_10127320_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

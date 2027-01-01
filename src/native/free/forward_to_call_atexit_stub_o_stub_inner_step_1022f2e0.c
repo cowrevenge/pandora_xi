@@ -14,28 +14,51 @@
 extern void forward_do_Clear(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define forward_do_Clear(sp, ...) (forward_do_Clear)(__VA_ARGS__)
 #endif
-void forward_to_call_atexit_stub_o_stub_inner_step(uint32_t in_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t forward_to_call_atexit_stub_o_stub_inner_step(uint32_t in_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uintptr_t)(&g_10668380);
-    uintptr_t this;
-    uint32_t iVar1;
-    this = (uintptr_t)(&g_10668380);
-    iVar1 = 0xb;
-    do
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ecx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in0_esi = (uint32_t)(*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uintptr_t eax;
+    uint32_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    eax = in_eax;
+    edx = in_edx;
+    esi = (uintptr_t)(&g_10668380);
+    edi = 0xbu;
+L_1022f2ec:;
+    reg_eax = eax;
+    *out_edx = edx;
     {
-        (forward_do_Clear(-12, (uintptr_t)((struct o_1022d620_v1 *)this), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
-        this = (uintptr_t)((((struct o_1022d620_v1 *)this) + (1)));
-        iVar1 = iVar1 + (-1);
+        pnx_callee_eax = reg_eax;
+        t1 = (forward_do_Clear(-12, (uintptr_t)((struct o_1022d620_v10 *)esi), (uint32_t)(*out_esi), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
-    while (iVar1 != 0);
-    return;
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    if (edi != 1u)
+    {
+        esi = (uintptr_t)((((struct o_1022d620_v10 *)esi) + (1)));
+        edi = edi - 1u;
+        goto L_1022f2ec;
+    }
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    return eax;
 }
 
 #undef forward_do_Clear
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define forward_to_call_atexit_stub_o_stub_inner_step(a0, a1, a2, a3) (XI_SP(a1) forward_to_call_atexit_stub_o_stub_inner_step((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define forward_to_call_atexit_stub_o_stub_inner_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) forward_to_call_atexit_stub_o_stub_inner_step((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

@@ -7,25 +7,25 @@
 
 uint32_t YmScheduler_fn_1001dc30(struct YmScheduler *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edi = 0u;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-;
+
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x31u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    Util_Copy16Bytes(XI_CAST(unsigned char *, in_edx), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(uintptr_t)(self + 0x31u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)(self) + 0x31u));
+    Util_Copy16Bytes(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(uintptr_t)(self) + 0x31u, in_edx, &reg_ecx, out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    t1 = (TexMgr_FindByName((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    { pnx_callee_eax = (*out_eax); reg_ecx = (XI_GLOBAL(uint32_t, 0x1047b970u)); t1 = (TexMgr_FindByName((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, 0u, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax); }
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -39,8 +39,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x14u;
-        t3 = (CMoBpRes_find_texture_by_name_shared_step(XI_PTRP(unsigned char *, self), eax, eax, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx), 0u);
+        t3 = CMoBpRes_find_texture_by_name_shared_step(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), eax, (*out_eax), reg_edi, 0u, (pnx_sp0_src - 0x1cu), &reg_ecx);
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

@@ -6,17 +6,29 @@
 
 void CTkHelp_OnZoneChange(uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
-*out_ecx = (XI_GLOBAL(uint32_t, 0x105781fcu));
+    uint32_t in0_ecx = (*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (CTkHelp_OnZoneChange_call_helper_helper((*out_eax), (pnx_sp0_src - 0x8u), &pnx_callee_ecx, out_edx), 0u);
-      *out_eax = (KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, (in_esi + 32u)), 0xffffffff), 0u);
-      return;
-/* COW_LIFTED END */
+    *out_edx = in_edx;
+    { *out_ecx = (XI_GLOBAL(uint32_t, 0x105781fcu)); CTkHelp_OnZoneChange_call_helper_helper((*out_eax), (pnx_sp0_src - 0x8u), out_ecx, out_edx); t1 = 0u; }
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_eax = eax;
+    *out_edx = edx;
+    t3 = KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, self + 0x20u), 0xffffffffu);
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    *out_esi = in_esi;
+    *out_edx = edx;
+    { *out_eax = eax; return; }
 }

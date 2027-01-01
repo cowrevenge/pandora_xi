@@ -1,67 +1,75 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10262470 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10262470.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBasePin_ctor_10262470.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CMediaType_ctor_1026a150.h"
 #include "CUnknown_ctor_102659d0.h"
 #include "wide_string_length_102661a0.h"
 
-uintptr_t CBasePin_ctor(struct o_10262470_0 *self, uint32_t arg0, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, struct o_10001e70_v183 *arg4, uint32_t arg5)
+uint32_t CBasePin_ctor(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg4, uint32_t arg5, uint32_t pnx_sp0_src)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    (void)arg3;
-    (CUnknown_ctor((struct o_1022ed00_0 *)self, arg0, 0u, 0u, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
-    self->f_1c = arg5;
-    self->f_14 = 0u;
-    self->f_18 = 0u;
-    self->f_20 = arg2;
-    self->f_24 = (uint8_t)0u;
-    self->f_25 = (uint8_t)0u;
-    self->f_26 = (uint8_t)0u;
-    self->f_28 = arg1;
-    self->f_2c = 0u;
-    self->f_30 = 1u;
-    (CMediaType_ctor((struct o_1026a150_0 *)(&self->f_34), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
-    self->f_80 = 0u;
-    self->f_84 = 0u;
-    self->f_88 = 0xFFFFFFFFu;
-    self->f_8c = 0x7FFFFFFFu;
-    self->f_90 = 0u;
-    self->f_94 = 0x3FF00000u;
-    if (arg4 != 0)
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+(void)arg3;
+
+    (CUnknown_ctor((uint32_t)(uintptr_t)(self), arg0, 0u, 0u, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
+
+    xi_st32(self + (28), (uint32_t)(arg5));
+    xi_st32(self + (20), (uint32_t)(0u));
+    xi_st32(self + (24), (uint32_t)(0u));
+    xi_st32(self + (32), (uint32_t)(arg2));
+    xi_st8(self + (36), (uint8_t)(0u));
+    xi_st8(self + (37), (uint8_t)(0u));
+    xi_st8(self + (38), (uint8_t)(0u));
+    xi_st32(self + (40), (uint32_t)(arg1));
+    xi_st32(self + (44), (uint32_t)(0u));
+    xi_st32(self + (48), (uint32_t)(1u));
+
+    (CMediaType_ctor((uint32_t)(uintptr_t)(self + 0x34u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+
+    xi_st32(self + (128), (uint32_t)(0u));
+    xi_st32(self + (132), (uint32_t)(0u));
+    xi_st32(self + (136), (uint32_t)(0xFFFFFFFFu));
+    xi_st32(self + (140), (uint32_t)(0x7FFFFFFFu));
+    xi_st32(self + (144), (uint32_t)(0u));
+    xi_st32(self + (148), (uint32_t)(0x3FF00000u));
+
+    if (arg4 != 0u)
     {
-        uint32_t n = (wide_string_length((uint16_t *)arg4), 0u);
+        uint32_t n = (wide_string_length(arg4), 0u);
         n = n + 1u;
-        uintptr_t size = n + n;
-        uintptr_t dst = (uintptr_t)((struct o_10001e70_v183 *)(XI_AT(-40) Allocator_Generic(XI_ROOM(size), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)));
-        self->f_14 = dst;
-        if (dst != 0)
+
+        uint32_t size = n + n;
+        uint32_t dst = Allocator_Generic(size, (pnx_sp0_src - 0x28u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+
+        xi_st32(self + (20), (uint32_t)(dst));
+
+        if (dst != 0u)
         {
-            uintptr_t src = (uintptr_t)arg4;
-            uint32_t cnt = (uint32_t)size >> 2u;
+            uint32_t src = arg4;
+            uint32_t cnt = size >> 2u;
+
             while (cnt != 0u)
             {
-                *((uint32_t *)dst) = *((uint32_t *)src);
-                dst = (uint32_t)dst + (4u);
-                src = (uint32_t)src + (4u);
+                xi_st32(XI_PTR(unsigned char *, dst) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, src) + (0))));
+                dst += 4u;
+                src += 4u;
                 --cnt;
             }
-            cnt = (uint32_t)size & 3u;
+
+            cnt = size & 3u;
             while (cnt != 0u)
             {
-                *((uint8_t *)dst) = (uint8_t)(*((uint8_t *)src));
-                dst = (uint32_t)dst + (1u);
-                src = (uint32_t)src + (1u);
+                xi_st8(XI_PTR(unsigned char *, dst) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, src) + (0))));
+                dst += 1u;
+                src += 1u;
                 --cnt;
             }
         }
     }
-    return (uintptr_t)self;
+
+    return (uint32_t)(uintptr_t)(self);
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_ctor(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a7) CBasePin_ctor((struct o_10262470_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10001e70_v183 *)(uintptr_t)(a5), (a6))))

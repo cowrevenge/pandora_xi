@@ -4,14 +4,14 @@
 #include "FDtHist_wraps_LinkedText_shared_step_101115b0.h"
 #include "FDtSubSlot_fn_10110b00_10110b00.h"
 
-uintptr_t FDtHist_wraps_LinkedText(struct o_1010d560_v2 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t FDtHist_wraps_LinkedText(struct o_1010d560_v3 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     struct o_10110b00_0 *eax;
-    struct o_10063b80_v86 *ecx;
-    uint32_t edx;
+    struct o_10063b80_v85 *ecx;
+    uintptr_t edx;
     struct o_10110b00_0 *t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     if (arg1 == 0u)
     {
@@ -19,7 +19,7 @@ uintptr_t FDtHist_wraps_LinkedText(struct o_1010d560_v2 *self, uint32_t arg1, ui
     }
     *out_edx = in_edx;
     t1 = (FDtHist_wraps_LinkedText_shared_step((struct o_101115b0_0 *)self, arg1, &pnx_callee_eax), ((struct o_10110b00_0 *)pnx_callee_eax));
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     if (t1 == 0)
     {
         goto L_10111679;
@@ -37,8 +37,8 @@ L_1011166c:;
     return ecx->f_4;
 L_10111679:;
     return 0u;
-    return (uintptr_t)(eax);
+    return (uintptr_t)((uintptr_t)(eax));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHist_wraps_LinkedText(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FDtHist_wraps_LinkedText((struct o_1010d560_v2 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define FDtHist_wraps_LinkedText(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FDtHist_wraps_LinkedText((struct o_1010d560_v3 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

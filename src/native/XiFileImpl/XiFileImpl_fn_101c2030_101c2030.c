@@ -17,8 +17,13 @@ extern uintptr_t TextInputFiles_GetFileSizeByName(uintptr_t, uintptr_t, uintptr_
 void XiFileImpl_fn_101c2030(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    *out_eax = param_1;
-    *out_eax = TextInputFiles_GetFileSizeByName(-16, (uintptr_t)((struct o_101c2030_3 *)(*out_ecx)), (*out_eax), 36u, 1u, 0u, 0u, 0u, 0u, out_eax, out_edx);
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    struct o_101c2030_3 *in0_ecx = ((struct o_101c2030_3 *)(*out_ecx));
+    struct o_101c2030_3 *self = in0_ecx;
+    ((uint32_t)TextInputFiles_GetFileSizeByName(-16, (uintptr_t)self, param_1, 0x24u, 1u, 0u, reg_ebp, reg_edi, reg_esi, &pnx_callee_eax, out_edx));
     return;
 }
 

@@ -1,22 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10214610.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10214610 */
+#define XI_TYPED
 #include "menu_do_doKeydown_inner_step_c_10214610.h"
 #include "menu_do_C_10214760.h"
 
-void menu_do_doKeydown_inner_step_c(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
+void menu_do_doKeydown_inner_step_c(struct o_102145c0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_edx = 0u;
-*out_esi = 0u;
-*out_esi = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0x88 + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (324)) * 4));
-      (menu_do_C(XI_CAST(unsigned char *, param_2), param_3, (uint32_t)(uintptr_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (364)) + (uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (362)) +
-                   (uint32_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (26)) + (int)(int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (22))), in_eax, (*out_edx), (pnx_sp0_src - 0x14u)), 0u);
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_100013c0_t3 l_c;
+#endif
+    uint32_t reg_eax = in_eax;
+    uint32_t in0_esi = (uint32_t)(*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t t1;
+    t1 = ((param_1->f_16a + param_1->f_16c) + param_1->a_88[(int32_t)((uint32_t)param_1->f_144)]->f_1a) + ((uint32_t)((int16_t)param_1->a_88[(int32_t)((uint32_t)param_1->f_144)]->f_16));
+    {
+        l_c.f_0 = param_3;
+        (XI_AT(-20) menu_do_C((struct o_10214760_0 *)param_1, param_2, t1, reg_eax, (*out_edx)));
+    }
+    *out_esi = in_esi;
+    return;
 }
+
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_do_doKeydown_inner_step_c(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) menu_do_doKeydown_inner_step_c((struct o_102145c0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

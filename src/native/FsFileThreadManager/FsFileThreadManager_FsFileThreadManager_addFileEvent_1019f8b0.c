@@ -20,11 +20,13 @@ uint32_t FsFileThreadManager_FsFileThreadManager_addFileEvent(struct o_1019f8b0_
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_esi = 0u;
     uint32_t eax;
     uint32_t ebx;
     uintptr_t edx;
-    uintptr_t esi;
+    uint32_t esi;
     struct o_1019f8b0_v0 *t1;
     uint32_t t10;
     uintptr_t t11;
@@ -48,7 +50,12 @@ uint32_t FsFileThreadManager_FsFileThreadManager_addFileEvent(struct o_1019f8b0_
     edx = t3;
     ebx = 0u;
 L_1019f8ce:;
-    t4 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        reg_ecx = (uintptr_t)self->f_8;
+        *out_edx = edx;
+        t4 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &reg_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
     t5 = (*out_edx);
     if (((int32_t)t4) < 0)
     {
@@ -57,7 +64,11 @@ L_1019f8ce:;
         goto L_1019f917;
     }
     edx = t5;
-    t6 = ((XI_AT(-24) FsFileThreadSync_mainSleep((uintptr_t)self->f_8, 0x3e8u, esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_edx = edx;
+        t6 = ((XI_AT(-24) FsFileThreadSync_mainSleep((uintptr_t)self->f_8, 0x3e8u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    }
     t7 = (*out_edx);
     if (((int32_t)t6) < 0)
     {
@@ -82,7 +93,12 @@ L_1019f8ce:;
     edx = t9;
     esi = t8;
 L_1019f90b:;
-    t10 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        reg_ecx = (uintptr_t)self->f_8;
+        *out_edx = edx;
+        t10 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &reg_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
     t11 = (*out_edx);
     if (((int32_t)t10) >= 0)
     {
@@ -96,8 +112,7 @@ L_1019f917:;
     return 0xffffffffu;
 L_1019f921:;
     *out_edx = edx;
-    return (uint32_t)esi;
-    return eax;
+    return esi;
 }
 
 #undef FsFileQueue_addFileEvent

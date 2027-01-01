@@ -1,66 +1,69 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024c190.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1024c190 */
+#define XI_TYPED
 #include "sound_thread_proc_inner_step_inner_step_1024c190.h"
 
-void sound_thread_proc_inner_step_inner_step(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void sound_thread_proc_inner_step_inner_step(uintptr_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    if ((XI_GLOBAL(uint32_t, 0x106690c4u)) == (XI_GLOBAL(uint32_t, 0x106690f0u)))
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    if (g_106690c4 == g_106690f0)
     {
-        esi = (XI_GLOBAL(uint32_t, 0x106690f0u));
+        esi = g_106690f0;
     }
     else
     {
-        esi = (XI_GLOBAL(uint32_t, 0x106690f0u));
-        edi = (XI_GLOBAL(uint32_t, 0x106690c4u));
-        ecx = (XI_GLOBAL(uint32_t, 0x106690e8u));
+        esi = g_106690f0;
+        edi = g_106690c4;
+        ecx = g_106690e8;
         edx = in_edx;
-L_1024c1a8: ;
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (0)) < 14)
+    L_1024c1a8:;
+        if (((int32_t)((struct o_1024b850_v18 *)esi)->f_0) < 14)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+            eax = ((struct o_1024b850_v18 *)esi)->f_0;
             *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10388c18u + eax * 4u))), (uint32_t)(uintptr_t)(esi + 4u), edx, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi + 4u));
+            XI_CALL_AT(-8, (uintptr_t)g_10388c18[(int32_t)((uint32_t)eax)], 0x12u, (uintptr_t)0u, (uintptr_t)(&((struct o_1024b850_v18 *)esi)->f_4), (uintptr_t)0u, 1u, (uintptr_t)(&((struct o_1024b850_v18 *)esi)->f_4));
             t1 = (*out_edx);
-            ecx = (XI_GLOBAL(uint32_t, 0x106690e8u));
+            ecx = g_106690e8;
             edx = t1;
         }
-        if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == 7u)
+        if (((struct o_1024b850_v18 *)esi)->f_0 == 7u)
         {
-            if (esi + 0x120u < ecx + 0x2000u)
+            if ((uintptr_t)((((struct o_1024b850_v18 *)esi) + (9))) < (uintptr_t)(&((struct o_1024c190_v11 *)ecx)->p_2000))
             {
-                esi = esi + 0x120u;
+                esi = (uintptr_t)((((struct o_1024b850_v18 *)esi) + (9)));
             }
             else
             {
-                esi = esi + 0x120u;
-                esi = esi - 0x2000u;
+                esi = (uintptr_t)((((struct o_1024b850_v18 *)esi) + (9)));
+                esi = (uint32_t)esi - 0x2000u;
             }
         }
         else
         {
-            if (esi + 0x20u < ecx + 0x2000u)
+            if ((uintptr_t)((((struct o_1024b850_v18 *)esi) + (1))) < (uintptr_t)(&((struct o_1024c190_v11 *)ecx)->p_2000))
             {
-                edx = ecx + 0x2000u;
-                esi = esi + 0x20u;
+                edx = (uintptr_t)(&((struct o_1024c190_v11 *)ecx)->p_2000);
+                esi = (uintptr_t)((((struct o_1024b850_v18 *)esi) + (1)));
             }
             else
             {
-                edx = ecx + 0x2000u;
-                esi = ecx;
+                edx = (uintptr_t)(&((struct o_1024c190_v11 *)ecx)->p_2000);
+                esi = (uintptr_t)((struct o_1024c190_v11 *)ecx);
             }
         }
-        if (edi != esi) goto L_1024c1a8;
+        if (edi != esi)
+        {
+            goto L_1024c1a8;
+        }
     }
-    XI_GLOBAL(uint32_t, 0x106690f0u) = (uint32_t)(esi);
-;
+    g_106690f0 = esi;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sound_thread_proc_inner_step_inner_step(a0, a1, a2) (XI_SP(a1) sound_thread_proc_inner_step_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

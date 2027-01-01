@@ -6,24 +6,32 @@
 #include "sqmdModel_GetItemName_wrapper_b_10279b80.h"
 #include "sqskSkeletonGetNode_1027c9a0.h"
 
-uintptr_t sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(void *self, struct o_1028d4b0_1 *arg1, uintptr_t *arg3, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(void *self, struct o_1028d4b0_1 *arg1, struct o_10004ed0_0 *arg3, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+#endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ebp;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    struct o_1028d4b0_v24 *esi;
+    struct o_1028d4b0_v27 *esi;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_1028d4b0_v24 *t4;
+    struct o_1028d4b0_v27 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -37,7 +45,10 @@ uintptr_t sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(void *self
     ebp = arg_0x8;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    ((XI_AT(-28) sqmdModelGetObjectByIndex_wrapper((struct o_10279850_0 *)arg1, ebp, out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        ((XI_AT(-28) sqmdModelGetObjectByIndex_wrapper((struct o_10279850_0 *)arg1, ebp, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t1 = (*out_ecx);
     t2 = (*out_edx);
     t3 = arg1->f_44;
@@ -54,7 +65,10 @@ L_1028d4dc:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = ((XI_AT(-28) SqmdModel_GetItemKind2((struct o_10279850_0 *)arg1, edi, out_eax, out_ecx, out_edx)), ((struct o_1028d4b0_v24 *)(*out_eax)));
+    {
+        pnx_callee_eax = (*out_eax);
+        t4 = ((XI_AT(-28) SqmdModel_GetItemKind2((struct o_10279850_0 *)arg1, edi, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_1028d4b0_v27 *)pnx_callee_eax));
+    }
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4->f_0 != 0xb0001u)
@@ -75,7 +89,13 @@ L_1028d4dc:;
 L_1028d4f9:;
     *out_eax = eax;
     *out_edx = edx;
-    t7 = ((XI_AT(-16) sqskSkeletonGetNode((struct o_1027c9a0_0 *)esi, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
+    {
+        l_10.f_0 = in_edi;
+        l_c.f_0 = in_esi;
+        l_8.f_0 = in_ebp;
+        pnx_callee_eax = (*out_eax);
+        t7 = ((XI_AT(-28) sqskSkeletonGetNode((struct o_1027c9a0_0 *)esi, edi, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    }
     t8 = (*out_edx);
     if (t7 + 0x24u == (uintptr_t)arg1->f_50[(int32_t)((uint32_t)ebp)])
     {
@@ -94,7 +114,7 @@ L_1028d516:;
     edi = arg_0x8;
 L_1028d51a:;
     t11 = arg1->f_44;
-    arg_0x8 = (uint32_t)((uint32_t)edi + 1u);
+    arg_0x8 = (uint32_t)edi + 1u;
     if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)t11))
     {
         eax = t11;
@@ -105,12 +125,18 @@ L_1028d526:;
     return 0u;
 L_1028d52d:;
     t9 = arg_0x8;
-    *arg3 = edi;
+    arg3->f_0 = edi;
     *out_eax = t9;
-    t10 = ((XI_AT(-28) sqmdModel_GetItemName_wrapper_b((uintptr_t)arg1, t9, (uintptr_t)esi, out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t10 = (sqmdModel_GetItemName_wrapper_b((uintptr_t)arg1, t9, reg_esi, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    }
     return t10;
-    return eax;
 }
 
+#undef l_10
+#undef l_8
+#undef l_c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper((void *)(uintptr_t)(a0), (struct o_1028d4b0_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper((void *)(uintptr_t)(a0), (struct o_1028d4b0_1 *)(uintptr_t)(a1), (struct o_10004ed0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

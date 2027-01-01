@@ -17,6 +17,10 @@ extern uintptr_t TargetMenuSubB_do_IsTypeOne(uintptr_t, uintptr_t, uintptr_t, ui
 void TargetMenuSubB_get_second_text_raw(uint32_t pnx_entry, struct o_10154d00_1 *self, uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
     uint32_t eax;
     uint32_t edx;
     uintptr_t t1;
@@ -41,26 +45,33 @@ void TargetMenuSubB_get_second_text_raw(uint32_t pnx_entry, struct o_10154d00_1 
         default:
             break;
     }
-E_10154d00:;
-    if (self->a_4[0] != 0)
+    if (self->f_4 != 0)
     {
         goto L_10154d0c;
     }
 E_10154d07:;
-    (void)XI_CALL_AT(0, (uintptr_t)self->f_0->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self->f_0, (uintptr_t)self, (uintptr_t)in_edx);
-    return;
+    {
+        *out_eax = XI_CALL_AT(0, (uintptr_t)self->f_0->f_14, 0x17u, (uintptr_t)self->f_0, (uintptr_t)self, (uintptr_t)in_edx, 4u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4);
+        return;
+    }
 L_10154d0c:;
 E_10154d0c:;
-    t1 = self->a_4[5];
+    t1 = self->f_18;
     *out_eax = arg2;
     *out_edx = arg3;
-    t2 = ((uint32_t)TargetMenuSubB_do_IsTypeOne(-24, arg4, t1, arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, out_ecx, out_edx));
+    {
+        *out_ecx = arg1;
+        t2 = ((uint32_t)TargetMenuSubB_do_IsTypeOne(-24, arg4, t1, arg1, arg2, arg3, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, out_ecx, out_edx));
+    }
     t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;
 E_10154d29:;
     *out_edx = edx;
-    return;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
 
 #undef TargetMenuSubB_do_IsTypeOne

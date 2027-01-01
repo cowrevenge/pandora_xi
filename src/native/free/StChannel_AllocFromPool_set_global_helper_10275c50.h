@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void StChannel_AllocFromPool_set_global_helper(uint32_t param_1);
+uint32_t StChannel_AllocFromPool_set_global_helper(uint32_t param_1);

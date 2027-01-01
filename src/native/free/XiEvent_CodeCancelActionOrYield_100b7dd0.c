@@ -1,24 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b7dd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b7dd0 */
+#define XI_TYPED
 #include "XiEvent_CodeCancelActionOrYield_100b7dd0.h"
 #include "XiAtelBuff_TurnCancel_1008af20.h"
 
-void XiEvent_CodeCancelActionOrYield(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiEvent_CodeCancelActionOrYield(struct o_100b7520_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2))))) != 0) {
-        if ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (300)) >> 1 & 1) != 0) {
-          xi_st8(XI_PTR(unsigned char *, param_1) + (602), (uint8_t)(1));
-          return;
-        }
-        (XiAtelBuff_TurnCancel((*out_ecx), in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      }
-      xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 1));
-      return;
-/* COW_LIFTED END */
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    if (g_10480af0.a_0[param_1->f_2_2] == 0)
+    {
+        goto L_100b7dff;
+    }
+    eax = param_1->f_2_2;
+    ecx = g_10480af0.a_0[param_1->f_2_2];
+    if (!(((uint32_t)((struct o_10077cf0_v12 *)ecx)->f_12c >> 1u) & 1u))
+    {
+        edx = (uint32_t)((struct o_10077cf0_v12 *)ecx)->f_12c >> 1u;
+        goto L_100b7dfa;
+    }
+    param_1->f_25a = (uint8_t)1u;
+    reg_esi = in_esi;
+    return;
+L_100b7dfa:;
+    XiAtelBuff_TurnCancel((struct o_1008af20_0 *)ecx, reg_eax, out_ecx, out_edx);
+L_100b7dff:;
+    t1 = param_1->f_256;
+    param_1->f_256 = (uint16_t)((uint16_t)(t1 + 1u));
+    reg_esi = in_esi;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeCancelActionOrYield(a0, a1, a2, a3) XiEvent_CodeCancelActionOrYield((struct o_100b7520_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

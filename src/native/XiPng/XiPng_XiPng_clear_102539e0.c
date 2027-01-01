@@ -4,7 +4,7 @@
 
 void XiPng_XiPng_clear(struct o_102539e0_0 *param_1)
 {
-    param_1->a_0[0].f_4 = 0;
+    param_1->f_4 = 0;
     param_1->f_204 = 0;
     param_1->f_208 = 0;
     return;

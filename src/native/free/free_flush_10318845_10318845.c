@@ -18,16 +18,17 @@ uintptr_t free_flush_10318845(uint32_t pnx_entry, struct o_10318845_1 *arg1, uin
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
-    uintptr_t ebx = in_ebx;
+    uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
@@ -44,84 +45,84 @@ uintptr_t free_flush_10318845(uint32_t pnx_entry, struct o_10318845_1 *arg1, uin
             ecx = (*out_ecx);
             in_edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1031885b;
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
             in_edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10318861;
         case 3:
             eax = (*out_eax);
             ecx = (*out_ecx);
             in_edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1031886c;
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10318876;
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1031887d;
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10318884;
         case 7:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1031888b;
         case 8:
             eax = (*out_eax);
@@ -129,17 +130,16 @@ uintptr_t free_flush_10318845(uint32_t pnx_entry, struct o_10318845_1 *arg1, uin
             edx = (*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10318892;
         default:
             break;
     }
-E_10318845:;
     t1 = arg1->f_c;
     if (((uint32_t)t1 & 3u) != 2u)
     {
@@ -171,7 +171,7 @@ E_10318845:;
             E_1031886c:;
                 t2 = arg1->f_10;
                 *out_eax = eax;
-                t3 = ((uint32_t)free_write_1031981f(-28, ecx, t2, eax, edi, (*out_eax), ebx, edi, in_edx, 0u, out_eax, out_ecx, out_edx));
+                t3 = ((uint32_t)free_write_1031981f(-28, ecx, t2, eax, edi, (*out_eax), (*out_ebx), (*out_edi), in_edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
                 t4 = (uint32_t)(*out_edx);
                 eax = t3;
                 edx = t4;
@@ -210,7 +210,6 @@ E_10318892:;
     *out_edi = in_edi;
     *out_edx = edx;
     return ebx;
-    return eax;
 }
 
 #undef free_write_1031981f

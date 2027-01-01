@@ -16,80 +16,88 @@
 extern uintptr_t CXiActor_SpawnResourceGenerators(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CXiActor_SpawnResourceGenerators(sp, ...) (CXiActor_SpawnResourceGenerators)(__VA_ARGS__)
 #endif
-uintptr_t ActorModelParts_ProcessResidentListEntries(struct o_100d1450_0 *self, struct o_100cfa50_2 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t ActorModelParts_ProcessResidentListEntries(uintptr_t self, struct o_n18073 **arg1, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
-#define a_8 ((uintptr_t *)(uintptr_t)(xi_my + (8)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define a_8 (*(struct o_n17921 *)(uintptr_t)(xi_my + (8)))
 #else
-    uintptr_t l_8;
-    uintptr_t l_4;
-    uintptr_t a_8[32];
-    a_8[0] = arg_0x8;
+    struct o_10010020_4 l_8;
+    struct o_100013c0_t3 l_4;
+    struct o_n17921 a_8;
+    a_8.f_0 = arg_0x8;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
-    uintptr_t edi = in_edi;
+    struct o_100d1450_v38 *edi;
     uintptr_t edx;
-    uintptr_t esi = in_esi;
+    uintptr_t esi;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t *t3;
-    struct o_100d1450_v35 *t4;
+    struct o_100013c0_t3 *t3;
+    struct o_100d1450_v38 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    l_4 = in_esi;
-    if (arg_0x8 != self->f_9ec)
+    l_4.f_0 = in_esi;
+    if (arg_0x8 != ((struct o_100d1450_0 *)self)->f_9ec)
     {
         eax = arg_0x8;
         edx = in_edx;
     }
     else
     {
-        if ((arg1->f_0->f_24 & 0x7fu) != 1u)
+        if (((*arg1)->f_24 & 0x7fu) != 1u)
         {
             eax = (uintptr_t)arg1;
-            edx = arg1->f_0->f_24 & 0x7fu;
+            edx = (*arg1)->f_24 & 0x7fu;
         }
         else
         {
-            edx = arg1->f_0->f_24 & 0x7fu;
-            l_8 = (uintptr_t)arg1;
+            edx = (*arg1)->f_24 & 0x7fu;
+            l_8.f_0 = (uintptr_t)arg1;
             *out_eax = (uintptr_t)arg1;
-            t1 = ((uint32_t)CXiActor_SpawnResourceGenerators(-12, 0x0u, (uintptr_t)self, (uintptr_t)arg1, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            {
+                pnx_callee_eax = (*out_eax);
+                t1 = ((uint32_t)CXiActor_SpawnResourceGenerators(-12, 0x0u, self, (uintptr_t)arg1, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, in_fswx, reg_ebp, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            }
             t2 = (*out_edx);
             eax = t1;
             edx = t2;
         }
-        if (self->f_7e4 != 0)
+        if (((struct o_100d1450_0 *)self)->f_7e4 != 0)
         {
-            esi = (uintptr_t)self->f_7e4;
-            l_8 = in_edi;
+            esi = (uintptr_t)((struct o_100d1450_0 *)self)->f_7e4;
+            l_8.f_0 = in_edi;
         L_100d1483:;
-            t3 = ((struct o_100d1450_v31 *)esi)->f_1c;
-            t4 = ((struct o_100d1450_v31 *)esi)->f_4;
-            t5 = (uintptr_t)((struct o_100d1450_v31 *)esi)->f_1c;
+            t3 = ((struct o_100d1450_v34 *)esi)->f_1c;
+            t4 = ((struct o_100d1450_v34 *)esi)->f_4;
+            t5 = (uintptr_t)((struct o_100d1450_v34 *)esi)->f_1c;
             arg_0x8 = (uintptr_t)t3;
             if (t5 == 0)
             {
                 eax = (uintptr_t)t3;
-                edi = (uintptr_t)t4;
+                edi = t4;
             }
             else
             {
                 eax = (uintptr_t)t3;
-                edi = (uintptr_t)t4;
+                edi = t4;
                 *out_eax = eax;
                 *out_edx = edx;
-                t6 = YmResource_fn_10071060(a_8, edx, out_edx);
+                t6 = YmResource_fn_10071060((struct o_10071060_0 *)(&a_8), (*out_edx), out_edx);
                 t7 = (*out_edx);
                 if (((uint8_t)t6) != 1u)
                 {
@@ -100,24 +108,24 @@ uintptr_t ActorModelParts_ProcessResidentListEntries(struct o_100d1450_0 *self, 
                 {
                     eax = t6;
                     edx = t7;
-                    if (((struct o_100d1450_v31 *)esi)->f_20 != 0u)
+                    if (((struct o_100d1450_v34 *)esi)->f_20 != 0u)
                     {
-                        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100d1450_v31 *)esi)->f_20;
+                        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100d1450_v34 *)esi)->f_20;
                     }
                     else
                     {
-                        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100d1450_v31 *)esi)->f_20;
+                        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100d1450_v34 *)esi)->f_20;
                         *out_edx = edx;
-                        t8 = YmResource_AddRef_wrapper((struct o_1001b7b0_0 *)((struct o_100d1450_v31 *)esi), out_eax, out_edx);
+                        t8 = YmResource_AddRef_wrapper((struct o_1001b7b0_0 *)((struct o_100d1450_v34 *)esi), &pnx_callee_eax, out_edx);
                         t9 = (*out_edx);
                         eax = t8;
                         edx = t9;
                     }
                 }
             }
-            if (((struct o_100d1450_v35 *)edi) != 0)
+            if (edi != 0)
             {
-                esi = (uintptr_t)((struct o_100d1450_v35 *)edi);
+                esi = (uintptr_t)edi;
                 goto L_100d1483;
             }
         }
@@ -132,4 +140,4 @@ uintptr_t ActorModelParts_ProcessResidentListEntries(struct o_100d1450_0 *self, 
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ActorModelParts_ProcessResidentListEntries(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) ActorModelParts_ProcessResidentListEntries((struct o_100d1450_0 *)(uintptr_t)(a0), (struct o_100cfa50_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define ActorModelParts_ProcessResidentListEntries(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) ActorModelParts_ProcessResidentListEntries((uintptr_t)(uintptr_t)(a0), (struct o_n18073 **)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

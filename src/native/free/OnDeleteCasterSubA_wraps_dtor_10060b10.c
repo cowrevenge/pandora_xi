@@ -1,23 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10060b10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10060b10 */
+#define XI_TYPED
 #include "OnDeleteCasterSubA_wraps_dtor_10060b10.h"
 #include "CMoTask_Destructor_100747c0.h"
 #include "YmResource_dtor_1003b5c0.h"
 
-void OnDeleteCasterSubA_wraps_dtor(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t OnDeleteCasterSubA_wraps_dtor(struct o_10060b10_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    xi_st32(self + (0), (uint32_t)(0x1032bbc8u));
-    xi_st32(self + (52), (uint32_t)(0x1032bbacu));
+    XI_ENTER
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    self->f_0 = (uintptr_t)c_1032bbc8;
+    self->f_34 = (uintptr_t)c_1032bbac;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), (*out_edx), (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(XI_AT(-8) YmResource_dtor((struct o_1003b5c0_0 *)(&self->f_34), (*out_edx), out_edx));
     t2 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x4u;
-    *out_edx = t2;
-    CMoTask_Destructor((uint32_t)(uintptr_t)(self), t1, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    eax = t1;
+    edx = t2;
+    reg_esi = in_esi;
+    *out_edx = edx;
+    {
+        *out_edx = edx;
+        return (XI_AT(0) CMoTask_Destructor((uintptr_t)self, eax, out_edx));
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define OnDeleteCasterSubA_wraps_dtor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) OnDeleteCasterSubA_wraps_dtor((struct o_10060b10_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

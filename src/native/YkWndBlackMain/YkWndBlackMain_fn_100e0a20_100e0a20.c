@@ -4,12 +4,12 @@
 
 void YkWndBlackMain_fn_100e0a20(uintptr_t *out_eax)
 {
-    if ((g_104dfd98 == 0) || (((int8_t)((struct o_10014220_v6 *)g_104dfd98)->f_1a699_1) == '\0'))
+    if ((g_104dfd98 == 0) || (((int8_t)((struct o_10014220_v6 *)g_104dfd98)->f_1a699) == '\0'))
     {
         *out_eax = 0;
         return;
     }
-    ((struct o_10014220_v6 *)g_104dfd98)->f_1a699_1 = (uint8_t)0;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_1a699 = (uint8_t)0;
     *out_eax = 1;
     return;
 }

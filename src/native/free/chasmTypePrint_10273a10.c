@@ -15,41 +15,54 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, struct o_10003640_1 *machine_edi, uintptr_t machine_esi, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, struct x_menu_lnowin *machine_edi, uintptr_t machine_esi, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
-#define l_3c (*(uint32_t *)(uintptr_t)(xi_my + (-60)))
-#define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
-#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
+#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
+#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
+#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_48;
-    uint32_t l_3c;
-    uint32_t l_30;
-    uint32_t l_24;
-    uint32_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_4c;
+    struct o_100013c0_t3 l_48;
+    struct o_10010020_4 l_40;
+    struct o_100013c0_t3 l_3c;
+    struct o_10010020_4 l_34;
+    struct o_100013c0_t3 l_30;
+    struct o_10010020_4 l_28;
+    struct o_100013c0_t3 l_24;
+    struct o_100013c0_t3 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    uintptr_t l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax = (*out_eax);
-    uint32_t ebp;
+    uintptr_t eax;
+    uintptr_t ebp;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx = in_edx;
-    uintptr_t esi = in_esi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t loc_14;
-    uint32_t loc_18;
+    uintptr_t loc_18;
     uint32_t loc_24;
     uint32_t loc_30;
     uint32_t loc_3c;
@@ -142,7 +155,7 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
     uintptr_t t87;
     uintptr_t t88;
     uintptr_t t89;
-    uint32_t t9;
+    uintptr_t t9;
     uint32_t t90;
     uintptr_t t91;
     uintptr_t t92;
@@ -156,14 +169,14 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a1e;
         case 2:
@@ -173,15 +186,15 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a2d;
         case 3:
@@ -190,15 +203,15 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a3d;
         case 4:
@@ -208,15 +221,15 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a44;
         case 5:
@@ -226,15 +239,15 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a51;
         case 6:
@@ -244,15 +257,15 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a57;
         case 7:
@@ -262,16 +275,16 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a65;
         case 8:
@@ -281,16 +294,16 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a6b;
         case 9:
@@ -300,17 +313,17 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a79;
         case 10:
@@ -320,17 +333,17 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a7f;
         case 11:
@@ -340,18 +353,18 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a8d;
         case 12:
@@ -361,18 +374,18 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273a93;
         case 13:
@@ -382,19 +395,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273aa1;
         case 14:
@@ -404,19 +417,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273aa7;
         case 15:
@@ -426,18 +439,18 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273ab8;
         case 16:
@@ -447,19 +460,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273abe;
         case 17:
@@ -469,19 +482,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273acc;
         case 18:
@@ -490,19 +503,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273ad8;
         case 19:
@@ -512,19 +525,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273adc;
         case 20:
@@ -534,19 +547,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273aeb;
         case 21:
@@ -556,19 +569,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273af6;
         case 22:
@@ -578,19 +591,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273afc;
         case 23:
@@ -600,19 +613,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b09;
         case 24:
@@ -622,19 +635,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b0f;
         case 25:
@@ -644,19 +657,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b1d;
         case 26:
@@ -666,19 +679,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b23;
         case 27:
@@ -688,19 +701,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b31;
         case 28:
@@ -710,19 +723,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b47;
         case 29:
@@ -731,19 +744,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b50;
         case 30:
@@ -753,19 +766,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b54;
         case 31:
@@ -775,19 +788,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b63;
         case 32:
@@ -797,19 +810,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b6e;
         case 33:
@@ -819,19 +832,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b74;
         case 34:
@@ -841,19 +854,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b81;
         case 35:
@@ -863,19 +876,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b87;
         case 36:
@@ -885,19 +898,19 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273b95;
         case 37:
@@ -907,29 +920,32 @@ uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg
             ebp = machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_48 = l_48;
-            loc_3c = l_3c;
-            loc_30 = l_30;
-            loc_24 = l_24;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            in_edi = l_10;
+            loc_48 = l_48.f_0;
+            loc_3c = l_3c.f_0;
+            loc_30 = l_30.f_0;
+            loc_24 = l_24.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            in_edi = l_10.f_0;
             in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c;
             goto E_10273bae;
         default:
             break;
     }
-E_10273a10:;
     t1 = arg_0xc;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t2 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), t1, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+    {
+        l_10.f_0 = in_edi;
+        l_c = in_esi;
+        t2 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), t1, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    }
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;
@@ -940,7 +956,10 @@ E_10273a1e:;
     *out_ebx = (uintptr_t)arg1;
     *out_ecx = ecx;
     *out_edx = edx;
-    sq_debug_printf(-32, (uintptr_t)(&g_103b2634), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2634));
+    {
+        l_18.f_0 = (uintptr_t)arg1;
+        sq_debug_printf(-32, (uintptr_t)(&g_103b2634), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2634));
+    }
     t5 = ((void *)(*out_ecx));
     t6 = (*out_edx);
     ecx = (uintptr_t)t5;
@@ -955,7 +974,11 @@ E_10273a2d:;
     E_10273a3d:;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)esi + 1u, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+        {
+            l_10.f_0 = in_edi;
+            l_c = in_esi;
+            ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)esi + 1u, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        }
         t7 = (*out_ecx);
         t8 = (*out_edx);
         ecx = t7;
@@ -967,7 +990,10 @@ E_10273a2d:;
         *out_ecx = ecx;
         *out_edx = edx;
         t9 = arg1->f_0;
-        t10 = sq_debug_printf(-32, (uintptr_t)(&g_103b2618), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2618));
+        {
+            l_18.f_0 = t9;
+            t10 = sq_debug_printf(-32, (uintptr_t)(&g_103b2618), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2618));
+        }
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;
@@ -977,7 +1003,11 @@ E_10273a2d:;
     E_10273a51:;
         *out_eax = eax;
         *out_edx = edx;
-        t13 = ((XI_AT(-36) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+        {
+            l_1c.f_0 = (uintptr_t)(&g_103b2618);
+            l_18.f_0 = loc_18;
+            t13 = ((XI_AT(-36) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        }
         t14 = (*out_edx);
         eax = t13;
         edx = t14;
@@ -987,7 +1017,10 @@ E_10273a2d:;
         *out_eax = eax;
         *out_ecx = t15;
         *out_edx = edx;
-        t16 = sq_debug_printf(-44, (uintptr_t)(&g_103b2600), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2600));
+        {
+            l_24.f_0 = t15;
+            t16 = sq_debug_printf(-44, (uintptr_t)(&g_103b2600), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2600));
+        }
         t17 = ((void *)(*out_ecx));
         t18 = (*out_edx);
         eax = t16;
@@ -997,7 +1030,11 @@ E_10273a2d:;
     E_10273a65:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
-        t19 = ((XI_AT(-48) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+        {
+            l_28.f_0 = (uintptr_t)(&g_103b2600);
+            l_24.f_0 = loc_24;
+            t19 = ((XI_AT(-48) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        }
         t20 = (*out_ecx);
         eax = t19;
         ecx = t20;
@@ -1007,7 +1044,10 @@ E_10273a2d:;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = t21;
-        t22 = sq_debug_printf(-56, (uintptr_t)(&g_103b25e8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b25e8));
+        {
+            l_30.f_0 = t21;
+            t22 = sq_debug_printf(-56, (uintptr_t)(&g_103b25e8), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b25e8));
+        }
         t23 = ((void *)(*out_ecx));
         t24 = (*out_edx);
         eax = t22;
@@ -1017,7 +1057,11 @@ E_10273a2d:;
     E_10273a79:;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        ((XI_AT(-60) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+        {
+            l_34.f_0 = (uintptr_t)(&g_103b25e8);
+            l_30.f_0 = loc_30;
+            ((XI_AT(-60) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        }
         t25 = (*out_ecx);
         t26 = (*out_edx);
         ecx = t25;
@@ -1028,7 +1072,10 @@ E_10273a2d:;
         *out_eax = t27;
         *out_ecx = ecx;
         *out_edx = edx;
-        t28 = sq_debug_printf(-68, (uintptr_t)(&g_103b25d0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b25d0));
+        {
+            l_3c.f_0 = t27;
+            t28 = sq_debug_printf(-68, (uintptr_t)(&g_103b25d0), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b25d0));
+        }
         t29 = (*out_ecx);
         t30 = (*out_edx);
         eax = t28;
@@ -1038,7 +1085,11 @@ E_10273a2d:;
     E_10273a8d:;
         *out_eax = eax;
         *out_edx = edx;
-        t31 = ((XI_AT(-72) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+        {
+            l_40.f_0 = (uintptr_t)(&g_103b25d0);
+            l_3c.f_0 = loc_3c;
+            t31 = ((XI_AT(-72) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        }
         t32 = (*out_edx);
         eax = t31;
         edx = t32;
@@ -1048,7 +1099,10 @@ E_10273a2d:;
         *out_eax = eax;
         *out_ecx = t33;
         *out_edx = edx;
-        t34 = sq_debug_printf(-80, (uintptr_t)(&g_103b25b8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b25b8));
+        {
+            l_48.f_0 = t33;
+            t34 = sq_debug_printf(-80, (uintptr_t)(&g_103b25b8), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b25b8));
+        }
         t35 = ((void *)(*out_ecx));
         t36 = (*out_edx);
         eax = t34;
@@ -1058,7 +1112,11 @@ E_10273a2d:;
     E_10273aa1:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
-        t37 = ((XI_AT(-84) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+        {
+            l_4c.f_0 = (uintptr_t)(&g_103b25b8);
+            l_48.f_0 = loc_48;
+            t37 = ((XI_AT(-84) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        }
         t38 = (*out_ecx);
         eax = t37;
         ecx = t38;
@@ -1068,7 +1126,10 @@ E_10273a2d:;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = t39;
-        t40 = sq_debug_printf(-28, (uintptr_t)(&g_103b25a0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b25a0));
+        {
+            l_14.f_0 = t39;
+            t40 = sq_debug_printf(-28, (uintptr_t)(&g_103b25a0), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b25a0));
+        }
         t41 = ((void *)(*out_ecx));
         t42 = (*out_edx);
         eax = t40;
@@ -1078,7 +1139,11 @@ E_10273a2d:;
     E_10273ab8:;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        ((XI_AT(-32) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+        {
+            l_18.f_0 = (uintptr_t)(&g_103b25a0);
+            l_14.f_0 = loc_14;
+            ((XI_AT(-32) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        }
         t43 = (*out_ecx);
         t44 = (*out_edx);
         ecx = t43;
@@ -1088,7 +1153,10 @@ E_10273a2d:;
         *out_ebx = (uintptr_t)arg1;
         *out_ecx = ecx;
         *out_edx = edx;
-        sq_debug_printf(-40, (uintptr_t)(&g_103b2588), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2588));
+        {
+            l_20.f_0 = t45;
+            sq_debug_printf(-40, (uintptr_t)(&g_103b2588), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2588));
+        }
         t46 = ((void *)(*out_ecx));
         t47 = (*out_edx);
         ecx = (uintptr_t)t46;
@@ -1102,12 +1170,16 @@ E_10273a2d:;
             ebp = 0u;
         L_10273adc:;
         E_10273adc:;
-            *out_eax = eax;
-            *out_ecx = (uintptr_t)((struct o_10273a10_v462 *)arg_0xc);
+            *out_eax = (uint32_t)eax;
+            *out_ecx = (uintptr_t)((struct o_10273a10_v480 *)arg_0xc);
             *out_edx = edx;
-            t48 = (uintptr_t)((struct o_10273a10_v462 *)arg_0xc);
+            t48 = (uintptr_t)((struct o_10273a10_v480 *)arg_0xc);
             t49 = arg1->f_10;
-            t50 = ((XI_AT(-24) sq_debug_print_indent(0u, (void *)((struct o_10273a10_v462 *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+            {
+                l_10.f_0 = in_edi;
+                l_c = in_esi;
+                t50 = ((XI_AT(-24) sq_debug_print_indent(0u, (void *)((struct o_10273a10_v480 *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            }
             t51 = (*out_ecx);
             t52 = (*out_edx);
             eax = t50;
@@ -1119,7 +1191,10 @@ E_10273a2d:;
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t53 = sq_debug_printf(-32, (uintptr_t)(&g_103b257c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b257c));
+            {
+                l_18.f_0 = ebp;
+                t53 = sq_debug_printf(-32, (uintptr_t)(&g_103b257c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b257c));
+            }
             t54 = (*out_ecx);
             t55 = (*out_edx);
             eax = t53;
@@ -1129,17 +1204,24 @@ E_10273a2d:;
         E_10273af6:;
             *out_eax = eax;
             *out_edx = edx;
-            t56 = ((XI_AT(-36) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+            {
+                l_1c.f_0 = (uintptr_t)(&g_103b257c);
+                l_18.f_0 = loc_18;
+                t56 = ((XI_AT(-36) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            }
             t57 = (*out_edx);
             eax = t56;
             edx = t57;
         E_10273afc:;
             *out_ebx = (uintptr_t)arg1;
             *out_eax = eax;
-            *out_ecx = *((uint32_t *)edi);
+            *out_ecx = ((struct o_100013c0_t3 *)edi)->f_0;
             *out_edx = edx;
-            t58 = *((uint32_t *)edi);
-            t59 = sq_debug_printf(-44, (uintptr_t)(&g_103b2568), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2568));
+            t58 = ((struct o_100013c0_t3 *)edi)->f_0;
+            {
+                l_24.f_0 = t58;
+                t59 = sq_debug_printf(-44, (uintptr_t)(&g_103b2568), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2568));
+            }
             t60 = ((void *)(*out_ecx));
             t61 = (*out_edx);
             eax = t59;
@@ -1149,7 +1231,11 @@ E_10273a2d:;
         E_10273b09:;
             *out_eax = eax;
             *out_ecx = (uintptr_t)((void *)ecx);
-            t62 = ((XI_AT(-48) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+            {
+                l_28.f_0 = (uintptr_t)(&g_103b2568);
+                l_24.f_0 = loc_24;
+                t62 = ((XI_AT(-48) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            }
             t63 = (*out_ecx);
             eax = t62;
             ecx = t63;
@@ -1159,7 +1245,10 @@ E_10273a2d:;
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = t64;
-            t65 = sq_debug_printf(-56, (uintptr_t)(&g_103b2558), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2558));
+            {
+                l_30.f_0 = t64;
+                t65 = sq_debug_printf(-56, (uintptr_t)(&g_103b2558), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2558));
+            }
             t66 = ((void *)(*out_ecx));
             t67 = (*out_edx);
             eax = t65;
@@ -1169,26 +1258,33 @@ E_10273a2d:;
         E_10273b1d:;
             *out_ecx = (uintptr_t)((void *)ecx);
             *out_edx = edx;
-            ((XI_AT(-60) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+            {
+                l_34.f_0 = (uintptr_t)(&g_103b2558);
+                l_30.f_0 = loc_30;
+                ((XI_AT(-60) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            }
             t68 = (*out_ecx);
             t69 = (*out_edx);
             ecx = t68;
             edx = t69;
         E_10273b23:;
-            t70 = ((struct o_100030c0_v14 *)edi)->f_8;
+            t70 = ((struct o_100030c0_v5 *)edi)->f_8;
             *out_ebx = (uintptr_t)arg1;
             *out_edx = edx;
-            sq_debug_printf(-68, (uintptr_t)(&g_103b2548), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2548));
+            {
+                l_3c.f_0 = t70;
+                sq_debug_printf(-68, (uintptr_t)(&g_103b2548), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2548));
+            }
             t71 = (*out_edx);
             edx = t71;
         E_10273b31:;
-            t72 = (uintptr_t)((((struct o_10273a10_v462 *)arg_0xc) + (1)));
+            t72 = (uintptr_t)((((struct o_10273a10_v480 *)arg_0xc) + (1)));
             t73 = arg1->f_8;
             arg_0xc = t72;
-            if (((int32_t)(ebp + 1u)) < ((int32_t)t73))
+            if (((int32_t)(((uint32_t)ebp) + 1u)) < ((int32_t)t73))
             {
                 eax = t73;
-                ebp = ebp + 1u;
+                ebp = ((uint32_t)ebp) + 1u;
                 goto L_10273adc;
             }
             ecx = t72;
@@ -1206,12 +1302,16 @@ E_10273a2d:;
             ebp = 0u;
         L_10273b54:;
         E_10273b54:;
-            *out_eax = eax;
+            *out_eax = (uint32_t)eax;
             *out_ecx = (uintptr_t)((void *)ecx);
             *out_edx = arg_0xc;
             t74 = arg_0xc;
             t75 = arg1->f_20;
-            t76 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+            {
+                l_10.f_0 = in_edi;
+                l_c = in_esi;
+                t76 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            }
             t77 = (*out_ecx);
             t78 = (*out_edx);
             eax = t76;
@@ -1223,7 +1323,10 @@ E_10273a2d:;
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t79 = sq_debug_printf(-32, (uintptr_t)(&g_103b253c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b253c));
+            {
+                l_18.f_0 = ebp;
+                t79 = sq_debug_printf(-32, (uintptr_t)(&g_103b253c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b253c));
+            }
             t80 = (*out_ecx);
             t81 = (*out_edx);
             eax = t79;
@@ -1233,17 +1336,24 @@ E_10273a2d:;
         E_10273b6e:;
             *out_eax = eax;
             *out_edx = edx;
-            t82 = ((XI_AT(-36) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+            {
+                l_1c.f_0 = (uintptr_t)(&g_103b253c);
+                l_18.f_0 = loc_18;
+                t82 = ((XI_AT(-36) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            }
             t83 = (*out_edx);
             eax = t82;
             edx = t83;
         E_10273b74:;
             *out_ebx = (uintptr_t)arg1;
             *out_eax = eax;
-            *out_ecx = *((uint32_t *)edi);
+            *out_ecx = ((struct o_100013c0_t3 *)edi)->f_0;
             *out_edx = edx;
-            t84 = *((uint32_t *)edi);
-            t85 = sq_debug_printf(-44, (uintptr_t)(&g_103b252c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b252c));
+            t84 = ((struct o_100013c0_t3 *)edi)->f_0;
+            {
+                l_24.f_0 = t84;
+                t85 = sq_debug_printf(-44, (uintptr_t)(&g_103b252c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b252c));
+            }
             t86 = ((void *)(*out_ecx));
             t87 = (*out_edx);
             eax = t85;
@@ -1253,7 +1363,11 @@ E_10273a2d:;
         E_10273b81:;
             *out_eax = eax;
             *out_ecx = (uintptr_t)((void *)ecx);
-            t88 = ((XI_AT(-48) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+            {
+                l_28.f_0 = (uintptr_t)(&g_103b252c);
+                l_24.f_0 = loc_24;
+                t88 = ((XI_AT(-48) sq_debug_print_indent(0u, ((void *)(*out_ecx)), esi, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            }
             t89 = (*out_ecx);
             eax = t88;
             ecx = t89;
@@ -1261,18 +1375,21 @@ E_10273a2d:;
             t90 = ((struct o_1000be50_v51 *)edi)->f_4;
             *out_ebx = (uintptr_t)arg1;
             *out_edx = t90;
-            sq_debug_printf(-56, (uintptr_t)(&g_103b251c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b251c));
+            {
+                l_30.f_0 = t90;
+                sq_debug_printf(-56, (uintptr_t)(&g_103b251c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b251c));
+            }
             t91 = (*out_edx);
             edx = t91;
         E_10273b95:;
             t92 = (uint32_t)arg_0xc + 0xd8u;
             t93 = arg1->f_18;
             arg_0xc = t92;
-            if (((int32_t)(ebp + 1u)) < ((int32_t)t93))
+            if (((int32_t)(((uint32_t)ebp) + 1u)) < ((int32_t)t93))
             {
                 eax = t93;
                 ecx = t92;
-                ebp = ebp + 1u;
+                ebp = ((uint32_t)ebp) + 1u;
                 goto L_10273b54;
             }
             eax = t93;
@@ -1291,13 +1408,19 @@ E_10273bae:;
 #undef l_10
 #undef l_14
 #undef l_18
+#undef l_1c
+#undef l_20
 #undef l_24
+#undef l_28
 #undef l_30
+#undef l_34
 #undef l_3c
 #undef l_4
+#undef l_40
 #undef l_48
+#undef l_4c
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define chasmTypePrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a12) chasmTypePrint(((a0) == 0x10273a1eu ? 1u : (a0) == 0x10273a2du ? 2u : (a0) == 0x10273a3du ? 3u : (a0) == 0x10273a44u ? 4u : (a0) == 0x10273a51u ? 5u : (a0) == 0x10273a57u ? 6u : (a0) == 0x10273a65u ? 7u : (a0) == 0x10273a6bu ? 8u : (a0) == 0x10273a79u ? 9u : (a0) == 0x10273a7fu ? 10u : (a0) == 0x10273a8du ? 11u : (a0) == 0x10273a93u ? 12u : (a0) == 0x10273aa1u ? 13u : (a0) == 0x10273aa7u ? 14u : (a0) == 0x10273ab8u ? 15u : (a0) == 0x10273abeu ? 16u : (a0) == 0x10273accu ? 17u : (a0) == 0x10273ad8u ? 18u : (a0) == 0x10273adcu ? 19u : (a0) == 0x10273aebu ? 20u : (a0) == 0x10273af6u ? 21u : (a0) == 0x10273afcu ? 22u : (a0) == 0x10273b09u ? 23u : (a0) == 0x10273b0fu ? 24u : (a0) == 0x10273b1du ? 25u : (a0) == 0x10273b23u ? 26u : (a0) == 0x10273b31u ? 27u : (a0) == 0x10273b47u ? 28u : (a0) == 0x10273b50u ? 29u : (a0) == 0x10273b54u ? 30u : (a0) == 0x10273b63u ? 31u : (a0) == 0x10273b6eu ? 32u : (a0) == 0x10273b74u ? 33u : (a0) == 0x10273b81u ? 34u : (a0) == 0x10273b87u ? 35u : (a0) == 0x10273b95u ? 36u : (a0) == 0x10273baeu ? 37u : 0u), (void *)(uintptr_t)(a1), (struct o_10273a10_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (struct o_10003640_1 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define chasmTypePrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a12) chasmTypePrint(((a0) == 0x10273a1eu ? 1u : (a0) == 0x10273a2du ? 2u : (a0) == 0x10273a3du ? 3u : (a0) == 0x10273a44u ? 4u : (a0) == 0x10273a51u ? 5u : (a0) == 0x10273a57u ? 6u : (a0) == 0x10273a65u ? 7u : (a0) == 0x10273a6bu ? 8u : (a0) == 0x10273a79u ? 9u : (a0) == 0x10273a7fu ? 10u : (a0) == 0x10273a8du ? 11u : (a0) == 0x10273a93u ? 12u : (a0) == 0x10273aa1u ? 13u : (a0) == 0x10273aa7u ? 14u : (a0) == 0x10273ab8u ? 15u : (a0) == 0x10273abeu ? 16u : (a0) == 0x10273accu ? 17u : (a0) == 0x10273ad8u ? 18u : (a0) == 0x10273adcu ? 19u : (a0) == 0x10273aebu ? 20u : (a0) == 0x10273af6u ? 21u : (a0) == 0x10273afcu ? 22u : (a0) == 0x10273b09u ? 23u : (a0) == 0x10273b0fu ? 24u : (a0) == 0x10273b1du ? 25u : (a0) == 0x10273b23u ? 26u : (a0) == 0x10273b31u ? 27u : (a0) == 0x10273b47u ? 28u : (a0) == 0x10273b50u ? 29u : (a0) == 0x10273b54u ? 30u : (a0) == 0x10273b63u ? 31u : (a0) == 0x10273b6eu ? 32u : (a0) == 0x10273b74u ? 33u : (a0) == 0x10273b81u ? 34u : (a0) == 0x10273b87u ? 35u : (a0) == 0x10273b95u ? 36u : (a0) == 0x10273baeu ? 37u : 0u), (void *)(uintptr_t)(a1), (struct o_10273a10_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (struct x_menu_lnowin *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

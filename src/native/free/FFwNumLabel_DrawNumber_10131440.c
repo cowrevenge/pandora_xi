@@ -18,20 +18,20 @@ uintptr_t FFwNumLabel_DrawNumber(struct o_10131440_0 *self, uintptr_t arg2, uint
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_38 (*(uintptr_t *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uint32_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
+#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 ((uint8_t *)(uintptr_t)(xi_my + (-32)))
 #else
-    uintptr_t l_38;
-    uint32_t l_34;
-    uintptr_t l_30;
-    uintptr_t l_2c;
-    uintptr_t l_28;
-    uintptr_t l_24;
+    struct o_10010020_4 l_38;
+    struct o_100013c0_t3 l_34;
+    struct o_10010020_4 l_30;
+    struct o_10010020_4 l_2c;
+    struct o_10010020_4 l_28;
+    struct o_10010020_4 l_24;
     uint8_t l_20[32];
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -53,10 +53,10 @@ uintptr_t FFwNumLabel_DrawNumber(struct o_10131440_0 *self, uintptr_t arg2, uint
     uint32_t t7;
     uint32_t t8;
     uintptr_t t9;
-    l_24 = in_ebx;
-    l_28 = in_ebp;
-    l_2c = in_esi;
-    l_30 = in_edi;
+    l_24.f_0 = in_ebx;
+    l_28.f_0 = in_ebp;
+    l_2c.f_0 = in_esi;
+    l_30.f_0 = in_edi;
     if (((int16_t)arg_0x4) <= ((int16_t)self->f_18_2))
     {
         eax = ((uint32_t)in_eax & 0xffff0000u) | self->f_18_2;
@@ -133,9 +133,9 @@ L_10131461:;
         esi = t7;
     }
 L_10131503:;
-    l_34 = (uint32_t)arg2;
+    l_34.f_0 = (uint32_t)arg2;
     t9 = (uintptr_t)(&l_20[(uint8_t)esi]);
-    l_38 = t9;
+    l_38.f_0 = t9;
     return (FFwTextLabel_DrawString(-60, (uintptr_t)self, t9, arg2, in_ebp, ebx, edi, (uint32_t)edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
 L_101314e4:;
     if (((uint8_t)ebx) != 0u)

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsMacroContainer_runMacro(struct o_101a3300_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uintptr_t *out_ebx);
+uint32_t FsMacroContainer_runMacro(struct o_101a3300_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_ebx, uintptr_t *out_ebx, uint32_t in_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsMacroContainer_runMacro(a0, a1, a2, a3, a4, a5) FsMacroContainer_runMacro((struct o_101a3300_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))
+#define FsMacroContainer_runMacro(a0, a1, a2, a3, a4, a5, a6) FsMacroContainer_runMacro((struct o_101a3300_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (a6))
 #endif

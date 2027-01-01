@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "D3DX_png_read_transform_info_102f0829.h"
 
-void D3DX_png_read_transform_info(uintptr_t arg1, struct o_102f0829_1 *arg2, uintptr_t ecx, uintptr_t in_edx, uintptr_t *out_edx)
+void D3DX_png_read_transform_info(uintptr_t arg1, struct o_102f0829_1 *arg2, uintptr_t ecx, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t cf;
     uint32_t eax;
-    uintptr_t edx;
+    uint32_t edx;
     uint32_t of;
     uint32_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     if ((((struct o_102f0829_0 *)arg1)->f_61 & 0x10u) == 0u)
@@ -20,13 +20,13 @@ void D3DX_png_read_transform_info(uintptr_t arg1, struct o_102f0829_1 *arg2, uin
     {
         if (arg2->f_19 != 3u)
         {
-            edx = ((uint32_t)in_edx & 0xffffff00u) | arg2->f_19;
+            edx = (in_edx & 0xffffff00u) | arg2->f_19;
             goto L_102f0858;
         }
-        edx = ((uint32_t)in_edx & 0xffffff00u) | arg2->f_19;
+        edx = (in_edx & 0xffffff00u) | arg2->f_19;
         t1 = ((struct o_102f0829_0 *)arg1)->f_10a;
-        arg2->f_19 = (uint8_t)((uint8_t)((((((uint32_t)edx) & 0xffffff00u) | (t1 != 0u)) * 4u) + 2u));
-        edx = (((((uint32_t)edx) & 0xffffff00u) | (t1 != 0u)) * 4u) + 2u;
+        arg2->f_19 = (uint8_t)((uint8_t)((((edx & 0xffffff00u) | (t1 != 0u)) * 4u) + 2u));
+        edx = (((edx & 0xffffff00u) | (t1 != 0u)) * 4u) + 2u;
     L_102f086d:;
         arg2->f_18 = (uint8_t)8u;
     L_102f0871:;
@@ -49,10 +49,10 @@ void D3DX_png_read_transform_info(uintptr_t arg1, struct o_102f0829_1 *arg2, uin
     {
         if (arg2->f_19 == 2u)
         {
-            edx = ((uint32_t)edx & 0xffffff00u) | arg2->f_19;
+            edx = (edx & 0xffffff00u) | arg2->f_19;
             goto L_102f08a7;
         }
-        edx = ((uint32_t)edx & 0xffffff00u) | arg2->f_19;
+        edx = (edx & 0xffffff00u) | arg2->f_19;
         if (((uint8_t)edx) != 6u)
         {
             goto L_102f08b9;
@@ -76,17 +76,17 @@ L_102f08b9:;
     }
     if (arg2->f_19 == 3u)
     {
-        edx = ((uint32_t)edx & 0xffffff00u) | arg2->f_19;
+        edx = (edx & 0xffffff00u) | arg2->f_19;
         goto L_102f08dc;
     }
-    edx = ((uint32_t)edx & 0xffffff00u) | arg2->f_19;
-    if ((((uint32_t)edx) & 2u) == 0u)
+    edx = (edx & 0xffffff00u) | arg2->f_19;
+    if ((edx & 2u) == 0u)
     {
         goto L_102f08dc;
     }
     arg2->f_1d = (uint8_t)3u;
 L_102f08e0:;
-    if ((((uint32_t)edx) & 4u) != 0u)
+    if ((edx & 4u) != 0u)
     {
         arg2->f_1d = (uint8_t)((uint8_t)(arg2->f_1d + 1u));
     }
@@ -97,12 +97,12 @@ L_102f08e0:;
     }
     else
     {
-        if (((uint8_t)((uint32_t)edx)) == 2u)
+        if (((uint8_t)edx) == 2u)
         {
-            cf = ((uint8_t)((uint32_t)edx)) < 2u;
+            cf = ((uint8_t)edx) < 2u;
             goto L_102f08f7;
         }
-        if (((uint8_t)((uint32_t)edx)) != 0u)
+        if (((uint8_t)edx) != 0u)
         {
             cf = 0u;
             of = 0u;
@@ -127,13 +127,13 @@ L_102f08fa:;
     arg2->f_1e = (uint8_t)((uint8_t)eax);
     t4 = ((((uint8_t)eax) * arg2->f_0) + 7u) >> 3u;
     arg2->f_c = t4;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     return;
 L_102f0858:;
     if (((struct o_102f0829_0 *)arg1)->f_10a != 0u)
     {
-        arg2->f_19 = (uint8_t)((uint8_t)((uint32_t)edx | 4u));
-        edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)((uint32_t)edx | 4u));
+        arg2->f_19 = (uint8_t)((uint8_t)(edx | 4u));
+        edx = (edx & 0xffffff00u) | ((uint8_t)(edx | 4u));
     }
     if (arg2->f_18 >= 8u)
     {
@@ -146,4 +146,4 @@ L_102f08dc:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_read_transform_info(a0, a1, a2, a3, a4) D3DX_png_read_transform_info((uintptr_t)(uintptr_t)(a0), (struct o_102f0829_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define D3DX_png_read_transform_info(a0, a1, a2, a3, a4) D3DX_png_read_transform_info((uintptr_t)(uintptr_t)(a0), (struct o_102f0829_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4))

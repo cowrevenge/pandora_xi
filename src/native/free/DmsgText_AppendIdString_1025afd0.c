@@ -17,7 +17,7 @@
 extern uintptr_t TextInputFiles_AssignCStr(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define TextInputFiles_AssignCStr(sp, ...) (TextInputFiles_AssignCStr)(__VA_ARGS__)
 #endif
-void DmsgText_AppendIdString(struct o_1025a0e0_1 *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, struct o_101334c0_v154 *arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+void DmsgText_AppendIdString(struct o_10259340_1 *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, struct o_10154bf0_v69 *arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -36,7 +36,7 @@ void DmsgText_AppendIdString(struct o_1025a0e0_1 *self, uint32_t arg4, uint32_t 
         goto L_1025afe7;
     }
     *out_edx = in_edx;
-    *out_eax = (DmsgText_HasNoHead((uintptr_t *)self, out_eax), (uint32_t)(*out_eax));
+    *out_eax = (DmsgText_HasNoHead((uint32_t *)self, out_eax), (uint32_t)(*out_eax));
     t1 = (uint32_t)(*out_edx);
     *out_edx = t1;
     return;
@@ -64,7 +64,7 @@ L_1025afe7:;
     esi->f_24 = 0u;
     esi->f_0 = (uintptr_t)c_1033cee4;
     *out_edx = t5;
-    *out_eax = DmsgText_LinkNode(self, (struct o_10018310_3 *)esi, (uint32_t)edx, &pnx_callee_ecx, out_edx);
+    *out_eax = DmsgText_LinkNode(self, (struct o_100141c0_0 *)esi, (uint32_t)edx, &pnx_callee_ecx, out_edx);
     t6 = (*out_edx);
     *out_edx = t6;
     return;
@@ -79,4 +79,4 @@ L_1025b045:;
 #undef TextInputFiles_AssignCStr
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_AppendIdString(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a9) DmsgText_AppendIdString((struct o_1025a0e0_1 *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_101334c0_v154 *)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define DmsgText_AppendIdString(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a9) DmsgText_AppendIdString((struct o_10259340_1 *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_10154bf0_v69 *)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

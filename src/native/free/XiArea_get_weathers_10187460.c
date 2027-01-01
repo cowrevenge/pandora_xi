@@ -4,7 +4,7 @@
 
 void XiArea_get_weathers(struct o_10187460_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->f_10;
+    *out_eax = (uintptr_t)param_1->f_10;
     return;
 }
 

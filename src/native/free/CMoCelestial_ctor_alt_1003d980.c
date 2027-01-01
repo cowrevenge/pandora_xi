@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CMoCelestial_ctor_alt_1003d980.h"
 
-void CMoCelestial_ctor_alt(uintptr_t *param_1)
+void CMoCelestial_ctor_alt(struct o_10004ed0_0 *param_1)
 {
-    *param_1 = (uintptr_t)c_1032abac;
+    param_1->f_0 = (uintptr_t)c_1032abac;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoCelestial_ctor_alt(a0) CMoCelestial_ctor_alt((uintptr_t *)(uintptr_t)(a0))
+#define CMoCelestial_ctor_alt(a0) CMoCelestial_ctor_alt((struct o_10004ed0_0 *)(uintptr_t)(a0))

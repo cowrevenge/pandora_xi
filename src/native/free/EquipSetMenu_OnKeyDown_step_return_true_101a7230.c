@@ -1,9 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a7230 */
 #define XI_TYPED
 #include "EquipSetMenu_OnKeyDown_step_return_true_101a7230.h"
-#include "EquipSetMenu_load_user_data_101a8820.h"
 #include "EquipSetMenu_return_true_101a8a90.h"
-#include "EquipSetMenu_save_user_data_101a88d0.h"
 
 /* not converted yet: EquipSetMenu_wraps_macro_set_default_name */
 #ifdef XI_JUDGE32
@@ -16,6 +14,30 @@
 #else
 extern uintptr_t EquipSetMenu_wraps_macro_set_default_name(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define EquipSetMenu_wraps_macro_set_default_name(sp, ...) (EquipSetMenu_wraps_macro_set_default_name)(__VA_ARGS__)
+#endif
+/* not converted yet: EquipSetMenu_load_user_data */
+#ifdef XI_JUDGE32
+#include "EquipSetMenu_load_user_data_101a8820.h"
+#ifdef XI_STACK
+#define EquipSetMenu_load_user_data(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16) ((uintptr_t)(uint32_t)(EquipSetMenu_load_user_data)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
+#else
+#define EquipSetMenu_load_user_data(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16) ((uintptr_t)(uint32_t)(EquipSetMenu_load_user_data)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
+#endif
+#else
+extern uintptr_t EquipSetMenu_load_user_data(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define EquipSetMenu_load_user_data(sp, ...) (EquipSetMenu_load_user_data)(__VA_ARGS__)
+#endif
+/* not converted yet: EquipSetMenu_save_user_data */
+#ifdef XI_JUDGE32
+#include "EquipSetMenu_save_user_data_101a88d0.h"
+#ifdef XI_STACK
+#define EquipSetMenu_save_user_data(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13) ((uintptr_t)(uint32_t)(EquipSetMenu_save_user_data)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13)))
+#else
+#define EquipSetMenu_save_user_data(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13) ((uintptr_t)(uint32_t)(EquipSetMenu_save_user_data)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13)))
+#endif
+#else
+extern uintptr_t EquipSetMenu_save_user_data(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define EquipSetMenu_save_user_data(sp, ...) (EquipSetMenu_save_user_data)(__VA_ARGS__)
 #endif
 uint32_t EquipSetMenu_OnKeyDown_step_return_true(struct o_101a71e0_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
@@ -58,7 +80,7 @@ uint32_t EquipSetMenu_OnKeyDown_step_return_true(struct o_101a71e0_0 *self, uint
         t5 = (((uint32_t)eax) & 0xffffff00u) | self->f_24;
         *out_edx = edx;
         t6 = self->f_14;
-        t7 = (XI_AT(-12) EquipSetMenu_save_user_data((struct o_1001b0f0_v30 *)t6, t5, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_edx));
+        t7 = ((uint32_t)EquipSetMenu_save_user_data(-12, t6, t5, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_edx));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         eax = t7;
@@ -80,7 +102,7 @@ uint32_t EquipSetMenu_OnKeyDown_step_return_true(struct o_101a71e0_0 *self, uint
     }
     t11 = (((uint32_t)ecx) & 0xffffff00u) | self->f_24;
     *out_edx = edx;
-    t12 = (XI_AT(-12) EquipSetMenu_load_user_data((struct o_1001b0f0_v30 *)self->f_14, t11, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_edx));
+    t12 = ((uint32_t)EquipSetMenu_load_user_data(-12, self->f_14, t11, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_edx));
     t13 = (*out_edx);
     if (((uint8_t)t12) == 0u)
     {
@@ -93,6 +115,8 @@ uint32_t EquipSetMenu_OnKeyDown_step_return_true(struct o_101a71e0_0 *self, uint
 }
 
 #undef EquipSetMenu_wraps_macro_set_default_name
+#undef EquipSetMenu_load_user_data
+#undef EquipSetMenu_save_user_data
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define EquipSetMenu_OnKeyDown_step_return_true(a0, a1, a2, a3, a4, a5) (XI_SP(a3) EquipSetMenu_OnKeyDown_step_return_true((struct o_101a71e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

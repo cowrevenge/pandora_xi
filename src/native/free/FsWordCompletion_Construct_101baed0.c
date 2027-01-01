@@ -6,54 +6,79 @@
 
 void FsWordCompletion_Construct(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
-*out_ecx = (uint32_t)(112u);
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in_ebx = 0u;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uint32_t in_ebp = 0u;
+    uint32_t eax;
+    uint32_t ebp;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t this_00;
-    uint32_t puVar2;
-    *out_eax = (FsWordEntry_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x18))), 0u);
-      this_00 = (uint32_t)((int)param_1 + 0x22c);
-      xi_st8(XI_PTR(unsigned char *, param_1) + (504), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (505), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (506), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (507), (uint8_t)(0));
-      iVar1 = 0x40;
-      do {
-        *out_eax = (FsWordCategory_ctor(this_00, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-        this_00 = (uint32_t)((int)this_00 + 0x1f0);
-        iVar1 = iVar1 + -1;
-      } while (iVar1 != 0);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (512), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (520), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (524), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (528), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (0), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0));
-      puVar2 = (uint32_t)((int)param_1 + 0x30);
-      for (iVar1 = 0x70; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      xi_st16(XI_PTR(unsigned char *, puVar2) + (0), (uint16_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (500), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (532), (uint32_t)(0xffffffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (536), (uint32_t)(0xffffffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (540), (uint32_t)(0xffffffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (544), (uint32_t)(0xffffffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (508), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (516), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (548), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (552), (uint32_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_edx = in_edx;
+    t1 = FsWordEntry_ctor(XI_CAST(uint32_t *, param_1 + 0x18u));
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x1f8u), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x1f9u), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x1fau), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x1fbu), (uint8_t)(0u));
+    ebp = 0x40u;
+    edi = param_1 + 0x22cu;
+L_101baf03: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    { pnx_callee_eax = (*out_eax); pnx_callee_esi = (*out_esi); t3 = (FsWordCategory_ctor(edi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax); }
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    if (ebp != 1u)
+    {
+        ebp = ebp - 1u;
+        edi = edi + 0x1f0u;
+        goto L_101baf03;
+    }
+    xi_st32(XI_PTR(unsigned char *, param_1 + 8u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0xcu), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x200u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x208u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x20cu), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x210u), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1), (uint8_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 4u), (uint32_t)(1u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x10u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14u), (uint32_t)(0u));
+    edi = param_1 + 0x30u;
+    eax = 0u;
+    ecx = 0x70u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+    xi_st16(XI_PTR(unsigned char *, edi), (uint16_t)((uint16_t)(uint16_t)eax));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1f4u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x214u), (uint32_t)(0xffffffffu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x218u), (uint32_t)(0xffffffffu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x21cu), (uint32_t)(0xffffffffu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x220u), (uint32_t)(0xffffffffu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1fcu), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x204u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x224u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x228u), (uint32_t)(0u));
+    reg_ebx = in_ebx;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    { *out_eax = param_1; return; }
 }

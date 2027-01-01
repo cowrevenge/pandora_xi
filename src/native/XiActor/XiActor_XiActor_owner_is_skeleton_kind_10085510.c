@@ -3,26 +3,26 @@
 #include "XiActor_XiActor_owner_is_skeleton_kind_10085510.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
 
-uintptr_t XiActor_XiActor_owner_is_skeleton_kind(struct o_10085510_0 *self, struct o_10028cd0_v254 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t XiActor_XiActor_owner_is_skeleton_kind(struct o_10085510_0 *self, struct o_10028cd0_v255 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_10001cc0_1 *t1;
+    struct o_100013c0_v172 *t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_10001cc0_1 *t4;
+    struct o_100013c0_v172 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    if (self->a_34[13] == 0)
+    if (self->f_68 == 0)
     {
         edx = in_edx;
         goto L_10085553;
     }
-    esi = self->a_34[13];
+    esi = self->f_68;
     edx = in_edx;
 L_1008551d:;
     *out_eax = (uintptr_t)((struct o_10085510_v2 *)esi)->f_0;
@@ -64,9 +64,9 @@ L_10085553:;
     return 0u;
 L_1008555a:;
     *out_edx = edx;
-    return (uintptr_t)(((struct o_n18106 *)((unsigned char *)((struct o_10085510_v2 *)esi) - 48)));
+    return (uintptr_t)(((struct o_n17986 *)((unsigned char *)((struct o_10085510_v2 *)esi) - 48)));
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_XiActor_owner_is_skeleton_kind(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) XiActor_XiActor_owner_is_skeleton_kind((struct o_10085510_0 *)(uintptr_t)(a0), (struct o_10028cd0_v254 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define XiActor_XiActor_owner_is_skeleton_kind(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) XiActor_XiActor_owner_is_skeleton_kind((struct o_10085510_0 *)(uintptr_t)(a0), (struct o_10028cd0_v255 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

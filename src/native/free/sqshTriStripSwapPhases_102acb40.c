@@ -14,9 +14,15 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqshTriStripSwapPhases(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqshTriStripSwapPhases(uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10010020_4 l_8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t *ecx;
     uintptr_t t1;
@@ -37,13 +43,19 @@ void sqshTriStripSwapPhases(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_
     *out_eax = eax;
     *out_ecx = (uintptr_t)ecx;
     *out_edx = in_edx;
-    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_8.f_0 = (uintptr_t)(&g_103be980);
+        t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     arg_0x4 = (uintptr_t)(&g_103bebf0);
     *out_edx = t3;
-    sq_debug_printf(-16, t2, out_eax, out_ecx, out_edx, t2);
-    return;
+    {
+        *out_ecx = t2;
+        *out_edx = t3;
+        *out_eax = sq_debug_printf(0, arg_0x4, &pnx_callee_eax, out_ecx, out_edx, arg_0x4);
+    }
     return;
 L_102acb70:;
     *ecx = 1u;
@@ -54,6 +66,7 @@ L_102acb77:;
 }
 
 #undef sq_debug_printf
+#undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshTriStripSwapPhases(a0, a1, a2, a3, a4, a5) (XI_SP(a1) sqshTriStripSwapPhases((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define sqshTriStripSwapPhases(a0, a1, a2, a3, a4, a5) (XI_SP(a1) sqshTriStripSwapPhases((a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

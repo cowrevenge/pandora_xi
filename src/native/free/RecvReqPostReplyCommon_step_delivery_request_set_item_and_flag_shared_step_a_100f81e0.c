@@ -4,27 +4,23 @@
 
 void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
 {
-*out_eax = param_2;
+    uint32_t t1;
+    uint32_t t2;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_2 == 1) {
-        if (param_3 != -1) {
-          *(uint32_t *)((char *)(param_1) + 182816u) = (uint32_t)(param_3);
-;
-          *(uint32_t *)((char *)(param_1) + 182224u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 182224u)) | 0x10800000);
-;
-        }
-      }
-      else if ((param_2 == 2) && (param_3 != -1)) {
-        *(uint32_t *)((char *)(param_1) + 182228u) = (uint32_t)(param_3);
-;
-        *(uint32_t *)((char *)(param_1) + 182224u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 182224u)) | 0x10000800);
-;
-        return;
-      }
-      return;
-/* COW_LIFTED END */
+    if (param_2 == 1u) goto L_100f8210;
+    if (param_2 != 2u) goto L_100f8235;
+    if (param_3 == 0xffffffffu) goto L_100f8235;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x2c7d4u), (uint32_t)(param_3));
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x2c7d0u)) | 0x10000800u;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x2c7d0u), (uint32_t)(t1));
+    return;
+L_100f8210: ;
+    if (param_3 != 0xffffffffu)
+    {
+        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x2ca20u), (uint32_t)(param_3));
+        t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x2c7d0u)) | 0x10800000u;
+        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x2c7d0u), (uint32_t)(t2));
+    }
+L_100f8235: ;
+    return;
 }

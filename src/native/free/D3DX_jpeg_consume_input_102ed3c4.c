@@ -62,7 +62,7 @@ uintptr_t D3DX_jpeg_consume_input(void *self, struct o_102ed3c4_1 *arg1, uint32_
         *out_eax = (uintptr_t)arg1->f_18c;
         *out_edx = in_edx;
         t1 = arg1->f_18c;
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0xcau);
+        t2 = XI_CALL_AT(-12, (uintptr_t)t1->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)0xcau, (uintptr_t)0u, 0u);
         t3 = (uint32_t)(*out_edx);
         edx = t3;
         edi = t2;
@@ -76,18 +76,18 @@ L_102ed404:;
     t4 = (uint32_t)arg1->f_10;
     arg1->f_0->f_18 = t4;
     *out_edx = in_edx;
-    XI_CALL_AT(-12, (uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t4);
+    XI_CALL_AT(-12, (uintptr_t)arg1->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)t4, (uintptr_t)0u, 0u);
     t5 = (uint32_t)(*out_edx);
     edx = t5;
     edi = 0u;
     goto L_102ed459;
 L_102ed422:;
     *out_edx = in_edx;
-    XI_CALL_AT(-12, (uintptr_t)arg1->f_18c->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    XI_CALL_AT(-12, (uintptr_t)arg1->f_18c->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t6 = (uint32_t)(*out_ecx);
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
-    XI_CALL_AT(-12, (uintptr_t)arg1->f_14->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t6);
+    XI_CALL_AT(-16, (uintptr_t)arg1->f_14->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t6, (uintptr_t)0u, 0u);
     t8 = (uint32_t)(*out_edx);
     arg1->f_10 = 0xc9u;
     ecx = (uintptr_t)arg1;
@@ -96,7 +96,7 @@ L_102ed43c:;
     *out_eax = (uintptr_t)arg1->f_18c;
     *out_edx = edx;
     t9 = arg1->f_18c;
-    t10 = XI_CALL_AT(-16, (uintptr_t)t9->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
+    t10 = XI_CALL_AT(-12, (uintptr_t)t9->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 0u);
     t11 = (uint32_t)(*out_edx);
     if (t10 != 1u)
     {
@@ -110,13 +110,13 @@ L_102ed43c:;
         edi = t10;
         *out_esi = (uintptr_t)arg1;
         *out_edx = edx;
-        ((XI_AT(-16) D3DX_default_decompress_parms(edx, 0, out_edx)), 0u);
+        (XI_AT(-12) D3DX_default_decompress_parms((uint32_t)(*out_edx), (struct o_102ed251_1 *)(*out_esi), out_edx));
         t12 = (uint32_t)(*out_edx);
         arg1->f_10 = 0xcau;
         edx = t12;
     }
     goto L_102ed459;
-    return eax;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

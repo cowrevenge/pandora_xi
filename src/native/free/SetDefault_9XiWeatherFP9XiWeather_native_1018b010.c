@@ -1,61 +1,74 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018b010.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018b010 */
+#define XI_TYPED
 #include "SetDefault_9XiWeatherFP9XiWeather_native_1018b010.h"
 #include "Camera_SetClearColorRGB_10014d90.h"
 #include "SetDefault_9XiWeatherFP9XiWeather_shared_step_10014e00.h"
 #include "XiWeather___as_1018a760.h"
 #include "XiZone_DestroyChildList_10188a10.h"
 #include "ZoneMap_GetCurrent_10188900.h"
-#include "ZoneMap_SetRecord_101880c0.h"
 #include "camera_manager_set_far_clip_10014e80.h"
 #include "camera_manager_set_near_clip_10014e60.h"
 
-void SetDefault_9XiWeatherFP9XiWeather_native(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: ZoneMap_SetRecord */
+#ifdef XI_JUDGE32
+#include "ZoneMap_SetRecord_101880c0.h"
+#ifdef XI_STACK
+#define ZoneMap_SetRecord(sp, a0, a2, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(ZoneMap_SetRecord)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+#define ZoneMap_SetRecord(sp, a0, a2, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(ZoneMap_SetRecord)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#endif
+#else
+extern uintptr_t ZoneMap_SetRecord(uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#define ZoneMap_SetRecord(sp, ...) (ZoneMap_SetRecord)(__VA_ARGS__)
+#endif
+void SetDefault_9XiWeatherFP9XiWeather_native(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebx = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uint32_t t14;
     uint32_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     uint32_t t17;
-    uint32_t t18;
+    uintptr_t t18;
     uint32_t t19;
-    uint32_t t2;
-    uint32_t t20;
-    uint32_t t21;
-    uint32_t t22;
-    uint32_t t23;
-    uint32_t t24;
+    uintptr_t t2;
+    uintptr_t t20;
+    uintptr_t t21;
+    uintptr_t t22;
+    uintptr_t t23;
+    uintptr_t t24;
     uint32_t t25;
     uint32_t t26;
-    uint32_t t27;
+    uintptr_t t27;
     uint32_t t28;
     uint32_t t29;
-    uint32_t t3;
-    uint32_t t30;
+    uintptr_t t3;
+    uintptr_t t30;
     uint32_t t31;
-    uint32_t t32;
-    uint32_t t33;
+    uintptr_t t32;
+    uintptr_t t33;
     uint32_t t34;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
-    if (arg_0x4 == 0u)
+    if (arg_0x4 == 0)
     {
         eax = arg_0x4;
         goto L_1018b0a3;
@@ -63,55 +76,59 @@ uint32_t eax;
     eax = arg_0x4;
     *out_eax = eax;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = XiWeather___as(XI_CAST(unsigned char *, 0x1065ca58u), eax, 0u);
+    t1 = XiWeather___as((struct o_1018a760_0 *)(&g_1065ca58), eax, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    t4 = (t1 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1065caa6u));
-    t5 = (t2 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1065caa5u));
-    t6 = (t3 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1065caa4u));
+    t4 = ((uint32_t)t1 & 0xffffff00u) | (*((uint8_t *)&g_1065ca58.p_4e));
+    t5 = ((uint32_t)t2 & 0xffffff00u) | (*((uint8_t *)&g_1065ca58.p_4d));
+    t6 = ((uint32_t)t3 & 0xffffff00u) | (*((uint8_t *)&g_1065ca58.p_4c));
     *out_eax = t4;
     *out_ecx = t5;
     *out_edx = t6;
-    t7 = (Camera_SetClearColorRGB(t6, t5, t4, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t7 = (Camera_SetClearColorRGB(t6, t5, t4, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
     t8 = (*out_ecx);
-    t9 = (*out_edx);
-    t10 = (t7 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1065ca92u));
-    t11 = (t8 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1065ca91u));
-    t12 = (t9 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1065ca90u));
+    t9 = (uint32_t)(*out_edx);
+    t10 = (t7 & 0xffffff00u) | (*((uint8_t *)&g_1065ca58.p_3a));
+    t11 = ((uint32_t)t8 & 0xffffff00u) | (*((uint8_t *)&g_1065ca58.p_39));
+    t12 = (t9 & 0xffffff00u) | (*((uint8_t *)&g_1065ca58.p_38));
     *out_ecx = t11;
     *out_edx = t12;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (SetDefault_9XiWeatherFP9XiWeather_shared_step(t12, t11, t10, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        (SetDefault_9XiWeatherFP9XiWeather_shared_step(t12, t11, t10, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
     t13 = (*out_ecx);
-    t14 = (*out_edx);
-    *out_eax = (XI_GLOBAL(uint32_t, 0x1065ca94u));
+    t14 = (uint32_t)(*out_edx);
+    *out_eax = *((uint32_t *)&g_1065ca58.p_3c);
     *out_edx = t14;
-    t15 = (XI_GLOBAL(uint32_t, 0x1065ca94u));
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t16 = camera_manager_set_far_clip(t15, t15);
-    t17 = (*out_edx);
+    t15 = *((uint32_t *)&g_1065ca58.p_3c);
+    t16 = camera_manager_set_far_clip(xi_as_f32(t15));
+    t17 = (uint32_t)(*out_edx);
     *out_edx = t17;
-    pnx_esp = pnx_sp0_src - 0x1cu;
-    t18 = camera_manager_set_near_clip((XI_GLOBAL(uint32_t, 0x1065ca98u)), (XI_GLOBAL(uint32_t, 0x1065ca98u)));
-    t19 = (*out_edx);
-    if ((XI_GLOBAL(uint32_t, 0x1065cb04u)) == 0u)
+    t18 = camera_manager_set_near_clip(xi_as_f32(*((uint32_t *)&g_1065ca58.p_40)));
+    t19 = (uint32_t)(*out_edx);
+    if (g_1065cb04 == 0)
     {
         eax = t18;
     }
     else
     {
         eax = t18;
-        ecx = (XI_GLOBAL(uint32_t, 0x1065cb04u));
+        ecx = g_1065cb04;
         edx = t19;
-        pnx_esp = pnx_sp0_src - 0x20u;
-        XiZone_DestroyChildList(XI_CAST(unsigned char *, ecx), eax, 0u, 0u, edx, (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        (XI_AT(-8) XiZone_DestroyChildList(ecx, eax, reg_ebx, reg_edi, edx, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         *out_edx = t21;
-        t22 = (ZoneMap_GetCurrent(out_eax), (*out_eax));
+        {
+            pnx_callee_eax = (uint32_t)(*out_eax);
+            t22 = (ZoneMap_GetCurrent(&pnx_callee_eax), pnx_callee_eax);
+        }
         t23 = (*out_edx);
-        if (t22 == 0u)
+        if (t22 == 0)
         {
             eax = t22;
             goto L_1018b0a1;
@@ -119,45 +136,57 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = t22;
         edx = t23;
         esi = t22;
-L_1018b08e: ;
+    L_1018b08e:;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t24 = ZoneMap_SetRecord(XI_CAST(unsigned char *, esi), 0x1065ca58u, 0x1065ca58u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-        t25 = (*out_edx);
-        if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
+        t24 = ZoneMap_SetRecord(-12, (uintptr_t)((struct o_1018b010_v69 *)esi), (uintptr_t)(&g_1065ca58), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+        t25 = (uint32_t)(*out_edx);
+        if (((struct o_1018b010_v69 *)esi)->a_0[0].f_4 != 0)
         {
             eax = t24;
             edx = t25;
-            esi = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+            esi = ((struct o_1018b010_v69 *)esi)->a_0[0].f_4;
             goto L_1018b08e;
         }
         eax = t24;
     }
-L_1018b0a1: ;
-    return;
-L_1018b0a3: ;
+L_1018b0a1:;
+    {
+        *out_eax = eax;
+        return;
+    }
+L_1018b0a3:;
     *out_eax = eax;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t26 = (Camera_SetClearColorRGB(0x80u, 0x80u, 0x80u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t26 = (Camera_SetClearColorRGB(0x80u, 0x80u, 0x80u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
     t27 = (*out_ecx);
-    t28 = (*out_edx);
+    t28 = (uint32_t)(*out_edx);
     *out_ecx = t27;
     *out_edx = t28;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t29 = (SetDefault_9XiWeatherFP9XiWeather_shared_step(0x80u, 0x80u, 0x80u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t29 = (SetDefault_9XiWeatherFP9XiWeather_shared_step(0x80u, 0x80u, 0x80u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
     t30 = (*out_ecx);
-    t31 = (*out_edx);
+    t31 = (uint32_t)(*out_edx);
     *out_ecx = t30;
     *out_edx = t31;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t32 = camera_manager_set_far_clip(0x43000000u, 0x43000000u);
+    t32 = camera_manager_set_far_clip(xi_as_f32(0x43000000u));
     t33 = (*out_ecx);
-    t34 = (*out_edx);
-    arg_0x4 = (uint32_t)(0x43000000u);
-    pnx_esp = pnx_sp0_src - 0x1cu;
+    t34 = (uint32_t)(*out_edx);
+    arg_0x4 = 0x43000000u;
     *out_edx = t34;
-    camera_manager_set_near_clip(t33, arg_0x4); return;
+    {
+        *out_eax = camera_manager_set_near_clip(xi_as_f32((uint32_t)arg_0x4));
+        return;
+    }
 }
+
+#undef ZoneMap_SetRecord
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SetDefault_9XiWeatherFP9XiWeather_native(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a2) SetDefault_9XiWeatherFP9XiWeather_native((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

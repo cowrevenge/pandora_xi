@@ -2,15 +2,15 @@
 #define XI_TYPED
 #include "CXiMovie_CXiMovie_ctor_1021d7f0.h"
 
-struct o_1021d7f0_v61 *CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct o_1021d7f0_1 *self, struct o_1021d7f0_v35 **in_eax, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_1021d7f0_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct o_1021d7f0_1 *self, struct o_1021d7f0_v35 **in_eax, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_1021d7f0_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    uintptr_t l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -30,9 +30,9 @@ struct o_1021d7f0_v61 *CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct o_1021d
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_1021d812;
         case 2:
@@ -40,9 +40,9 @@ struct o_1021d7f0_v61 *CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct o_1021d
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_1021d818;
         case 3:
@@ -50,9 +50,9 @@ struct o_1021d7f0_v61 *CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct o_1021d
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_1021d822;
         case 4:
@@ -60,9 +60,9 @@ struct o_1021d7f0_v61 *CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct o_1021d
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_1021d828;
         case 5:
@@ -70,9 +70,9 @@ struct o_1021d7f0_v61 *CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct o_1021d
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_1021d832;
         case 6:
@@ -80,9 +80,9 @@ struct o_1021d7f0_v61 *CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct o_1021d
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_1021d838;
         case 7:
@@ -90,9 +90,9 @@ struct o_1021d7f0_v61 *CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct o_1021d
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_1021d842;
         case 8:
@@ -100,20 +100,19 @@ struct o_1021d7f0_v61 *CXiMovie_CXiMovie_ctor(uint32_t pnx_entry, struct o_1021d
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_1021d848;
         default:
             break;
     }
-E_1021d7f0:;
     self->f_10 = 0;
     self->f_14 = 0;
     self->f_18 = 0;
     self->f_1c = 0;
-    self->f_0 = (struct o_1006d9c0_10 *)c_1033bdd0;
+    self->f_0 = (struct o_1021d880_v93 *)c_1033bdd0;
     self->f_4 = 0u;
     if (self->f_10 == 0)
     {
@@ -126,7 +125,7 @@ E_1021d7f0:;
     E_1021d812:;
         *out_edx = in_edx;
         t1 = *((struct o_1021d7f0_v35 **)eax);
-        XI_CALL_AT(-8, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)((struct o_1021d7f0_v35 **)eax));
+        XI_CALL_AT(-8, (uintptr_t)t1->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t1, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1021d7f0_v35 **)eax));
         t2 = (uint32_t)(*out_ecx);
         t3 = (uint32_t)(*out_edx);
         ecx = t2;
@@ -140,7 +139,7 @@ E_1021d818:;
     E_1021d822:;
         *out_edx = (uintptr_t)(*((struct o_1021d7f0_v35 **)eax));
         t4 = *((struct o_1021d7f0_v35 **)eax);
-        XI_CALL_AT(-8, (uintptr_t)t4->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_1021d7f0_v35 **)eax));
+        XI_CALL_AT(-8, (uintptr_t)t4->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1021d7f0_v35 **)eax));
         t5 = (uint32_t)(*out_ecx);
         t6 = (*out_edx);
         ecx = t5;
@@ -153,7 +152,7 @@ E_1021d828:;
         eax = (uintptr_t)self->f_18;
     E_1021d832:;
         t7 = *((struct o_1021d7f0_v35 **)eax);
-        XI_CALL_AT(-8, (uintptr_t)t7->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t7, (uintptr_t)((struct o_1021d7f0_v35 **)eax));
+        XI_CALL_AT(-8, (uintptr_t)t7->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t7, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1021d7f0_v35 **)eax));
         t8 = (uint32_t)(*out_ecx);
         ecx = t8;
     }
@@ -163,15 +162,14 @@ E_1021d838:;
     {
         eax = (uintptr_t)self->f_1c;
     E_1021d842:;
-        XI_CALL_AT(-8, (uintptr_t)(*((struct o_1021d7f0_v35 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_1021d7f0_v35 **)eax));
+        XI_CALL_AT(-8, (uintptr_t)(*((struct o_1021d7f0_v35 **)eax))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1021d7f0_v35 **)eax));
     }
 E_1021d848:;
     self->f_1c = 0;
     self->f_20 = 0u;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return (struct o_1021d7f0_v61 *)self;
-    return ((struct o_1021d7f0_v61 *)eax);
+    return (uintptr_t)self;
 }
 
 #undef l_4

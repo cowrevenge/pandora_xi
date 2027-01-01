@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "container_icon_by_id_101dc110.h"
 
-void container_icon_by_id(struct o_10038e10_v592 *param_1, uintptr_t *out_eax)
+void container_icon_by_id(struct o_10162560_v313 *param_1, uintptr_t *out_eax)
 {
-    switch (param_1->f_c)
+    switch ((uint32_t)param_1->f_c)
     {
         case 0:
             *out_eax = g_10666e2c;
@@ -13,7 +13,7 @@ void container_icon_by_id(struct o_10038e10_v592 *param_1, uintptr_t *out_eax)
             *out_eax = (uintptr_t)g_10666e30;
             return;
         case 2:
-            *out_eax = (uintptr_t)g_10666e34;
+            *out_eax = g_10666e34;
             return;
         default:
             *out_eax = 0;
@@ -28,7 +28,7 @@ void container_icon_by_id(struct o_10038e10_v592 *param_1, uintptr_t *out_eax)
             *out_eax = (uintptr_t)g_10666e44;
             return;
         case 7:
-            *out_eax = (uintptr_t)g_10666e48;
+            *out_eax = g_10666e48;
             return;
         case 8:
             *out_eax = (uintptr_t)g_10666e4c;
@@ -37,7 +37,7 @@ void container_icon_by_id(struct o_10038e10_v592 *param_1, uintptr_t *out_eax)
             *out_eax = g_10666e6c;
             return;
         case 10:
-            *out_eax = (uintptr_t)g_10666e50;
+            *out_eax = g_10666e50;
             return;
         case 0xb:
             *out_eax = g_10666e54;
@@ -46,7 +46,7 @@ void container_icon_by_id(struct o_10038e10_v592 *param_1, uintptr_t *out_eax)
             *out_eax = (uintptr_t)g_10666e58;
             return;
         case 0xd:
-            *out_eax = (uintptr_t)g_10666e5c;
+            *out_eax = g_10666e5c;
             return;
         case 0xe:
             *out_eax = g_10666e60;
@@ -55,10 +55,10 @@ void container_icon_by_id(struct o_10038e10_v592 *param_1, uintptr_t *out_eax)
             *out_eax = (uintptr_t)g_10666e64;
             return;
         case 0x10:
-            *out_eax = (uintptr_t)g_10666e68;
+            *out_eax = g_10666e68;
             return;
     }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define container_icon_by_id(a0, a1) container_icon_by_id((struct o_10038e10_v592 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define container_icon_by_id(a0, a1) container_icon_by_id((struct o_10162560_v313 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

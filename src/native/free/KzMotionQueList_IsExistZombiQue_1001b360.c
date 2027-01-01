@@ -8,7 +8,7 @@ uintptr_t KzMotionQueList_IsExistZombiQue(struct o_1001b360_0 *self, uintptr_t i
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_100035b0_v27 *t1;
+    struct o_1001b360_v5 *t1;
     uintptr_t t2;
     uintptr_t t3;
     if (self->f_4 == 0)

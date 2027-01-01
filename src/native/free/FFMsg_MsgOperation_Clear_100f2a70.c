@@ -18,11 +18,11 @@ void FFMsg_MsgOperation_Clear(uint32_t pnx_entry, struct o_100f2a70_1 *self, uin
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -44,134 +44,134 @@ void FFMsg_MsgOperation_Clear(uint32_t pnx_entry, struct o_100f2a70_1 *self, uin
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             in_edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2a80;
         case 2:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             in_edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2a90;
         case 3:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2a9e;
         case 4:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2aa8;
         case 5:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2ab8;
         case 6:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2ac2;
         case 7:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2ad3;
         case 8:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2add;
         case 9:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2aee;
         case 10:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2b1e;
         case 11:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2b39;
         case 12:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2b43;
         case 13:
-            eax = (uintptr_t)((struct o_100f1ba0_6 *)(*out_eax));
+            eax = (uintptr_t)((uintptr_t *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f2b5e;
         default:
             break;
@@ -186,14 +186,14 @@ E_100f2a70:;
     {
         eax = (uintptr_t)self->f_105c;
     E_100f2a80:;
-        if (((struct o_100f1ba0_6 **)eax)[self->f_105a] == 0)
+        if (((uintptr_t **)eax)[self->f_105a] == 0)
         {
             ecx = self->f_105a;
             edx = in_edx;
         }
         else
         {
-            eax = (uintptr_t)((struct o_100f1ba0_6 **)eax)[self->f_105a];
+            eax = (uintptr_t)((uintptr_t **)eax)[self->f_105a];
             ecx = self->f_105a;
         E_100f2a90:;
             *out_edx = in_edx;
@@ -279,8 +279,8 @@ E_100f2b39:;
     }
 E_100f2b5e:;
     self->f_d0 = 0u;
-    self->f_68 = (uint8_t)0u;
-    self->f_78 = (uint8_t)0u;
+    self->f_68_1 = (uint8_t)0u;
+    self->f_78_1 = (uint8_t)0u;
     self->f_88 = (uint8_t)0u;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

@@ -4,7 +4,7 @@
 
 void SqDebug_GetFlagByte14(struct o_102857f0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)param_1->f_14));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)param_1->f_14_1));
     return;
 }
 

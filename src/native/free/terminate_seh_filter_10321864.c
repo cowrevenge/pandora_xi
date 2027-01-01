@@ -4,10 +4,10 @@
 
 uint32_t terminate_seh_filter(uint32_t eax)
 {
-    uint32_t l_4;
-    uint32_t *esp = &l_4;
-    *esp = 1u;
-    return *esp;
+    struct o_100013c0_t3 l_4;
+    struct o_100013c0_t3 *esp = &l_4;
+    esp->f_0 = 1u;
+    return esp->f_0;
     return 0u;
 }
 

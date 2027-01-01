@@ -4,5 +4,5 @@
 #include "objects64.h"
 void YkJpeg_MakeHuff(struct o_101cf870_0 *self, uintptr_t *out_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkJpeg_MakeHuff(a0, a1, a2, a3) (XI_SP(a1) YkJpeg_MakeHuff((struct o_101cf870_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define YkJpeg_MakeHuff(a0, a1, a2, a3) YkJpeg_MakeHuff((struct o_101cf870_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

@@ -2,8 +2,8 @@
 #define XI_TYPED
 #include "StChannel_AllocFromPool_set_global_helper_10275c50.h"
 
-void StChannel_AllocFromPool_set_global_helper(uint32_t param_1)
+uint32_t StChannel_AllocFromPool_set_global_helper(uint32_t param_1)
 {
     g_1099d1f8 = param_1;
-    return;
+    return param_1;
 }

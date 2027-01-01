@@ -24,7 +24,7 @@ uint32_t NT_global_state_small(uintptr_t arg1, uintptr_t arg2, uint32_t in_edx, 
     {
         ecx = g_1048fdf4;
         *out_edx = in_edx;
-        ((uint32_t)fn_10312090(arg1, (uint32_t)ecx + 0xf0u, arg2, arg2, (*out_edx), out_edx));
+        fn_10312090(arg1, (uint32_t)ecx + 0xf0u, arg2, arg2, (*out_edx), out_edx);
         t1 = (uint32_t)(*out_edx);
         eax = 0u;
         edx = t1;

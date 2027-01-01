@@ -34,37 +34,40 @@ extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintp
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-uint32_t StTrigger_AllocFromPool(uint32_t pnx_entry, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t StTrigger_AllocFromPool(uint32_t pnx_entry, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10001e70_v183 *)(uintptr_t)(xi_my + (4)))
-#define a_8 (*(struct o_10001e70_v183 *)(uintptr_t)(xi_my + (8)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define a_4 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (4)))
+#define a_8 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (8)))
 #else
-    uint32_t l_1c;
-    uint32_t l_18;
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
-    struct o_10001e70_v183 a_4;
-    struct o_10001e70_v183 a_8;
-    *(uint32_t *)((unsigned char *)&a_4 + 0) = arg_0x4;
-    *(uint32_t *)((unsigned char *)&a_8 + 0) = arg_0x8;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
+    struct o_10004eb0_0 a_4;
+    struct o_10004eb0_0 a_8;
+    a_4.f_0 = arg_0x4;
+    a_8.f_0 = arg_0x8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
@@ -83,83 +86,83 @@ uint32_t StTrigger_AllocFromPool(uint32_t pnx_entry, uintptr_t in_df, uintptr_t 
     switch (pnx_entry)
     {
         case 1:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10252f99;
         case 2:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10252fa1;
         case 3:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_10252fae;
         case 4:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10252fb5;
         case 5:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_10252fcc;
         case 6:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_10252fdb;
         case 7:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_10252fe3;
         case 8:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_10252ffa;
         case 9:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_10253009;
         case 10:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_1025300d;
         case 11:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_10253014;
         case 12:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             goto E_10253023;
         case 13:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -167,8 +170,7 @@ uint32_t StTrigger_AllocFromPool(uint32_t pnx_entry, uintptr_t in_df, uintptr_t 
         default:
             break;
     }
-E_10252f90:;
-    l_4 = in_esi;
+    l_4.f_0 = in_esi;
     if (arg_0x4 != 0u)
     {
         esi = arg_0x4;
@@ -182,27 +184,30 @@ E_10252f99:;
     }
     eax = arg_0x8;
 E_10252fa1:;
-    l_8 = 0x24u;
-    l_c = (uintptr_t)(&g_10389ca0);
-    l_10 = eax;
+    l_8.f_0 = 0x24u;
+    l_c.f_0 = (uintptr_t)(&g_10389ca0);
+    l_10.f_0 = eax;
     *out_edx = in_edx;
-    ((uint32_t)sqMemFree(-20, eax, (uintptr_t)(&g_10389ca0), 0x24u, 0u, out_eax, out_ecx, out_edx));
+    ((uint32_t)sqMemFree(-20, eax, (uintptr_t)(&g_10389ca0), 0x24u, in_df, &pnx_callee_eax, out_ecx, out_edx));
     t1 = (uint32_t)(*out_edx);
     edx = t1;
 E_10252fae:;
-    *out_esi = l_4;
+    *out_esi = l_4.f_0;
     *out_edx = edx;
     return 0u;
 L_10252fb5:;
 E_10252fb5:;
-    l_8 = 0u;
-    l_c = (uintptr_t)(&a_8);
-    l_10 = (uintptr_t)(&a_4);
-    l_14 = 0u;
-    l_18 = 0u;
-    l_1c = 1u;
+    l_8.f_0 = 0u;
+    l_c.f_0 = (uintptr_t)(&a_8);
+    l_10.f_0 = (uintptr_t)(&a_4);
+    l_14.f_0 = 0u;
+    l_18.f_0 = 0u;
+    l_1c.f_0 = 1u;
     *out_ecx = (uintptr_t)(&a_4);
-    (StChannel_AllocFromPool_shared_step(1u, 0u, 0u, (uintptr_t)(&a_4), (uintptr_t)(&a_8), 0u, &pnx_callee_eax), 0u);
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        (StChannel_AllocFromPool_shared_step(1u, 0u, 0u, (uintptr_t)(&a_4), (uintptr_t)(&a_8), 0u, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
     t2 = (*out_ecx);
     ecx = t2;
 E_10252fcc:;
@@ -215,20 +220,23 @@ E_10252fcc:;
     eax = arg_0x8;
     edx = arg_0x4;
 E_10252fdb:;
-    l_8 = 2u;
+    l_8.f_0 = 2u;
     *out_edx = edx;
     XI_CALL_AT(-4, (uintptr_t)g_103290f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)2u);
     t3 = (uint32_t)(*out_edx);
     edx = t3;
 E_10252fe3:;
-    l_8 = 0u;
-    l_c = (uintptr_t)(&a_8);
-    l_10 = (uintptr_t)(&a_4);
-    l_14 = 0u;
-    l_18 = 0u;
-    l_1c = 1u;
+    l_8.f_0 = 0u;
+    l_c.f_0 = (uintptr_t)(&a_8);
+    l_10.f_0 = (uintptr_t)(&a_4);
+    l_14.f_0 = 0u;
+    l_18.f_0 = 0u;
+    l_1c.f_0 = 1u;
     *out_ecx = (uintptr_t)(&a_4);
-    (StChannel_AllocFromPool_shared_step(1u, 0u, 0u, (uintptr_t)(&a_4), (uintptr_t)(&a_8), 0u, &pnx_callee_eax), 0u);
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        (StChannel_AllocFromPool_shared_step(1u, 0u, 0u, (uintptr_t)(&a_4), (uintptr_t)(&a_8), 0u, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
     t4 = (*out_ecx);
     ecx = t4;
 E_10252ffa:;
@@ -240,47 +248,49 @@ E_10252ffa:;
     }
     edx = arg_0x4;
 E_10253009:;
-    *out_esi = l_4;
+    *out_esi = l_4.f_0;
     *out_edx = edx;
     return 0u;
 L_1025300d:;
 E_1025300d:;
-    l_8 = 1u;
+    l_8.f_0 = 1u;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t5 = (StChannel_AllocFromPool_set_global_helper(1u), 0u);
+    t5 = StChannel_AllocFromPool_set_global_helper(1u);
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     eax = t5;
     ecx = t6;
     edx = t7;
 E_10253014:;
-    l_c = 0x36u;
-    l_10 = (uintptr_t)(&g_10389c94);
-    l_14 = esi;
-    l_18 = 1u;
+    l_c.f_0 = 0x36u;
+    l_10.f_0 = (uintptr_t)(&g_10389c94);
+    l_14.f_0 = esi;
+    l_18.f_0 = 1u;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t8 = ((uint32_t)sqMemPoolAlloc(-28, 0x0u, 0x36u, 1u, esi, (uintptr_t)(&g_10389c94), in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t8 = ((uint32_t)sqMemPoolAlloc(-28, 0x0u, 0x36u, 1u, esi, (uintptr_t)(&g_10389c94), in_df, reg_ebp, reg_ebx, reg_edi, (*out_esi), reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     t9 = (uint32_t)(*out_ecx);
     t10 = (uint32_t)(*out_edx);
     eax = t8;
     ecx = t9;
     edx = t10;
 E_10253023:;
-    l_1c = 0u;
+    l_1c.f_0 = 0u;
     *out_edx = edx;
-    (StChannel_AllocFromPool_set_global_helper(0u), 0u);
+    StChannel_AllocFromPool_set_global_helper(0u);
     t11 = (uint32_t)(*out_edx);
     edx = t11;
     esi = (uint32_t)eax;
 E_1025302c:;
-    *out_esi = l_4;
+    *out_esi = l_4.f_0;
     *out_edx = edx;
     return (uint32_t)esi;
-    return (uint32_t)eax;
 }
 
 #undef StChannel_AllocFromPool_shared_step
@@ -297,4 +307,4 @@ E_1025302c:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StTrigger_AllocFromPool(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) StTrigger_AllocFromPool(((a0) == 0x10252f99u ? 1u : (a0) == 0x10252fa1u ? 2u : (a0) == 0x10252faeu ? 3u : (a0) == 0x10252fb5u ? 4u : (a0) == 0x10252fccu ? 5u : (a0) == 0x10252fdbu ? 6u : (a0) == 0x10252fe3u ? 7u : (a0) == 0x10252ffau ? 8u : (a0) == 0x10253009u ? 9u : (a0) == 0x1025300du ? 10u : (a0) == 0x10253014u ? 11u : (a0) == 0x10253023u ? 12u : (a0) == 0x1025302cu ? 13u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define StTrigger_AllocFromPool(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) StTrigger_AllocFromPool(((a0) == 0x10252f99u ? 1u : (a0) == 0x10252fa1u ? 2u : (a0) == 0x10252faeu ? 3u : (a0) == 0x10252fb5u ? 4u : (a0) == 0x10252fccu ? 5u : (a0) == 0x10252fdbu ? 6u : (a0) == 0x10252fe3u ? 7u : (a0) == 0x10252ffau ? 8u : (a0) == 0x10253009u ? 9u : (a0) == 0x1025300du ? 10u : (a0) == 0x10253014u ? 11u : (a0) == 0x10253023u ? 12u : (a0) == 0x1025302cu ? 13u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

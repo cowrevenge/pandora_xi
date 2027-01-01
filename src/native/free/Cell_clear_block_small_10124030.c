@@ -11,7 +11,7 @@ uint32_t Cell_clear_block_small(struct o_10124030_0 *self, uint32_t in_df, uintp
     *out_edx = (uintptr_t)self;
     while (count != 0u)
     {
-        *((uint32_t *)addr) = 0u;
+        ((struct o_100013c0_t3 *)addr)->f_0 = 0u;
         addr = (uint32_t)addr + (step);
         --count;
     }

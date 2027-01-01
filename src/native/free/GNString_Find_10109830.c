@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GNString_Find_10109830.h"
 
-uintptr_t GNString_Find(struct o_10109830_0 *self, uint32_t arg1, uintptr_t in_edx)
+uint32_t GNString_Find(struct o_10109830_0 *self, uint32_t arg1, uintptr_t in_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -32,21 +32,21 @@ L_1010984b:;
     }
     if (((int8_t)edx) < 0)
     {
-        if (((struct o_100b25f0_v323 *)ecx)->f_1 == 0u)
+        if (((struct o_10076ab0_v1470 *)ecx)->f_1 == 0u)
         {
-            edx = (edx & 0xffffff00u) | ((struct o_100b25f0_v323 *)ecx)->f_1;
+            edx = (edx & 0xffffff00u) | ((struct o_10076ab0_v1470 *)ecx)->f_1;
         }
         else
         {
-            edx = (edx & 0xffffff00u) | ((struct o_100b25f0_v323 *)ecx)->f_1;
-            ecx = (uintptr_t)(&((struct o_100b25f0_v323 *)ecx)->f_1);
+            edx = (edx & 0xffffff00u) | ((struct o_10076ab0_v1470 *)ecx)->f_1;
+            ecx = (uintptr_t)(&((struct o_10076ab0_v1470 *)ecx)->f_1);
             esi = esi + 1u;
         }
     }
-    if (((struct o_100b25f0_v323 *)ecx)->f_1 != 0u)
+    if (((struct o_10076ab0_v1470 *)ecx)->f_1 != 0u)
     {
-        edx = (edx & 0xffffff00u) | ((struct o_100b25f0_v323 *)ecx)->f_1;
-        ecx = (uintptr_t)(&((struct o_100b25f0_v323 *)ecx)->f_1);
+        edx = (edx & 0xffffff00u) | ((struct o_10076ab0_v1470 *)ecx)->f_1;
+        ecx = (uintptr_t)(&((struct o_10076ab0_v1470 *)ecx)->f_1);
         esi = esi + 1u;
         goto L_1010984b;
     }
@@ -54,8 +54,7 @@ L_10109865:;
     return ((uint32_t)eax & 0xffff0000u) | ((uint16_t)((uint32_t)eax | 0xffffu));
 L_1010986d:;
     return ((uint32_t)eax & 0xffff0000u) | ((uint16_t)esi);
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_Find(a0, a1, a2) ((uint32_t)(uintptr_t)GNString_Find((struct o_10109830_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2)))
+#define GNString_Find(a0, a1, a2) GNString_Find((struct o_10109830_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2))

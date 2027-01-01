@@ -31,13 +31,13 @@ uint32_t OnMove__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppF
     uint32_t t21;
     uint32_t t22;
     uint32_t t3;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
-    struct o_10001cc0_1 *t8;
+    struct o_100013c0_v172 *t8;
     uintptr_t t9;
     double x0;
-    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_10040220_v651 *)g_1047bfa8)->f_eb0));
+    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_10040220_v657 *)g_1047bfa8)->f_eb0));
     t2 = g_1047bfa8;
     t3 = self->f_40;
     d4 = (double)g_103295d8;
@@ -52,7 +52,7 @@ uint32_t OnMove__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppF
     x0 = d1;
     g_1065ca4c.f_0_4 = ecx;
     t5 = *(uint32_t *)&self->f_48;
-    *(uint32_t *)&g_1065ca54 = t5;
+    *(uint32_t *)&g_1065ca54 = (uint32_t)t5;
     t6 = self->f_50;
     g_1065ca48.f_0_4 = t6;
     t7 = *(uint32_t *)&self->f_58;
@@ -60,7 +60,7 @@ uint32_t OnMove__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppF
     *out_eax = t6;
     *out_edx = (uintptr_t)self->f_0;
     t8 = self->f_0;
-    XI_CALL_AT(0, (uintptr_t)t8->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);    t9 = (uint32_t)(*out_eax);
+    t9 = XI_CALL_AT(0, (uintptr_t)t8->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
     t10 = (*out_edx);
     *out_edx = t10;
     return ((uint32_t)t9 & 0xffffff00u) | 1u;

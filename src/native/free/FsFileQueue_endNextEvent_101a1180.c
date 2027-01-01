@@ -1,21 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a1180 */
 #define XI_TYPED
 #include "FsFileQueue_endNextEvent_101a1180.h"
-
-/* not converted yet: TextInputFiles_ReleaseSemaphoreAt4 */
-#ifdef XI_JUDGE32
-#include "TextInputFiles_ReleaseSemaphoreAt4_101b9530.h"
-#define TextInputFiles_ReleaseSemaphoreAt4(a0, a1) ((uintptr_t)(uint32_t)(TextInputFiles_ReleaseSemaphoreAt4)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t TextInputFiles_ReleaseSemaphoreAt4(uintptr_t, uintptr_t);
-#endif
-/* not converted yet: Event_Wait */
-#ifdef XI_JUDGE32
 #include "Event_Wait_101b9550.h"
-#define Event_Wait(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(Event_Wait)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t Event_Wait(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
+#include "TextInputFiles_ReleaseSemaphoreAt4_101b9530.h"
+
 uint32_t FsFileQueue_endNextEvent(struct o_101a1180_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
@@ -27,9 +15,9 @@ uint32_t FsFileQueue_endNextEvent(struct o_101a1180_0 *self, uint32_t in_edx, ui
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    struct o_101a0950_1 *t8;
+    struct o_100141c0_0 *t8;
     uint32_t t9;
-    Event_Wait((uintptr_t)self->f_1c, 0xffffffffu, &pnx_callee_eax, out_edx);
+    Event_Wait((struct o_1001b0f0_v31 *)self->f_1c, 0xffffffffu, &pnx_callee_eax, out_edx);
     t1 = (*out_edx);
     if (((int32_t)self->f_c) <= 0)
     {
@@ -68,16 +56,13 @@ uint32_t FsFileQueue_endNextEvent(struct o_101a1180_0 *self, uint32_t in_edx, ui
     t7 = self->f_c - 1u;
     t8 = self->f_1c;
     self->f_c = t7;
-    ((uint32_t)TextInputFiles_ReleaseSemaphoreAt4((uintptr_t)t8, 0u));
+    TextInputFiles_ReleaseSemaphoreAt4((struct o_1001b0f0_v31 *)t8, 0u);
     return 1u;
 L_101a1201:;
-    t9 = ((uint32_t)TextInputFiles_ReleaseSemaphoreAt4((uintptr_t)self->f_1c, 0u));
+    t9 = TextInputFiles_ReleaseSemaphoreAt4((struct o_1001b0f0_v31 *)self->f_1c, 0u);
     return 0xffffffffu;
     return 0u;
 }
-
-#undef TextInputFiles_ReleaseSemaphoreAt4
-#undef Event_Wait
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsFileQueue_endNextEvent(a0, a1, a2, a3) FsFileQueue_endNextEvent((struct o_101a1180_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))

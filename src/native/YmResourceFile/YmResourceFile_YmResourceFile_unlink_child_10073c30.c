@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmResourceFile_YmResourceFile_unlink_child_10073c30.h"
 
-void YmResourceFile_YmResourceFile_unlink_child(uint32_t arg4, uintptr_t *arg1, struct o_10073c30_2 *arg2, uint32_t arg3)
+void YmResourceFile_YmResourceFile_unlink_child(uint32_t arg4, struct o_10004ed0_0 *arg1, struct o_10073c30_2 *arg2, uint32_t arg3)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -27,7 +27,7 @@ L_10073c48:;
         goto L_10073c48;
     }
 L_10073c56:;
-    *arg1 = 0u;
+    arg1->f_0 = 0u;
     return;
 L_10073c64:;
     if ((arg2->f_24 & 0x7fu) == arg3)
@@ -51,7 +51,7 @@ L_10073c75:;
         eax = (uintptr_t)((struct o_10073c30_v6 *)ecx)->f_2c;
         goto L_10073c75;
     }
-    *arg1 = 0u;
+    arg1->f_0 = 0u;
     return;
 L_10073c96:;
     eax = (uintptr_t)(*((struct o_10073c30_v6 **)eax));
@@ -77,12 +77,12 @@ L_10073ca3:;
         goto L_10073ca3;
     }
     ecx = (uintptr_t)((struct o_10073c30_v27 *)eax)->f_10;
-    *arg1 = ecx;
+    arg1->f_0 = ecx;
     return;
 L_10073cbf:;
-    *arg1 = ecx;
+    arg1->f_0 = ecx;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_YmResourceFile_unlink_child(a0, a1, a2, a3) YmResourceFile_YmResourceFile_unlink_child((a0), (uintptr_t *)(uintptr_t)(a1), (struct o_10073c30_2 *)(uintptr_t)(a2), (a3))
+#define YmResourceFile_YmResourceFile_unlink_child(a0, a1, a2, a3) YmResourceFile_YmResourceFile_unlink_child((a0), (struct o_10004ed0_0 *)(uintptr_t)(a1), (struct o_10073c30_2 *)(uintptr_t)(a2), (a3))

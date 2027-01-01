@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void Blend_global_state_routine(void);
+uint32_t Blend_global_state_routine(void);

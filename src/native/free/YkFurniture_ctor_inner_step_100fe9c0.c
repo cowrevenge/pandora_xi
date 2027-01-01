@@ -13,7 +13,7 @@ void YkFurniture_ctor_inner_step(uintptr_t param_1, uint32_t param_2, struct o_1
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)param_3->f_13_1) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)param_3->f_13) & 0xffu))));
     return;
 }
 

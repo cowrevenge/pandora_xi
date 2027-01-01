@@ -4,7 +4,7 @@
 
 void SceneRecord_ClearGroupField4(uint32_t arg1)
 {
-if ((int32_t)arg1 >= 0)
+    if ((int32_t)arg1 >= 0)
     {
         if ((int32_t)arg1 < (int32_t)(XI_GLOBAL(uint32_t, 0x1099b180u)))
         {

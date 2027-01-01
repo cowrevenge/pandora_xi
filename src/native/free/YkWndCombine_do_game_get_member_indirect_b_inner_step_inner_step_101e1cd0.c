@@ -11,7 +11,7 @@ void YkWndCombine_do_game_get_member_indirect_b_inner_step_inner_step(uintptr_t 
     while ((((struct o_101e1cd0_v1 *)piVar1)->f_0 == 0) || ((uintptr_t)((struct o_101e1cd0_v1 *)piVar1)->f_20 != param_2))
     {
         iVar2 = iVar2 + 1;
-        piVar1 = (uintptr_t)((((struct o_101e1cd0_v1 *)piVar1) + (1)));
+        piVar1 = (uintptr_t)(&((struct o_101e1cd0_v1 *)piVar1)->a_24[0]);
         if (9 < iVar2)
         {
             *out_eax = 0x0;

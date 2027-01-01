@@ -52,20 +52,20 @@ void macro_do_gcEquipLookStart(void *self, struct o_101a75c0_1 *arg1, uintptr_t 
         ebp = 0u;
         esi = (uintptr_t)t4;
     L_101a75e2:;
-        if (((struct o_101303e0_v4 *)esi) == 0)
+        if (((struct o_101303e0_v17 *)esi) == 0)
         {
             goto L_101a7647;
         }
-        t6 = arg1->a_10[(int32_t)(((struct o_101303e0_v4 *)esi)->f_0)].f_0;
-        arg1->a_10[(int32_t)(((struct o_101303e0_v4 *)esi)->f_0)].f_0 = (uint8_t)((t6 & 0xfdu) | 1u);
-        t7 = ((struct o_101303e0_v4 *)esi)->f_0;
-        t8 = arg1->a_10[(int32_t)(((struct o_101303e0_v4 *)esi)->f_0)].f_0;
-        t9 = ((struct o_101303e0_v4 *)esi)->f_5;
+        t6 = arg1->a_10[(int32_t)(((struct o_101303e0_v17 *)esi)->f_0)].f_0;
+        arg1->a_10[(int32_t)(((struct o_101303e0_v17 *)esi)->f_0)].f_0 = (uint8_t)((t6 & 0xfdu) | 1u);
+        t7 = ((struct o_101303e0_v17 *)esi)->f_0;
+        t8 = arg1->a_10[(int32_t)(((struct o_101303e0_v17 *)esi)->f_0)].f_0;
+        t9 = ((struct o_101303e0_v17 *)esi)->f_5;
         arg1->a_10[(int32_t)t7].f_0 = (uint8_t)((uint8_t)((t8 & 3u) ^ (t9 << 2u)));
-        t10 = ((struct o_101303e0_v4 *)esi)->f_4;
-        arg1->a_10[(int32_t)(((struct o_101303e0_v4 *)esi)->f_0)].f_1 = (uint8_t)((uint8_t)t10);
-        t11 = ((uint32_t)edx & 0xffffff00u) | ((struct o_101303e0_v4 *)esi)->f_4;
-        t12 = ((struct o_101303e0_v4 *)esi)->f_5;
+        t10 = ((struct o_101303e0_v17 *)esi)->f_4;
+        arg1->a_10[(int32_t)(((struct o_101303e0_v17 *)esi)->f_0)].f_1 = (uint8_t)((uint8_t)t10);
+        t11 = ((uint32_t)edx & 0xffffff00u) | ((struct o_101303e0_v17 *)esi)->f_4;
+        t12 = ((struct o_101303e0_v17 *)esi)->f_5;
         *out_eax = t12;
         *out_ecx = ((uint32_t)((uintptr_t)(&arg1->a_10[(int32_t)t7]) & 0xffffff00u)) | t10;
         *out_edx = t11;
@@ -82,7 +82,7 @@ void macro_do_gcEquipLookStart(void *self, struct o_101a75c0_1 *arg1, uintptr_t 
         {
             eax = (uintptr_t)t13;
             edx = t15;
-            t16 = ((struct o_101303e0_v4 *)esi)->f_0;
+            t16 = ((struct o_101303e0_v17 *)esi)->f_0;
             t17 = *((uint16_t *)eax);
             arg1->a_10[(int32_t)t16].f_2 = (uint16_t)((uint16_t)t17);
             ecx = t16;

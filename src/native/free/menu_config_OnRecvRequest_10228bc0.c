@@ -21,10 +21,11 @@ uint32_t menu_config_OnRecvRequest(uint32_t arg1, uint32_t in_eax, uint32_t in_e
     {
         *out_eax = in_eax;
         *out_edx = in_edx;
-        t1 = (menu_conf1_fn_10228b40((uint8_t *)g_106671cc), 0u);
+        menu_conf1_fn_10228b40((uint8_t *)g_106671cc);
+        t1 = 0u;
         t2 = (uint32_t)(*out_edx);
         *out_edx = t2;
-        t3 = (menu_conf1_empty(), 0u);
+        t3 = menu_conf1_empty((uint32_t)(*out_eax));
         t4 = (uint32_t)(*out_edx);
         eax = t3;
         edx = t4;

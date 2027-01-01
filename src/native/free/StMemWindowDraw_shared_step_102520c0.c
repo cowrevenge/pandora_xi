@@ -14,7 +14,7 @@
 extern uintptr_t StMemWindowDraw_do_FindArena(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define StMemWindowDraw_do_FindArena(sp, ...) (StMemWindowDraw_do_FindArena)(__VA_ARGS__)
 #endif
-uintptr_t StMemWindowDraw_shared_step(void *self, void *arg1, uintptr_t arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t StMemWindowDraw_shared_step(void *self, void *arg1, uintptr_t arg2, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -39,10 +39,10 @@ uintptr_t StMemWindowDraw_shared_step(void *self, void *arg1, uintptr_t arg2, ui
     edx = in_edx;
     esi = 0u;
 L_102520d4:;
-    *out_eax = eax;
+    *out_eax = (uintptr_t)((void *)eax);
     *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    t1 = StMemWindowDraw_do_FindArena(-16, (uintptr_t)((void *)(*out_ecx)), eax, out_ecx, out_edx);
+    t1 = StMemWindowDraw_do_FindArena(-16, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((void *)eax), out_ecx, out_edx);
     t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     if (t1 == 0)
@@ -68,4 +68,4 @@ L_102520eb:;
 #undef StMemWindowDraw_do_FindArena
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StMemWindowDraw_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) StMemWindowDraw_shared_step((void *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))
+#define StMemWindowDraw_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) StMemWindowDraw_shared_step((void *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

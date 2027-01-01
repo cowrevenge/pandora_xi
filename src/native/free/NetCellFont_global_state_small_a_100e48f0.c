@@ -1,16 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e48f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e48f0 */
+#define XI_TYPED
 #include "NetCellFont_global_state_small_a_100e48f0.h"
 
-void NetCellFont_global_state_small_a(uint32_t *out_eax)
+void NetCellFont_global_state_small_a(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (184312))); return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    if (g_104dfd98 == 0)
+    {
+        goto L_100e4900;
+    }
+    eax = g_104dfd98;
+    {
+        *out_eax = ((struct o_10014220_v6 *)eax)->a_2cfe4[5];
+        return;
+    }
+L_100e4900:;
+    {
+        *out_eax = 0u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_global_state_small_a(a0) NetCellFont_global_state_small_a((uintptr_t *)(uintptr_t)(a0))

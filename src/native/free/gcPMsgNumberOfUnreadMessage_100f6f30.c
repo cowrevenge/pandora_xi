@@ -11,7 +11,7 @@ void gcPMsgNumberOfUnreadMessage(uintptr_t *out_eax)
     }
     else
     {
-        uVar1 = ((struct o_100f7020_v1 *)g_104df908)->f_a;
+        uVar1 = ((struct o_100f6ef0_v0 *)g_104df908)->f_a;
     }
     if (uVar1 < 200)
     {

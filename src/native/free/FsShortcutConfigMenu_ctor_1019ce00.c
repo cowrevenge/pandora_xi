@@ -33,7 +33,7 @@ void FsShortcutConfigMenu_ctor(uintptr_t param_1, struct o_1019ce00_1 *in_ebx, u
     uintptr_t puVar2;
     uintptr_t puVar3;
     *out_eax = (TextInputFiles_ByteTableCtor(param_1, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-    ((struct o_1019ce00_0 *)param_1)->a_0[0].f_0 = (uintptr_t)c_10337028;
+    ((struct o_1019ce00_0 *)param_1)->f_0 = (uintptr_t)c_10337028;
     *out_eax = ((XI_AT(-16) FsShortcutConfigMenu_keyboardStoreToMenu((struct o_1019cf60_0 *)in_ebx, (*out_eax), (*out_edx), &pnx_callee_ecx, out_edx)), 0u);
     puVar2 = (uint32_t)(((int)param_1) + 0x29);
     puVar3 = (uint32_t)(((int)param_1) + 0x49);

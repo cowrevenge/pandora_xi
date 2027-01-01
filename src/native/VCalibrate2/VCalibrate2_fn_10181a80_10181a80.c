@@ -7,7 +7,7 @@ void VCalibrate2_fn_10181a80(struct o_1002d340_16 *in_eax, uintptr_t *out_ecx, u
 {
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    zone_collision_get_bounds((struct o_10168f40_0 *)((struct o_10181a80_1 *)(*out_ecx)), (struct o_10168f40_1 *)in_eax, pnx_callee_st, &pnx_callee_top, 0u);
+    zone_collision_get_bounds((struct o_10168f40_0 *)((struct o_10181a60_1 *)(*out_ecx)), (struct o_10168f40_1 *)in_eax, pnx_callee_st, &pnx_callee_top, 0u);
     return;
 }
 

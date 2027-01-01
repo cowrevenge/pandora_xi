@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "game_do_std_noop_indirect_a_wrapper_inner_step_10254bd0.h"
 
-void game_do_std_noop_indirect_a_wrapper_inner_step(uintptr_t param_1, uintptr_t in_ecx, uintptr_t *out_eax)
+void game_do_std_noop_indirect_a_wrapper_inner_step(uintptr_t param_1, uint32_t in_ecx, uintptr_t *out_eax)
 {
     *out_eax = in_ecx;
     uint8_t uStack_1;
@@ -15,4 +15,4 @@ void game_do_std_noop_indirect_a_wrapper_inner_step(uintptr_t param_1, uintptr_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_do_std_noop_indirect_a_wrapper_inner_step(a0, a1, a2) game_do_std_noop_indirect_a_wrapper_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define game_do_std_noop_indirect_a_wrapper_inner_step(a0, a1, a2) game_do_std_noop_indirect_a_wrapper_inner_step((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

@@ -9,7 +9,7 @@ void KaListBox_fn_1022a620(struct o_1022a620_0 *param_1, uintptr_t param_2, uint
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_2;
     param_1->f_89 = (uint8_t)0;
-    ((XI_AT(-12) OnKeyDown_menu_evitem((struct o_1022a660_0 *)param_1, (*out_eax), 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    ((XI_AT(-12) OnKeyDown_menu_evitem((struct o_1022a660_0 *)param_1, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     return;
 }
 

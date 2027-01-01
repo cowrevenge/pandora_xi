@@ -1,20 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a9200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a9200 */
+#define XI_TYPED
 #include "FinishMonsterTechnic_100a9200.h"
 #include "XiSkeletonActor_XiSkeletonActor_DeleteResp_P14YmResourceFile_100d4470.h"
 #include "YmResource_YmResource_GetRootParent_10072240.h"
 
-void FinishMonsterTechnic(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FinishMonsterTechnic(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (YmResource_YmResource_GetRootParent(0u, out_eax), (*out_eax));
-      (XiSkeletonActor_XiSkeletonActor_DeleteResp_P14YmResourceFile(XI_CAST(struct XiSkeletonActor *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, iVar1) + (20)), (*out_edx), (pnx_esp - 0x8u), out_edx), 0u);
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    *out_eax = param_1;
+    struct o_10028cd0_v255 *iVar1;
+    iVar1 = (YmResource_YmResource_GetRootParent(0, out_eax), ((struct o_10028cd0_v255 *)(*out_eax)));
+    ((XI_AT(-8) XiSkeletonActor_XiSkeletonActor_DeleteResp_P14YmResourceFile((struct o_100d4470_0 *)((struct o_100a9200_3 *)(*out_ecx)), iVar1->f_14, (uint32_t)(*out_edx), out_edx)), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FinishMonsterTechnic(a0, a1, a2, a3, a4) (XI_SP(a1) FinishMonsterTechnic((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -8,7 +8,7 @@ void XiControlActor_XiControlActor_static_init_ActorHandle_Constructor_a(uintptr
 {
     XI_ENTER
     *out_eax = (XiControlActor_fn_100a56b0((uint32_t)(*out_eax), out_edx), 0u);
-    (XI_AT(0) XiControlActor_XiControlActor_call_atexit_a((uint32_t)(*out_ecx), (uint32_t)(*out_eax), out_edx));
+    (XI_AT(0) XiControlActor_XiControlActor_call_atexit_a((*out_ecx), (uint32_t)(*out_eax), out_edx));
     return;
     return;
 }

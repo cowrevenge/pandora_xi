@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqcoConnector_noop_indirect_1028d750.h"
 
-void SqcoConnector_noop_indirect(void)
+uint32_t SqcoConnector_noop_indirect(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

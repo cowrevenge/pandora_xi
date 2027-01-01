@@ -52,7 +52,7 @@ uintptr_t D3DX_skip_variable(void *self, uintptr_t in_edx, uintptr_t arg_0x4, ui
     edi = (uintptr_t)t4;
     *out_eax = eax;
     *out_edx = in_edx;
-    t6 = XI_CALL_AT(0, (uintptr_t)((struct o_102edf75_v13 *)edi)->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t6 = XI_CALL_AT(-24, (uintptr_t)((struct o_102edf75_v13 *)edi)->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t7 = (*out_edx);
     if (((uint8_t)t6) == 0u)
     {
@@ -66,7 +66,7 @@ uintptr_t D3DX_skip_variable(void *self, uintptr_t in_edx, uintptr_t arg_0x4, ui
     arg_0x4 = t8;
     ebx = t9;
 L_102eea40:;
-    arg_0x4 = (uint32_t)((uint32_t)arg_0x4 - 1u);
+    arg_0x4 = (uint32_t)arg_0x4 - 1u;
     t10 = (*ebx) << 8u;
     if (((uint32_t)arg_0x4) != 0u)
     {
@@ -78,7 +78,7 @@ L_102eea40:;
     loc_8 = t10;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t11 = XI_CALL_AT(-24, (uintptr_t)((struct o_102edf75_v44 *)edi)->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
+    t11 = XI_CALL_AT(-24, (uintptr_t)((struct o_102edf75_v44 *)edi)->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 0u);
     t12 = (*out_edx);
     if (((uint8_t)t11) != 0u)
     {
@@ -89,7 +89,7 @@ L_102eea40:;
 L_102eea5a:;
     eax = (uint32_t)eax & 0xffffff00u;
 L_102eeaad:;
-    return (uint32_t)eax;
+    return eax;
 L_102eea5e:;
     t13 = ((struct o_102edf75_v44 *)edi)->f_4;
     t14 = ((struct o_102edf75_v44 *)edi)->f_0;
@@ -102,17 +102,17 @@ L_102eea66:;
     ((struct o_102eea16_v47 *)esi)->f_0->f_18 = t16;
     ((struct o_102eea16_v47 *)esi)->f_0->f_1c = t15;
     *out_edx = edx;
-    XI_CALL_AT(-24, (uintptr_t)((struct o_102eea16_v47 *)esi)->f_0->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t15);
+    XI_CALL_AT(-28, (uintptr_t)((struct o_102eea16_v47 *)esi)->f_0->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)t15, (uintptr_t)0u, 0u);
     t17 = (*out_edx);
     t18 = arg_0x4;
     ((struct o_102edf75_v44 *)edi)->f_0 = ebx + (1);
     ((struct o_102edf75_v44 *)edi)->f_4 = (uint32_t)((uint32_t)t18 - 1u);
     *out_eax = (uintptr_t)((struct o_102eea16_v47 *)esi)->f_14;
     t19 = ((struct o_102eea16_v47 *)esi)->f_14;
-    t20 = XI_CALL_AT(-28, (uintptr_t)t19->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uint32_t)((uint32_t)((uint32_t)t15 - 2u))));
+    t20 = XI_CALL_AT(-36, (uintptr_t)t19->f_10, 0x12u, (uintptr_t)0u, (uintptr_t)((uint32_t)t15 - 2u), (uintptr_t)0u, 0u);
     eax = ((uint32_t)t20 & 0xffffff00u) | 1u;
     goto L_102eeaad;
-    return eax;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

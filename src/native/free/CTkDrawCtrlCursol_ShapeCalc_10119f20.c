@@ -17,7 +17,7 @@ uintptr_t CTkDrawCtrlCursol_ShapeCalc(struct o_10119f20_0 *self, uintptr_t in_ea
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
     uint32_t t8;
@@ -41,7 +41,7 @@ uintptr_t CTkDrawCtrlCursol_ShapeCalc(struct o_10119f20_0 *self, uintptr_t in_ea
             t3 = (*out_edx);
             d4 = xi_fpop(pnx_st, pnx_top);
             xi_fpush(pnx_st, pnx_top, d4);
-            t5 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+            t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
             self->f_2c = (uint16_t)((uint16_t)(self->f_2c - ((uint16_t)t5)));
             if (((int16_t)self->f_2c) >= 0)
             {
@@ -53,16 +53,16 @@ uintptr_t CTkDrawCtrlCursol_ShapeCalc(struct o_10119f20_0 *self, uintptr_t in_ea
                 t6 = self->f_2e;
                 t7 = self->f_4;
                 t8 = (*((uint32_t **)self->f_4))[(int32_t)((uint32_t)((int16_t)self->f_2e))];
-                self->f_2e = (uint16_t)((uint16_t)(((((uint32_t)eax) & 0xffff0000u) | t6) + 1u));
+                self->f_2e = (uint16_t)((uint16_t)((((uint32_t)eax & 0xffff0000u) | t6) + 1u));
                 self->f_c = t8;
                 self->f_2c = (uint16_t)3u;
-                if ((*((uint32_t **)t7))[(int32_t)((uint32_t)((int16_t)(((((uint32_t)eax) & 0xffff0000u) | t6) + 1u)))] != 0u)
+                if ((*((uint32_t **)t7))[(int32_t)((uint32_t)((int16_t)((((uint32_t)eax & 0xffff0000u) | t6) + 1u)))] != 0u)
                 {
-                    eax = (uint32_t)((int16_t)(((((uint32_t)eax) & 0xffff0000u) | t6) + 1u));
+                    eax = (uint32_t)((int16_t)((((uint32_t)eax & 0xffff0000u) | t6) + 1u));
                 }
                 else
                 {
-                    eax = (uint32_t)((int16_t)(((((uint32_t)eax) & 0xffff0000u) | t6) + 1u));
+                    eax = (uint32_t)((int16_t)((((uint32_t)eax & 0xffff0000u) | t6) + 1u));
                     self->f_2e = (uint16_t)0u;
                 }
             }

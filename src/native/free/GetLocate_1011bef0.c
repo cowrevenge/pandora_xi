@@ -4,10 +4,9 @@
 
 uint32_t GetLocate(uint32_t arg1)
 {
-if ((int16_t)arg1 >= 0) goto L_1011bf12;
+    if ((int16_t)arg1 >= 0) goto L_1011bf12;
     if ((int16_t)arg1 <= -256) goto L_1011bf12;
     return xi_ld32(XI_PTR(unsigned char *, 0x1036c200u - ((uint32_t)(int16_t)arg1 << 2u)));
 L_1011bf12: ;
     return 0x80808080u;
-    return 0u;
 }

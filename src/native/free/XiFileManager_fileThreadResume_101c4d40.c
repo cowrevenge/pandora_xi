@@ -3,12 +3,17 @@
 #include "XiFileManager_fileThreadResume_101c4d40.h"
 #include "XiFileImpl_fileThreadResume_101c33f0.h"
 
-void XiFileManager_fileThreadResume(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t XiFileManager_fileThreadResume(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    XiFileImpl_fileThreadResume(in_eax, &pnx_callee_ecx, out_edx);
-    return;
-    return;
+    struct o_1000be50_v51 *in0_ecx = ((struct o_1000be50_v51 *)(*out_ecx));
+    struct o_1000be50_v51 *self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    {
+        *out_ecx = self->f_4;
+        *out_edx = in_edx;
+        return XiFileImpl_fileThreadResume(in_eax, out_ecx, out_edx);
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

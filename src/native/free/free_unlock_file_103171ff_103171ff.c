@@ -5,13 +5,12 @@
 
 uint32_t free_unlock_file_103171ff(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    ;
     switch (pnx_entry)
     {
     case 0x1031720cu: in_edx = (*out_edx); goto E_1031720c;
@@ -19,24 +18,22 @@ uint32_t t1;
     case 0x10317223u: in_edx = (*out_edx); goto E_10317223;
     default: break;
     }
-E_103171ff:
+
     if (arg1 < 0x103d03a0u) goto L_10317223;
-E_1031720c:
+    E_1031720c: ;
     if (arg1 > 0x103d0600u) goto L_10317223;
-E_10317213:
+    E_10317213: ;
     t1 = (uint32_t)((int32_t)(arg1 - 0x103d03a0u) >> 5u) + 0x1cu;
     *out_eax = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = free_unlock_1031d077(t1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    { *out_edx = in_edx; t2 = free_unlock_1031d077(t1, &pnx_callee_eax, out_edx); }
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;
 L_10317223: ;
-E_10317223:
+    E_10317223: ;
     *out_eax = arg1 + 0x20u;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 + 0x20u));   /* kernel32.dll!LeaveCriticalSection */
+    t4 = pnx_gcall_at((pnx_sp0_src - 0x0u), (XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, arg1 + 0x20u);
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

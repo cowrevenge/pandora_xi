@@ -20,7 +20,6 @@ uintptr_t SynthFavoriteToggleMenuSubC_make_list_inner_step_a_inner_step(uint32_t
         default:
             break;
     }
-E_100fda90:;
     if (((uint16_t)arg2) < 0x100u)
     {
         goto L_100fda9e;
@@ -40,7 +39,6 @@ E_100fda9e:;
     }
 E_100fdab6:;
     return (arg1[(int32_t)(((uint16_t)arg2) >> 4u)] >> (((uint32_t)ecx * 2u) & 0x1fu)) & 3u;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -5,9 +5,9 @@
 /* not converted yet: NetCellFont_UpdateSession */
 #ifdef XI_JUDGE32
 #include "NetCellFont_UpdateSession_100f9d50.h"
-#define NetCellFont_UpdateSession(a0, a1, a2, a3, a4, a5, a6) (NetCellFont_UpdateSession)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define NetCellFont_UpdateSession(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(NetCellFont_UpdateSession)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
-extern void NetCellFont_UpdateSession(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t NetCellFont_UpdateSession(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #endif
 void gcLoginZoneProc(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {

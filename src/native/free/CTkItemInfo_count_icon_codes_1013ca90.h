@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkItemInfo_count_icon_codes(uint32_t param_1);
+void CTkItemInfo_count_icon_codes(uint32_t param_1, uint32_t in_eax);

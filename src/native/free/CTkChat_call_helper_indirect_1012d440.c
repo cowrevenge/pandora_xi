@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CTkChat_call_helper_indirect_1012d440.h"
 
-uintptr_t CTkChat_call_helper_indirect(uint32_t pnx_entry, struct o_10001cc0_1 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CTkChat_call_helper_indirect(uint32_t pnx_entry, struct o_100013c0_v172 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t edx;
-    struct o_10001cc0_1 *t1;
+    struct o_100013c0_v172 *t1;
     uintptr_t t2;
     uint32_t t3;
     switch (pnx_entry)
@@ -18,11 +18,10 @@ uintptr_t CTkChat_call_helper_indirect(uint32_t pnx_entry, struct o_10001cc0_1 *
         default:
             break;
     }
-E_1012d440:;
     *out_eax = (uintptr_t)(*arg3);
     *out_edx = in_edx;
     t1 = *arg3;
-    t2 = XI_CALL((uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)5u, (uintptr_t)0u);
+    t2 = XI_CALL((uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 2u, (uintptr_t)5u, (uintptr_t)0u);
     t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;
@@ -32,4 +31,4 @@ E_1012d44d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkChat_call_helper_indirect(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CTkChat_call_helper_indirect(((a0) == 0x1012d44du ? 1u : 0u), (struct o_10001cc0_1 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define CTkChat_call_helper_indirect(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CTkChat_call_helper_indirect(((a0) == 0x1012d44du ? 1u : 0u), (struct o_100013c0_v172 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

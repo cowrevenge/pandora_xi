@@ -3,17 +3,27 @@
 #include "DmsgText_BindSource_10257bc0.h"
 #include "DmsgText_swap_header_10257330.h"
 
-void DmsgText_BindSource(uintptr_t param_1, uintptr_t param_2, struct o_10257bc0_2 *in_eax, uintptr_t *out_edx)
+uintptr_t DmsgText_BindSource(uintptr_t param_1, uintptr_t param_2, uintptr_t in_eax, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    ((struct o_1010b4a0_v220 *)param_1)->f_4 = param_2;
-    if (((struct o_10257bc0_1 *)param_2)->f_8_2 != 1)
+    uintptr_t reg_ecx = param_1;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uint32_t t1;
+    uint32_t t2;
+    ((struct o_1010b4a0_v234 *)param_1)->f_4 = param_2;
+    t1 = ((struct o_10257bc0_1 *)param_2)->f_8;
+    if (((uint16_t)t1) == 1u)
     {
-        DmsgText_swap_header(param_1, (struct o_10257330_1 *)in_eax, param_2, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+        eax = param_2;
     }
-    return;
+    else
+    {
+        t2 = DmsgText_swap_header(reg_ecx, (struct o_10257330_1 *)param_2, param_2, in_edx, &reg_ecx, out_edx);
+        eax = t2;
+    }
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_BindSource(a0, a1, a2, a3, a4) DmsgText_BindSource((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10257bc0_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))
+#define DmsgText_BindSource(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)DmsgText_BindSource((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

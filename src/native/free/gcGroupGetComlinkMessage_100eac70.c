@@ -10,7 +10,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t gcGroupGetComlinkMessage(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t gcGroupGetComlinkMessage(void *self, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
@@ -38,21 +38,21 @@ uint32_t gcGroupGetComlinkMessage(void *self, uint32_t arg1, uint32_t arg2, uint
     eax = t1;
     return (uint32_t)eax & 0xffffff00u;
 L_100eac93:;
-    t4 = ((struct o_100eac70_v15 *)eax)->f_4_1;
-    ((struct o_100eac70_v15 *)eax)->f_4_1 = (uint8_t)(t4 & 0xfu);
-    t5 = ((struct o_100eac70_v15 *)eax)->f_5_1;
-    ((struct o_100eac70_v15 *)eax)->f_5_1 = (uint8_t)((uint8_t)(((~t5) & 0x3fu) ^ (((uint8_t)(arg1 << 6u)) - 1u)));
-    ((struct o_100eac70_v15 *)eax)->f_a_2 = (uint16_t)0u;
+    t4 = ((struct o_100eac70_v15 *)eax)->f_4;
+    ((struct o_100eac70_v15 *)eax)->f_4 = (uint8_t)(t4 & 0xfu);
+    t5 = ((struct o_100eac70_v15 *)eax)->f_5;
+    ((struct o_100eac70_v15 *)eax)->f_5 = (uint8_t)((uint8_t)(((~t5) & 0x3fu) ^ (((uint8_t)((uint32_t)arg1 << 6u)) - 1u)));
+    ((struct o_100eac70_v15 *)eax)->f_a = (uint16_t)0u;
     ((struct o_100eac70_v15 *)eax)->f_c = 0u;
-    ((struct o_100eac70_v15 *)eax)->f_6_1 = (uint8_t)((uint8_t)arg2);
-    ((struct o_100eac70_v15 *)eax)->f_7_1 = (uint8_t)((uint8_t)arg3);
+    ((struct o_100eac70_v15 *)eax)->f_6 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100eac70_v15 *)eax)->f_7 = (uint8_t)((uint8_t)arg3);
     *out_eax = eax;
     t6 = enQueSet((struct o_100ddd20_0 *)eax, 0x90u, 0u, &pnx_callee_edx);
     return ((uint32_t)t6 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcGroupGetComlinkMessage(a0, a1, a2, a3, a4, a5, a6, a7, a8) gcGroupGetComlinkMessage((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define gcGroupGetComlinkMessage(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)gcGroupGetComlinkMessage((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

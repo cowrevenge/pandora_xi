@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_maplist_fn_101fcca0(void);
+uint32_t menu_maplist_fn_101fcca0(uint32_t in_eax);

@@ -6,41 +6,44 @@
 uintptr_t CMoD3mLightmapElem_do_PopRenderTargetDefault(struct o_1006a0e0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_10025f70_v204 **t1;
-    struct o_10025f70_v204 **t10;
-    struct o_10025f70_v204 *t11;
+    uintptr_t pnx_callee_eax = 0u;
+    struct o_10025f70_v205 **t1;
+    struct o_10025f70_v205 **t10;
+    struct o_10025f70_v205 *t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_10025f70_v204 *t2;
+    struct o_10025f70_v205 *t2;
     uintptr_t t3;
-    struct o_10025f70_v204 **t4;
-    struct o_10025f70_v204 *t5;
+    struct o_10025f70_v205 **t4;
+    struct o_10025f70_v205 *t5;
     uintptr_t t6;
-    struct o_10025f70_v204 **t7;
-    struct o_10025f70_v204 *t8;
+    struct o_10025f70_v205 **t7;
+    struct o_10025f70_v205 *t8;
     uintptr_t t9;
     t1 = self->f_ebc;
     t2 = *t1;
-    XI_CALL_AT(0, (uintptr_t)t2->f_f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u);
+    XI_CALL_AT(-4, (uintptr_t)t2->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u);
     t3 = (*out_ecx);
     t4 = self->f_ebc;
     *out_edx = (uintptr_t)(*t4);
     t5 = *t4;
-    XI_CALL_AT(0, (uintptr_t)t5->f_f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t3, (uintptr_t)t4, (uintptr_t)1u, (uintptr_t)0u);
+    XI_CALL_AT(-4, (uintptr_t)t5->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 3u, (uintptr_t)t4, (uintptr_t)1u, (uintptr_t)0u);
     t6 = (*out_edx);
     t7 = self->f_ebc;
     t8 = *t7;
-    XI_CALL_AT(0, (uintptr_t)t8->f_f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t8, (uintptr_t)t7, (uintptr_t)2u, (uintptr_t)0u);
+    XI_CALL_AT(-4, (uintptr_t)t8->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)t8, (uintptr_t)0u, 3u, (uintptr_t)t7, (uintptr_t)2u, (uintptr_t)0u);
     t9 = (*out_ecx);
     t10 = self->f_ebc;
     *out_edx = (uintptr_t)(*t10);
     t11 = *t10;
-    XI_CALL_AT(0, (uintptr_t)t11->f_f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t9, (uintptr_t)t10, (uintptr_t)3u, (uintptr_t)0u);
+    XI_CALL_AT(-4, (uintptr_t)t11->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 3u, (uintptr_t)t10, (uintptr_t)3u, (uintptr_t)0u);
     t12 = (*out_edx);
     *out_eax = arg2;
-    t13 = ((XI_AT(-12) KO_MapLocation_fn_1000a290(arg1, arg2, (struct o_1000a070_0 *)self->f_dc8, out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t13 = ((XI_AT(-16) KO_MapLocation_fn_1000a290(arg1, arg2, (struct o_1000a070_0 *)self->f_dc8, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     return t13;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

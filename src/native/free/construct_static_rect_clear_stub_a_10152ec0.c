@@ -3,13 +3,12 @@
 #include "construct_static_rect_clear_stub_a_10152ec0.h"
 #include "rect_clear_10257880.h"
 
-void construct_static_rect_clear_stub_a(uint32_t in_eax, uintptr_t *out_edx)
+uintptr_t construct_static_rect_clear_stub_a(uint32_t in_eax, uintptr_t *out_edx)
 {
-    void pnx_tail_10257880_10152ec0(uintptr_t);
-    pnx_tail_10257880_10152ec0((uintptr_t)((struct o_10257880_0 *)(((struct o_10578608 *)&g_105785c8.a_8[0].f_38))));
-    return;
-    return;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    return rect_clear((struct o_10257880_0 *)(&g_10578608));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define construct_static_rect_clear_stub_a(a0, a1) construct_static_rect_clear_stub_a((a0), (uintptr_t *)(uintptr_t)(a1))
+#define construct_static_rect_clear_stub_a(a0, a1) ((uint32_t)(uintptr_t)construct_static_rect_clear_stub_a((a0), (uintptr_t *)(uintptr_t)(a1)))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void Cell_SetFlagBit4Dirty(struct o_10123fc0_0 *self, uint32_t value);
+uintptr_t Cell_SetFlagBit4Dirty(struct o_10123fc0_0 *self, uint32_t value);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Cell_SetFlagBit4Dirty(a0, a1) Cell_SetFlagBit4Dirty((struct o_10123fc0_0 *)(uintptr_t)(a0), (a1))
+#define Cell_SetFlagBit4Dirty(a0, a1) ((uint32_t)(uintptr_t)Cell_SetFlagBit4Dirty((struct o_10123fc0_0 *)(uintptr_t)(a0), (a1)))
 #endif

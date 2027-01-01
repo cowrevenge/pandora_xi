@@ -5,10 +5,9 @@
 
 uint32_t DmsgText_CopyWithoutMarker(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ecx = 0u;
+    uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -17,6 +16,7 @@ uint32_t eax;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t2;
+
     if (arg4 == 0u) goto L_1025b68e;
     eax = 0u;
     edx = in_edx;
@@ -38,8 +38,7 @@ L_1025b66c: ;
     return ebx;
 L_1025b62f: ;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (char_is_double_byte_lead(esi, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    { pnx_callee_eax = (*out_eax); t1 = (char_is_double_byte_lead(esi, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax); }
     if (arg2 == 0u)
     {
         eax = t1;
@@ -54,9 +53,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_1025b647: ;
     edi = arg1 + ebx;
     ecx = eax >> 2u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     ecx = eax & 3u;
-    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
+    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
     xi_st8(XI_PTR(unsigned char *, arg1 + eax + ebx), (uint8_t)(0u));
     edx = eax;
     ebx = eax + ebx;
@@ -70,7 +69,6 @@ L_1025b67e: ;
     *out_edx = edx;
     return ebx;
 L_1025b68e: ;
-    xi_st8(XI_PTR(unsigned char *, arg1) + (0), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, arg1), (uint8_t)(0u));
     return 0u;
-    return eax;
 }

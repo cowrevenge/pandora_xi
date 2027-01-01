@@ -30,12 +30,12 @@ uintptr_t fn_103147f1(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *o
         goto L_10314808;
     }
     *out_edx = in_edx;
-    t1 = ((uint32_t)free_isctype_10315180(-12, 0x0u, (uintptr_t)self, 8u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1, 8u));
+    t1 = ((uint32_t)free_isctype_10315180(-12, 0x0u, (uintptr_t)self, 8u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;
 L_10314808:;
-    return g_103d0030->a_0[(int32_t)((uint32_t)arg1)].f_0_1 & 8u;
+    return ((struct o_1032435e_v185 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_1 & 8u;
     return 0u;
 }
 

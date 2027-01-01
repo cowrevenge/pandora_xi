@@ -4,30 +4,31 @@
 #include "CBaseFilter_NotifyEvent_10261a00.h"
 #include "CBaseRenderer_SetRepaintStatus_1025f6d0.h"
 
-uintptr_t CBaseRenderer_SendRepaint(uint32_t pnx_entry, uintptr_t self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CBaseRenderer_SendRepaint(uint32_t pnx_entry, uintptr_t self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
+#define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_24;
-    uintptr_t l_20;
+    struct o_100013c0_t3 l_24;
+    struct o_10010020_4 l_20;
     uint32_t l_1c;
-    uint32_t l_18;
-    uint32_t l_14;
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
     uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
@@ -49,103 +50,102 @@ uintptr_t CBaseRenderer_SendRepaint(uint32_t pnx_entry, uintptr_t self, uint32_t
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_18;
-            in_esi = l_14;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1025f78a;
         case 2:
             eax = (uintptr_t)((struct o_1025f750_9 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_18;
-            in_esi = l_14;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1025f794;
         case 3:
             eax = (uintptr_t)((struct o_1025f750_9 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_18;
-            in_esi = l_14;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1025f79e;
         case 4:
             eax = (uintptr_t)((struct o_1025f750_9 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_18;
-            in_esi = l_14;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1025f7a5;
         case 5:
             eax = (uintptr_t)((struct o_1025f750_9 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_18;
-            in_esi = l_14;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1025f7ae;
         case 6:
             eax = (uintptr_t)((struct o_1025f750_9 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_18;
-            in_esi = l_14;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1025f7b2;
         case 7:
             eax = (uintptr_t)((struct o_1025f750_9 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_18;
-            in_esi = l_14;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1025f7b7;
         case 8:
             eax = (uintptr_t)((struct o_1025f750_9 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_18;
-            in_esi = l_14;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1025f7b9;
         case 9:
             eax = (uintptr_t)((struct o_1025f750_9 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_edi = l_18;
-            in_esi = l_14;
+            in_edi = l_18.f_0;
+            in_esi = l_14.f_0;
             self = machine_edi - 0x94u;
-            *out_edi = l_18;
-            *out_esi = l_14;
+            *out_edi = l_18.f_0;
+            *out_esi = l_14.f_0;
             goto E_1025f7ce;
         default:
             break;
     }
-E_1025f750:;
-    l_4 = 0xffffffffu;
-    l_8 = (uintptr_t)c_10327798;
-    l_c = *in_fs_base;
-    t1 = *in_fs_base;
-    *in_fs_base = (uintptr_t)(&l_c);
+    l_4.f_0 = 0xffffffffu;
+    l_8.f_0 = (uintptr_t)c_10327798;
+    l_c.f_0 = in_fs_base->f_0;
+    t1 = in_fs_base->f_0;
+    in_fs_base->f_0 = (uintptr_t)(&l_c);
     l_10 = self;
-    l_14 = in_esi;
-    l_18 = in_edi;
+    l_14.f_0 = in_esi;
+    l_18.f_0 = in_edi;
     l_1c = (uint32_t)(self + 0x94u);
     l_10 = self + 0x94u;
     *out_ecx = self;
@@ -153,7 +153,7 @@ E_1025f750:;
     XI_CALL_AT(-24, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x94u));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
-    l_4 = 0u;
+    l_4.f_0 = 0u;
     if (((struct o_1025f750_1 *)self)->f_60 != 0)
     {
         eax = ((struct o_1025f750_1 *)self)->f_60;
@@ -204,11 +204,11 @@ E_1025f750:;
                         }
                     E_1025f7b9:;
                         l_1c = 0u;
-                        l_20 = eax;
-                        l_24 = 5u;
+                        l_20.f_0 = eax;
+                        l_24.f_0 = 5u;
                         *out_eax = eax;
                         *out_edx = edx;
-                        t4 = (XI_AT(-40) CBaseFilter_NotifyEvent((struct o_10261a00_0 *)self, 5u, eax, 0u, out_eax));
+                        t4 = (XI_AT(-40) CBaseFilter_NotifyEvent((struct o_10261a00_0 *)self, 5u, eax, 0u, &pnx_callee_eax));
                         t5 = (*out_edx);
                         l_1c = 0u;
                         t6 = (XI_AT(-32) CBaseRenderer_SetRepaintStatus((struct o_1025f6d0_0 *)self, 0u, t5, out_ecx, out_edx));
@@ -228,8 +228,8 @@ E_1025f7ce:;
     *out_edx = edx;
     t9 = XI_CALL_AT(-24, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x94u));
     t10 = (uint32_t)(*out_edx);
-    t11 = l_c;
-    *in_fs_base = t11;
+    t11 = l_c.f_0;
+    in_fs_base->f_0 = t11;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t10;
@@ -247,4 +247,4 @@ E_1025f7ce:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseRenderer_SendRepaint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) CBaseRenderer_SendRepaint(((a0) == 0x1025f78au ? 1u : (a0) == 0x1025f794u ? 2u : (a0) == 0x1025f79eu ? 3u : (a0) == 0x1025f7a5u ? 4u : (a0) == 0x1025f7aeu ? 5u : (a0) == 0x1025f7b2u ? 6u : (a0) == 0x1025f7b7u ? 7u : (a0) == 0x1025f7b9u ? 8u : (a0) == 0x1025f7ceu ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define CBaseRenderer_SendRepaint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) CBaseRenderer_SendRepaint(((a0) == 0x1025f78au ? 1u : (a0) == 0x1025f794u ? 2u : (a0) == 0x1025f79eu ? 3u : (a0) == 0x1025f7a5u ? 4u : (a0) == 0x1025f7aeu ? 5u : (a0) == 0x1025f7b2u ? 6u : (a0) == 0x1025f7b7u ? 7u : (a0) == 0x1025f7b9u ? 8u : (a0) == 0x1025f7ceu ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_10010020_4 *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

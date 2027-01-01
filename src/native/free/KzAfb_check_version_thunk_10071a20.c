@@ -3,15 +3,18 @@
 #include "KzAfb_check_version_thunk_10071a20.h"
 #include "KzAfb_check_version_1001cfa0.h"
 
-void KzAfb_check_version_thunk(struct o_10071a20_0 *self, uint32_t in_eax, uint32_t in_edx)
+uint32_t KzAfb_check_version_thunk(struct o_10071a20_0 *self, uint32_t in_eax, uint32_t in_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    KzAfb_check_version((struct o_1001cfa0_0 *)(&self->p_30), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-    return;
-    return;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edx = in_edx;
+    uint32_t reg_esi = 0u;
+    {
+        pnx_callee_eax = in_eax;
+        reg_edx = in_edx;
+        return (KzAfb_check_version((struct o_1001cfa0_0 *)(&self->p_30), reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

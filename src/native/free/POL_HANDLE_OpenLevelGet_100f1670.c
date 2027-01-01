@@ -8,18 +8,18 @@ uintptr_t POL_HANDLE_OpenLevelGet(uint32_t pnx_entry, uintptr_t in_edx, uintptr_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
+#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #else
-    uintptr_t l_30;
-    uintptr_t l_2c;
+    struct o_10010020_4 l_30;
+    struct o_10010020_4 l_2c;
     uint32_t l_28;
     uint32_t l_10;
 #endif
     uintptr_t eax;
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -48,9 +48,8 @@ uintptr_t POL_HANDLE_OpenLevelGet(uint32_t pnx_entry, uintptr_t in_edx, uintptr_
         default:
             break;
     }
-E_100f1670:;
     *out_edx = in_edx;
-    t1 = (sqPlayOnlineGetActiveHandleNameNumber(((void *)(*out_ecx)), edx), 0u);
+    t1 = sqPlayOnlineGetActiveHandleNameNumber(((void *)(*out_ecx)), (*out_edx));
     t2 = (*out_edx);
     if (((int32_t)t1) < 0)
     {
@@ -60,10 +59,10 @@ E_100f1670:;
     eax = t1;
     edx = t2;
 E_100f167c:;
-    l_2c = (uintptr_t)(&l_28);
-    l_30 = eax;
+    l_2c.f_0 = (uintptr_t)(&l_28);
+    l_30.f_0 = eax;
     *out_eax = eax;
-    t3 = (sqPlayOnlineGetHandleNameInfo(((void *)(*out_ecx)), edx), 0u);
+    t3 = sqPlayOnlineGetHandleNameInfo(((void *)(*out_ecx)), (*out_edx));
     if (((int32_t)t3) < 0)
     {
         eax = t3;
@@ -82,7 +81,6 @@ E_100f16a2:;
     eax = l_10 & 3u;
 L_100f16a9:;
 E_100f16a9:;
-    return eax;
     return eax;
 }
 

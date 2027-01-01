@@ -54,7 +54,7 @@ uint32_t sqmdDMBMatrixSave(void *self, struct o_10287640_1 *arg1, uintptr_t in_e
     uintptr_t esi = in_esi;
     uintptr_t loc_4;
     uint32_t loc_8;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t *t10;
     uintptr_t t11;
     void *t12;
@@ -88,7 +88,7 @@ uint32_t sqmdDMBMatrixSave(void *self, struct o_10287640_1 *arg1, uintptr_t in_e
     {
         ebx = arg_0x8;
         *out_ecx = (uintptr_t)self;
-        t1 = (uint32_t)((XI_AT(-32) fn_10313de9(ebx, ebx, edi, esi, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+        t1 = ((XI_AT(-32) fn_10313de9(ebx, ebx, edi, esi, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_ebx = ebx;

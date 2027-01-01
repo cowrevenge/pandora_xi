@@ -22,7 +22,7 @@ L_100fc77c:;
     (XI_AT(-8) ntGameTimeGet(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t1 = (uint32_t)pnx_callee_eax;
     t2 = (t1 + ((struct o_10014220_v6 *)g_104dfd98)->f_2d67c) - ((struct o_10014220_v6 *)g_104dfd98)->f_2d680;
-    *((uintptr_t *)arg1) = t2;
+    ((struct o_10004ed0_0 *)arg1)->f_0 = t2;
     return ((uint32_t)arg1 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }

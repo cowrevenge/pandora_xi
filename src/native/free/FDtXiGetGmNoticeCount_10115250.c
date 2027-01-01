@@ -28,5 +28,4 @@ uint32_t FDtXiGetGmNoticeCount(void)
     return ((uint32_t)eax & 0xffff0000u) | 1u;
 L_1011527b:;
     return (uint32_t)eax & 0xffff0000u;
-    return (uint32_t)eax;
 }

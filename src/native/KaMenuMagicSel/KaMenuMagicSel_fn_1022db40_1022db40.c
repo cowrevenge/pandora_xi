@@ -1,35 +1,29 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1022db40 */
 #define XI_TYPED
 #include "KaMenuMagicSel_fn_1022db40_1022db40.h"
+#include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "menu_miss00_OnKeyDown_inner_step_1022db00.h"
 #include "mission_log_open_1022dbd0.h"
 
-/* not converted yet: CTkMenuMng_CreateDrawMenu */
-#ifdef XI_JUDGE32
-#include "CTkMenuMng_CreateDrawMenu_1015e350.h"
-#ifdef XI_STACK
-#define CTkMenuMng_CreateDrawMenu(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, ...) ((uintptr_t)(uint32_t)(CTkMenuMng_CreateDrawMenu)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#else
-#define CTkMenuMng_CreateDrawMenu(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, ...) ((uintptr_t)(uint32_t)(CTkMenuMng_CreateDrawMenu)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#endif
-#else
-extern uintptr_t CTkMenuMng_CreateDrawMenu(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define CTkMenuMng_CreateDrawMenu(sp, ...) (CTkMenuMng_CreateDrawMenu)(__VA_ARGS__)
-#endif
-uintptr_t KaMenuMagicSel_fn_1022db40(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t KaMenuMagicSel_fn_1022db40(uint32_t arg1, uint32_t arg2, uintptr_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
-    struct o_1007d270_v0 *ecx;
+    uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
-    struct o_1007d270_v0 *t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     if (((uint16_t)arg1) != 5u)
@@ -47,16 +41,22 @@ uintptr_t KaMenuMagicSel_fn_1022db40(uint32_t arg1, uint32_t arg2, uint32_t in_e
         else
         {
             ecx = g_10668378;
-            *out_ecx = (uintptr_t)ecx;
+            *out_ecx = ecx;
             *out_edx = in_edx;
-            t1 = (menu_miss00_OnKeyDown_inner_step((uint32_t)((int16_t)arg2), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
-            t2 = ((struct o_1007d270_v0 *)(*out_ecx));
-            t3 = (uint32_t)(*out_edx);
+            {
+                pnx_callee_eax = reg_eax;
+                t1 = (menu_miss00_OnKeyDown_inner_step((uint32_t)((int16_t)arg2), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+            }
+            t2 = (*out_ecx);
+            t3 = (*out_edx);
             *out_edx = t3;
-            (mission_log_open((struct o_1022dbd0_0 *)t2, t1), 0u);
-            t4 = (uint32_t)(*out_edx);
+            mission_log_open((struct o_1022dbd0_0 *)t2, t1);
+            t4 = (*out_edx);
             *out_edx = t4;
-            t5 = CTkMenuMng_CreateDrawMenu(-16, 0x0u, (uintptr_t)(&g_10621838), (uintptr_t)(&g_103580f4), 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (uintptr_t)(&g_103580f4), 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_103580f4), 1u, 0u);
+            {
+                pnx_callee_eax = reg_eax;
+                t5 = (XI_AT(-16) CTkMenuMng_CreateDrawMenu(0u, (struct o_1015e350_1 *)(&g_10621838), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, (struct o_1015e350_1 *)reg_edi, reg_esi, (uintptr_t)(&g_103580f4), 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            }
             t6 = (*out_edx);
             eax = t5;
             edx = t6;
@@ -66,7 +66,5 @@ uintptr_t KaMenuMagicSel_fn_1022db40(uint32_t arg1, uint32_t arg2, uint32_t in_e
     return eax;
 }
 
-#undef CTkMenuMng_CreateDrawMenu
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuMagicSel_fn_1022db40(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) KaMenuMagicSel_fn_1022db40((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define KaMenuMagicSel_fn_1022db40(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) KaMenuMagicSel_fn_1022db40((a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

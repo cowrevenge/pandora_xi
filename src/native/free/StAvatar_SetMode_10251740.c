@@ -6,21 +6,19 @@
 void StAvatar_SetMode(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t edx;
+    uint32_t edx;
     uint32_t t1;
+
     if ((int32_t)arg1 >= 0)
     {
         if ((int32_t)arg1 < 3)
         {
-            t1 = xi_ld8(self + (4));
-            xi_st32(self + (20), (uint32_t)(arg1));
+            t1 = xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+            xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t)(arg1));
             if ((t1 & 4u) != 0u)
             {
                 edx = (in_edx & 0xffffff00u) | t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                (StAvatar_StoreMode(0x10669158u, arg1, &pnx_callee_eax), 0u);
+                (StAvatar_StoreMode(0x10669158u, arg1, &pnx_callee_eax), pnx_callee_eax);
             }
         }
     }

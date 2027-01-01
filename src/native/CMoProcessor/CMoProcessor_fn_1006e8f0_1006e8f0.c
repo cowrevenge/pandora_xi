@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoProcessor_fn_1006e8f0_1006e8f0.h"
 
-uintptr_t CMoProcessor_fn_1006e8f0(struct o_100235c0_2 *arg4, struct o_10003640_1 *arg1, struct o_10003640_1 *arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t CMoProcessor_fn_1006e8f0(struct o_100235c0_2 *arg4, struct x_menu_lnowin *arg1, struct x_menu_lnowin *arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -43,4 +43,4 @@ uintptr_t CMoProcessor_fn_1006e8f0(struct o_100235c0_2 *arg4, struct o_10003640_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_fn_1006e8f0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)CMoProcessor_fn_1006e8f0((struct o_100235c0_2 *)(uintptr_t)(a0), (struct o_10003640_1 *)(uintptr_t)(a1), (struct o_10003640_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9)))
+#define CMoProcessor_fn_1006e8f0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)CMoProcessor_fn_1006e8f0((struct o_100235c0_2 *)(uintptr_t)(a0), (struct x_menu_lnowin *)(uintptr_t)(a1), (struct x_menu_lnowin *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -6,7 +6,12 @@
 uintptr_t ConfigEffectsMenu_OnDrawPrimitive(struct o_1019b950_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -27,33 +32,32 @@ uintptr_t ConfigEffectsMenu_OnDrawPrimitive(struct o_1019b950_0 *self, uint32_t 
     t1 = self->f_20;
     *out_eax = t1;
     *out_edx = in_edx;
-    t2 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t1, 1u, 2u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx));
+    t2 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t1, 1u, 2u, (*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_edi, out_edx));
     t3 = (*out_edx);
     t4 = self->f_24;
-    t5 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t4, 3u, 4u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx));
+    t5 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t4, 3u, 4u, (*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_edi, out_edx));
     t6 = self->f_28;
     *out_edx = t6;
-    (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t6, 6u, 5u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx));
+    (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t6, 6u, 5u, (*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_edi, out_edx));
     t7 = (*out_edx);
     t8 = self->f_2c;
     *out_eax = t8;
     *out_edx = t7;
-    t9 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t8, 7u, 8u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx));
+    t9 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t8, 7u, 8u, (*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_edi, out_edx));
     t10 = (*out_edx);
     t11 = self->f_30;
-    t12 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t11, 0xau, 9u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx));
+    t12 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t11, 0xau, 9u, (*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_edi, out_edx));
     t13 = self->f_34;
     *out_edx = t13;
-    (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t13, 0xcu, 0xbu, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx));
+    (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t13, 0xcu, 0xbu, (*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_edi, out_edx));
     t14 = (*out_edx);
     t15 = self->f_38;
     *out_eax = t15;
     *out_edx = t14;
-    t16 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t15, 0xdu, 0xeu, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx));
+    t16 = (XI_AT(-20) FsConfigMenu_DrawButtonShape((struct o_10196a20_0 *)self, t15, 0xdu, 0xeu, (*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_edi, out_edx));
     t17 = (*out_edx);
     *out_edx = t17;
     return t16;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

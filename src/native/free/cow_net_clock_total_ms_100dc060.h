@@ -7,4 +7,4 @@ typedef struct PnxNetClockReading
 {
     uint32_t eax; /* the entry's whole answer, in milliseconds */
 } PnxNetClockReading;
-void cow_net_clock_total_ms(uint32_t seconds, uint32_t ms_accum, PnxNetClockReading* out);
+uint32_t cow_net_clock_total_ms(uint32_t seconds, uint32_t ms_accum, PnxNetClockReading* out);

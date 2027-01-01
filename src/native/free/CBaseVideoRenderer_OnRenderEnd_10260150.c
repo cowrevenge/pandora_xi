@@ -6,15 +6,15 @@
 uintptr_t CBaseVideoRenderer_OnRenderEnd(struct o_10260150_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
     t1 = XI_CALL_AT(0, (uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
-    if (((int32_t)(((uint32_t)t1 * 0x2710u) - ((uint32_t)self->f_fc * 0x2710u))) < ((int32_t)(self->f_f4 * 2u)))
+    if (((int32_t)(((uint32_t)t1 * 0x2710u) - ((uint32_t)self->f_fc * 0x2710u))) < ((int32_t)((uint32_t)self->f_f4 * 2u)))
     {
         eax = self->f_f4;
         ecx = ((uint32_t)t1 * 0x2710u) - ((uint32_t)self->f_fc * 0x2710u);
@@ -22,15 +22,15 @@ uintptr_t CBaseVideoRenderer_OnRenderEnd(struct o_10260150_0 *self, uintptr_t *o
     }
     eax = self->f_f4;
     ecx = ((uint32_t)t1 * 0x2710u) - ((uint32_t)self->f_fc * 0x2710u);
-    if (((int32_t)ecx) >= ((int32_t)(self->f_f8 * 2u)))
+    if (((int32_t)ecx) >= ((int32_t)((uint32_t)self->f_f8 * 2u)))
     {
-        edx = self->f_f8 * 2u;
+        edx = (uint32_t)self->f_f8 * 2u;
         goto L_1026019b;
     }
 L_10260187:;
-    t2 = (uint32_t)(((int32_t)(((eax * 3u) + ecx) + (((uint32_t)(((int32_t)((eax * 3u) + ecx)) >> 0x1fu)) & 3u))) >> 2u);
+    t2 = (uint32_t)(((int32_t)((((uint32_t)eax * 3u) + (uint32_t)ecx) + (((uint32_t)(((int32_t)(((uint32_t)eax * 3u) + (uint32_t)ecx)) >> 0x1fu)) & 3u))) >> 2u);
     self->f_f4 = t2;
-    edx = ((uint32_t)(((int32_t)((eax * 3u) + ecx)) >> 0x1fu)) & 3u;
+    edx = ((uint32_t)(((int32_t)(((uint32_t)eax * 3u) + (uint32_t)ecx)) >> 0x1fu)) & 3u;
     eax = t2;
 L_1026019b:;
     self->f_f8 = ecx;

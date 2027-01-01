@@ -27,7 +27,7 @@ L_10263ac4:;
     if ((arg1->f_4_1 & 8u) != 0u)
     {
         *out_edx = edx;
-        XI_CALL_AT(0, (uintptr_t)arg1->f_0->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)arg1, (uintptr_t)0u);
+        XI_CALL_AT(-8, (uintptr_t)arg1->f_0->f_38, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)0u);
         t4 = (uint32_t)(*out_edx);
         edx = t4;
     }
@@ -36,7 +36,7 @@ L_10263ac4:;
     arg1->f_8 = 0u;
     arg1->f_40 = 0u;
     *out_edx = edx;
-    XI_CALL_AT(-8, (uintptr_t)t5->f_c->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t5->f_c, (uintptr_t)(&t5->f_c), (uintptr_t)arg1);
+    XI_CALL_AT(-8, (uintptr_t)t5->f_c->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)t5->f_c, (uintptr_t)0u, 2u, (uintptr_t)(&t5->f_c), (uintptr_t)arg1);
     t6 = (uint32_t)(*out_edx);
     edx = t6;
 L_10263af4:;
@@ -45,7 +45,7 @@ L_10263af4:;
 L_10263ab7:;
     *out_eax = (uintptr_t)(&arg1->f_44);
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(-8, (uintptr_t)g_10329194, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&arg1->f_44));
+    t1 = XI_CALL_AT(-8, (uintptr_t)g_10329194, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)(&arg1->f_44));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (t1 != 0)

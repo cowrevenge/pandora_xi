@@ -6,9 +6,7 @@
 
 uint32_t chat_text_count_display_chars(uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
+    unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ebp;
@@ -36,6 +34,7 @@ unsigned af;
     uint32_t t8;
     uint32_t t9;
     unsigned zf;
+
     t1 = arg_0x4;
     edi = t1;
     eax = 0u;
@@ -46,9 +45,9 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     t2 = ~ecx - 1u;
-    arg_0x4 = (uint32_t)(0u);
+    arg_0x4 = 0u;
     if ((int32_t)(~ecx - 1u) <= 0)
     {
         ebx = t1;
@@ -65,15 +64,13 @@ L_1018fc63: ;
     t3 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + arg_0x4));
     *out_ecx = t3;
     t4 = arg_0x4;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = FsPhraseConstructor_fn_1018fa80(t3, 0u, (*out_edx), (pnx_sp0_src - 0x20u), out_edx);
     t6 = (*out_ecx);
     t7 = (t5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + arg_0x4 + 1u));
     t8 = (t6 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + t4));
     *out_edx = arg_0x4;
     t9 = arg_0x4;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t10 = Text_ClassifyChar(t8, t7, edx, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_edx));
+    t10 = Text_ClassifyChar(t8, t7, (*out_edx), (pnx_sp0_src - 0x28u), out_edx);
     t11 = (*out_edx);
     if (t10 == 3u) goto L_1018fcb9;
     eax = t10;
@@ -98,7 +95,7 @@ L_1018fc9b: ;
 L_1018fca7: ;
     t13 = ebp + arg_0x4;
     t14 = arg_0x4;
-    arg_0x4 = (uint32_t)(t13);
+    arg_0x4 = t13;
     if ((int32_t)(ebp + t14) < (int32_t)loc_4)
     {
         ecx = loc_4;
@@ -107,5 +104,4 @@ L_1018fca7: ;
 L_1018fcb9: ;
     xi_st8(XI_PTR(unsigned char *, ebx + esi), (uint8_t)(0u));
     return esi;
-    return eax;
 }

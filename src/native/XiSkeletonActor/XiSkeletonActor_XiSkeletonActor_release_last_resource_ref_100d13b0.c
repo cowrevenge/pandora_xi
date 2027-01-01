@@ -8,14 +8,14 @@ uint32_t XiSkeletonActor_XiSkeletonActor_release_last_resource_ref(struct o_100d
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
-#define a_4 ((uintptr_t *)(uintptr_t)(xi_my + (4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define a_4 (*(struct o_n17921 *)(uintptr_t)(xi_my + (4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
-    uintptr_t a_4[32];
-    a_4[0] = arg_0x4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
+    struct o_n17921 a_4;
+    a_4.f_0 = arg_0x4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -28,8 +28,8 @@ uint32_t XiSkeletonActor_XiSkeletonActor_release_last_resource_ref(struct o_100d
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    l_4 = in_esi;
-    l_8 = in_edi;
+    l_4.f_0 = in_esi;
+    l_8.f_0 = in_edi;
     *out_edx = in_edx;
     t1 = (List_GetTail(self->f_7e4, &pnx_callee_eax), pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);
@@ -57,7 +57,7 @@ L_100d13c7:;
         goto L_100d13f2;
     }
     *out_edx = edx;
-    t5 = YmResource_fn_10071060(a_4, edx, out_edx);
+    t5 = YmResource_fn_10071060((struct o_10071060_0 *)(&a_4), edx, out_edx);
     t6 = (*out_edx);
     if (((uint8_t)t5) == 0u)
     {

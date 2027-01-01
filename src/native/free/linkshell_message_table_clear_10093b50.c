@@ -1,19 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10093b50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10093b50 */
+#define XI_TYPED
 #include "linkshell_message_table_clear_10093b50.h"
 
-void linkshell_message_table_clear()
+uint32_t linkshell_message_table_clear(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    puVar2 = 0x10488b08u;
-      for (iVar1 = 0x80; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 1;
-      }
-      return;
-/* COW_LIFTED END */
+    uint32_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    edi = (uintptr_t)(&g_10488b08);
+    eax = 0u;
+    ecx = 0x80u;
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    return eax;
 }

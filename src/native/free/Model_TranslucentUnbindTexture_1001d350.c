@@ -1,38 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001d350.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001d350 */
+#define XI_TYPED
 #include "Model_TranslucentUnbindTexture_1001d350.h"
 #include "KO_MapLocation_fn_1000a1d0_1000a1d0.h"
 
-uint32_t Model_TranslucentUnbindTexture(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uint32_t Model_TranslucentUnbindTexture(struct o_1001d350_0 *self, uintptr_t in_edx, uintptr_t *out_eax)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    if (xi_ld32(self + (8)) == 0u)
+    XI_ENTER
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = in_edx;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    if (self->f_8 == 0)
     {
-        eax = xi_ld32(self + (8));
+        eax = self->f_8;
         goto L_1001d371;
     }
-    eax = xi_ld32(self + (8));
-    if ((XI_GLOBAL(uint8_t, 0x10456d48u)) != 0u)
+    eax = self->f_8;
+    if (g_10456d48 != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10456d48u));
+        eax = ((uint32_t)eax & 0xffffff00u) | g_10456d48;
         goto L_1001d374;
     }
-    if (((XI_GLOBAL(uint32_t, 0x10456d4cu)) & 0xff000000u) != 0x80000000u)
+    if (((uint32_t)g_10456d4c & 0xff000000u) != 0x80000000u)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10456d4cu)) & 0xff000000u;
+        eax = (uint32_t)g_10456d4c & 0xff000000u;
         goto L_1001d374;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x10456d4cu)) & 0xff000000u;
-L_1001d371: ;
-    return eax & 0xffffff00u;
-L_1001d374: ;
-    *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = KO_MapLocation_fn_1000a1d0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_edx);
-    return (t1 & 0xffffff00u) | 1u;
-    return eax;
+    eax = (uint32_t)g_10456d4c & 0xff000000u;
+L_1001d371:;
+    return (uint32_t)eax & 0xffffff00u;
+L_1001d374:;
+    *out_eax = (uint32_t)eax;
+    t1 = (XI_AT(-12) KO_MapLocation_fn_1000a1d0((struct o_1000a1d0_0 *)g_1045666c, 0u, 0u, reg_edi, reg_esi, &reg_edx));
+    return ((uint32_t)t1 & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Model_TranslucentUnbindTexture(a0, a1, a2, a3) (XI_SP(a2) Model_TranslucentUnbindTexture((struct o_1001d350_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

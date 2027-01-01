@@ -6,9 +6,7 @@
 uint32_t YkMyroom_YkMyroom_find_furniture_by_actor(struct YkMyroom *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -17,6 +15,7 @@ uint32_t eax;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
+
     if (arg1 == 0u) goto L_101d3f30;
     eax = arg1;
     edx = in_edx;
@@ -26,11 +25,10 @@ L_101d3f06: ;
     esi = 0u;
     edi = ebp;
 L_101d3f0a: ;
-    if (xi_ld32(XI_PTR(unsigned char *, edi) + (0)) == 0u) goto L_101d3f1b;
-    ecx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
+    if (xi_ld32(XI_PTR(unsigned char *, edi)) == 0u) goto L_101d3f1b;
+    ecx = xi_ld32(XI_PTR(unsigned char *, edi));
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (YkFurniture_YkFurniture_get_third_actor_model(ecx, &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = eax; t1 = (YkFurniture_YkFurniture_get_third_actor_model(ecx, &pnx_callee_eax), pnx_callee_eax); }
     t2 = (*out_edx);
     if (arg1 == t1) goto L_101d3f3a;
     eax = t1;
@@ -52,5 +50,4 @@ L_101d3f30: ;
     return 0u;
 L_101d3f3a: ;
     return xi_ld32(XI_PTR(unsigned char *, ebx * 0x144u + esi * 4u + (uint32_t)(uintptr_t)(self) + 0x4cu));
-    return eax;
 }

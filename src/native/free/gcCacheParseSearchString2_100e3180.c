@@ -1,22 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e3180.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e3180 */
+#define XI_TYPED
 #include "gcCacheParseSearchString2_100e3180.h"
 #include "FFWCaBuildQueryExInfo2_10106fd0.h"
 
-void gcCacheParseSearchString2(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcCacheParseSearchString2(struct o_100e2d00_v151 *param_1, struct o_10078260_15 *param_2, uintptr_t param_3, struct o_100ab0f0_2 *param_4, struct o_10078260_15 *param_5, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = param_2;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_2 == (uint32_t)0x0) {
-        param_2 = 0x103d3c84u;
-      }
-      (FFWCaBuildQueryExInfo2(param_4, param_5, 0, param_2, param_3, param_1, param_2, param_3, 0u, (pnx_esp - 0x24u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (param_2 != 0)
+    {
+        eax = (uintptr_t)param_2;
+    }
+    else
+    {
+        eax = (uintptr_t)(&g_103d3c84);
+    }
+    *out_eax = (uintptr_t)((struct o_100e3180_v2 *)eax);
+    *out_edx = (uintptr_t)param_1;
+    t1 = ((XI_AT(-36) FFWCaBuildQueryExInfo2(param_4, (uintptr_t)param_5, 0u, (uintptr_t)c_100e3070, (uintptr_t)c_100e3130, (struct o_10106f40_7 *)param_1, ((struct o_100e3180_v2 *)eax), param_3, reg_edi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcCacheParseSearchString2(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) gcCacheParseSearchString2((struct o_100e2d00_v151 *)(uintptr_t)(a0), (struct o_10078260_15 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_100ab0f0_2 *)(uintptr_t)(a3), (struct o_10078260_15 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

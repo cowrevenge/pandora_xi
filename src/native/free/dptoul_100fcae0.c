@@ -18,7 +18,7 @@ void dptoul(void *self, struct o_100fcae0_1 *arg1, uint32_t in_edx, uintptr_t *o
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     *out_ecx = (uintptr_t)self;
     t1 = XI_CALL_AT(0, (uintptr_t)c_100dbfe0, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)(*out_ecx), (uintptr_t)in_edx, 2u, (uintptr_t)1u, (uintptr_t)0xbb8u);
     t2 = (*out_ecx);
@@ -30,7 +30,7 @@ void dptoul(void *self, struct o_100fcae0_1 *arg1, uint32_t in_edx, uintptr_t *o
         t4 = arg1->f_c;
         *out_eax = t4;
         *out_edx = edx;
-        t5 = (dptoul_inner_step_b((uint32_t *)arg1, t4, 0xbb8u), 0u);
+        t5 = (dptoul_inner_step_b((struct o_100013c0_t3 *)arg1, t4, 0xbb8u), 0u);
         t6 = (uint32_t)(*out_edx);
         t7 = arg1->f_10;
         *out_ecx = t7;
@@ -39,7 +39,7 @@ void dptoul(void *self, struct o_100fcae0_1 *arg1, uint32_t in_edx, uintptr_t *o
         arg1->f_c = 0u;
         arg1->f_10 = 0u;
         t9 = ((struct o_10014220_v6 *)g_104dfd98)->f_4190;
-        (dptoul_inner_step((struct o_10038e10_v579 *)arg1, t9, 0xbb8u, out_eax, out_ecx), 0u);
+        (dptoul_inner_step((struct o_10038e10_v580 *)arg1, t9, 0xbb8u, out_eax, out_ecx), 0u);
     }
     return;
 }

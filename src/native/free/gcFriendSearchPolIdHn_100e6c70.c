@@ -1,48 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e6c70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e6c70 */
+#define XI_TYPED
 #include "gcFriendSearchPolIdHn_100e6c70.h"
 #include "YkWndFriendMain_fn_100e7660_100e7660.h"
 #include "gcFriendGet_100e6320.h"
 #include "gcFriendHandleNoGet_100e7630.h"
 #include "gcFriendValidCheck_100e75f0.h"
 
-uint32_t gcFriendSearchPolIdHn(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+struct o_100e6320_r *gcFriendSearchPolIdHn(struct o_100e6c70_0 *self, uintptr_t arg1, uintptr_t arg2, struct o_100e6c70_0 *arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t eax;
+    struct o_100e6c70_0 *ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t edx;
+    struct o_100e6320_r *esi;
+    struct o_100e6320_r *t1;
     uint32_t t10;
-    uint32_t t11;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
+    uintptr_t t11;
+    struct o_100e6c70_0 *t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    struct o_100e6c70_0 *t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    struct o_100e6c70_0 *t8;
+    uintptr_t t9;
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    ecx = self;
     edx = in_edx;
     edi = 0u;
-L_100e6c79: ;
-    *out_ecx = ecx;
+L_100e6c79:;
+    *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcFriendGet(edi);
-    t2 = (*out_ecx);
+    t1 = ((struct o_100e6320_r *)gcFriendGet(edi));
+    t2 = ((struct o_100e6c70_0 *)(*out_ecx));
     t3 = (*out_edx);
-    if (t1 == 0u)
+    if (t1 == 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         ecx = t2;
         edx = t3;
         goto L_100e6cbe;
@@ -50,13 +46,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     ecx = t2;
     edx = t3;
     esi = t1;
-    *out_ecx = ecx;
+    *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = gcFriendValidCheck(esi);
-    t5 = (*out_ecx);
+    t4 = gcFriendValidCheck((uintptr_t)esi);
+    t5 = ((struct o_100e6c70_0 *)(*out_ecx));
     t6 = (*out_edx);
-    if ((uint8_t)t4 == 0u)
+    if (((uint8_t)t4) == 0u)
     {
         eax = t4;
         ecx = t5;
@@ -65,11 +60,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     ecx = t5;
     edx = t6;
-    *out_ecx = ecx;
+    *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t7 = (YkWndFriendMain_fn_100e7660(esi, &pnx_callee_eax, &pnx_callee_ecx), pnx_callee_eax);
-    t8 = (*out_ecx);
+    t7 = (YkWndFriendMain_fn_100e7660((struct o_100e7660_0 *)esi, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+    t8 = ((struct o_100e6c70_0 *)(*out_ecx));
     t9 = (*out_edx);
     if (t7 != arg1)
     {
@@ -81,23 +75,33 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = t7;
     ecx = t8;
     edx = t9;
-    if (edx != arg2) goto L_100e6cbe;
+    if (edx != arg2)
+    {
+        goto L_100e6cbe;
+    }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t10 = gcFriendHandleNoGet(XI_CAST(unsigned char *, esi), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    {
+        pnx_callee_eax = reg_eax;
+        t10 = gcFriendHandleNoGet((uintptr_t)((struct o_100e6c70_0 *)(*out_ecx)), &pnx_callee_eax, out_ecx, out_edx);
+    }
     t11 = (*out_edx);
-    if ((uint8_t)t10 == arg3) goto L_100e6ccd;
+    if ((uint8_t)t10 == (uintptr_t)arg3)
+    {
+        goto L_100e6ccd;
+    }
     eax = (uint8_t)t10;
     ecx = arg3;
     edx = t11;
-L_100e6cbe: ;
-    if ((int32_t)(edi + 1u) < 300)
+L_100e6cbe:;
+    if (((int32_t)(edi + 1u)) < 300)
     {
         edi = edi + 1u;
         goto L_100e6c79;
     }
-    return 0u;
-L_100e6ccd: ;
+    return 0;
+L_100e6ccd:;
     return esi;
-    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcFriendSearchPolIdHn(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)gcFriendSearchPolIdHn((struct o_100e6c70_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_100e6c70_0 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

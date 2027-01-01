@@ -27,7 +27,7 @@ uint32_t SqimImage_do_fclose_wrapper(void *self, void *arg1, uint32_t in_edx, ui
     uintptr_t t1;
     void *t2;
     uint32_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     void *t5;
     uintptr_t t6;
     uint32_t t7;
@@ -61,7 +61,7 @@ L_10298706:;
     eax = t4;
     edx = t6;
     *out_edx = edx;
-    return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)eax | 0xffu));
+    return (((uint32_t)eax) & 0xffffff00u) | ((uint8_t)(((uint32_t)eax) | 0xffu));
 L_10298717:;
     *out_edx = edx;
     t7 = ((uint32_t)game_in_file_sqimImageTIFF_a(-12, (uintptr_t)ecx, (uintptr_t)arg1, 0u, 0u, 0u, eax, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, (uintptr_t)arg1));

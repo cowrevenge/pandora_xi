@@ -7,11 +7,11 @@ uintptr_t CRendererInputPin_SetMediaType(uint32_t pnx_entry, struct o_1025fd40_1
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
@@ -27,18 +27,18 @@ uintptr_t CRendererInputPin_SetMediaType(uint32_t pnx_entry, struct o_1025fd40_1
             eax = (uintptr_t)((struct o_1025fd40_8 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1025fd52;
         case 2:
             eax = (uintptr_t)((struct o_1025fd40_8 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1025fd61;
         default:
             break;
@@ -56,11 +56,10 @@ E_1025fd40:;
     {
         edx = t2;
     E_1025fd52:;
-        *out_eax = (uintptr_t)(*self->f_d8);
+        *out_eax = (uintptr_t)self->f_d8->f_0;
         *out_edx = edx;
-        t3 = *self->f_d8;
-        XI_CALL_AT(-8, (uintptr_t)t3->f_90, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self->f_d8, (uintptr_t)arg1);
-        t4 = (uint32_t)(*out_eax);
+        t3 = self->f_d8->f_0;
+        t4 = XI_CALL_AT(-8, (uintptr_t)t3->f_90, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self->f_d8, (uintptr_t)arg1);
         t5 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t5;

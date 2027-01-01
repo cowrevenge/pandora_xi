@@ -24,9 +24,9 @@ L_10100e4d:;
     }
     return;
 L_10100e5d:;
-    t1 = ((struct o_103628f9 *)&g_103628f8.a_0[0].p_1)->a_0[(uint16_t)arg2].f_0;
+    t1 = ((struct o_103628f9 *)((unsigned char *)&g_103628f8.a_0[0].f_0_4 + 1))->a_0[(uint16_t)arg2].f_0;
     arg1->a_1c8[(int32_t)eax].f_0 = t1;
-    t2 = ((struct o_103628fa *)&g_103628f8.a_0[0].p_2)->a_0[(uint16_t)arg2].f_0 >> 4u;
+    t2 = ((struct o_103628fa *)((unsigned char *)&g_103628f8.a_0[0].f_0_4 + 2))->a_0[(uint16_t)arg2].f_0 >> 4u;
     arg1->a_1c8[(int32_t)eax].f_4 = t2;
     t3 = ((uint16_t)arg3) * 5u;
     arg1->a_1c8[(int32_t)eax].f_8 = t3;

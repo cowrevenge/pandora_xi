@@ -1,30 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023e150.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1023e150 */
+#define XI_TYPED
 #include "IwOkMenuConst_1023e150.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "XiString_Assign_cstr_1018d430.h"
 
-uint32_t IwOkMenuConst(uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t IwOkMenuConst(uintptr_t arg1, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_zf, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668ff8u))) + (20));
-    t2 = (XI_GLOBAL(uint32_t, 0x10668ff8u));
-    xi_st8(XI_PTR(unsigned char *, t2) + (600), (uint8_t)(1u));
-    if (t1 != 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    t1 = ((struct o_10014ad0_v42 *)g_10668ff8)->f_14;
+    t2 = g_10668ff8;
+    ((struct o_10014ad0_v42 *)t2)->f_258 = (uint8_t)1u;
+    if (t1 != 0)
     {
         edx = in_edx;
     }
@@ -32,22 +36,33 @@ uint32_t eax;
     {
         eax = t1;
         esi = t2;
-        xi_st32(XI_PTR(unsigned char *, esi) + (604), (uint32_t)(0u));
+        ((struct o_10014ad0_v42 *)esi)->f_25c = 0u;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (XiString_Assign_cstr(0u, 0u, 0u, 0u, in_ebx, in_edi, esi, 0u, 0u, 0u, in_zf, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+        {
+            pnx_callee_eax = reg_eax;
+            reg_ecx = esi + 0x24cu;
+            ((XI_AT(-12) XiString_Assign_cstr(0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, in_zf, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+        }
         t3 = (*out_edx);
-        xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(0u));
+        ((struct o_10014ad0_v42 *)esi)->f_14 = 0u;
         edx = t3;
     }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (XiString_Assign_cstr((XI_GLOBAL(uint32_t, 0x10668ff8u)) + 0x24cu, 0u, 0u, 0u, in_ebx, in_edi, esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        reg_ecx = g_10668ff8 + 0x24cu;
+        ((XI_AT(-12) XiString_Assign_cstr(arg1, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, in_zf, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    }
     t4 = (*out_edx);
     *out_edx = t4;
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10350334u, 1u, 0u, in_edi, esi, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0x10u), 0x10350334u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    {
+        pnx_callee_eax = reg_eax;
+        (XI_AT(-20) CTkMenuMng_CreateDrawMenu(0u, (struct o_1015e350_1 *)(&g_10621838), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, (struct o_1015e350_1 *)reg_edi, reg_esi, (uintptr_t)(&g_10350334), 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     t5 = (*out_edx);
     *out_edx = t5;
     return 0u;
-    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define IwOkMenuConst(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) IwOkMenuConst((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6)))

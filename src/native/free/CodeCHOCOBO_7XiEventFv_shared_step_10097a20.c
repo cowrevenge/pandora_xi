@@ -1,15 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10097a20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10097a20 */
+#define XI_TYPED
 #include "CodeCHOCOBO_7XiEventFv_shared_step_10097a20.h"
 
-void CodeCHOCOBO_7XiEventFv_shared_step(uint32_t *param_1, uint32_t param_2)
+uint32_t CodeCHOCOBO_7XiEventFv_shared_step(struct o_1008aec0_0 *param_1, uintptr_t param_2)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 288u) = (uint32_t)(uintptr_t)((param_2 & 7) << 0x18 ^ (*(uint32_t *)((char *)(param_1) + 288u)) & 0xf8ffffff);
-;
-      return;
-/* COW_LIFTED END */
+    uintptr_t t1;
+    uintptr_t t2;
+    t1 = (((uint32_t)param_2 & 7u) << 0x18u) ^ ((uint32_t)param_1->f_120 & 0xf8ffffffu);
+    t2 = param_1->f_120;
+    param_1->f_120 = t1;
+    return (uint32_t)t2 & 0xf8ffffffu;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CodeCHOCOBO_7XiEventFv_shared_step(a0, a1) CodeCHOCOBO_7XiEventFv_shared_step((struct o_1008aec0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

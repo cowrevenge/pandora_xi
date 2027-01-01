@@ -1,21 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9900.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f9900 */
+#define XI_TYPED
 #include "YkWndSearchMenuZone_OnKey_step_OpenSearch_shared_step_100f9900.h"
 
-uint32_t YkWndSearchMenuZone_OnKey_step_OpenSearch_shared_step(uint32_t arg1)
+uint32_t YkWndSearchMenuZone_OnKey_step_OpenSearch_shared_step(struct o_1007c570_13 *arg1)
 {
-uint32_t ecx;
-
-    if (arg1 != 0u)
+    uintptr_t ecx;
+    if (arg1 != 0)
     {
-        ecx = arg1;
+        ecx = (uintptr_t)arg1;
         goto L_100f9912;
     }
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u) goto L_100f991b;
-    ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-L_100f9912: ;
-    return xi_ld8(XI_PTR(unsigned char *, ecx) + (265702));
-L_100f991b: ;
-    return 0u;
+    if (g_104dfd98 == 0)
+    {
+        goto L_100f991b;
+    }
+    ecx = g_104dfd98;
+L_100f9912:;
+    return ((struct o_100f9900_v2 *)ecx)->f_40de6;
+L_100f991b:;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndSearchMenuZone_OnKey_step_OpenSearch_shared_step(a0) YkWndSearchMenuZone_OnKey_step_OpenSearch_shared_step((struct o_1007c570_13 *)(uintptr_t)(a0))

@@ -7,16 +7,18 @@
 
 uint32_t CDx_do_CopyName16(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -24,16 +26,15 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-;
+
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
-    (TexBase_CopyName16(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), arg1, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    TexBase_CopyName16(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), arg1, 0u, reg_ebx, out_edx);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = t1;
-    t2 = CYyTexMng_FindByName(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = CYyTexMng_FindByName(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), reg_ebx, (pnx_sp0_src - 0x1cu), out_edx);
     t3 = (*out_edx);
     if (t2 == 0u)
     {
@@ -43,13 +44,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     else
     {
         eax = t2;
-        if (xi_ld32(XI_PTR(unsigned char *, eax) + (64)) == 0u)
+        if (xi_ld32(XI_PTR(unsigned char *, eax + 0x40u)) == 0u)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, eax) + (68));
+            eax = xi_ld32(XI_PTR(unsigned char *, eax + 0x44u));
         }
         else
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (64));
+            ecx = xi_ld32(XI_PTR(unsigned char *, eax + 0x40u));
             eax = ecx;
         }
         xi_st32(pnx_sp0 + (-24), (uint32_t)(arg7));
@@ -60,8 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
         xi_st32(pnx_sp0 + (-44), (uint32_t)(arg2));
         xi_st32(pnx_sp0 + (-48), (uint32_t)(eax));
         *out_edx = arg3;
-        pnx_esp = pnx_sp0_src - 0x14u;
-    t4 = (uint32_t)(uintptr_t)((CDx_do_CopyName16_step_GetRenderTargetTop(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, arg2, arg3, arg4, arg5, arg6, arg7, in_fswx, in_esi, (pnx_esp - 0x20u), arg3, arg4, arg5, arg6, arg7, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax));
+        t4 = (CDx_do_CopyName16_step_GetRenderTargetTop(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), eax, arg2, eax, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_esi, (pnx_sp0_src - 0x34u), xi_as_f32(arg3), xi_as_f32(arg4), xi_as_f32(arg5), xi_as_f32(arg6), xi_as_f32(arg7), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

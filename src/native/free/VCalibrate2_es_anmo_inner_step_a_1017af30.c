@@ -4,32 +4,41 @@
 
 void VCalibrate2_es_anmo_inner_step_a(struct o_1017af30_0 *param_1)
 {
-    uintptr_t piVar1;
-    uintptr_t piVar2;
-    uint32_t iVar3;
-    uint32_t iVar4;
-    piVar2 = (uintptr_t)param_1->f_30;
-    if ((piVar2 != 0) && (iVar3 = 0, ((int32_t)0) < ((int32_t)((int32_t)param_1->f_2c))))
+    uint32_t ebx;
+    uintptr_t ecx;
+    uint32_t edi;
+    uint32_t t1;
+    if (param_1->f_30 != 0)
     {
-        do
+        ecx = (uintptr_t)param_1->f_30;
+        if (((int32_t)param_1->f_2c) > 0)
         {
-            iVar4 = *((uint32_t *)piVar2);
-            piVar2 = (uintptr_t)(((uint32_t *)piVar2) + (1));
-            piVar1 = (uintptr_t)((uint32_t *)piVar2);
-            if (0 < iVar4)
+            ebx = 0u;
+        L_1017af47:;
+            if (((int32_t)(*((uint32_t *)ecx))) <= 0)
             {
-                do
-                {
-                    piVar2 = (uintptr_t)(((uint32_t *)piVar1) + (1));
-                    iVar4 = iVar4 + (-1);
-                    *((uint32_t *)piVar1) = (uint32_t)(((int32_t)param_1->f_28) + ((*((uint32_t *)piVar1)) * 0x16c));
-                    piVar1 = piVar2;
-                }
-                while (iVar4 != 0);
+                ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
+                goto L_1017af6a;
             }
-            iVar3 = iVar3 + 1;
+            edi = *((uint32_t *)ecx);
+            ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
+        L_1017af50:;
+            t1 = ((*((uint32_t *)ecx)) * 0x16cu) + param_1->f_28;
+            *((uint32_t *)ecx) = t1;
+            if (edi != 1u)
+            {
+                ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
+                edi = edi - 1u;
+                goto L_1017af50;
+            }
+            ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
+        L_1017af6a:;
+            if (((int32_t)(ebx + 1u)) < ((int32_t)param_1->f_2c))
+            {
+                ebx = ebx + 1u;
+                goto L_1017af47;
+            }
         }
-        while (((int32_t)iVar3) < ((int32_t)((int32_t)param_1->f_2c)));
     }
     return;
 }

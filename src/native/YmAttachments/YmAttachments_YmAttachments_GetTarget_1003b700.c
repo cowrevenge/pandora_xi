@@ -29,7 +29,7 @@ struct o_1003b700_v14 *YmAttachments_YmAttachments_GetTarget(struct o_1003b700_0
     }
     *out_edx = in_edx;
     t1 = (uintptr_t)self->f_10;
-    t2 = XiActorHandle_GetActor(-12, (uintptr_t)(&self->f_20), edx, 0u, &pnx_callee_eax, out_edx);
+    t2 = XiActorHandle_GetActor(-12, (uintptr_t)(&self->p_20), edx, 0u, &pnx_callee_eax, out_edx);
     t3 = (*out_edx);
     if (t2 != t1)
     {
@@ -39,7 +39,7 @@ struct o_1003b700_v14 *YmAttachments_YmAttachments_GetTarget(struct o_1003b700_0
     eax = t2;
     edx = t3;
     *out_edx = edx;
-    return ((struct o_1003b700_v14 *)XiActorHandle_GetActor(-12, (uintptr_t)(&self->f_20), edx, 0u, &pnx_callee_eax, out_edx));
+    return ((struct o_1003b700_v14 *)XiActorHandle_GetActor(-12, (uintptr_t)(&self->p_20), edx, 0u, &pnx_callee_eax, out_edx));
 L_1003b726:;
     *out_edx = edx;
     return 0;

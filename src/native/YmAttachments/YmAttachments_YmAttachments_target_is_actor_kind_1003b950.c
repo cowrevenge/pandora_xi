@@ -7,17 +7,43 @@
 void YmAttachments_YmAttachments_target_is_actor_kind(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    char cVar1;
-    uintptr_t uVar2;
-    uVar2 = (uintptr_t)(XI_AT(-8) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)(*out_ecx), (*out_edx), out_edx));
-    if (uVar2 == 0)
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_ecx = (uint32_t)(*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    *out_edx = in_edx;
+    t1 = (uintptr_t)(XI_AT(-8) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)self, (*out_edx), out_edx));
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    if (eax != 0)
     {
-        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+        esi = eax;
+        goto L_1003b95e;
+    }
+    reg_esi = in_esi;
+    {
+        *out_eax = eax;
         return;
     }
-    cVar1 = CYyObject_IsKindOf((uintptr_t *)(*out_ecx), (uintptr_t)(&g_1032fd4c), (*out_edx), out_eax, out_edx);
-    *out_eax = (uint32_t)((-((uint32_t)(cVar1 != '\0'))) & (uint32_t)uVar2);
-    return;
+L_1003b95e:;
+    *out_eax = eax;
+    t3 = CYyObject_IsKindOf((uintptr_t *)esi, (uintptr_t)(&g_1032fd4c), edx, &pnx_callee_eax, out_edx);
+    eax = t3;
+    reg_esi = in_esi;
+    {
+        *out_eax = (-(((uint8_t)eax) != 0u)) & (uint32_t)esi;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

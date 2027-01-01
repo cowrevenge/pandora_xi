@@ -4,7 +4,7 @@
 
 uint32_t Mdl_global_state_routine(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-double d1;
+    double d1;
     uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -38,6 +38,5 @@ L_1026f408: ;
         edx = edx + 0xc0u;
     }
     *out_edx = edx;
-    return eax;
     return eax;
 }

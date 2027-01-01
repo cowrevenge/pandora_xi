@@ -1,24 +1,23 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c7c50 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c7c50.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkCommon_InitFourSlots_101c7c50.h"
 
-void YkCommon_InitFourSlots(struct o_101c7c50_0 *param_1)
+uint32_t YkCommon_InitFourSlots(uint32_t param_1)
 {
-    uintptr_t puVar1;
-    uint32_t iVar2;
-    iVar2 = 0;
-    puVar1 = (uintptr_t)(&param_1->a_0[4]);
-    do
-    {
-        param_1->a_0[(int32_t)iVar2] = 0;
-        param_1->a_18[(int32_t)iVar2] = 0;
-        *((uint16_t *)puVar1) = (uint16_t)0xffff;
-        iVar2 = iVar2 + 1;
-        puVar1 = (uintptr_t)(((uint16_t *)puVar1) + (1));
-    }
-    while (iVar2 < 4);
-    return;
-}
+    uint32_t ecx;
+    uint32_t edx;
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YkCommon_InitFourSlots(a0) YkCommon_InitFourSlots((struct o_101c7c50_0 *)(uintptr_t)(a0))
+    ecx = param_1 + 0x10u;
+    edx = 0u;
+L_101c7c57: ;
+    xi_st32(XI_PTR(unsigned char *, edx * 4u + param_1), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, edx * 4u + param_1 + 0x18u), (uint32_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, ecx), (uint16_t)(0xffffu));
+    if ((int32_t)(edx + 1u) < 4)
+    {
+        ecx = ecx + 2u;
+        edx = edx + 1u;
+        goto L_101c7c57;
+    }
+    return param_1;
+}

@@ -4,7 +4,7 @@
 
 uint32_t XiSkeletonActor_XiSkeletonActor_empty_vslot84(struct o_100d6f50_0 *self, uint32_t param, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    struct o_10004f10_v259 *addr = (struct o_10004f10_v259 *)(&self->f_8ac);
+    struct o_10038720_v130 *addr = (struct o_10038720_v130 *)(&self->p_8ac);
     uint8_t dl = (uint8_t)param;
     uint8_t al = addr->f_0_1;
     dl = (uint8_t)(dl + dl);

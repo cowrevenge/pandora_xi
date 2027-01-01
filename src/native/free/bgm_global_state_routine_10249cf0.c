@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "bgm_global_state_routine_10249cf0.h"
 
-uintptr_t bgm_global_state_routine(struct o_10038e10_v579 *arg1, uintptr_t *out_edx)
+uintptr_t bgm_global_state_routine(struct o_10038e10_v580 *arg1, uintptr_t *out_edx)
 {
     uintptr_t eax = 0u;
     uintptr_t ecx;
@@ -21,7 +21,7 @@ uintptr_t bgm_global_state_routine(struct o_10038e10_v579 *arg1, uintptr_t *out_
                 ecx = ((struct o_10249c80_v0 *)eax)->f_8;
                 if (((int32_t)ecx) < ((int32_t)arg1->f_8))
                 {
-                    ((struct o_10249c80_v0 *)eax)->f_8 = ecx + 1u;
+                    ((struct o_10249c80_v0 *)eax)->f_8 = (uint32_t)((uint32_t)ecx + 1u);
                 }
             }
         }
@@ -38,4 +38,4 @@ uintptr_t bgm_global_state_routine(struct o_10038e10_v579 *arg1, uintptr_t *out_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define bgm_global_state_routine(a0, a1) ((uint32_t)(uintptr_t)bgm_global_state_routine((struct o_10038e10_v579 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))
+#define bgm_global_state_routine(a0, a1) ((uint32_t)(uintptr_t)bgm_global_state_routine((struct o_10038e10_v580 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

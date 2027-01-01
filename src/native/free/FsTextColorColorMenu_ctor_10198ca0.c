@@ -7,9 +7,9 @@
 void FsTextColorColorMenu_ctor(struct o_10198ca0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    *out_esi = (uintptr_t)((struct o_10023290_v51 *)(*out_ecx));
+    *out_esi = (uintptr_t)((struct o_10023290_v50 *)(*out_ecx));
     uintptr_t uVar1;
-    (NetCellFont_ClearWords(((struct o_10023290_v51 *)(*out_ecx))), 0u);
+    (NetCellFont_ClearWords(((struct o_10023290_v50 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;
@@ -19,7 +19,7 @@ void FsTextColorColorMenu_ctor(struct o_10198ca0_0 *param_1, uintptr_t *out_eax,
     param_1->f_46 = (uint16_t)0;
     param_1->f_0 = (uintptr_t)c_10336c00;
     param_1->f_14 = 0;
-    uVar1 = (XI_AT(-16) menu_conf3win_fn_101addc0(1684957559u, 98u, (uintptr_t)((struct o_10023290_v51 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
+    uVar1 = (XI_AT(-16) menu_conf3win_fn_101addc0(1684957559u, 98u, (uintptr_t)((struct o_10023290_v50 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
     param_1->f_24 = uVar1;
     param_1->f_3c = (uint8_t)0x80;
     param_1->f_3d = (uint8_t)0x80;

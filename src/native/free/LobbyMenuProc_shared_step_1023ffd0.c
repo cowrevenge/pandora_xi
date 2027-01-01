@@ -34,19 +34,19 @@ uintptr_t LobbyMenuProc_shared_step(struct o_1023ffd0_0 *self, uintptr_t in_eax)
     }
     return eax;
 L_1023ffea:;
-    ((struct o_10164b80_v185 *)edx)->a_0[0].f_2c = 0xdu;
+    ((struct o_10164b80_v187 *)edx)->f_2c = 0xdu;
     return eax;
 L_1023fff2:;
-    ((struct o_10164b80_v185 *)edx)->a_0[0].f_2c = 0xeu;
+    ((struct o_10164b80_v187 *)edx)->f_2c = 0xeu;
     return eax;
 L_1023fffa:;
-    ((struct o_10164b80_v185 *)edx)->a_0[0].f_2c = 0xfu;
+    ((struct o_10164b80_v187 *)edx)->f_2c = 0xfu;
     return eax;
 L_10240002:;
-    ((struct o_10164b80_v185 *)edx)->a_0[0].f_2c = 0x23u;
+    ((struct o_10164b80_v187 *)edx)->f_2c = 0x23u;
     return eax;
 L_1024000a:;
-    ((struct o_10164b80_v185 *)edx)->a_0[0].f_2c = 0xcu;
+    ((struct o_10164b80_v187 *)edx)->f_2c = 0xcu;
 L_10240011:;
     return eax;
 }

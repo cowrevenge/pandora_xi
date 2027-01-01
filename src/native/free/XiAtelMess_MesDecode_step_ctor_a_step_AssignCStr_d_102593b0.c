@@ -21,12 +21,13 @@ void XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_d(uint32_t pnx_entry, stru
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t esi;
@@ -35,7 +36,7 @@ void XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_d(uint32_t pnx_entry, stru
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uintptr_t *t6;
+    struct o_1018a760_0 *t6;
     uintptr_t t7;
     switch (pnx_entry)
     {
@@ -44,36 +45,41 @@ void XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_d(uint32_t pnx_entry, stru
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102593c4;
         case 2:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102593ea;
         case 3:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102593ec;
         default:
             break;
     }
-E_102593b0:;
-    t1 = ((struct o_102593b0_6 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(0x18u), out_eax, out_ecx, out_edx)));
+    {
+        l_8.f_0 = in_edi;
+        l_4.f_0 = in_esi;
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        *out_edx = in_edx;
+        t1 = ((struct o_102593b0_6 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x18u), &pnx_callee_eax, out_ecx, out_edx)));
+    }
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -88,29 +94,31 @@ E_102593b0:;
         edx = t2;
         esi = (uintptr_t)t1;
     E_102593c4:;
-        ((struct o_102593b0_v19 *)esi)->f_4 = 0u;
-        ((struct o_102593b0_v19 *)esi)->f_8 = 1u;
-        ((struct o_102593b0_v19 *)esi)->f_0 = (uintptr_t)c_1033ceac;
+        ((struct o_102593b0_v23 *)esi)->f_4 = 0u;
+        ((struct o_102593b0_v23 *)esi)->f_8 = 1u;
+        ((struct o_102593b0_v23 *)esi)->f_0 = (uintptr_t)c_1033ceac;
         *out_eax = eax;
-        *out_edx = edx;
-        t3 = TextInputFiles_AssignCStr(-16, (uintptr_t)(&((struct o_102593b0_v19 *)esi)->f_c), 0u, 0u, edx, out_eax, out_ecx, out_edx);
+        *out_edx = (uint32_t)edx;
+        t3 = TextInputFiles_AssignCStr(-16, (uintptr_t)(&((struct o_102593b0_v23 *)esi)->f_c), 0u, 0u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
         t4 = (*out_edx);
-        ((struct o_102593b0_v19 *)esi)->f_0 = (uintptr_t)c_1033cebc;
+        ((struct o_102593b0_v23 *)esi)->f_0 = (uintptr_t)c_1033cebc;
         eax = t3;
         edx = t4;
     }
 E_102593ec:;
-    ((struct o_102593b0_v32 *)esi)->f_8 = 7u;
+    ((struct o_100c3200_0 *)esi)->f_8 = 7u;
     *out_eax = eax;
     *out_edx = edx;
-    t5 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_10259120_1 *)((struct o_102593b0_v32 *)esi), out_edx);
-    t6 = ((uintptr_t *)(*out_ecx));
+    t5 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_100141c0_0 *)((struct o_100c3200_0 *)esi), out_edx);
+    t6 = ((struct o_1018a760_0 *)(*out_ecx));
     t7 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t7;
-    DmsgText_IsEmpty(t6, out_eax);
-    return;
+    {
+        pnx_callee_eax = t5;
+        *out_eax = (DmsgText_IsEmpty((uint32_t *)t6, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
     return;
 }
 

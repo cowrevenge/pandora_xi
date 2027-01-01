@@ -25,51 +25,49 @@ extern uintptr_t YmMenuShape_ExtraDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, struct o_1011d380_4 *arg5, uintptr_t arg6, uintptr_t arg2, uintptr_t arg3, uintptr_t in_af, uintptr_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, struct o_1006b630_0 *arg5, uintptr_t arg6, uintptr_t arg2, uintptr_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_3c (*(uintptr_t *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(uintptr_t *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uintptr_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
+#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_1008a350_v69 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10078260_v172 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_3c;
-    uintptr_t l_38;
-    uintptr_t l_34;
-    uintptr_t l_30;
-    uintptr_t l_2c;
-    uintptr_t l_28;
-    uintptr_t l_24;
-    uintptr_t l_20;
+    struct o_10010020_4 l_3c;
+    struct o_10010020_4 l_38;
+    struct o_10010020_4 l_34;
+    struct o_10010020_4 l_30;
+    struct o_10010020_4 l_2c;
+    struct o_10010020_4 l_28;
+    struct o_10010020_4 l_24;
+    struct o_10010020_4 l_20;
     uintptr_t l_1c;
-    uintptr_t l_18;
+    struct o_10010020_4 l_18;
     uintptr_t l_14;
     uintptr_t l_10;
-    struct o_1008a350_v69 l_c;
+    struct o_10078260_v172 l_c;
     uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t af;
-    uintptr_t cf;
+    uint32_t af;
+    uint32_t cf;
     double d19;
     double d21;
     double d38;
@@ -81,7 +79,7 @@ uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uint
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi = in_esi;
+    uintptr_t esi;
     uintptr_t loc_10;
     uintptr_t loc_14;
     uintptr_t loc_18;
@@ -97,7 +95,7 @@ uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uint
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    struct o_101177d0_v1302 *t16;
+    struct o_10018d00_v90 *t16;
     uintptr_t t17;
     uint32_t t18;
     uintptr_t t2;
@@ -116,7 +114,7 @@ uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uint
     uintptr_t t32;
     uintptr_t t33;
     uintptr_t t34;
-    uintptr_t t35;
+    uint32_t t35;
     uintptr_t t36;
     uint32_t t37;
     uintptr_t t39;
@@ -124,12 +122,12 @@ uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uint
     uintptr_t t40;
     uintptr_t t41;
     uintptr_t t42;
-    uintptr_t t43;
+    uint32_t t43;
     uintptr_t t44;
     uint32_t t45;
     uintptr_t t47;
     uintptr_t t48;
-    struct o_101177d0_v1302 *t5;
+    struct o_10018d00_v90 *t5;
     uint32_t t50;
     uintptr_t t51;
     uintptr_t t6;
@@ -151,13 +149,13 @@ uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uint
             sf = in_sf;
             of = in_of;
             in_edi = l_1c;
-            in_esi = l_18;
+            in_esi = l_18.f_0;
             in_ebp = l_14;
             in_ebx = l_10;
             *out_ebp = l_14;
             *out_ebx = l_10;
             *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_esi = l_18.f_0;
             goto E_1019e2b0;
         case 2:
             ecx = (*out_ecx);
@@ -173,7 +171,7 @@ uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uint
             sf = in_sf;
             of = in_of;
             loc_1c = l_1c;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_8 = l_8;
@@ -386,13 +384,13 @@ uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uint
             sf = in_sf;
             of = in_of;
             in_edi = l_1c;
-            in_esi = l_18;
+            in_esi = l_18.f_0;
             in_ebp = l_14;
             in_ebx = l_10;
             *out_ebp = l_14;
             *out_ebx = l_10;
             *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_esi = l_18.f_0;
             goto E_1019e3e8;
         case 17:
             ecx = (*out_ecx);
@@ -408,7 +406,7 @@ uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uint
             sf = in_sf;
             of = in_of;
             loc_1c = l_1c;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_8 = l_8;
@@ -547,7 +545,7 @@ uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uint
             sf = in_sf;
             of = in_of;
             loc_1c = l_1c;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_8 = l_8;
@@ -615,18 +613,17 @@ uintptr_t TextInputFiles_DrawTextLines_step_ExtraDraw_a(uint32_t pnx_entry, uint
         default:
             break;
     }
-E_1019e290:;
     l_10 = in_ebx;
     l_14 = in_ebp;
-    l_18 = in_esi;
+    l_18.f_0 = in_esi;
     l_1c = in_edi;
     l_8 = 0u;
     if (((struct o_1019e290_1 *)self)->f_4 == 0)
     {
-        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | arg5->a_0[0]));
+        ecx = ((uint32_t)self & 0xffffff00u) | arg5->a_0[0];
         goto L_1019e3e8;
     }
-    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | arg5->a_0[0]));
+    ecx = ((uint32_t)self & 0xffffff00u) | arg5->a_0[0];
 E_1019e2b0:;
     if (((uint8_t)ecx) == 0u)
     {
@@ -648,7 +645,7 @@ E_1019e2b0:;
 L_1019e2bc:;
 E_1019e2bc:;
     t1 = ((uint32_t)edx & 0xffffff00u) | arg5->a_0[(int32_t)((uint32_t)edi)];
-    l_20 = t1;
+    l_20.f_0 = t1;
     *out_ecx = self;
     *out_edx = t1;
     t2 = TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step_a(t1);
@@ -667,7 +664,7 @@ E_1019e2bc:;
             {
             E_1019e3d5:;
                 *out_edx = edx;
-                d21 = xi_fr(pnx_fcw, ((double)arg_0xc) * ((double)g_1032a40c));
+                d21 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg3)) * ((double)g_1032a40c));
                 xi_fpush(pnx_st, pnx_top, d21);
                 t22 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
                 t23 = (*out_edx);
@@ -729,7 +726,7 @@ E_1019e2bc:;
         L_1019e34d:;
         E_1019e34d:;
             t13 = ((uint32_t)eax & 0xffffff00u) | ((struct o_1019e290_1 *)self)->a_8[(int32_t)((uint32_t)edi)];
-            l_20 = t13;
+            l_20.f_0 = t13;
             *out_edx = edx;
             t14 = TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step_a(t13);
             t15 = (*out_edx);
@@ -742,20 +739,23 @@ E_1019e2bc:;
             {
                 eax = t14;
             E_1019e35d:;
-                l_20 = 0u;
-                l_24 = 0u;
-                l_28 = 0u;
-                l_2c = arg6;
-                l_30 = arg4;
-                l_34 = arg3;
-                l_38 = arg2;
-                l_3c = ebx;
+                l_20.f_0 = 0u;
+                l_24.f_0 = 0u;
+                l_28.f_0 = 0u;
+                l_2c.f_0 = arg6;
+                l_30.f_0 = arg4;
+                l_34.f_0 = arg3;
+                l_38.f_0 = arg2;
+                l_3c.f_0 = ebx;
                 t16 = (*((struct o_1019e290_1 *)self)->f_4)[(int32_t)((uint32_t)eax)];
                 *out_eax = arg2;
-                t17 = YmMenuShape_ExtraDraw(-64, 0x0u, (uintptr_t)t16, arg4, arg6, 0u, 0u, ebx, arg2, arg3, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, arg3, arg4, 0u, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                {
+                    pnx_callee_eax = (*out_eax);
+                    t17 = YmMenuShape_ExtraDraw(-64, 0x0u, (uintptr_t)t16, arg4, arg6, 0u, 0u, ebx, arg2, arg3, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32((uint32_t)arg3), xi_as_f32((uint32_t)arg4), 0u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                }
                 t18 = ((uint32_t)((int16_t)t16->f_22)) - ((uint32_t)((int16_t)t16->f_20));
                 l_c.f_0_4 = t18;
-                d19 = xi_fr(pnx_fcw, ((double)((int32_t)t18)) * ((double)arg_0xc));
+                d19 = xi_fr(pnx_fcw, ((double)((int32_t)t18)) * ((double)xi_as_f32((uint32_t)arg3)));
                 xi_fpush(pnx_st, pnx_top, d19);
                 t20 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
                 eax = t20;
@@ -777,22 +777,25 @@ E_1019e2bc:;
     {
         eax = t2;
     E_1019e2cb:;
-        l_20 = 0u;
-        l_24 = 0u;
-        l_28 = 0u;
-        l_2c = arg6;
-        l_30 = arg4;
-        l_34 = arg3;
-        l_38 = arg2;
-        l_3c = ebx;
+        l_20.f_0 = 0u;
+        l_24.f_0 = 0u;
+        l_28.f_0 = 0u;
+        l_2c.f_0 = arg6;
+        l_30.f_0 = arg4;
+        l_34.f_0 = arg3;
+        l_38.f_0 = arg2;
+        l_3c.f_0 = ebx;
         t5 = (*((struct o_1019e290_1 *)self)->f_4)[(int32_t)((uint32_t)eax)];
         *out_eax = arg2;
-        t6 = YmMenuShape_ExtraDraw(-64, 0x0u, (uintptr_t)t5, arg4, arg6, 0u, 0u, ebx, arg2, arg3, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, arg3, arg4, 0u, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        {
+            pnx_callee_eax = (*out_eax);
+            t6 = YmMenuShape_ExtraDraw(-64, 0x0u, (uintptr_t)t5, arg4, arg6, 0u, 0u, ebx, arg2, arg3, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32((uint32_t)arg3), xi_as_f32((uint32_t)arg4), 0u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        }
         t7 = ((uint32_t)((int16_t)t5->f_22)) - ((uint32_t)((int16_t)t5->f_20));
         t8 = t5->f_20;
         arg_0x4 = t7;
         *out_edx = (uint32_t)((int16_t)t8);
-        d9 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)arg_0xc));
+        d9 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)xi_as_f32((uint32_t)arg3)));
         xi_fpush(pnx_st, pnx_top, d9);
         t10 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
         t11 = (*out_edx);
@@ -805,7 +808,7 @@ E_1019e3b1:;
     {
         loc_10 = l_10;
         loc_14 = l_14;
-        loc_18 = l_18;
+        loc_18 = l_18.f_0;
         loc_1c = l_1c;
         loc_8 = (uint32_t)edi + 1u;
         edi = (uint32_t)edi + 1u;
@@ -814,7 +817,7 @@ E_1019e3b1:;
     edi = (uint32_t)edi + 1u;
 E_1019e3c4:;
     *out_ebx = l_10;
-    *out_esi = l_18;
+    *out_esi = l_18.f_0;
     *out_edi = l_1c;
     *out_ebp = l_14;
     return edi;
@@ -843,7 +846,7 @@ E_1019e3e8:;
 L_1019e3fd:;
 E_1019e3fd:;
     t25 = ((uint32_t)edx & 0xffffff00u) | arg5->a_0[(int32_t)((uint32_t)edi)];
-    l_20 = t25;
+    l_20.f_0 = t25;
     *out_ecx = self;
     *out_edx = t25;
     t26 = TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step(t25);
@@ -862,11 +865,11 @@ E_1019e3fd:;
             {
             E_1019e529:;
                 *out_edx = edx;
-                d49 = xi_fr(pnx_fcw, ((double)arg_0xc) * ((double)g_1032a40c));
+                d49 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg3)) * ((double)g_1032a40c));
                 xi_fpush(pnx_st, pnx_top, d49);
                 t50 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
                 t51 = (*out_edx);
-                arg_0x4 = (uint32_t)((uint32_t)esi + t50);
+                arg_0x4 = (uint32_t)esi + t50;
                 edx = t51;
                 esi = (uint32_t)esi + t50;
             }
@@ -876,26 +879,35 @@ E_1019e3fd:;
         E_1019e4c9:;
             l_c.f_0_1 = (uint8_t)((uint8_t)eax);
             *((uint8_t *)((unsigned char *)&l_c.f_0_4 + 1)) = (uint8_t)((uint8_t)((uint32_t)eax >> 8u));
-            l_20 = arg4;
-            l_24 = arg3;
-            l_28 = arg6;
-            l_2c = 0u;
-            l_30 = (uintptr_t)(&l_c);
-            l_34 = arg2;
-            l_38 = esi;
+            l_20.f_0 = arg4;
+            l_24.f_0 = arg3;
+            l_28.f_0 = arg6;
+            l_2c.f_0 = 0u;
+            l_30.f_0 = (uintptr_t)(&l_c);
+            l_34.f_0 = arg2;
+            l_38.f_0 = esi;
             *out_eax = (uintptr_t)(&l_c);
             *out_ecx = arg2;
-            t41 = ((XI_AT(-12) Font_DrawStringFlags44(esi, arg2, (uintptr_t)(&l_c), 0u, arg6, arg3, arg4, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
+            {
+                l_1c = l_1c;
+                l_18.f_0 = l_18.f_0;
+                l_14 = l_14;
+                l_10 = l_10;
+                t41 = ((XI_AT(-60) Font_DrawStringFlags44(esi, arg2, (uintptr_t)(&l_c), 0u, arg6, arg3, arg4, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+            }
             t42 = (*out_ecx);
-            l_3c = (uintptr_t)(&l_c);
+            l_3c.f_0 = (uintptr_t)(&l_c);
             *out_ecx = t42;
             *out_edx = (uintptr_t)(&l_c);
-            t43 = ((XI_AT(-64) Font_DrawStringDefault((struct x_menu_conf1 *)(&l_c), 0u, edi, esi, out_eax, out_ecx, out_edx)), (*out_eax));
+            {
+                pnx_callee_eax = (*out_eax);
+                t43 = ((XI_AT(-64) Font_DrawStringDefault((struct x_menu_conf1 *)(&l_c), (*out_ebp), (*out_edi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+            }
             t44 = (*out_ecx);
             t45 = (uint32_t)(*out_edx);
-            l_4 = t43;
+            l_4.f_0 = t43;
             *out_edx = t45;
-            d46 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t43)) * ((double)arg_0xc)) + ((double)((int32_t)arg_0x4)));
+            d46 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t43)) * ((double)xi_as_f32((uint32_t)arg3))) + ((double)((int32_t)arg_0x4)));
             xi_fpush(pnx_st, pnx_top, d46);
             t47 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
             t48 = (*out_edx);
@@ -958,7 +970,7 @@ E_1019e3fd:;
     L_1019e434:;
     E_1019e434:;
         t30 = ((uint32_t)eax & 0xffffff00u) | ((struct o_1019e290_1 *)self)->a_8[(int32_t)((uint32_t)edi)];
-        l_20 = t30;
+        l_20.f_0 = t30;
         *out_edx = edx;
         t31 = TextInputFiles_DrawTextLines_step_ExtraDraw_shared_step(t30);
         t32 = (*out_edx);
@@ -973,26 +985,35 @@ E_1019e3fd:;
         E_1019e446:;
             l_c.f_0_1 = (uint8_t)((uint8_t)eax);
             *((uint8_t *)((unsigned char *)&l_c.f_0_4 + 1)) = (uint8_t)((uint8_t)((uint32_t)eax >> 8u));
-            l_20 = arg4;
-            l_24 = arg3;
-            l_28 = arg6;
-            l_2c = 0u;
-            l_30 = (uintptr_t)(&l_c);
-            l_34 = arg2;
-            l_38 = esi;
+            l_20.f_0 = arg4;
+            l_24.f_0 = arg3;
+            l_28.f_0 = arg6;
+            l_2c.f_0 = 0u;
+            l_30.f_0 = (uintptr_t)(&l_c);
+            l_34.f_0 = arg2;
+            l_38.f_0 = esi;
             *out_eax = arg2;
             *out_edx = (uintptr_t)(&l_c);
-            t33 = ((XI_AT(-12) Font_DrawStringFlags44(esi, arg2, (uintptr_t)(&l_c), 0u, arg6, arg3, arg4, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
+            {
+                l_1c = l_1c;
+                l_18.f_0 = l_18.f_0;
+                l_14 = l_14;
+                l_10 = l_10;
+                t33 = ((XI_AT(-60) Font_DrawStringFlags44(esi, arg2, (uintptr_t)(&l_c), 0u, arg6, arg3, arg4, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+            }
             t34 = (*out_edx);
-            l_3c = (uintptr_t)(&l_c);
+            l_3c.f_0 = (uintptr_t)(&l_c);
             *out_ecx = (uintptr_t)(&l_c);
             *out_edx = t34;
-            t35 = ((XI_AT(-64) Font_DrawStringDefault((struct x_menu_conf1 *)(&l_c), 0u, edi, esi, out_eax, out_ecx, out_edx)), (*out_eax));
+            {
+                pnx_callee_eax = (*out_eax);
+                t35 = ((XI_AT(-64) Font_DrawStringDefault((struct x_menu_conf1 *)(&l_c), (*out_ebp), (*out_edi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+            }
             t36 = (*out_ecx);
             t37 = (uint32_t)(*out_edx);
-            l_4 = t35;
+            l_4.f_0 = t35;
             *out_edx = t37;
-            d38 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t35)) * ((double)arg_0xc)) + ((double)((int32_t)arg_0x4)));
+            d38 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t35)) * ((double)xi_as_f32((uint32_t)arg3))) + ((double)((int32_t)arg_0x4)));
             xi_fpush(pnx_st, pnx_top, d38);
             t39 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
             t40 = (*out_edx);
@@ -1017,7 +1038,7 @@ E_1019e4a4:;
     {
         loc_10 = l_10;
         loc_14 = l_14;
-        loc_18 = l_18;
+        loc_18 = l_18.f_0;
         loc_1c = l_1c;
         loc_8 = (uint32_t)edi + 1u;
         edi = (uint32_t)edi + 1u;
@@ -1026,7 +1047,7 @@ E_1019e4a4:;
     edi = (uint32_t)edi + 1u;
     loc_10 = l_10;
     loc_14 = l_14;
-    loc_18 = l_18;
+    loc_18 = l_18.f_0;
     loc_1c = l_1c;
 L_1019e4b7:;
 E_1019e4b7:;
@@ -1035,7 +1056,6 @@ E_1019e4b7:;
     *out_edi = loc_1c;
     *out_ebp = loc_14;
     return edi;
-    return eax;
 }
 
 #undef YmMenuShape_ExtraDraw
@@ -1057,4 +1077,4 @@ E_1019e4b7:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_DrawTextLines_step_ExtraDraw_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32, a33, a34, a35, a36) ((uint32_t)(uintptr_t)(XI_SP(a24) TextInputFiles_DrawTextLines_step_ExtraDraw_a(((a0) == 0x1019e2b0u ? 1u : (a0) == 0x1019e2bcu ? 2u : (a0) == 0x1019e2cbu ? 3u : (a0) == 0x1019e317u ? 4u : (a0) == 0x1019e320u ? 5u : (a0) == 0x1019e338u ? 6u : (a0) == 0x1019e347u ? 7u : (a0) == 0x1019e34du ? 8u : (a0) == 0x1019e35du ? 9u : (a0) == 0x1019e3a8u ? 10u : (a0) == 0x1019e3adu ? 11u : (a0) == 0x1019e3b1u ? 12u : (a0) == 0x1019e3c4u ? 13u : (a0) == 0x1019e3d0u ? 14u : (a0) == 0x1019e3d5u ? 15u : (a0) == 0x1019e3e8u ? 16u : (a0) == 0x1019e3fdu ? 17u : (a0) == 0x1019e412u ? 18u : (a0) == 0x1019e426u ? 19u : (a0) == 0x1019e42eu ? 20u : (a0) == 0x1019e434u ? 21u : (a0) == 0x1019e446u ? 22u : (a0) == 0x1019e49bu ? 23u : (a0) == 0x1019e4a0u ? 24u : (a0) == 0x1019e4a4u ? 25u : (a0) == 0x1019e4b7u ? 26u : (a0) == 0x1019e4c3u ? 27u : (a0) == 0x1019e4c9u ? 28u : (a0) == 0x1019e520u ? 29u : (a0) == 0x1019e529u ? 30u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1011d380_4 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (a16), (a17), (a18), (a19), (uintptr_t)(uintptr_t)(a20), (uintptr_t)(uintptr_t)(a21), (uintptr_t)(uintptr_t)(a22), (uintptr_t)(uintptr_t)(a23), (uintptr_t)(uintptr_t)(a25), (a26), (a27), (a28), (a29), (uintptr_t *)(uintptr_t)(a30), (uintptr_t *)(uintptr_t)(a31), (uintptr_t *)(uintptr_t)(a32), (uintptr_t *)(uintptr_t)(a33), (uintptr_t *)(uintptr_t)(a34), (uintptr_t *)(uintptr_t)(a35), (uintptr_t *)(uintptr_t)(a36))))
+#define TextInputFiles_DrawTextLines_step_ExtraDraw_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32, a33, a34, a35, a36) ((uint32_t)(uintptr_t)(XI_SP(a24) TextInputFiles_DrawTextLines_step_ExtraDraw_a(((a0) == 0x1019e2b0u ? 1u : (a0) == 0x1019e2bcu ? 2u : (a0) == 0x1019e2cbu ? 3u : (a0) == 0x1019e317u ? 4u : (a0) == 0x1019e320u ? 5u : (a0) == 0x1019e338u ? 6u : (a0) == 0x1019e347u ? 7u : (a0) == 0x1019e34du ? 8u : (a0) == 0x1019e35du ? 9u : (a0) == 0x1019e3a8u ? 10u : (a0) == 0x1019e3adu ? 11u : (a0) == 0x1019e3b1u ? 12u : (a0) == 0x1019e3c4u ? 13u : (a0) == 0x1019e3d0u ? 14u : (a0) == 0x1019e3d5u ? 15u : (a0) == 0x1019e3e8u ? 16u : (a0) == 0x1019e3fdu ? 17u : (a0) == 0x1019e412u ? 18u : (a0) == 0x1019e426u ? 19u : (a0) == 0x1019e42eu ? 20u : (a0) == 0x1019e434u ? 21u : (a0) == 0x1019e446u ? 22u : (a0) == 0x1019e49bu ? 23u : (a0) == 0x1019e4a0u ? 24u : (a0) == 0x1019e4a4u ? 25u : (a0) == 0x1019e4b7u ? 26u : (a0) == 0x1019e4c3u ? 27u : (a0) == 0x1019e4c9u ? 28u : (a0) == 0x1019e520u ? 29u : (a0) == 0x1019e529u ? 30u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1006b630_0 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (a16), (a17), (a18), (a19), (uintptr_t)(uintptr_t)(a20), (uintptr_t)(uintptr_t)(a21), (uintptr_t)(uintptr_t)(a22), (uintptr_t)(uintptr_t)(a23), (uintptr_t)(uintptr_t)(a25), (a26), (a27), (a28), (a29), (uintptr_t *)(uintptr_t)(a30), (uintptr_t *)(uintptr_t)(a31), (uintptr_t *)(uintptr_t)(a32), (uintptr_t *)(uintptr_t)(a33), (uintptr_t *)(uintptr_t)(a34), (uintptr_t *)(uintptr_t)(a35), (uintptr_t *)(uintptr_t)(a36))))

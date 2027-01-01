@@ -5,7 +5,7 @@
 void YmScheduler_YmScheduler_set_owner_slot_value(struct o_10019a30_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
-    *param_1->f_14 = param_2;
+    param_1->f_14->f_0 = param_2;
     return;
 }
 

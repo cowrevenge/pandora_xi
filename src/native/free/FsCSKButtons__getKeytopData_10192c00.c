@@ -12,18 +12,18 @@ void FsCSKButtons__getKeytopData(uintptr_t param_1, uint32_t param_2, uintptr_t 
         case 0xf:
             if (param_2 == 0)
             {
-                *out_eax = (uintptr_t)(((struct o_10378644 *)&g_103785ec.a_34[0].a_0[9]));
+                *out_eax = (uintptr_t)(((struct o_10378644 *)&g_103785ec.a_58[0]));
                 return;
             }
-            *out_eax = (uintptr_t)(((struct o_10378670 *)&g_103785ec.a_60[0].a_0[9]));
+            *out_eax = (uintptr_t)(((struct o_10378670 *)&g_103785ec.a_84[0]));
             return;
         case 0x10:
             if (param_2 == 0)
             {
-                *out_eax = (uintptr_t)(((struct o_1037869c *)&g_103785ec.a_8c[0].a_0[9]));
+                *out_eax = (uintptr_t)(((struct o_1037869c *)&g_103785ec.a_b0[0]));
                 return;
             }
-            *out_eax = (uintptr_t)(((struct o_103786c8 *)&g_103785ec.a_b8[0].a_0[9]));
+            *out_eax = (uintptr_t)(((struct o_103786c8 *)&g_103785ec.a_dc[0]));
             return;
         default:
             *out_eax = 0x0;
@@ -43,7 +43,7 @@ void FsCSKButtons__getKeytopData(uintptr_t param_1, uint32_t param_2, uintptr_t 
         *out_eax = (uintptr_t)(&g_103785ec);
         return;
     }
-    *out_eax = (uintptr_t)(((struct o_10378618 *)&g_103785ec.a_8[0].a_0[9]));
+    *out_eax = (uintptr_t)(((struct o_10378618 *)&g_103785ec.a_2c[0]));
     return;
 }
 

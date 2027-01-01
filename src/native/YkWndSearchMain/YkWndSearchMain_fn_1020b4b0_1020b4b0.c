@@ -5,17 +5,20 @@
 
 uintptr_t YkWndSearchMain_fn_1020b4b0(struct o_1020b4a0_0 *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax)
 {
-    uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     if (((int32_t)((((uint32_t)(((int32_t)arg_0x4) >> 4u)) & 0xfu) + 0xbu)) >= 25)
     {
         goto L_1020b4cb;
     }
     eax = (((uint32_t)(((int32_t)arg_0x4) >> 4u)) & 0xfu) + 0xbu;
     arg_0x4 = eax;
-    return (YkWndSearchMain_YkWndSearchMain_read_members_for_YkWndSearchMenuZone_MakeListBase(self, in_edx, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = eax;
+        return (YkWndSearchMain_YkWndSearchMain_read_members_for_YkWndSearchMenuZone_MakeListBase(self, arg_0x4, &pnx_callee_eax), pnx_callee_eax);
+    }
 L_1020b4cb:;
     return 0u;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -5,5 +5,4 @@
 uint32_t free_crtCompareStringA_seh_filter_b_10326afc(void)
 {
     return 1u;
-    return 0u;
 }

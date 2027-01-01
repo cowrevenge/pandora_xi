@@ -40,26 +40,26 @@ extern uintptr_t XiFileImpl__clearDirectory(uint32_t, uintptr_t, uintptr_t, uint
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uint32_t TextInputFiles_OpenHexPath(struct o_101c2dc0_0 *self, uintptr_t arg1, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t TextInputFiles_OpenHexPath(struct o_101c2dc0_0 *self, uintptr_t arg1, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_11c (*(uintptr_t *)(uintptr_t)(xi_my + (-284)))
-#define l_118 (*(uintptr_t *)(uintptr_t)(xi_my + (-280)))
-#define l_114 (*(uintptr_t *)(uintptr_t)(xi_my + (-276)))
-#define l_110 (*(uintptr_t *)(uintptr_t)(xi_my + (-272)))
-#define l_10c (*(uintptr_t *)(uintptr_t)(xi_my + (-268)))
-#define l_108 (*(uint32_t *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(uintptr_t *)(uintptr_t)(xi_my + (-260)))
+#define l_11c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-284)))
+#define l_118 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-280)))
+#define l_114 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-276)))
+#define l_110 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-272)))
+#define l_10c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-268)))
+#define l_108 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-264)))
+#define l_104 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-256)))
 #else
-    uintptr_t l_11c;
-    uintptr_t l_118;
-    uintptr_t l_114;
-    uintptr_t l_110;
-    uintptr_t l_10c;
-    uint32_t l_108;
-    uintptr_t l_104;
+    struct o_10010020_4 l_11c;
+    struct o_10010020_4 l_118;
+    struct o_10010020_4 l_114;
+    struct o_10010020_4 l_110;
+    struct o_10010020_4 l_10c;
+    struct o_100013c0_t3 l_108;
+    struct o_100013c0_t3 l_104;
     struct x_YmMcb l_100;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -67,9 +67,12 @@ uint32_t TextInputFiles_OpenHexPath(struct o_101c2dc0_0 *self, uintptr_t arg1, u
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
-    uintptr_t edi = in_edi;
-    uintptr_t edx = (*out_edx);
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t eax;
+    uint32_t edi;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -79,38 +82,61 @@ uint32_t TextInputFiles_OpenHexPath(struct o_101c2dc0_0 *self, uintptr_t arg1, u
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    l_104 = in_esi;
-    l_108 = in_edi;
-    l_10c = arg1;
-    l_110 = (uintptr_t)(&self->p_1f4);
+    l_104.f_0 = in_esi;
+    l_108.f_0 = in_edi;
+    l_10c.f_0 = arg1;
+    l_110.f_0 = (uintptr_t)(&self->p_1f4);
     if (self->f_d0 == 0u)
     {
-        l_114 = (uintptr_t)(&g_1037cbc8);
-        l_118 = (uintptr_t)(&l_100);
+        l_114.f_0 = (uintptr_t)(&g_1037cbc8);
+        l_118.f_0 = (uintptr_t)(&l_100);
         *out_edx = (uintptr_t)(&self->p_1f4);
-        t3 = ((uint32_t)fn_10312031(-288, 0x0u, (*out_ecx), (uintptr_t)(&l_100), (uintptr_t)(&g_1037cbc8), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_100), (uintptr_t)(&g_1037cbc8)));
+        {
+            l_110.f_0 = (uintptr_t)(&self->p_1f4);
+            l_10c.f_0 = arg1;
+            l_108.f_0 = in_edi;
+            pnx_callee_eax = reg_eax;
+            t3 = ((uint32_t)fn_10312031(-284, 0x0u, (*out_ecx), (uintptr_t)(&l_100), (uintptr_t)(&g_1037cbc8), reg_ebp, (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_100), (uintptr_t)(&g_1037cbc8)));
+        }
         t4 = (uint32_t)(*out_edx);
         eax = t3;
         edx = t4;
     }
     else
     {
-        l_114 = (uintptr_t)(&self->f_d0);
-        l_118 = (uintptr_t)(&g_1037cbd0);
-        l_11c = (uintptr_t)(&l_100);
+        l_114.f_0 = (uintptr_t)(&self->f_d0);
+        l_118.f_0 = (uintptr_t)(&g_1037cbd0);
+        l_11c.f_0 = (uintptr_t)(&l_100);
         *out_edx = (uintptr_t)(&self->p_1f4);
-        t1 = ((uint32_t)fn_10312031(-284, 0x0u, (*out_ecx), (uintptr_t)(&l_100), (uintptr_t)(&g_1037cbd0), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_100), (uintptr_t)(&g_1037cbd0)));
+        {
+            l_114.f_0 = (uintptr_t)(&self->f_d0);
+            l_110.f_0 = (uintptr_t)(&self->p_1f4);
+            l_10c.f_0 = arg1;
+            pnx_callee_eax = reg_eax;
+            t1 = ((uint32_t)fn_10312031(-288, 0x0u, (*out_ecx), (uintptr_t)(&l_100), (uintptr_t)(&g_1037cbd0), reg_ebp, (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_100), (uintptr_t)(&g_1037cbd0)));
+        }
         t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;
     }
-    (XiFileImpl_fileThreadStop(eax, out_ecx, out_edx), 0u);
+    {
+        *out_ecx = (uintptr_t)self;
+        *out_edx = (uint32_t)edx;
+        XiFileImpl_fileThreadStop(reg_eax, out_ecx, out_edx);
+    }
     t5 = (uint32_t)(*out_edx);
-    l_10c = (uintptr_t)(&l_100);
+    l_10c.f_0 = (uintptr_t)(&l_100);
     *out_edx = t5;
-    t6 = ((uint32_t)XiFileImpl__clearDirectory(-272, 0x0u, (uintptr_t)(&l_100), in_af, in_cf, in_df, in_ebp, in_ebx, edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    {
+        pnx_callee_eax = reg_eax;
+        t6 = ((uint32_t)XiFileImpl__clearDirectory(-272, 0x0u, (uintptr_t)(&l_100), in_af, in_cf, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     t7 = (*out_edx);
-    (XiFileImpl_fileThreadResume(eax, out_ecx, out_edx), 0u);
+    {
+        *out_ecx = (uintptr_t)self;
+        *out_edx = t7;
+        XiFileImpl_fileThreadResume(reg_eax, out_ecx, out_edx);
+    }
     t8 = (*out_edx);
     if (((int32_t)t6) >= 0)
     {
@@ -118,20 +144,25 @@ uint32_t TextInputFiles_OpenHexPath(struct o_101c2dc0_0 *self, uintptr_t arg1, u
         goto L_101c2e3d;
     }
     edi = t6;
-    *out_esi = l_104;
-    *out_edi = l_108;
-    return (uint32_t)edi;
+    *out_esi = l_104.f_0;
+    *out_edi = l_108.f_0;
+    return edi;
 L_101c2e3d:;
-    l_10c = (uintptr_t)(&self->p_2f4);
+    l_10c.f_0 = (uintptr_t)(&self->p_2f4);
     *out_edx = edx;
-    ((uint32_t)XiFileImpl__clearDirectory(-272, 0x0u, (uintptr_t)(&self->p_2f4), in_af, in_cf, in_df, in_ebp, in_ebx, edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    {
+        pnx_callee_eax = reg_eax;
+        ((uint32_t)XiFileImpl__clearDirectory(-272, 0x0u, (uintptr_t)(&self->p_2f4), in_af, in_cf, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     t9 = (*out_edx);
-    l_10c = (uintptr_t)(&self->p_2f4);
-    ((uint32_t)TextInputFiles_CreateDirectories(-272, 0x0u, (uintptr_t)self, (uintptr_t)(&self->p_2f4), in_ebx, edi, t9, in_esi, in_ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    *out_esi = l_104;
-    *out_edi = l_108;
+    l_10c.f_0 = (uintptr_t)(&self->p_2f4);
+    {
+        pnx_callee_eax = reg_eax;
+        ((uint32_t)TextInputFiles_CreateDirectories(-272, 0x0u, (uintptr_t)self, (uintptr_t)(&self->p_2f4), reg_ebx, (*out_edi), t9, (*out_esi), reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
+    *out_esi = l_104.f_0;
+    *out_edi = l_108.f_0;
     return 1u;
-    return (uint32_t)eax;
 }
 
 #undef TextInputFiles_CreateDirectories
@@ -147,4 +178,4 @@ L_101c2e3d:;
 #undef l_11c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_OpenHexPath(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a13) TextInputFiles_OpenHexPath((struct o_101c2dc0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define TextInputFiles_OpenHexPath(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a13) TextInputFiles_OpenHexPath((struct o_101c2dc0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

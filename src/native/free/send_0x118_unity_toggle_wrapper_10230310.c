@@ -7,11 +7,12 @@ void send_0x118_unity_toggle_wrapper(uint32_t pnx_entry, uintptr_t self, uintptr
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_edx = 0u;
     uint32_t eax;
     uintptr_t ecx;
     uint32_t t1;
@@ -21,38 +22,37 @@ void send_0x118_unity_toggle_wrapper(uint32_t pnx_entry, uintptr_t self, uintptr
         case 1:
             eax = (uint32_t)(*out_eax);
             self = (*out_ecx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1023031a;
         case 2:
             eax = (uint32_t)(*out_eax);
             self = (*out_ecx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10230326;
         case 3:
             eax = (uint32_t)(*out_eax);
             self = (*out_ecx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1023032b;
         case 4:
             eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10230335;
         case 5:
             eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10230348;
         default:
             break;
     }
-E_10230310:;
     if (((struct o_10230310_1 *)self)->f_6f == 0u)
     {
     E_1023031a:;
@@ -71,10 +71,10 @@ E_10230310:;
         ((struct o_10230310_1 *)self)->f_6e = (uint8_t)((uint8_t)eax);
         if (((uint8_t)t1) != ((uint8_t)eax))
         {
-            ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | t1));
+            ecx = ((uint32_t)self & 0xffffff00u) | t1;
         E_10230335:;
             *out_eax = eax;
-            t2 = send_0x118_unity_toggle((void *)(*out_ecx), eax, 0u, out_eax, out_ecx, &pnx_callee_edx);
+            t2 = send_0x118_unity_toggle((void *)(*out_ecx), eax, (uint32_t)reg_edx, &pnx_callee_eax, out_ecx, &reg_edx);
             ((struct o_10230310_1 *)self)->f_6d = (uint8_t)((struct o_10230310_1 *)self)->f_6e;
             ((struct o_10230310_1 *)self)->f_6f = (uint8_t)0x1eu;
         }

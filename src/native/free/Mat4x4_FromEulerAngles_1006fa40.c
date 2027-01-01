@@ -2,17 +2,17 @@
 #define XI_TYPED
 #include "Mat4x4_FromEulerAngles_1006fa40.h"
 
-uint32_t Mat4x4_FromEulerAngles(uint32_t pnx_entry, struct o_1006fa40_1 *self, uint32_t arg1, struct o_1001e6d0_1 *arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, struct o_1006d9c0_10 *machine_edi, struct o_1006fa40_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t Mat4x4_FromEulerAngles(uint32_t pnx_entry, struct o_1006fa40_1 *self, uint32_t arg1, struct o_1001e6d0_1 *arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, struct o_10019ee0_12 *machine_edi, struct o_1006fa40_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     double d1;
     double d2;
@@ -24,7 +24,7 @@ uint32_t Mat4x4_FromEulerAngles(uint32_t pnx_entry, struct o_1006fa40_1 *self, u
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t t10;
-    struct o_1006d9c0_v109 *t7;
+    struct o_1006d9c0_v107 *t7;
     uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
@@ -34,23 +34,23 @@ uint32_t Mat4x4_FromEulerAngles(uint32_t pnx_entry, struct o_1006fa40_1 *self, u
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1006facc;
         case 2:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
             edi = (uintptr_t)machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1006fad3;
         default:
             break;
@@ -74,7 +74,7 @@ E_1006fa40:;
     d6 = xi_fr(pnx_fcw, sin((double)arg2->f_8));
     self->f_8d4 = (float)((float)d6);
     self->f_8e0 = (float)((float)(-d6));
-    *out_eax = (uintptr_t)(&self->a_10[58].f_18);
+    *out_eax = (uintptr_t)(&self->p_850);
     *out_edx = (uintptr_t)(&self->f_8d0);
     t7 = self->f_0;
     t8 = XI_CALL_AT(-16, (uintptr_t)t7->f_24, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)(&self->f_8d0), (uintptr_t)(&self->f_890));
@@ -84,7 +84,7 @@ E_1006fa40:;
     edi = (uintptr_t)t7;
 E_1006facc:;
     *out_edx = edx;
-    XI_CALL_AT(-12, (uintptr_t)((struct o_1006d9c0_v116 *)edi)->f_24, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)eax, (uintptr_t)(&self->a_10[58].f_18));
+    XI_CALL_AT(-12, (uintptr_t)((struct o_1006d9c0_v114 *)edi)->f_24, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)eax, (uintptr_t)(&self->p_850));
     t10 = (*out_edx);
     edx = t10;
 E_1006fad3:;
@@ -101,4 +101,4 @@ E_1006fad3:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Mat4x4_FromEulerAngles(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a9) Mat4x4_FromEulerAngles(((a0) == 0x1006faccu ? 1u : (a0) == 0x1006fad3u ? 2u : 0u), (struct o_1006fa40_1 *)(uintptr_t)(a1), (a2), (struct o_1001e6d0_1 *)(uintptr_t)(a3), (a4), (a5), (a6), (struct o_1006d9c0_10 *)(uintptr_t)(a7), (struct o_1006fa40_1 *)(uintptr_t)(a8), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define Mat4x4_FromEulerAngles(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a9) Mat4x4_FromEulerAngles(((a0) == 0x1006faccu ? 1u : (a0) == 0x1006fad3u ? 2u : 0u), (struct o_1006fa40_1 *)(uintptr_t)(a1), (a2), (struct o_1001e6d0_1 *)(uintptr_t)(a3), (a4), (a5), (a6), (struct o_10019ee0_12 *)(uintptr_t)(a7), (struct o_1006fa40_1 *)(uintptr_t)(a8), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

@@ -3,7 +3,7 @@
 #include "free_heap_alloc_fragment_103130d7_103130d7.h"
 #include "free_unlock_1031d077_1031d077.h"
 
-uint32_t free_heap_alloc_fragment_103130d7(struct o_100030c0_v14 *ebp, uintptr_t *out_esi)
+uint32_t free_heap_alloc_fragment_103130d7(struct o_100030c0_v5 *ebp, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
@@ -13,4 +13,4 @@ uint32_t free_heap_alloc_fragment_103130d7(struct o_100030c0_v14 *ebp, uintptr_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_heap_alloc_fragment_103130d7(a0, a1) free_heap_alloc_fragment_103130d7((struct o_100030c0_v14 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define free_heap_alloc_fragment_103130d7(a0, a1) free_heap_alloc_fragment_103130d7((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "SqMatrixConnect_Zero_1027eb20.h"
 
-uint32_t SqMatrixConnect_Zero(struct o_10001e70_v183 *dst, uintptr_t edx, uint32_t in_df, uintptr_t in_edx)
+uint32_t SqMatrixConnect_Zero(struct o_10001e70_v187 *dst, uintptr_t edx, uint32_t in_df, uintptr_t in_edx)
 {
     uintptr_t addr = (uintptr_t)dst;
     if (in_df)
     {
         for (uint32_t i = 0u; i < 16u; ++i)
         {
-            *((uint32_t *)addr) = 0u;
+            ((struct o_100013c0_t3 *)addr)->f_0 = 0u;
             addr = (uint32_t)addr - (4u);
         }
     }
@@ -17,7 +17,7 @@ uint32_t SqMatrixConnect_Zero(struct o_10001e70_v183 *dst, uintptr_t edx, uint32
     {
         for (uint32_t i = 0u; i < 16u; ++i)
         {
-            *((uint32_t *)addr) = 0u;
+            ((struct o_100013c0_t3 *)addr)->f_0 = 0u;
             addr = (uint32_t)addr + (4u);
         }
     }
@@ -26,4 +26,4 @@ uint32_t SqMatrixConnect_Zero(struct o_10001e70_v183 *dst, uintptr_t edx, uint32
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMatrixConnect_Zero(a0, a1, a2, a3) SqMatrixConnect_Zero((struct o_10001e70_v183 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))
+#define SqMatrixConnect_Zero(a0, a1, a2, a3) SqMatrixConnect_Zero((struct o_10001e70_v187 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))

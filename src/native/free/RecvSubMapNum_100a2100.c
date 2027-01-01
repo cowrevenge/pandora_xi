@@ -5,7 +5,7 @@
 uint32_t RecvSubMapNum(uintptr_t arg3, uint32_t in_eax)
 {
     uint32_t eax;
-    uint32_t t1;
+    uintptr_t t1;
     if (g_104804c0 != 0u)
     {
         goto L_100a210c;
@@ -13,7 +13,7 @@ uint32_t RecvSubMapNum(uintptr_t arg3, uint32_t in_eax)
     eax = (in_eax & 0xffffff00u) | g_104804c0;
     return eax & 0xffffff00u;
 L_100a210c:;
-    t1 = ((struct o_1000be50_v51 *)arg3)->f_4;
+    t1 = ((struct o_100213e0_2 *)arg3)->f_4;
     g_104804c0 = (uint8_t)0u;
     g_10485a28 = t1;
     return ((uint32_t)arg3 & 0xffffff00u) | 1u;

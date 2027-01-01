@@ -9,11 +9,24 @@
 #else
 extern void NetCellFont_GetRecordDword(uintptr_t, uintptr_t *);
 #endif
-void NetCellFont_GetRecordDwordFwd(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t NetCellFont_GetRecordDwordFwd(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    (NetCellFont_GetRecordDword(in_eax, &pnx_callee_eax), 0u);
-    return;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    reg_eax = param_1;
+    *out_edx = in_edx;
+    t1 = (NetCellFont_GetRecordDword(param_1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    return eax;
 }
 
 #undef NetCellFont_GetRecordDword

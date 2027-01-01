@@ -3,13 +3,12 @@
 #include "forward_to_call_atexit_stub_m_stub_forward_helper_101e3400.h"
 #include "forward_to_call_atexit_stub_m_stub_forward_helper_inner_step_101e3320.h"
 
-void forward_to_call_atexit_stub_m_stub_forward_helper(uint32_t in_eax, uintptr_t *out_edx)
+uintptr_t forward_to_call_atexit_stub_m_stub_forward_helper(uint32_t in_eax, uintptr_t *out_edx)
 {
-    void pnx_tail_101e3320_101e3400(uintptr_t);
-    pnx_tail_101e3320_101e3400((uintptr_t)((struct o_101e3320_0 *)(((struct o_10663510 *)&g_10662e98.a_668[0].f_10))));
-    return;
-    return;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    return forward_to_call_atexit_stub_m_stub_forward_helper_inner_step((struct o_101e3320_0 *)(&g_10663510));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define forward_to_call_atexit_stub_m_stub_forward_helper(a0, a1) forward_to_call_atexit_stub_m_stub_forward_helper((a0), (uintptr_t *)(uintptr_t)(a1))
+#define forward_to_call_atexit_stub_m_stub_forward_helper(a0, a1) ((uint32_t)(uintptr_t)forward_to_call_atexit_stub_m_stub_forward_helper((a0), (uintptr_t *)(uintptr_t)(a1)))

@@ -5,13 +5,13 @@
 void XiEvent_XiEvent_begin_frame_stack(struct o_100b37d0_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t *out_eax)
 {
     uint16_t uVar1;
-    if (((int16_t)param_1->a_24[16].f_0) == 0xff)
+    if (((int16_t)param_1->f_224) == 0xff)
     {
-        param_1->a_24[16].f_0 = (uint16_t)param_4;
-        uVar1 = param_1->f_10[(int32_t)((uint32_t)param_3)];
-        param_1->a_24[16].f_16 = (uint8_t)((char)param_3);
-        param_1->a_24[16].f_2 = (uint16_t)uVar1;
-        param_1->a_24[16].f_1c = param_2;
+        param_1->f_224 = (uint16_t)param_4;
+        uVar1 = param_1->f_10->a_0[(int32_t)((uint32_t)param_3)];
+        param_1->f_23a = (uint8_t)((char)param_3);
+        param_1->f_226 = (uint16_t)uVar1;
+        param_1->f_240 = param_2;
         *out_eax = 1;
         return;
     }

@@ -26,19 +26,19 @@ uint32_t KO_MapLocation_fn_1000bdb0(struct o_1000bdb0_0 *self, uint32_t arg1, ui
     ecx = 0x10u;
     while (ecx)
     {
-        ((struct o_1000bdb0_v6 *)edi)->a_0[0].f_0 = *((uintptr_t *)esi);
+        ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
     return eax;
 L_1000bddb:;
-    esi = (uintptr_t)(&self->f_9bc);
+    esi = (uintptr_t)(&self->p_9bc);
     edi = arg2;
     ecx = 0x10u;
     while (ecx)
     {
-        ((struct o_1000bdb0_v6 *)edi)->a_0[0].f_0 = *((uintptr_t *)esi);
+        ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -50,7 +50,7 @@ L_1000bdf1:;
     ecx = 0x10u;
     while (ecx)
     {
-        ((struct o_1000bdb0_v6 *)edi)->a_0[0].f_0 = *((uintptr_t *)esi);
+        ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

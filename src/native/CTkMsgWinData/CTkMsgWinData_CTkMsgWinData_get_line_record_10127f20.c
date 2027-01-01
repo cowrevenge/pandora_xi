@@ -4,7 +4,7 @@
 
 void CTkMsgWinData_CTkMsgWinData_get_line_record(struct CTkMsgWinData *self, uint32_t arg1, uint32_t arg2)
 {
-uint32_t t1;
+    uint32_t t1;
 
     xi_st32(XI_PTR(unsigned char *, arg1 * 0x78u + (uint32_t)(uintptr_t)(self) + xi_ld32(XI_PTR(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)(self) + 0x78u)) * 4u), (uint32_t)(arg2));
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)(self) + 0x78u)) + 1u;

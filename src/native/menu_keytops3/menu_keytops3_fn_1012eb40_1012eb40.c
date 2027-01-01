@@ -7,7 +7,7 @@ void menu_keytops3_fn_1012eb40(struct o_1012eb40_0 *param_1, uintptr_t *out_eax,
     XI_ENTER
     uintptr_t uVar1;
     uVar1 = 0;
-    switch (param_1->f_1b4)
+    switch (param_1->f_1b4_2)
     {
         case 6:
             ;
@@ -18,13 +18,13 @@ void menu_keytops3_fn_1012eb40(struct o_1012eb40_0 *param_1, uintptr_t *out_eax,
         case 0xb:
             ;
         case 0xc:
-            uVar1 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x7u, (uintptr_t)0u, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)(*out_edx), 2u, (uintptr_t)13u, (uintptr_t)16u);
+            uVar1 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x7u, (uintptr_t)0u, (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 2u, (uintptr_t)13u, (uintptr_t)16u);
             *out_eax = uVar1;
             return;
         case 0xf:
             ;
         case 0x10:
-            uVar1 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x7u, (uintptr_t)0u, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)(*out_edx), 2u, (uintptr_t)13u, (uintptr_t)17u);
+            uVar1 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x7u, (uintptr_t)0u, (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 2u, (uintptr_t)13u, (uintptr_t)17u);
     }
     *out_eax = uVar1;
     return;

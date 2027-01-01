@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsSystemConfigCallback_set_global_helper_c(uint32_t param_1);
+uint32_t FsSystemConfigCallback_set_global_helper_c(uint32_t param_1);

@@ -27,17 +27,26 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 extern uintptr_t sqmdIO_path_has_extension(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define sqmdIO_path_has_extension(sp, ...) (sqmdIO_path_has_extension)(__VA_ARGS__)
 #endif
-uintptr_t sqskIOSaveByFormat(uint32_t pnx_entry, void *self, uintptr_t arg1, struct x_menu_conf1 *arg2, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t sqskIOSaveByFormat(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_100da750_v752 *arg2, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -60,64 +69,63 @@ uintptr_t sqskIOSaveByFormat(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102b0a30;
         case 2:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102b0a37;
         case 3:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102b0a42;
         case 4:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102b0a49;
         case 5:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102b0a5a;
         case 6:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102b0a65;
         case 7:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102b0a6a;
         case 8:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102b0a75;
         default:
             break;
     }
-E_102b0a20:;
     *out_edx = in_edx;
-    t1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)arg2, (uintptr_t)(((struct o_103b9930 *)&g_103b9924.a_0[0].f_c)), in_df, in_ebx, &pnx_callee_ebx));
+    t1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)arg2, (uintptr_t)(&g_103b9930), in_df, reg_ebx, &pnx_callee_ebx));
     t2 = ((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     eax = t1;
@@ -131,7 +139,7 @@ E_102b0a30:;
 E_102b0a37:;
     *out_eax = (uint32_t)eax;
     *out_edx = (uint32_t)edx;
-    t4 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)arg2, (uintptr_t)(((struct o_103b992c *)&g_103b9924.a_0[0].f_8)), in_df, in_ebx, &pnx_callee_ebx));
+    t4 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)arg2, (uintptr_t)(&g_103b992c), in_df, reg_ebx, &pnx_callee_ebx));
     t5 = ((void *)(*out_ecx));
     t6 = (uint32_t)(*out_edx);
     eax = t4;
@@ -146,7 +154,11 @@ E_102b0a49:;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t7 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_c.f_0 = (uintptr_t)(&g_103bf824);
+        l_8.f_0 = 0x44u;
+        t7 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;
@@ -155,7 +167,10 @@ E_102b0a49:;
 E_102b0a5a:;
     *out_eax = eax;
     *out_edx = edx;
-    t10 = sq_debug_printf(-28, (uintptr_t)(&g_103bf854), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf854));
+    {
+        l_14.f_0 = (uintptr_t)arg2;
+        t10 = sq_debug_printf(-28, (uintptr_t)(&g_103bf854), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf854));
+    }
     t11 = (*out_edx);
     eax = t10;
     edx = t11;
@@ -167,7 +182,10 @@ L_102b0a6a:;
 E_102b0a6a:;
     *out_eax = arg1;
     *out_edx = (uint32_t)edx;
-    t12 = ((XI_AT(-16) sqskIOSaveFile(0u, ((void *)ecx), (uint32_t *)arg1, (uintptr_t)arg2, in_af, in_cf, in_df, (uint32_t)in_ebx, in_edi, (uint32_t)edx, in_esi, in_of, in_pf, in_sf, in_zf, (uint32_t)in_ebx, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t12 = ((XI_AT(-16) sqskIOSaveFile(0u, ((void *)ecx), (struct o_102b0b90_2 *)arg1, (uintptr_t)arg2, in_af, in_cf, in_df, (uint32_t)reg_ebx, reg_edi, (uint32_t)(*out_edx), (uint32_t)(*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebx, (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    }
     t13 = (*out_edx);
     eax = t12;
     edx = t13;
@@ -179,7 +197,10 @@ E_102b0a75:;
 
 #undef sq_debug_printf
 #undef sqmdIO_path_has_extension
+#undef l_14
 #undef l_4
+#undef l_8
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqskIOSaveByFormat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a15) sqskIOSaveByFormat(((a0) == 0x102b0a30u ? 1u : (a0) == 0x102b0a37u ? 2u : (a0) == 0x102b0a42u ? 3u : (a0) == 0x102b0a49u ? 4u : (a0) == 0x102b0a5au ? 5u : (a0) == 0x102b0a65u ? 6u : (a0) == 0x102b0a6au ? 7u : (a0) == 0x102b0a75u ? 8u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct x_menu_conf1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))
+#define sqskIOSaveByFormat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a15) sqskIOSaveByFormat(((a0) == 0x102b0a30u ? 1u : (a0) == 0x102b0a37u ? 2u : (a0) == 0x102b0a42u ? 3u : (a0) == 0x102b0a49u ? 4u : (a0) == 0x102b0a5au ? 5u : (a0) == 0x102b0a65u ? 6u : (a0) == 0x102b0a6au ? 7u : (a0) == 0x102b0a75u ? 8u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_100da750_v752 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

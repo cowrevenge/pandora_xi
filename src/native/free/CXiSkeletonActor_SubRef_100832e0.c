@@ -5,7 +5,7 @@
 uintptr_t CXiSkeletonActor_SubRef(struct o_100832e0_0 *self, uint32_t edx, uintptr_t *out_edx)
 {
     uintptr_t addr = 0u;
-    addr = (uintptr_t)(&self->a_34[19]);
+    addr = (uintptr_t)(&self->a_44[3].f_c);
     uintptr_t v = *((uintptr_t *)addr);
     if (v != 0)
     {

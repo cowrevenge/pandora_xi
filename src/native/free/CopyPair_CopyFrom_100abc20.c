@@ -17,7 +17,7 @@ uintptr_t CopyPair_CopyFrom(struct o_100abc20_0 *self, uintptr_t arg1, struct o_
     uintptr_t t1;
     uint32_t t2;
     *out_ecx = (uintptr_t)self;
-    ((uint32_t)fn_10312090((uintptr_t)self, arg1, 0xfu, arg1, (*out_edx), out_edx));
+    fn_10312090((uintptr_t)self, arg1, 0xfu, arg1, (*out_edx), out_edx);
     t1 = (*out_ecx);
     self->f_f = (uint8_t)0u;
     self->f_22 = (uint16_t)arg2->a_0[9];

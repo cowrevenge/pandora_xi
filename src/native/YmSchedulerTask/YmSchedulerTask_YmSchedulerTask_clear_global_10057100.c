@@ -2,8 +2,8 @@
 #define XI_TYPED
 #include "YmSchedulerTask_YmSchedulerTask_clear_global_10057100.h"
 
-void YmSchedulerTask_YmSchedulerTask_clear_global(void)
+uint32_t YmSchedulerTask_YmSchedulerTask_clear_global(uint32_t in_eax)
 {
-    g_1047befc.a_0[0].f_0 = 0;
-    return;
+    g_1047befc.a_0[0].f_0 = 0u;
+    return in_eax;
 }

@@ -18,26 +18,70 @@ extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintp
 void sqimTM2LoadFile_in_file_sqimImageTM2(uintptr_t param_1, uintptr_t param_2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10004f10_18 *iVar1;
-    if ((uint32_t)param_1 < 1)
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    struct o_10004f10_18 *eax;
+    uintptr_t ecx;
+    uint32_t edx;
+    struct o_10004f10_18 *esi;
+    struct o_10004f10_18 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if (((int32_t)param_1) > 0)
     {
-        *out_eax = 0;
+        goto L_102a645f;
+    }
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    {
+        *out_eax = 0u;
         return;
     }
-    iVar1 = ((struct o_10004f10_18 *)sqMemPoolAlloc(-28, 0x0u, 0x3f4, 1, param_1, param_1, 0x3f4, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    if (iVar1 == 0)
+L_102a645f:;
+    *out_eax = in_eax;
+    *out_ecx = self;
+    *out_edx = in_edx;
     {
-        *out_eax = 0;
+        pnx_callee_eax = (*out_eax);
+        t1 = ((struct o_10004f10_18 *)sqMemPoolAlloc(-28, 0x0u, 0x3f4u, 1u, param_1, (uintptr_t)(&g_103bde10), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = (uint32_t)t3;
+    if (eax != 0)
+    {
+        esi = eax;
+        goto L_102a647d;
+    }
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    {
+        *out_eax = (uintptr_t)eax;
         return;
     }
-    (XI_AT(-28) game_do_fread(param_2, (uintptr_t)iVar1, 1, param_1, (*out_eax), 0u, 0u, &pnx_callee_ecx, out_edx));
-    *out_eax = (uintptr_t)iVar1;
-    return;
+L_102a647d:;
+    (XI_AT(-28) game_do_fread(param_2, (uintptr_t)esi, 1u, param_1, (*out_eax), reg_edi, reg_esi, out_ecx, out_edx));
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    {
+        *out_eax = (uintptr_t)esi;
+        return;
+    }
 }
 
 #undef sqMemPoolAlloc

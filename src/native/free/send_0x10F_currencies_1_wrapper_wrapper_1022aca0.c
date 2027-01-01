@@ -7,7 +7,7 @@ void send_0x10F_currencies_1_wrapper_wrapper(struct o_1022aca0_0 *param_1, uint3
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
+    *out_esi = (*out_ecx);
     if (param_1->f_8a == '\0')
     {
         if (param_1->f_8b == '\0')

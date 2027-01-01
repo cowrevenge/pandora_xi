@@ -7,7 +7,7 @@ void CYyObject_fn_1016fc90(struct o_1016fc90_0 *param_1, uintptr_t *out_eax)
     *out_eax = 0u;
     param_1->f_4 = 0;
     param_1->f_8 = 0;
-    param_1->a_c[0] = 0;
+    param_1->f_c = 0;
     return;
 }
 

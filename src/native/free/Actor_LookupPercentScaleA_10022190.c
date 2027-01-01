@@ -6,15 +6,14 @@
 uint32_t Actor_LookupPercentScaleA(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+    uint32_t reg_eax = in_eax;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    ;
     switch (pnx_entry)
     {
     case 0x1002219cu: eax = in_eax; edx = (*out_edx); goto E_1002219c;
@@ -24,30 +23,29 @@ uint32_t eax;
     case 0x100221c5u: eax = in_eax; edx = (*out_edx); goto E_100221c5;
     default: break;
     }
-E_10022190:
+
     t1 = arg_0x4;
     *out_edx = (uint32_t)(uintptr_t)(self);
-    t2 = (Actor_MapPercentScaleIndex(t1, &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = t1; t2 = (Actor_MapPercentScaleIndex(t1, &pnx_callee_eax), pnx_callee_eax); }
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
-E_1002219c:
+    E_1002219c: ;
     if ((int32_t)eax >= 0) goto L_100221ac;
-E_100221a3:
+    E_100221a3: ;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
-    return eax;
+    return reg_eax;
 L_100221ac: ;
-E_100221ac:
+    E_100221ac: ;
     t4 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax + edx + 0xau));
     t5 = xi_ld8(XI_PTR(unsigned char *, eax + edx + 0xau));
-    arg_0x4 = (uint32_t)(t4);
+    arg_0x4 = t4;
     if ((uint32_t)(int8_t)t5 != 0xffu) goto L_100221c5;
-E_100221bc:
+    E_100221bc: ;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
-    return eax;
+    return reg_eax;
 L_100221c5: ;
-E_100221c5:
+    E_100221c5: ;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x10329a18u))));
-    return eax;
-    return eax;
+    return reg_eax;
 }

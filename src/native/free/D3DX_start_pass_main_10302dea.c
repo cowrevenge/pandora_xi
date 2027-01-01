@@ -20,10 +20,13 @@ uintptr_t D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t a
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_esi = 0u;
     uintptr_t eax;
-    uint32_t edx = in_edx;
-    struct o_10302dea_v5 *esi;
-    struct o_102f5da8_v53 *t1;
+    uint32_t edx;
+    struct o_10302dea_v4 *esi;
+    struct o_101f2bb0_v462 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -44,7 +47,7 @@ uintptr_t D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t a
             *out_edi = (uintptr_t)arg1;
             *out_eax = eax;
             *out_edx = in_edx;
-            t4 = ((uint32_t)D3DX_make_funny_pointers(-16, 0x0u, eax, 0u, 0u, 0u, edx, (uintptr_t)esi, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_esi));
+            t4 = ((uint32_t)D3DX_make_funny_pointers(-16, 0x0u, (*out_eax), reg_ebx, reg_ecx, (*out_edi), (uint32_t)(*out_edx), reg_esi, (*out_edi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_esi));
             t5 = (uint32_t)(*out_edx);
             esi->f_40 = 0u;
             esi->f_44 = 0u;
@@ -70,7 +73,7 @@ uintptr_t D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t a
             *out_eax = (uintptr_t)arg1->f_0;
             *out_edx = in_edx;
             t1 = arg1->f_0;
-            t2 = XI_CALL_AT(-12, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
+            t2 = XI_CALL_AT(-12, (uintptr_t)t1->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg1);
             t3 = (uint32_t)(*out_edx);
             eax = t2;
             edx = t3;

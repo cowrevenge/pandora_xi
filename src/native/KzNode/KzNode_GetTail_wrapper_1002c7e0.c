@@ -22,7 +22,7 @@ L_1002c7f1:;
     t1 = (List_GetTail(ecx, &pnx_callee_eax), ((struct o_1002c7e0_v5 *)pnx_callee_eax));
     t2 = ((struct o_1002c7e0_0 *)(*out_edx));
     t1->f_4 = (uintptr_t)t2;
-    t2->f_8 = (struct o_n16036 *)t1;
+    t2->f_8 = (struct o_1002c800_v1 *)t1;
     *out_edx = (uintptr_t)t2;
     return;
 }

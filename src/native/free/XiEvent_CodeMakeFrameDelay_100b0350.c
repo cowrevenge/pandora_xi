@@ -16,6 +16,8 @@ void XiEvent_CodeMakeFrameDelay(struct o_100afcf0_0 *self, uintptr_t in_edx, dou
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_esi = 0u;
     double d7;
     uintptr_t t1;
     uintptr_t t2;
@@ -26,12 +28,16 @@ void XiEvent_CodeMakeFrameDelay(struct o_100afcf0_0 *self, uintptr_t in_edx, dou
     uint32_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-16) XiEvent_getwork(1u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = (uintptr_t)self;
+        t1 = ((XI_AT(-16) XiEvent_getwork(1u, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;
     *out_edx = t3;
-    t4 = CTkInputCtrl_fn_10014cf0(t1, 0u, pnx_st, pnx_top, 0u);
+    t4 = CTkInputCtrl_fn_10014cf0(t1, 0u, pnx_st, pnx_top, pnx_fcw);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     d7 = xi_fpop(pnx_st, pnx_top);
@@ -39,7 +45,11 @@ void XiEvent_CodeMakeFrameDelay(struct o_100afcf0_0 *self, uintptr_t in_edx, dou
     xi_fpush(pnx_st, pnx_top, d7);
     t8 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     t9 = (uint32_t)(*out_edx);
-    ((XI_AT(-20) XiEvent_setwork(1u, (uint32_t)((uint32_t)t1 + t8), 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = (uintptr_t)self;
+        ((XI_AT(-20) XiEvent_setwork(1u, (uint32_t)t1 + t8, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    }
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 3u));
     return;
 }

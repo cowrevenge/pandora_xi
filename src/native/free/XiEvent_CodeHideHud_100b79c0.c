@@ -7,40 +7,58 @@
 void XiEvent_CodeHideHud(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_esi = 0u;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_10014ad0_v50 *t2;
+    struct o_10014ad0_v54 *t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    struct o_10014ad0_v50 *t9;
-    *out_eax = (uintptr_t)(*((struct o_10014ad0_v52 **)&g_104e1958.a_0[0].f_7f8));
+    struct o_10014ad0_v54 *t9;
+    *out_eax = (uintptr_t)(*((struct o_10014ad0_v56 **)&g_104e1958.a_0[0].p_7f8));
     *out_edx = in_edx;
-    t1 = (uintptr_t)(*((struct o_10014ad0_v52 **)&g_104e1958.a_0[0].f_7f8));
-    t2 = (*((struct o_10014ad0_v52 **)&g_104e1958.a_0[0].f_7f8))->f_30;
-    t3 = ((XI_AT(-16) XiEvent_getwork(3u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    t1 = (uintptr_t)(*((struct o_10014ad0_v56 **)&g_104e1958.a_0[0].p_7f8));
+    t2 = (*((struct o_10014ad0_v56 **)&g_104e1958.a_0[0].p_7f8))->f_30;
+    {
+        pnx_callee_eax = (*out_eax);
+        reg_ecx = (uintptr_t)self;
+        t3 = ((XI_AT(-16) XiEvent_getwork(3u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    }
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = ((XI_AT(-20) XiEvent_getwork(1u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        reg_ecx = (uintptr_t)self;
+        t5 = ((XI_AT(-20) XiEvent_getwork(1u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    }
     t6 = (*out_edx);
     *out_edx = t6;
     t7 = CTkSpoolMsgBase_PresetEventMessageMode((struct o_10136870_0 *)t2, 1u, t5, t3);
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = ((struct o_10014ad0_v52 *)(*(&g_104e1958.a_0[0].f_7fc)))->f_30;
-    t10 = ((XI_AT(-16) XiEvent_getwork(3u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    t9 = ((struct o_10014ad0_v56 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_7fc)))->f_30;
+    {
+        pnx_callee_eax = (*out_eax);
+        reg_ecx = (uintptr_t)self;
+        t10 = ((XI_AT(-16) XiEvent_getwork(3u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    }
     t11 = (*out_edx);
     *out_edx = t11;
-    t12 = ((XI_AT(-20) XiEvent_getwork(1u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        reg_ecx = (uintptr_t)self;
+        t12 = ((XI_AT(-20) XiEvent_getwork(1u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    }
     t13 = (*out_edx);
-    (CTkSpoolMsgBase_PresetEventMessageMode((struct o_10136870_0 *)t9, 1u, t12, t10), 0u);
+    CTkSpoolMsgBase_PresetEventMessageMode((struct o_10136870_0 *)t9, 1u, t12, t10);
     g_10487fc9 = (uint8_t)1u;
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 5u));
     return;

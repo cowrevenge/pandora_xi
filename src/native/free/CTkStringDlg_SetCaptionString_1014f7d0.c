@@ -9,21 +9,28 @@
 #else
 extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void CTkStringDlg_SetCaptionString(struct o_1014f7d0_0 *self, uintptr_t arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CTkStringDlg_SetCaptionString(struct o_1014f7d0_0 *self, uintptr_t arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
     if (arg1 == 0)
     {
         goto L_1014f7f8;
     }
-    ((uint32_t)fn_10312090((uintptr_t)(&self->f_118), arg1, 0x3fu, (uintptr_t)(&self->f_118), (*out_edx), out_edx));
+    t1 = fn_10312090((uintptr_t)(&self->f_118), arg1, 0x3fu, (uintptr_t)(&self->f_118), (*out_edx), out_edx);
+    eax = t1;
     self->f_157 = (uint8_t)0u;
-    return;
+    reg_esi = in_esi;
+    return eax;
 L_1014f7f8:;
     self->f_118 = (uint8_t)0u;
-    return;
+    reg_esi = in_esi;
+    return arg1;
 }
 
 #undef fn_10312090
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkStringDlg_SetCaptionString(a0, a1, a2, a3, a4) CTkStringDlg_SetCaptionString((struct o_1014f7d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define CTkStringDlg_SetCaptionString(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CTkStringDlg_SetCaptionString((struct o_1014f7d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -17,7 +17,7 @@ uintptr_t YkWndItemUse_wraps_SetFields78D0(uintptr_t arg1)
         eax = (uintptr_t)c_101f35a0;
     }
     (CTkInputCtrl_fn_10157860((struct o_10157860_0 *)g_1057876c, eax, arg1, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
-    ((struct o_10079810_v26 *)g_1057876c)->f_58 = (uint8_t)0u;
+    ((struct o_10079810_v28 *)g_1057876c)->f_58 = (uint8_t)0u;
     return eax;
 }
 

@@ -1,26 +1,20 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10072ed0 */
 #define XI_TYPED
 #include "YmResourceFile_fn_10072ed0_10072ed0.h"
-#include "YmResourceFile_PreSet_10071e50.h"
-
-/* not converted yet: YmResource_AddRef */
-#ifdef XI_JUDGE32
-#include "YmResource_AddRef_10071e90.h"
-#define YmResource_AddRef(a0, a1, a2, a3, a4, a5) (YmResource_AddRef)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-extern void YmResource_AddRef(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: SqsSePlay */
-#ifdef XI_JUDGE32
 #include "SqsSePlay_10072290.h"
+#include "YmResource_AddRef_10071e90.h"
+
+/* not converted yet: YmResourceFile_PreSet */
+#ifdef XI_JUDGE32
+#include "YmResourceFile_PreSet_10071e50.h"
 #ifdef XI_STACK
-#define SqsSePlay(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(SqsSePlay)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9)))
+#define YmResourceFile_PreSet(sp, a0, a1, a2, a3, a4, a6) ((uintptr_t)(uint32_t)(YmResourceFile_PreSet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6)))
 #else
-#define SqsSePlay(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(SqsSePlay)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9)))
+#define YmResourceFile_PreSet(sp, a0, a1, a2, a3, a4, a6) ((uintptr_t)(uint32_t)(YmResourceFile_PreSet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6)))
 #endif
 #else
-extern uintptr_t SqsSePlay(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define SqsSePlay(sp, ...) (SqsSePlay)(__VA_ARGS__)
+extern uintptr_t YmResourceFile_PreSet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define YmResourceFile_PreSet(sp, ...) (YmResourceFile_PreSet)(__VA_ARGS__)
 #endif
 /* not converted yet: YmResourceFile_Load_ileFiP14YmResourceFile */
 #ifdef XI_JUDGE32
@@ -50,16 +44,16 @@ uintptr_t YmResourceFile_fn_10072ed0(struct x_YmResourceFile *self, struct o_100
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #define a_4 (*(struct o_10072ed0_v24 *)(uintptr_t)(xi_my + (4)))
 #else
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
     struct o_10072ed0_v24 a_4;
     a_4.f_0 = (struct o_10072ed0_t3 *)arg1;
 #endif
@@ -75,9 +69,9 @@ uintptr_t YmResourceFile_fn_10072ed0(struct x_YmResourceFile *self, struct o_100
     struct o_10072ed0_t3 *t10;
     struct o_10072ed0_v24 *t11;
     uintptr_t t12;
-    struct o_10072610_v134 *t13;
+    struct o_10004ed0_0 *t13;
     struct o_10072ed0_v24 *t14;
-    struct o_10072610_v134 *t15;
+    struct o_10004ed0_0 *t15;
     struct o_10072ed0_v24 *t16;
     uintptr_t t17;
     struct o_10072ed0_v24 *t18;
@@ -93,9 +87,9 @@ uintptr_t YmResourceFile_fn_10072ed0(struct x_YmResourceFile *self, struct o_100
     uintptr_t t7;
     struct o_10072ed0_v24 *t8;
     uintptr_t t9;
-    l_4 = in_esi;
-    l_8 = (uintptr_t)arg1;
-    l_c = (uintptr_t)(&a_4);
+    l_4.f_0 = in_esi;
+    l_8.f_0 = (uintptr_t)arg1;
+    l_c.f_0 = (uintptr_t)(&a_4);
     *out_eax = (uintptr_t)arg1;
     *out_edx = in_edx;
     t1 = ((struct o_10072ed0_v24 *)YmResourceFile_Load_ileFiP14YmResourceFile(-16, 0x0u, (uintptr_t)self, (uintptr_t)(&a_4), (uintptr_t)arg1, in_ebp, in_ebx, in_edi, edx, esi, in_fswx, in_ebp, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_4), (uintptr_t)arg1));
@@ -116,19 +110,19 @@ uintptr_t YmResourceFile_fn_10072ed0(struct x_YmResourceFile *self, struct o_100
         *out_eax = (uintptr_t)self->f_40008;
         *out_edx = t4;
         t5 = self->f_40008;
-        t6 = (XI_AT(-8) YmResourceFile_PreSet((void *)t5->f_0, in_ebp, in_edi, edx, esi, out_edx));
+        t6 = YmResourceFile_PreSet(-8, (uintptr_t)t5->f_0, in_ebp, in_edi, edx, esi, out_edx);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }
-    l_8 = 0x1bu;
-    l_c = (uintptr_t)(&a_4);
+    l_8.f_0 = 0x1bu;
+    l_c.f_0 = (uintptr_t)(&a_4);
     *out_eax = eax;
     *out_edx = edx;
     t8 = ((struct o_10072ed0_v24 *)YmResourceFile_ReferenceLoad(-16, 0x0u, (uintptr_t)self, (uintptr_t)(&a_4), 0x1bu, in_ebp, in_ebx, in_edi, edx, esi, in_fswx, in_ebp, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_4), 0x1bu));
     t9 = (*out_edx);
     t10 = t8->f_0;
-    g_1047d118 = (struct o_10072610_v134 *)t10;
+    g_1047d118 = (struct o_10004ed0_0 *)t10;
     if (t10 == 0)
     {
         edx = t9;
@@ -138,39 +132,39 @@ uintptr_t YmResourceFile_fn_10072ed0(struct x_YmResourceFile *self, struct o_100
         eax = (uintptr_t)t10;
         edx = t9;
         (YmResource_AddRef((uintptr_t)((struct o_10072ed0_t3 *)eax)->f_0, (uintptr_t)((struct o_10072ed0_t3 *)eax), (uintptr_t)((struct o_10072ed0_t3 *)eax)->f_0, (*out_edx), out_eax, out_edx), (*out_eax));
-        l_8 = 0x766d6164u;
-        l_c = 7u;
-        l_10 = (uintptr_t)(&a_4);
+        l_8.f_0 = 0x766d6164u;
+        l_c.f_0 = 7u;
+        l_10.f_0 = (uintptr_t)(&a_4);
         *out_eax = (uintptr_t)(&a_4);
-        t11 = ((struct o_10072ed0_v24 *)SqsSePlay(-20, g_1047d118->f_0, (uintptr_t)(&a_4), 7u, 0x766d6164u, in_ebp, in_ebx, in_edi, esi, out_edx));
-        l_8 = 0x7673696du;
+        t11 = ((struct o_10072ed0_v24 *)(XI_AT(-20) SqsSePlay((void *)g_1047d118->f_0, (struct x_XiDateTime *)(&a_4), 7u, 0x766d6164u, in_ebp, in_ebx, in_edi, esi, out_edx)));
+        l_8.f_0 = 0x7673696du;
         t12 = (uintptr_t)t11->f_0;
         t13 = g_1047d118;
         g_1047d108 = t12;
-        l_c = 7u;
-        l_10 = (uintptr_t)(&a_4);
+        l_c.f_0 = 7u;
+        l_10.f_0 = (uintptr_t)(&a_4);
         *out_eax = t12;
-        t14 = ((struct o_10072ed0_v24 *)SqsSePlay(-20, t13->f_0, (uintptr_t)(&a_4), 7u, 0x7673696du, in_ebp, in_ebx, in_edi, esi, out_edx));
-        l_8 = 0x76727563u;
-        g_1047d120 = (struct o_10072610_v134 *)t14->f_0;
-        l_c = 7u;
-        l_10 = (uintptr_t)(&a_4);
+        t14 = ((struct o_10072ed0_v24 *)(XI_AT(-20) SqsSePlay((void *)t13->f_0, (struct x_XiDateTime *)(&a_4), 7u, 0x7673696du, in_ebp, in_ebx, in_edi, esi, out_edx)));
+        l_8.f_0 = 0x76727563u;
+        g_1047d120 = (struct o_10004ed0_0 *)t14->f_0;
+        l_c.f_0 = 7u;
+        l_10.f_0 = (uintptr_t)(&a_4);
         *out_eax = (uintptr_t)g_1047d118;
         *out_edx = (uintptr_t)(&a_4);
         t15 = g_1047d118;
-        t16 = ((struct o_10072ed0_v24 *)SqsSePlay(-20, t15->f_0, (uintptr_t)(&a_4), 7u, 0x76727563u, in_ebp, in_ebx, in_edi, esi, out_edx));
+        t16 = ((struct o_10072ed0_v24 *)(XI_AT(-20) SqsSePlay((void *)t15->f_0, (struct x_XiDateTime *)(&a_4), 7u, 0x76727563u, in_ebp, in_ebx, in_edi, esi, out_edx)));
         t17 = (*out_edx);
         g_1047d11c = (uintptr_t)t16->f_0;
         edx = t17;
     }
-    l_8 = 0xce07u;
-    l_c = (uintptr_t)(&a_4);
+    l_8.f_0 = 0xce07u;
+    l_c.f_0 = (uintptr_t)(&a_4);
     *out_eax = (uintptr_t)(&a_4);
     *out_edx = edx;
     t18 = ((struct o_10072ed0_v24 *)YmResourceFile_ReferenceLoad(-16, 0x0u, (uintptr_t)self, (uintptr_t)(&a_4), 0xce07u, in_ebp, in_ebx, in_edi, edx, esi, in_fswx, in_ebp, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_4), 0xce07u));
     t19 = (*out_edx);
     t20 = t18->f_0;
-    t21 = l_4;
+    t21 = l_4.f_0;
     g_1047d104 = (uintptr_t)t20;
     if (t20 == 0)
     {
@@ -189,8 +183,7 @@ uintptr_t YmResourceFile_fn_10072ed0(struct x_YmResourceFile *self, struct o_100
     return eax;
 }
 
-#undef YmResource_AddRef
-#undef SqsSePlay
+#undef YmResourceFile_PreSet
 #undef YmResourceFile_Load_ileFiP14YmResourceFile
 #undef YmResourceFile_ReferenceLoad
 #undef a_4

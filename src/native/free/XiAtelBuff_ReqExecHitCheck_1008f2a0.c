@@ -1,32 +1,61 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008f2a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008f2a0 */
+#define XI_TYPED
 #include "XiAtelBuff_ReqExecHitCheck_1008f2a0.h"
 
-uint32_t XiAtelBuff_ReqExecHitCheck(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t XiAtelBuff_ReqExecHitCheck(struct o_1008f2a0_0 *self, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = 0u;
-    uint32_t ecx;
+    XI_ENTER
+    uintptr_t reg_eax = 0u;
+    uint32_t eax;
+    struct o_1008f2a0_v3 *ecx;
     uint32_t edx;
     uint32_t t1;
-    if ((xi_ld32(self + (288)) >> 8u & 2u) == 0u) goto L_1008f2d8;
-    if ((uint32_t)(int8_t)xi_ld8(self + (238)) > 8u) goto L_1008f2d8;
-    eax = (uint32_t)(int8_t)xi_ld8(self + (238));
+    if ((((uint32_t)self->f_120 >> 8u) & 2u) == 0u)
+    {
+        goto L_1008f2d8;
+    }
+    if (((uint32_t)((int8_t)self->f_ee)) > 8u)
+    {
+        goto L_1008f2d8;
+    }
+    eax = (uint32_t)((int8_t)self->f_ee);
     switch (eax)
     {
-    case 0: case 1: case 2: case 6: case 7: case 8: edx = 0u; goto L_1008f2c6;
-    case 3: case 4: case 5: goto L_1008f2d8;
-    default: XI_TRAP(0x08f2bfu, "switch");
+        case 0:
+            ;
+        case 1:
+            ;
+        case 2:
+            ;
+        case 6:
+            ;
+        case 7:
+            ;
+        case 8:
+            edx = 0u;
+            goto L_1008f2c6;
+        case 3:
+            ;
+        case 4:
+            ;
+        case 5:
+            goto L_1008f2d8;
+        default:
+            XI_TRAP(0u, "switch");
     }
-    return (uint32_t)(eax);
-L_1008f2c6: ;
-    if (xi_ld32(self + (160)) == 0u) goto L_1008f2d8;
-    ecx = xi_ld32(self + (160));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    return (uint32_t)reg_eax;
+L_1008f2c6:;
+    if (self->f_a0 == 0)
+    {
+        goto L_1008f2d8;
+    }
+    ecx = self->f_a0;
     *out_edx = edx;
-    return (uint32_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (384))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx)));
-    return 0u;
-L_1008f2d8: ;
-    return (uint32_t)(eax);
+    reg_eax = XI_CALL_AT(0, (uintptr_t)ecx->f_0->f_180, 0x17u, (uintptr_t)ecx->f_0, (uintptr_t)ecx, (uintptr_t)edx, 0u);
+    return reg_eax;
+L_1008f2d8:;
+    return (uint32_t)reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_ReqExecHitCheck(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) XiAtelBuff_ReqExecHitCheck((struct o_1008f2a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))))

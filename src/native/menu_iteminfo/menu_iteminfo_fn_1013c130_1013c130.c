@@ -20,14 +20,14 @@ uint32_t menu_iteminfo_fn_1013c130(struct o_1013c130_0 *self, uint32_t in_eax, u
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (self->a_0[5] == 0)
+    if (self->f_14 == 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        esi = self->a_0[5];
+        esi = self->f_14;
         *out_eax = in_eax;
         *out_edx = in_edx;
         t1 = ((XI_AT(-12) file_buffer_free((struct o_101c8230_0 *)esi, edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
@@ -36,13 +36,13 @@ uint32_t menu_iteminfo_fn_1013c130(struct o_1013c130_0 *self, uint32_t in_eax, u
         *out_edx = t3;
         t4 = (uint32_t)(XI_AT(-16) operator_delete(esi, out_eax, out_ecx));
         t5 = (uint32_t)(*out_edx);
-        self->a_0[5] = 0u;
+        self->f_14 = 0u;
         eax = t4;
         edx = t5;
     }
-    if (self->a_0[6] != 0)
+    if (self->f_18 != 0)
     {
-        esi = self->a_0[6];
+        esi = self->f_18;
         *out_eax = eax;
         *out_edx = edx;
         t6 = ((XI_AT(-12) file_buffer_free((struct o_101c8230_0 *)esi, edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
@@ -51,7 +51,7 @@ uint32_t menu_iteminfo_fn_1013c130(struct o_1013c130_0 *self, uint32_t in_eax, u
         *out_edx = t8;
         t9 = (uint32_t)(XI_AT(-16) operator_delete(esi, out_eax, out_ecx));
         t10 = (uint32_t)(*out_edx);
-        self->a_0[6] = 0u;
+        self->f_18 = 0u;
         eax = t9;
         edx = t10;
     }

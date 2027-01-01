@@ -27,7 +27,7 @@ L_100f952b:;
     ecx = 6u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

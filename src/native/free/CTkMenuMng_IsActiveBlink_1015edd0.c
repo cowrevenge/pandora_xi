@@ -5,7 +5,7 @@
 uintptr_t CTkMenuMng_IsActiveBlink(struct o_1015edd0_0 *self, struct o_1015edd0_1 *arg1, uintptr_t in_eax, uintptr_t *out_edx)
 {
     uintptr_t eax;
-    if ((arg1->f_34 & 4u) == 0u)
+    if ((arg1->f_34_1 & 4u) == 0u)
     {
         goto L_1015eddf;
     }

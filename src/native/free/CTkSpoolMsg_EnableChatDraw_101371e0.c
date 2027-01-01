@@ -10,21 +10,21 @@
 #else
 extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void CTkSpoolMsg_EnableChatDraw(struct o_101371e0_0 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CTkSpoolMsg_EnableChatDraw(struct o_101371e0_0 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uint32_t l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -39,14 +39,14 @@ void CTkSpoolMsg_EnableChatDraw(struct o_101371e0_0 *self, uintptr_t arg1, uintp
     uint32_t t6;
     uint32_t t7;
     uintptr_t t8;
-    l_4 = (uintptr_t)self;
-    l_8 = in_ebx;
-    l_c = in_esi;
-    l_10 = in_edi;
+    l_4.f_0 = (uintptr_t)self;
+    l_8.f_0 = in_ebx;
+    l_c.f_0 = in_esi;
+    l_10.f_0 = in_edi;
     *out_edx = in_edx;
-    t1 = (CTkObList_GetHeadPosition((uint32_t *)(&self->p_14), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t1 = (CTkObList_GetHeadPosition((struct o_100013c0_t3 *)(&self->p_14), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t2 = (*out_edx);
-    l_4 = t1;
+    l_4.f_0 = t1;
     if (t1 == 0)
     {
         edx = t2;
@@ -57,7 +57,7 @@ void CTkSpoolMsg_EnableChatDraw(struct o_101371e0_0 *self, uintptr_t arg1, uintp
     edx = t2;
     loc_4 = (uint32_t)t1;
 L_101371f8:;
-    l_14 = (uintptr_t)(&l_4);
+    l_14.f_0 = (uintptr_t)(&l_4);
     t3 = ((struct o_101371e0_t3 *)CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx));
     t4 = (*out_edx);
     if (t3->f_14a != 0u)
@@ -82,9 +82,9 @@ L_101371f8:;
         self->f_4e = (uint16_t)4u;
     }
 L_10137243:;
-    if (l_4 != 0)
+    if (l_4.f_0 != 0)
     {
-        eax = l_4;
+        eax = l_4.f_0;
         goto L_101371f8;
     }
 L_1013724b:;
@@ -96,7 +96,7 @@ L_1013724b:;
         self->f_5c = 4u;
     }
     *out_edx = edx;
-    t7 = (CTkObList_GetHeadPosition((uint32_t *)(&self->p_14), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t7 = (CTkObList_GetHeadPosition((struct o_100013c0_t3 *)(&self->p_14), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t8 = (*out_edx);
     self->f_58 = t7;
     *out_edx = t8;
@@ -111,4 +111,4 @@ L_1013724b:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkSpoolMsg_EnableChatDraw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) CTkSpoolMsg_EnableChatDraw((struct o_101371e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define CTkSpoolMsg_EnableChatDraw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) CTkSpoolMsg_EnableChatDraw((struct o_101371e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -5,7 +5,7 @@
 #include "DmsgText_Append_10259120.h"
 #include "DmsgText_IsEmpty_10259150.h"
 
-void XiAtelMess_MesDecode_step_ctor_a_step_Append_a(struct o_10259280_0 *self, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+void XiAtelMess_MesDecode_step_ctor_a_step_Append_a(struct o_10259280_0 *self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -41,7 +41,7 @@ void XiAtelMess_MesDecode_step_ctor_a_step_Append_a(struct o_10259280_0 *self, u
     }
     *out_eax = eax;
     *out_edx = edx;
-    t3 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_10259120_1 *)((struct o_10259280_v15 *)esi), out_edx);
+    t3 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_100141c0_0 *)((struct o_10259280_v15 *)esi), out_edx);
     t4 = (*out_edx);
     if (self->f_0 != 1u)
     {
@@ -79,23 +79,23 @@ L_102592e2:;
     }
     eax = (uintptr_t)((struct o_10259280_v20 *)eax)->f_4;
     *out_edx = edx;
-    DmsgText_IsEmpty((uintptr_t *)self, out_eax);
+    DmsgText_IsEmpty((uint32_t *)self, out_eax);
     return;
     return;
 L_102592f2:;
     ((struct o_10259280_v15 *)esi)->f_c = (uintptr_t)((struct o_10259280_v20 *)eax);
     *out_edx = edx;
-    DmsgText_IsEmpty((uintptr_t *)self, out_eax);
+    DmsgText_IsEmpty((uint32_t *)self, out_eax);
     return;
     return;
 L_102592fe:;
     self->f_0 = 1u;
 L_10259304:;
     *out_edx = edx;
-    DmsgText_IsEmpty((uintptr_t *)self, out_eax);
+    DmsgText_IsEmpty((uint32_t *)self, out_eax);
     return;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_MesDecode_step_ctor_a_step_Append_a(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) XiAtelMess_MesDecode_step_ctor_a_step_Append_a((struct o_10259280_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define XiAtelMess_MesDecode_step_ctor_a_step_Append_a(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) XiAtelMess_MesDecode_step_ctor_a_step_Append_a((struct o_10259280_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

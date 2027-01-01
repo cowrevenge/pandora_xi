@@ -3,7 +3,7 @@
 #include "CEnumPins_ctor_eh_unwind_10327a30.h"
 #include "CGenericList_dtor_10269ac0.h"
 
-uint32_t CEnumPins_ctor_eh_unwind(struct o_1000c050_v3 *ebp, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CEnumPins_ctor_eh_unwind(struct o_1000c050_v5 *ebp, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -16,4 +16,4 @@ uint32_t CEnumPins_ctor_eh_unwind(struct o_1000c050_v3 *ebp, uintptr_t *out_eax,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CEnumPins_ctor_eh_unwind(a0, a1, a2, a3, a4) (XI_SP(a1) CEnumPins_ctor_eh_unwind((struct o_1000c050_v3 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define CEnumPins_ctor_eh_unwind(a0, a1, a2, a3, a4) (XI_SP(a1) CEnumPins_ctor_eh_unwind((struct o_1000c050_v5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

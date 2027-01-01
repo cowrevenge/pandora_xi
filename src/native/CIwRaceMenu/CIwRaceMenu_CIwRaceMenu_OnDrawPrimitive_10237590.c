@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CIwRaceMenu_CIwRaceMenu_OnDrawPrimitive_10237590.h"
 
-void CIwRaceMenu_CIwRaceMenu_OnDrawPrimitive(void)
+uint32_t CIwRaceMenu_CIwRaceMenu_OnDrawPrimitive(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

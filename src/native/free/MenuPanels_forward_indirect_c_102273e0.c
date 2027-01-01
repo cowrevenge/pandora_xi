@@ -9,7 +9,7 @@ void MenuPanels_forward_indirect_c(uintptr_t in_eax, uintptr_t *out_ecx, uintptr
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_ecx = (uintptr_t)(&g_10667178);
-    (XI_AT(0) DmsgTextSubE_wraps_dtor((uintptr_t *)(&g_10667178), in_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    (XI_AT(0) DmsgTextSubE_wraps_dtor((struct o_10258860_0 *)(&g_10667178), in_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     return;
     return;
 }

@@ -19,13 +19,28 @@ void CTkMenuWind_menu_keytops(uintptr_t *out_eax, uintptr_t *out_edx)
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_n17891 **piVar1;
-    piVar1 = ((struct o_n17891 **)ShapeMng_FindShape(-8, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].f_2a0)), (uintptr_t)(((struct o_1036ffc8 *)&g_1036fdc4.f_204)), (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    *out_eax = (*piVar1)->f_7c4;
-    return;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    struct o_1005e7a0_0 **eax;
+    uintptr_t edx;
+    struct o_1005e7a0_0 **t1;
+    uintptr_t t2;
+    t1 = ((struct o_1005e7a0_0 **)ShapeMng_FindShape(-8, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), (uintptr_t)(&g_1036ffc8), (*out_eax), reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    {
+        *out_eax = (*eax)->f_7c4;
+        return;
+    }
 }
 
 #undef ShapeMng_FindShape

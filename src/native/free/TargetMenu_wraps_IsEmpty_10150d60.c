@@ -7,7 +7,7 @@ void TargetMenu_wraps_IsEmpty(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t 
 {
     char cVar1;
     cVar1 = KaHelpMes_IsEmpty((struct o_10221740_0 *)((struct o_1013a470_1 *)(*out_ecx)));
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(cVar1 != '\0')) & 0xffu));
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(cVar1 != '\0')) & 0xffu));
     return;
 }
 

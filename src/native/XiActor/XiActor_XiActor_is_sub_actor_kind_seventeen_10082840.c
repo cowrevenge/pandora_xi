@@ -4,7 +4,7 @@
 
 void XiActor_XiActor_is_sub_actor_kind_seventeen(struct o_100827a0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(param_1->a_34[28] == 0x11)));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(param_1->f_a4 == 0x11)));
     return;
 }
 

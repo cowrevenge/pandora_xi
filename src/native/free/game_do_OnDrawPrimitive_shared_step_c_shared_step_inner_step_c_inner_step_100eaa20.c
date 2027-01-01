@@ -8,11 +8,11 @@ uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_inner_st
     uintptr_t eax;
     uintptr_t t1;
     uintptr_t t2;
-    if (((struct o_10014220_v6 *)g_104dfd98)->a_9834[(int32_t)((uint32_t)arg1)] == 0u)
+    if (((struct o_10014220_v6 *)g_104dfd98)->a_9834[(uint8_t)arg1] == 0u)
     {
         goto L_100eaa62;
     }
-    eax = ((struct o_10014220_v6 *)g_104dfd98)->a_9834[(int32_t)((uint32_t)arg1)];
+    eax = ((struct o_10014220_v6 *)g_104dfd98)->a_9834[(uint8_t)arg1];
     if (((uint32_t)eax) == 1u)
     {
         goto L_100eaa52;
@@ -35,7 +35,7 @@ uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_inner_st
     }
 L_100eaa6f:;
     *out_eax = arg2;
-    t1 = XI_CALL_AT(0, (uintptr_t)g_104ca3f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5);
+    t1 = XI_CALL_AT(0, (uintptr_t)g_104ca3f8, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5);
     return ((uint32_t)t1 & 0xffffff00u) | 1u;
 L_100eaa52:;
     if (arg5 == 0)
@@ -50,7 +50,7 @@ L_100eaa52:;
     }
 L_100eaa8e:;
     *out_eax = arg3;
-    t2 = XI_CALL_AT(0, (uintptr_t)g_104ca3f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4);
+    t2 = XI_CALL_AT(-4, (uintptr_t)g_104ca3f8, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 4u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4);
     eax = t2;
 L_100eaaa7:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
@@ -66,7 +66,7 @@ L_100eaa62:;
     goto L_100eaa6f;
 L_100eaa8c:;
     goto L_100eaa8e;
-    return (uint32_t)eax;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

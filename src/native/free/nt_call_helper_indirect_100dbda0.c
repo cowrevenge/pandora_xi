@@ -17,7 +17,6 @@ uintptr_t nt_call_helper_indirect(uint32_t pnx_entry, uint32_t in_eax, uint32_t 
         default:
             break;
     }
-E_100dbda0:;
     *out_edx = in_edx;
     t1 = XI_CALL((uintptr_t)g_103291dc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0u);
     t2 = (uint32_t)(*out_edx);

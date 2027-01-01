@@ -15,15 +15,15 @@
 extern uintptr_t CD3DXAssembler_Error(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define CD3DXAssembler_Error(sp, ...) (CD3DXAssembler_Error)(__VA_ARGS__)
 #endif
-void CD3DXAssembler_SetConstant(uint32_t pnx_entry, struct o_102eb669_1 *self, uintptr_t arg1, struct o_101152f0_2 *arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_edi, struct o_102eb669_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void CD3DXAssembler_SetConstant(uint32_t pnx_entry, struct o_102eb669_1 *self, uintptr_t arg1, struct o_101c8200_0 *arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_edi, struct o_102eb669_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -50,62 +50,62 @@ void CD3DXAssembler_SetConstant(uint32_t pnx_entry, struct o_102eb669_1 *self, u
         case 1:
             self = ((struct o_102eb669_1 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102eb67f;
         case 2:
             self = ((struct o_102eb669_1 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102eb687;
         case 3:
             in_edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102eb6a0;
         case 4:
             in_edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102eb6a9;
         case 5:
             in_edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102eb6c4;
         case 6:
             eax = (*out_eax);
             edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
             self = (machine_esi + (-1));
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102eb6da;
         case 7:
             eax = (*out_eax);
             edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102eb70d;
         default:
             break;
@@ -177,4 +177,4 @@ E_102eb6da:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXAssembler_SetConstant(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a18) CD3DXAssembler_SetConstant(((a0) == 0x102eb67fu ? 1u : (a0) == 0x102eb687u ? 2u : (a0) == 0x102eb6a0u ? 3u : (a0) == 0x102eb6a9u ? 4u : (a0) == 0x102eb6c4u ? 5u : (a0) == 0x102eb6dau ? 6u : (a0) == 0x102eb70du ? 7u : 0u), (struct o_102eb669_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_101152f0_2 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (uintptr_t)(uintptr_t)(a16), (struct o_102eb669_1 *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))
+#define CD3DXAssembler_SetConstant(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a18) CD3DXAssembler_SetConstant(((a0) == 0x102eb67fu ? 1u : (a0) == 0x102eb687u ? 2u : (a0) == 0x102eb6a0u ? 3u : (a0) == 0x102eb6a9u ? 4u : (a0) == 0x102eb6c4u ? 5u : (a0) == 0x102eb6dau ? 6u : (a0) == 0x102eb70du ? 7u : 0u), (struct o_102eb669_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_101c8200_0 *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (uintptr_t)(uintptr_t)(a16), (struct o_102eb669_1 *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))

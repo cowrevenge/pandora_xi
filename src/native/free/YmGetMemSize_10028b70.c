@@ -15,8 +15,8 @@ uint32_t YmGetMemSize(uintptr_t param_1, uint32_t ecx, uint32_t edx, uintptr_t *
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     Mem_GetPtrMinus0x20(param_1, &pnx_callee_eax);
-    eax = (uintptr_t)((struct o_10028850_v76 *)pnx_callee_eax);
-    MemBlock_GetSize((uintptr_t)((struct o_10028850_v76 *)eax), &pnx_callee_eax);
+    eax = (uintptr_t)((struct o_10028850_v77 *)pnx_callee_eax);
+    MemBlock_GetSize((uintptr_t)((struct o_10028850_v77 *)eax), &pnx_callee_eax);
     eax = (uint32_t)pnx_callee_eax;
     *out_edx = (uint32_t)pnx_callee_eax;
     return (uint32_t)eax;

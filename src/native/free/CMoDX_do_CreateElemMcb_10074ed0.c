@@ -1,57 +1,46 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10074ed0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10074ed0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoDX_do_CreateElemMcb_10074ed0.h"
-
-/* not converted yet: YmTask_fn_100748f0 */
-#ifdef XI_JUDGE32
 #include "YmTask_fn_100748f0_100748f0.h"
-#define YmTask_fn_100748f0(a0, a1, a2) ((uintptr_t)(uint32_t)(YmTask_fn_100748f0)((struct YmTask *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t YmTask_fn_100748f0(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-uintptr_t CMoDX_do_CreateElemMcb(struct o_10074db0_0 *self, struct o_10074ed0_1 *arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+uint32_t CMoDX_do_CreateElemMcb(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uintptr_t ecx;
-    uintptr_t edx;
-    struct o_10074db0_v0 *t1;
-    uintptr_t t2;
-    struct o_10074ed0_5 *t3;
-    uintptr_t t4;
-    uintptr_t t5;
-    struct o_10074df0_v9 *t6;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
     uint32_t t7;
-    t1 = self->f_d58->f_c;
-    t2 = (uintptr_t)self->f_d58;
-    self->f_d58 = (struct o_10074f60_v0 *)t1;
-    ((uint32_t)YmTask_fn_100748f0(t2, in_edx, out_edx));
-    t3 = ((struct o_10074ed0_5 *)(*out_ecx));
-    t3->f_c = (uintptr_t)arg1;
-    t4 = (uintptr_t)arg1->f_8;
-    t5 = (uintptr_t)arg1->f_8;
-    t3->f_8 = t4;
-    if (t5 != 0)
+
+    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xd58u)) + 0xcu));
+    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xd58u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xd58u), (uint32_t)(t1));
+    YmTask_fn_100748f0(XI_CAST(struct YmTask *, t2), in_edx, out_edx);
+    t3 = (*out_ecx);
+    xi_st32(XI_PTR(unsigned char *, t3 + 0xcu), (uint32_t)(arg1));
+    t4 = xi_ld32(XI_PTR(unsigned char *, arg1 + 8u));
+    t5 = xi_ld32(XI_PTR(unsigned char *, arg1 + 8u));
+    xi_st32(XI_PTR(unsigned char *, t3 + 8u), (uint32_t)(t4));
+    if (t5 != 0u)
     {
-        ecx = (uintptr_t)t3;
-        t6 = arg1->f_8;
-        t6->f_c = ecx;
-        edx = (uintptr_t)t6;
+        ecx = t3;
+        t6 = xi_ld32(XI_PTR(unsigned char *, arg1 + 8u));
+        xi_st32(XI_PTR(unsigned char *, t6 + 0xcu), (uint32_t)(ecx));
+        edx = t6;
     }
     else
     {
-        ecx = (uintptr_t)t3;
+        ecx = t3;
         edx = t4;
-        self->f_d50 = ecx;
+        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xd50u), (uint32_t)(ecx));
     }
-    arg1->f_8 = (struct o_10074df0_v9 *)((struct o_10074ed0_v17 *)ecx);
-    ((struct o_10074ed0_v17 *)ecx)->f_4 = arg2;
-    t7 = self->f_d44 + 1u;
-    self->f_d44 = t7;
+    xi_st32(XI_PTR(unsigned char *, arg1 + 8u), (uint32_t)(ecx));
+    xi_st32(XI_PTR(unsigned char *, ecx + 4u), (uint32_t)(arg2));
+    t7 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xd44u)) + 1u;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xd44u), (uint32_t)(t7));
     *out_edx = edx;
-    return (uintptr_t)((struct o_10074ed0_v17 *)ecx);
-    return 0u;
+    return ecx;
 }
-
-#undef YmTask_fn_100748f0
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoDX_do_CreateElemMcb(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)CMoDX_do_CreateElemMcb((struct o_10074db0_0 *)(uintptr_t)(a0), (struct o_10074ed0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -5,7 +5,7 @@
 void XiActor_GetActorLockFlag(struct o_100833f0_0 *param_1, uintptr_t *out_eax)
 {
     uintptr_t iVar1;
-    iVar1 = param_1->a_34[15];
+    iVar1 = param_1->f_70;
     if (iVar1 == 0)
     {
         *out_eax = 0;

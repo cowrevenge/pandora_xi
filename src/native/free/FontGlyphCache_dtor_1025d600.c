@@ -24,7 +24,7 @@ uintptr_t FontGlyphCache_dtor(struct o_1025d600_0 *self, uint32_t arg1, uint32_t
     uint32_t t8;
     uintptr_t t9;
     t1 = self->f_48;
-    self->f_0 = (struct o_n17367 *)c_1033cf38;
+    self->f_0 = (struct o_1000c050_v5 *)c_1033cf38;
     *out_eax = t1;
     *out_edx = in_edx;
     t2 = (uint32_t)(XI_AT(-12) operator_delete(t1, out_eax, out_ecx));
@@ -37,7 +37,7 @@ uintptr_t FontGlyphCache_dtor(struct o_1025d600_0 *self, uint32_t arg1, uint32_t
     *out_edx = t7;
     t8 = (uint32_t)(XI_AT(-20) operator_delete(t7, out_eax, out_ecx));
     t9 = (*out_edx);
-    t10 = (XI_AT(-8) FontGlyphCache_dtor_forward_helper((struct o_1025c1d0_0 *)self, eax, out_ecx, out_edx));
+    t10 = (XI_AT(-8) FontGlyphCache_dtor_forward_helper((struct o_1025c200_0 *)self, eax, out_ecx, out_edx));
     t11 = (uint32_t)(*out_ecx);
     t12 = (uint32_t)(*out_edx);
     if (!(arg1 & 1u))

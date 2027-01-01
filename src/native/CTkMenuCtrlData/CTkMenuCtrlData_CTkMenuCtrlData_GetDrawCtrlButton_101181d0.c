@@ -14,15 +14,15 @@ struct o_101181d0_v23 *CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(struct 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -34,14 +34,14 @@ struct o_101181d0_v23 *CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(struct 
     uintptr_t t2;
     struct o_101181d0_t3 *t3;
     uintptr_t t4;
-    l_4 = (uintptr_t)self;
-    l_8 = in_esi;
-    l_c = in_edi;
+    l_4.f_0 = (uintptr_t)self;
+    l_8.f_0 = in_esi;
+    l_c.f_0 = in_edi;
     *out_edx = in_edx;
-    CTkObList_GetHeadPosition((uint32_t *)(&self->p_14), &pnx_callee_eax);
+    CTkObList_GetHeadPosition((struct o_100013c0_t3 *)(&self->p_14), &pnx_callee_eax);
     t1 = (uint32_t)pnx_callee_eax;
     t2 = (*out_edx);
-    l_4 = t1;
+    l_4.f_0 = t1;
     if (t1 == 0)
     {
         edx = t2;
@@ -51,22 +51,22 @@ struct o_101181d0_v23 *CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton(struct 
     edx = t2;
     loc_4 = (uint32_t)t1;
 L_101181ea:;
-    l_10 = (uintptr_t)(&l_4);
+    l_10.f_0 = (uintptr_t)(&l_4);
     t3 = ((struct o_101181d0_t3 *)CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx));
     t4 = (*out_edx);
-    if (t3->f_0_2 != 1u)
+    if (t3->f_0 != 1u)
     {
         edx = t4;
         goto L_10118202;
     }
     eax = (uintptr_t)t3;
     edx = t4;
-    if (((struct o_101181d0_t3 *)eax)->f_3a_2 == ((uint16_t)arg1))
+    if (((struct o_101181d0_t3 *)eax)->f_3a == ((uint16_t)arg1))
     {
         goto L_1011820c;
     }
 L_10118202:;
-    if (l_4 != 0)
+    if (l_4.f_0 != 0)
     {
         goto L_101181ea;
     }

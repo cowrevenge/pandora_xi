@@ -22,20 +22,20 @@ uint32_t game_in_file_sqmoMixerMotion_c(struct o_10294a60_0 *arg1, uint32_t in_e
     uintptr_t eax = 0u;
     uintptr_t ecx;
     uint32_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uint32_t t2;
     if (arg1->f_2c == 0)
     {
-        ecx = arg1->f_2c;
+        ecx = (uintptr_t)arg1->f_2c;
         edx = in_edx;
     }
     else
     {
-        ecx = arg1->f_2c;
+        ecx = (uintptr_t)arg1->f_2c;
         *out_ecx = ecx;
         *out_edx = in_edx;
-        ((XI_AT(-12) Sqgx_in_file_sqArray_c(&arg1->f_2c, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
-        t1 = (*out_ecx);
+        ((XI_AT(-12) Sqgx_in_file_sqArray_c(&arg1->f_2c, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        t1 = (uint32_t)(*out_ecx);
         t2 = (uint32_t)(*out_edx);
         ecx = t1;
         edx = t2;

@@ -7,36 +7,36 @@ void Acter_ClearGlobalBlocks(uint32_t in_df)
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    edi = (uintptr_t)(&g_1047fb48);
+    edi = (uintptr_t)(g_1047fb48);
     eax = 0u;
     ecx = 0xdbu;
     while (ecx)
     {
-        *((uintptr_t *)edi) = eax;
+        ((struct o_10004ed0_0 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    edi = (uintptr_t)(&g_1047fb48);
+    edi = (uintptr_t)(g_1047fb48);
     ecx = 0x58u;
     while (ecx)
     {
-        *((uintptr_t *)edi) = eax;
+        ((struct o_10004ed0_0 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    edi = (uintptr_t)(&g_1047fca8);
+    edi = (uintptr_t)(g_1047fca8);
     ecx = 0x58u;
     while (ecx)
     {
-        *((uintptr_t *)edi) = eax;
+        ((struct o_10004ed0_0 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    edi = (uintptr_t)(&g_1047fe08);
+    edi = (uintptr_t)(g_1047fe08);
     ecx = 0x20u;
     while (ecx)
     {
-        *((uintptr_t *)edi) = eax;
+        ((struct o_10004ed0_0 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

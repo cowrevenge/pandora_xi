@@ -14,10 +14,19 @@
 extern uintptr_t fn_1031a160(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, ...);
 #define fn_1031a160(sp, ...) (fn_1031a160)(__VA_ARGS__)
 #endif
-void fn_10312bee(uintptr_t param1, uintptr_t *out_ecx)
+uint32_t fn_10312bee(uintptr_t param1, uintptr_t *out_ecx)
 {
     XI_ENTER
-    ((uint32_t)fn_1031a160(-12, (*out_ecx), param1, 8u, 0u, 0u, 0u, param1, 8u));
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in_edx = 0u;
+    uint32_t eax;
+    uint32_t t1;
+    t1 = ((uint32_t)fn_1031a160(-12, self, param1, 8u, reg_eax, reg_ebp, in_edx, param1, 8u));
+    eax = t1;
+    return eax;
 }
 
 #undef fn_1031a160

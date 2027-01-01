@@ -1,16 +1,13 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014d910 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014d910.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPost_commonTimeOutCheck_1014d910.h"
 
-void CTkPost_commonTimeOutCheck(struct o_1014d910_0 *self)
+void CTkPost_commonTimeOutCheck(unsigned char *self)
 {
-    if (self->a_0[0].f_1c == 0)
+if (xi_ld32(self + (28)) == 0u)
     {
-        self->a_0[0].f_1c = 0xffffffffu;
-        self->a_0[0].f_14 = 0x13u;
+        xi_st32(self + (28), (uint32_t)(0xffffffffu));
+        xi_st32(self + (20), (uint32_t)(0x13u));
     }
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkPost_commonTimeOutCheck(a0) CTkPost_commonTimeOutCheck((struct o_1014d910_0 *)(uintptr_t)(a0))

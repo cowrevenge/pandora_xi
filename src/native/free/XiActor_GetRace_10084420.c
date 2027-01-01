@@ -2,21 +2,21 @@
 #define XI_TYPED
 #include "XiActor_GetRace_10084420.h"
 
-uintptr_t XiActor_GetRace(uint32_t pnx_entry, struct o_10084420_1 *self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10084420_5 *machine_edi, struct o_10084420_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t XiActor_GetRace(uint32_t pnx_entry, struct o_10084420_1 *self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10044ae0_v115 *machine_edi, struct o_10084420_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_10084420_5 *t2;
+    struct o_10044ae0_v115 *t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -29,37 +29,37 @@ uintptr_t XiActor_GetRace(uint32_t pnx_entry, struct o_10084420_1 *self, uintptr
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10084433;
         case 2:
             eax = (*out_eax);
             edx = (*out_edx);
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10084443;
         case 3:
             eax = (*out_eax);
             edx = (*out_edx);
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10084447;
         case 4:
             eax = (*out_eax);
             edx = (*out_edx);
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10084451;
         default:
             break;
@@ -112,4 +112,4 @@ E_10084451:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_GetRace(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) XiActor_GetRace(((a0) == 0x10084433u ? 1u : (a0) == 0x10084443u ? 2u : (a0) == 0x10084447u ? 3u : (a0) == 0x10084451u ? 4u : 0u), (struct o_10084420_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10084420_5 *)(uintptr_t)(a5), (struct o_10084420_1 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define XiActor_GetRace(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) XiActor_GetRace(((a0) == 0x10084433u ? 1u : (a0) == 0x10084443u ? 2u : (a0) == 0x10084447u ? 3u : (a0) == 0x10084451u ? 4u : 0u), (struct o_10084420_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10044ae0_v115 *)(uintptr_t)(a5), (struct o_10084420_1 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

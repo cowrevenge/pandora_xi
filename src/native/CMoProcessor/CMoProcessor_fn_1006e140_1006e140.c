@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006e140 */
 #define XI_TYPED
 #include "CMoProcessor_fn_1006e140_1006e140.h"
-
-/* not converted yet: fn_103134c6 */
-#ifdef XI_JUDGE32
 #include "fn_103134c6_103134c6.h"
-#ifdef XI_STACK
-#define fn_103134c6(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(fn_103134c6)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define fn_103134c6(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(fn_103134c6)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t fn_103134c6(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define fn_103134c6(sp, ...) (fn_103134c6)(__VA_ARGS__)
-#endif
-uintptr_t CMoProcessor_fn_1006e140(uintptr_t self, struct o_10001e70_v183 *arg1, uint32_t in_df, uint32_t in_edx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+
+uintptr_t CMoProcessor_fn_1006e140(uintptr_t self, struct o_10001e70_v187 *arg1, uint32_t in_df, uint32_t in_edx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -51,7 +40,7 @@ uintptr_t CMoProcessor_fn_1006e140(uintptr_t self, struct o_10001e70_v183 *arg1,
         g_1047cb68 = 0u;
         g_1047cb6c = 0x3f800000u;
         *out_edx = (in_edx & 0xffffff00u) | ((uint8_t)((uint32_t)ecx | 1u));
-        ((uint32_t)fn_103134c6(-8, (uintptr_t)c_1006e250, 0u, edx, 0u, ecx, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+        (XI_AT(-8) fn_103134c6((uintptr_t)c_1006e250, 0u, edx, 0u, ecx, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
         t1 = (uint32_t)(*out_edx);
         edx = t1;
     }
@@ -66,7 +55,7 @@ uintptr_t CMoProcessor_fn_1006e140(uintptr_t self, struct o_10001e70_v183 *arg1,
     ecx = 0x10u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -75,7 +64,5 @@ uintptr_t CMoProcessor_fn_1006e140(uintptr_t self, struct o_10001e70_v183 *arg1,
     return (uintptr_t)arg1;
 }
 
-#undef fn_103134c6
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_fn_1006e140(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) CMoProcessor_fn_1006e140((uintptr_t)(uintptr_t)(a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9))))
+#define CMoProcessor_fn_1006e140(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) CMoProcessor_fn_1006e140((uintptr_t)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9))))

@@ -5,8 +5,8 @@
 
 void KzOSM_fn_10029c90(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (KzOSM_fn_10029bb0((struct o_10029bb0_0 *)((struct o_10029be0_0 *)(*out_ecx))), 0u);
-    ((struct o_10029c90_2 *)(*out_edx))->f_0 = (void *)c_1032a6e0;
+    (KzOSM_fn_10029bb0((struct o_10029bb0_0 *)((struct o_10029c90_1 *)(*out_ecx))), 0u);
+    ((struct o_10029c90_2 *)(*out_edx))->f_0 = (uintptr_t)c_1032a6e0;
     ((struct o_10029c90_2 *)(*out_edx))->f_4 = 0;
     ((struct o_10029c90_2 *)(*out_edx))->f_8 = 0;
     ((struct o_10029c90_2 *)(*out_edx))->f_c = 0;

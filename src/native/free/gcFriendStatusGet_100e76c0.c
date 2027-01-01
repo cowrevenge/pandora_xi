@@ -4,7 +4,7 @@
 
 void gcFriendStatusGet(struct o_100e76c0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)param_1->f_8 >> 0xd) & 0xffffff07) | ((uint32_t)param_1->f_c << 0x13))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((param_1->f_8 >> 0xd) & 0xffffff07) | (param_1->f_c << 0x13))));
     return;
 }
 

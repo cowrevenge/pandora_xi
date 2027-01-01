@@ -1,76 +1,104 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c3cf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100c3cf0 */
+#define XI_TYPED
 #include "XiLiftActor_LiftMove_100c3cf0.h"
 #include "Scheduler_Execute_10056c70.h"
 #include "SqsSePlay_10072290.h"
 #include "XiLiftActor_XiLiftActor_make_schedule_tag_100c3ca0.h"
 
-uint32_t XiLiftActor_LiftMove(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx)
+uintptr_t XiLiftActor_LiftMove(struct o_100c3cf0_0 *self, uintptr_t arg1, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t eax = 0u;
-    uint32_t edi = in_edi;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define a_4 (*(struct o_100c3cf0_v20 *)(uintptr_t)(xi_my + (4)))
+#else
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
+    struct o_100c3cf0_v20 a_4;
+    a_4.f_0 = arg1;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
-    if (xi_ld32(self + (1476)) == 0u)
+    uintptr_t t3;
+    uintptr_t t4;
+    struct o_100c3cf0_v20 *t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    l_4.f_0 = in_esi;
+    if (self->f_5c4 == 0)
     {
-        eax = xi_ld32(self + (1476));
+        eax = self->f_5c4;
         edi = in_edi;
     }
     else
     {
-        xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
-        t1 = xi_ld32(self + (1528));
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
-        xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (1524))) + (0));
-        t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (1524))) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-        t3 = XiLiftActor_XiLiftActor_make_schedule_tag(t1, t1, arg1, 0u, 0u, 0u);
-        t4 = (*out_edx);
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(t3));
-        xi_st32(pnx_sp0 + (-16), (uint32_t)(7u));
-        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+        l_8.f_0 = in_edi;
+        t1 = self->f_5f8;
+        l_c.f_0 = t1;
+        l_10.f_0 = arg1;
+        *out_edx = self->f_5f4->f_0;
+        t2 = self->f_5f4->f_0;
+        t3 = XiLiftActor_XiLiftActor_make_schedule_tag(t1, arg1, (uint32_t)arg1 >> 8, (uint32_t)arg1 >> 16, (uint32_t)arg1 >> 24);
+        t4 = (uint32_t)(*out_edx);
+        l_c.f_0 = t3;
+        l_10.f_0 = 7u;
+        l_14.f_0 = (uintptr_t)(&a_4);
         *out_edx = t4;
-        t5 = SqsSePlay(XI_CAST(unsigned char *, t4), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 7u, t3, 0u, 0u, edi, in_esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
+        t5 = ((struct o_100c3cf0_v20 *)(XI_AT(-24) SqsSePlay((void *)t4, (struct x_XiDateTime *)(&a_4), 7u, t3, reg_ebp, reg_ebx, (*out_edi), reg_esi, out_edx)));
         t6 = (*out_edx);
-        if (xi_ld32(XI_PTR(unsigned char *, t5) + (0)) == 0u)
+        if (t5->f_0 == 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
+            eax = t5->f_0;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
+            eax = t5->f_0;
             edx = t6;
-            if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u)
+            if ((*((uintptr_t *)eax)) == 0)
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+                eax = *((uintptr_t *)eax);
             }
             else
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-                xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
-                xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
-                xi_st32(pnx_sp0 + (-20), (uint32_t)(uintptr_t)(self));
-                xi_st32(pnx_sp0 + (-24), (uint32_t)(uintptr_t)(self));
-                pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = (uint32_t)(uintptr_t)(Scheduler_Execute(XI_CAST(unsigned char *, eax), 0u, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, eax, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+                eax = *((uintptr_t *)eax);
+                l_c.f_0 = 0u;
+                l_10.f_0 = 0u;
+                l_14.f_0 = (uintptr_t)self;
+                l_18.f_0 = (uintptr_t)self;
+                t7 = (XI_AT(-28) Scheduler_Execute((struct o_10056b80_1 *)eax, 0, (uintptr_t)self, (uintptr_t)self, 0u, eax, &pnx_callee_eax, out_edx));
                 eax = t7;
             }
         }
-        xi_st32(self + (1528), (uint32_t)(arg1));
-        edi = xi_ld32(pnx_sp0 + (-8));
+        self->f_5f8 = arg1;
+        edi = l_8.f_0;
     }
     *out_edi = edi;
-    return (uint32_t)(eax);
+    return eax;
 }
+
+#undef a_4
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiLiftActor_LiftMove(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) XiLiftActor_LiftMove((struct o_100c3cf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

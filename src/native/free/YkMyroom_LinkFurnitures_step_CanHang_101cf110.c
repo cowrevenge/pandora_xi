@@ -10,6 +10,7 @@
 #include "YkFurniture_YkFurniture_compute_101cce60.h"
 #include "YkFurniture_get_member_indirect_101ceab0.h"
 #include "YkJpgBit_Flush_101cf4d0.h"
+#include "YkMyroom_LinkFurnitures_step_CanHang_inner_step_101cf350.h"
 
 /* not converted yet: FurnitureLocatedInfo_DispAvailableGrid_shared_step */
 #ifdef XI_JUDGE32
@@ -23,36 +24,25 @@
 extern uintptr_t FurnitureLocatedInfo_DispAvailableGrid_shared_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FurnitureLocatedInfo_DispAvailableGrid_shared_step(sp, ...) (FurnitureLocatedInfo_DispAvailableGrid_shared_step)(__VA_ARGS__)
 #endif
-/* not converted yet: YkMyroom_LinkFurnitures_step_CanHang_inner_step */
-#ifdef XI_JUDGE32
-#include "YkMyroom_LinkFurnitures_step_CanHang_inner_step_101cf350.h"
-#ifdef XI_STACK
-#define YkMyroom_LinkFurnitures_step_CanHang_inner_step(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, a12, a13, a14) (YkMyroom_LinkFurnitures_step_CanHang_inner_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a7), (a8), (a9), (a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
-#else
-#define YkMyroom_LinkFurnitures_step_CanHang_inner_step(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, a12, a13, a14) (YkMyroom_LinkFurnitures_step_CanHang_inner_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a7), (a8), (a9), (a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
-#endif
-#else
-extern void YkMyroom_LinkFurnitures_step_CanHang_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkMyroom_LinkFurnitures_step_CanHang_inner_step(sp, ...) (YkMyroom_LinkFurnitures_step_CanHang_inner_step)(__VA_ARGS__)
-#endif
 void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_1 *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_101cf110_1 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10001e70_v183 **)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10001e70_v187 **)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_18;
     uintptr_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
     uintptr_t l_8;
-    struct o_10001e70_v183 *l_4;
+    struct o_10001e70_v187 *l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -63,19 +53,19 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
     uintptr_t ebp;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edi = in_edi;
+    uintptr_t edi;
     uintptr_t edx;
     uintptr_t loc_4;
     uintptr_t loc_8;
     uintptr_t t1;
-    struct o_101cf110_v257 *t10;
+    struct o_101cf110_v258 *t10;
     uint32_t t11;
     uintptr_t t12;
     uintptr_t t13;
     uint32_t t14;
     uintptr_t t15;
     uint32_t t16;
-    uint32_t t17;
+    uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
     struct x_YkFurniture *t2;
@@ -88,7 +78,7 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
     uintptr_t t26;
     uintptr_t t27;
     uintptr_t t28;
-    struct o_101cf110_v355 *t29;
+    struct o_101cf110_v364 *t29;
     uintptr_t t3;
     uintptr_t t30;
     uintptr_t t31;
@@ -96,7 +86,7 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
     uint32_t t33;
     uintptr_t t34;
     uint32_t t35;
-    struct o_101cf110_v355 *t36;
+    struct o_101cf110_v364 *t36;
     uintptr_t t37;
     uintptr_t t38;
     uintptr_t t39;
@@ -104,7 +94,7 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
     uintptr_t t40;
     uintptr_t t41;
     uintptr_t t42;
-    struct o_101cf110_v355 *t43;
+    struct o_101cf110_v364 *t43;
     uintptr_t t44;
     uintptr_t t45;
     uintptr_t t46;
@@ -143,10 +133,10 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf125;
@@ -160,11 +150,11 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf13b;
@@ -178,11 +168,11 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf14f;
@@ -196,11 +186,11 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf15f;
@@ -214,11 +204,11 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf164;
@@ -231,11 +221,11 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf177;
@@ -249,11 +239,11 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf181;
@@ -267,12 +257,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf1a3;
@@ -286,12 +276,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf1b3;
@@ -305,12 +295,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf1ca;
@@ -324,12 +314,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf1dd;
@@ -343,12 +333,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf1eb;
@@ -362,12 +352,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf1f9;
@@ -381,12 +371,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf204;
@@ -400,12 +390,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf217;
@@ -419,12 +409,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf227;
@@ -438,12 +428,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf23e;
@@ -457,12 +447,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf251;
@@ -476,12 +466,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf25f;
@@ -495,12 +485,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf26d;
@@ -514,12 +504,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf298;
@@ -533,12 +523,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf2a2;
@@ -552,12 +542,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf2ad;
@@ -571,12 +561,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf2de;
@@ -590,12 +580,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf2e6;
@@ -609,12 +599,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf2f3;
@@ -628,12 +618,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf300;
@@ -647,12 +637,12 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf32f;
@@ -665,19 +655,18 @@ void YkMyroom_LinkFurnitures_step_CanHang(uint32_t pnx_entry, struct o_101cf110_
             edi = machine_edi;
             in_edi = l_18;
             in_esi = l_14;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18;
             *out_esi = l_14;
             goto E_101cf33b;
         default:
             break;
     }
-E_101cf110:;
     if (arg_0x4 == 0)
     {
         goto L_101cf33b;
@@ -686,7 +675,7 @@ E_101cf110:;
 E_101cf125:;
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t1 = YkFurniture_get_member_indirect((struct o_101ceab0_0 *)((struct o_101cf110_v206 *)ebx));
+    t1 = YkFurniture_get_member_indirect((struct o_1017a6d0_v9 *)((struct o_101cf110_v205 *)ebx));
     t2 = ((struct x_YkFurniture *)(*out_ecx));
     t3 = (*out_edx);
     *out_edx = t3;
@@ -716,7 +705,10 @@ L_101cf14f:;
 E_101cf14f:;
     *out_eax = eax;
     *out_edx = 0x80ff6060u;
-    t7 = (YkFurniture_GetX((struct o_101ceac0_0 *)((struct o_101cf110_v224 *)ebx), out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t7 = (YkFurniture_GetX((struct o_101ceac0_0 *)((struct o_101cf110_v224 *)ebx), &pnx_callee_eax), pnx_callee_eax);
+    }
     t8 = (uint32_t)(*out_edx);
     if (edi != t7)
     {
@@ -729,7 +721,7 @@ E_101cf14f:;
     }
 E_101cf164:;
     *out_eax = loc_8;
-    t9 = (XI_AT(-40) YkJpgBit_Flush(0u, loc_8, edi, edx, eax, ebp, (uintptr_t)((struct o_101cf110_v224 *)ebx), edi, edx, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t9 = (XI_AT(-40) YkJpgBit_Flush(0u, loc_8, edi, edx, (*out_eax), (*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)ebp))
     {
         eax = t9;
@@ -745,7 +737,10 @@ E_101cf177:;
 L_101cf181:;
 E_101cf181:;
     *out_eax = eax;
-    t10 = (YkFurniture_YkFurniture_compute(ebp, out_eax), ((struct o_101cf110_v257 *)(*out_eax)));
+    {
+        pnx_callee_eax = (*out_eax);
+        t10 = (YkFurniture_YkFurniture_compute(ebp, &pnx_callee_eax), ((struct o_101cf110_v258 *)pnx_callee_eax));
+    }
     t11 = t10->f_1;
     t12 = t10->f_0;
     arg_0x4 = t12;
@@ -773,7 +768,7 @@ L_101cf1b3:;
 E_101cf1b3:;
     *out_eax = eax;
     *out_edx = edx;
-    t14 = ((uint32_t)FurnitureLocatedInfo_DispAvailableGrid_shared_step(-48, 0x0u, (uintptr_t)self, 1u, 1u, edi, 1u, 1u, (uintptr_t)self, edi, in_esi, ebp, 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t14 = ((uint32_t)FurnitureLocatedInfo_DispAvailableGrid_shared_step(-48, 0x0u, (uintptr_t)self, 1u, 1u, edi, (*out_eax), (*out_ebp), (uintptr_t)self, (uint32_t)(*out_edi), (*out_esi), ebp, 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t15 = (*out_edx);
     if (((uint8_t)t14) == 0u)
     {
@@ -785,22 +780,22 @@ E_101cf1b3:;
         edx = t15;
         ebp = arg_0x4;
     E_101cf1ca:;
-        (YkMyroom_LinkFurnitures_step_CanHang_inner_step(-44, (uintptr_t)self, 0x80ff6060u, loc_8, edi, 0x80ff6060u, edx, ebp, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebx, out_ecx, out_edx), 0u);
+        ((XI_AT(-44) YkMyroom_LinkFurnitures_step_CanHang_inner_step((struct o_101cf350_0 *)self, 0x80ff6060u, loc_8, edi, (uint32_t)(*out_ebx), (*out_edx), ebp, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     }
 E_101cf1dd:;
-    if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)((struct o_101cf110_v301 *)loc_4)->f_3))
+    if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)((struct o_101cf110_v306 *)loc_4)->f_3))
     {
-        eax = ((struct o_101cf110_v301 *)loc_4)->f_3;
+        eax = ((struct o_101cf110_v306 *)loc_4)->f_3;
         edx = loc_4;
         edi = (uint32_t)edi + 1u;
         goto L_101cf1b3;
     }
-    eax = ((struct o_101cf110_v301 *)loc_4)->f_3;
+    eax = ((struct o_101cf110_v306 *)loc_4)->f_3;
     edx = loc_4;
 L_101cf1eb:;
 E_101cf1eb:;
     t16 = ((struct o_101ccec0_v13 *)edx)->f_1;
-    arg_0x4 = (uint32_t)((uint32_t)ebp + 1u);
+    arg_0x4 = (uint32_t)ebp + 1u;
     if (((int32_t)((uint32_t)ebp + 1u)) < ((int32_t)t16))
     {
         ebp = (uint32_t)ebp + 1u;
@@ -810,7 +805,10 @@ L_101cf1f9:;
 E_101cf1f9:;
     *out_eax = eax;
     *out_edx = edx;
-    t17 = (YkFurniture_CanPutOn(((struct o_101cec00_0 *)ebx), out_eax), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t17 = (YkFurniture_CanPutOn(((struct o_101cec00_0 *)ebx), &pnx_callee_eax), pnx_callee_eax);
+    }
     t18 = (*out_edx);
     if (((uint8_t)t17) == 0u)
     {
@@ -843,7 +841,7 @@ E_101cf1f9:;
     L_101cf227:;
     E_101cf227:;
         *out_eax = eax;
-        t22 = ((uint32_t)FurnitureLocatedInfo_DispAvailableGrid_shared_step(-48, 0x0u, (uintptr_t)self, 1u, 2u, edi, 1u, 2u, (uintptr_t)self, edi, in_esi, ebp, 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t22 = ((uint32_t)FurnitureLocatedInfo_DispAvailableGrid_shared_step(-48, 0x0u, (uintptr_t)self, 1u, 2u, edi, (*out_eax), (*out_ebp), (uintptr_t)self, (uint32_t)(*out_edi), (*out_esi), ebp, 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         if (((uint8_t)t22) == 0u)
         {
             ebp = arg_0x4;
@@ -853,22 +851,22 @@ E_101cf1f9:;
             eax = t22;
             ebp = arg_0x4;
         E_101cf23e:;
-            (YkMyroom_LinkFurnitures_step_CanHang_inner_step(-44, (uintptr_t)self, 0x8060ff60u, loc_8, edi, 0x8060ff60u, edx, ebp, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebx, out_ecx, out_edx), 0u);
+            ((XI_AT(-44) YkMyroom_LinkFurnitures_step_CanHang_inner_step((struct o_101cf350_0 *)self, 0x8060ff60u, loc_8, edi, (uint32_t)(*out_ebx), (*out_edx), ebp, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
         }
     E_101cf251:;
-        if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)((struct o_101cf110_v301 *)loc_4)->f_3))
+        if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)((struct o_101cf110_v306 *)loc_4)->f_3))
         {
-            eax = ((struct o_101cf110_v301 *)loc_4)->f_3;
-            edx = (uintptr_t)((struct o_101cf110_v301 *)loc_4);
+            eax = ((struct o_101cf110_v306 *)loc_4)->f_3;
+            edx = (uintptr_t)((struct o_101cf110_v306 *)loc_4);
             edi = (uint32_t)edi + 1u;
             goto L_101cf227;
         }
-        eax = ((struct o_101cf110_v301 *)loc_4)->f_3;
-        edx = (uintptr_t)((struct o_101cf110_v301 *)loc_4);
+        eax = ((struct o_101cf110_v306 *)loc_4)->f_3;
+        edx = (uintptr_t)((struct o_101cf110_v306 *)loc_4);
     L_101cf25f:;
     E_101cf25f:;
         t23 = ((struct o_101ccec0_v13 *)edx)->f_1;
-        arg_0x4 = (uint32_t)((uint32_t)ebp + 1u);
+        arg_0x4 = (uint32_t)ebp + 1u;
         if (((int32_t)((uint32_t)ebp + 1u)) < ((int32_t)t23))
         {
             ebp = (uint32_t)ebp + 1u;
@@ -879,20 +877,32 @@ L_101cf26d:;
 E_101cf26d:;
     *out_eax = eax;
     *out_edx = edx;
-    t24 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t24 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ebx), &pnx_callee_eax), pnx_callee_eax);
+    }
     t25 = (*out_edx);
     *out_edx = t25;
-    t26 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t26 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ebx), &pnx_callee_eax), pnx_callee_eax);
+    }
     t27 = (*out_edx);
     *out_edx = t27;
-    t28 = (YkFurniture_GetZ((struct o_101ceae0_0 *)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
-    t29 = ((struct o_101cf110_v355 *)(*out_ecx));
+    {
+        pnx_callee_eax = (*out_eax);
+        t28 = (YkFurniture_GetZ((struct o_101ceae0_0 *)((struct x_YkFurniture *)ebx), &pnx_callee_eax), pnx_callee_eax);
+    }
+    t29 = ((struct o_101cf110_v364 *)(*out_ecx));
     t30 = (*out_edx);
     *out_edx = t30;
-    t31 = (YkFurniture_GetX((struct o_101ceac0_0 *)t29, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t31 = (YkFurniture_GetX((struct o_101ceac0_0 *)t29, &pnx_callee_eax), pnx_callee_eax);
+    }
     t32 = (*out_edx);
     *out_edx = t32;
-    t33 = ((uint32_t)FurnitureLocatedInfo_DispAvailableGrid_shared_step(-48, 0x0u, (uintptr_t)self, t24, 1u, t28, t24, 1u, (uintptr_t)self, edi, in_esi, t31, t26, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t33 = ((uint32_t)FurnitureLocatedInfo_DispAvailableGrid_shared_step(-48, 0x0u, (uintptr_t)self, t24, 1u, t28, (*out_eax), (*out_ebp), (uintptr_t)self, (uint32_t)(*out_edi), (*out_esi), t31, t26, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t34 = (*out_edx);
     if (((uint8_t)t33) == 0u)
     {
@@ -901,8 +911,11 @@ E_101cf26d:;
     E_101cf2a2:;
         *out_eax = eax;
         *out_edx = edx;
-        t35 = (YkFurniture_CanPutOn(((struct o_101cec00_0 *)ebx), out_eax), (uint32_t)(*out_eax));
-        t36 = ((struct o_101cf110_v355 *)(*out_ecx));
+        {
+            pnx_callee_eax = (*out_eax);
+            t35 = (YkFurniture_CanPutOn(((struct o_101cec00_0 *)ebx), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        }
+        t36 = ((struct o_101cf110_v364 *)(*out_ecx));
         t37 = (*out_edx);
         if (((uint8_t)t35) == 0u)
         {
@@ -916,20 +929,32 @@ E_101cf26d:;
     E_101cf2ad:;
         *out_eax = eax;
         *out_edx = edx;
-        t38 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ecx), out_eax), (*out_eax));
+        {
+            pnx_callee_eax = (*out_eax);
+            t38 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ecx), &pnx_callee_eax), pnx_callee_eax);
+        }
         t39 = (*out_edx);
         *out_edx = t39;
-        t40 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
+        {
+            pnx_callee_eax = (*out_eax);
+            t40 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)((struct x_YkFurniture *)ebx), &pnx_callee_eax), pnx_callee_eax);
+        }
         t41 = (*out_edx);
         *out_edx = t41;
-        t42 = (YkFurniture_GetZ((struct o_101ceae0_0 *)((struct x_YkFurniture *)ebx), out_eax), (*out_eax));
-        t43 = ((struct o_101cf110_v355 *)(*out_ecx));
+        {
+            pnx_callee_eax = (*out_eax);
+            t42 = (YkFurniture_GetZ((struct o_101ceae0_0 *)((struct x_YkFurniture *)ebx), &pnx_callee_eax), pnx_callee_eax);
+        }
+        t43 = ((struct o_101cf110_v364 *)(*out_ecx));
         t44 = (*out_edx);
         *out_edx = t44;
-        t45 = (YkFurniture_GetX((struct o_101ceac0_0 *)t43, out_eax), (*out_eax));
+        {
+            pnx_callee_eax = (*out_eax);
+            t45 = (YkFurniture_GetX((struct o_101ceac0_0 *)t43, &pnx_callee_eax), pnx_callee_eax);
+        }
         t46 = (*out_edx);
         *out_edx = t46;
-        t47 = ((uint32_t)FurnitureLocatedInfo_DispAvailableGrid_shared_step(-48, 0x0u, (uintptr_t)self, t38, 2u, t42, t38, 2u, (uintptr_t)self, edi, in_esi, t45, t40, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t47 = ((uint32_t)FurnitureLocatedInfo_DispAvailableGrid_shared_step(-48, 0x0u, (uintptr_t)self, t38, 2u, t42, (*out_eax), (*out_ebp), (uintptr_t)self, (uint32_t)(*out_edi), (*out_esi), t45, t40, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t48 = (*out_edx);
         arg_0x4 = 0x808080ffu;
         if (((uint8_t)t47) != 0u)
@@ -955,7 +980,10 @@ L_101cf2e6:;
 E_101cf2e6:;
     *out_eax = eax;
     *out_edx = edx;
-    t49 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)ebx, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t49 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)ebx, &pnx_callee_eax), pnx_callee_eax);
+    }
     t50 = (*out_edx);
     if (((int32_t)t49) <= 0)
     {
@@ -968,7 +996,10 @@ L_101cf2f3:;
 E_101cf2f3:;
     *out_eax = eax;
     *out_edx = edx;
-    t51 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)ebx, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t51 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)ebx, &pnx_callee_eax), pnx_callee_eax);
+    }
     t52 = (*out_edx);
     if (((int32_t)t51) <= 0)
     {
@@ -983,19 +1014,28 @@ E_101cf300:;
     t53 = arg_0x4;
     *out_eax = eax;
     *out_edx = t53;
-    t54 = (YkFurniture_GetZ((struct o_101ceae0_0 *)ebx, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t54 = (YkFurniture_GetZ((struct o_101ceae0_0 *)ebx, &pnx_callee_eax), pnx_callee_eax);
+    }
     t55 = ((struct o_101cf110_v224 *)(*out_ecx));
     t56 = (*out_edx);
     *out_eax = (uint32_t)edi + (uint32_t)t54;
     *out_edx = t56;
-    t57 = (YkFurniture_GetX((struct o_101ceac0_0 *)t55, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t57 = (YkFurniture_GetX((struct o_101ceac0_0 *)t55, &pnx_callee_eax), pnx_callee_eax);
+    }
     t58 = (*out_edx);
     *out_eax = loc_8;
     *out_edx = t58;
-    t59 = (uint32_t)(YkMyroom_LinkFurnitures_step_CanHang_inner_step(-44, (uintptr_t)self, t53, loc_8, (uint32_t)edi + (uint32_t)t54, t53, edx, (uint32_t)ebp + (uint32_t)t57, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebx, out_ecx, out_edx), (*out_eax));
+    t59 = ((XI_AT(-44) YkMyroom_LinkFurnitures_step_CanHang_inner_step((struct o_101cf350_0 *)self, t53, loc_8, (uint32_t)edi + (uint32_t)t54, (uint32_t)(*out_ebx), (*out_edx), (uint32_t)ebp + (uint32_t)t57, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     t60 = (*out_edx);
     *out_edx = t60;
-    t61 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)ebx, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t61 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)ebx, &pnx_callee_eax), pnx_callee_eax);
+    }
     t62 = (*out_edx);
     if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)t61))
     {
@@ -1009,7 +1049,10 @@ L_101cf32f:;
 E_101cf32f:;
     *out_eax = eax;
     *out_edx = edx;
-    t63 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)ebx, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t63 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)ebx, &pnx_callee_eax), pnx_callee_eax);
+    }
     t64 = (*out_edx);
     if (((int32_t)((uint32_t)ebp + 1u)) < ((int32_t)t63))
     {
@@ -1028,7 +1071,6 @@ E_101cf33b:;
 }
 
 #undef FurnitureLocatedInfo_DispAvailableGrid_shared_step
-#undef YkMyroom_LinkFurnitures_step_CanHang_inner_step
 #undef l_10
 #undef l_14
 #undef l_18

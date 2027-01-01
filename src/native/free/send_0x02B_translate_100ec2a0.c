@@ -25,7 +25,7 @@ uint32_t send_0x02B_translate(void *self, uintptr_t arg4, uintptr_t arg5, uintpt
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     if (g_104dfd98 == 0)
@@ -49,12 +49,12 @@ uint32_t send_0x02B_translate(void *self, uintptr_t arg4, uintptr_t arg5, uintpt
 L_100ec2be:;
     return (uint32_t)eax & 0xffffff00u;
 L_100ec2c2:;
-    ((struct o_100ec2a0_v9 *)esi)->f_4_1 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100ec2a0_v9 *)esi)->f_5_1 = (uint8_t)((uint8_t)arg3);
-    ((struct o_100ec2a0_v9 *)esi)->f_6_2 = (uint16_t)0u;
+    ((struct o_100ec2a0_v9 *)esi)->f_4 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100ec2a0_v9 *)esi)->f_5 = (uint8_t)((uint8_t)arg3);
+    ((struct o_100ec2a0_v9 *)esi)->f_6 = (uint16_t)0u;
     *out_ecx = ((uint32_t)ecx & 0xffffff00u) | ((uint8_t)arg3);
     *out_edx = arg2;
-    t3 = ((uint32_t)fn_10312090(esi + 8u, arg2, 0x40u, esi + 8u, (*out_edx), out_edx));
+    t3 = fn_10312090(esi + 8u, arg2, 0x40u, esi + 8u, (*out_edx), out_edx);
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);
     enQueSet((struct o_100ddd20_0 *)esi, 0x48u, 0u, &pnx_callee_edx);

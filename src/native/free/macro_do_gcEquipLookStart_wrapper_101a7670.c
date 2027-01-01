@@ -3,7 +3,7 @@
 #include "macro_do_gcEquipLookStart_wrapper_101a7670.h"
 #include "macro_do_gcEquipLookStart_101a75c0.h"
 
-uintptr_t macro_do_gcEquipLookStart_wrapper(struct o_10040220_v615 *param1, uint32_t param2, uint32_t eax, uint32_t eax_entry, uint32_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t macro_do_gcEquipLookStart_wrapper(struct o_10040220_v620 *param1, uint32_t param2, uint32_t eax, uint32_t eax_entry, uint32_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     if (((uint8_t)param2) == 0u)
     {
@@ -22,4 +22,4 @@ uintptr_t macro_do_gcEquipLookStart_wrapper(struct o_10040220_v615 *param1, uint
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define macro_do_gcEquipLookStart_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)macro_do_gcEquipLookStart_wrapper((struct o_10040220_v615 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define macro_do_gcEquipLookStart_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)macro_do_gcEquipLookStart_wrapper((struct o_10040220_v620 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

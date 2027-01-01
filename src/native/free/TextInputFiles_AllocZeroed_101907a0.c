@@ -3,22 +3,22 @@
 #include "TextInputFiles_AllocZeroed_101907a0.h"
 #include "Allocator_Generic_10311bfb.h"
 
-uintptr_t TextInputFiles_AllocZeroed(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10001e70_v183 *machine_edi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t TextInputFiles_AllocZeroed(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10001e70_v187 *machine_edi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    struct o_10001e70_v183 *t1;
+    struct o_10001e70_v187 *t1;
     uintptr_t t2;
     switch (pnx_entry)
     {
@@ -27,28 +27,28 @@ uintptr_t TextInputFiles_AllocZeroed(uint32_t pnx_entry, void *self, uintptr_t a
             ecx = (*out_ecx);
             edx = (*out_edx);
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_101907bb;
         case 2:
             eax = in_eax;
             ecx = (*out_ecx);
             edx = (*out_edx);
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_101907cd;
         default:
             break;
     }
 E_101907a0:;
-    t1 = ((struct o_10001e70_v183 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(arg2), &pnx_callee_eax, out_ecx, out_edx)));
+    t1 = ((struct o_10001e70_v187 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(arg2), &pnx_callee_eax, out_ecx, out_edx)));
     t2 = (*out_edx);
-    ((struct o_101907a0_2 *)arg1)->f_0 = (uintptr_t)t1;
+    ((struct o_10002780_0 *)arg1)->f_0 = (uintptr_t)t1;
     if (t1 == 0)
     {
         edx = t2;
@@ -61,7 +61,7 @@ E_101907a0:;
         ecx = (uint32_t)arg2 >> 2u;
         while ((uint32_t)ecx)
         {
-            *((uint32_t *)edi) = (uint32_t)eax;
+            ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
@@ -85,4 +85,4 @@ E_101907cd:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_AllocZeroed(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a10) TextInputFiles_AllocZeroed(((a0) == 0x101907bbu ? 1u : (a0) == 0x101907cdu ? 2u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_10001e70_v183 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))
+#define TextInputFiles_AllocZeroed(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a10) TextInputFiles_AllocZeroed(((a0) == 0x101907bbu ? 1u : (a0) == 0x101907cdu ? 2u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_10001e70_v187 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

@@ -6,17 +6,18 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t eax = (uintptr_t)in_eax;
+    uintptr_t reg_eax = (uintptr_t)in_eax;
+    uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
@@ -46,10 +47,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             in_ebx = machine_ebx;
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f4820;
         case 2:
             eax = (uintptr_t)in_eax;
@@ -58,10 +59,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             in_ebx = machine_ebx;
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f482d;
         case 3:
             eax = (uintptr_t)in_eax;
@@ -70,10 +71,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             in_ebx = machine_ebx;
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f4834;
         case 4:
             eax = (uintptr_t)in_eax;
@@ -82,10 +83,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             in_ebx = machine_ebx;
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f4841;
         case 5:
             eax = (uintptr_t)in_eax;
@@ -94,14 +95,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f4849;
         case 6:
             eax = (uintptr_t)in_eax;
@@ -110,14 +111,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f4850;
         case 7:
             eax = (uintptr_t)in_eax;
@@ -126,14 +127,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f4859;
         case 8:
             eax = (uintptr_t)in_eax;
@@ -142,14 +143,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f485f;
         case 9:
             eax = (uintptr_t)in_eax;
@@ -158,14 +159,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f4867;
         case 10:
             eax = (uintptr_t)in_eax;
@@ -174,14 +175,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f486d;
         case 11:
             eax = (uintptr_t)in_eax;
@@ -190,14 +191,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f4874;
         case 12:
             eax = (uintptr_t)in_eax;
@@ -206,14 +207,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f487d;
         case 13:
             eax = (uintptr_t)in_eax;
@@ -222,14 +223,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f4884;
         case 14:
             eax = (uintptr_t)in_eax;
@@ -238,14 +239,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f488d;
         case 15:
             eax = (uintptr_t)in_eax;
@@ -254,14 +255,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f489a;
         case 16:
             eax = (uintptr_t)in_eax;
@@ -270,14 +271,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48a4;
         case 17:
             eax = (uintptr_t)in_eax;
@@ -286,14 +287,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48a8;
         case 18:
             eax = (uintptr_t)in_eax;
@@ -302,14 +303,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48af;
         case 19:
             eax = (uintptr_t)in_eax;
@@ -318,14 +319,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48b9;
         case 20:
             eax = (uintptr_t)in_eax;
@@ -334,14 +335,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             ebx = machine_ebx;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_ebx = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_c;
-            *out_edi = l_10;
-            *out_esi = l_8;
+            in_edi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48bd;
         case 21:
             eax = (uintptr_t)in_eax;
@@ -350,10 +351,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             in_ebx = machine_ebx;
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48c9;
         case 22:
             eax = (uintptr_t)in_eax;
@@ -362,10 +363,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             in_ebx = machine_ebx;
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48d0;
         case 23:
             eax = (uintptr_t)in_eax;
@@ -374,10 +375,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             in_ebx = machine_ebx;
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48d7;
         case 24:
             eax = (uintptr_t)in_eax;
@@ -386,10 +387,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             in_ebx = machine_ebx;
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48de;
         case 25:
             eax = (uintptr_t)in_eax;
@@ -398,10 +399,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             in_ebx = machine_ebx;
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48eb;
         case 26:
             eax = (uintptr_t)in_eax;
@@ -410,10 +411,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             in_ebx = machine_ebx;
             self = machine_esi;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48f1;
         case 27:
             eax = (uintptr_t)in_eax;
@@ -421,10 +422,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             edx = (*out_edx);
             in_ebx = machine_ebx;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f48fb;
         case 28:
             eax = (uintptr_t)in_eax;
@@ -432,10 +433,10 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             edx = (*out_edx);
             in_ebx = machine_ebx;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f4901;
         case 29:
             eax = (uintptr_t)in_eax;
@@ -443,15 +444,14 @@ uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o
             edx = (*out_edx);
             in_ebx = machine_ebx;
             in_edi = (uintptr_t)machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102f4909;
         default:
             break;
     }
-E_102f4813:;
     if (self->f_64 == 0u)
     {
         edx = in_edx;
@@ -463,7 +463,7 @@ E_102f4813:;
         t1 = (uintptr_t)self->f_4;
         *out_edx = (uintptr_t)(*self->f_4);
         t2 = *self->f_4;
-        XI_CALL_AT(-8, (uintptr_t)t2->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t1, (uintptr_t)ecx);
+        XI_CALL_AT(-8, (uintptr_t)t2->f_e0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)ecx);
         t3 = (*out_edx);
         edx = t3;
     }
@@ -475,7 +475,7 @@ E_102f482d:;
         t4 = (uintptr_t)self->f_4;
         *out_edx = (uintptr_t)(*self->f_4);
         t5 = *self->f_4;
-        XI_CALL_AT(-8, (uintptr_t)t5->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t4, (uintptr_t)ecx);
+        XI_CALL_AT(-8, (uintptr_t)t5->f_e0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)ecx);
         t6 = (*out_edx);
         edx = t6;
     }
@@ -489,7 +489,7 @@ E_102f4849:;
         eax = (uintptr_t)((struct o_102f4813_v184 *)edi)->f_20;
     E_102f4850:;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)((struct o_102f4813_v173 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_102f4813_v173 **)eax));
         t7 = (*out_edx);
         ((struct o_102f4813_v191 *)edi)->f_20 = 0u;
         edx = t7;
@@ -500,9 +500,9 @@ E_102f4859:;
         eax = (uintptr_t)(*((struct o_102f4813_v173 ***)edi));
     E_102f485f:;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)((struct o_102f4813_v173 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_102f4813_v173 **)eax));
         t8 = (*out_edx);
-        *((uintptr_t *)edi) = 0u;
+        ((struct o_10002780_0 *)edi)->f_0 = 0u;
         edx = t8;
     }
 E_102f4867:;
@@ -518,7 +518,7 @@ E_102f486d:;
         eax = (uintptr_t)self->f_c;
     E_102f4874:;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)((struct o_102f4813_v173 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_102f4813_v173 **)eax));
         t9 = (*out_edx);
         self->f_c = 0;
         edx = t9;
@@ -529,7 +529,7 @@ E_102f487d:;
         eax = (uintptr_t)self->f_4;
     E_102f4884:;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)((struct o_102f4813_v173 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_102f4813_v173 **)eax));
         t10 = (*out_edx);
         self->f_4 = 0;
         edx = t10;
@@ -549,7 +549,7 @@ E_102f488d:;
             ecx = self->f_a8;
         E_102f48a4:;
             *out_edx = edx;
-            XI_CALL_AT(-16, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)eax, (uintptr_t)ecx);
+            XI_CALL_AT(-16, (uintptr_t)edi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)ecx);
             t11 = (*out_edx);
             edx = t11;
         }
@@ -568,7 +568,7 @@ E_102f48a8:;
             eax = self->f_9c;
         E_102f48b9:;
             *out_edx = edx;
-            XI_CALL_AT(-16, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)ecx, (uintptr_t)eax);
+            XI_CALL_AT(-16, (uintptr_t)edi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
             t12 = (uintptr_t)((struct o_102f4813_14 *)(*out_ecx));
             t13 = (*out_edx);
             ecx = t12;
@@ -617,12 +617,12 @@ E_102f48f1:;
     eax = (uintptr_t)(&((struct o_102f4813_v243 *)ecx)->f_ac);
 L_102f48fb:;
 E_102f48fb:;
-    if ((*((struct o_n17791 **)eax)) != 0)
+    if ((*((struct o_n18910 **)eax)) != 0)
     {
-        ecx = (uintptr_t)(*((struct o_n17791 **)eax));
+        ecx = (uintptr_t)(*((struct o_n18910 **)eax));
     E_102f4901:;
         t16 = ((struct o_102f4813_v248 *)ecx)->f_ac;
-        *((uintptr_t *)eax) = t16;
+        ((struct o_10002780_0 *)eax)->f_0 = t16;
     }
 L_102f4909:;
 E_102f4909:;
@@ -630,7 +630,7 @@ E_102f4909:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return eax;
+    return reg_eax;
 }
 
 #undef l_10

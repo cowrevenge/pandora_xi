@@ -25,7 +25,7 @@ uint32_t FsSkb_ctor(struct o_101aeac0_0 *self, uint32_t arg1)
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t loc_8;
-    uintptr_t t1;
+    uint32_t t1;
     if (((struct o_10001240_v326 *)g_10456a28)->f_8_4 != 0)
     {
         loc_8 = (uintptr_t)(&g_1037a81c);
@@ -34,9 +34,9 @@ uint32_t FsSkb_ctor(struct o_101aeac0_0 *self, uint32_t arg1)
     {
         loc_8 = (uintptr_t)(&g_1037a808);
     }
-    t1 = ShapeMng_FindShape(-12, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].f_2a0)), loc_8, eax, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t1 = ((uint32_t)ShapeMng_FindShape(-12, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), loc_8, eax, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     self->f_18 = t1;
-    if (t1 != 0)
+    if (t1 != 0u)
     {
         goto L_101aeaf3;
     }

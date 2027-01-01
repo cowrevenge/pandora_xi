@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsFileThreadManager_FsFileThreadManager_cancelAllEvents(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
+uint32_t FsFileThreadManager_FsFileThreadManager_cancelAllEvents(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define FsFileThreadManager_FsFileThreadManager_cancelAllEvents(a0, a1, a2, a3) FsFileThreadManager_FsFileThreadManager_cancelAllEvents((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

@@ -6,12 +6,11 @@
 uint32_t FsShortcutConfigMenu_ConfigCallback(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
+    uint32_t reg_ecx = 0u;
+    uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
+
     if ((int32_t)arg1 < 106)
     {
         edx = in_edx;
@@ -33,8 +32,7 @@ uint32_t ecx;
                 ecx = (XI_GLOBAL(uint32_t, 0x10662774u));
                 xi_st8(XI_PTR(unsigned char *, arg1 + ecx - 0x41u), (uint8_t)((uint8_t)arg2));
                 *out_edx = (in_edx & 0xffffff00u) | (uint8_t)arg2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                (FsShortcutConfigMenu_keyboardStoreToAssin(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662774u))), arg1, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+                (FsShortcutConfigMenu_keyboardStoreToAssin(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662774u))), arg1, (*out_edx), (pnx_sp0_src - 0x4u), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
                 t1 = (*out_edx);
                 edx = t1;
             }
@@ -42,5 +40,4 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_edx = edx;
     return 1u;
-    return 0u;
 }

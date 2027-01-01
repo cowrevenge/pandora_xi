@@ -1,20 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002d8e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1002d8e0 */
+#define XI_TYPED
 #include "YmScheduler_fn_1002d8e0_1002d8e0.h"
+
+/* not converted yet: YmScheduler_fn_1002d8f0 */
+#ifdef XI_JUDGE32
 #include "YmScheduler_fn_1002d8f0_1002d8f0.h"
-
-void YmScheduler_fn_1002d8e0(uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define YmScheduler_fn_1002d8f0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11) (YmScheduler_fn_1002d8f0)((a0), (struct YmScheduler *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#else
+#define YmScheduler_fn_1002d8f0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11) (YmScheduler_fn_1002d8f0)((a0), (struct YmScheduler *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#endif
+#else
+extern void YmScheduler_fn_1002d8f0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YmScheduler_fn_1002d8f0(sp, ...) (YmScheduler_fn_1002d8f0)(__VA_ARGS__)
+#endif
+uint32_t YmScheduler_fn_1002d8e0(uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (YmScheduler_fn_1002d8f0(0u, (*out_ecx), in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_eax = in_eax;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    struct o_1002d8e0_4 *in0_ecx = ((struct o_1002d8e0_4 *)(*out_ecx));
+    struct o_1002d8e0_4 *self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    *out_edx = in_edx;
+    {
+        pnx_callee_eax = reg_eax;
+        t1 = (YmScheduler_fn_1002d8f0(-4, 0x0u, (uintptr_t)self, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    }
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    return eax;
 }
+
+#undef YmScheduler_fn_1002d8f0
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmScheduler_fn_1002d8e0(a0, a1, a2, a3, a4, a5) (XI_SP(a3) YmScheduler_fn_1002d8e0((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

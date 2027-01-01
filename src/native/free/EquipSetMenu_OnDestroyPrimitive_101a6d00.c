@@ -16,10 +16,12 @@
 extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
 #endif
-uintptr_t EquipSetMenu_OnDestroyPrimitive(struct o_101a6d00_0 *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t EquipSetMenu_OnDestroyPrimitive(struct o_101a6d00_0 *self, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -28,7 +30,7 @@ uintptr_t EquipSetMenu_OnDestroyPrimitive(struct o_101a6d00_0 *self, uintptr_t i
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uintptr_t t7;
     if (self->f_18 == 0)
     {
@@ -39,7 +41,7 @@ uintptr_t EquipSetMenu_OnDestroyPrimitive(struct o_101a6d00_0 *self, uintptr_t i
     {
         ecx = (uintptr_t)self->f_18;
         *out_edx = in_edx;
-        *out_eax = (uintptr_t)XI_CALL_AT(0, (uintptr_t)(*((struct o_101a36f0_v11 *)ecx)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101a36f0_v11 *)ecx), (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)((struct o_101a36f0_t3 *)ecx)->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101a36f0_t3 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         self->f_18 = 0;
@@ -49,7 +51,7 @@ uintptr_t EquipSetMenu_OnDestroyPrimitive(struct o_101a6d00_0 *self, uintptr_t i
     if (g_106627e8 != 0)
     {
         eax = g_106627e8;
-        *out_eax = (uintptr_t)((struct o_101a6d00_4 *)(XI_AT(-12) operator_delete(eax, out_eax, out_ecx)));
+        (XI_AT(-12) operator_delete(eax, &pnx_callee_eax, out_ecx));
         t3 = (*out_edx);
         g_106627e8 = 0u;
         edx = t3;
@@ -62,14 +64,14 @@ uintptr_t EquipSetMenu_OnDestroyPrimitive(struct o_101a6d00_0 *self, uintptr_t i
     {
         eax = self->f_1c;
         *out_edx = edx;
-        t4 = ((XI_AT(-12) menu_mcresmn_fn_101a7170(0u, (struct o_101a7170_1 *)self, 0u, eax, (*out_edx), in_esi, (struct o_101a7170_1 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+        t4 = ((XI_AT(-12) menu_mcresmn_fn_101a7170(0u, (struct o_101a7170_1 *)self, 0u, eax, (*out_edx), reg_esi, (struct o_101a7170_1 *)reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         t5 = (*out_edx);
         eax = t4;
         edx = t5;
     }
     *out_eax = eax;
     *out_edx = edx;
-    t6 = TargetMenu_SetText(-16, g_1057847c, 0u, 2u, eax, edx, 0u, out_edx);
+    t6 = ((uint32_t)TargetMenu_SetText(-16, g_1057847c, 0u, 2u, (*out_eax), (*out_edx), reg_esi, out_edx));
     t7 = (*out_edx);
     *out_edx = t7;
     return t6;
@@ -78,4 +80,4 @@ uintptr_t EquipSetMenu_OnDestroyPrimitive(struct o_101a6d00_0 *self, uintptr_t i
 #undef TargetMenu_SetText
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EquipSetMenu_OnDestroyPrimitive(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) EquipSetMenu_OnDestroyPrimitive((struct o_101a6d00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define EquipSetMenu_OnDestroyPrimitive(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) EquipSetMenu_OnDestroyPrimitive((struct o_101a6d00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

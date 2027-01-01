@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step_10108110.h"
 
-void YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(uint32_t param_1, uintptr_t *out_eax)
+void YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(uintptr_t param_1, uintptr_t *out_eax)
 {
     uint32_t iVar1;
     uint32_t iVar2;
@@ -12,7 +12,7 @@ void YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(uint
         iVar1 = g_10364880.f_0_4;
         do
         {
-            if (iVar1 == (param_1 * 0x400000))
+            if (iVar1 == ((uint32_t)param_1 * 0x400000))
             {
                 *out_eax = *(uint32_t *)&g_103648ec[(int32_t)(iVar2 * 8)];
                 return;
@@ -27,4 +27,4 @@ void YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(uint
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(a0, a1) YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step((a0), (uintptr_t *)(uintptr_t)(a1))
+#define YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(a0, a1) YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

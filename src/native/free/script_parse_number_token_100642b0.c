@@ -14,32 +14,32 @@ void script_parse_number_token(uint32_t pnx_entry, struct o_100642b0_1 *self, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = 0u;
     uint32_t af;
     uint32_t cf;
     double d9;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uint32_t edx;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t10;
     uintptr_t t11;
     uint32_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uint32_t t14;
     uintptr_t t15;
     uint32_t t16;
@@ -64,12 +64,12 @@ void script_parse_number_token(uint32_t pnx_entry, struct o_100642b0_1 *self, ui
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100642cb;
         case 2:
             eax = (*out_eax);
@@ -82,12 +82,12 @@ void script_parse_number_token(uint32_t pnx_entry, struct o_100642b0_1 *self, ui
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100642d9;
         case 3:
             eax = (*out_eax);
@@ -100,12 +100,12 @@ void script_parse_number_token(uint32_t pnx_entry, struct o_100642b0_1 *self, ui
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100642ef;
         case 4:
             eax = (*out_eax);
@@ -118,12 +118,12 @@ void script_parse_number_token(uint32_t pnx_entry, struct o_100642b0_1 *self, ui
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100642fb;
         case 5:
             eax = (*out_eax);
@@ -137,12 +137,12 @@ void script_parse_number_token(uint32_t pnx_entry, struct o_100642b0_1 *self, ui
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064313;
         case 6:
             eax = (*out_eax);
@@ -156,12 +156,12 @@ void script_parse_number_token(uint32_t pnx_entry, struct o_100642b0_1 *self, ui
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064335;
         case 7:
             eax = (*out_eax);
@@ -175,12 +175,12 @@ void script_parse_number_token(uint32_t pnx_entry, struct o_100642b0_1 *self, ui
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1006433b;
         case 8:
             eax = (*out_eax);
@@ -194,12 +194,12 @@ void script_parse_number_token(uint32_t pnx_entry, struct o_100642b0_1 *self, ui
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064345;
         case 9:
             ecx = (*out_ecx);
@@ -212,12 +212,12 @@ void script_parse_number_token(uint32_t pnx_entry, struct o_100642b0_1 *self, ui
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064352;
         case 10:
             eax = (*out_eax);
@@ -230,19 +230,18 @@ void script_parse_number_token(uint32_t pnx_entry, struct o_100642b0_1 *self, ui
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10064355;
         default:
             break;
     }
-E_100642b0:;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-20) script_define_set_name((struct o_10064360_0 *)self, arg1, in_df, edi, 0u)), 0u));
+    t1 = (XI_AT(-20) script_define_set_name((struct o_10064360_0 *)self, arg1, in_df, (*out_edi), (*out_esi)));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (arg2 == 0)
@@ -254,8 +253,11 @@ E_100642b0:;
     edx = t3;
 E_100642cb:;
     *out_ecx = ecx;
-    *out_edx = (uint32_t)edx;
-    t4 = (script_eval_logical_expression_shared_step_c(arg2, out_eax), (*out_eax));
+    *out_edx = edx;
+    {
+        pnx_callee_eax = eax;
+        t4 = (script_eval_logical_expression_shared_step_c(arg2, &pnx_callee_eax), pnx_callee_eax);
+    }
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     if (((uint8_t)t4) == 0u)
@@ -271,10 +273,14 @@ E_100642cb:;
 E_100642d9:;
     *out_eax = eax;
     *out_edx = edx;
-    t7 = (uint32_t)(XI_AT(-20) fn_10313922((void *)ecx, (struct x_menu_conf1 *)arg2, 0u, 0u, edi, edx, 0u, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx));
+    t7 = (uint32_t)(XI_AT(-20) fn_10313922((void *)ecx, (struct x_menu_conf1 *)arg2, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx, out_edx));
     t8 = (uint32_t)(*out_edx);
     d9 = xi_fpop(pnx_st, pnx_top);
-    *out_eax = (uint32_t)((uint32_t)((XI_AT(-24) script_define_set_name_wrapper(self, arg1, cow_f2bits((double)((float)d9)), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u));
+    {
+        pnx_callee_eax = (*out_eax);
+        pnx_callee_esi = (*out_esi);
+        ((XI_AT(-24) script_define_set_name_wrapper(self, arg1, cow_f2bits((double)((float)d9)), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    }
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -282,8 +288,11 @@ E_100642d9:;
 L_100642ef:;
 E_100642ef:;
     *out_ecx = ecx;
-    *out_edx = (uint32_t)edx;
-    t10 = (script_eval_logical_expression_shared_step_b(arg2, out_eax), (uint32_t)(*out_eax));
+    *out_edx = edx;
+    {
+        pnx_callee_eax = eax;
+        t10 = (script_eval_logical_expression_shared_step_b(arg2, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
     t11 = (*out_ecx);
     t12 = (uint32_t)(*out_edx);
     if (((uint8_t)t10) == 0u)
@@ -298,10 +307,14 @@ E_100642ef:;
 E_100642fb:;
     *out_ebx = (uintptr_t)self;
     *out_eax = eax;
-    *out_edx = (uint32_t)edx;
-    t13 = (uint32_t)(XI_AT(-20) fn_100644a0(arg2, eax, out_ecx, out_edx));
+    *out_edx = edx;
+    t13 = (XI_AT(-20) fn_100644a0(arg2, (*out_eax), out_ecx, out_edx));
     t14 = (uint32_t)(*out_edx);
-    *out_eax = (uint32_t)((uint32_t)((XI_AT(-24) script_define_set_int(self, arg1, t13, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u));
+    {
+        pnx_callee_eax = (*out_eax);
+        pnx_callee_esi = (*out_esi);
+        ((XI_AT(-24) script_define_set_int(self, arg1, t13, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    }
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -339,7 +352,13 @@ E_10064313:;
         }
     }
     *out_eax = (uint32_t)eax;
-    t15 = (XI_AT(-20) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), out_eax, out_ecx, out_edx));
+    {
+        l_c.f_0 = in_edi;
+        l_8.f_0 = in_esi;
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        *out_edx = edx;
+        t15 = (XI_AT(-20) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), &pnx_callee_eax, out_ecx, out_edx));
+    }
     self->f_18 = t15;
     if (t15 != 0)
     {
@@ -350,7 +369,7 @@ E_10064313:;
     L_1006433b:;
     E_1006433b:;
         t16 = *((uint8_t *)ecx);
-        ((uint8_t *)ecx)[(int32_t)((uint32_t)edx)] = (uint8_t)((uint8_t)t16);
+        ((uint8_t *)ecx)[(int32_t)edx] = (uint8_t)((uint8_t)t16);
         if (((uint8_t)t16) != 0u)
         {
             eax = ((uint32_t)eax & 0xffffff00u) | t16;

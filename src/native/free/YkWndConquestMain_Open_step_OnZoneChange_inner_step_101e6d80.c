@@ -30,7 +30,7 @@ L_101e6d94:;
     }
     edx = (uint32_t)((int16_t)self->f_168);
     eax = 8u;
-    ecx = (uintptr_t)(&self->f_15c->a_1c[8]);
+    ecx = (uintptr_t)(&self->f_15c->f_11c);
     esi = self->f_15c;
 L_101e6dc2:;
     if (((uint32_t)((int16_t)((struct o_101e6d80_v4 *)ecx)->f_0->f_2)) == arg1)

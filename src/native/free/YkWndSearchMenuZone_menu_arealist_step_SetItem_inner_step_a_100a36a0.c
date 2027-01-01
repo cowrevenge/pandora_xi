@@ -3,17 +3,26 @@
 #include "YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_100a36a0.h"
 #include "YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step_10108110.h"
 
-void YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a(uint32_t arg_0x4)
+uintptr_t YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a(uintptr_t arg_0x4)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t arg = arg_0x4;
-    if (arg >= 0xCu)
+    uint32_t self = 0u;
+    uint32_t in_edx = 0u;
+    uintptr_t eax;
+    if ((uint32_t)arg_0x4 < 0xcu)
     {
-        arg = 0u;
+        eax = arg_0x4;
     }
-    arg_0x4 = arg;
-    (YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(arg, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    else
+    {
+        eax = 0u;
+    }
+    arg_0x4 = eax;
+    {
+        pnx_callee_eax = eax;
+        return (YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(arg_0x4, &pnx_callee_eax), pnx_callee_eax);
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a(a0, a1) YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a((a1))
+#define YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a(a0, a1) ((uint32_t)(uintptr_t)YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a((uintptr_t)(uintptr_t)(a1)))

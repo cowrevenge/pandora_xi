@@ -1,36 +1,64 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d9770.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d9770 */
+#define XI_TYPED
 #include "YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch_101d9770.h"
 #include "YkWndAuctionMainSubA_do_OpenSearch_101d8800.h"
-#include "YkWndSearchList_CloseSearch_1020b3a0.h"
 
-uint32_t YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edx)
+/* not converted yet: YkWndSearchList_CloseSearch */
+#ifdef XI_JUDGE32
+#include "YkWndSearchList_CloseSearch_1020b3a0.h"
+#ifdef XI_STACK
+#define YkWndSearchList_CloseSearch(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(YkWndSearchList_CloseSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#else
+#define YkWndSearchList_CloseSearch(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(YkWndSearchList_CloseSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#endif
+#else
+extern uintptr_t YkWndSearchList_CloseSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YkWndSearchList_CloseSearch(sp, ...) (YkWndSearchList_CloseSearch)(__VA_ARGS__)
+#endif
+uintptr_t YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t edx;
-    uint32_t t1;
-    ;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t edx;
+    uintptr_t t1;
     switch (pnx_entry)
     {
-    case 0x101d977cu: edx = (*out_edx); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_101d977c;
-    case 0x101d9795u: edx = (*out_edx); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_101d9795;
-    default: break;
+        case 1:
+            edx = (*out_edx);
+            in_ebx = l_4;
+            *out_ebx = l_4;
+            goto E_101d977c;
+        case 2:
+            edx = (*out_edx);
+            in_ebx = l_4;
+            *out_ebx = l_4;
+            goto E_101d9795;
+        default:
+            break;
     }
-E_101d9770:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    YkWndSearchList_CloseSearch(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), in_edx, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    ((uint32_t)YkWndSearchList_CloseSearch(-8, g_10663428, in_edx, reg_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi));
     t1 = (*out_edx);
     edx = t1;
-E_101d977c:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    YkWndAuctionMainSubA_do_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066342cu))), 2u, arg1, 0xffffffffu, arg2, in_df, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
-E_101d9795:
-    XI_GLOBAL(uint8_t, 0x106633fau) = (uint8_t)((uint8_t)(((arg2 & 0xffffff00u) | (uint8_t)-((uint8_t)arg2 != 0u)) & arg3));
-;
+E_101d977c:;
+    (XI_AT(-24) YkWndAuctionMainSubA_do_OpenSearch(0u, (struct o_101d8800_1 *)g_1066342c, 2u, arg1, 0xffffffffu, arg2, in_df, reg_ebp, (*out_ebx), reg_edi, reg_esi, &reg_ecx, out_edx));
+E_101d9795:;
+    g_106633fa = (uint8_t)((uint8_t)((((uint32_t)arg2 & 0xffffff00u) | ((uint8_t)(-(((uint8_t)arg2) != 0u)))) & (uint32_t)arg3));
     *out_ebx = in_ebx;
     return arg3;
 }
+
+#undef YkWndSearchList_CloseSearch
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a10) YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch(((a0) == 0x101d977cu ? 1u : (a0) == 0x101d9795u ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

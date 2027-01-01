@@ -4,7 +4,7 @@
 
 void D3DX_set_wraparound_pointers(uint32_t in_edi)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
@@ -24,11 +24,11 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
 
-    t1 = xi_ld32(XI_PTR(unsigned char *, in_edi) + (384));
-    t2 = xi_ld32(XI_PTR(unsigned char *, in_edi) + (276));
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, in_edi) + (32)) > 0)
+    t1 = xi_ld32(XI_PTR(unsigned char *, in_edi + 0x180u));
+    t2 = xi_ld32(XI_PTR(unsigned char *, in_edi + 0x114u));
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, in_edi + 0x20u)) > 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, in_edi) + (196));
+        eax = xi_ld32(XI_PTR(unsigned char *, in_edi + 0xc4u));
         ecx = t1;
         esi = t2;
         loc_20 = t1;
@@ -37,13 +37,13 @@ uint32_t eax;
         loc_c = 0u;
         loc_14 = eax + 0xcu;
 L_10302b21: ;
-        t3 = xi_divs(xi_ld32(XI_PTR(unsigned char *, ebx) + (24)) * xi_ld32(XI_PTR(unsigned char *, ebx) + (0)), xi_ld32(XI_PTR(unsigned char *, in_edi) + (276)));
-        t4 = xi_mods(xi_ld32(XI_PTR(unsigned char *, ebx) + (24)) * xi_ld32(XI_PTR(unsigned char *, ebx) + (0)), xi_ld32(XI_PTR(unsigned char *, in_edi) + (276)));
-        t5 = xi_ld32(XI_PTR(unsigned char *, loc_c * 4u + xi_ld32(XI_PTR(unsigned char *, ecx) + (56))));
+        t3 = xi_divs(xi_ld32(XI_PTR(unsigned char *, ebx + 0x18u)) * xi_ld32(XI_PTR(unsigned char *, ebx)), xi_ld32(XI_PTR(unsigned char *, in_edi + 0x114u)));
+        t4 = xi_mods(xi_ld32(XI_PTR(unsigned char *, ebx + 0x18u)) * xi_ld32(XI_PTR(unsigned char *, ebx)), xi_ld32(XI_PTR(unsigned char *, in_edi + 0x114u)));
+        t5 = xi_ld32(XI_PTR(unsigned char *, loc_c * 4u + xi_ld32(XI_PTR(unsigned char *, ecx + 0x38u))));
         if ((int32_t)t3 > 0)
         {
             eax = t3;
-            edx = xi_ld32(XI_PTR(unsigned char *, loc_c * 4u + xi_ld32(XI_PTR(unsigned char *, ecx) + (60))));
+            edx = xi_ld32(XI_PTR(unsigned char *, loc_c * 4u + xi_ld32(XI_PTR(unsigned char *, ecx + 0x3cu))));
             loc_10 = t3;
             loc_18 = t5;
             ecx = edx - (eax << 2u);
@@ -54,10 +54,10 @@ L_10302b21: ;
 L_10302b73: ;
             t6 = xi_ld32(XI_PTR(unsigned char *, eax + esi));
             xi_st32(XI_PTR(unsigned char *, ecx + esi), (uint32_t)(t6));
-            xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
+            xi_st32(XI_PTR(unsigned char *, ecx), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax))));
             t7 = xi_ld32(XI_PTR(unsigned char *, esi + loc_8));
             xi_st32(XI_PTR(unsigned char *, ebx + esi), (uint32_t)(t7));
-            xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, loc_8) + (0))));
+            xi_st32(XI_PTR(unsigned char *, ebx), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, loc_8))));
             if (loc_10 != 1u)
             {
                 eax = eax + 4u;
@@ -71,7 +71,7 @@ L_10302b73: ;
             ebx = loc_14;
             esi = loc_1c;
         }
-        if ((int32_t)(loc_c + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, in_edi) + (32)))
+        if ((int32_t)(loc_c + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, in_edi + 0x20u)))
         {
             loc_c = loc_c + 1u;
             loc_14 = ebx + 0x54u;

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FFMsg_MsgOperation_ctor(struct o_100f29e0_0 *param_1);
+uintptr_t FFMsg_MsgOperation_ctor(struct o_100f29e0_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FFMsg_MsgOperation_ctor(a0) FFMsg_MsgOperation_ctor((struct o_100f29e0_0 *)(uintptr_t)(a0))
+#define FFMsg_MsgOperation_ctor(a0) ((uint32_t)(uintptr_t)FFMsg_MsgOperation_ctor((struct o_100f29e0_0 *)(uintptr_t)(a0)))
 #endif

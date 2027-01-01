@@ -14,31 +14,31 @@
 extern uintptr_t sqmoMayaChannelLoad_float_math_large_routine(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqmoMayaChannelLoad_float_math_large_routine(sp, ...) (sqmoMayaChannelLoad_float_math_large_routine)(__VA_ARGS__)
 #endif
-uint32_t sqmoMayaChannelDestroy_do_memmove_do_game_in_file_sqStructArray_e_wrapper_shared_step_inner_step(uintptr_t arg1, struct o_102a4f60_1 *arg2, uint32_t in_ebp, uint32_t in_fswx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t sqmoMayaChannelDestroy_do_memmove_do_game_in_file_sqStructArray_e_wrapper_shared_step_inner_step(uintptr_t arg1, struct o_102a4f60_1 *arg2, uintptr_t in_ebp, uint32_t in_fswx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_68 (*(uintptr_t *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(uintptr_t *)(uintptr_t)(xi_my + (-100)))
+#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
 #define l_60 (*(double *)(uintptr_t)(xi_my + (-96)))
 #define l_58 (*(double *)(uintptr_t)(xi_my + (-88)))
 #define l_50 (*(double *)(uintptr_t)(xi_my + (-80)))
 #define l_48 (*(double *)(uintptr_t)(xi_my + (-72)))
-#define l_40 (*(struct o_n18678 *)(uintptr_t)(xi_my + (-64)))
-#define l_28 (*(struct o_n18679 *)(uintptr_t)(xi_my + (-40)))
+#define l_40 (*(struct o_n18807 *)(uintptr_t)(xi_my + (-64)))
+#define l_28 (*(struct o_n18808 *)(uintptr_t)(xi_my + (-40)))
 #define l_8 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_68;
-    uintptr_t l_64;
+    struct o_10010020_4 l_68;
+    struct o_10010020_4 l_64;
     double l_60;
     double l_58;
     double l_50;
     double l_48;
-    struct o_n18678 l_40;
-    struct o_n18679 l_28;
+    struct o_n18807 l_40;
+    struct o_n18808 l_28;
     struct x_YmMcb l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -61,7 +61,7 @@ uint32_t sqmoMayaChannelDestroy_do_memmove_do_game_in_file_sqStructArray_e_wrapp
     uintptr_t edx;
     uintptr_t t9;
     void *sp1 = (void *)(&l_8);
-    l_4 = in_ebp;
+    l_4.f_0 = in_ebp;
     if (((struct o_102a4f60_0 *)arg1)->f_14 != 5u)
     {
         goto L_102a4f79;
@@ -75,10 +75,10 @@ L_102a4f79:;
     l_50 = (double)d2;
     d3 = (double)((struct o_102a4f60_0 *)arg1)->f_2c;
     l_60 = (double)d3;
-    l_64 = (uintptr_t)(&l_40);
+    l_64.f_0 = (uintptr_t)(&l_40);
     d4 = (double)arg2->f_24;
     l_48 = (double)d4;
-    l_68 = (uintptr_t)(&l_28);
+    l_68.f_0 = (uintptr_t)(&l_28);
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_102a4f60_0 *)arg1)->f_0) + ((double)((struct o_102a4f60_0 *)arg1)->f_0)) + ((double)((struct o_102a4f60_0 *)arg1)->f_28)) - xi_fr(pnx_fcw, ((double)arg2->f_0) + ((double)arg2->f_0))) + ((double)arg2->f_20));
     *((double *)&l_28.p_18) = (double)d5;
     d6 = (double)((struct o_102a4f60_0 *)arg1)->f_28;
@@ -122,7 +122,7 @@ L_102a5026:;
     d13 = l_58;
     d14 = l_50;
     d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, l_50 * g_10340b30) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, d12 + d12) + xi_fr(pnx_fcw, l_58 * g_10340b30))) - l_48) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 + d13) + l_60) - xi_fr(pnx_fcw, d14 + d14)) + l_48) * l_40.a_0[(int32_t)ecx]));
-    *out_ebp = l_4;
+    *out_ebp = l_4.f_0;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, l_40.a_0[(int32_t)ecx] * xi_fr(pnx_fcw, xi_fr(pnx_fcw, d15 * l_40.a_0[(int32_t)ecx]) + l_60)) + l_58));
     return eax;
     return eax;
@@ -141,4 +141,4 @@ L_102a5026:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoMayaChannelDestroy_do_memmove_do_game_in_file_sqStructArray_e_wrapper_shared_step_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a4) sqmoMayaChannelDestroy_do_memmove_do_game_in_file_sqStructArray_e_wrapper_shared_step_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_102a4f60_1 *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define sqmoMayaChannelDestroy_do_memmove_do_game_in_file_sqStructArray_e_wrapper_shared_step_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a4) sqmoMayaChannelDestroy_do_memmove_do_game_in_file_sqStructArray_e_wrapper_shared_step_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_102a4f60_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

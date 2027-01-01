@@ -4,7 +4,7 @@
 
 void FurnitureLocatedInfo_get_item_id(struct x_YkFurniture *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)param_1->fp->f_6_2;
+    *out_eax = (uint32_t)param_1->fp->f_6;
     return;
 }
 

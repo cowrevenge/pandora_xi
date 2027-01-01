@@ -3,20 +3,20 @@
 #include "FDtQuestionNode_wraps_free_10112240.h"
 #include "operator_delete_10311bf0.h"
 
-uintptr_t FDtQuestionNode_wraps_free(uint32_t pnx_entry, struct o_1006ae30_v97 *self, uint32_t arg1, uint32_t in_edx, uintptr_t in_esi, struct o_1006ae30_v97 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t FDtQuestionNode_wraps_free(uint32_t pnx_entry, struct o_1006ae30_v97 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t in_esi, struct o_1006ae30_v97 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -26,49 +26,49 @@ uintptr_t FDtQuestionNode_wraps_free(uint32_t pnx_entry, struct o_1006ae30_v97 *
         case 1:
             eax = (*out_eax);
             self = ((struct o_1006ae30_v97 *)(*out_ecx));
-            in_edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_edx = (*out_edx);
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10112249;
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1006ae30_v97 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10112252;
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1006ae30_v97 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1011225f;
         case 4:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1006ae30_v97 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10112266;
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1006ae30_v97 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1011226d;
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1006ae30_v97 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10112276;
         default:
             break;
@@ -85,7 +85,7 @@ E_10112240:;
     E_10112249:;
         *out_eax = eax;
         t1 = (uint32_t)(XI_AT(-12) operator_delete(eax, out_eax, out_ecx));
-        t2 = (uint32_t)(*out_edx);
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
@@ -123,4 +123,4 @@ E_10112276:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtQuestionNode_wraps_free(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) FDtQuestionNode_wraps_free(((a0) == 0x10112249u ? 1u : (a0) == 0x10112252u ? 2u : (a0) == 0x1011225fu ? 3u : (a0) == 0x10112266u ? 4u : (a0) == 0x1011226du ? 5u : (a0) == 0x10112276u ? 6u : 0u), (struct o_1006ae30_v97 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_1006ae30_v97 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define FDtQuestionNode_wraps_free(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) FDtQuestionNode_wraps_free(((a0) == 0x10112249u ? 1u : (a0) == 0x10112252u ? 2u : (a0) == 0x1011225fu ? 3u : (a0) == 0x10112266u ? 4u : (a0) == 0x1011226du ? 5u : (a0) == 0x10112276u ? 6u : 0u), (struct o_1006ae30_v97 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_1006ae30_v97 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

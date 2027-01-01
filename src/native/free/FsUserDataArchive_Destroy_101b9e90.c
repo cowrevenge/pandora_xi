@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsUserDataArchive_Destroy_101b9e90.h"
 
-void FsUserDataArchive_Destroy(uint32_t pnx_entry, uint32_t **arg1)
+void FsUserDataArchive_Destroy(uint32_t pnx_entry, struct o_100108b0_v278 *arg1)
 {
     XI_ENTER
     switch (pnx_entry)
@@ -18,14 +18,13 @@ void FsUserDataArchive_Destroy(uint32_t pnx_entry, uint32_t **arg1)
         default:
             break;
     }
-E_101b9e90:;
     if ((uintptr_t)arg1 == g_10662db4)
     {
     E_101b9e9d:;
         if (arg1 != 0)
         {
         E_101b9ea1:;
-            XI_CALL_AT(0, (uintptr_t)(*(*arg1)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)1u);
+            XI_CALL_AT(0, (uintptr_t)arg1->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 1u, (uintptr_t)1u);
         }
     E_101b9ea7:;
         g_10662db4 = 0u;
@@ -35,4 +34,4 @@ E_101b9eb1:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsUserDataArchive_Destroy(a0, a1, a2) (XI_SP(a2) FsUserDataArchive_Destroy(((a0) == 0x101b9e9du ? 1u : (a0) == 0x101b9ea1u ? 2u : (a0) == 0x101b9ea7u ? 3u : (a0) == 0x101b9eb1u ? 4u : 0u), (uint32_t **)(uintptr_t)(a1)))
+#define FsUserDataArchive_Destroy(a0, a1, a2) (XI_SP(a2) FsUserDataArchive_Destroy(((a0) == 0x101b9e9du ? 1u : (a0) == 0x101b9ea1u ? 2u : (a0) == 0x101b9ea7u ? 3u : (a0) == 0x101b9eb1u ? 4u : 0u), (struct o_100108b0_v278 *)(uintptr_t)(a1)))

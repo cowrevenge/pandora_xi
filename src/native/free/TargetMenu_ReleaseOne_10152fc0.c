@@ -18,10 +18,10 @@ void TargetMenu_ReleaseOne(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    if ((&g_10578498.a_68[0].f_48)[(int32_t)param_1] != 0)
+    if (g_10578548[(int32_t)param_1] != 0)
     {
         ((uint32_t)fn_10312eed(-12, (*out_ecx), (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx));
-        (&g_10578498.a_68[0].f_48)[(int32_t)param_1] = 0;
+        g_10578548[(int32_t)param_1] = 0;
     }
     *out_eax = 1;
     return;

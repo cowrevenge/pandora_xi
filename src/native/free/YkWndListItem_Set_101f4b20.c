@@ -32,7 +32,7 @@ uintptr_t YkWndListItem_Set(struct o_101f4b20_0 *self, uintptr_t arg4, uintptr_t
                     self->a_0[(int32_t)((uint32_t)arg1)] = (uint8_t)((uint8_t)arg2);
                     self->a_28[(int32_t)((uint32_t)arg1)] = arg3;
                     self->a_8[(int32_t)((uint32_t)arg1)] = arg4;
-                    self->f_50_1 = (uint8_t)0u;
+                    self->f_50 = (uint8_t)0u;
                     edx = arg4;
                 }
             }

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBasePin_ConnectedTo_10262ca0.h"
 
-uint32_t CBasePin_ConnectedTo(struct o_10262ca0_0 *arg1, uintptr_t *arg2, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t CBasePin_ConnectedTo(struct o_10262ca0_0 *arg1, struct o_10010020_4 *arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     struct o_1000be50_v51 **eax;
@@ -17,7 +17,7 @@ uint32_t CBasePin_ConnectedTo(struct o_10262ca0_0 *arg1, uintptr_t *arg2, uint32
 L_10262cb0:;
     t1 = arg1->f_c;
     t2 = (uintptr_t)arg1->f_c;
-    *arg2 = (uintptr_t)t1;
+    arg2->f_0 = (uintptr_t)t1;
     if (t2 == 0)
     {
         goto L_10262cc8;
@@ -33,4 +33,4 @@ L_10262cc8:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_ConnectedTo(a0, a1, a2, a3, a4) (XI_SP(a3) CBasePin_ConnectedTo((struct o_10262ca0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define CBasePin_ConnectedTo(a0, a1, a2, a3, a4) (XI_SP(a3) CBasePin_ConnectedTo((struct o_10262ca0_0 *)(uintptr_t)(a0), (struct o_10010020_4 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

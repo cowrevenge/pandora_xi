@@ -1,16 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100467d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100467d0 */
+#define XI_TYPED
 #include "YmElem_YmElem_forward_a_100467d0.h"
 #include "CMoDistModelElem_forward_indirect_forward_helper_shared_step_1006adc0.h"
 
-uint32_t YmElem_YmElem_forward_a(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
+uintptr_t YmElem_YmElem_forward_a(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-;
-
-    CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, XI_CAST(unsigned char *, 0x1047bbe8u), in_esi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi); return pnx_callee_eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edx = in_edx;
+    uintptr_t reg_esi = in_esi;
+    {
+        reg_edx = in_edx;
+        return ((XI_AT(0) CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, (struct o_1006adc0_1 *)(&g_1047bbe8), reg_esi, (struct o_1006adc0_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx, &pnx_callee_esi)), pnx_callee_eax);
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmElem_YmElem_forward_a(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a3) YmElem_YmElem_forward_a((a0), (a1), (a2))))

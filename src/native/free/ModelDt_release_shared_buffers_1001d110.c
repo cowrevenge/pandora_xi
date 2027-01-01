@@ -6,7 +6,7 @@ void ModelDt_release_shared_buffers(uint32_t in_eax, uintptr_t *out_ecx, uintptr
 {
     if (g_10456d50.f_0 != 0)
     {
-        XI_CALL((uintptr_t)(*((struct o_n17337 **)g_10456d50.f_0))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_eax);
+        XI_CALL((uintptr_t)(*((struct o_1000c7c0_v37 **)g_10456d50.f_0))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_eax);
         g_10456d50.f_0 = 0x0;
     }
     if (g_10456d54 != 0)

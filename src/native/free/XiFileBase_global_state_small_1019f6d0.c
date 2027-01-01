@@ -3,19 +3,21 @@
 #include "XiFileBase_global_state_small_1019f6d0.h"
 #include "XiFileBase_dtor_101be440.h"
 
-void XiFileBase_global_state_small(uintptr_t self, uint32_t in_eax, uint32_t in_edx)
+uint32_t XiFileBase_global_state_small(uintptr_t self, uint32_t in_eax, uint32_t in_edx)
 {
     uint32_t ecx;
     if (g_10662790 & 1u)
     {
         goto L_1019f6ee;
     }
-    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | g_10662790));
+    ecx = ((uint32_t)self & 0xffffff00u) | g_10662790;
     g_10662790 = (uint8_t)((uint8_t)(ecx | 1u));
-    XiFileBase_dtor((uintptr_t *)(&g_1066278c));
-    return;
+    {
+        XiFileBase_dtor((struct o_10002780_0 *)(&g_1066278c));
+        return 0u;
+    }
 L_1019f6ee:;
-    return;
+    return (in_eax & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

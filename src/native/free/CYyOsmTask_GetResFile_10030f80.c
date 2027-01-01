@@ -4,21 +4,21 @@
 
 uint32_t CYyOsmTask_GetResFile(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
 {
-uint32_t eax = 0u;
+    uint32_t eax;
     uint32_t edx;
 
-    if ((int32_t)xi_ld32(self + (16)) <= 0)
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)) <= 0)
     {
         eax = 0u;
-        edx = xi_ld32(self + (16));
+        edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u));
     }
     else
     {
         eax = 0u;
         edx = 0u;
 L_10030f91: ;
-        xi_st32(XI_PTR(unsigned char *, edx + xi_ld32(self + (4)) + 0x1cu), (uint32_t)(arg1));
-        if ((int32_t)(eax + 1u) < (int32_t)xi_ld32(self + (16)))
+        xi_st32(XI_PTR(unsigned char *, edx + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) + 0x1cu), (uint32_t)(arg1));
+        if ((int32_t)(eax + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)))
         {
             eax = eax + 1u;
             edx = edx + 0x20u;
@@ -28,5 +28,5 @@ L_10030f91: ;
         edx = edx + 0x20u;
     }
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }

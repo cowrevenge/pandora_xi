@@ -19,13 +19,38 @@ void menu_query_fn_1014e3e0(struct o_1014e3e0_0 *param_1, uintptr_t param_2, uin
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = menu_query_fn_1014e300(-8, (uintptr_t)param_1, 0u, param_2, 0u, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-    if (((int16_t)param_1->f_54a) != 0)
+    uintptr_t reg_edi = 0u;
+    uintptr_t eax;
+    uintptr_t v_edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    struct o_100013c0_v172 *t5;
+    uintptr_t t6;
+    uint32_t t7;
+    t1 = menu_query_fn_1014e300(-8, (uintptr_t)param_1, reg_edi, param_2, (*out_esi), &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t2 = (*out_edx);
+    eax = t1;
+    v_edx = t2;
+    t3 = param_1->f_54a;
+    if (((uint16_t)t3) != 0u)
     {
-        XI_CALL_AT(0, (uintptr_t)param_1->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)5u, (uintptr_t)((uint32_t)((uint32_t)(((((uint32_t)param_1->f_8->f_4c) & 0xffffu) << 16) | ((uint32_t)(*out_edx) & 0xffffu)))));
+        t4 = ((uint32_t)v_edx & 0xffff0000u) | param_1->f_8->f_4c;
+        *out_eax = (uintptr_t)param_1->f_0;
+        *out_edx = t4;
+        t5 = param_1->f_0;
+        t6 = XI_CALL_AT(-4, (uintptr_t)t5->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)param_1, (uintptr_t)0u, 2u, (uintptr_t)5u, (uintptr_t)t4);
+        t7 = (uint32_t)(*out_edx);
+        eax = t6;
+        v_edx = t7;
     }
-    return;
+    *out_esi = in_esi;
+    *out_edx = v_edx;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
 
 #undef menu_query_fn_1014e300

@@ -2,18 +2,16 @@
 #define XI_TYPED
 #include "gpBazaarGetTax_100fd710.h"
 
-uintptr_t gpBazaarGetTax(uintptr_t arg1, uintptr_t arg2, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t arg_0xc)
+uint32_t gpBazaarGetTax(uintptr_t arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t arg_0xc)
 {
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uint32_t l_14;
-    struct o_n18178 l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
-    uintptr_t a_c;
-    a_c = arg_0xc;
+    struct o_10010020_4 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct o_n18121 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
     uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
@@ -27,7 +25,7 @@ uintptr_t gpBazaarGetTax(uintptr_t arg1, uintptr_t arg2, uint32_t in_ebp, uintpt
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    l_14 = in_ebp;
+    l_14.f_0 = in_ebp;
     if (((uint16_t)arg_0xc) == 0u)
     {
         goto L_100fd80d;
@@ -37,25 +35,25 @@ uintptr_t gpBazaarGetTax(uintptr_t arg1, uintptr_t arg2, uint32_t in_ebp, uintpt
     {
         goto L_100fd80d;
     }
-    l_18 = in_ebx;
+    l_18.f_0 = in_ebx;
     l_10.f_0_4 = 0u;
-    l_1c = in_esi;
-    l_c = 0u;
-    l_8 = 0u;
-    l_20 = in_edi;
-    l_4 = 0u;
+    l_1c.f_0 = in_esi;
+    l_c.f_0 = 0u;
+    l_8.f_0 = 0u;
+    l_20.f_0 = in_edi;
+    l_4.f_0 = 0u;
     if (((uint16_t)eax) != 0u)
     {
         eax = (uint16_t)eax;
         ecx = 3u;
         edi = (uintptr_t)(&l_10);
     L_100fd752:;
-        a_c = (uint32_t)((uint32_t)ecx - 1u);
-        if (((int32_t)ecx) <= 0)
+        arg_0xc = ((uint32_t)ecx) - 1u;
+        if (((int32_t)((uint32_t)ecx)) <= 0)
         {
             goto L_100fd7ab;
         }
-        ecx = (uint32_t)ecx - 1u;
+        ecx = ((uint32_t)ecx) - 1u;
         t1 = xi_divu((uint32_t)eax, 0x64u);
         t2 = xi_modu((uint32_t)eax, 0x64u);
         if (t2 == 0u)
@@ -92,7 +90,7 @@ uintptr_t gpBazaarGetTax(uintptr_t arg1, uintptr_t arg2, uint32_t in_ebp, uintpt
                     ecx = (uintptr_t)(((uint8_t *)ecx) + (1));
                     goto L_100fd77b;
                 }
-                ecx = a_c;
+                ecx = (uint32_t)arg_0xc;
             }
         }
         if (esi != 0u)
@@ -141,8 +139,7 @@ L_100fd7e0:;
     return (uint32_t)eax;
 L_100fd80d:;
     return 0u;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gpBazaarGetTax(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)gpBazaarGetTax((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7)))
+#define gpBazaarGetTax(a0, a1, a2, a3, a4, a5, a6, a7) gpBazaarGetTax((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7))

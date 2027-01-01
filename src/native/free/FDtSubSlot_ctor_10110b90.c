@@ -19,7 +19,7 @@ void FDtSubSlot_ctor(struct o_10110b90_0 *param_1, struct o_10110b90_1 *param_2,
     *out_eax = (FDtObject_ctor((struct o_10112550_0 *)param_1, 0, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     *out_eax = (GNString_fn_10109110((uintptr_t)(&param_1->a_c[0]), out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     param_1->f_0 = (uintptr_t)c_10332ec4;
-    *out_eax = (XI_AT(-12) FDtSubSlot_FDtSubSlot_assign((struct o_10110bf0_0 *)param_1, (struct o_10110bf0_1 *)param_2, (uint32_t)(*out_edx), out_edx));
+    *out_eax = (XI_AT(-12) FDtSubSlot_FDtSubSlot_assign((struct o_10110bf0_0 *)param_1, (struct o_10110bf0_1 *)param_2, (*out_edx), out_edx));
     *out_eax = (uintptr_t)param_1;
     return;
 }

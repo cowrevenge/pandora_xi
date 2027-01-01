@@ -3,7 +3,7 @@
 #include "exception_dtor_10327511.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t exception_dtor(struct o_10265a10_0 *self, uintptr_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t exception_dtor(struct o_100c31f0_0 *self, uintptr_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -21,4 +21,4 @@ uint32_t exception_dtor(struct o_10265a10_0 *self, uintptr_t ecx, uintptr_t *out
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define exception_dtor(a0, a1, a2, a3, a4, a5) (XI_SP(a2) exception_dtor((struct o_10265a10_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define exception_dtor(a0, a1, a2, a3, a4, a5) (XI_SP(a2) exception_dtor((struct o_100c31f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

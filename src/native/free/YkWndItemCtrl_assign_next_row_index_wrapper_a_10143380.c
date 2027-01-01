@@ -19,7 +19,7 @@ uintptr_t YkWndItemCtrl_assign_next_row_index_wrapper_a(uint32_t arg2, uint32_t 
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -33,7 +33,7 @@ uintptr_t YkWndItemCtrl_assign_next_row_index_wrapper_a(uint32_t arg2, uint32_t 
     else
     {
         *out_edx = in_edx;
-        (YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step(-4, (uintptr_t)((void *)(*out_ecx)), edx, out_ecx, out_edx), 0u);
+        YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step(-4, (uintptr_t)((void *)(*out_ecx)), (*out_edx), out_ecx, out_edx);
         t1 = (*out_edx);
         t2 = g_10578294;
         g_1037148c.f_0_2 = (uint16_t)0xffffu;

@@ -4,17 +4,17 @@
 
 uint32_t script_bit_math_small(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
     uint32_t esi;
 
-    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0)) == 0u)
+    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)))) == 0u)
     {
         edx = 0u;
         goto L_10067b5d;
     }
-    eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0));
-    esi = xi_ld32(self + (4));
+    eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u))));
+    esi = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
     edx = 0u;
 L_10067b50: ;
     if ((uint8_t)eax == (uint8_t)arg1) goto L_10067b63;
@@ -31,5 +31,4 @@ L_10067b5d: ;
 L_10067b63: ;
     *out_edx = edx;
     return edx + esi;
-    return eax;
 }

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "recv_0x077_entity_vis_inner_step_10087ae0.h"
 
-void recv_0x077_entity_vis_inner_step(struct o_10001e70_v183 *arg1, uint32_t in_df)
+void recv_0x077_entity_vis_inner_step(struct o_10001e70_v187 *arg1, uint32_t in_df)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -13,7 +13,7 @@ void recv_0x077_entity_vis_inner_step(struct o_10001e70_v183 *arg1, uint32_t in_
     ecx = 0x20u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -23,4 +23,4 @@ void recv_0x077_entity_vis_inner_step(struct o_10001e70_v183 *arg1, uint32_t in_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x077_entity_vis_inner_step(a0, a1) recv_0x077_entity_vis_inner_step((struct o_10001e70_v183 *)(uintptr_t)(a0), (a1))
+#define recv_0x077_entity_vis_inner_step(a0, a1) recv_0x077_entity_vis_inner_step((struct o_10001e70_v187 *)(uintptr_t)(a0), (a1))

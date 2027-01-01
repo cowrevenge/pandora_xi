@@ -6,10 +6,9 @@
 uint32_t YkWndMessage_OnKeyDown_step_gcPMsgReplyFriendAcceptAndRequest4(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg3, uint32_t pnx_sp0_src)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
-uint32_t ecx;
+    uint32_t ecx;
     uint32_t t1;
-;
+
     if ((XI_GLOBAL(uint32_t, 0x104df908u)) != 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x104df908u));
@@ -27,8 +26,6 @@ L_100f7350: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
     t1 = gcPMsgReplyFriendAcceptAndRequest4(XI_CAST(unsigned char *, ecx), arg5, arg6, 0x103d3c84u, arg7, 0x103d3c84u, arg8, arg9, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, arg4, (pnx_sp0_src - 0x2cu));
     return t1;
-    return 0u;
 }

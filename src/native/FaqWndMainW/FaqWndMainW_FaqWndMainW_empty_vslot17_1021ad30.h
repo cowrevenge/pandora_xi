@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FaqWndMainW_FaqWndMainW_empty_vslot17(void);
+uint32_t FaqWndMainW_FaqWndMainW_empty_vslot17(uint32_t in_eax);

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void nt_queue_peek_head(struct o_1026bdf0_0 *arg1);
+uintptr_t nt_queue_peek_head(struct o_1026bdf0_0 *arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define nt_queue_peek_head(a0) nt_queue_peek_head((struct o_1026bdf0_0 *)(uintptr_t)(a0))
+#define nt_queue_peek_head(a0) ((uint32_t)(uintptr_t)nt_queue_peek_head((struct o_1026bdf0_0 *)(uintptr_t)(a0)))
 #endif

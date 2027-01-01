@@ -4,7 +4,7 @@
 
 uint32_t TargetMenu_PackString(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t *out_edx)
 {
-unsigned af;
+    unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ecx;
@@ -24,7 +24,7 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     if (arg2 > ~ecx + 4u)
     {
         ecx = ~ecx + 4u;
@@ -34,7 +34,7 @@ unsigned af;
 L_10156b71: ;
     eax = arg3;
 L_10156b7f: ;
-    t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
+    t1 = xi_ld8(XI_PTR(unsigned char *, eax));
     xi_st8(XI_PTR(unsigned char *, arg1 + eax - arg3 + 4u), (uint8_t)((uint8_t)t1));
     if ((uint8_t)t1 != 0u)
     {
@@ -42,8 +42,7 @@ L_10156b7f: ;
         ecx = (ecx & 0xffffff00u) | t1;
         goto L_10156b7f;
     }
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(arg1 + 4u));
+    xi_st32(XI_PTR(unsigned char *, arg1), (uint32_t)(arg1 + 4u));
     *out_edx = arg1 + 4u - arg3;
     return 1u;
-    return eax;
 }

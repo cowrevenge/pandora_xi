@@ -23,13 +23,13 @@ uint32_t YkWndBank_YkWndBank_on_key_page_scroll(uint32_t param, uintptr_t *out_e
     {
         return (uint32_t)(*out_eax) & 0xFFFFFF00u;
     }
-    struct o_101d1e90_v243 *obj = *(&g_10662e98.f_5d0);
-    struct o_101db690_v447 *ecx = obj->f_58;
-    uintptr_t edx = ecx->a_0[0].f_0;
-    *out_eax = (uintptr_t)obj;
+    uintptr_t obj = g_10663468;
+    uintptr_t *ecx = ((struct o_101d1e90_v242 *)obj)->f_58;
+    uintptr_t edx = *ecx;
+    *out_eax = obj;
     *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    uintptr_t target = ((struct o_101db0a0_v71 *)edx)->a_0[0].f_54;
+    uint32_t target = ((struct o_101d3bf0_t3 *)edx)->f_54;
     *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
     if ((*out_eax) == 0x11u)
     {

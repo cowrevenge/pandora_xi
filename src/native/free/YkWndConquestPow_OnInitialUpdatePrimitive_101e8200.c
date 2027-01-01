@@ -8,7 +8,7 @@ uintptr_t YkWndConquestPow_OnInitialUpdatePrimitive(uintptr_t arg2, uint32_t in_
     uint32_t ecx;
     uintptr_t edx;
     uint32_t t1;
-    *(&g_10662e98.f_7ac) = arg2;
+    g_10663644 = (struct o_101e8880_v12 *)arg2;
     if (arg2 == 0)
     {
         eax = in_eax;

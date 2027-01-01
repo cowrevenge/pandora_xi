@@ -1,78 +1,98 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eaf00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100eaf00 */
+#define XI_TYPED
 #include "game_do_ntTimeGetSec_100eaf00.h"
+#include "RecvItemTradeMyList_100eaf70.h"
+#include "cow_net_clock_seconds_100dc080.h"
 
-void game_do_ntTimeGetSec(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uintptr_t game_do_ntTimeGetSec(void *self, struct o_100eaf00_1 *arg1, struct o_100eaf00_2 *arg2, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_ecx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_edx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_esi = in_esi;
+    uint32_t in_ebp = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
     uint32_t esi;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    if (arg1 != 0u)
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    if (arg1 == 0)
     {
-        if ((xi_ld8(XI_PTR(unsigned char *, arg2) + (245)) & 0x40u) == 0u)
+        eax = in_eax;
+    }
+    else
+    {
+        t1 = arg2->f_f5;
+        if ((t1 & 0x40u) == 0u)
         {
             eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+            ecx = (uintptr_t)self;
             edx = in_edx;
         }
         else
         {
-            xi_st8(XI_PTR(unsigned char *, arg1) + (1), (uint8_t)(0u));
-            *out_ecx = (uint32_t)(uintptr_t)(self);
+            arg1->f_1 = (uint8_t)0u;
+            reg_eax = in_eax;
+            *out_ecx = (uintptr_t)self;
             *out_edx = in_edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t1 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
-            t2 = in_ecx;
-            t3 = machine_edx;
-            xi_st32(XI_PTR(unsigned char *, arg1) + (1028), (uint32_t)(t1));
-            xi_st8(XI_PTR(unsigned char *, arg1) + (0), (uint8_t)(3u));
-            eax = t1;
-            ecx = t2;
-            edx = t3;
+            t2 = cow_net_clock_seconds();
+            t3 = (*out_ecx);
+            t4 = (*out_edx);
+            eax = t2;
+            ecx = t3;
+            edx = t4;
+            arg1->f_404 = eax;
+            arg1->f_0 = (uint8_t)3u;
         }
-        if (xi_ld8(XI_PTR(unsigned char *, arg2) + (244)) == 0u)
+        if (arg2->f_f4 == 0u)
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg2) + (244));
+            eax = ((uint32_t)eax & 0xffffff00u) | arg2->f_f4;
         }
         else
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg2) + (244));
+            eax = ((uint32_t)eax & 0xffffff00u) | arg2->f_f4;
             esi = 0u;
-            edi = arg2 + 4u;
-L_100eaf3b: ;
+            edi = (uintptr_t)(&arg2->p_4);
+        L_100eaf3b:;
             *out_edi = edi;
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-            pnx_gcall(0x100eaf70u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
-            t4 = in_ecx;
-            t5 = machine_edx;
-            if ((int32_t)(esi + 1u) < (int32_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (244)))
+            RecvItemTradeMyList((struct o_100eaf70_0 *)arg1, (struct o_100eaf70_1 *)edi, (*out_edi));
+            t5 = (*out_ecx);
+            t6 = (*out_edx);
+            ecx = t5;
+            edx = t6;
+            if (((int32_t)(esi + 1u)) < ((int32_t)arg2->f_f4))
             {
-                eax = xi_ld8(XI_PTR(unsigned char *, arg2) + (244));
-                ecx = t4;
-                edx = t5;
+                eax = arg2->f_f4;
                 esi = esi + 1u;
                 edi = edi + 8u;
                 goto L_100eaf3b;
             }
-            eax = xi_ld8(XI_PTR(unsigned char *, arg2) + (244));
+            eax = arg2->f_f4;
         }
-        if ((int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (245)) < 0)
+        if (((int8_t)arg2->f_f5) >= 0)
         {
-            xi_st8(XI_PTR(unsigned char *, arg1) + (0), (uint8_t)(1u));
+            eax = (((uint32_t)eax) & 0xffffff00u) | arg2->f_f5;
+        }
+        else
+        {
+            eax = (((uint32_t)eax) & 0xffffff00u) | arg2->f_f5;
+            arg1->f_0 = (uint8_t)1u;
         }
     }
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    reg_ebp = in_ebp;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_do_ntTimeGetSec(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)game_do_ntTimeGetSec((void *)(uintptr_t)(a0), (struct o_100eaf00_1 *)(uintptr_t)(a1), (struct o_100eaf00_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

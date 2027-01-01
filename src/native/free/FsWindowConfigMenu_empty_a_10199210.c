@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsWindowConfigMenu_empty_a_10199210.h"
 
-void FsWindowConfigMenu_empty_a(void)
+uint32_t FsWindowConfigMenu_empty_a(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

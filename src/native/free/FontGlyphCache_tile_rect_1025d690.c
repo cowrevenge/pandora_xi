@@ -4,8 +4,7 @@
 
 void FontGlyphCache_tile_rect(unsigned char *self, uint32_t arg4, uint32_t arg3, uint32_t in_ebp, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -19,19 +18,20 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    t1 = xi_ld32(self + (60));
-    t2 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (2));
-    t3 = xi_ld32(self + (72));
+
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x3cu));
+    t2 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg3 + 2u));
+    t3 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x48u));
     t4 = arg_0x4;
     t5 = arg_0x8;
-    t6 = xi_ld8(XI_PTR(unsigned char *, arg3) + (3));
-    arg_0x4 = (uint32_t)(t2);
+    t6 = xi_ld8(XI_PTR(unsigned char *, arg3 + 3u));
+    arg_0x4 = t2;
     if ((int8_t)t6 > 0)
     {
         eax = t1;
         ecx = t2;
         edx = t3 + t4 * 2u + t1 * t5 * 2u;
-        arg_0x8 = (uint32_t)(eax * 2u);
+        arg_0x8 = eax * 2u;
         ebx = 0u;
         ebp = in_ebp;
         edi = arg4;
@@ -42,16 +42,16 @@ L_1025d6cd: ;
         t7 = xi_ld16(XI_PTR(unsigned char *, eax * 2u + edx));
         t8 = xi_ld8(XI_PTR(unsigned char *, eax + edi));
         xi_st16(XI_PTR(unsigned char *, eax * 2u + edx), (uint16_t)((uint16_t)((t7 & 0xfffu) ^ t8 << 0xcu)));
-        if ((int32_t)(eax + 1u) < (int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (2)))
+        if ((int32_t)(eax + 1u) < (int8_t)xi_ld8(XI_PTR(unsigned char *, arg3 + 2u)))
         {
             eax = eax + 1u;
             ebp = (t7 & 0xfffu) ^ ((ecx & 0xffff0000u) | t8) << 0xcu;
-            ecx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (2));
+            ecx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg3 + 2u));
             goto L_1025d6cd;
         }
-        ecx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (2));
+        ecx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg3 + 2u));
 L_1025d6f1: ;
-        if ((int32_t)(ebx + 1u) < (int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (3)))
+        if ((int32_t)(ebx + 1u) < (int8_t)xi_ld8(XI_PTR(unsigned char *, arg3 + 3u)))
         {
             edx = edx + arg_0x8;
             ebx = ebx + 1u;

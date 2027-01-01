@@ -4,6 +4,5 @@
 
 uint32_t quest_window_draw_text_get_global_helper(void)
 {
-    return (uint32_t)(*((uint16_t *)((unsigned char *)&g_104804d4.f_0_4 + 2)));
-    return 0u;
+    return *((uint16_t *)((unsigned char *)&g_104804d4.f_0_4 + 2));
 }

@@ -8,9 +8,9 @@ void D3DX_png_handle_IEND(uint32_t pnx_entry, void *self, struct o_102f838c_2 *a
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
@@ -25,8 +25,8 @@ void D3DX_png_handle_IEND(uint32_t pnx_entry, void *self, struct o_102f838c_2 *a
             eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102f8398;
         case 2:
             eax = (*out_eax);
@@ -37,29 +37,29 @@ void D3DX_png_handle_IEND(uint32_t pnx_entry, void *self, struct o_102f838c_2 *a
             eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102f83b0;
         case 4:
             eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102f83bb;
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102f83c8;
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102f83d4;
         default:
             break;

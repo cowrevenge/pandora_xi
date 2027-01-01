@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CXiMainToCalc_SetResult(void);
+uint32_t CXiMainToCalc_SetResult(void);

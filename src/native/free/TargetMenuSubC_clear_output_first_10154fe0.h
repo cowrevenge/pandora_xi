@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void TargetMenuSubC_clear_output_first(struct o_10154fe0_0 *param_1, uintptr_t *out_eax);
+void TargetMenuSubC_clear_output_first(struct o_10038720_v130 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TargetMenuSubC_clear_output_first(a0, a1) TargetMenuSubC_clear_output_first((struct o_10154fe0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define TargetMenuSubC_clear_output_first(a0, a1) TargetMenuSubC_clear_output_first((struct o_10038720_v130 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

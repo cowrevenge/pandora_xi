@@ -8,16 +8,16 @@ void SqmdModel_ItemKindName(uintptr_t param_1, uintptr_t *out_eax)
     switch ((uint32_t)param_1)
     {
         case 0:
-            *out_eax = (uintptr_t)(((struct o_103b3ee4 *)&g_103b3ec4.a_18[0].f_8));
+            *out_eax = (uintptr_t)(&g_103b3ee4);
             return;
         case 1:
-            *out_eax = (uintptr_t)(((struct o_103b3edc *)&g_103b3ec4.a_18[0]));
+            *out_eax = (uintptr_t)(&g_103b3edc);
             return;
         case 2:
-            *out_eax = (uintptr_t)(((struct o_103b3ed4 *)&g_103b3ec4.f_10));
+            *out_eax = (uintptr_t)(&g_103b3ed4);
             return;
         case 3:
-            *out_eax = (uintptr_t)(((struct o_103b3ecc *)&g_103b3ec4.a_0[0].f_8));
+            *out_eax = (uintptr_t)(&g_103b3ecc);
             return;
         case 4:
             *out_eax = (uintptr_t)(&g_1038a350);

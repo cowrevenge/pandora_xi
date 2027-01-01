@@ -4,16 +4,16 @@
 
 uint32_t YmSchedulerTask_YmSchedulerTask_find_effect_command(struct YmSchedulerTask *self, uint32_t arg1)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
 
-    if ((self->field_0x78) == 0u) goto L_10056e3b;
-    eax = (self->field_0x78);
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x78u)) == 0u) goto L_10056e3b;
+    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x78u));
 L_10056e1c: ;
-    if ((uint8_t)xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == arg1) goto L_10056e3d;
-    ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    edx = (uint8_t)xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+    if ((uint8_t)xi_ld32(XI_PTR(unsigned char *, eax)) == arg1) goto L_10056e3d;
+    ecx = xi_ld32(XI_PTR(unsigned char *, eax));
+    edx = (uint8_t)xi_ld32(XI_PTR(unsigned char *, eax));
     if (edx == 0u) goto L_10056e3b;
     if (eax + (ecx >> 8u & 0x1fu) * 4u != 0u)
     {
@@ -23,6 +23,5 @@ L_10056e1c: ;
 L_10056e3b: ;
     eax = 0u;
 L_10056e3d: ;
-    return eax;
     return eax;
 }

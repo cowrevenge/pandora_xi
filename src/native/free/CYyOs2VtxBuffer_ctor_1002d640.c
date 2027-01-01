@@ -19,8 +19,8 @@ void CYyOs2VtxBuffer_ctor(struct o_1002d640_0 *param_1, uintptr_t *out_eax, uint
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    CMoTask_Constructor(-4, (uintptr_t)param_1, (*out_eax), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
-    param_1->f_0 = (void *)c_1032a7b0;
+    CMoTask_Constructor(-8, (uintptr_t)param_1, (*out_eax), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
+    param_1->f_0 = (uintptr_t)c_1032a7b0;
     *out_eax = (uintptr_t)param_1;
     return;
 }

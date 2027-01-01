@@ -5,7 +5,7 @@
 void CD3DXBlt_dtor(struct o_102dd5e4_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t **ecx;
+    struct o_100013c0_v109 *ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
@@ -17,7 +17,7 @@ void CD3DXBlt_dtor(struct o_102dd5e4_0 *self, uintptr_t in_edx, uintptr_t *out_e
     {
         ecx = self->f_4;
         *out_edx = in_edx;
-        XI_CALL_AT(0, (uintptr_t)(*(*ecx)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)ecx->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t1 = (*out_edx);
         edx = t1;
     }
@@ -25,7 +25,7 @@ void CD3DXBlt_dtor(struct o_102dd5e4_0 *self, uintptr_t in_edx, uintptr_t *out_e
     {
         ecx = self->f_0;
         *out_edx = edx;
-        XI_CALL_AT(-4, (uintptr_t)(*(*ecx)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)ecx->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t2 = (*out_edx);
         edx = t2;
     }

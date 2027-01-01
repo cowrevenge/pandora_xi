@@ -1,15 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102146a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102146a0 */
+#define XI_TYPED
 #include "menu_do_doKeydown_inner_step_a_102146a0.h"
 #include "menu_do_C_10214760.h"
 
-void menu_do_doKeydown_inner_step_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src)
+void menu_do_doKeydown_inner_step_a(struct o_10214660_0 *self, uint32_t arg1, uint32_t arg2)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    t1 = xi_ld16(self + (362)) + xi_ld16(self + (364)) + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (336)) * 4u + 0xcu))) + (26)) + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (336)) * 4u + 0xcu))) + (22));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (menu_do_C((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, 0u, 0u, (pnx_sp0_src - 0x14u)), 0u);
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_100013c0_t3 l_c;
+#endif
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_edx = 0u;
+    uint32_t t1;
+    t1 = ((self->f_16a + self->f_16c) + self->a_c[(int32_t)((uint32_t)self->f_150)]->f_1a) + ((uint32_t)((int16_t)self->a_c[(int32_t)((uint32_t)self->f_150)]->f_16));
+    {
+        l_c.f_0 = arg2;
+        (XI_AT(-20) menu_do_C((struct o_10214760_0 *)self, arg1, t1, reg_eax, reg_edx));
+    }
     return;
 }
+
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_do_doKeydown_inner_step_a(a0, a1, a2, a3) (XI_SP(a3) menu_do_doKeydown_inner_step_a((struct o_10214660_0 *)(uintptr_t)(a0), (a1), (a2)))

@@ -1,17 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9480.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f9480 */
+#define XI_TYPED
 #include "gcTrackingList_100f9480.h"
 
-void gcTrackingList(uint32_t param_1, uint32_t *out_eax)
+void gcTrackingList(uint32_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    if (((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0) ||
-         (puVar1 = (uint32_t)((XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2d694 + param_1 * 0x18), (xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)) & 0xffff) != param_1)) {
-        puVar1 = (uint32_t)0x0;
-      }
-      *out_eax = (uint32_t)(puVar1); return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    if (g_104dfd98 == 0)
+    {
+        goto L_100f94a3;
+    }
+    eax = g_104dfd98;
+    if (((uint16_t)((struct o_10014220_v6 *)eax)->a_2d694[(int32_t)param_1].f_0) == param_1)
+    {
+        eax = (uintptr_t)(&((struct o_10014220_v6 *)eax)->a_2d694[(int32_t)param_1]);
+        goto L_100f94a5;
+    }
+L_100f94a3:;
+    eax = 0u;
+L_100f94a5:;
+    {
+        *out_eax = (uintptr_t)((struct o_10003710_t3 *)eax);
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcTrackingList(a0, a1) gcTrackingList((a0), (uintptr_t *)(uintptr_t)(a1))

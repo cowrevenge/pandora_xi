@@ -5,7 +5,7 @@
 void XiActor_fn_100852f0(uintptr_t in_esi, uintptr_t node, uintptr_t saved_esi, uintptr_t *out_eax, uintptr_t *out_esi)
 {
     *out_esi = (uintptr_t)g_1047d578;
-    node = (uintptr_t)((struct o_10082d70_t3 *)(*out_esi));
+    node = (uintptr_t)((struct o_10081ae0_v7 *)(*out_esi));
     while (((struct o_100852f0_v1 *)node) != 0)
     {
         uintptr_t vtable = ((struct o_100852f0_v1 *)node)->f_0;

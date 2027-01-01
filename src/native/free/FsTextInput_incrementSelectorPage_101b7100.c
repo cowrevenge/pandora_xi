@@ -4,13 +4,13 @@
 
 void FsTextInput_incrementSelectorPage(struct o_101b7100_0 *param_1)
 {
-    uint32_t iVar1;
-    iVar1 = (uint32_t)((uint32_t)(param_1->f_8c84 + 7));
-    param_1->f_ec30 = (uint32_t)((uint32_t)(param_1->f_ec30 + 1));
+    uintptr_t iVar1;
+    iVar1 = (uint32_t)((uint32_t)((uint32_t)param_1->f_8c84 + 7));
+    param_1->f_ec30 = (uint32_t)((uint32_t)((uint32_t)param_1->f_ec30 + 1));
     param_1->f_8c84 = iVar1;
     if (((int32_t)param_1->f_ec28) <= ((int32_t)iVar1))
     {
-        param_1->f_8c84 = (uint32_t)((uint32_t)(param_1->f_ec28 + (-1)));
+        param_1->f_8c84 = (uint32_t)((uint32_t)((uint32_t)param_1->f_ec28 + (-1)));
     }
     return;
 }

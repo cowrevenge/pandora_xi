@@ -4,13 +4,14 @@
 
 void XiActor_CXiActor_IsModelMissingOrSuppressed(uint32_t param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t eax;
+    uint32_t t1;
 
-    if ((xi_ld32(XI_PTR(unsigned char *, param_1) + (112)) == 0) || ((xi_ld8(XI_PTR(unsigned char *, param_1) + (136)) & 8) != 0)) {
-        *out_eax = (uint32_t)(1); return;
-      }
-      *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (112))) + (296)) >> 4 & 1); return;
-/* COW_LIFTED END */
+    if (xi_ld32(XI_PTR(unsigned char *, param_1 + 0x70u)) == 0u) goto L_1008459d;
+    eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x70u));
+    t1 = xi_ld8(XI_PTR(unsigned char *, param_1 + 0x88u));
+    if ((t1 & 8u) != 0u) goto L_1008459d;
+    { *out_eax = xi_ld32(XI_PTR(unsigned char *, eax + 0x128u)) >> 4u & 1u; return; }
+L_1008459d: ;
+    { *out_eax = 1u; return; }
 }

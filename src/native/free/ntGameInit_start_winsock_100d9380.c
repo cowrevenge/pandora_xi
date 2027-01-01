@@ -20,39 +20,111 @@ extern uintptr_t call_WSAStartup(uint32_t, uintptr_t *);
 void ntGameInit_start_winsock(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = g_1048fdfc;
-    uint32_t iVar1;
-    if (g_1048fdfc == 0)
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t in0_ecx = (uint32_t)(*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if (g_1048fdfc != 0u)
     {
-        iVar1 = ((uint32_t)call_WSAStartup(-64, 0x0u, out_eax));
-        if (iVar1 != 0)
-        {
-            *out_eax = 0xffffffff;
-            return;
-        }
-        iVar1 = (ntGameInit_start_winsock_inner_step(out_eax), (uint32_t)(*out_eax));
-        if (iVar1 != 0)
-        {
-            *out_eax = 0xffffffff;
-            return;
-        }
-        iVar1 = (NT_SYS_BASE_dtor(out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
-        if (iVar1 != 0)
-        {
-            *out_eax = 0xffffffff;
-            return;
-        }
-        iVar1 = (ntGameInit_start_winsock_return_false_helper(out_eax), (uint32_t)(*out_eax));
-        if (iVar1 != 0)
-        {
-            *out_eax = 0xffffffff;
-            return;
-        }
-        g_1048fdfc = 1;
+        goto L_100d93c7;
     }
-    *out_eax = 0;
-    return;
+    eax = g_1048fdfc;
+    *out_eax = eax;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t1 = ((uint32_t)call_WSAStartup(-64, 0x0u, &pnx_callee_eax));
+    }
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (uint32_t)(*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (eax == 0u)
+    {
+        goto L_100d9396;
+    }
+    {
+        *out_eax = 0xffffffffu;
+        return;
+    }
+L_100d9396:;
+    *out_eax = eax;
+    *out_ecx = ecx;
+    *out_edx = edx;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t4 = (ntGameInit_start_winsock_inner_step(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+    t5 = (uint32_t)(*out_ecx);
+    t6 = (uint32_t)(*out_edx);
+    eax = t4;
+    ecx = t5;
+    edx = t6;
+    if (eax == 0u)
+    {
+        goto L_100d93a3;
+    }
+    {
+        *out_eax = 0xffffffffu;
+        return;
+    }
+L_100d93a3:;
+    *out_eax = eax;
+    *out_ecx = ecx;
+    *out_edx = edx;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t7 = (NT_SYS_BASE_dtor(&pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
+    t8 = (uint32_t)(*out_ecx);
+    t9 = (uint32_t)(*out_edx);
+    eax = t7;
+    ecx = t8;
+    edx = t9;
+    if (eax == 0u)
+    {
+        goto L_100d93b0;
+    }
+    {
+        *out_eax = 0xffffffffu;
+        return;
+    }
+L_100d93b0:;
+    *out_eax = eax;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t10 = (ntGameInit_start_winsock_return_false_helper(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+    eax = t10;
+    if (eax == 0u)
+    {
+        goto L_100d93bd;
+    }
+    {
+        *out_eax = 0xffffffffu;
+        return;
+    }
+L_100d93bd:;
+    g_1048fdfc = 1u;
+L_100d93c7:;
+    {
+        *out_eax = 0u;
+        return;
+    }
 }
 
 #undef call_WSAStartup

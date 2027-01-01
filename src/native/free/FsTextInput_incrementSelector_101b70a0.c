@@ -1,15 +1,19 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b70a0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b70a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextInput_incrementSelector_101b70a0.h"
 
-void FsTextInput_incrementSelector(struct o_101b70a0_0 *param_1)
+uint32_t FsTextInput_incrementSelector(uint32_t *param_1)
 {
-    uint32_t uVar1;
-    param_1->f_ec30 = (uint32_t)((uint32_t)(param_1->f_ec30 + 1));
-    uVar1 = (uint32_t)((uint32_t)(param_1->f_8c84 + 1));
-    param_1->f_8c84 = (uint32_t)((uint32_t)((-((uint32_t)(uVar1 != param_1->f_ec28))) & uVar1));
-    return;
-}
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInput_incrementSelector(a0) FsTextInput_incrementSelector((struct o_101b70a0_0 *)(uintptr_t)(a0))
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0xec30u)) + 1u;
+    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0xec28u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0xec30u), (uint32_t)(t1));
+    t3 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x8c84u)) + 1u;
+    t4 = -(t3 != t2) & t3;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x8c84u), (uint32_t)(t4));
+    return t3;
+}

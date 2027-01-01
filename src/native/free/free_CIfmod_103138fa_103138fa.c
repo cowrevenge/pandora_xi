@@ -8,12 +8,16 @@ uintptr_t free_CIfmod_103138fa(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
     *out_edx = (uintptr_t)(&g_103cffe0);
-    *out_eax = (XI_AT(-4) free_cintrindisp2_1031dd70(0u, (void *)(*out_ecx), (*out_eax), in_ebp, in_ebx, in_edx, (*out_eax), in_ebx, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx));
-    return (*out_eax);
-    return 0u;
+    return (XI_AT(0) free_cintrindisp2_1031dd70(0u, (void *)self, in_eax, reg_ebp, reg_ebx, (uintptr_t)(&g_103cffe0), in_eax, reg_ebx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

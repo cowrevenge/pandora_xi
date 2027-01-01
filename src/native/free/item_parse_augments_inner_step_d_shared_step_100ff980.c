@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "item_parse_augments_inner_step_d_shared_step_100ff980.h"
 
-void item_parse_augments_inner_step_d_shared_step(struct o_100ff920_3 *arg1, uint32_t *arg2, uint32_t *arg3)
+void item_parse_augments_inner_step_d_shared_step(struct o_100ff920_3 *arg1, uint32_t *arg2, uintptr_t *arg3)
 {
     uint32_t t1;
     if (((int32_t)(*arg3)) < 5)
@@ -17,4 +17,4 @@ void item_parse_augments_inner_step_d_shared_step(struct o_100ff920_3 *arg1, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_parse_augments_inner_step_d_shared_step(a0, a1, a2) item_parse_augments_inner_step_d_shared_step((struct o_100ff920_3 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#define item_parse_augments_inner_step_d_shared_step(a0, a1, a2) item_parse_augments_inner_step_d_shared_step((struct o_100ff920_3 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

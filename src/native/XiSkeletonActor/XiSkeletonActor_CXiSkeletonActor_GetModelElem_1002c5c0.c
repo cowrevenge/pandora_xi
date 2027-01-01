@@ -8,14 +8,14 @@ uintptr_t XiSkeletonActor_CXiSkeletonActor_GetModelElem(void *self, uintptr_t ar
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    struct o_1002c400_t3 **eax;
+    struct o_n17826 **eax;
     uintptr_t ecx;
     uint32_t edx;
-    struct o_1002c400_t3 **t1;
+    struct o_n17826 **t1;
     uint32_t t2;
     uintptr_t t3;
     *out_edx = 0u;
-    t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)self, &pnx_callee_eax), ((struct o_1002c400_t3 **)pnx_callee_eax));
+    t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)self, &pnx_callee_eax), ((struct o_n17826 **)pnx_callee_eax));
     t2 = (uint32_t)(*out_edx);
     if ((*t1) != 0)
     {
@@ -33,17 +33,17 @@ L_1002c5d8:;
         goto L_1002c5e9;
     }
     edx = edx + 1u;
-    if (((struct o_1002c400_v15 *)ecx)->f_4 != 0)
+    if (((struct o_1002c570_v12 *)ecx)->f_4 != 0)
     {
-        eax = &((struct o_1002c400_v15 *)ecx)->f_4;
-        ecx = (uintptr_t)((struct o_1002c400_v15 *)ecx)->f_4;
+        eax = &((struct o_1002c570_v12 *)ecx)->f_4;
+        ecx = (uintptr_t)((struct o_1002c570_v12 *)ecx)->f_4;
         goto L_1002c5d8;
     }
-    eax = &((struct o_1002c400_v15 *)ecx)->f_4;
+    eax = &((struct o_1002c570_v12 *)ecx)->f_4;
 L_1002c5e9:;
     t3 = (XI_AT(-16) KzObject_fn_1002a9b0((struct o_1002a830_0 *)(*eax), arg1));
     return t3;
-    return (uintptr_t)(eax);
+    return (uintptr_t)((uintptr_t)(eax));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

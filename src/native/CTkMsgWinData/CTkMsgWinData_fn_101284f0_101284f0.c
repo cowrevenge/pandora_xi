@@ -93,9 +93,9 @@ uintptr_t CTkMsgWinData_fn_101284f0(uintptr_t param1, uintptr_t param2, uintptr_
                         else
                         {
                             uint32_t len;
-                            uintptr_t val;
+                            uint32_t val;
                             len = (char_is_double_byte_lead(in, &pnx_callee_eax, out_ecx, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
-                            val = font_decode_char(((void *)(*out_ecx)), (struct o_1007a150_t3 *)in, eax, 0u, out_ecx, &pnx_callee_edx);
+                            val = (uint32_t)font_decode_char(((void *)(*out_ecx)), (struct o_10114750_2 *)in, eax, 0u, out_ecx, &pnx_callee_edx);
                             ((struct o_101284f0_v13 *)out)->f_0_2 = (uint16_t)((uint16_t)val);
                             if (((flag != 0u) && (dst != 0)) && (rem != 0u))
                             {

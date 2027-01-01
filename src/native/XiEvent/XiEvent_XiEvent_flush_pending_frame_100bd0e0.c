@@ -5,7 +5,7 @@
 
 void XiEvent_XiEvent_flush_pending_frame(struct o_100bd0e0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_ebx = (uint32_t)(*out_ecx);
+    *out_ebx = (*out_ecx);
     uint32_t iVar1;
     uintptr_t puVar2;
     uintptr_t puVar3;

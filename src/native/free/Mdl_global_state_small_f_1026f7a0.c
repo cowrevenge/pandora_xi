@@ -4,7 +4,7 @@
 
 uint32_t Mdl_global_state_small_f(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax = in_eax;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -18,10 +18,10 @@ uint32_t eax = in_eax;
     {
         t1 = arg1 * 0xc0u + (XI_GLOBAL(uint32_t, 0x1099aedcu)) + 0x9cu;
         t2 = (XI_GLOBAL(uint32_t, 0x1099aedcu));
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t1));
+        xi_st32(XI_PTR(unsigned char *, arg2), (uint32_t)(t1));
         eax = t1;
         edx = t2;
     }
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }

@@ -26,7 +26,7 @@ extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_
 extern uintptr_t fn_103169e0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_103169e0(sp, ...) (fn_103169e0)(__VA_ARGS__)
 #endif
-uintptr_t png_set_background(uint32_t arg4, struct o_102be297_1 *arg1, struct o_101c8fd0_v34 *arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, double arg_0x14, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t png_set_background(uint32_t arg4, struct o_102be297_1 *arg1, struct o_101c8fd0_v36 *arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, double arg_0x14, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_df = 0u;
@@ -88,7 +88,7 @@ L_102be300:;
         goto L_102be314;
     }
 L_102be310:;
-    arg1->f_69 = (uint8_t)(arg1->f_69 | 8u);
+    arg1->f_69_1 = (uint8_t)(arg1->f_69_1 | 8u);
     goto L_102be314;
 }
 
@@ -96,4 +96,4 @@ L_102be310:;
 #undef fn_103169e0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_background(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) png_set_background((a0), (struct o_102be297_1 *)(uintptr_t)(a1), (struct o_101c8fd0_v34 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define png_set_background(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) png_set_background((a0), (struct o_102be297_1 *)(uintptr_t)(a1), (struct o_101c8fd0_v36 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

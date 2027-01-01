@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sound_command_set_listener_b_inner_step_1024ae70.h"
 
-void sound_command_set_listener_b_inner_step(void *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_edx)
+void sound_command_set_listener_b_inner_step(void *self, uint32_t arg4, uint32_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t eax;
@@ -22,7 +22,7 @@ void sound_command_set_listener_b_inner_step(void *self, uint32_t arg4, uint32_t
     uint32_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&g_106690cc));
+    XI_CALL_AT(-16, (uintptr_t)g_1032918c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)(&g_106690cc));
     t1 = (uint32_t)(*out_edx);
     q2 = (int64_t)cow_muls(0x88888889u, arg4 * 0x32u);
     t3 = (uint32_t)(((int32_t)((arg4 * 0x32u) + cow_qhi(q2))) >> 5u);
@@ -73,10 +73,10 @@ L_1024aefe:;
     }
     ecx = (uintptr_t)((((struct o_10246180_v4 *)ecx) + (1)));
     edx = (uint32_t)(g_106690c8 + 0x1310u);
-    XI_CALL_AT(-16, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_106690cc));
+    XI_CALL_AT(-16, (uintptr_t)g_10329188, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)(&g_106690cc));
     return;
 L_1024af24:;
-    if (arg2 == 0u)
+    if (arg2 == 0)
     {
         goto L_1024af89;
     }
@@ -116,9 +116,9 @@ L_1024af73:;
     ecx = (uintptr_t)((((struct o_10246180_v4 *)ecx) + (1)));
     edx = (uint32_t)(g_106690c8 + 0x1310u);
 L_1024af89:;
-    XI_CALL_AT(-16, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_106690cc));
+    XI_CALL_AT(-16, (uintptr_t)g_10329188, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)(&g_106690cc));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sound_command_set_listener_b_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) sound_command_set_listener_b_inner_step((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7)))
+#define sound_command_set_listener_b_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) sound_command_set_listener_b_inner_step((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7)))

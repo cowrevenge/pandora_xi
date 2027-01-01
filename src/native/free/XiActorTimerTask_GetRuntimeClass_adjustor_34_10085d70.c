@@ -4,7 +4,7 @@
 
 uintptr_t XiActorTimerTask_GetRuntimeClass_adjustor_34(void *self, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uintptr_t *out_ecx)
 {
-    *out_ecx = (uintptr_t)(((void *)((unsigned char *)self - 52)));
+    *out_ecx = (uintptr_t)(((void *)((unsigned char *)self - XI_BY(52, 104))));
     return (uintptr_t)(&g_1032cfa0);
     return 0u;
 }

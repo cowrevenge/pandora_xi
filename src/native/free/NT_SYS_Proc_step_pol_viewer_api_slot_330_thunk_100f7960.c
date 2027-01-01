@@ -1,28 +1,70 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f7960.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f7960 */
+#define XI_TYPED
 #include "NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk_100f7960.h"
 #include "POL_HANDLE_OpenLevelGet_100f1670.h"
+#include "pol_viewer_api_slot_330_1031010a.h"
+#include "pol_viewer_api_slot_338_10310120.h"
 #include "sqKbdUninitAPI_100f7a00.h"
 
-void NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = pnx_gcall_at(pnx_esp, 0x100f1940u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (32), (uint32_t)(uVar1));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (32))));
-      uVar1 = pnx_gcall_at(pnx_esp, 0x100f1930u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (36), (uint32_t)(uVar1));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (36))));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (40), (uint32_t)(0xffffffff));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (16), (uint32_t)(0xffffffff));
-      *out_eax = (sqKbdUninitAPI(&pnx_callee_ecx, out_edx), 0u);
-      uVar1 = POL_HANDLE_OpenLevelGet(0u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx);
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (60), (uint32_t)(uVar1));
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    t1 = pol_viewer_api_slot_330(((void *)(*out_ecx)), (*out_edx));
+    eax = t1;
+    t2 = g_104df90c;
+    ((struct o_100f7790_v63 *)t2)->f_20 = eax;
+    t3 = ((struct o_100f7790_v63 *)g_104df90c)->f_20;
+    t4 = g_104df90c;
+    ((struct o_100f7790_v63 *)t4)->f_8 = t3;
+    *out_eax = t4;
+    t5 = pol_viewer_api_slot_338(((void *)(*out_ecx)), (*out_edx));
+    eax = t5;
+    ((struct o_100f7790_v63 *)g_104df90c)->f_24 = eax;
+    t6 = ((struct o_100f7790_v63 *)g_104df90c)->f_24;
+    t7 = g_104df90c;
+    ((struct o_100f7790_v63 *)t7)->f_c = t6;
+    t8 = g_104df90c;
+    ((struct o_100f7790_v63 *)t8)->f_28 = 0xffffffffu;
+    t9 = g_104df90c;
+    ((struct o_100f7790_v63 *)t9)->f_10 = 0xffffffffu;
+    *out_eax = 0xffffffffu;
+    *out_ecx = t8;
+    *out_edx = t9;
+    t10 = sqKbdUninitAPI(out_ecx, out_edx);
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
+    eax = t10;
+    ecx = t11;
+    edx = t12;
+    *out_eax = eax;
+    {
+        pnx_callee_eax = (*out_eax);
+        t13 = (XI_AT(-4) POL_HANDLE_OpenLevelGet(0u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
+    }
+    eax = t13;
+    ((struct o_100f7790_v63 *)g_104df90c)->f_3c = eax;
+    {
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk(a0, a1, a2, a3) (XI_SP(a0) NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

@@ -50,22 +50,47 @@ extern void Gfx_SetGammaG(uintptr_t);
 extern void Gfx_SetGammaB(uintptr_t);
 #define Gfx_SetGammaB(sp, ...) (Gfx_SetGammaB)(__VA_ARGS__)
 #endif
+/* not converted yet: YmMusicServer_SetBaseVolume */
+#ifdef XI_JUDGE32
+#include "YmMusicServer_SetBaseVolume_100372a0.h"
+#ifdef XI_STACK
+#define YmMusicServer_SetBaseVolume(sp, a0, a1, a3, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmMusicServer_SetBaseVolume)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (a3), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define YmMusicServer_SetBaseVolume(sp, a0, a1, a3, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmMusicServer_SetBaseVolume)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t YmMusicServer_SetBaseVolume(uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#define YmMusicServer_SetBaseVolume(sp, ...) (YmMusicServer_SetBaseVolume)(__VA_ARGS__)
+#endif
+/* not converted yet: music_volume_config_apply */
+#ifdef XI_JUDGE32
+#include "music_volume_config_apply_100372e0.h"
+#ifdef XI_STACK
+#define music_volume_config_apply(sp, a0, a1, a3, a4, a5, a6, a7, a8) (music_volume_config_apply)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (a3), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+#define music_volume_config_apply(sp, a0, a1, a3, a4, a5, a6, a7, a8) (music_volume_config_apply)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
+#else
+extern void music_volume_config_apply(uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#define music_volume_config_apply(sp, ...) (music_volume_config_apply)(__VA_ARGS__)
+#endif
 uint32_t FsSystemConfigCallback(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(float *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
 #else
-    float l_14;
+    struct o_10014390_v713 l_14;
     float l_10;
-    uint32_t l_c;
-    float l_8;
-    float l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_10014390_v713 l_8;
+    struct o_10014390_v713 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     double d1;
     double d11;
     double d2;
@@ -76,7 +101,7 @@ uint32_t FsSystemConfigCallback(uint32_t pnx_entry, uint32_t arg1, uint32_t in_e
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t esi;
-    uint32_t loc_10;
+    uintptr_t loc_10;
     uint32_t loc_14;
     double loc_4_f;
     double loc_8_f;
@@ -98,16 +123,16 @@ uint32_t FsSystemConfigCallback(uint32_t pnx_entry, uint32_t arg1, uint32_t in_e
     uint32_t t26;
     uint32_t t27;
     uint32_t t28;
-    uintptr_t t29;
+    uint32_t t29;
     uint32_t t3;
     uintptr_t t30;
     uint32_t t31;
     uint32_t t33;
-    uintptr_t t34;
+    uint32_t t34;
     uintptr_t t35;
     uint32_t t36;
     uint32_t t38;
-    uintptr_t t39;
+    uint32_t t39;
     uintptr_t t4;
     uintptr_t t40;
     uint32_t t41;
@@ -115,11 +140,11 @@ uint32_t FsSystemConfigCallback(uint32_t pnx_entry, uint32_t arg1, uint32_t in_e
     uint32_t t44;
     uint32_t t45;
     uint32_t t46;
-    uintptr_t t47;
+    uint32_t t47;
     uintptr_t t48;
-    uint32_t t49;
+    uintptr_t t49;
     uintptr_t t5;
-    uint32_t t50;
+    uintptr_t t50;
     uintptr_t t51;
     uintptr_t t52;
     uintptr_t t53;
@@ -134,488 +159,487 @@ uint32_t FsSystemConfigCallback(uint32_t pnx_entry, uint32_t arg1, uint32_t in_e
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa678;
         case 2:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa687;
         case 3:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa68f;
         case 4:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa696;
         case 5:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa698;
         case 6:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa69d;
         case 7:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa6aa;
         case 8:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa6b7;
         case 9:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa6bf;
         case 10:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa6c6;
         case 11:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa6c8;
         case 12:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa6cd;
         case 13:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa6da;
         case 14:
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa6e7;
         case 15:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa6f1;
         case 16:
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa6fe;
         case 17:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa708;
         case 18:
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa715;
         case 19:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa71a;
         case 20:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa722;
         case 21:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa73b;
         case 22:
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa748;
         case 23:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa74d;
         case 24:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa755;
         case 25:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa76e;
         case 26:
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa77b;
         case 27:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa780;
         case 28:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa788;
         case 29:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa7a1;
         case 30:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa7ae;
         case 31:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa7bf;
         case 32:
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa7cc;
         case 33:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa7ef;
         case 34:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa7f9;
         case 35:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa800;
         case 36:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa80a;
         case 37:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            loc_14 = *(uint32_t *)&l_14;
+            loc_14 = *(uint32_t *)&l_14.f_0;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa80f;
         case 38:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            loc_14 = *(uint32_t *)&l_14;
+            loc_14 = *(uint32_t *)&l_14.f_0;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa814;
         case 39:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            loc_14 = *(uint32_t *)&l_14;
+            loc_14 = *(uint32_t *)&l_14.f_0;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa821;
         case 40:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            loc_14 = *(uint32_t *)&l_14;
+            loc_14 = *(uint32_t *)&l_14.f_0;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa827;
         case 41:
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa834;
         case 42:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa845;
         case 43:
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa852;
         case 44:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             loc_10 = *(uint32_t *)&l_10;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa85c;
         case 45:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa869;
         case 46:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa88b;
         case 47:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            loc_8_f = l_8;
-            loc_4_f = l_4;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            loc_4_f = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_101aa8a3;
         default:
             break;
     }
-E_101aa650:;
     d1 = (double)((float)((double)((int32_t)arg_0x8)));
     d2 = (double)((float)xi_fr(pnx_fcw, ((double)((int32_t)arg_0x8)) * ((double)g_10329a18)));
     if ((arg1 - 9u) > 0x8du)
@@ -923,7 +947,7 @@ E_101aa678:;
             edx = in_edx;
             goto L_101aa8a3;
         default:
-            XI_TRAP(0x1aa680u, "switch");
+            XI_TRAP(0u, "switch");
     }
     return 0;
 L_101aa687:;
@@ -946,7 +970,7 @@ E_101aa698:;
     *out_eax = (uint32_t)eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = (uint32_t)edx;
-    t51 = ((XI_AT(-20) YmSoundElem_SetBaseVolume(((void *)(*out_ecx)), loc_10, loc_10, out_eax, out_ecx, out_edx)), (*out_eax));
+    t51 = (YmSoundElem_SetBaseVolume(((void *)(*out_ecx)), (*out_edx), loc_10, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t52 = (*out_ecx);
     t53 = (*out_edx);
     eax = t51;
@@ -954,7 +978,7 @@ E_101aa698:;
     edx = t53;
 E_101aa69d:;
     *out_edx = edx;
-    ((XI_AT(-20) YmSoundElem_set_master_volume_and_reset(((void *)(*out_ecx)), 0x3f800000u, 0x3f800000u, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx)), 0u);
+    (YmSoundElem_set_master_volume_and_reset(((void *)(*out_ecx)), (*out_edx), 0x3f800000u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
     t54 = (*out_edx);
     edx = t54;
 E_101aa6aa:;
@@ -979,26 +1003,26 @@ E_101aa6c8:;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t47 = XI_CALL_AT(-12, (uintptr_t)c_100372a0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)loc_10);
+    t47 = ((uint32_t)YmMusicServer_SetBaseVolume(-20, loc_10, (uint32_t)(*out_edx), xi_as_f32((uint32_t)loc_10), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx));
     t48 = (*out_ecx);
-    t49 = (uint32_t)(*out_edx);
+    t49 = (*out_edx);
     eax = t47;
     ecx = t48;
     edx = t49;
 E_101aa6cd:;
-    *out_edx = (uint32_t)edx;
-    XI_CALL_AT(-12, (uintptr_t)c_100372e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0x3f800000u);
-    t50 = (uint32_t)(*out_edx);
+    *out_edx = edx;
+    music_volume_config_apply(-20, 0x3f800000u, (*out_edx), xi_as_f32(0x3f800000u), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx);
+    t50 = (*out_edx);
     edx = t50;
 E_101aa6da:;
     *out_esi = in_esi;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     return 1u;
 L_101aa6e7:;
 E_101aa6e7:;
     t45 = arg_0x8;
     *out_edx = in_edx;
-    (AppMainLoop_SetShadowSetting(t45), 0u);
+    AppMainLoop_SetShadowSetting(t45);
     t46 = (uint32_t)(*out_edx);
     edx = t46;
 E_101aa6f1:;
@@ -1008,7 +1032,7 @@ E_101aa6f1:;
 L_101aa6fe:;
 E_101aa6fe:;
     *out_edx = cow_f2bits(loc_4_f);
-    (FsSystemConfigCallback_set_global_helper(cow_f2bits(loc_4_f)), 0u);
+    FsSystemConfigCallback_set_global_helper(cow_f2bits(loc_4_f));
     t44 = (uint32_t)(*out_edx);
     edx = t44;
 E_101aa708:;
@@ -1027,14 +1051,14 @@ E_101aa715:;
     ecx = t40;
     edx = t41;
 E_101aa71a:;
-    if (((uint8_t)eax) != 1u)
+    if (((uint8_t)((uint32_t)eax)) != 1u)
     {
         goto L_101aa8a3;
     }
 E_101aa722:;
     d42 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_8_f - ((double)g_10329a08)) + ((double)g_1032a3ac)));
     *out_edx = (uint32_t)edx;
-    (Gfx_SetGammaR(-20, cow_f2bits(d42)), 0u);
+    Gfx_SetGammaR(-20, cow_f2bits(d42));
     t43 = (uint32_t)(*out_edx);
     edx = t43;
 E_101aa73b:;
@@ -1053,14 +1077,14 @@ E_101aa748:;
     ecx = t35;
     edx = t36;
 E_101aa74d:;
-    if (((uint8_t)eax) != 1u)
+    if (((uint8_t)((uint32_t)eax)) != 1u)
     {
         goto L_101aa8a3;
     }
 E_101aa755:;
     d37 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_8_f - ((double)g_10329a08)) + ((double)g_1032a3ac)));
     *out_edx = (uint32_t)edx;
-    (Gfx_SetGammaG(-20, cow_f2bits(d37)), 0u);
+    Gfx_SetGammaG(-20, cow_f2bits(d37));
     t38 = (uint32_t)(*out_edx);
     edx = t38;
 E_101aa76e:;
@@ -1079,14 +1103,14 @@ E_101aa77b:;
     ecx = t30;
     edx = t31;
 E_101aa780:;
-    if (((uint8_t)eax) != 1u)
+    if (((uint8_t)((uint32_t)eax)) != 1u)
     {
         goto L_101aa8a3;
     }
 E_101aa788:;
     d32 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_8_f - ((double)g_10329a08)) + ((double)g_1032a3ac)));
     *out_edx = (uint32_t)edx;
-    (Gfx_SetGammaB(-20, cow_f2bits(d32)), 0u);
+    Gfx_SetGammaB(-20, cow_f2bits(d32));
     t33 = (uint32_t)(*out_edx);
     edx = t33;
 E_101aa7a1:;
@@ -1098,7 +1122,7 @@ E_101aa7ae:;
     t26 = 1u - arg_0x8;
     *out_edx = arg_0x8;
     t27 = arg_0x8;
-    (FsSystemConfigCallback_set_global_helper_e(t26), 0u);
+    FsSystemConfigCallback_set_global_helper_e(t26);
     t28 = (uint32_t)(*out_edx);
     edx = t28;
 E_101aa7bf:;
@@ -1116,7 +1140,7 @@ E_101aa7cc:;
         *out_eax = (uint32_t)eax;
         *out_ecx = ecx;
         *out_edx = in_edx;
-        t15 = (FsSystemConfigCallback_set_global_helper_a(0x3f000000u), 0u);
+        t15 = FsSystemConfigCallback_set_global_helper_a(0x3f000000u);
         t16 = (*out_ecx);
         t17 = (uint32_t)(*out_edx);
         eax = t15;
@@ -1132,7 +1156,7 @@ E_101aa7cc:;
         *out_eax = (uint32_t)eax;
         *out_ecx = ecx;
         *out_edx = in_edx;
-        t12 = (FsSystemConfigCallback_set_global_helper_a(0x3f800000u), 0u);
+        t12 = FsSystemConfigCallback_set_global_helper_a(0x3f800000u);
         t13 = (*out_ecx);
         t14 = (uint32_t)(*out_edx);
         eax = t12;
@@ -1145,7 +1169,7 @@ E_101aa80f:;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t18 = (FsSystemConfigCallback_set_global_helper_b(loc_14), 0u);
+    t18 = FsSystemConfigCallback_set_global_helper_b(loc_14);
     t19 = (*out_ecx);
     t20 = (uint32_t)(*out_edx);
     eax = t18;
@@ -1156,7 +1180,7 @@ E_101aa814:;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t22 = (FsSystemConfigCallback_set_global_helper_c(t21), 0u);
+    t22 = FsSystemConfigCallback_set_global_helper_c(t21);
     t23 = (*out_ecx);
     t24 = (uint32_t)(*out_edx);
     eax = t22;
@@ -1165,7 +1189,7 @@ E_101aa814:;
     esi = t21;
 E_101aa821:;
     *out_edx = (uint32_t)edx;
-    (FsSystemConfigCallback_set_global_helper_d(esi), 0u);
+    FsSystemConfigCallback_set_global_helper_d(esi);
     t25 = (uint32_t)(*out_edx);
     edx = t25;
 E_101aa827:;
@@ -1176,7 +1200,7 @@ L_101aa834:;
 E_101aa834:;
     t9 = 3u - arg_0x8;
     *out_edx = in_edx;
-    (FsSystemConfigCallback_set_global_helper_f(t9), 0u);
+    FsSystemConfigCallback_set_global_helper_f(t9);
     t10 = (uint32_t)(*out_edx);
     edx = t10;
 E_101aa845:;
@@ -1187,7 +1211,7 @@ L_101aa852:;
 E_101aa852:;
     t7 = arg_0x8;
     *out_edx = t7;
-    ((XI_AT(-20) Gfx_SetAspectIndex(t7, out_eax, out_ecx, out_edx)), 0u);
+    (Gfx_SetAspectIndex(t7, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t8 = (uint32_t)(*out_edx);
     edx = t8;
 E_101aa85c:;
@@ -1212,12 +1236,13 @@ E_101aa8a3:;
     *out_esi = in_esi;
     *out_edx = edx;
     return 1u;
-    return (uint32_t)eax;
 }
 
 #undef Gfx_SetGammaR
 #undef Gfx_SetGammaG
 #undef Gfx_SetGammaB
+#undef YmMusicServer_SetBaseVolume
+#undef music_volume_config_apply
 #undef l_10
 #undef l_14
 #undef l_4

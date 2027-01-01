@@ -1,8 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10307060 */
 #define XI_TYPED
 #include "D3DX_select_colors_10307060.h"
-#include "D3DX_median_cut_10306dd5.h"
 
+/* not converted yet: D3DX_median_cut */
+#ifdef XI_JUDGE32
+#include "D3DX_median_cut_10306dd5.h"
+#ifdef XI_STACK
+#define D3DX_median_cut(sp, a0, a1, a2, a3, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(D3DX_median_cut)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define D3DX_median_cut(sp, a0, a1, a2, a3, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(D3DX_median_cut)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t D3DX_median_cut(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define D3DX_median_cut(sp, ...) (D3DX_median_cut)(__VA_ARGS__)
+#endif
 /* not converted yet: D3DX_compute_color */
 #ifdef XI_JUDGE32
 #include "D3DX_compute_color_10306f28.h"
@@ -33,7 +44,7 @@ void D3DX_select_colors(uint32_t in_ebx, struct o_10307060_1 *in_edi, uint32_t i
     uint32_t t12;
     uint32_t t13;
     struct o_10307060_v56 *t14;
-    uint32_t *t2;
+    struct o_100013c0_t3 *t2;
     struct o_10022fd0_0 *t3;
     uint32_t t4;
     uintptr_t t5;
@@ -45,7 +56,7 @@ void D3DX_select_colors(uint32_t in_ebx, struct o_10307060_1 *in_edi, uint32_t i
     *out_eax = (uintptr_t)in_edi->f_4;
     *out_edx = in_edx;
     t2 = in_edi->f_4;
-    t3 = (struct o_10022fd0_0 *)((struct o_10022fd0_0 *)(XI_CALL_AT(0, (uintptr_t)(*t2), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1)));
+    t3 = (struct o_10022fd0_0 *)((struct o_10022fd0_0 *)(XI_CALL_AT(0, (uintptr_t)t2->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1)));
     t4 = (uint32_t)(*out_edx);
     t3->f_4 = 0x1fu;
     t3->f_14 = 0x1fu;
@@ -61,7 +72,7 @@ void D3DX_select_colors(uint32_t in_ebx, struct o_10307060_1 *in_edi, uint32_t i
     t7 = (uint32_t)(*out_edx);
     t8 = arg_0x4;
     *out_edx = t7;
-    t9 = (XI_AT(-56) D3DX_median_cut(t8, (uintptr_t)in_edi, (uintptr_t)t3, 1u, 1u, out_ecx, out_edx, &pnx_callee_esi));
+    t9 = ((uint32_t)D3DX_median_cut(-56, t8, (uintptr_t)in_edi, (uintptr_t)t3, 1u, 1u, out_ecx, out_edx, &pnx_callee_esi));
     t10 = (uint32_t)(*out_ecx);
     t11 = (uint32_t)(*out_edx);
     arg_0x4 = 0u;
@@ -104,6 +115,7 @@ void D3DX_select_colors(uint32_t in_ebx, struct o_10307060_1 *in_edi, uint32_t i
     return;
 }
 
+#undef D3DX_median_cut
 #undef D3DX_compute_color
 
 /* the judge's shim includes this file and calls it with 32-bit words */

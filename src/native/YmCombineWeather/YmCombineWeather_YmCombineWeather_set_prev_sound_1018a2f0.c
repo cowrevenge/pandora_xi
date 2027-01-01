@@ -5,7 +5,7 @@
 void YmCombineWeather_YmCombineWeather_set_prev_sound(struct o_1018a2f0_0 *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
-    param_1->a_14[7] = param_2;
+    param_1->f_30 = param_2;
     return;
 }
 

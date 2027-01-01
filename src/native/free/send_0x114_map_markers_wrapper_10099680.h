@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t send_0x114_map_markers_wrapper(void);
+uintptr_t send_0x114_map_markers_wrapper(void);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define send_0x114_map_markers_wrapper() ((uint32_t)(uintptr_t)send_0x114_map_markers_wrapper())
+#endif

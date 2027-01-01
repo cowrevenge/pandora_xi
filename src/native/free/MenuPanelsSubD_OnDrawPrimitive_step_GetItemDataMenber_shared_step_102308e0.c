@@ -62,7 +62,6 @@ uintptr_t MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(uint
         default:
             break;
     }
-E_102308e0:;
     if ((g_104807ec.f_0_1 & 4u) != 0u)
     {
         goto L_102308ec;
@@ -102,7 +101,6 @@ E_102308f9:;
     }
 E_10230912:;
     return (((uint32_t)eax >> 3u) & 0xffffff00u) | ((g_104805e0[(int32_t)((uint32_t)eax >> 3u)] & ((uint8_t)((((uint32_t)ecx & 0x1fu) != 0u) ? ((uint8_t)(1u << ((uint32_t)ecx & 0x1fu))) : 1u))) != 0u);
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

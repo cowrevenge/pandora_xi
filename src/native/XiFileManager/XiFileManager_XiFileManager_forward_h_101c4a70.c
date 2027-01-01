@@ -1,13 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c4a70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c4a70 */
+#define XI_TYPED
 #include "XiFileManager_XiFileManager_forward_h_101c4a70.h"
 #include "XiFileImpl_XiFileImpl_check_request_done_first_101c16b0.h"
 
-uint32_t XiFileManager_XiFileManager_forward_h(struct XiFileManager *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
+uint32_t XiFileManager_XiFileManager_forward_h(struct o_101c4a00_0 *self, uint32_t in_eax, struct o_101c2030_3 *in_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-return XiFileImpl_XiFileImpl_check_request_done_first(XI_CAST(struct XiFileImpl *, in_edx), (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->m_fileImpl)), 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_edx);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    return (XI_AT(0) XiFileImpl_XiFileImpl_check_request_done_first((struct o_101c1530_0 *)in_edx, (uintptr_t)self->f_4, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx));
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiFileManager_XiFileManager_forward_h(a0, a1, a2, a3) (XI_SP(a3) XiFileManager_XiFileManager_forward_h((struct o_101c4a00_0 *)(uintptr_t)(a0), (a1), (struct o_101c2030_3 *)(uintptr_t)(a2)))

@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "KzObject_GetPos_10027cf0.h"
 
-uint32_t KzObject_GetPos(struct o_10027cf0_0 *self, struct o_1000d950_0 *src)
+uintptr_t KzObject_GetPos(struct o_10027cf0_0 *self, struct o_10026eb0_1 *src)
 {
     uint32_t v0 = 0u;
     uint32_t v1 = 0u;
-    uint32_t v2 = 0u;
+    uintptr_t v2 = 0u;
     v0 = src->f_0;
     self->f_30 = v0;
     v1 = src->f_4;
@@ -18,4 +18,4 @@ uint32_t KzObject_GetPos(struct o_10027cf0_0 *self, struct o_1000d950_0 *src)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzObject_GetPos(a0, a1) KzObject_GetPos((struct o_10027cf0_0 *)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1))
+#define KzObject_GetPos(a0, a1) ((uint32_t)(uintptr_t)KzObject_GetPos((struct o_10027cf0_0 *)(uintptr_t)(a0), (struct o_10026eb0_1 *)(uintptr_t)(a1)))

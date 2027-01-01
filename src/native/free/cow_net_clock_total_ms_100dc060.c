@@ -40,9 +40,7 @@
 
 /* What the reading decided, handed to the adapter, which owns the loads and the ABI. Not a guest
    layout: it never appears in guest memory. */
-void cow_net_clock_total_ms(uint32_t seconds, uint32_t ms_accum, PnxNetClockReading* out)
+uint32_t cow_net_clock_total_ms(uint32_t seconds, uint32_t ms_accum, PnxNetClockReading* out)
 {
-    /* 0x100dc06c-0x100dc075: `lea eax,[eax+eax*4]` three times and then `lea eax,[ecx+eax*8]` is one
-       multiply by 1000 and an add, done in 32 bits - state 3 of the seeds is the one that overflows. */
-    out->eax = ms_accum + seconds * COW_NET_CLOCK_MS_PER_SECOND;
+    return xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10492e10u)) + 0xcu)) * 0x3e8u + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10492e10u)) + 0x10u));
 }

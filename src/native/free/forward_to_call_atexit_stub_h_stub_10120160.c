@@ -8,7 +8,7 @@ void forward_to_call_atexit_stub_h_stub(uintptr_t *out_eax, uintptr_t *out_ecx, 
 {
     XI_ENTER
     *out_eax = (forward_to_call_atexit_stub_h_stub_forward_helper((uint32_t)(*out_eax), out_edx), 0u);
-    (XI_AT(0) call_atexit_stub_h((uint32_t)(*out_ecx), (uint32_t)(*out_eax), out_edx));
+    (XI_AT(0) call_atexit_stub_h((*out_ecx), (uint32_t)(*out_eax), out_edx));
     return;
     return;
 }

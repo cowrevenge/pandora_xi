@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_unwind_handler_103165c8_103165c8.h"
 
-uint32_t free_unwind_handler_103165c8(uint32_t *arg4, struct o_10028cd0_v172 *arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t free_unwind_handler_103165c8(struct o_100013c0_t3 *arg4, struct o_10028cd0_v170 *arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t eax;
     uintptr_t edx;
@@ -13,7 +13,7 @@ uint32_t free_unwind_handler_103165c8(uint32_t *arg4, struct o_10028cd0_v172 *ar
     }
     else
     {
-        *arg4 = arg2;
+        arg4->f_0 = arg2;
         eax = 3u;
         edx = (uintptr_t)arg4;
     }
@@ -23,4 +23,4 @@ uint32_t free_unwind_handler_103165c8(uint32_t *arg4, struct o_10028cd0_v172 *ar
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_unwind_handler_103165c8(a0, a1, a2, a3, a4) free_unwind_handler_103165c8((uint32_t *)(uintptr_t)(a0), (struct o_10028cd0_v172 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define free_unwind_handler_103165c8(a0, a1, a2, a3, a4) free_unwind_handler_103165c8((struct o_100013c0_t3 *)(uintptr_t)(a0), (struct o_10028cd0_v170 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

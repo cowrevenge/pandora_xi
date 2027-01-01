@@ -14,7 +14,7 @@
 extern uintptr_t RandAndHeader_Next(uintptr_t *);
 #define RandAndHeader_Next(sp, ...) (RandAndHeader_Next)(__VA_ARGS__)
 #endif
-uintptr_t Rand_SignedUniformTimes(uint32_t in_eax, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t Rand_SignedUniformTimes(uintptr_t in_eax, uintptr_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
@@ -28,7 +28,7 @@ uintptr_t Rand_SignedUniformTimes(uint32_t in_eax, uint32_t in_fswx, float arg_0
     {
         goto L_1006bfee;
     }
-    eax = (in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+    eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
     xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return eax;
 L_1006bfee:;
@@ -44,4 +44,4 @@ L_1006bfee:;
 #undef RandAndHeader_Next
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Rand_SignedUniformTimes(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a2) Rand_SignedUniformTimes((a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))))
+#define Rand_SignedUniformTimes(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a2) Rand_SignedUniformTimes((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))))

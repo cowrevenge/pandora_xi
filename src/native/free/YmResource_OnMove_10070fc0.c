@@ -9,7 +9,7 @@ uintptr_t YmResource_OnMove(struct o_10070fc0_0 *self, uint32_t in_edx, uintptr_
     XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10070fc0_v1 *t1;
+    struct o_10062ed0_10 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t2;
@@ -19,7 +19,7 @@ uintptr_t YmResource_OnMove(struct o_10070fc0_0 *self, uint32_t in_edx, uintptr_
     uint32_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    struct o_10001cc0_1 *t9;
+    struct o_100013c0_v172 *t9;
     t1 = self->f_34;
     *out_edx = in_edx;
     t2 = YmResourceFile_SubRef((struct o_1002a830_0 *)g_1047d128, (uintptr_t)t1, out_edx);
@@ -31,7 +31,7 @@ uintptr_t YmResource_OnMove(struct o_10070fc0_0 *self, uint32_t in_edx, uintptr_
     }
     edx = t3;
     *out_edx = edx;
-    t4 = YmResource_fn_10071060((uintptr_t *)(&self->f_34), edx, out_edx);
+    t4 = YmResource_fn_10071060((struct o_10071060_0 *)(&self->f_34), edx, out_edx);
     t5 = (*out_edx);
     if (((uint8_t)t4) != 0u)
     {
@@ -52,8 +52,7 @@ L_10070fe8:;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = t8;
     t9 = self->f_0;
-    XI_CALL_AT(-8, (uintptr_t)t9->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
-    t10 = (uint32_t)(*out_eax);
+    t10 = XI_CALL_AT(-8, (uintptr_t)t9->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
     t11 = (*out_edx);
     *out_edx = t11;
     return ((uint32_t)t10 & 0xffffff00u) | 1u;

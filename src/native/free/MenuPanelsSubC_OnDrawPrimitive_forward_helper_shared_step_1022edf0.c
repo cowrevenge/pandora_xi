@@ -1,31 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022edf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1022edf0 */
+#define XI_TYPED
 #include "MenuPanelsSubC_OnDrawPrimitive_forward_helper_shared_step_1022edf0.h"
 
-uint32_t MenuPanelsSubC_OnDrawPrimitive_forward_helper_shared_step(unsigned char *self, uint32_t index, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t MenuPanelsSubC_OnDrawPrimitive_forward_helper_shared_step(struct o_1022edf0_0 *self, uintptr_t index, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-*out_eax = index;
-
-    const uint32_t count = xi_ld32(self + (0));
-    *out_edx = count;
-
-    if ((int32_t)index < (int32_t)count)
+    uintptr_t edx;
+    if (((int32_t)index) < ((int32_t)self->f_0))
     {
-        const uint32_t table = xi_ld32(self + (12));
-        *out_edx = table;
-
-        const uint32_t value = xi_ld32(XI_PTR(unsigned char *, table + (uint32_t)(index * 4u)));
-        *out_eax = value;
-
-        const uint32_t base = xi_ld32(self + (16));
-        *out_edx = base;
-
-        const uint32_t result = (uint32_t)(value + base);
-        *out_eax = result;
-        return result;
+        goto L_1022edff;
     }
-
-    *out_eax = 0u;
+    edx = self->f_0;
+    *out_edx = edx;
     return 0u;
-    return 0u;
+L_1022edff:;
+    *out_edx = self->f_10;
+    return (uint32_t)self->f_10 + self->f_c[(int32_t)((uint32_t)index)];
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanelsSubC_OnDrawPrimitive_forward_helper_shared_step(a0, a1, a2, a3) MenuPanelsSubC_OnDrawPrimitive_forward_helper_shared_step((struct o_1022edf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

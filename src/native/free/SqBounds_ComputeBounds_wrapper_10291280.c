@@ -5,36 +5,37 @@
 
 uint32_t SqBounds_ComputeBounds_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (52)) == 0u)
+
+    if (xi_ld32(XI_PTR(unsigned char *, arg1 + 0x34u)) == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
+        eax = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x34u));
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
+        eax = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x34u));
         if (arg1 + 0x14u == 0u)
         {
             edx = in_edx;
         }
         else
         {
-            t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
-            t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (84));
+            t1 = xi_ld32(XI_PTR(unsigned char *, eax + 0x14u));
+            t2 = xi_ld32(XI_PTR(unsigned char *, eax + 0x54u));
             *out_eax = t1;
             *out_edx = t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t3 = SqBounds_ComputeBounds(arg1 + 0x14u, t2, t1, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u);
+            t3 = SqBounds_ComputeBounds(arg1 + 0x14u, t2, t1, reg_ebx, reg_edi, reg_esi, 0u, (pnx_sp0_src - 0x10u), pnx_callee_st, &pnx_callee_top, 0x27fu);
             t4 = (*out_edx);
             eax = t3;
             edx = t4;

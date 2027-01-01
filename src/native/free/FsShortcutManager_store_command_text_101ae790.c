@@ -11,7 +11,7 @@ extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 #endif
 void FsShortcutManager_store_command_text(uintptr_t arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    ((uint32_t)fn_10312090((uintptr_t)(&g_10662838), arg1, 0x400u, arg1, (*out_edx), out_edx));
+    fn_10312090((uintptr_t)(&g_10662838), arg1, 0x400u, arg1, (*out_edx), out_edx);
     g_10662c37 = (uint8_t)0u;
     return;
 }

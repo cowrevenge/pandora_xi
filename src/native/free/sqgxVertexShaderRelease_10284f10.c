@@ -1,43 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10284f10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10284f10 */
+#define XI_TYPED
 #include "sqgxVertexShaderRelease_10284f10.h"
 
-uint32_t sqgxVertexShaderRelease(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t sqgxVertexShaderRelease(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = in_eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    ;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     switch (pnx_entry)
     {
-    case 0x10284f1fu: eax = in_eax; edx = (*out_edx); goto E_10284f1f;
-    case 0x10284f3eu: eax = in_eax; edx = (*out_edx); goto E_10284f3e;
-    default: break;
+        case 1:
+            eax = in_eax;
+            edx = (uint32_t)(*out_edx);
+            goto E_10284f1f;
+        case 2:
+            eax = in_eax;
+            edx = (uint32_t)(*out_edx);
+            goto E_10284f3e;
+        default:
+            break;
     }
-E_10284f10:
-    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2584)) == 0u)
+    if (((struct o_1024d2e0_v104 *)g_1099d200)->f_a18 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2584));
+        eax = ((struct o_1024d2e0_v104 *)g_1099d200)->f_a18;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2584));
-E_10284f1f:
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
-        t1 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (312))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), (uint32_t)(uintptr_t)(eax));
+        eax = ((struct o_1024d2e0_v104 *)g_1099d200)->f_a18;
+    E_10284f1f:;
+        *out_edx = *((uintptr_t *)(*(&g_10669158.f_2c4)));
+        t1 = *((uintptr_t *)(*(&g_10669158.f_2c4)));
+        XI_CALL_AT(0, (uintptr_t)((struct o_102501e0_v26 *)t1)->f_138, 0x12u, (uintptr_t)0u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)0u, 2u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)eax);
         t2 = (*out_edx);
-        t3 = (XI_GLOBAL(uint32_t, 0x1099d200u));
-        xi_st32(XI_PTR(unsigned char *, t3) + (2584), (uint32_t)(0u));
+        t3 = g_1099d200;
+        ((struct o_1024d2e0_v104 *)t3)->f_a18 = 0u;
         eax = t3;
         edx = t2;
     }
-E_10284f3e:
+E_10284f3e:;
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqgxVertexShaderRelease(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) sqgxVertexShaderRelease(((a0) == 0x10284f1fu ? 1u : (a0) == 0x10284f3eu ? 2u : 0u), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))))

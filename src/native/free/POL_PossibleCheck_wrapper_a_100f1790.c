@@ -8,13 +8,13 @@ uintptr_t POL_PossibleCheck_wrapper_a(void *self, uint32_t in_edx, uintptr_t *ou
     XI_ENTER
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
+    uint32_t edx;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = POL_PossibleCheck(((void *)(*out_ecx)), 1u, edx, out_ecx, out_edx);
+    t1 = POL_PossibleCheck(((void *)(*out_ecx)), 1u, (*out_edx), out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) != 0u)
@@ -25,12 +25,11 @@ uintptr_t POL_PossibleCheck_wrapper_a(void *self, uint32_t in_edx, uintptr_t *ou
     }
     eax = t1;
     edx = t3;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     return 0xffffffffu;
 L_100f17a2:;
-    *out_edx = (uint32_t)edx;
-    return XI_CALL_AT(0, (uintptr_t)g_10456a2c->f_2f0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_10456a2c, (uintptr_t)ecx, (uintptr_t)((uint32_t)edx));
-    return eax;
+    *out_edx = edx;
+    return XI_CALL_AT(0, (uintptr_t)g_10456a2c->f_2f0, 0x17u, (uintptr_t)g_10456a2c, (uintptr_t)ecx, (uintptr_t)edx, 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

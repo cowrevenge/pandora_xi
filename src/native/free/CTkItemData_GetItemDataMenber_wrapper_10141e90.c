@@ -15,30 +15,61 @@
 extern uintptr_t CTkItemData_GetItemDataMenber(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkItemData_GetItemDataMenber(sp, ...) (CTkItemData_GetItemDataMenber)(__VA_ARGS__)
 #endif
-void CTkItemData_GetItemDataMenber_wrapper(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CTkItemData_GetItemDataMenber_wrapper(uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t iVar1;
-    iVar1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-    if (0 < (uint32_t)iVar1)
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    struct o_10141e90_t3 *t3;
+    uintptr_t t4;
+    *out_edx = in_edx;
     {
-        iVar1 = (uintptr_t)((struct o_10099730_v37 *)CTkItemData_GetItemDataMenber(-8, 0x0u, (*out_ecx), iVar1, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-        if (((struct o_10099730_v37 *)iVar1) != 0)
-        {
-            *out_eax = ((struct o_10099730_v37 *)iVar1)->f_1538;
-            return;
-        }
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
-    *out_eax = 0;
-    return;
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    if (((int32_t)eax) <= 0)
+    {
+        goto L_10141eb0;
+    }
+    *out_eax = eax;
+    t3 = ((struct o_10141e90_t3 *)CTkItemData_GetItemDataMenber(-8, 0x0u, (uintptr_t)g_10621808, eax, (*out_eax), reg_ebp, reg_ebx, reg_edi, edx, reg_esi, reg_ebp, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t4 = (*out_edx);
+    eax = (uintptr_t)t3;
+    edx = t4;
+    if (((struct o_10141e90_t3 *)eax) == 0)
+    {
+        goto L_10141eb0;
+    }
+    *out_edx = edx;
+    {
+        *out_eax = ((struct o_10141e90_t3 *)eax)->f_1538;
+        return;
+    }
+L_10141eb0:;
+    *out_edx = edx;
+    {
+        *out_eax = 0u;
+        return;
+    }
 }
 
 #undef CTkItemData_GetItemDataMenber
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkItemData_GetItemDataMenber_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) CTkItemData_GetItemDataMenber_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define CTkItemData_GetItemDataMenber_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) CTkItemData_GetItemDataMenber_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

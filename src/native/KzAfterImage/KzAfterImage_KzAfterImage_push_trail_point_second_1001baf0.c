@@ -1,24 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001baf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001baf0 */
+#define XI_TYPED
 #include "KzAfterImage_KzAfterImage_push_trail_point_second_1001baf0.h"
 
-void KzAfterImage_KzAfterImage_push_trail_point_second(uint32_t param_1, uint32_t param_2, uint32_t *param_3, uint32_t *out_eax)
+void KzAfterImage_KzAfterImage_push_trail_point_second(struct o_1001baf0_0 *param_1, struct o_1000f790_1 *param_2, struct o_1000f790_1 *param_3, uintptr_t *out_eax)
 {
-*out_eax = param_2;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, (xi_ld32(XI_PTR(unsigned char *, param_1) + (5300)) + 0x144) * 0x10 + param_1), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (0))));
-      xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (5300)) * 0x10 + 0x1444 + param_1), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (4))));
-      xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (5300)) * 0x10 + 0x1448 + param_1), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (8))));
-      xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (5300)) * 0x10 + 0x144c + param_1), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (12))));
-      xi_st32(XI_PTR(unsigned char *, (xi_ld32(XI_PTR(unsigned char *, param_1) + (5300)) + 0x147) * 0x10 + param_1), (uint32_t)((*(uint32_t *)((char *)(param_3) + 0u))));
-      xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (5300)) * 0x10 + 0x1474 + param_1), (uint32_t)((*(uint32_t *)((char *)(param_3) + 4u))));
-      xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (5300)) * 0x10 + 0x1478 + param_1), (uint32_t)((*(uint32_t *)((char *)(param_3) + 8u))));
-      xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (5300)) * 0x10 + 0x147c + param_1), (uint32_t)((*(uint32_t *)((char *)(param_3) + 12u))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5300), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (5300)) + 1));
-      return;
-/* COW_LIFTED END */
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    param_1->a_1440[(int32_t)(param_1->f_14b4)].f_0 = param_2->f_0;
+    t1 = param_2->f_4;
+    param_1->a_1440[(int32_t)(param_1->f_14b4)].f_4 = t1;
+    t2 = param_2->f_8;
+    param_1->a_1440[(int32_t)(param_1->f_14b4)].f_8 = t2;
+    t3 = param_2->f_c;
+    param_1->a_1440[(int32_t)(param_1->f_14b4)].f_c = t3;
+    param_1->a_1470[(int32_t)(param_1->f_14b4)].f_0 = param_3->f_0;
+    t4 = param_3->f_4;
+    param_1->a_1470[(int32_t)(param_1->f_14b4)].f_4 = t4;
+    t5 = param_3->f_8;
+    param_1->a_1470[(int32_t)(param_1->f_14b4)].f_8 = t5;
+    t6 = param_3->f_c;
+    param_1->a_1470[(int32_t)(param_1->f_14b4)].f_c = t6;
+    t7 = param_1->f_14b4 + 1u;
+    param_1->f_14b4 = t7;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzAfterImage_KzAfterImage_push_trail_point_second(a0, a1, a2, a3) KzAfterImage_KzAfterImage_push_trail_point_second((struct o_1001baf0_0 *)(uintptr_t)(a0), (struct o_1000f790_1 *)(uintptr_t)(a1), (struct o_1000f790_1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

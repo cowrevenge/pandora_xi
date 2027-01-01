@@ -17,17 +17,29 @@ extern uintptr_t Movie_Update_inner_step(uintptr_t, uintptr_t, uintptr_t *, uint
 void Movie_Update(struct o_1021d980_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    *out_esi = (uint32_t)(*out_ecx);
-    uint32_t iVar1;
-    iVar1 = ((uint32_t)Movie_Update_inner_step(-8, (uintptr_t)param_1, 0u, out_eax, out_edx));
-    if (iVar1 == 1)
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t in0_esi = (uint32_t)(*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t eax;
+    uint32_t t1;
+    t1 = ((uint32_t)Movie_Update_inner_step(-8, (uintptr_t)param_1, (uint32_t)(*out_esi), &pnx_callee_eax, out_edx));
+    eax = t1;
+    if (eax != 1u)
     {
-        param_1->f_4 = 2;
-        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+        goto L_1021d998;
+    }
+    param_1->f_4 = 2u;
+    *out_esi = in_esi;
+    {
+        *out_eax = eax & 0xffffff00u;
         return;
     }
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
-    return;
+L_1021d998:;
+    *out_esi = in_esi;
+    {
+        *out_eax = (eax & 0xffffff00u) | 1u;
+        return;
+    }
 }
 
 #undef Movie_Update_inner_step

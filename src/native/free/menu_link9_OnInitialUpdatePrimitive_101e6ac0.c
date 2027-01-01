@@ -15,7 +15,7 @@
 extern uintptr_t menu_link_update_member_buttons(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_link_update_member_buttons(sp, ...) (menu_link_update_member_buttons)(__VA_ARGS__)
 #endif
-uintptr_t menu_link9_OnInitialUpdatePrimitive(struct o_101d92d0_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t menu_link9_OnInitialUpdatePrimitive(struct o_101d92d0_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -27,7 +27,7 @@ uintptr_t menu_link9_OnInitialUpdatePrimitive(struct o_101d92d0_0 *self, uint32_
     uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
-    uintptr_t t3;
+    uint32_t t3;
     uintptr_t t4;
     if (self->f_14 == 1u)
     {
@@ -45,7 +45,7 @@ uintptr_t menu_link9_OnInitialUpdatePrimitive(struct o_101d92d0_0 *self, uint32_
     }
     *out_eax = eax;
     *out_edx = edx;
-    t3 = menu_link_update_member_buttons(-12, (uintptr_t)self, 2u, 0u, 0u, 0u, edx, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t3 = ((uint32_t)menu_link_update_member_buttons(-12, (uintptr_t)self, 2u, 0u, 0u, 0u, edx, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;
@@ -54,4 +54,4 @@ uintptr_t menu_link9_OnInitialUpdatePrimitive(struct o_101d92d0_0 *self, uint32_
 #undef menu_link_update_member_buttons
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_link9_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) menu_link9_OnInitialUpdatePrimitive((struct o_101d92d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define menu_link9_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) (XI_SP(a3) menu_link9_OnInitialUpdatePrimitive((struct o_101d92d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

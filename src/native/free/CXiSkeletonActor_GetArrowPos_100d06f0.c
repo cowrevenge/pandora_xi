@@ -14,19 +14,18 @@ uintptr_t CXiSkeletonActor_GetArrowPos(struct o_100d06f0_0 *self, struct o_10027
     uint32_t t7;
     *out_edx = in_edx;
     t1 = self->f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
+    t2 = XI_CALL_AT(-12, (uintptr_t)t1->f_ac, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg1);
     t3 = (uint32_t)(*out_edx);
-    XI_CALL_AT(0, (uintptr_t)t1->f_1c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)((uint32_t)((uintptr_t)((uint8_t)t2))));
+    XI_CALL_AT(-12, (uintptr_t)t1->f_1c4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)((uint8_t)t2));
     d4 = xi_fr(pnx_fcw, ((double)self->f_8c0) + ((double)arg1->f_4));
     arg1->f_4 = (float)((float)d4);
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = arg2;
     t5 = self->f_0;
-    t6 = XI_CALL_AT(0, (uintptr_t)t5->f_280, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
+    t6 = XI_CALL_AT(-12, (uintptr_t)t5->f_280, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
     return t6;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -8,25 +8,65 @@
 void CXiSkeletonActor_AddListEntry(uintptr_t param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4, uint32_t param_5, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pvVar1;
-    pvVar1 = (uintptr_t)((struct o_100d4410_v1 *)(XI_AT(-16) Mem_AllocDefault(36u, (*out_edx), &pnx_callee_ecx, out_edx)));
-    if (((struct o_100d4410_v1 *)pvVar1) != 0)
+    uintptr_t reg_ecx = param_1;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
+    struct o_100d4410_t3 *eax;
+    uintptr_t edx;
+    struct o_100d4410_t3 *esi;
+    struct o_100d4410_t3 *t1;
+    uint32_t t2;
+    struct o_100d4410_t3 *t3;
+    uint32_t t4;
+    uintptr_t t5;
+    *out_edx = in_edx;
+    t1 = ((struct o_100d4410_t3 *)(XI_AT(-16) Mem_AllocDefault(0x24u, (*out_edx), &reg_ecx, out_edx)));
+    t2 = (uint32_t)(*out_edx);
+    eax = t1;
+    edx = t2;
+    if (eax == 0)
     {
-        pvVar1 = (uint32_t)(KzResfList_ctor((struct o_1001b710_0 *)((struct o_100d4410_v1 *)pvVar1)), 0u);
-        if (((struct o_100d4410_v3 *)pvVar1) != 0)
-        {
-            ((struct o_100d4410_v3 *)pvVar1)->f_10 = param_3;
-            ((struct o_100d4410_v3 *)pvVar1)->f_14 = param_4;
-            ((struct o_100d4410_v3 *)pvVar1)->f_1c = (struct o_10062ed0_10 *)param_2;
-            ((struct o_100d4410_v3 *)pvVar1)->f_c = param_5;
-            (KzNode_GetTail_wrapper((struct o_1002c7e0_0 *)((struct o_100d4410_v3 *)pvVar1), ((int)param_1) + 0x7e4, out_edx), 0u);
-            *out_eax = (uintptr_t)((struct o_100d4410_v3 *)pvVar1);
-            return;
-        }
+        goto L_100d442f;
     }
-    *out_eax = 0x0;
-    return;
+    *out_eax = (uintptr_t)eax;
+    *out_edx = (uint32_t)edx;
+    t3 = ((struct o_100d4410_t3 *)KzResfList_ctor((struct o_1001b710_0 *)eax));
+    t4 = (uint32_t)(*out_edx);
+    eax = t3;
+    edx = t4;
+    if (eax != 0)
+    {
+        esi = eax;
+        goto L_100d4436;
+    }
+L_100d442f:;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    *out_edx = (uint32_t)edx;
+    {
+        *out_eax = 0u;
+        return;
+    }
+L_100d4436:;
+    esi->f_10 = param_3;
+    esi->f_14 = (struct o_n17806 **)param_4;
+    esi->f_1c = (struct o_1001a8c0_v2 *)param_2;
+    esi->f_c = param_5;
+    *out_edx = param_2;
+    KzNode_GetTail_wrapper((struct o_1002c7e0_0 *)esi, (uint32_t)param_1 + 0x7e4u, out_edx);
+    t5 = (*out_edx);
+    edx = t5;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    *out_edx = edx;
+    {
+        *out_eax = (uintptr_t)esi;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -4,7 +4,7 @@
 
 uint32_t YkMyroom_YkMyroom_GetPlantModelNo(struct YkMyroom *self, uint32_t arg1, uint32_t arg2)
 {
-uint32_t edx;
+    uint32_t edx;
 
     if ((int32_t)arg1 >= 0)
     {
@@ -14,6 +14,5 @@ uint32_t edx;
     {
         edx = 0u;
     }
-    return xi_ld32(XI_PTR(unsigned char *, arg2 * 4u + (self->smt_res) + xi_ld32(XI_PTR(unsigned char *, edx * 4u + (self->smt_res) + 0x34u)) + 0x34u));
-    return 0u;
+    return xi_ld32(XI_PTR(unsigned char *, arg2 * 4u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)) + xi_ld32(XI_PTR(unsigned char *, edx * 4u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)) + 0x34u)) + 0x34u));
 }

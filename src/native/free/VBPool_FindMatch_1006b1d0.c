@@ -2,37 +2,66 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "VBPool_FindMatch_1006b1d0.h"
 
-void VBPool_FindMatch(uint32_t param_1, uint32_t *param_2, uint32_t *out_eax)
+void VBPool_FindMatch(uint32_t param_1, uint32_t *param_2, uint32_t *out_eax, uint32_t in_ebx, uint32_t in_ecx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    int iVar3;
-    uint32_t piVar4;
-    uint32_t local_4;
-    iVar3 = -1;
-      local_4 = 0xffffffff;
-      iVar1 = 0;
-      puVar2 = (uint32_t)(param_1 + 0x428);
-      piVar4 = (uint32_t)(param_1 + 0x40);
-      do {
-        if (((((int8_t)xi_ld8(XI_PTR(unsigned char *, param_1 + 8 + iVar1)) != '\0') && (xi_ld32(XI_PTR(unsigned char *, piVar4) + (-4)) == (int32_t)(*(uint32_t *)((char *)(param_2) + 20u)))) &&
-            (xi_ld32(XI_PTR(unsigned char *, piVar4) + (0)) == (int32_t)(*(uint32_t *)((char *)(param_2) + 24u)))) && (xi_ld32(XI_PTR(unsigned char *, puVar2) + (0)) <= local_4)) {
-          iVar3 = iVar1;
-          local_4 = xi_ld32(XI_PTR(unsigned char *, puVar2) + (0));
+    uint32_t eax;
+    uint32_t ebp;
+    uint32_t ebx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t loc_4;
+
+    eax = 0u;
+    ebx = in_ebx;
+    ebp = in_ecx + 0x428u;
+    esi = 0xffffffffu;
+    edi = in_ecx + 0x40u;
+    loc_4 = 0xffffffffu;
+L_1006b1e7: ;
+    if (xi_ld8(XI_PTR(unsigned char *, eax + in_ecx + 8u)) == 0u)
+    {
+        ebx = (ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax + in_ecx + 8u));
+    }
+    else
+    {
+        if (xi_ld32(XI_PTR(unsigned char *, edi - 4u)) != xi_ld32(XI_PTR(unsigned char *, param_1 + 0x14u)))
+        {
+            ebx = xi_ld32(XI_PTR(unsigned char *, edi - 4u));
         }
-        iVar1 = iVar1 + 1;
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-        piVar4 = piVar4 + 4u * (uint32_t)(8);
-      } while (iVar1 < 0x20);
-      if (iVar3 == -1) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      xi_st8(XI_PTR(unsigned char *, iVar3 + 8 + param_1), (uint8_t)(0));
-      param_1 = iVar3 * 0x20 + param_1;
-      xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0));
-      *out_eax = (uint32_t)(param_1 + 0x28); return;
-/* COW_LIFTED END */
+        else
+        {
+            if (xi_ld32(XI_PTR(unsigned char *, edi)) != xi_ld32(XI_PTR(unsigned char *, param_1 + 0x18u)))
+            {
+                ebx = xi_ld32(XI_PTR(unsigned char *, edi));
+            }
+            else
+            {
+                if (xi_ld32(XI_PTR(unsigned char *, ebp)) > loc_4)
+                {
+                    ebx = loc_4;
+                }
+                else
+                {
+                    edx = xi_ld32(XI_PTR(unsigned char *, ebp));
+                    ebx = loc_4;
+                    esi = eax;
+                    loc_4 = edx;
+                }
+            }
+        }
+    }
+    if ((int32_t)(eax + 1u) < 32)
+    {
+        eax = eax + 1u;
+        ebp = ebp + 4u;
+        edi = edi + 0x20u;
+        goto L_1006b1e7;
+    }
+    if (esi == 0xffffffffu) goto L_1006b23e;
+    xi_st8(XI_PTR(unsigned char *, esi + in_ecx + 8u), (uint8_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, esi * 0x20u + in_ecx + 0x2cu), (uint32_t)(0u));
+    { *out_eax = esi * 0x20u + in_ecx + 0x28u; return; }
+L_1006b23e: ;
+    { *out_eax = 0u; return; }
 }

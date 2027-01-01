@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiSkeletonActor_GetBattleInSchResId_100d2ef0.h"
 
-uint32_t XiSkeletonActor_GetBattleInSchResId(struct o_100d2ef0_0 *self)
+uintptr_t XiSkeletonActor_GetBattleInSchResId(struct o_100d2ed0_0 *self)
 {
     int32_t eax = (int32_t)((int8_t)self->f_87c);
     if (eax < 0)
@@ -15,4 +15,4 @@ uint32_t XiSkeletonActor_GetBattleInSchResId(struct o_100d2ef0_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_GetBattleInSchResId(a0) XiSkeletonActor_GetBattleInSchResId((struct o_100d2ef0_0 *)(uintptr_t)(a0))
+#define XiSkeletonActor_GetBattleInSchResId(a0) ((uint32_t)(uintptr_t)XiSkeletonActor_GetBattleInSchResId((struct o_100d2ed0_0 *)(uintptr_t)(a0)))

@@ -2,35 +2,38 @@
 #define XI_TYPED
 #include "CTsZoneMap_Render_shared_step_101d2260.h"
 
-void CTsZoneMap_Render_shared_step(uint32_t arg1, uint32_t arg2)
+uint32_t CTsZoneMap_Render_shared_step(uint32_t arg1, uintptr_t arg2)
 {
-    uintptr_t eax;
-    uintptr_t ecx;
-    uintptr_t t1;
-    uintptr_t t2;
-    if ((arg1 | arg2) != 0u)
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t t1;
+    uint32_t t2;
+    if ((arg1 | (uint32_t)arg2) != 0u)
     {
         goto L_101d227d;
     }
-    ((struct o_10663188 *)&g_10662e98.f_2f0)->f_0 = 0u;
-    *(&g_10662e98.f_2f4) = 0u;
-    return;
+    g_10663188 = 0u;
+    g_1066318c = 0u;
+    return 0u;
 L_101d227d:;
-    if ((((uint32_t)((struct o_10663188 *)&g_10662e98.f_2f0)->f_0 & arg1) | ((uint32_t)(*(&g_10662e98.f_2f4)) & arg2)) == 0u)
+    if (((g_10663188 & arg1) | (g_1066318c & (uint32_t)arg2)) == 0u)
     {
-        eax = *(&g_10662e98.f_2f4);
-        ecx = ((struct o_10663188 *)&g_10662e98.f_2f0)->f_0;
+        eax = g_1066318c;
+        ecx = g_10663188;
         goto L_101d22b0;
     }
-    eax = *(&g_10662e98.f_2f4);
-    ecx = ((struct o_10663188 *)&g_10662e98.f_2f0)->f_0;
-    t1 = (uint32_t)ecx & (~arg1);
-    ((struct o_10663188 *)&g_10662e98.f_2f0)->f_0 = t1;
-    t2 = (uint32_t)eax & (~arg2);
-    *(&g_10662e98.f_2f4) = t2;
-    return;
+    eax = g_1066318c;
+    ecx = g_10663188;
+    t1 = ecx & (~arg1);
+    g_10663188 = t1;
+    t2 = eax & (~(uint32_t)arg2);
+    g_1066318c = t2;
+    return t2;
 L_101d22b0:;
-    ((struct o_10663188 *)&g_10662e98.f_2f0)->f_0 = (uint32_t)((uint32_t)ecx | arg1);
-    *(&g_10662e98.f_2f4) = (uint32_t)((uint32_t)eax | arg2);
-    return;
+    g_10663188 = (uint32_t)(ecx | arg1);
+    g_1066318c = (uint32_t)(eax | (uint32_t)arg2);
+    return eax | (uint32_t)arg2;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTsZoneMap_Render_shared_step(a0, a1) CTsZoneMap_Render_shared_step((a0), (uintptr_t)(uintptr_t)(a1))

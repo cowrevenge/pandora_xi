@@ -25,8 +25,12 @@ extern void SqsnScene_GetEntryAddr(uintptr_t, uintptr_t, uintptr_t *, uintptr_t 
 void sqmdModelShow(void *self, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_10010020_4 l_c;
+#endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uint32_t eax;
     struct o_10278c10_5 *ebp;
     uintptr_t ecx;
@@ -34,10 +38,10 @@ void sqmdModelShow(void *self, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t arg
     uintptr_t edx;
     uint32_t esi;
     struct o_10278c10_4 *t1;
-    struct o_10278c10_v38 *t10;
+    struct o_10278c10_v41 *t10;
     uintptr_t t11;
-    uint32_t t12;
-    uint32_t t2;
+    uintptr_t t12;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -48,7 +52,10 @@ void sqmdModelShow(void *self, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t arg
     t1 = ((struct o_10278c10_4 *)arg_0x4);
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t2 = ((XI_AT(-12) sqmdModelValidate((uintptr_t)t1, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t2 = ((XI_AT(-12) sqmdModelValidate((uintptr_t)t1, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((uint8_t)t2) != 0u)
@@ -57,20 +64,26 @@ void sqmdModelShow(void *self, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t arg
         edi = t1;
         goto L_10278c4f;
     }
-    eax = t2;
+    eax = (uint32_t)t2;
     ecx = t3;
     edx = t4;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t5 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_c.f_0 = (uintptr_t)(&g_103b37ec);
+        t5 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t6 = (*out_ecx);
     t7 = (*out_edx);
     arg_0x8 = (uintptr_t)(&g_103b3bc4);
     arg_0x4 = (uintptr_t)(&g_103b3ae4);
     *out_edx = t7;
-    sq_debug_printf(-20, t6, out_eax, out_ecx, out_edx, t6);
-    return;
+    {
+        *out_ecx = t6;
+        *out_edx = t7;
+        *out_eax = sq_debug_printf(0, arg_0x4, &pnx_callee_eax, out_ecx, out_edx, arg_0x4);
+    }
     return;
 L_10278c4f:;
     if (((int32_t)edi->f_a4) > 0)
@@ -82,7 +95,7 @@ L_10278c4f:;
         *out_eax = edi->f_9c;
         *out_edx = edx;
         t9 = edi->f_9c;
-        t10 = (SqsnScene_GetEntryAddr((uintptr_t)ebp, t8, &pnx_callee_eax, &pnx_callee_ecx), ((struct o_10278c10_v38 *)pnx_callee_eax));
+        t10 = (SqsnScene_GetEntryAddr((uintptr_t)ebp, t8, &pnx_callee_eax, out_ecx), ((struct o_10278c10_v41 *)pnx_callee_eax));
         t11 = (*out_edx);
         t10->f_1d = (uint8_t)0xffu;
         t10->f_1c = (uint8_t)0xffu;
@@ -93,13 +106,14 @@ L_10278c4f:;
             goto L_10278c64;
         }
     }
-    t12 = (edi->f_a8 & 0xffffff00u) | ((uint8_t)(edi->f_a8 | 4u));
+    t12 = ((uint32_t)edi->f_a8 & 0xffffff00u) | ((uint8_t)((uint32_t)edi->f_a8 | 4u));
     edi->f_a8 = t12;
     return;
 }
 
 #undef sq_debug_printf
 #undef SqsnScene_GetEntryAddr
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqmdModelShow(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a3) sqmdModelShow((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

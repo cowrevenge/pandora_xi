@@ -1,20 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10130be0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10130be0 */
+#define XI_TYPED
 #include "YkWndItemCtrlEquip_YkWndItemCtrlEquip_EditHead_shared_step_10130be0.h"
 
-void YkWndItemCtrlEquip_YkWndItemCtrlEquip_EditHead_shared_step(uint32_t *param_1, uint32_t *out_ecx)
+uintptr_t YkWndItemCtrlEquip_YkWndItemCtrlEquip_EditHead_shared_step(struct o_10130be0_0 *param_1, uintptr_t *out_ecx)
 {
-*out_ecx = (uint32_t)(0u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    *(uint8_t *)((char *)(param_1) + 7u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 7u)) & 0xfc);
-;
-      iVar1 = (XI_GLOBAL(uint32_t, 0x10663740u));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (140), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, iVar1) + (137), (uint8_t)(0));
-      return;
-/* COW_LIFTED END */
+    uintptr_t t1;
+    param_1->f_7 = (uint8_t)(param_1->f_7 & 0xfcu);
+    t1 = g_10663740;
+    ((struct o_10130a80_v322 *)t1)->f_8c = 0u;
+    ((struct o_10130a80_v322 *)t1)->f_89 = (uint8_t)0u;
+    return t1;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlEquip_YkWndItemCtrlEquip_EditHead_shared_step(a0, a1) ((uint32_t)(uintptr_t)YkWndItemCtrlEquip_YkWndItemCtrlEquip_EditHead_shared_step((struct o_10130be0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

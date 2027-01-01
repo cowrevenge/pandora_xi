@@ -68,5 +68,4 @@ uint32_t CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step(uint32_t a
     return (arg2 & 0xffffff00u) | 1u;
 L_100feae1:;
     return eax & 0xffffff00u;
-    return eax;
 }

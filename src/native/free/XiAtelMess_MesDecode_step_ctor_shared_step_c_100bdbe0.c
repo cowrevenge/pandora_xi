@@ -2,18 +2,18 @@
 #define XI_TYPED
 #include "XiAtelMess_MesDecode_step_ctor_shared_step_c_100bdbe0.h"
 
-uintptr_t XiAtelMess_MesDecode_step_ctor_shared_step_c(struct o_100bdbe0_0 *arg1, struct o_1003df90_0 *arg2, struct o_1007b1c0_v232 *arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t XiAtelMess_MesDecode_step_ctor_shared_step_c(struct o_100bdbe0_0 *arg1, uintptr_t arg2, struct o_100af180_3 *arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    if ((arg2->f_0 & 0x40u) != 0u)
+    if ((((struct o_1003df90_0 *)arg2)->f_0 & 0x40u) != 0u)
     {
-        eax = ((uint32_t)in_eax & 0xffffff00u) | arg2->f_0;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | ((struct o_1003df90_0 *)arg2)->f_0;
         goto L_100bdc2f;
     }
-    eax = ((uint32_t)in_eax & 0xffffff00u) | arg2->f_0;
+    eax = ((uint32_t)in_eax & 0xffffff00u) | ((struct o_1003df90_0 *)arg2)->f_0;
     if ((eax & 0x3fu) == 2u)
     {
         eax = (eax & 0xffffff00u) | (eax & 0x3fu);
@@ -22,9 +22,9 @@ uintptr_t XiAtelMess_MesDecode_step_ctor_shared_step_c(struct o_100bdbe0_0 *arg1
     arg3->f_0_2 = (uint16_t)0xffffu;
     return 4u;
 L_100bdbff:;
-    t1 = (((((eax & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)(arg2->f_2 & 0x7fu))))) | ((((uint32_t)in_edx & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)arg2->f_3)))) << 7u)) << 7u) | (((((uint32_t)in_edx & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)arg2->f_3)))) << 7u) & 0xffff0000u)) | ((uint16_t)((uint32_t)((int8_t)(arg2->f_1 & 0x7fu))));
-    t2 = arg2->f_3;
-    t3 = arg2->f_1;
+    t1 = (((((eax & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)(((struct o_1003df90_0 *)arg2)->f_2 & 0x7fu))))) | ((((uint32_t)in_edx & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)((struct o_1003df90_0 *)arg2)->f_3)))) << 7u)) << 7u) | (((((uint32_t)in_edx & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)((struct o_1003df90_0 *)arg2)->f_3)))) << 7u) & 0xffff0000u)) | ((uint16_t)((uint32_t)((int8_t)(((struct o_1003df90_0 *)arg2)->f_1 & 0x7fu))));
+    t2 = ((struct o_1003df90_0 *)arg2)->f_3;
+    t3 = ((struct o_1003df90_0 *)arg2)->f_1;
     arg3->f_0_2 = (uint16_t)((uint16_t)t1);
     *out_edx = (((((uint32_t)in_edx & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)t2)))) << 7u) & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)(t3 & 0x7fu))));
     return 4u;
@@ -36,4 +36,4 @@ L_100bdc2f:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_MesDecode_step_ctor_shared_step_c(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)XiAtelMess_MesDecode_step_ctor_shared_step_c((struct o_100bdbe0_0 *)(uintptr_t)(a0), (struct o_1003df90_0 *)(uintptr_t)(a1), (struct o_1007b1c0_v232 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define XiAtelMess_MesDecode_step_ctor_shared_step_c(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)XiAtelMess_MesDecode_step_ctor_shared_step_c((struct o_100bdbe0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100af180_3 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

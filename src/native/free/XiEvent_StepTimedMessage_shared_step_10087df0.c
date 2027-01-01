@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiEvent_StepTimedMessage_shared_step_10087df0.h"
 
-void XiEvent_StepTimedMessage_shared_step(struct o_10087df0_0 *self, struct x_menu_conf1 *arg1, uintptr_t in_eax)
+uint32_t XiEvent_StepTimedMessage_shared_step(struct o_10087df0_0 *self, struct x_menu_conf1 *arg1, uintptr_t in_eax)
 {
     uintptr_t eax;
     uintptr_t edx;
@@ -37,7 +37,7 @@ L_10087e09:;
     t2 = (uint32_t)(((int32_t)cow_qhi(q1)) >> 3u);
     self->f_150 = (uint16_t)0u;
     self->f_14e = (uint16_t)((uint16_t)(t2 + (t2 >> 0x1fu)));
-    return;
+    return t2 >> 0x1fu;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

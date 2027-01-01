@@ -4,10 +4,10 @@
 
 uint32_t CTkMenuData_GetJumpTag(unsigned char *self, uint32_t arg1, uint32_t arg2)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t t1;
 
-    if ((int16_t)xi_ld16(self + (24)) <= (int32_t)((uint32_t)(int16_t)arg1 - 1u))
+    if ((int16_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u)) <= (int32_t)((uint32_t)(int16_t)arg1 - 1u))
     {
         eax = (uint32_t)(int16_t)arg1;
         goto L_1011b280;
@@ -17,12 +17,12 @@ uint32_t eax;
         eax = (uint32_t)(int16_t)arg1;
         goto L_1011b280;
     }
-    if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1 * 0x14u + xi_ld32(self + (4)) - 0x14u))) + (18)) != (uint16_t)arg1)
+    if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(int16_t)arg1 * 0x14u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) - 0x14u)) + 0x12u)) != (uint16_t)arg1)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1 * 0x14u + xi_ld32(self + (4)) - 0x14u));
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(int16_t)arg1 * 0x14u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) - 0x14u));
         goto L_1011b280;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1 * 0x14u + xi_ld32(self + (4)) - 0x14u));
+    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(int16_t)arg1 * 0x14u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) - 0x14u));
     if ((uint32_t)(int16_t)arg2 - 1u > 3u) goto L_1011b280;
     switch ((uint32_t)(int16_t)arg2 - 1u)
     {
@@ -30,18 +30,17 @@ uint32_t eax;
     case 1: goto L_1011b268;
     case 3: goto L_1011b270;
     case 2: goto L_1011b278;
-    default: XI_TRAP(0x11b259u, "switch");
+    default: XI_TRAP(0u, "switch");
     }
     return 0;
 L_1011b260: ;
-    return (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (24));
+    return (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax + 0x18u));
 L_1011b268: ;
-    return (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (23));
+    return (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax + 0x17u));
 L_1011b270: ;
-    return (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (26));
+    return (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax + 0x1au));
 L_1011b278: ;
-    return (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (25));
+    return (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax + 0x19u));
 L_1011b280: ;
     return eax & 0xffff0000u;
-    return eax;
 }

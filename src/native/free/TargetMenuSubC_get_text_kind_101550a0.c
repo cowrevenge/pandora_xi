@@ -4,7 +4,7 @@
 
 void TargetMenuSubC_get_text_kind(struct o_101550a0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(3 - ((uint32_t)(param_1->a_0[4] != 0)))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(3 - ((uint32_t)(param_1->f_10 != 0)))));
     return;
 }
 

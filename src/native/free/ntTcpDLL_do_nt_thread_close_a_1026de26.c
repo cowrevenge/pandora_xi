@@ -15,7 +15,7 @@ void ntTcpDLL_do_nt_thread_close_a(uintptr_t *out_eax, uintptr_t *out_ecx, uintp
     uintptr_t pnx_callee_sf = 0u;
     uintptr_t pnx_callee_zf = 0u;
     *out_eax = (uintptr_t)g_1099aeac;
-    ((XI_AT(-12) nt_thread_close(((void *)(*out_ecx)), (uintptr_t)g_1099aeac, 0u, (*out_edx), 0u, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (*out_eax));
+    ((XI_AT(-12) nt_thread_close(((void *)(*out_ecx)), (uintptr_t)g_1099aeac, 0u, (uint32_t)(*out_edx), 0u, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (*out_eax));
     (perror_fragment(0u), 0u);
     return;
 }

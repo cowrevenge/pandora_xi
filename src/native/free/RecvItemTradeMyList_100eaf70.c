@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "RecvItemTradeMyList_100eaf70.h"
 
-void RecvItemTradeMyList(struct o_100eaf70_0 *arg1, struct o_100eaf70_1 *arg2, uint32_t in_edi)
+void RecvItemTradeMyList(struct o_100eaf70_0 *arg1, struct o_100eaf70_1 *arg2, uintptr_t in_edi)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -17,7 +17,7 @@ void RecvItemTradeMyList(struct o_100eaf70_0 *arg1, struct o_100eaf70_1 *arg2, u
     eax = arg1->f_1;
     ecx = 0u;
     edx = (uintptr_t)(&arg1->a_4[0]);
-    edi = (in_edi & 0xffff0000u) | arg2->f_0_2;
+    edi = ((uint32_t)in_edi & 0xffff0000u) | arg2->f_0_2;
 L_100eaf8c:;
     if (((struct o_100eaf70_v6 *)edx)->f_0 == ((uint16_t)edi))
     {
@@ -39,4 +39,4 @@ L_100eafae:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvItemTradeMyList(a0, a1, a2) RecvItemTradeMyList((struct o_100eaf70_0 *)(uintptr_t)(a0), (struct o_100eaf70_1 *)(uintptr_t)(a1), (a2))
+#define RecvItemTradeMyList(a0, a1, a2) RecvItemTradeMyList((struct o_100eaf70_0 *)(uintptr_t)(a0), (struct o_100eaf70_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

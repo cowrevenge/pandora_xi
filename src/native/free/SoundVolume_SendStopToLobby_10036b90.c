@@ -1,38 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10036b90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10036b90 */
+#define XI_TYPED
 #include "SoundVolume_SendStopToLobby_10036b90.h"
 #include "SqsSeStop_10246020.h"
 
-uint32_t SoundVolume_SendStopToLobby(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src)
+uint32_t SoundVolume_SendStopToLobby(struct o_10036230_v29 *self, struct o_10035fb0_v13 *arg1)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = 0u;
-    uint32_t ecx;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_edx = 0u;
+    uint32_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t t1;
-    uint32_t t2;
-    t1 = (XI_GLOBAL(uint8_t, 0x104638f5u));
-    XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(1u);
-;
-    if ((uint8_t)t1 != 0u)
+    uintptr_t t2;
+    t1 = g_104638f5.f_0;
+    ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
+    if (((uint8_t)t1) != 0u)
     {
-        if ((XI_GLOBAL(uint32_t, 0x1046393cu)) != 0u)
+        if (g_1046393c != 0)
         {
-            ecx = (XI_GLOBAL(uint32_t, 0x1046393cu));
-            t2 = xi_ld32(self + (56));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (SqsSeStop(arg1, t2, 0u, 0u, 0u, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+            ecx = (uintptr_t)g_1046393c;
+            t2 = self->f_38;
+            {
+                pnx_callee_eax = reg_eax;
+                (SqsSeStop((uintptr_t)arg1, t2, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx), (uint32_t)pnx_callee_eax);
+            }
         }
-        if (xi_ld32(self + (56)) == 0x8bfu) goto L_10036bcc;
-        eax = xi_ld32(self + (56));
-        if (eax != 0x80fu) goto L_10036bd3;
-L_10036bcc: ;
-        XI_GLOBAL(uint8_t, 0x104638f4u) = (uint8_t)(0u);
-;
+        if (self->f_38 == 0x8bfu)
+        {
+            goto L_10036bcc;
+        }
+        eax = self->f_38;
+        if (eax != 0x80fu)
+        {
+            goto L_10036bd3;
+        }
+    L_10036bcc:;
+        g_104638f4 = (uint8_t)0u;
     }
-L_10036bd3: ;
-    return (uint32_t)(eax);
+L_10036bd3:;
+    return reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SoundVolume_SendStopToLobby(a0, a1, a2) SoundVolume_SendStopToLobby((struct o_10036230_v29 *)(uintptr_t)(a0), (struct o_10035fb0_v13 *)(uintptr_t)(a1))

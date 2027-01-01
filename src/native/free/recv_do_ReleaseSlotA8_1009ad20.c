@@ -1,26 +1,59 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009ad20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1009ad20 */
+#define XI_TYPED
 #include "recv_do_ReleaseSlotA8_1009ad20.h"
 #include "XiAtelBuff_fn_10092800_10092800.h"
 
-void recv_do_ReleaseSlotA8(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void recv_do_ReleaseSlotA8(struct o_1009ad20_0 *param_1, uint32_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (((param_4 != 0) && (((*(uint32_t *)((char *)(param_1) + 308u)) & 1) == param_4)) &&
-         ((param_2 != ((*(uint32_t *)((char *)(param_1) + 304u)) >> 0x1a & 0xf) ||
-          (param_3 != (*(uint32_t *)((char *)(param_1) + 304u)) >> 0x1e)))) {
-        XiAtelBuff_fn_10092800(XI_CAST(struct XiAtelBuff *, (*out_ecx)), in_eax, (pnx_sp0_src - 0x14u));
-      }
-      *(uint32_t *)((char *)(param_1) + 304u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 304u)) & 0x3ffffff ^ (param_2 & 0xf) << 0x1a ^ param_3 << 0x1e);
-;
-      *(uint32_t *)((char *)(param_1) + 308u) = (uint32_t)(uintptr_t)(((*(uint32_t *)((char *)(param_1) + 308u)) ^ param_4) & 1 ^ (*(uint32_t *)((char *)(param_1) + 308u)));
-;
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in_ebx = 0u;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uint32_t in_ebp = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    if (param_4 != 0)
+    {
+        if ((uint32_t)param_1->f_134 & 1u == param_4)
+        {
+            t1 = param_1->f_130;
+            if (param_2 != (((uint32_t)t1 >> 0x1au) & 0xfu))
+            {
+                eax = t1;
+                goto L_1009ad5c;
+            }
+            eax = t1;
+            if (param_3 == (uint32_t)eax >> 0x1eu)
+            {
+                goto L_1009ad63;
+            }
+            eax = (uint32_t)eax >> 0x1eu;
+        L_1009ad5c:;
+            (XI_AT(-20) XiAtelBuff_fn_10092800((struct o_10092800_0 *)param_1, reg_eax));
+        }
+    }
+L_1009ad63:;
+    t2 = (((uint32_t)param_1->f_130 & 0x3ffffffu) ^ ((param_2 & 0xfu) << 0x1au)) ^ ((uint32_t)param_3 << 0x1eu);
+    param_1->f_130 = t2;
+    t3 = param_1->f_134;
+    t4 = (((uint32_t)t3 ^ (uint32_t)param_4) & 1u) ^ (uint32_t)t3;
+    param_1->f_134 = t4;
+    reg_ebx = in_ebx;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_do_ReleaseSlotA8(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) recv_do_ReleaseSlotA8((struct o_1009ad20_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

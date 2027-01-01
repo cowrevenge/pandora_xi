@@ -15,7 +15,7 @@ uintptr_t D3DX_jpeg_read_raw_data(void *self, struct o_102ed705_1 *arg1, uint32_
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    struct o_10009710_1 *t7;
+    struct o_100057d0_v234 *t7;
     uintptr_t t8;
     uint32_t t9;
     if (arg1->f_10 == 0xceu)

@@ -14,16 +14,16 @@
 extern uintptr_t YmResource_YmResource_Unlink(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define YmResource_YmResource_Unlink(sp, ...) (YmResource_YmResource_Unlink)(__VA_ARGS__)
 #endif
-uintptr_t CMoGeneratorClone_Release(struct o_100480d0_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CMoGeneratorClone_Release(struct o_100480d0_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t eax;
     struct o_100480d0_v2 *ecx;
     uintptr_t edx;
-    struct o_10001cc0_1 *t1;
+    struct o_100013c0_v172 *t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     if (self->f_a8 == 0)
     {
         eax = in_eax;
@@ -36,7 +36,7 @@ uintptr_t CMoGeneratorClone_Release(struct o_100480d0_0 *self, uint32_t in_eax, 
         *out_edx = in_edx;
         t1 = ecx->f_0;
         t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
-        t3 = (uint32_t)(*out_edx);
+        t3 = (*out_edx);
         self->f_a8 = 0;
         eax = t2;
         edx = t3;
@@ -48,4 +48,4 @@ uintptr_t CMoGeneratorClone_Release(struct o_100480d0_0 *self, uint32_t in_eax, 
 #undef YmResource_YmResource_Unlink
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoGeneratorClone_Release(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CMoGeneratorClone_Release((struct o_100480d0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define CMoGeneratorClone_Release(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CMoGeneratorClone_Release((struct o_100480d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

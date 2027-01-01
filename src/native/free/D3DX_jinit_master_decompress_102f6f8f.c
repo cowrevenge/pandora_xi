@@ -1,35 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f6f8f.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f6f8f */
+#define XI_TYPED
 #include "D3DX_jinit_master_decompress_102f6f8f.h"
-#include "D3DX_master_selection_102f6c31.h"
 
-void D3DX_jinit_master_decompress(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void D3DX_jinit_master_decompress(void *self, struct o_102f6f8f_1 *arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    XI_ENTER
+    uintptr_t t1;
+    struct o_102f6f8f_v8 *t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+    *out_eax = arg1->f_4;
     *out_edx = in_edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1), 1u, 0x1cu));
+    t1 = arg1->f_4;
+    t2 = (struct o_102f6f8f_v8 *)((struct o_102f6f8f_v8 *)(XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t1)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)1u, (uintptr_t)0x1cu)));
     t3 = (*out_ecx);
-    t4 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (380), (uint32_t)(t2));
-    xi_st8(XI_PTR(unsigned char *, t2) + (8), (uint8_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t2) + (0), (uint32_t)(0x102f6ddeu));
-    xi_st32(XI_PTR(unsigned char *, t2) + (4), (uint32_t)(0x102f6f0bu));
-    *out_esi = arg1;
-    (D3DX_master_selection(0u, XI_CAST(unsigned char *, t3), in_df, in_ebp, in_ebx, in_edi, t4, in_esi, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    t5 = (*out_edx);
+    t4 = (uint32_t)(*out_edx);
+    arg1->f_17c = (uintptr_t)t2;
+    t2->f_8 = (uint8_t)0u;
+    t2->f_0 = (uintptr_t)c_102f6dde;
+    t2->f_4 = (uintptr_t)c_102f6f0b;
+    *out_esi = (uintptr_t)arg1;
+    XI_CALL_AT(-4, (uintptr_t)c_102f6c31, 0x6u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)t4, 0u);
+    t5 = (uint32_t)(*out_edx);
     *out_esi = in_esi;
     *out_edx = t5;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_jinit_master_decompress(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) D3DX_jinit_master_decompress((void *)(uintptr_t)(a0), (struct o_102f6f8f_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

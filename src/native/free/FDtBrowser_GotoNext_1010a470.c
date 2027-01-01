@@ -17,20 +17,37 @@ extern uintptr_t FDtHist_GotoNext(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 void FDtBrowser_GotoNext(struct o_1010a470_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    *out_esi = (uintptr_t)((void *)(*out_ecx));
-    uintptr_t iVar1;
-    if (((int32_t)param_1->f_8f0) != 0)
+    uint32_t in0_eax = (uint32_t)(*out_eax);
+    uint32_t in_eax = in0_eax;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uintptr_t eax;
+    void *ecx;
+    uintptr_t t1;
+    if (param_1->f_8f0 == 0)
     {
-        iVar1 = FDtHist_GotoNext(-12, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), out_edx);
-        if (iVar1 != 0)
-        {
-            param_1->f_8e8 = 3;
-            *out_eax = iVar1;
-            return;
-        }
+        goto L_1010a494;
     }
-    *out_eax = 0;
-    return;
+    ecx = param_1->f_8f0;
+    *out_eax = in_eax;
+    t1 = FDtHist_GotoNext(-12, (uintptr_t)ecx, 0u, (*out_edx), out_edx);
+    eax = t1;
+    if (eax == 0)
+    {
+        goto L_1010a494;
+    }
+    param_1->f_8e8 = 3u;
+    *out_esi = in_esi;
+    {
+        *out_eax = eax;
+        return;
+    }
+L_1010a494:;
+    *out_esi = in_esi;
+    {
+        *out_eax = 0u;
+        return;
+    }
 }
 
 #undef FDtHist_GotoNext

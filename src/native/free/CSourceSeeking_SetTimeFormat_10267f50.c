@@ -1,29 +1,62 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10267f50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10267f50 */
+#define XI_TYPED
 #include "CSourceSeeking_SetTimeFormat_10267f50.h"
 
-void CSourceSeeking_SetTimeFormat(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void CSourceSeeking_SetTimeFormat(uint32_t param_1, struct o_10001e70_v187 *param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t piVar2;
-    _Bool bVar3;
-      
-      if (param_2 == (uint32_t)0x0) {
-        *out_eax = (uint32_t)(0x80004003); return;
-      }
-      iVar1 = 4;
-      bVar3 = 1;
-      piVar2 = (uint32_t)0x1033f148u;
-      do {
-        if (iVar1 == 0) break;
-        iVar1 = iVar1 + -1;
-        bVar3 = xi_ld32(XI_PTR(unsigned char *, param_2) + (0)) == xi_ld32(XI_PTR(unsigned char *, piVar2) + (0));
-        param_2 = param_2 + 1;
-        piVar2 = piVar2 + 1;
-      } while (bVar3);
-      *out_eax = (uint32_t)(bVar3 - 1 & 0x80070057); return;
-/* COW_LIFTED END */
+    uint32_t af;
+    uint32_t cf;
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t esi;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
+    uint32_t zf;
+    if (param_2 != 0)
+    {
+        goto L_10267f62;
+    }
+    {
+        *out_eax = 0x80004003u;
+        return;
+    }
+L_10267f62:;
+    esi = (uintptr_t)param_2;
+    edi = (uintptr_t)(&g_1033f148);
+    ecx = 4u;
+    cf = 0u;
+    pf = PARITY(0u);
+    af = 0u;
+    zf = 1u;
+    sf = 0u;
+    of = 0u;
+    while (ecx)
+    {
+        {
+            uint32_t a = *((uint32_t *)esi);
+            uint32_t b = *((uint32_t *)edi);
+            uint32_t r = (uint32_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 31) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 31) & 1u;
+            pf = PARITY(r);
+        }
+        esi = (uint32_t)esi + (0u ? (-4) : 4u);
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+        if (!zf)
+        {
+            break;
+        }
+    }
+    {
+        *out_eax = (zf - 1u) & 0x80070057u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CSourceSeeking_SetTimeFormat(a0, a1, a2) CSourceSeeking_SetTimeFormat((a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

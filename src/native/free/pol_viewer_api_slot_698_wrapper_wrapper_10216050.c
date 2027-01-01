@@ -5,20 +5,40 @@
 
 void pol_viewer_api_slot_698_wrapper_wrapper(uintptr_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = param_1;
-    uintptr_t iVar1;
-    if (param_1 != 0)
+    uint32_t reg_esi = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (param_1 == 0)
     {
-        iVar1 = pol_viewer_api_slot_698_wrapper(0u, param_1, param_2, param_1, (*out_edx), &pnx_callee_ecx, out_edx);
-        if (iVar1 == 0)
-        {
-            *out_eax = 0xffffffff;
-            return;
-        }
+        edx = in_edx;
+        goto L_10216074;
     }
-    *out_eax = 1;
-    return;
+    t1 = pol_viewer_api_slot_698_wrapper(0u, param_1, param_2, param_1, param_2, out_ecx, out_edx);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    if (eax != 0)
+    {
+        goto L_10216074;
+    }
+    reg_esi = in_esi;
+    *out_edx = edx;
+    {
+        *out_eax = 0xffffffffu;
+        return;
+    }
+L_10216074:;
+    reg_esi = in_esi;
+    *out_edx = edx;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

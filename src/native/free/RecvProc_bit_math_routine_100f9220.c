@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "RecvProc_bit_math_routine_100f9220.h"
 
-uint32_t RecvProc_bit_math_routine(uint32_t *arg1, struct o_100f9220_1 *arg2, struct o_100f9220_1 *arg3, uintptr_t *out_edx)
+uint32_t RecvProc_bit_math_routine(struct o_100013c0_t3 *arg1, struct o_100f9220_1 *arg2, struct o_100f9220_1 *arg3, uintptr_t *out_edx)
 {
     uint32_t eax;
     uintptr_t edx;
@@ -16,7 +16,7 @@ uint32_t RecvProc_bit_math_routine(uint32_t *arg1, struct o_100f9220_1 *arg2, st
     eax = arg2->f_4;
     esi = arg3->f_4;
 L_100f9255:;
-    *arg1 = (uint32_t)(eax - esi);
+    arg1->f_0 = (uint32_t)(eax - esi);
 L_100f9259:;
     if ((arg2->f_0 + 1u) != arg3->f_0)
     {
@@ -32,7 +32,7 @@ L_100f9259:;
     }
     eax = arg2->f_4;
     edx = arg3->f_4;
-    *arg1 = (uint32_t)(eax - ((uint32_t)edx));
+    arg1->f_0 = (uint32_t)(eax - ((uint32_t)edx));
     *out_edx = (uint32_t)edx;
     return ((eax - ((uint32_t)edx)) & 0xffffff00u) | 1u;
 L_100f923e:;
@@ -54,4 +54,4 @@ L_100f927b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvProc_bit_math_routine(a0, a1, a2, a3) RecvProc_bit_math_routine((uint32_t *)(uintptr_t)(a0), (struct o_100f9220_1 *)(uintptr_t)(a1), (struct o_100f9220_1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define RecvProc_bit_math_routine(a0, a1, a2, a3) RecvProc_bit_math_routine((struct o_100013c0_t3 *)(uintptr_t)(a0), (struct o_100f9220_1 *)(uintptr_t)(a1), (struct o_100f9220_1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

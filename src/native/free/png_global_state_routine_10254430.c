@@ -1,33 +1,60 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10254430.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10254430 */
+#define XI_TYPED
 #include "png_global_state_routine_10254430.h"
 #include "operator_delete_10311bf0.h"
 
-void png_global_state_routine(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void png_global_state_routine(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x1066942cu));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    if ((XI_GLOBAL(uint32_t, 0x1066942cu)) != 0) {
-        cVar1 = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066942cu))) + (-1));
-        if ((cVar1 == '\0') || (cVar1 == -1)) {
-          operator_delete((XI_GLOBAL(uint32_t, 0x1066942cu)) + -1, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t in0_ecx = (uint32_t)(*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uintptr_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    if (g_1066942c == 0)
+    {
+        eax = (uintptr_t)g_1066942c;
+        edx = in_edx;
+    }
+    else
+    {
+        eax = (uintptr_t)g_1066942c;
+        if (((uint8_t *)eax)[-1] == 0u)
+        {
+            ecx = (self & 0xffffff00u) | ((uint8_t *)eax)[-1];
+            goto L_1025444c;
         }
-        else {
-          xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066942cu))) + (-1), (uint8_t)(cVar1 + -1));
+        ecx = (self & 0xffffff00u) | ((uint8_t *)eax)[-1];
+        if (((uint8_t)ecx) == 0xffu)
+        {
+            goto L_1025444c;
         }
-      }
-      XI_GLOBAL(uint32_t, 0x1066942cu) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x10669430u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x10669434u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+        ((uint8_t *)eax)[-1] = (uint8_t)((uint8_t)(((uint8_t)ecx) - 1u));
+        edx = in_edx;
+    }
+L_10254456:;
+    g_1066942c = 0;
+    g_10669430 = 0u;
+    g_10669434 = 0u;
+    *out_edx = edx;
+    {
+        *out_eax = eax;
+        return;
+    }
+L_1025444c:;
+    *out_eax = (uintptr_t)(((uint8_t *)eax) + (-1));
+    t1 = (uint32_t)(XI_AT(-8) operator_delete((uintptr_t)(((uint8_t *)eax) + (-1)), &pnx_callee_eax, out_ecx));
+    t2 = (uint32_t)(*out_edx);
+    eax = t1;
+    edx = t2;
+    goto L_10254456;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_global_state_routine(a0, a1, a2, a3) (XI_SP(a0) png_global_state_routine((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

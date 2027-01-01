@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Chn_noop_indirect_1027dd80.h"
 
-void Chn_noop_indirect(void)
+uint32_t Chn_noop_indirect(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

@@ -5,112 +5,139 @@
 #include "YkWndAuctionMarket_set_query_inner_step_shared_step_101d76a0.h"
 #include "YkWndAuctionMarket_set_query_inner_step_shared_step_a_101040e0.h"
 
-void YkWndAuctionMarket_set_query_inner_step(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t ebp, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+void YkWndAuctionMarket_set_query_inner_step(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t ebp, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t ebx = arg0;
-    uint32_t esi = arg1;
-    uint32_t edi = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_ebp = ebp;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_edx = 0u;
+    uint32_t reg_esi = in_esi;
+    uint32_t in_edx = 0u;
     uint32_t eax;
+    uint32_t ebx;
     uint32_t ecx;
+    uint32_t edi;
     uint32_t edx;
-    uint32_t target;
-    const unsigned char *ptr_arg0 = pnx_sp0 + (4);
-    /*
-       Original first call:
-         lea eax, [esp + 0x10]   ; after push ebx / push ebp / push edi, this is (uint32_t)(pnx_sp0_src + (uint32_t)(4))
-         push eax
-         push edi                ; 0
-         push ebx
-         mov ebp, ecx
-         call 0x101d76a0
+    uint32_t esi;
+    uint32_t loc_10;
+    uint32_t loc_14;
+    uint32_t loc_4;
+    uint32_t loc_8;
+    uint32_t loc_c;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
 
-       0x101d76a0 is a thiscall with ecx = self and three stack arguments.
-    */
-    eax = (uint32_t)(uintptr_t)(YkWndAuctionMarket_set_query_inner_step_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, 0u, (uint32_t)(uintptr_t)(ptr_arg0), &pnx_callee_ecx, &pnx_callee_edx));
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebx));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(ebp));
+    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
+    t1 = arg0;
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(t1));
+    reg_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
+    reg_edx = in_edx;
+    t2 = YkWndAuctionMarket_set_query_inner_step_shared_step(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), t1, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &reg_ecx, &reg_edx);
+    t3 = reg_edx;
+    eax = t2;
+    edx = t3;
+    ebx = t1;
     if (eax == 0u)
-        return;
-
-    for (;;)
     {
-        /*
-           Loop entry stack pointer is (uint32_t)(pnx_sp0_src + (uint32_t)(-4)) (push ebx) - 4 (push ebp) - 4 (push edi)
-           - 4 (push esi), i.e. (uint32_t)(pnx_sp0_src + (uint32_t)(-16)).
-
-           Therefore:
-             [esp + 0x14] == [(uint32_t)(pnx_sp0_src + (uint32_t)(4))] == the original first stack argument slot.
-             lea edx, [esp + 0x14] == (uint32_t)(pnx_sp0_src + (uint32_t)(4)).
-        */
-        ecx = eax - 2u;
-
-        if (ecx <= 6u)
-        {
-            edx = (uint32_t)xi_ld8(XI_PTR(unsigned char *, 0x101d780cu + ecx));
-            target = xi_ld32(XI_PTR(unsigned char *, 0x101d7800u + edx * 4u));
-
-            if (target == 0x101d77bbu)
-            {
-                /*
-                   101d77bb:
-                     mov ecx, [esp + 0x14]   ; [(uint32_t)(pnx_sp0_src + (uint32_t)(4))]
-                     push 0
-                     push 0
-                     and eax, 0xffff
-                     push ecx
-                     push eax
-                     push esi
-                     call 0x101040e0
-                     add esp, 0x14
-                */
-                (YkWndAuctionMarket_set_query_inner_step_shared_step_a(esi, eax & 0xFFFFu, arg_0x4, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
-            }
-            else if (target == 0x101d77b7u)
-            {
-                /*
-                   101d77b7:
-                     push -1
-                     jmp 0x101d77d7
-                */
-                YkWndAuctionMarket_OnKeyDown_shared_step_b(esi, eax & 0xFFFFu, 0xFFFFFFFFu, esi);
-            }
-            else
-            {
-                /*
-                   101d77d5:
-                     push 0
-                     jmp 0x101d77d7
-                */
-                YkWndAuctionMarket_OnKeyDown_shared_step_b(esi, eax & 0xFFFFu, 0u, esi);
-            }
-        }
-        else
-        {
-            /*
-               101d77a6:
-                 ja 0x101d77d5
-               101d77d5:
-                 push 0
-                 jmp 0x101d77d7
-            */
-            YkWndAuctionMarket_OnKeyDown_shared_step_b(esi, eax & 0xFFFFu, 0u, esi);
-        }
-
-        /*
-           101d77e6:
-             lea edx, [esp + 0x14]   ; (uint32_t)(pnx_sp0_src + (uint32_t)(4))
-             inc edi
-             push edx
-             push edi
-             push ebx
-             mov ecx, ebp
-             call 0x101d76a0
-        */
-        edi++;
-    eax = (uint32_t)(uintptr_t)(YkWndAuctionMarket_set_query_inner_step_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edi, (uint32_t)(uintptr_t)(ptr_arg0), &pnx_callee_ecx, &pnx_callee_edx));
-        if (eax == 0u)
-            break;
+        esi = in_esi;
+        loc_4 = in_ebx;
+        loc_8 = ebp;
+        loc_c = in_edi;
+        goto L_101d77fa;
     }
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
+    esi = arg1;
+    edi = 0u;
+    loc_4 = in_ebx;
+    loc_8 = ebp;
+    loc_c = in_edi;
+    loc_10 = in_esi;
+L_101d77a0: ;
+    if (eax - 2u > 6u)
+    {
+        ecx = eax - 2u;
+        goto L_101d77d5;
+    }
+    ecx = eax - 2u;
+    t4 = xi_ld32(XI_PTR(unsigned char *, 0x101d7800u + xi_ld8(XI_PTR(unsigned char *, 0x101d780cu + ecx)) * 4u));
+    edx = xi_ld8(XI_PTR(unsigned char *, 0x101d780cu + ecx));
+    switch (t4 - XI_RD)
+    {
+    case 0x101d77b7u: goto L_101d77b7;
+    case 0x101d77bbu: goto L_101d77bb;
+    case 0x101d77d5u: goto L_101d77d5;
+    default: XI_TRAP(0u, "switch");
+    }
+    return;
+L_101d77b7: ;
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(0xffffffffu));
+    loc_14 = 0xffffffffu;
+L_101d77d7: ;
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint16_t)eax));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
+    reg_esi = esi;
+    reg_eax = (uint16_t)eax;
+    t7 = YkWndAuctionMarket_OnKeyDown_shared_step_b(esi, (uint16_t)eax, loc_14, reg_esi);
+    eax = t7;
+L_101d77e6: ;
+    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(edi + 1u));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(ebx));
+    reg_eax = eax;
+    reg_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
+    t8 = YkWndAuctionMarket_set_query_inner_step_shared_step(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), ebx, edi + 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &reg_ecx, &reg_edx);
+    t9 = reg_edx;
+    eax = t8;
+    edx = t9;
+    edi = edi + 1u;
+    if (eax != 0u)
+    {
+        loc_4 = xi_ld32(pnx_sp0 + (-4));
+        loc_8 = xi_ld32(pnx_sp0 + (-8));
+        loc_c = xi_ld32(pnx_sp0 + (-12));
+        loc_10 = xi_ld32(pnx_sp0 + (-16));
+        goto L_101d77a0;
+    }
+    esi = xi_ld32(pnx_sp0 + (-16));
+    loc_4 = xi_ld32(pnx_sp0 + (-4));
+    loc_8 = xi_ld32(pnx_sp0 + (-8));
+    loc_c = xi_ld32(pnx_sp0 + (-12));
+L_101d77fa: ;
+    reg_ebx = loc_4;
+    reg_esi = esi;
+    reg_edi = loc_c;
+    reg_ebp = loc_8;
+    return;
+L_101d77bb: ;
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
+    t5 = arg0;
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(t5));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint16_t)eax));
+    xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
+    reg_esi = esi;
+    reg_eax = (uint16_t)eax;
+    { pnx_callee_eax = reg_eax; t6 = (YkWndAuctionMarket_set_query_inner_step_shared_step_a(esi, (uint16_t)eax, t5, 0u, 0u, &pnx_callee_eax), pnx_callee_eax); }
+    eax = t6;
+    goto L_101d77e6;
+L_101d77d5: ;
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
+    loc_14 = 0u;
+    goto L_101d77d7;
+    return;
 }

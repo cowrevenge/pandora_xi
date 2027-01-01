@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsUserDataArchive_Destroy(uint32_t pnx_entry, uint32_t **arg1);
+void FsUserDataArchive_Destroy(uint32_t pnx_entry, struct o_100108b0_v278 *arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsUserDataArchive_Destroy(a0, a1, a2) (XI_SP(a2) FsUserDataArchive_Destroy(((a0) == 0x101b9e9du ? 1u : (a0) == 0x101b9ea1u ? 2u : (a0) == 0x101b9ea7u ? 3u : (a0) == 0x101b9eb1u ? 4u : 0u), (uint32_t **)(uintptr_t)(a1)))
+#define FsUserDataArchive_Destroy(a0, a1, a2) (XI_SP(a2) FsUserDataArchive_Destroy(((a0) == 0x101b9e9du ? 1u : (a0) == 0x101b9ea1u ? 2u : (a0) == 0x101b9ea7u ? 3u : (a0) == 0x101b9eb1u ? 4u : 0u), (struct o_100108b0_v278 *)(uintptr_t)(a1)))
 #endif

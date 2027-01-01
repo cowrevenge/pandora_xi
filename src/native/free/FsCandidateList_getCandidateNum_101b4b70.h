@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsCandidateList_getCandidateNum(struct o_10156820_0 *param_1, uintptr_t *out_eax);
+void FsCandidateList_getCandidateNum(struct o_1010d190_v6 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsCandidateList_getCandidateNum(a0, a1) FsCandidateList_getCandidateNum((struct o_10156820_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define FsCandidateList_getCandidateNum(a0, a1) FsCandidateList_getCandidateNum((struct o_1010d190_v6 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

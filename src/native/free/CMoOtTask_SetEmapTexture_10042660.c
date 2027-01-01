@@ -4,11 +4,11 @@
 #include "CMoTask_Destructor_100747c0.h"
 #include "CMoTask_unlink_from_list_10055250.h"
 
-void CMoOtTask_SetEmapTexture(uintptr_t *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void CMoOtTask_SetEmapTexture(struct o_10004ed0_0 *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     *out_esi = (uintptr_t)((struct o_10042660_5 *)(*out_ecx));
-    param_1[0] = (uintptr_t)c_1032aeb0;
+    param_1->f_0 = (uintptr_t)c_1032aeb0;
     *out_eax = (CMoTask_unlink_from_list((uintptr_t)((struct o_10042660_5 *)(*out_ecx))), 0u);
     *out_eax = (XI_AT(-8) CMoTask_Destructor(in_esi, (*out_eax), out_edx));
     if ((param_2 & 1) != 0)
@@ -20,4 +20,4 @@ void CMoOtTask_SetEmapTexture(uintptr_t *param_1, uint32_t param_2, uintptr_t in
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoOtTask_SetEmapTexture(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) CMoOtTask_SetEmapTexture((uintptr_t *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define CMoOtTask_SetEmapTexture(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) CMoOtTask_SetEmapTexture((struct o_10004ed0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -17,12 +17,26 @@ extern uintptr_t free_sopen_10315ed6(uint32_t, uintptr_t, uintptr_t, uintptr_t, 
 void free_open_10315ebf(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t in_sf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = ((uint32_t)free_sopen_10315ed6(-20, 0x0u, param_3, param_2, (*out_edx), in_ebx, in_edi, (*out_edx), in_esi, in_sf, in_ebx, in_edi, in_esi, param_1, 0u, 0x40, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, param_2, 0u, param_3));
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t edx;
+    uint32_t t1;
+    {
+        pnx_callee_eax = (*out_eax);
+        ((uint32_t)free_sopen_10315ed6(-20, 0x0u, param_3, param_2, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, in_sf, reg_ebx, reg_edi, reg_esi, param_1, (uint32_t)param_1 >> 24, 0x40u, 0x40u >> 24, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uint32_t)param_1 >> 24, param_2, 0x40u >> 24, param_3));
+    }
+    t1 = (uint32_t)(*out_edx);
+    edx = t1;
+    *out_edx = edx;
     return;
 }
 

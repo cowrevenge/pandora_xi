@@ -3,26 +3,39 @@
 #include "CameraCache_CacheViewProjection_100441c0.h"
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
 
-void CameraCache_CacheViewProjection(uint32_t param_1, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t CameraCache_CacheViewProjection(uint32_t param_1, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    uint32_t puVar3;
-    (KO_MapLocation_fn_1000bdb0(XI_CAST(struct KO_MapLocation *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3528))), 2u, in_esi, 0u), 0u);
-      puVar2 = (uint32_t)((int)param_1 + 0x10);
-      puVar3 = (uint32_t)((int)param_1 + 0x90);
-      for (iVar1 = 0x10; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar3) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar2) + (0))));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-        puVar3 = puVar3 + 4u * (uint32_t)(1);
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (200), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (196), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (192), (uint32_t)(0));
-      (KO_MapLocation_fn_1000bdb0(XI_CAST(struct KO_MapLocation *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3528))), 3u, (in_ebx + 80u), 0u), 0u);
-      return;
-/* COW_LIFTED END */
+    uint32_t reg_eax = 0u;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = in_esi;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in_edi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+
+    *out_edx = in_edx;
+    KO_MapLocation_fn_1000bdb0(XI_CAST(struct KO_MapLocation *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u)) + 0xdc8u))), 2u, param_1 + 0x10u, 0u);
+    t1 = (*out_edx);
+    edx = t1;
+    esi = param_1 + 0x10u;
+    edi = param_1 + 0x90u;
+    ecx = 0x10u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (0u ? (uint32_t)-4 : 4u); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0xc8u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0xc4u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0xc0u), (uint32_t)(0u));
+    reg_eax = 0u;
+    t2 = KO_MapLocation_fn_1000bdb0(XI_CAST(struct KO_MapLocation *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u)) + 0xdc8u))), 3u, param_1 + 0x50u, 0u);
+    eax = t2;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    return eax;
 }

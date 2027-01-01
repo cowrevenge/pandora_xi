@@ -1,23 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10135850.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10135850 */
+#define XI_TYPED
 #include "CTkInspect_reset_wrapper_10135850.h"
+
+/* not converted yet: CTkInspect_CTkInspect_reset */
+#ifdef XI_JUDGE32
 #include "CTkInspect_CTkInspect_reset_10131530.h"
-
-void CTkInspect_reset_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define CTkInspect_CTkInspect_reset(a0, a1, a2, a3, a4) (CTkInspect_CTkInspect_reset)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void CTkInspect_CTkInspect_reset(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void CTkInspect_reset_wrapper(struct o_10135850_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (CTkInspect_CTkInspect_reset(param_1, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333898u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (116), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (184), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (188), (uint32_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    {
+        pnx_callee_esi = (*out_esi);
+        (CTkInspect_CTkInspect_reset((uintptr_t)param_1, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    }
+    param_1->f_0 = (struct o_101315c0_v9 *)c_10333898;
+    param_1->a_34[16].f_0 = 0u;
+    param_1->f_b8 = 0u;
+    param_1->f_bc = 0u;
+    *out_esi = in_esi;
+    {
+        *out_eax = (uintptr_t)param_1;
+        return;
+    }
 }
+
+#undef CTkInspect_CTkInspect_reset
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkInspect_reset_wrapper(a0, a1, a2, a3, a4) CTkInspect_reset_wrapper((struct o_10135850_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

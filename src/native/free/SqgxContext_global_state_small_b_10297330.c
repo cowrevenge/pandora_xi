@@ -1,15 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10297330.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10297330 */
+#define XI_TYPED
 #include "SqgxContext_global_state_small_b_10297330.h"
 
-uint32_t SqgxContext_global_state_small_b(uint32_t pnx_sp0_src, float arg_0x4)
+uintptr_t SqgxContext_global_state_small_b(float arg_0x4)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d2;
-    uint32_t t1;
-    t1 = (XI_GLOBAL(uint32_t, 0x1099d200u));
+    double d2;
+    uintptr_t t1;
+    t1 = g_1099d200;
     d2 = (double)arg_0x4;
-    xi_stf32(XI_PTR(unsigned char *, t1) + (288), (float)((float)d2));
+    ((struct o_1024d2e0_v104 *)t1)->f_120 = (float)((float)d2);
     return t1;
-    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqgxContext_global_state_small_b(a0, a1) ((uint32_t)(uintptr_t)SqgxContext_global_state_small_b((a1)))

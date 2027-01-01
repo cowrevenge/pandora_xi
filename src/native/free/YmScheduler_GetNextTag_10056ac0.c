@@ -4,13 +4,11 @@
 
 uint32_t YmScheduler_GetNextTag(uint32_t p)
 {
-const uint32_t v = xi_ld32(XI_PTR(unsigned char *, p) + (0));
+    uint32_t eax;
 
-    if ((v & 0xFFu) == 0u)
-    {
-        return 0u;
-    }
-
-    return ((v >> 6u) & 0x7Cu) + p;
+    if ((uint8_t)xi_ld32(XI_PTR(unsigned char *, p)) == 0u) goto L_10056ad5;
+    eax = xi_ld32(XI_PTR(unsigned char *, p));
+    return p + (eax >> 6u & 0x7cu);
+L_10056ad5: ;
     return 0u;
 }

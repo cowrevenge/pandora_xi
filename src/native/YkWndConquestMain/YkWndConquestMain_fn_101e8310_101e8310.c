@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndConquestMain_fn_101e8310_101e8310.h"
 
-void YkWndConquestMain_fn_101e8310(void)
+uint32_t YkWndConquestMain_fn_101e8310(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

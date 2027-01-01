@@ -4,12 +4,12 @@
 #include "CMoOT_ctor_alt_100552e0.h"
 #include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 
-void CMoOT_dtor(uintptr_t *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void CMoOT_dtor(struct o_10004eb0_0 *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (CMoOT_ctor_alt(param_1, (*out_eax), &pnx_callee_ecx, out_edx), 0u);
+    *out_eax = (CMoOT_ctor_alt((struct o_10004ed0_0 *)param_1, (*out_eax), &pnx_callee_ecx, out_edx), 0u);
     if ((param_2 & 1) != 0)
     {
         *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), in_esi, &pnx_callee_edx);
@@ -19,4 +19,4 @@ void CMoOT_dtor(uintptr_t *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoOT_dtor(a0, a1, a2, a3, a4, a5, a6, a7) CMoOT_dtor((uintptr_t *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define CMoOT_dtor(a0, a1, a2, a3, a4, a5, a6, a7) CMoOT_dtor((struct o_10004eb0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

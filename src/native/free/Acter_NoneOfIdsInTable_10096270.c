@@ -5,31 +5,89 @@
 
 void Acter_NoneOfIdsInTable(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    char cVar1;
-    cVar1 = Acter_NoneOfIdsInTable_shared_step(0u);
-    if (cVar1 == '\0')
+    uint32_t in0_ecx = (uint32_t)(*out_ecx);
+    uint32_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uint32_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uint32_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uint32_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uint32_t t8;
+    uintptr_t t9;
+    *out_edx = in_edx;
+    t1 = Acter_NoneOfIdsInTable_shared_step(0u);
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (((uint8_t)eax) != 0u)
     {
-        cVar1 = Acter_NoneOfIdsInTable_shared_step(2u);
-        if (cVar1 == '\0')
-        {
-            cVar1 = Acter_NoneOfIdsInTable_shared_step(7u);
-            if (cVar1 == '\0')
-            {
-                cVar1 = Acter_NoneOfIdsInTable_shared_step(10u);
-                if (cVar1 == '\0')
-                {
-                    cVar1 = Acter_NoneOfIdsInTable_shared_step(28u);
-                    if (cVar1 == '\0')
-                    {
-                        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
-                        return;
-                    }
-                }
-            }
-        }
+        goto L_100962b9;
     }
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
-    return;
+    *out_eax = eax;
+    *out_edx = edx;
+    t4 = Acter_NoneOfIdsInTable_shared_step(2u);
+    t5 = (uint32_t)(*out_ecx);
+    t6 = (*out_edx);
+    eax = t4;
+    ecx = t5;
+    edx = t6;
+    if (((uint8_t)eax) != 0u)
+    {
+        goto L_100962b9;
+    }
+    *out_eax = eax;
+    *out_edx = edx;
+    t7 = Acter_NoneOfIdsInTable_shared_step(7u);
+    t8 = (uint32_t)(*out_ecx);
+    t9 = (*out_edx);
+    eax = t7;
+    ecx = t8;
+    edx = t9;
+    if (((uint8_t)eax) != 0u)
+    {
+        goto L_100962b9;
+    }
+    *out_eax = eax;
+    *out_edx = edx;
+    t10 = Acter_NoneOfIdsInTable_shared_step(0xau);
+    t11 = (uint32_t)(*out_ecx);
+    t12 = (*out_edx);
+    eax = t10;
+    ecx = t11;
+    edx = t12;
+    if (((uint8_t)eax) != 0u)
+    {
+        goto L_100962b9;
+    }
+    *out_eax = eax;
+    t13 = Acter_NoneOfIdsInTable_shared_step(0x1cu);
+    eax = t13;
+    if (((uint8_t)eax) != 0u)
+    {
+        goto L_100962b9;
+    }
+    {
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | 1u;
+        return;
+    }
+L_100962b9:;
+    {
+        *out_eax = (uint32_t)eax & 0xffffff00u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

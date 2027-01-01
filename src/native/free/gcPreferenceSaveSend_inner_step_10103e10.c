@@ -2,43 +2,56 @@
 #define XI_TYPED
 #include "gcPreferenceSaveSend_inner_step_10103e10.h"
 
-void gcPreferenceSaveSend_inner_step(uintptr_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax)
+void gcPreferenceSaveSend_inner_step(uintptr_t param_1, uintptr_t param_2, uint32_t param_3, uintptr_t *out_eax)
 {
-    *out_eax = param_3;
-    uint32_t uVar1;
-    uint32_t iVar2;
-    uint32_t uVar3;
-    uintptr_t puVar4;
-    if ((((param_3 * 5) + 5) * 10) < 0x40)
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t esi;
+    uint32_t t1;
+    if (((int32_t)((param_3 * 0x32u) + 0x32u)) >= 64)
     {
-        puVar4 = (uint32_t)((param_3 * 0x32) + param_2);
-        for (iVar2 = 0xc; iVar2 != 0; iVar2 = iVar2 + (-1))
-        {
-            ((struct o_10103e10_v6 *)param_1)->f_0_4 = ((struct o_10103e10_v6 *)puVar4)->f_0_4;
-            puVar4 = (uintptr_t)((((struct o_10103e10_v6 *)puVar4) + (1)));
-            param_1 = (uintptr_t)((((struct o_10103e10_v6 *)param_1) + (1)));
-        }
-        ((struct o_10103e10_v6 *)param_1)->f_0_2 = (uint16_t)((struct o_10103e10_v6 *)puVar4)->f_0_2;
-        *out_eax = 0x32;
+        goto L_10103e48;
+    }
+    esi = (uint32_t)param_2 + (param_3 * 0x32u);
+    edi = param_1;
+    ecx = 0xcu;
+    while (ecx)
+    {
+        ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
+        esi = (uint32_t)esi + (0u ? (-4) : 4u);
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((struct o_10015cb0_v964 *)esi)->f_0_2;
+    {
+        *out_eax = 0x32u;
         return;
     }
-    uVar1 = (param_3 * (-0x32)) + 0x40;
-    puVar4 = (uint32_t)(param_2 + (param_3 * 0x32));
-    for (uVar3 = uVar1 >> 2; uVar3 != 0; uVar3 = uVar3 - 1)
+L_10103e48:;
+    t1 = 0x40u - (param_3 * 0x32u);
+    esi = (uint32_t)param_2 + (param_3 * 0x32u);
+    edi = param_1;
+    ecx = t1 >> 2u;
+    while (ecx)
     {
-        *((uint32_t *)param_1) = *((uint32_t *)puVar4);
-        puVar4 = (uintptr_t)(((uint32_t *)puVar4) + (1));
-        param_1 = (uintptr_t)(((uint32_t *)param_1) + (1));
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        esi = (uint32_t)esi + (0u ? (-4) : 4u);
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
     }
-    for (uVar3 = uVar1 & 3; uVar3 != 0; uVar3 = uVar3 - 1)
+    ecx = t1 & 3u;
+    while (ecx)
     {
-        *((uint8_t *)param_1) = (uint8_t)(*((uint8_t *)puVar4));
-        puVar4 = (uintptr_t)(((uint8_t *)puVar4) + (1));
-        param_1 = (uintptr_t)(((uint8_t *)param_1) + (1));
+        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+        esi = (uint32_t)esi + (0u ? (-1) : 1u);
+        edi = (uint32_t)edi + (0u ? (-1) : 1u);
+        ecx--;
     }
-    *out_eax = uVar1;
-    return;
+    {
+        *out_eax = t1;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcPreferenceSaveSend_inner_step(a0, a1, a2, a3) gcPreferenceSaveSend_inner_step((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define gcPreferenceSaveSend_inner_step(a0, a1, a2, a3) gcPreferenceSaveSend_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

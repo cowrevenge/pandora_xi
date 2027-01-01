@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiExit(uint32_t in_edx, uintptr_t *out_edx);
+uintptr_t XiExit(uintptr_t in_edx, uintptr_t *out_edx, uintptr_t in_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiExit(a0, a1, a2) (XI_SP(a1) XiExit((a0), (uintptr_t *)(uintptr_t)(a2)))
+#define XiExit(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) XiExit((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))))
 #endif

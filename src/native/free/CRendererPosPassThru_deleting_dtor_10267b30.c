@@ -15,7 +15,7 @@ void CRendererPosPassThru_deleting_dtor(void *param_1, uint32_t param_2, uint32_
     {
         (XI_AT(-12) operator_delete(in_esi - 8u, out_eax, &pnx_callee_ecx));
     }
-    *out_eax = (uintptr_t)(((void *)((unsigned char *)param_1 - 8)));
+    *out_eax = (uintptr_t)(((void *)((unsigned char *)param_1 - XI_BY(8, 16))));
     return;
 }
 

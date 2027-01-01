@@ -4,13 +4,13 @@
 
 void FDtXi_FDtXi_touch_globals(uintptr_t *out_eax)
 {
-    *out_eax = *(&g_104e1958.a_0[0].f_214);
-    if ((*(&g_104e1958.a_0[0].f_214)) == 0)
+    *out_eax = *((uintptr_t *)&g_104e1958.a_0[0].p_214);
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_214)) == 0)
     {
         *out_eax = -1;
         return;
     }
-    *out_eax = (uint32_t)((int)((int16_t)((struct o_10114a20_v2 *)(*(&g_104e1958.a_0[0].f_214)))->f_232));
+    *out_eax = (uint32_t)((int)((int16_t)((struct o_10114a20_v2 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_214)))->f_232));
     return;
 }
 

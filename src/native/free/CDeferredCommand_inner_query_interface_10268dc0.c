@@ -2,15 +2,14 @@
 #define XI_TYPED
 #include "CDeferredCommand_inner_query_interface_10268dc0.h"
 
-void CDeferredCommand_inner_query_interface(uint32_t in_edx, uintptr_t arg_0x4)
+uintptr_t CDeferredCommand_inner_query_interface(uint32_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
-    uint32_t **t1;
-    t1 = ((uint32_t ***)arg_0x4)[-2];
+    struct o_100013c0_v109 *t1;
+    t1 = ((struct o_100013c0_v109 **)arg_0x4)[-2];
     arg_0x4 = (uintptr_t)t1;
-    (void)XI_CALL_AT(0, (uintptr_t)(*(*t1)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)(*t1), (uintptr_t)in_edx);
-    return;
+    return XI_CALL_AT(0, (uintptr_t)t1->f_0->f_0, 0x17u, (uintptr_t)t1, (uintptr_t)t1->f_0, (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDeferredCommand_inner_query_interface(a0, a1, a2) (XI_SP(a1) CDeferredCommand_inner_query_interface((a0), (uintptr_t)(uintptr_t)(a2)))
+#define CDeferredCommand_inner_query_interface(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) CDeferredCommand_inner_query_interface((a0), (uintptr_t)(uintptr_t)(a2))))

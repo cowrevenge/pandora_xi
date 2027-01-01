@@ -24,7 +24,7 @@ uint32_t YkWndItemCtrlHandover_DispFilter(struct o_100eafc0_v8 *arg1, uintptr_t 
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    uintptr_t t3;
+    uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
@@ -44,7 +44,7 @@ uint32_t YkWndItemCtrlHandover_DispFilter(struct o_100eafc0_v8 *arg1, uintptr_t 
 L_10139771:;
     t1 = (eax & 0xffffff00u) | arg1->f_2;
     t2 = g_105781a8;
-    t3 = CTkEquip_IsEquipment(-16, t2, t1, 0u, 0u, in_edx, &pnx_callee_ebx, out_ecx, out_edx);
+    t3 = ((uint32_t)CTkEquip_IsEquipment(-16, t2, t1, 0u, 0u, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (((uint8_t)t3) == 0u)

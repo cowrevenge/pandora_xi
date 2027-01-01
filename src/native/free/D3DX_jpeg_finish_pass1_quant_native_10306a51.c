@@ -4,8 +4,8 @@
 
 uint32_t D3DX_jpeg_finish_pass1_quant_native(uint32_t pnx_entry, struct o_10306a51_1 *self, uint32_t in_eax, struct o_10306a51_1 *in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
     uint32_t eax;
     uintptr_t ecx;
     uint32_t edi;
@@ -19,8 +19,8 @@ uint32_t D3DX_jpeg_finish_pass1_quant_native(uint32_t pnx_entry, struct o_10306a
             edx = (uint32_t)(*out_edx);
             in_eax = in_edi;
             esi = 0u;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10306a5d;
         case 2:
             eax = machine_eax;
@@ -28,8 +28,8 @@ uint32_t D3DX_jpeg_finish_pass1_quant_native(uint32_t pnx_entry, struct o_10306a
             edx = (uint32_t)(*out_edx);
             esi = in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10306a60;
         case 3:
             eax = machine_eax;
@@ -37,8 +37,8 @@ uint32_t D3DX_jpeg_finish_pass1_quant_native(uint32_t pnx_entry, struct o_10306a
             edx = (uint32_t)(*out_edx);
             esi = in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10306a66;
         case 4:
             eax = machine_eax;
@@ -46,8 +46,8 @@ uint32_t D3DX_jpeg_finish_pass1_quant_native(uint32_t pnx_entry, struct o_10306a
             edx = (uint32_t)(*out_edx);
             esi = in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10306a6c;
         case 5:
             eax = machine_eax;
@@ -55,8 +55,8 @@ uint32_t D3DX_jpeg_finish_pass1_quant_native(uint32_t pnx_entry, struct o_10306a
             edx = (uint32_t)(*out_edx);
             esi = in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10306a71;
         case 6:
             eax = machine_eax;
@@ -64,8 +64,8 @@ uint32_t D3DX_jpeg_finish_pass1_quant_native(uint32_t pnx_entry, struct o_10306a
             edx = (uint32_t)(*out_edx);
             esi = in_esi;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10306a77;
         default:
             break;

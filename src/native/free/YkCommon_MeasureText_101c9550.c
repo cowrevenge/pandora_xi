@@ -1,26 +1,21 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c9550 */
 #define XI_TYPED
 #include "YkCommon_MeasureText_101c9550.h"
-
-/* not converted yet: get_font_by_index */
-#ifdef XI_JUDGE32
 #include "get_font_by_index_101c8c30.h"
-#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void get_font_by_index(uintptr_t, uintptr_t *);
-#endif
+
 uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
@@ -38,8 +33,8 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             in_ebx = machine_ebx;
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c9559;
         case 2:
             in_eax = (*out_eax);
@@ -47,8 +42,8 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             in_ebx = machine_ebx;
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c955d;
         case 3:
             eax = (*out_eax);
@@ -57,8 +52,8 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             in_ebx = machine_ebx;
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c956b;
         case 4:
             eax = (*out_eax);
@@ -67,8 +62,8 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             in_ebx = machine_ebx;
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c956d;
         case 5:
             eax = (*out_eax);
@@ -77,12 +72,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c9579;
         case 6:
             eax = (*out_eax);
@@ -91,12 +86,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c957d;
         case 7:
             eax = (*out_eax);
@@ -105,12 +100,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c9583;
         case 8:
             eax = (*out_eax);
@@ -119,12 +114,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c9585;
         case 9:
             eax = (*out_eax);
@@ -133,12 +128,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c958e;
         case 10:
             eax = (*out_eax);
@@ -147,12 +142,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c9593;
         case 11:
             eax = (*out_eax);
@@ -161,12 +156,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c9598;
         case 12:
             eax = (*out_eax);
@@ -175,12 +170,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c95a2;
         case 13:
             eax = (*out_eax);
@@ -189,12 +184,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c95a7;
         case 14:
             eax = (*out_eax);
@@ -203,12 +198,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c95b1;
         case 15:
             eax = (*out_eax);
@@ -217,12 +212,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c95c2;
         case 16:
             eax = (*out_eax);
@@ -231,12 +226,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c95ca;
         case 17:
             eax = (*out_eax);
@@ -245,12 +240,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c95cf;
         case 18:
             eax = (*out_eax);
@@ -259,12 +254,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c95d3;
         case 19:
             eax = (*out_eax);
@@ -273,12 +268,12 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c95e1;
         case 20:
             eax = (*out_eax);
@@ -287,17 +282,16 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
             ebx = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_ebx = l_8;
-            in_esi = l_4;
-            *out_ebx = l_8;
-            *out_edi = l_c;
-            *out_esi = l_4;
+            in_edi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c95e9;
         default:
             break;
     }
-E_101c9550:;
     if (arg_0x4 != 0)
     {
         esi = arg_0x4;
@@ -312,7 +306,7 @@ L_101c955d:;
 E_101c955d:;
     *out_eax = in_eax;
     *out_ecx = self;
-    t1 = (get_font_by_index(0u, out_eax), (*out_eax));
+    t1 = (get_font_by_index(0u, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     if (t1 != 0)
     {
@@ -349,7 +343,7 @@ E_101c9579:;
         edx = (uint32_t)((int8_t)((uint8_t *)esi)[-1]);
     }
 E_101c9585:;
-    arg_0x4 = (uint32_t)((uint8_t)ecx);
+    arg_0x4 = ((uint32_t)arg_0x4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)((uint8_t)ecx))) << 0);
     if (((uint8_t)ecx) != 0x85u)
     {
     E_101c958e:;
@@ -363,22 +357,22 @@ E_101c9585:;
             goto L_101c95a2;
         }
     E_101c9598:;
-        ecx = (*((struct o_n18408 **)eax))->a_0[95];
+        ecx = (*((struct o_n18434 **)eax))->a_0[95];
     L_101c95cf:;
     E_101c95cf:;
         if (ecx != 0)
         {
         E_101c95d3:;
-            edi = (((uint32_t)edi + ((uint32_t)((int16_t)((struct o_101177d0_v1302 *)ecx)->f_22))) - ((uint32_t)((int16_t)((struct o_101177d0_v1302 *)ecx)->f_20))) - 1u;
-            ecx = (uint32_t)((int16_t)((struct o_101177d0_v1302 *)ecx)->f_20);
+            edi = (((uint32_t)edi + ((uint32_t)((int16_t)((struct o_10018d00_v90 *)ecx)->f_22))) - ((uint32_t)((int16_t)((struct o_10018d00_v90 *)ecx)->f_20))) - 1u;
+            ecx = (uint32_t)((int16_t)((struct o_10018d00_v90 *)ecx)->f_20);
         }
     }
 L_101c95e1:;
 E_101c95e1:;
-    if (((struct o_100b25f0_v323 *)esi)->f_1 != 0u)
+    if (((struct o_10076ab0_v1470 *)esi)->f_1 != 0u)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_100b25f0_v323 *)esi)->f_1;
-        esi = (uintptr_t)(&((struct o_100b25f0_v323 *)esi)->f_1);
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10076ab0_v1470 *)esi)->f_1;
+        esi = (uintptr_t)(&((struct o_10076ab0_v1470 *)esi)->f_1);
         goto L_101c9579;
     }
 L_101c95e9:;
@@ -394,7 +388,7 @@ E_101c95a2:;
         goto L_101c95b1;
     }
 E_101c95a7:;
-    ecx = (*((struct o_n18408 **)eax))->a_0[96];
+    ecx = (*((struct o_n18434 **)eax))->a_0[96];
     goto L_101c95cf;
 L_101c95b1:;
 E_101c95b1:;
@@ -410,12 +404,11 @@ E_101c95c2:;
         goto L_101c95e1;
     }
 E_101c95ca:;
-    ecx = (*((struct o_n18408 **)eax))->a_0[(int32_t)((uint32_t)ecx)];
+    ecx = (*((struct o_n18434 **)eax))->a_0[(int32_t)((uint32_t)ecx)];
     goto L_101c95cf;
-    return eax;
+    return 0u;
 }
 
-#undef get_font_by_index
 #undef l_4
 #undef l_8
 #undef l_c

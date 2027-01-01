@@ -17,9 +17,14 @@ extern void free_NMSG_WRITE_10321d5c(uint32_t, uintptr_t, uintptr_t, uintptr_t, 
 void free_FF_MSGBANNER_10321d23(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
@@ -43,7 +48,10 @@ void free_FF_MSGBANNER_10321d23(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in
     }
 L_10321d3a:;
     *out_edx = in_edx;
-    (free_NMSG_WRITE_10321d5c(-8, 0x0u, 0xfcu, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xfcu), (*out_eax));
+    {
+        pnx_callee_eax = (uintptr_t)((struct o_1031343f_v5 *)(*out_eax));
+        (free_NMSG_WRITE_10321d5c(-8, 0x0u, 0xfcu, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xfcu), (uint32_t)pnx_callee_eax);
+    }
     t1 = (uint32_t)(*out_edx);
     if (g_109b29d8 == 0)
     {
@@ -55,16 +63,19 @@ L_10321d3a:;
     {
         eax = (uintptr_t)g_109b29d8;
         edx = t1;
-        *out_eax = (uintptr_t)((struct o_1031343f_v6 *)eax);
+        *out_eax = (uintptr_t)((struct o_1031343f_v5 *)eax);
         *out_edx = edx;
-        t2 = XI_CALL_AT(0, (uintptr_t)((struct o_1031343f_v6 *)eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0xfcu);
+        t2 = XI_CALL_AT(0, (uintptr_t)((struct o_1031343f_v5 *)eax), 0x12u, (uintptr_t)0u, (uintptr_t)0xfcu, (uintptr_t)0u, 0u);
         t3 = (*out_ecx);
         t4 = (uint32_t)(*out_edx);
         eax = t2;
         ecx = t3;
         edx = t4;
     }
-    (free_NMSG_WRITE_10321d5c(-8, 0x0u, 0xffu, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xffu), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (uintptr_t)((struct o_1031343f_v5 *)(*out_eax));
+        (free_NMSG_WRITE_10321d5c(-8, 0x0u, 0xffu, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xffu), (uint32_t)pnx_callee_eax);
+    }
 L_10321d5b:;
     return;
 }

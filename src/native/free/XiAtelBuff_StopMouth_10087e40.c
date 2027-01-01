@@ -1,29 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10087e40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10087e40 */
+#define XI_TYPED
 #include "XiAtelBuff_StopMouth_10087e40.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
+
+/* not converted yet: XiSkeletonActor_XiSkeletonActor_SpeakStop */
+#ifdef XI_JUDGE32
 #include "XiSkeletonActor_XiSkeletonActor_SpeakStop_100ce160.h"
-
-void XiAtelBuff_StopMouth(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#ifdef XI_STACK
+#define XiSkeletonActor_XiSkeletonActor_SpeakStop(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(XiSkeletonActor_XiSkeletonActor_SpeakStop)((struct XiSkeletonActor *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define XiSkeletonActor_XiSkeletonActor_SpeakStop(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(XiSkeletonActor_XiSkeletonActor_SpeakStop)((struct XiSkeletonActor *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t XiSkeletonActor_XiSkeletonActor_SpeakStop(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define XiSkeletonActor_XiSkeletonActor_SpeakStop(sp, ...) (XiSkeletonActor_XiSkeletonActor_SpeakStop)(__VA_ARGS__)
+#endif
+void XiAtelBuff_StopMouth(struct o_10087e40_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_esi = (*out_ecx);
-*out_eax = (uint32_t)(0x0u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    if (((*(uint32_t *)((char *)(param_1) + 288u)) & 0x200) != 0) {
-        cVar1 = CYyObject_IsKindOf(XI_CAST(unsigned char *, (*out_ecx)), 271781564u, (*out_edx), out_eax, out_edx);
-        if (cVar1 != '\0') {
-          XiSkeletonActor_XiSkeletonActor_SpeakStop(XI_CAST(struct XiSkeletonActor *, (*out_ecx)), (*out_edx), (pnx_sp0_src - 0x8u), out_eax, out_edx);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in0_esi = (uint32_t)(*out_esi);
+    uint32_t in_esi = in0_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    if ((((uint32_t)param_1->f_120 >> 8u) & 2u) != 0u)
+    {
+        eax = param_1->f_120;
+        *out_eax = eax;
+        t1 = CYyObject_IsKindOf((uintptr_t *)param_1->f_a0, (uintptr_t)(&g_10330ebc), in_edx, &pnx_callee_eax, out_edx);
+        t2 = (*out_edx);
+        eax = t1;
+        edx = t2;
+        if (((uint8_t)eax) != 0u)
+        {
+            ((uint32_t)XiSkeletonActor_XiSkeletonActor_SpeakStop(-8, (uintptr_t)param_1->f_a0, (*out_edx), &pnx_callee_eax, out_edx));
         }
-      }
-      *(uint16_t *)((char *)(param_1) + 334u) = (uint16_t)(0);
-;
-      *(uint16_t *)((char *)(param_1) + 336u) = (uint16_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    }
+    param_1->f_14e = (uint16_t)0u;
+    param_1->f_150 = (uint16_t)0u;
+    *out_esi = in_esi;
+    {
+        *out_eax = 0u;
+        return;
+    }
 }
+
+#undef XiSkeletonActor_XiSkeletonActor_SpeakStop
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_StopMouth(a0, a1, a2, a3, a4, a5) (XI_SP(a1) XiAtelBuff_StopMouth((struct o_10087e40_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

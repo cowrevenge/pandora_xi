@@ -2,24 +2,34 @@
 #define XI_TYPED
 #include "YmResource_fn_10084f20_10084f20.h"
 
-uint32_t YmResource_fn_10084f20(void *self, uintptr_t *out_eax, uintptr_t *out_ecx)
+uint32_t YmResource_fn_10084f20(uintptr_t self, uintptr_t *out_eax, uintptr_t *out_ecx, uint32_t in_edx)
 {
-    struct x_YmMusicLoadTask *ecx = ((struct x_YmMusicLoadTask *)((unsigned char *)self - XI_BY(52, 56)));
-    if (ecx != 0)
+    uint32_t reg_edx = in_edx;
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
+    uintptr_t eax;
+    uint32_t edx;
+    struct o_100013c0_v172 *t1;
+    uintptr_t t2;
+    uint32_t t3;
+    if (self == 0x34u)
     {
-        *out_ecx = (uintptr_t)ecx;
-        *out_eax = (uintptr_t)ecx->f_0;
-        uint32_t target = ((struct o_10001cc0_1 *)(*out_eax))->f_18;
-        *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        eax = in_eax;
+        edx = in_edx;
     }
     else
     {
-        *out_ecx = (uintptr_t)ecx;
+        *out_eax = (uintptr_t)((struct o_100013c0_v172 **)self)[-13];
+        reg_edx = in_edx;
+        t1 = ((struct o_100013c0_v172 **)self)[-13];
+        t2 = XI_CALL((uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t3 = reg_edx;
+        eax = t2;
+        edx = t3;
     }
-    *out_eax = ((uint32_t)(*out_eax) & 0xFFFFFF00u) | 1u;
-    return (uint32_t)(*out_eax);
-    return 0u;
+    reg_edx = edx;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResource_fn_10084f20(a0, a1, a2) YmResource_fn_10084f20((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define YmResource_fn_10084f20(a0, a1, a2, a3) YmResource_fn_10084f20((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3))

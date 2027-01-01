@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "actor_model_is_mount_range_10098320.h"
 
-void actor_model_is_mount_range(struct o_10098180_0 *param_1, uintptr_t *out_eax)
+void actor_model_is_mount_range(struct o_10098320_0 *param_1, uintptr_t *out_eax)
 {
     uint16_t uVar1;
     uint8_t bVar2;
@@ -18,4 +18,4 @@ void actor_model_is_mount_range(struct o_10098180_0 *param_1, uintptr_t *out_eax
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define actor_model_is_mount_range(a0, a1) actor_model_is_mount_range((struct o_10098180_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define actor_model_is_mount_range(a0, a1) actor_model_is_mount_range((struct o_10098320_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

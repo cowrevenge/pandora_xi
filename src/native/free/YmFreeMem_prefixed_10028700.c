@@ -6,10 +6,10 @@
 uintptr_t YmFreeMem_prefixed(void *self, uintptr_t in_edx, uintptr_t arg_0x4)
 {
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t t1;
+    uintptr_t t1;
     t1 = (uint32_t)arg_0x4 - 4u;
     arg_0x4 = t1;
-    return Mem_FreeBlockMergeNeighbours((uintptr_t)self, (uint32_t)arg_0x4, &pnx_callee_edx);
+    return Mem_FreeBlockMergeNeighbours((uintptr_t)self, arg_0x4, &pnx_callee_edx);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

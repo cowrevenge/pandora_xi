@@ -6,12 +6,15 @@
 uint32_t NT_SYS_ProcBase_step_UpdateSession(uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = in_esi;
+    uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-;
+
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0x100ef6f0u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0x100ef730u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x100ef750u));
@@ -21,24 +24,21 @@ uint32_t eax;
     return 0xffffffffu;
 L_100ef6b3: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
-    if (xi_ld32(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) * 4u - 0x10u)) == 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, pnx_sp0_src + xi_ld32(XI_PTR(unsigned char *, arg1)) * 4u - 0x10u)) == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) * 4u - 0x10u));
+        eax = xi_ld32(XI_PTR(unsigned char *, pnx_sp0_src + xi_ld32(XI_PTR(unsigned char *, arg1)) * 4u - 0x10u));
         goto L_100ef6d6;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) * 4u - 0x10u));
+    eax = xi_ld32(XI_PTR(unsigned char *, pnx_sp0_src + xi_ld32(XI_PTR(unsigned char *, arg1)) * 4u - 0x10u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     *out_eax = eax;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg1));
+    t1 = pnx_gcall_at((pnx_sp0_src - 0x14u), eax, 0x12u, 0u, arg1, 0u, 1u, arg1);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    *out_eax = (NetCellFont_UpdateSession((*out_eax), 0u, 0u, 0u, in_esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    { *out_edx = t3; NetCellFont_UpdateSession((*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, out_ecx, out_edx); }
     return t1;
 L_100ef6d6: ;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    *out_eax = (NetCellFont_UpdateSession((*out_eax), 0u, 0u, 0u, in_esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    { *out_edx = in_edx; NetCellFont_UpdateSession((*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, out_ecx, out_edx); }
     return arg1;
-    return eax;
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkBuffer_noop_indirect_b(void);
+uint32_t YkBuffer_noop_indirect_b(uint32_t in_eax);

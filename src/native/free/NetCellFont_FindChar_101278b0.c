@@ -21,11 +21,11 @@ uintptr_t NetCellFont_FindChar(struct o_10004f10_18 *p, uint32_t first_byte, uin
         {
             *out_edx = edx;
             *out_ecx = ecx;
-            return (uintptr_t)((struct o_10004f10_v366 *)eax);
+            return (uintptr_t)((struct o_10004f10_v370 *)eax);
         }
-        cl = (uint8_t)((struct o_10004f10_v366 *)eax)[1].f_0;
+        cl = (uint8_t)((struct o_10004f10_v370 *)eax)[1].f_0;
         ecx = (uint32_t)((uint32_t)(((uint32_t)ecx & 0xFFFFFF00u) | ((uint32_t)cl)));
-        eax = (uintptr_t)((((struct o_10004f10_v366 *)eax) + (1)));
+        eax = (uintptr_t)((((struct o_10004f10_v370 *)eax) + (1)));
         if (cl == 0u)
         {
             *out_edx = edx;

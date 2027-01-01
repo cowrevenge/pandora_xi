@@ -10,30 +10,30 @@ uint32_t FFMsg_MsgOperation__PMsg_GetTargetPolID(uint32_t pnx_entry, struct o_10
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(void **)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
+    struct o_10010020_4 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
     void *l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uint32_t sf;
     uint32_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
     void *t13;
@@ -41,176 +41,176 @@ uint32_t FFMsg_MsgOperation__PMsg_GetTargetPolID(uint32_t pnx_entry, struct o_10
     uint32_t t15;
     uintptr_t t16;
     void *t17;
-    uint32_t t18;
+    uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
     uintptr_t t20;
-    uint32_t t21;
+    uintptr_t t21;
     uintptr_t t22;
     uintptr_t t3;
     void *t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
             in_edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4b62;
         case 2:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4b69;
         case 3:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4b74;
         case 4:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4b82;
         case 5:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4ba6;
         case 6:
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4bb1;
         case 7:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4bbf;
         case 8:
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4bca;
         case 9:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4bd1;
         case 10:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4bdc;
         case 11:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4be7;
         case 12:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4bee;
         case 13:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4bf5;
         case 14:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4c00;
         case 15:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4c0e;
         case 16:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4c33;
         case 17:
             eax = (uint32_t)(*out_eax);
@@ -276,46 +276,45 @@ uint32_t FFMsg_MsgOperation__PMsg_GetTargetPolID(uint32_t pnx_entry, struct o_10
             eax = (uint32_t)(*out_eax);
             in_edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4cc5;
         case 28:
             eax = (uint32_t)(*out_eax);
             in_edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4cd0;
         case 29:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4ce0;
         case 30:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (*out_edx);
             sf = in_sf;
-            in_esi = l_10;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_esi = l_10;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_esi = l_10.f_0;
             goto E_100f4ceb;
         default:
             break;
     }
-E_100f4b50:;
-    l_c = in_ebx;
-    l_10 = in_esi;
+    l_c.f_0 = in_ebx;
+    l_10.f_0 = in_esi;
     if (arg2 > 3u)
     {
         goto L_100f4ceb;
@@ -332,7 +331,7 @@ E_100f4b62:;
         case 2:
             goto L_100f4cc5;
         default:
-            XI_TRAP(0x0f4b62u, "switch");
+            XI_TRAP(0u, "switch");
     }
     return 0;
 L_100f4b69:;
@@ -350,19 +349,19 @@ E_100f4b74:;
     {
     E_100f4b82:;
         t16 = arg1->f_3c;
-        l_14 = t16;
-        l_18 = 0u;
+        l_14.f_0 = t16;
+        l_18.f_0 = 0u;
         t17 = arg1->f_38;
-        l_1c = (uintptr_t)t17;
+        l_1c.f_0 = (uintptr_t)t17;
         *out_eax = t16;
         *out_ecx = (uintptr_t)t17;
         *out_edx = in_edx;
-        t18 = (sqPlayOnlineGetCurrentContentsClass(((void *)(*out_ecx)), edx), 0u);
+        t18 = sqPlayOnlineGetCurrentContentsClass(((void *)(*out_ecx)), (*out_edx));
         t19 = (uintptr_t)((void *)(*out_ecx));
         t20 = (*out_edx);
-        l_20 = t18;
+        l_20.f_0 = t18;
         *out_edx = t20;
-        t21 = (sqPlayOnlineSearchPolId(((void *)(*out_ecx)), edx), 0u);
+        t21 = sqPlayOnlineSearchPolId(((void *)(*out_ecx)), (*out_edx));
         t22 = (*out_edx);
         arg1->f_c = t21;
         arg1->f_10 = (uint16_t)0u;
@@ -425,7 +424,7 @@ E_100f4bf5:;
         goto L_100f4c0e;
     }
 E_100f4c00:;
-    arg1->f_8 = (uint32_t)eax;
+    arg1->f_8 = eax;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = edx;
@@ -433,19 +432,19 @@ E_100f4c00:;
 L_100f4c0e:;
 E_100f4c0e:;
     t3 = arg1->f_3c;
-    l_14 = t3;
-    l_18 = 0u;
+    l_14.f_0 = t3;
+    l_18.f_0 = 0u;
     t4 = arg1->f_38;
-    l_1c = (uintptr_t)t4;
+    l_1c.f_0 = (uintptr_t)t4;
     *out_eax = t3;
     *out_ecx = (uintptr_t)t4;
     *out_edx = edx;
-    t5 = (sqPlayOnlineGetCurrentContentsClass(((void *)(*out_ecx)), edx), 0u);
+    t5 = sqPlayOnlineGetCurrentContentsClass(((void *)(*out_ecx)), (*out_edx));
     t6 = (uintptr_t)((void *)(*out_ecx));
     t7 = (*out_edx);
-    l_20 = t5;
+    l_20.f_0 = t5;
     *out_edx = t7;
-    t8 = (sqPlayOnlineSearchPolId(((void *)(*out_ecx)), edx), 0u);
+    t8 = sqPlayOnlineSearchPolId(((void *)(*out_ecx)), (*out_edx));
     t9 = (*out_edx);
     arg1->f_c = t8;
     *out_ebx = in_ebx;
@@ -454,13 +453,13 @@ E_100f4c0e:;
     return 0x16u;
 L_100f4c33:;
 E_100f4c33:;
-    l_14 = (uintptr_t)(&arg1->p_40);
-    l_18 = (uintptr_t)(&l_8);
-    l_1c = eax;
+    l_14.f_0 = (uintptr_t)(&arg1->p_40);
+    l_18.f_0 = (uintptr_t)(&l_8);
+    l_1c.f_0 = eax;
     *out_eax = eax;
     *out_ecx = (uintptr_t)(&l_8);
     *out_edx = (uintptr_t)(&arg1->p_40);
-    t10 = (sqPlayOnlineSearchPolIdCheck((void *)((void **)(*out_ecx)), edx), 0u);
+    t10 = sqPlayOnlineSearchPolIdCheck((void *)((void **)(*out_ecx)), (*out_edx));
     t11 = (uintptr_t)((void **)(*out_ecx));
     t12 = (*out_edx);
     if (((int32_t)t10) <= 0)
@@ -473,11 +472,11 @@ E_100f4c33:;
     }
 E_100f4c49:;
     t13 = l_8;
-    t14 = l_4;
+    t14 = l_4.f_0;
     arg1->f_38 = t13;
     arg1->f_3c = t14;
-    *out_ebx = l_c;
-    *out_esi = l_10;
+    *out_ebx = l_c.f_0;
+    *out_esi = l_10.f_0;
     *out_edx = (uintptr_t)t13;
     return 0x17u;
 L_100f4c62:;
@@ -487,26 +486,26 @@ E_100f4c62:;
         goto L_100f4cba;
     }
 E_100f4c64:;
-    if (((uint32_t)eax) != 0xffffeb35u)
+    if (eax != 0xffffeb35u)
     {
         goto L_100f4c79;
     }
 E_100f4c6b:;
-    arg1->f_8 = (uint32_t)eax;
-    *out_ebx = l_c;
-    *out_esi = l_10;
+    arg1->f_8 = eax;
+    *out_ebx = l_c.f_0;
+    *out_esi = l_10.f_0;
     *out_edx = edx;
     return 8u;
 L_100f4c79:;
 E_100f4c79:;
-    if (((uint32_t)eax) != 0xffffe3eeu)
+    if (eax != 0xffffe3eeu)
     {
         goto L_100f4c8e;
     }
 E_100f4c80:;
-    arg1->f_8 = (uint32_t)eax;
-    *out_ebx = l_c;
-    *out_esi = l_10;
+    arg1->f_8 = eax;
+    *out_ebx = l_c.f_0;
+    *out_esi = l_10.f_0;
     *out_edx = edx;
     return 0xbu;
 L_100f4c8e:;
@@ -520,9 +519,9 @@ E_100f4c8e:;
     }
     edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)(t15 + 1u));
 E_100f4c9d:;
-    arg1->f_8 = (uint32_t)eax;
-    *out_ebx = l_c;
-    *out_esi = l_10;
+    arg1->f_8 = eax;
+    *out_ebx = l_c.f_0;
+    *out_esi = l_10.f_0;
     *out_edx = edx;
     return 5u;
 L_100f4cab:;
@@ -532,8 +531,8 @@ E_100f4cab:;
     arg1->f_c = 0xffffffffu;
 L_100f4cba:;
 E_100f4cba:;
-    *out_ebx = l_c;
-    *out_esi = l_10;
+    *out_ebx = l_c.f_0;
+    *out_esi = l_10.f_0;
     *out_edx = edx;
     return 0x16u;
 L_100f4cc5:;
@@ -546,9 +545,9 @@ E_100f4cc5:;
     {
         eax = arg1->f_c;
     E_100f4cd0:;
-        l_14 = eax;
+        l_14.f_0 = eax;
         *out_edx = in_edx;
-        (sqPlayOnlineAbortSession(((void *)(*out_ecx)), edx), 0u);
+        sqPlayOnlineAbortSession(((void *)(*out_ecx)), (*out_edx));
         t2 = (*out_edx);
         arg1->f_c = 0xffffffffu;
         edx = t2;
@@ -563,7 +562,6 @@ E_100f4ceb:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return 0x15u;
-    return (uint32_t)eax;
 }
 
 #undef l_10

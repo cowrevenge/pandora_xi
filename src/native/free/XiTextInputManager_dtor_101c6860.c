@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiTextInputManager_dtor_101c6860.h"
 
-void XiTextInputManager_dtor(uintptr_t *param_1)
+void XiTextInputManager_dtor(struct o_10004ed0_0 *param_1)
 {
-    *param_1 = (uintptr_t)c_10337ca0;
+    param_1->f_0 = (uintptr_t)c_10337ca0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiTextInputManager_dtor(a0) XiTextInputManager_dtor((uintptr_t *)(uintptr_t)(a0))
+#define XiTextInputManager_dtor(a0) XiTextInputManager_dtor((struct o_10004ed0_0 *)(uintptr_t)(a0))

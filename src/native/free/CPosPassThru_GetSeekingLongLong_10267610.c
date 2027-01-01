@@ -18,17 +18,17 @@ uintptr_t CPosPassThru_GetSeekingLongLong(struct o_10267610_0 *self, uintptr_t a
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uint32_t l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10004ed0_0 l_4;
 #endif
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -38,8 +38,8 @@ uintptr_t CPosPassThru_GetSeekingLongLong(struct o_10267610_0 *self, uintptr_t a
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
-    l_4 = (uintptr_t)self;
-    l_8 = (uintptr_t)(&l_4);
+    l_4.f_0 = (uintptr_t)self;
+    l_8.f_0 = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_4);
     *out_edx = in_edx;
     t1 = ((uint32_t)CPosPassThru_GetPeerSeeking(-12, 0x0u, (uintptr_t)self, (uintptr_t)(&l_4), in_esi, in_edi, in_esi, (uintptr_t)(&l_4), out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&l_4)));
@@ -52,14 +52,14 @@ uintptr_t CPosPassThru_GetSeekingLongLong(struct o_10267610_0 *self, uintptr_t a
     {
         eax = t1;
         edx = t2;
-        l_8 = in_esi;
-        l_c = in_edi;
-        l_10 = arg2;
-        l_14 = (uintptr_t)self;
+        l_8.f_0 = in_esi;
+        l_c.f_0 = in_edi;
+        l_10.f_0 = arg2;
+        l_14.f_0 = (uintptr_t)self;
         *out_eax = (uint32_t)eax;
         t3 = XI_CALL_AT(-4, (uintptr_t)arg1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg2);
         t4 = (uint32_t)(*out_ecx);
-        l_10 = (uintptr_t)self;
+        l_10.f_0 = (uintptr_t)self;
         XI_CALL_AT(-4, (uintptr_t)self->f_0->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)self);
         eax = t3;
     }

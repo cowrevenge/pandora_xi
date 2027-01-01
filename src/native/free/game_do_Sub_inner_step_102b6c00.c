@@ -4,7 +4,7 @@
 
 void game_do_Sub_inner_step(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d1;
+    double d1;
     double d2;
     double d3;
     uint32_t eax;
@@ -19,9 +19,9 @@ double d1;
     loc_c = arg3 + 0x54u;
     loc_8 = 0xau;
 L_102b6c36: ;
-    if (xi_ld32(XI_PTR(unsigned char *, ebp) + (-60)) != 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, ebp - 0x3cu)) != 0u)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, ebp) + (-60));
+        ecx = xi_ld32(XI_PTR(unsigned char *, ebp - 0x3cu));
         if (arg4 != 0u)
         {
             esi = xi_ld32(XI_PTR(unsigned char *, arg4 + ebp - arg3));
@@ -36,18 +36,18 @@ L_102b6c36: ;
         }
         else
         {
-            edx = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
+            edx = xi_ld32(XI_PTR(unsigned char *, ebp));
         }
         if ((int32_t)ecx <= 0) goto L_102b6cab;
         eax = 0u;
         edx = edx + ecx * arg1 * 4u;
 L_102b6c63: ;
         xi_st32(XI_PTR(unsigned char *, eax * 4u + edx), (uint32_t)(0u));
-        d1 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + esi + xi_ld32(XI_PTR(unsigned char *, arg5) + (0)) * ecx * 4u)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)));
+        d1 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + esi + xi_ld32(XI_PTR(unsigned char *, arg5)) * ecx * 4u)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2)));
         xi_stf32(XI_PTR(unsigned char *, eax * 4u + edx), (float)((float)d1));
-        d2 = xi_fr(pnx_fcw, d1 + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + esi + xi_ld32(XI_PTR(unsigned char *, arg5) + (4)) * ecx * 4u)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))));
+        d2 = xi_fr(pnx_fcw, d1 + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + esi + xi_ld32(XI_PTR(unsigned char *, arg5 + 4u)) * ecx * 4u)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2 + 4u))));
         xi_stf32(XI_PTR(unsigned char *, eax * 4u + edx), (float)((float)d2));
-        d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + esi + xi_ld32(XI_PTR(unsigned char *, arg5) + (8)) * ecx * 4u)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8))) + d2);
+        d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + esi + xi_ld32(XI_PTR(unsigned char *, arg5 + 8u)) * ecx * 4u)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2 + 8u))) + d2);
         xi_stf32(XI_PTR(unsigned char *, eax * 4u + edx), (float)((float)d3));
         if ((int32_t)(eax + 1u) < (int32_t)ecx)
         {
@@ -67,4 +67,5 @@ L_102b6cab: ;
     return;
 L_102b6c2e: ;
     goto L_102b6c36;
+    return;
 }

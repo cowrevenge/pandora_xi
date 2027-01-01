@@ -1,16 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100299c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100299c0 */
+#define XI_TYPED
 #include "MathVector_ReturnThis_on_static_object_e_100299c0.h"
 #include "MathVector_ReturnThis_10027990.h"
 
-void MathVector_ReturnThis_on_static_object_e(uint32_t in_eax, uint32_t *out_edx)
+uint32_t MathVector_ReturnThis_on_static_object_e(uint32_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    MathVector_ReturnThis(0x10457158u, XI_CAST(uint32_t *, out_edx ? out_edx : &pnx_callee_eax));
-    return;
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    {
+        pnx_callee_eax = in_eax;
+        return (MathVector_ReturnThis((uintptr_t)(&g_10457158), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MathVector_ReturnThis_on_static_object_e(a0, a1) MathVector_ReturnThis_on_static_object_e((a0), (uintptr_t *)(uintptr_t)(a1))

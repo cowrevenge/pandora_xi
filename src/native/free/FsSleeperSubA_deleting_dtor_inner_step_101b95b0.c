@@ -2,23 +2,23 @@
 #define XI_TYPED
 #include "FsSleeperSubA_deleting_dtor_inner_step_101b95b0.h"
 
-void FsSleeperSubA_deleting_dtor_inner_step(struct o_101b95b0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void FsSleeperSubA_deleting_dtor_inner_step(struct o_1001b4e0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
-    uintptr_t t4;
-    t1 = self->f_4;
+    uint32_t t4;
+    t1 = (uint32_t)self->f_4;
     self->f_0 = (uintptr_t)c_10337b18;
     *out_eax = t1;
     *out_edx = in_edx;
-    t2 = XI_CALL_AT(0, (uintptr_t)g_103291c4, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
+    t2 = XI_CALL_AT(0, (uintptr_t)g_103291c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
     t3 = (uint32_t)(*out_edx);
-    t4 = self->f_4;
+    t4 = (uint32_t)self->f_4;
     XI_CALL_AT(0, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)t4);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsSleeperSubA_deleting_dtor_inner_step(a0, a1, a2, a3, a4) (XI_SP(a2) FsSleeperSubA_deleting_dtor_inner_step((struct o_101b95b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define FsSleeperSubA_deleting_dtor_inner_step(a0, a1, a2, a3, a4) (XI_SP(a2) FsSleeperSubA_deleting_dtor_inner_step((struct o_1001b4e0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

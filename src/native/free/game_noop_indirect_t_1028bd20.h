@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void game_noop_indirect_t(void);
+uint32_t game_noop_indirect_t(uint32_t in_eax);

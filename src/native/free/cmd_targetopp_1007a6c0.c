@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "cmd_targetopp_1007a6c0.h"
 #include "CXiActor_FindNearestToTarget_Mode0_10083ec0.h"
+#include "YkMyroom_fn_101cbdf0_101cbdf0.h"
 
 /* not converted yet: CTkInputCtrl_SetTarget_P10CTkXiActorc */
 #ifdef XI_JUDGE32
@@ -15,13 +16,6 @@
 extern uintptr_t CTkInputCtrl_SetTarget_P10CTkXiActorc(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkInputCtrl_SetTarget_P10CTkXiActorc(sp, ...) (CTkInputCtrl_SetTarget_P10CTkXiActorc)(__VA_ARGS__)
 #endif
-/* not converted yet: YkMyroom_fn_101cbdf0 */
-#ifdef XI_JUDGE32
-#include "YkMyroom_fn_101cbdf0_101cbdf0.h"
-#define YkMyroom_fn_101cbdf0(a0, a1) ((uintptr_t)(uint32_t)(YkMyroom_fn_101cbdf0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t YkMyroom_fn_101cbdf0(uintptr_t, uintptr_t);
-#endif
 uint32_t cmd_targetopp(void *self, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -32,7 +26,7 @@ uint32_t cmd_targetopp(void *self, uint32_t arg3, uintptr_t in_eax, uintptr_t in
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
     struct o_1007a600_v12 *t4;
@@ -40,7 +34,7 @@ uint32_t cmd_targetopp(void *self, uint32_t arg3, uintptr_t in_eax, uintptr_t in
     uintptr_t t6;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = YkMyroom_fn_101cbdf0(1u, in_eax);
+    t1 = (uint32_t)YkMyroom_fn_101cbdf0(1u, in_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) != 0u)
@@ -52,7 +46,7 @@ uint32_t cmd_targetopp(void *self, uint32_t arg3, uintptr_t in_eax, uintptr_t in
         eax = t1;
         ecx = t2;
         edx = t3;
-        *out_eax = eax;
+        *out_eax = (uint32_t)eax;
         *out_edx = edx;
         t4 = ((XI_AT(-12) CXiActor_FindNearestToTarget_Mode0(0x10u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), ((struct o_1007a600_v12 *)(*out_eax)));
         t5 = (*out_edx);
@@ -67,7 +61,7 @@ uint32_t cmd_targetopp(void *self, uint32_t arg3, uintptr_t in_eax, uintptr_t in
             edx = t5;
             if (((struct o_1007a600_v12 *)eax) != 0)
             {
-                CTkInputCtrl_SetTarget_P10CTkXiActorc(-16, ecx, (uintptr_t)((struct o_1007a600_v12 *)eax), 1u, 0u, 0u, 0u, edx, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                ((uint32_t)CTkInputCtrl_SetTarget_P10CTkXiActorc(-16, ecx, (uintptr_t)((struct o_1007a600_v12 *)eax), 1u, 0u, 0u, 0u, edx, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t6 = (*out_edx);
                 edx = t6;
             }
@@ -79,7 +73,6 @@ uint32_t cmd_targetopp(void *self, uint32_t arg3, uintptr_t in_eax, uintptr_t in
 }
 
 #undef CTkInputCtrl_SetTarget_P10CTkXiActorc
-#undef YkMyroom_fn_101cbdf0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define cmd_targetopp(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) cmd_targetopp((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

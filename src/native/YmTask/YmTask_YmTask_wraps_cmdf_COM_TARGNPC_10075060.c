@@ -1,40 +1,27 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10075060 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10075060.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmTask_YmTask_wraps_cmdf_COM_TARGNPC_10075060.h"
-
-/* not converted yet: cmdf_COM_TARGNPC */
-#ifdef XI_JUDGE32
 #include "cmdf_COM_TARGNPC_100751b0.h"
-#ifdef XI_STACK
-#define cmdf_COM_TARGNPC(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(cmdf_COM_TARGNPC)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define cmdf_COM_TARGNPC(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(cmdf_COM_TARGNPC)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t cmdf_COM_TARGNPC(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define cmdf_COM_TARGNPC(sp, ...) (cmdf_COM_TARGNPC)(__VA_ARGS__)
-#endif
-uintptr_t YmTask_YmTask_wraps_cmdf_COM_TARGNPC(struct o_10075060_0 *self, struct o_10074f80_2 *arg1, uintptr_t in_eax)
+
+uint32_t YmTask_YmTask_wraps_cmdf_COM_TARGNPC(struct YmTask *self, uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    struct o_10075060_v6 *t1;
-    (cmdf_COM_TARGNPC(-16, 0x0u, (uintptr_t)self, (uintptr_t)arg1, in_eax, (uintptr_t)self, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    arg1->f_c = 0;
-    t1 = self->f_d54;
-    arg1->f_8 = t1;
-    if ((uintptr_t)self->f_d54 == self->f_d4c)
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t t1;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (cmdf_COM_TARGNPC(0u, XI_PTRP(unsigned char *, self), arg1, in_eax, (uint32_t)(uintptr_t)(self), (pnx_sp0_src - 0x10u), &pnx_callee_edx, &pnx_callee_esi), 0u);
+    xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0u));
+    t1 = (self->field_0xd54);
+    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t1));
+    if ((self->field_0xd54) == (self->field_0xd4c))
     {
-        self->f_d5c = (uintptr_t)arg1;
+        self->field_0xd5c = (uint32_t)(arg1);
+;
     }
-    arg1->f_4 = (uintptr_t)c_10075000;
-    arg1->f_20 = (uint8_t)1u;
-    return (uintptr_t)arg1;
+    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(0x10075000u));
+    xi_st8(XI_PTR(unsigned char *, arg1) + (32), (uint8_t)(1u));
+    return arg1;
     return 0u;
 }
-
-#undef cmdf_COM_TARGNPC
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_YmTask_wraps_cmdf_COM_TARGNPC(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a3) YmTask_YmTask_wraps_cmdf_COM_TARGNPC((struct o_10075060_0 *)(uintptr_t)(a0), (struct o_10074f80_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))))

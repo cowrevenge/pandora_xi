@@ -26,22 +26,37 @@ extern uintptr_t GNString__copyData(uintptr_t, uintptr_t, uintptr_t, uintptr_t, 
 extern uintptr_t GNString_EncodeInto(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define GNString_EncodeInto(sp, ...) (GNString_EncodeInto)(__VA_ARGS__)
 #endif
-void GNString_Encode(struct o_10109540_0 *param_1, struct o_10109fb0_1 *param_2, uint32_t param_3, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+void GNString_Encode(struct o_10109fb0_0 *param_1, struct o_10109fb0_1 *param_2, uint32_t param_3, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t uVar1;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)param_1;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
     if (param_1->f_4 == 0)
     {
-        uVar1 = 0;
+        eax = 0u;
     }
     else
     {
-        uVar1 = param_1->f_4->a_0[1].f_0;
+        eax = (uintptr_t)param_1->f_4;
+        eax = (uintptr_t)((struct o_10109fb0_v6 *)eax)->f_4;
     }
-    *out_eax = (uintptr_t)((struct o_101092c0_v122 *)GNString__copyData(-12, (uintptr_t)param_2, uVar1, 0u, (*out_eax), 0u, (*out_edx), out_eax, &pnx_callee_ecx, out_edx));
-    *out_eax = (uintptr_t)((struct o_10112a30_14 *)GNString_EncodeInto(-12, 0x0u, (uintptr_t)param_2, (*out_edx), in_esi, in_esi, param_3, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    *out_edx = in_edx;
+    GNString__copyData(-12, (uintptr_t)param_2, eax, 0u, eax, reg_ebx, (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx);
+    t1 = (*out_edx);
+    edx = t1;
+    {
+        pnx_callee_eax = (uintptr_t)((struct o_10109fb0_5 *)(*out_eax));
+        ((uint32_t)GNString_EncodeInto(-12, 0x0u, (uintptr_t)param_2, (*out_edx), reg_esi, reg_esi, param_3, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi));
+    }
+    reg_esi = in_esi;
     return;
 }
 
@@ -49,4 +64,4 @@ void GNString_Encode(struct o_10109540_0 *param_1, struct o_10109fb0_1 *param_2,
 #undef GNString_EncodeInto
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_Encode(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) GNString_Encode((struct o_10109540_0 *)(uintptr_t)(a0), (struct o_10109fb0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define GNString_Encode(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) GNString_Encode((struct o_10109fb0_0 *)(uintptr_t)(a0), (struct o_10109fb0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

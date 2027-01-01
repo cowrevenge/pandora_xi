@@ -33,30 +33,30 @@ L_1008a97c:;
     ebx = in_ebx;
     esi = (uintptr_t)arg1;
 L_1008a985:;
-    if (((struct o_100024f0_v25 *)eax)->f_0 != ((struct o_100024f0_v25 *)esi)->f_0)
+    if (((struct o_100024f0_v27 *)eax)->f_0 != ((struct o_100024f0_v27 *)esi)->f_0)
     {
-        cf = ((struct o_100024f0_v25 *)eax)->f_0 < ((struct o_100024f0_v25 *)esi)->f_0;
+        cf = ((struct o_100024f0_v27 *)eax)->f_0 < ((struct o_100024f0_v27 *)esi)->f_0;
         goto L_1008a9b3;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
-    edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
-    ebx = (ebx & 0xffffff00u) | ((struct o_100024f0_v25 *)esi)->f_0;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_100024f0_v27 *)eax)->f_0;
+    edx = (edx & 0xffffff00u) | ((struct o_100024f0_v27 *)eax)->f_0;
+    ebx = (ebx & 0xffffff00u) | ((struct o_100024f0_v27 *)esi)->f_0;
     if (((uint8_t)((uint32_t)ecx)) == 0u)
     {
         goto L_1008a9a9;
     }
-    if (((struct o_100024f0_v25 *)eax)->f_1 != ((struct o_100024f0_v25 *)esi)->f_1)
+    if (((struct o_100024f0_v27 *)eax)->f_1 != ((struct o_100024f0_v27 *)esi)->f_1)
     {
-        cf = ((struct o_100024f0_v25 *)eax)->f_1 < ((struct o_100024f0_v25 *)esi)->f_1;
+        cf = ((struct o_100024f0_v27 *)eax)->f_1 < ((struct o_100024f0_v27 *)esi)->f_1;
         goto L_1008a9b3;
     }
-    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
-    edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
-    ebx = (ebx & 0xffffff00u) | ((struct o_100024f0_v25 *)esi)->f_1;
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_100024f0_v27 *)eax)->f_1;
+    edx = (edx & 0xffffff00u) | ((struct o_100024f0_v27 *)eax)->f_1;
+    ebx = (ebx & 0xffffff00u) | ((struct o_100024f0_v27 *)esi)->f_1;
     if (((uint8_t)ecx) != 0u)
     {
-        eax = (uintptr_t)((((struct o_100024f0_v25 *)eax) + (1)));
-        esi = (uintptr_t)((((struct o_100024f0_v25 *)esi) + (1)));
+        eax = (uintptr_t)((((struct o_100024f0_v27 *)eax) + (1)));
+        esi = (uintptr_t)((((struct o_100024f0_v27 *)esi) + (1)));
         goto L_1008a985;
     }
 L_1008a9a9:;

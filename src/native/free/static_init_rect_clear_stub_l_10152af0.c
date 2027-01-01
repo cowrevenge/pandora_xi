@@ -8,7 +8,7 @@ void static_init_rect_clear_stub_l(uintptr_t *out_eax, uintptr_t *out_ecx, uintp
 {
     XI_ENTER
     *out_eax = (rect_clear_on_static_object_m((uint32_t)(*out_eax), out_edx), 0u);
-    (XI_AT(0) atexit_with_fs_free_owned_pointer_thunk_on_static_object_m((uint32_t)(*out_ecx), (uint32_t)(*out_eax), out_edx));
+    (XI_AT(0) atexit_with_fs_free_owned_pointer_thunk_on_static_object_m((*out_ecx), (uint32_t)(*out_eax), out_edx));
     return;
     return;
 }

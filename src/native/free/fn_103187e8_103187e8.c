@@ -31,7 +31,7 @@ uintptr_t fn_103187e8(void *self, uintptr_t arg1, uintptr_t in_edi, uintptr_t in
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t t1;
+    uint32_t t1;
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;

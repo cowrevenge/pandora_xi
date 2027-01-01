@@ -1,26 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10060c20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10060c20 */
+#define XI_TYPED
 #include "ActorColorDriveTaskSubA_kill_self_on_attachment_delete_10060c20.h"
 
-uint32_t ActorColorDriveTaskSubA_kill_self_on_attachment_delete(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t ActorColorDriveTaskSubA_kill_self_on_attachment_delete(uintptr_t self, uintptr_t eax, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-uint32_t ecx = (uint32_t)(uintptr_t)(self) + 0xFFFFFFCCu;   /* add ecx, -0x34 */
-
-    if (ecx != 0u)
+    uintptr_t v_eax;
+    uint32_t v_edx;
+    struct o_100013c0_v172 *t1;
+    uintptr_t t2;
+    uint32_t t3;
+    if (self == 0x34u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));                 /* mov eax, dword ptr [ecx] */
-        uint32_t target = xi_ld32(XI_PTR(unsigned char *, eax) + (24));
-
-        *out_eax = eax;
-        *out_edx = edx;
-
-        *out_eax = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-
-        eax = (*out_eax);
-        edx = (*out_edx);
+        v_eax = eax;
+        v_edx = edx;
     }
-
-    *out_edx = edx;
-    return (eax & 0xFFFFFF00u) | 1u;     /* mov al, 1 */
-    return eax;
+    else
+    {
+        *out_eax = (uintptr_t)((struct o_100013c0_v172 **)self)[-13];
+        *out_edx = edx;
+        t1 = ((struct o_100013c0_v172 **)self)[-13];
+        t2 = XI_CALL((uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t3 = (uint32_t)(*out_edx);
+        v_eax = t2;
+        v_edx = t3;
+    }
+    *out_edx = v_edx;
+    return ((uint32_t)v_eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ActorColorDriveTaskSubA_kill_self_on_attachment_delete(a0, a1, a2, a3, a4) ActorColorDriveTaskSubA_kill_self_on_attachment_delete((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

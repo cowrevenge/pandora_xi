@@ -1,54 +1,66 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10251390.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10251390 */
+#define XI_TYPED
 #include "StAvatar_GetValue2B_10251390.h"
 #include "Mdl_GetEntryTable_1026f510.h"
 
-uint32_t StAvatar_GetValue2B(uint32_t obj, uint32_t *out, uint32_t edi, uint32_t esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t StAvatar_GetValue2B(uintptr_t obj, struct o_10251390_1 *out, uintptr_t edi, uintptr_t esi, uintptr_t saved_edi, uintptr_t saved_esi, uintptr_t arg_0x8, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-*(uint32_t *)((char *)(out) + 0u) = (uint32_t)(0u);
-;
-
-    if (obj == 0u)
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define a_8 (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (8)))
+#else
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    uintptr_t l_8;
+    struct o_10010020_4 l_4;
+    struct o_10002760_0 a_8;
+    a_8.f_0 = (uint32_t)arg_0x8;
+#endif
+    struct o_10251390_1 *v_edi;
+    uintptr_t v_esi;
+    uintptr_t t1;
+    struct o_10251390_1 *t2;
+    uint32_t t3;
+    uintptr_t t4;
+    l_4.f_0 = esi;
+    l_8 = edi;
+    t1 = obj;
+    t2 = out;
+    t2->f_0 = 0u;
+    if (t1 == 0)
     {
-        *out_esi = saved_esi;
-        *out_edi = saved_edi;
-        return 0xFFFFFFFFu;
+        goto L_102513d3;
     }
-
-    if ((xi_ld8(XI_PTR(unsigned char *, obj) + (0)) & 0x10u) == 0u)
+    v_esi = t1;
+    v_edi = t2;
+    t3 = ((struct o_10251390_0 *)v_esi)->f_0_1;
+    if ((t3 & 0x10u) == 0u)
     {
-        *out_esi = saved_esi;
-        *out_edi = saved_edi;
-        return 0xFFFFFFFFu;
+        goto L_102513d3;
     }
-
-    /*
-       Original stack before the call:
-         [(uint32_t)(pnx_sp0_src + (uint32_t)(8))] is the second stack argument, whose address is passed as param_1.
-         The original had already pushed esi and edi, so emulate that caller frame
-         below (uint32_t)(pnx_sp0_src + (uint32_t)(0)) before invoking the callee.
-    */
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(saved_esi));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(saved_edi));
-    pnx_esp = pnx_sp0_src - 0x8u;
-
-    Mdl_GetEntryTable((uint32_t)(pnx_sp0_src + (uint32_t)(8)), 0u);
-
-    const uint32_t eax = xi_ld32(XI_PTR(unsigned char *, obj) + (12));
-    const uint32_t edx = arg_0x8;
-
-    uint32_t ecx = (uint32_t)(eax + eax * 2u);
-    ecx = (uint32_t)(ecx << 6u);
-
-    const uint32_t value = xi_ld32(XI_PTR(unsigned char *, ecx + edx + 0xACu));
-    *(uint32_t *)((char *)(out) + 0u) = (uint32_t)(value);
-;
-
-    *out_esi = saved_esi;
-    *out_edi = saved_edi;
+    l_c.f_0 = 0u;
+    l_10.f_0 = (uintptr_t)(&a_8);
+    Mdl_GetEntryTable((struct o_10002780_0 *)(&a_8), 0);
+    t4 = out->a_ac[(int32_t)((uint32_t)((struct o_10251390_0 *)v_esi)->f_c)].f_0;
+    v_edi->f_0 = t4;
+    *out_esi = l_4.f_0;
+    *out_edi = l_8;
     return 0u;
-    return eax;
+L_102513d3:;
+    *out_esi = l_4.f_0;
+    *out_edi = l_8;
+    return 0xffffffffu;
 }
+
+#undef a_8
+#undef l_10
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StAvatar_GetValue2B(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) StAvatar_GetValue2B((uintptr_t)(uintptr_t)(a0), (struct o_10251390_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

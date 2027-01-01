@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "menu_compare_small_10216ca0.h"
 
-void menu_compare_small(struct o_10215440_v198 *self, struct o_10215440_v198 *arg1)
+void menu_compare_small(struct o_10215440_v199 *self, struct o_10215440_v199 *arg1)
 {
     uint32_t t1;
     uint32_t t2;
@@ -25,4 +25,4 @@ void menu_compare_small(struct o_10215440_v198 *self, struct o_10215440_v198 *ar
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_compare_small(a0, a1) menu_compare_small((struct o_10215440_v198 *)(uintptr_t)(a0), (struct o_10215440_v198 *)(uintptr_t)(a1))
+#define menu_compare_small(a0, a1) menu_compare_small((struct o_10215440_v199 *)(uintptr_t)(a0), (struct o_10215440_v199 *)(uintptr_t)(a1))

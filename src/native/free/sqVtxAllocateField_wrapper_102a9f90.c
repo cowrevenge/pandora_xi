@@ -3,7 +3,7 @@
 #include "sqVtxAllocateField_wrapper_102a9f90.h"
 #include "sqVtxAllocateField_102a99a0.h"
 
-void sqVtxAllocateField_wrapper(struct o_102a9f90_0 *param_1, uintptr_t in_eax, struct o_102a9600_r *in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqVtxAllocateField_wrapper(struct o_102a9f90_0 *param_1, uint32_t in_eax, struct o_102a9600_v16 *in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -30,4 +30,4 @@ void sqVtxAllocateField_wrapper(struct o_102a9f90_0 *param_1, uintptr_t in_eax, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqVtxAllocateField_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a3) sqVtxAllocateField_wrapper((struct o_102a9f90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_102a9600_r *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define sqVtxAllocateField_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a3) sqVtxAllocateField_wrapper((struct o_102a9f90_0 *)(uintptr_t)(a0), (a1), (struct o_102a9600_v16 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

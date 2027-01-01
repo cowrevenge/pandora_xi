@@ -6,7 +6,7 @@
 void sqopTrackAdvance(struct o_10005130_9 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = (uintptr_t)param_1;
-    *out_eax = sqopTrackSetIndex((struct o_10289f10_0 *)((struct o_10005130_9 *)(*out_eax)), (*out_ecx));
+    *out_eax = sqopTrackSetIndex((struct o_10251940_0 *)((struct o_10005130_9 *)(*out_eax)), (*out_ecx));
     return;
 }
 

@@ -14,38 +14,74 @@
 extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
 #endif
-void menu_keytops3_fn_1012eba0(struct o_1012eba0_0 *param_1, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t menu_keytops3_fn_1012eba0(struct o_1012eba0_0 *param_1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t uVar1;
-    uVar1 = 0;
-    switch (param_1->f_1b4)
+    uint32_t reg_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if ((((uint32_t)((int16_t)param_1->f_1b4)) - 6u) > 0xau)
     {
-        case 6:
+        eax = 0u;
+        goto L_1012ebe3;
+    }
+    ecx = ((uint32_t)((int16_t)param_1->f_1b4)) - 6u;
+    switch (ecx)
+    {
+        case 0:
             ;
+        case 3:
+            ;
+        case 4:
+            ;
+        case 5:
+            ;
+        case 6:
+            edx = 0u;
+            goto L_1012ebc3;
         case 9:
             ;
         case 10:
+            edx = 1u;
+            goto L_1012ebd7;
+        case 1:
             ;
-        case 0xb:
+        case 2:
             ;
-        case 0xc:
-            uVar1 = StringPageDestroyAll(0, (uintptr_t)((struct o_100a36c0_3 *)(*out_ecx)), 52u, (*out_edx), 14u, 52u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-            param_1->f_1e8 = uVar1;
-            return;
-        case 0xf:
+        case 7:
             ;
-        case 0x10:
-            uVar1 = StringPageDestroyAll(0, (uintptr_t)((struct o_100a36c0_3 *)(*out_ecx)), 53u, (*out_edx), 14u, 53u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        case 8:
+            eax = 0u;
+            goto L_1012ebe3;
+        default:
+            XI_TRAP(0u, "switch");
     }
-    param_1->f_1e8 = uVar1;
-    return;
+    return 0;
+L_1012ebc3:;
+    reg_eax = 0u;
+    t3 = StringPageDestroyAll(-16, (uintptr_t)((void *)(*out_ecx)), 0x34u, (*out_edx), 0xeu, 0x34u, &pnx_callee_eax, out_ecx, out_edx);
+    eax = t3;
+    param_1->f_1e8 = eax;
+    reg_esi = in_esi;
+    return eax;
+L_1012ebd7:;
+    reg_eax = 0u;
+    t2 = StringPageDestroyAll(-16, (uintptr_t)((void *)(*out_ecx)), 0x35u, (*out_edx), 0xeu, 0x35u, &pnx_callee_eax, out_ecx, out_edx);
+    eax = t2;
+L_1012ebe3:;
+    param_1->f_1e8 = eax;
+    reg_esi = in_esi;
+    return eax;
 }
 
 #undef StringPageDestroyAll
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_keytops3_fn_1012eba0(a0, a1, a2, a3) (XI_SP(a1) menu_keytops3_fn_1012eba0((struct o_1012eba0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define menu_keytops3_fn_1012eba0(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) menu_keytops3_fn_1012eba0((struct o_1012eba0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

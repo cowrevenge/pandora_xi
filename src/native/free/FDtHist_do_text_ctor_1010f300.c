@@ -23,36 +23,36 @@ extern void GNString_fn_10109110(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 extern void GNString_ctor_RC8GNString(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define GNString_ctor_RC8GNString(sp, ...) (GNString_ctor_RC8GNString)(__VA_ARGS__)
 #endif
-uintptr_t FDtHist_do_text_ctor(struct o_1010f300_0 *self, struct o_10109430_1 *arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
+uintptr_t FDtHist_do_text_ctor(struct o_1010f300_0 *self, struct o_10109430_1 *arg1, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_n18195 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_n18157 *)(uintptr_t)(xi_my + (-8)))
 #else
-    uintptr_t l_10;
-    uint32_t l_c;
-    struct o_n18195 l_8;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_n18157 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    l_c = in_esi;
+    l_c.f_0 = in_esi;
     *out_edx = in_edx;
     (GNString_fn_10109110((uintptr_t)(&l_8), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-    t1 = (uint32_t)(*out_edx);
-    l_10 = (uintptr_t)(&l_8);
+    t1 = (*out_edx);
+    l_10.f_0 = (uintptr_t)(&l_8);
     *out_edx = t1;
-    (XI_AT(-20) FDtHist_do_Empty((struct o_1010f270_0 *)self, (struct o_10109340_0 *)(&l_8), (uintptr_t)(&l_8), 0u, 0u, (uint32_t)(*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebx, out_edx));
+    (XI_AT(-20) FDtHist_do_Empty((struct o_1010f270_0 *)self, (struct o_10109340_0 *)(&l_8), (uintptr_t)(&l_8), 0u, 0u, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebx, out_edx));
     t2 = (*out_edx);
-    l_10 = (uintptr_t)(&l_8);
+    l_10.f_0 = (uintptr_t)(&l_8);
     *out_edx = t2;
     t3 = (GNString_ctor_RC8GNString(-20, (uintptr_t)arg1, (uintptr_t)(&l_8), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     t4 = (*out_edx);
@@ -71,4 +71,4 @@ uintptr_t FDtHist_do_text_ctor(struct o_1010f300_0 *self, struct o_10109430_1 *a
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHist_do_text_ctor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) FDtHist_do_text_ctor((struct o_1010f300_0 *)(uintptr_t)(a0), (struct o_10109430_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))))
+#define FDtHist_do_text_ctor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) FDtHist_do_text_ctor((struct o_1010f300_0 *)(uintptr_t)(a0), (struct o_10109430_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))))

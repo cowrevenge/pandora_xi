@@ -13,21 +13,21 @@ void VCalibrate2_es_anmo_inner_step_g(uint32_t pnx_entry, struct o_10167ad0_1 *s
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10001e70_v183 **)(uintptr_t)(xi_my + (-4)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10001e70_v187 **)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_1c;
-    uint32_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    struct o_10001e70_v183 *l_4;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_10001e70_v187 *l_4;
 #endif
     double d1;
     double d5;
@@ -52,166 +52,165 @@ void VCalibrate2_es_anmo_inner_step_g(uint32_t pnx_entry, struct o_10167ad0_1 *s
             in_ebp = machine_ebp;
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_10;
-            *out_edi = l_10;
+            in_edi = l_10.f_0;
+            *out_edi = l_10.f_0;
             goto E_10167af0;
         case 2:
             eax = (uintptr_t)in_eax;
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_esi = l_1c;
-            in_ebp = l_18;
-            in_ebx = l_14;
-            in_edi = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            in_esi = l_1c.f_0;
+            in_ebp = l_18.f_0;
+            in_ebx = l_14.f_0;
+            in_edi = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_18;
-            *out_ebx = l_14;
-            *out_edi = l_10;
-            *out_esi = l_1c;
+            *out_ebp = l_18.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10167afc;
         case 3:
             eax = (uintptr_t)in_eax;
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_esi = l_1c;
-            in_ebp = l_18;
-            in_ebx = l_14;
-            in_edi = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            in_esi = l_1c.f_0;
+            in_ebp = l_18.f_0;
+            in_ebx = l_14.f_0;
+            in_edi = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_18;
-            *out_ebx = l_14;
-            *out_edi = l_10;
-            *out_esi = l_1c;
+            *out_ebp = l_18.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10167b07;
         case 4:
             eax = (uintptr_t)in_eax;
-            ecx = (uintptr_t)((uintptr_t *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10004eb0_0 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_esi = l_1c;
-            in_ebp = l_18;
-            in_ebx = l_14;
-            in_edi = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            in_esi = l_1c.f_0;
+            in_ebp = l_18.f_0;
+            in_ebx = l_14.f_0;
+            in_edi = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_18;
-            *out_ebx = l_14;
-            *out_edi = l_10;
-            *out_esi = l_1c;
+            *out_ebp = l_18.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10167b19;
         case 5:
             eax = (uintptr_t)in_eax;
-            ecx = (uintptr_t)((uintptr_t *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10004eb0_0 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_esi = l_1c;
-            in_ebp = l_18;
-            in_ebx = l_14;
-            in_edi = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            in_esi = l_1c.f_0;
+            in_ebp = l_18.f_0;
+            in_ebx = l_14.f_0;
+            in_edi = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_18;
-            *out_ebx = l_14;
-            *out_edi = l_10;
-            *out_esi = l_1c;
+            *out_ebp = l_18.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10167b7b;
         case 6:
             eax = (uintptr_t)in_eax;
-            ecx = (uintptr_t)((uintptr_t *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10004eb0_0 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_esi = l_1c;
-            in_ebp = l_18;
-            in_ebx = l_14;
-            in_edi = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            in_esi = l_1c.f_0;
+            in_ebp = l_18.f_0;
+            in_ebx = l_14.f_0;
+            in_edi = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_18;
-            *out_ebx = l_14;
-            *out_edi = l_10;
-            *out_esi = l_1c;
+            *out_ebp = l_18.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10167b8d;
         case 7:
             eax = (uintptr_t)in_eax;
-            ecx = (uintptr_t)((uintptr_t *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10004eb0_0 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_esi = l_1c;
-            in_ebp = l_18;
-            in_ebx = l_14;
-            in_edi = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            in_esi = l_1c.f_0;
+            in_ebp = l_18.f_0;
+            in_ebx = l_14.f_0;
+            in_edi = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_18;
-            *out_ebx = l_14;
-            *out_edi = l_10;
-            *out_esi = l_1c;
+            *out_ebp = l_18.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10167bac;
         case 8:
             eax = (uintptr_t)in_eax;
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_esi = l_1c;
-            in_ebp = l_18;
-            in_ebx = l_14;
-            in_edi = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            in_esi = l_1c.f_0;
+            in_ebp = l_18.f_0;
+            in_ebx = l_14.f_0;
+            in_edi = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_18;
-            *out_ebx = l_14;
-            *out_edi = l_10;
-            *out_esi = l_1c;
+            *out_ebp = l_18.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10167bb0;
         case 9:
             eax = (uintptr_t)in_eax;
-            ecx = (uintptr_t)((uintptr_t *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10004eb0_0 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
-            in_esi = l_1c;
-            in_ebp = l_18;
-            in_ebx = l_14;
-            in_edi = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            in_esi = l_1c.f_0;
+            in_ebp = l_18.f_0;
+            in_ebx = l_14.f_0;
+            in_edi = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = (uintptr_t)l_4;
-            *out_ebp = l_18;
-            *out_ebx = l_14;
-            *out_edi = l_10;
-            *out_esi = l_1c;
+            *out_ebp = l_18.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10167bcd;
         case 10:
             eax = (uintptr_t)in_eax;
-            ecx = (uintptr_t)((uintptr_t *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10004eb0_0 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = machine_ebx;
             in_ebp = machine_ebp;
             in_esi = (uintptr_t)machine_esi;
-            in_edi = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            in_edi = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = (uintptr_t)l_4;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             goto E_10167bd0;
         default:
             break;
     }
-E_10167ad0:;
     if (((int32_t)arg1->f_10) > 0)
     {
         eax = arg1->f_c;
@@ -262,7 +261,7 @@ E_10167ad0:;
             ecx = (uintptr_t)(&((struct o_10167ad0_v76 *)eax)->a_4[(int32_t)(((struct o_10167ad0_v76 *)eax)->f_0 & 0x7ffu)]);
         L_10167b8d:;
         E_10167b8d:;
-            *((uintptr_t *)ecx) = esi;
+            ((struct o_10004ed0_0 *)ecx)->f_0 = esi;
             if (((int32_t)(loc_c + 1u)) < ((int32_t)(*((uint32_t *)loc_4))))
             {
                 eax = (uintptr_t)((uint32_t *)loc_4);

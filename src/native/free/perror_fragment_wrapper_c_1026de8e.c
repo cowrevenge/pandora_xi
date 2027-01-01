@@ -8,13 +8,13 @@ uint32_t perror_fragment_wrapper_c(uint32_t arg1, uint32_t in_ebp, uint32_t in_e
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     struct o_1026dc4c_v49 *t1;
     uint32_t t2;
@@ -22,9 +22,9 @@ uint32_t perror_fragment_wrapper_c(uint32_t arg1, uint32_t in_ebp, uint32_t in_e
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    l_4 = in_ebp;
-    l_8 = arg1;
-    l_c = (uintptr_t)g_1099aeac;
+    l_4.f_0 = in_ebp;
+    l_8.f_0 = arg1;
+    l_c.f_0 = (uintptr_t)g_1099aeac;
     *out_eax = arg1;
     *out_ecx = (uintptr_t)g_1099aeac;
     *out_edx = in_edx;
@@ -39,11 +39,10 @@ uint32_t perror_fragment_wrapper_c(uint32_t arg1, uint32_t in_ebp, uint32_t in_e
     *out_sf = 0u;
     *out_of = 0u;
     *out_edx = t4;
-    t5 = (perror_fragment(0u), 0u);
+    t5 = (uint32_t)perror_fragment(0u);
     t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
     return t5;
-    return 0u;
 }
 
 #undef l_4

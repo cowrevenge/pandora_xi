@@ -2,9 +2,11 @@
 #define XI_TYPED
 #include "CXiMainToCalc_SetResult_1018c550.h"
 
-void CXiMainToCalc_SetResult(void)
+uint32_t CXiMainToCalc_SetResult(void)
 {
-    g_10662688 = 0;
-    g_10662684 = g_10662684 + 1;
-    return;
+    uintptr_t t1;
+    t1 = g_10662684;
+    g_10662688 = 0u;
+    g_10662684 = (uint32_t)((uint32_t)t1 + 1u);
+    return (uint32_t)t1 + 1u;
 }

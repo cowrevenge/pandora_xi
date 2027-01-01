@@ -1,8 +1,31 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007d5b0 */
 #define XI_TYPED
 #include "cmdf_do_gcGroupSolicitReqSet_1007d5b0.h"
-#include "gcGroupSolicitReqSet_100e8fd0.h"
 
+/* not converted yet: ChatLog_AddFormattedMessage */
+#ifdef XI_JUDGE32
+#include "ChatLog_AddFormattedMessage_10077e30.h"
+#ifdef XI_STACK
+#define ChatLog_AddFormattedMessage(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, ...) ((uintptr_t)(uint32_t)(ChatLog_AddFormattedMessage)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
+#else
+#define ChatLog_AddFormattedMessage(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, ...) ((uintptr_t)(uint32_t)(ChatLog_AddFormattedMessage)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
+#endif
+#else
+extern uintptr_t ChatLog_AddFormattedMessage(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define ChatLog_AddFormattedMessage(sp, ...) (ChatLog_AddFormattedMessage)(__VA_ARGS__)
+#endif
+/* not converted yet: gcGroupSolicitReqSet */
+#ifdef XI_JUDGE32
+#include "gcGroupSolicitReqSet_100e8fd0.h"
+#ifdef XI_STACK
+#define gcGroupSolicitReqSet(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(gcGroupSolicitReqSet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+#define gcGroupSolicitReqSet(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(gcGroupSolicitReqSet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#endif
+#else
+extern uintptr_t gcGroupSolicitReqSet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define gcGroupSolicitReqSet(sp, ...) (gcGroupSolicitReqSet)(__VA_ARGS__)
+#endif
 /* not converted yet: StringPageDestroyAll */
 #ifdef XI_JUDGE32
 #include "StringPageDestroyAll_10152f20.h"
@@ -19,19 +42,18 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
     uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
+    uint32_t reg_ebp = 0u;
     uint32_t cf;
     uintptr_t eax;
     uint32_t ebx;
@@ -45,7 +67,7 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
     uintptr_t t10;
     void *t2;
     uint32_t t3;
-    uintptr_t t4;
+    void *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -60,8 +82,8 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             in_esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_1007d5b9;
         case 2:
             self = (*out_ecx);
@@ -70,8 +92,8 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             in_esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_1007d5be;
         case 3:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -81,12 +103,12 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebx = l_8;
-            in_edi = l_4;
+            in_edi = l_4.f_0;
             *out_ebx = l_8;
-            *out_edi = l_4;
-            *out_esi = l_c;
+            *out_edi = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_1007d5ca;
         case 4:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -96,12 +118,12 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebx = l_8;
-            in_edi = l_4;
+            in_edi = l_4.f_0;
             *out_ebx = l_8;
-            *out_edi = l_4;
-            *out_esi = l_c;
+            *out_edi = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_1007d5d4;
         case 5:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -111,12 +133,12 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebx = l_8;
-            in_edi = l_4;
+            in_edi = l_4.f_0;
             *out_ebx = l_8;
-            *out_edi = l_4;
-            *out_esi = l_c;
+            *out_edi = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_1007d5d8;
         case 6:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -126,12 +148,12 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebx = l_8;
-            in_edi = l_4;
+            in_edi = l_4.f_0;
             *out_ebx = l_8;
-            *out_edi = l_4;
-            *out_esi = l_c;
+            *out_edi = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_1007d5e4;
         case 7:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -141,12 +163,12 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebx = l_8;
-            in_edi = l_4;
+            in_edi = l_4.f_0;
             *out_ebx = l_8;
-            *out_edi = l_4;
-            *out_esi = l_c;
+            *out_edi = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_1007d5ee;
         case 8:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -156,12 +178,12 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebx = l_8;
-            in_edi = l_4;
+            in_edi = l_4.f_0;
             *out_ebx = l_8;
-            *out_edi = l_4;
-            *out_esi = l_c;
+            *out_edi = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_1007d5f2;
         case 9:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -171,12 +193,12 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebx = l_8;
-            in_edi = l_4;
+            in_edi = l_4.f_0;
             *out_ebx = l_8;
-            *out_edi = l_4;
-            *out_esi = l_c;
+            *out_edi = l_4.f_0;
+            *out_esi = l_c.f_0;
             goto E_1007d5f7;
         case 10:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -187,8 +209,8 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
             loc_8 = l_8;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_1007d5fd;
         case 11:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -199,8 +221,8 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
             loc_8 = l_8;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_1007d603;
         case 12:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -211,8 +233,8 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
             loc_8 = l_8;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_1007d60d;
         case 13:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -222,10 +244,10 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             in_esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_8 = l_8;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_1007d615;
         case 14:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -235,10 +257,10 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             in_esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_8 = l_8;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_1007d621;
         case 15:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
@@ -248,19 +270,18 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
             in_esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
             cf = in_cf;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_8 = l_8;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_1007d633;
         default:
             break;
     }
-E_1007d5b0:;
     if (arg2 == 0)
     {
         eax = (uintptr_t)arg2;
-        edx = (uint32_t)in_edx;
+        edx = in_edx;
     }
     else
     {
@@ -268,7 +289,7 @@ E_1007d5b0:;
         if (arg2->f_0 != 3u)
         {
             eax = (uintptr_t)arg2;
-            edx = (uint32_t)in_edx;
+            edx = in_edx;
         }
         else
         {
@@ -343,8 +364,8 @@ E_1007d5b0:;
                 *out_eax = eax;
                 *out_ecx = (uintptr_t)((void *)ecx);
                 *out_edx = edx;
-                t3 = gcGroupSolicitReqSet(((void *)(*out_ecx)), loc_10, 0u, loc_8, edx, out_ecx, out_edx);
-                t4 = (*out_ecx);
+                t3 = ((uint32_t)gcGroupSolicitReqSet(-20, (uintptr_t)((void *)(*out_ecx)), loc_10, 0u, loc_8, (*out_edx), out_ecx, out_edx));
+                t4 = ((void *)(*out_ecx));
                 t5 = (*out_edx);
                 if (((uint8_t)t3) != 0u)
                 {
@@ -354,17 +375,20 @@ E_1007d5b0:;
                 else
                 {
                     eax = t3;
-                    ecx = t4;
+                    ecx = (uintptr_t)t4;
                     edx = t5;
                 E_1007d621:;
                     *out_eax = eax;
-                    *out_ecx = ecx;
+                    *out_ecx = (uintptr_t)((void *)ecx);
                     *out_edx = edx;
-                    t6 = StringPageDestroyAll(-4, 0u, 0x78u, 0u, 9u, 0x78u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+                    t6 = StringPageDestroyAll(-16, (uintptr_t)((void *)(*out_ecx)), 0x78u, (*out_edx), 9u, 0x78u, &pnx_callee_eax, out_ecx, out_edx);
                     t7 = (*out_ecx);
                     t8 = (*out_edx);
                     *out_edx = t8;
-                    t9 = XI_CALL_AT(-8, (uintptr_t)c_10077e30, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t6, (uintptr_t)9u);
+                    {
+                        l_c.f_0 = 9u;
+                        t9 = ChatLog_AddFormattedMessage(-20, t6, 0u, in_cf, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx, t6);
+                    }
                     t10 = (*out_edx);
                     eax = t9;
                     edx = t10;
@@ -382,8 +406,11 @@ L_1007d5f2:;
 E_1007d5f2:;
     eax = ((-cf) + 1u) - cf;
     goto L_1007d5f7;
+    return 0u;
 }
 
+#undef ChatLog_AddFormattedMessage
+#undef gcGroupSolicitReqSet
 #undef StringPageDestroyAll
 #undef l_10
 #undef l_4

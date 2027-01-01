@@ -4,7 +4,7 @@
 
 uint32_t Matrix_set_g_screenFadeLevel_indirect(uint32_t param, uint32_t eax, uint32_t in_eax)
 {
-    ((struct o_10350174 *)&g_1034f7e0.f_994)->f_0_1 = (uint8_t)((uint8_t)(param & 0xFFu));
+    g_10350174.f_0_1 = (uint8_t)((uint8_t)(param & 0xFFu));
     return in_eax;
     return 0u;
 }

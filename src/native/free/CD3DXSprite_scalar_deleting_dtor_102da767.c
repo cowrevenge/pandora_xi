@@ -8,15 +8,15 @@ uintptr_t CD3DXSprite_scalar_deleting_dtor(struct o_102da767_0 *self, uint32_t s
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_4;
+    struct o_10010020_4 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     *out_esi = (uintptr_t)self;
-    l_4 = saved_esi;
+    l_4.f_0 = saved_esi;
     ((XI_AT(-8) CD3DXSprite_dtor((struct o_102e7958_0 *)self, 0u, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
     if ((stack_arg & 1u) != 0u)
     {

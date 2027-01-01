@@ -13,7 +13,7 @@ void fsDrawString(struct o_1018e6f0_0 *param_1, uintptr_t param_2, uintptr_t *ou
     puVar2 = (uintptr_t)param_1;
     for (iVar1 = 0x14; (puVar2 = (uint32_t)puVar2 + (4u * 1), iVar1 != 0); iVar1 = iVar1 + (-1))
     {
-        *((uint32_t *)puVar2) = 0;
+        ((struct o_100013c0_t3 *)puVar2)->f_0 = 0;
     }
     param_1->f_54 = (uint8_t)0;
     *out_eax = (uintptr_t)param_1;

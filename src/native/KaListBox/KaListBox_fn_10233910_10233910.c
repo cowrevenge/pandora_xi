@@ -8,12 +8,13 @@
 
 void KaListBox_fn_10233910(struct KaListBox *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -25,9 +26,9 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if ((self->field_0x8) == 0u) goto L_10233960;
+
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) == 0u) goto L_10233960;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = quest_window_update_buttons_touch_globals_helper();
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
@@ -38,7 +39,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t2;
     eax = 0x1048058cu;
 L_10233928: ;
-    if ((xi_ld32(XI_PTR(unsigned char *, eax) + (0)) & 0xfffu) != 0u) goto L_10233962;
+    if ((xi_ld32(XI_PTR(unsigned char *, eax)) & 0xfffu) != 0u) goto L_10233962;
     if ((int32_t)(eax + 4u) < (int32_t)0x104805dcu)
     {
         eax = eax + 4u;
@@ -46,8 +47,7 @@ L_10233928: ;
     }
 L_1023393a: ;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = CTkMenuCtrlData_GetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 5u, 0u, edx, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t7 = CTkMenuCtrlData_GetButtonStatus(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), 5u, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t8 = (*out_edx);
     if (t7 != 5u)
     {
@@ -55,26 +55,23 @@ L_1023393a: ;
         edx = t8;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t9 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 5u, 5u, 0u, edx, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t9 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), 5u, 5u, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         t10 = (*out_edx);
-        KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), 4u, 0u, 0u, t10, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        KaListBox_SetListCnt(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), 4u, 0u, reg_edi, t10, reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &reg_ecx, out_edx);
     }
 L_10233960: ;
     return;
 L_10233962: ;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = CTkMenuCtrlData_GetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 5u, 0u, edx, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = CTkMenuCtrlData_GetButtonStatus(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), 5u, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t4 = (*out_edx);
     if (t3 == 0xbu) goto L_10233960;
     eax = t3;
     edx = t4;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 0xbu, 5u, 0u, edx, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), 0xbu, 5u, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t6 = (*out_edx);
-    KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), 5u, 0u, 0u, t6, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    KaListBox_SetListCnt(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), 5u, 0u, reg_edi, t6, reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &reg_ecx, out_edx);
     return;
 }

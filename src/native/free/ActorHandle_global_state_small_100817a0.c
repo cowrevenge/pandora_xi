@@ -3,19 +3,18 @@
 #include "ActorHandle_global_state_small_100817a0.h"
 #include "ActorHandle_Destructor_100814e0.h"
 
-void ActorHandle_global_state_small(uintptr_t self, uint32_t in_eax, uint32_t in_edx)
+uint32_t ActorHandle_global_state_small(uintptr_t self, uint32_t in_eax, uint32_t in_edx)
 {
     uint32_t ecx;
     if (((struct o_1047d4c8 *)&g_1047d4c4.a_4[0])->f_0_1 & 1u)
     {
         goto L_100817be;
     }
-    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_1047d4c8 *)&g_1047d4c4.a_4[0])->f_0_1));
+    ecx = ((uint32_t)self & 0xffffff00u) | ((struct o_1047d4c8 *)&g_1047d4c4.a_4[0])->f_0_1;
     ((struct o_1047d4c8 *)&g_1047d4c4.a_4[0])->f_0_1 = (uint8_t)((uint8_t)(ecx | 1u));
-    ActorHandle_Destructor((uintptr_t *)(&g_1047d600));
-    return;
+    return ActorHandle_Destructor((struct o_10002780_0 *)(&g_1047d600));
 L_100817be:;
-    return;
+    return (in_eax & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

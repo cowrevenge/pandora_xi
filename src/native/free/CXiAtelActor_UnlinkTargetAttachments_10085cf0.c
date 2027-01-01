@@ -1,90 +1,79 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10085cf0 */
 #define XI_TYPED
 #include "CXiAtelActor_UnlinkTargetAttachments_10085cf0.h"
-
-/* not converted yet: YmAttachments_YmAttachments_OnDeleteTarget */
-#ifdef XI_JUDGE32
 #include "YmAttachments_YmAttachments_OnDeleteTarget_1003b780.h"
-#ifdef XI_STACK
-#define YmAttachments_YmAttachments_OnDeleteTarget(sp, a0, a1, a2, a4) (YmAttachments_YmAttachments_OnDeleteTarget)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4))
-#else
-#define YmAttachments_YmAttachments_OnDeleteTarget(sp, a0, a1, a2, a4) (YmAttachments_YmAttachments_OnDeleteTarget)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4))
-#endif
-#else
-extern void YmAttachments_YmAttachments_OnDeleteTarget(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define YmAttachments_YmAttachments_OnDeleteTarget(sp, ...) (YmAttachments_YmAttachments_OnDeleteTarget)(__VA_ARGS__)
-#endif
+
 uintptr_t CXiAtelActor_UnlinkTargetAttachments(uint32_t pnx_entry, struct o_10085cf0_1 *self, struct o_10085cf0_2 *arg1, struct o_10085cf0_3 *in_eax, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t eax = (uintptr_t)in_eax;
+    uintptr_t reg_eax = (uintptr_t)in_eax;
+    uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_10085570_v75 *t2;
+    struct o_10085cf0_v41 *t2;
     switch (pnx_entry)
     {
         case 1:
             eax = (uintptr_t)in_eax;
             self = ((struct o_10085cf0_1 *)(*out_ecx));
             edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10085cf9;
         case 2:
             eax = (uintptr_t)in_eax;
             self = ((struct o_10085cf0_1 *)(*out_ecx));
             edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10085d02;
         case 3:
             eax = (uintptr_t)in_eax;
             self = ((struct o_10085cf0_1 *)(*out_ecx));
             edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10085d06;
         case 4:
             eax = (uintptr_t)in_eax;
             edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10085d0f;
         case 5:
             eax = (uintptr_t)in_eax;
             self = ((struct o_10085cf0_1 *)(*out_ecx));
             edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10085d13;
         case 6:
             eax = (uintptr_t)in_eax;
             edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10085d17;
         case 7:
             eax = (uintptr_t)in_eax;
             self = ((struct o_10085cf0_1 *)(*out_ecx));
             edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10085d31;
         case 8:
             eax = (uintptr_t)in_eax;
             edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10085d47;
         default:
             break;
     }
-E_10085cf0:;
     if (arg1 == 0)
     {
         goto L_10085d47;
@@ -111,7 +100,7 @@ E_10085d06:;
     }
 E_10085d0f:;
     *out_esi = in_esi;
-    return eax;
+    return reg_eax;
 L_10085d13:;
 E_10085d13:;
     if (edx == 0)
@@ -122,22 +111,21 @@ E_10085d17:;
     t1 = ((struct o_10085cf0_v31 *)eax)->f_30;
     ((struct o_10085cf0_v31 *)edx)->f_30 = t1;
     arg1->f_30 = 0u;
-    (YmAttachments_YmAttachments_OnDeleteTarget(-12, (uintptr_t)arg1, 0u, (uintptr_t)((struct o_10085cf0_7 *)(*out_edx)), out_edx), 0u);
+    (XI_AT(-12) YmAttachments_YmAttachments_OnDeleteTarget((struct o_1003b780_0 *)arg1, 0u, (uintptr_t)((struct o_10085cf0_7 *)(*out_edx)), out_edx));
     *out_esi = in_esi;
-    return (uintptr_t)((struct o_10085cf0_v31 *)eax);
+    return reg_eax;
 L_10085d31:;
 E_10085d31:;
     t2 = ((struct o_10085cf0_v40 *)eax)->f_30;
-    self->f_6c = (struct o_n17316 *)t2;
+    self->f_6c = (struct o_n17757 *)t2;
     arg1->f_30 = 0u;
-    (YmAttachments_YmAttachments_OnDeleteTarget(-12, (uintptr_t)arg1, 0u, (uintptr_t)((struct o_10085cf0_7 *)(*out_edx)), out_edx), 0u);
+    (XI_AT(-12) YmAttachments_YmAttachments_OnDeleteTarget((struct o_1003b780_0 *)arg1, 0u, (uintptr_t)((struct o_10085cf0_7 *)(*out_edx)), out_edx));
 L_10085d47:;
 E_10085d47:;
     *out_esi = in_esi;
-    return eax;
+    return reg_eax;
 }
 
-#undef YmAttachments_YmAttachments_OnDeleteTarget
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

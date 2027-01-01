@@ -4,29 +4,21 @@
 
 void atrac3_dec_clear_uncoded_band(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-*out_edx = param_1;
-*out_edi = in_esi;
-*out_eax = 0u;
-*out_ecx = 128u;
-*out_edx = (uint32_t)(param_1);
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    uint32_t puVar3;
-    puVar3 = (uint32_t)(param_2 * 0x200 + 0x1240 + param_1);
-      for (iVar2 = 0x80; iVar2 != 0; iVar2 = iVar2 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar3) + (0), (uint32_t)(0));
-        puVar3 = puVar3 + 4u * (uint32_t)(1);
-      }
-      iVar2 = param_2 * 4 + 0x228;
-      do {
-        iVar1 = iVar2 + 0x10;
-        xi_st32(XI_PTR(unsigned char *, iVar2 + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (8))), (uint32_t)(0));
-        iVar2 = iVar1;
-      } while (iVar1 < 0x1228);
-      return;
-/* COW_LIFTED END */
+    edi = param_1 + (param_2 << 9u) + 0x1240u;
+    eax = 0u;
+    ecx = 0x80u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+    eax = param_2 * 4u + 0x228u;
+L_102cf268: ;
+    xi_st32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, param_1 + 8u))), (uint32_t)(0u));
+    if ((int32_t)(eax + 0x10u) < 4648)
+    {
+        eax = eax + 0x10u;
+        goto L_102cf268;
+    }
+    return;
 }

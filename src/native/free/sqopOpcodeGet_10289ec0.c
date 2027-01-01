@@ -4,30 +4,30 @@
 
 uint32_t sqopOpcodeGet(uint32_t arg1, uint32_t arg2)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
 
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) >= 0)
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1)) >= 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+        eax = xi_ld32(XI_PTR(unsigned char *, arg1));
         goto L_10289ece;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+    eax = xi_ld32(XI_PTR(unsigned char *, arg1));
     return 0xffffffffu;
 L_10289ece: ;
     if (arg2 != 0u)
     {
-        t1 = xi_ld32(XI_PTR(unsigned char *, eax * 0xcu + xi_ld32(XI_PTR(unsigned char *, arg1) + (12))));
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t1));
+        t1 = xi_ld32(XI_PTR(unsigned char *, eax * 0xcu + xi_ld32(XI_PTR(unsigned char *, arg1 + 0xcu))));
+        xi_st32(XI_PTR(unsigned char *, arg2), (uint32_t)(t1));
         eax = eax * 0xcu + 4u;
         ecx = arg2 + 4u;
         esi = 2u;
 L_10289ef1: ;
-        t2 = xi_ld32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, arg1) + (12))));
-        xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(t2));
+        t2 = xi_ld32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, arg1 + 0xcu))));
+        xi_st32(XI_PTR(unsigned char *, ecx), (uint32_t)(t2));
         if (esi != 1u)
         {
             eax = eax + 4u;
@@ -36,6 +36,5 @@ L_10289ef1: ;
             goto L_10289ef1;
         }
     }
-    return xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    return eax;
+    return xi_ld32(XI_PTR(unsigned char *, arg1));
 }

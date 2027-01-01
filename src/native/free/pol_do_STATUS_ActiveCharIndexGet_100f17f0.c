@@ -4,28 +4,31 @@
 #include "POL_compute_indirect_100f1530.h"
 #include "pol_do_STATUS_ActiveCharIndexGet_inner_step_100f1560.h"
 #include "pol_do_STATUS_ActiveCharIndexGet_inner_step_a_100f1540.h"
+#include "pol_viewer_api_slot_2f4_10310065.h"
 #include "pol_viewer_api_slot_30c_103100a7.h"
+#include "sqPlayOnlineGetCharacterInfo_1030ffe1.h"
 
 uintptr_t pol_do_STATUS_ActiveCharIndexGet(uint32_t pnx_entry, void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_80 (*(uintptr_t *)(uintptr_t)(xi_my + (-128)))
-#define l_7c (*(uint32_t *)(uintptr_t)(xi_my + (-124)))
-#define l_78 (*(uint32_t *)(uintptr_t)(xi_my + (-120)))
-#define l_74 (*(uint32_t *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(uintptr_t *)(uintptr_t)(xi_my + (-112)))
-#define l_6c (*(uintptr_t *)(uintptr_t)(xi_my + (-108)))
+#define l_80 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-128)))
+#define l_7c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-124)))
+#define l_78 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-120)))
+#define l_74 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-116)))
+#define l_70 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-112)))
+#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
 #define l_68 (*(struct x_FsWordEntry *)(uintptr_t)(xi_my + (-104)))
 #else
-    uintptr_t l_80;
-    uint32_t l_7c;
-    uint32_t l_78;
-    uint32_t l_74;
-    uintptr_t l_70;
-    uintptr_t l_6c;
+    struct o_10010020_4 l_80;
+    struct o_100013c0_t3 l_7c;
+    struct o_100013c0_t3 l_78;
+    struct o_100013c0_t3 l_74;
+    struct o_10010020_4 l_70;
+    struct o_10010020_4 l_6c;
     struct x_FsWordEntry l_68;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -35,10 +38,10 @@ uintptr_t pol_do_STATUS_ActiveCharIndexGet(uint32_t pnx_entry, void *self, uint3
     uint32_t t12;
     uintptr_t t13;
     uintptr_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uintptr_t t16;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
@@ -110,22 +113,21 @@ uintptr_t pol_do_STATUS_ActiveCharIndexGet(uint32_t pnx_entry, void *self, uint3
         default:
             break;
     }
-E_100f17f0:;
-    l_6c = (uintptr_t)(&l_68);
+    l_6c.f_0 = (uintptr_t)(&l_68);
     *out_eax = (uintptr_t)(&l_68);
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(-108, (uintptr_t)c_100f1910, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
-    t2 = (*out_ecx);
-    t3 = (uint32_t)(*out_edx);
+    t1 = pol_viewer_api_slot_2f4(((void *)(*out_ecx)), (*out_edx));
+    t2 = (uintptr_t)((void *)(*out_ecx));
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
 E_100f17fd:;
-    l_70 = eax;
+    l_70.f_0 = eax;
     *out_eax = eax;
     *out_edx = (uint32_t)edx;
-    t4 = XI_CALL_AT(-112, (uintptr_t)c_100f1580, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    t4 = sqPlayOnlineGetCharacterInfo(((void *)(*out_ecx)), (*out_edx));
     t5 = (uint32_t)(*out_edx);
     eax = t4;
     edx = t5;
@@ -135,7 +137,7 @@ E_100f1803:;
         goto L_100f1862;
     }
 E_100f180a:;
-    l_6c = (uintptr_t)(&l_68);
+    l_6c.f_0 = (uintptr_t)(&l_68);
     *out_eax = eax;
     *out_ecx = (uintptr_t)(&l_68);
     *out_edx = (uint32_t)edx;
@@ -155,10 +157,13 @@ E_100f181b:;
     return 0xffffffffu;
 L_100f1822:;
 E_100f1822:;
-    l_6c = (uintptr_t)(&l_68);
+    l_6c.f_0 = (uintptr_t)(&l_68);
     *out_eax = eax;
     *out_edx = (uintptr_t)(&l_68);
-    t9 = (pol_do_STATUS_ActiveCharIndexGet_inner_step_a((struct o_100f1540_0 *)(&l_68), out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t9 = (pol_do_STATUS_ActiveCharIndexGet_inner_step_a((struct o_100f1540_0 *)(&l_68), &pnx_callee_eax), pnx_callee_eax);
+    }
     t10 = (*out_edx);
     eax = t9;
     edx = t10;
@@ -173,26 +178,29 @@ E_100f1833:;
 L_100f183a:;
 E_100f183a:;
     t11 = (uint16_t)(*((uint32_t *)&l_68.p_2));
-    l_6c = t11;
-    l_70 = 0xffffffffu;
-    l_74 = 0xfffffffeu;
-    l_78 = 0u;
-    l_7c = 0xfffffffeu;
-    l_80 = (uintptr_t)(&l_68);
+    l_6c.f_0 = t11;
+    l_70.f_0 = 0xffffffffu;
+    l_74.f_0 = 0xfffffffeu;
+    l_78.f_0 = 0u;
+    l_7c.f_0 = 0xfffffffeu;
+    l_80.f_0 = (uintptr_t)(&l_68);
     *out_eax = t11;
     *out_ecx = (uintptr_t)(&l_68);
     *out_edx = edx;
-    t12 = (pol_do_STATUS_ActiveCharIndexGet_inner_step((struct o_1005e000_0 *)(&l_68), out_eax), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t12 = (pol_do_STATUS_ActiveCharIndexGet_inner_step((struct o_1005e000_0 *)(&l_68), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
     t13 = (*out_ecx);
     t14 = (*out_edx);
     eax = t12;
     ecx = t13;
     edx = t14;
 E_100f1856:;
-    l_80 = eax;
+    l_80.f_0 = eax;
     *out_eax = eax;
     *out_edx = edx;
-    t15 = (pol_viewer_api_slot_30c(((void *)(*out_ecx)), edx), 0u);
+    t15 = pol_viewer_api_slot_30c(((void *)(*out_ecx)), (*out_edx));
     t16 = (*out_edx);
     eax = t15;
     edx = t16;
@@ -200,7 +208,6 @@ E_100f185f:;
 L_100f1862:;
 E_100f1862:;
     *out_edx = edx;
-    return eax;
     return eax;
 }
 

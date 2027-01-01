@@ -13,17 +13,17 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 void send_0x011_zone_transition(struct o_100fbb40_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_100e96f0_v11 *iVar1;
-    iVar1 = ((struct o_100e96f0_v11 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 17u, out_eax, &pnx_callee_ecx, out_edx, 17u, 0u, 0u));
+    struct o_100e3570_v170 *iVar1;
+    iVar1 = ((struct o_100e3570_v170 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 17u, out_eax, &pnx_callee_ecx, out_edx, 17u, 0u, 0u));
     if (iVar1 == 0)
     {
         *out_eax = 0;
         return;
     }
-    iVar1->f_4_1 = (uint8_t)2;
-    iVar1->f_5_1 = (uint8_t)0;
+    iVar1->f_4 = (uint8_t)2;
+    iVar1->f_5 = (uint8_t)0;
     *out_eax = enQueSet((struct o_100ddd20_0 *)iVar1, 6, 0, out_edx);
-    param_1->f_d_1 = (uint8_t)1;
+    param_1->f_d = (uint8_t)1;
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
     return;
 }

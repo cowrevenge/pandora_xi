@@ -22,23 +22,23 @@ void party_is_leader_or_solo(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *
     *out_eax = g_104dfd98;
     char cVar1;
     struct o_10201690_v1 *iVar2;
-    if ((g_104dfd98 == 0) || (((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0 == 0))
+    if ((g_104dfd98 == 0) || (g_106643a8 == 0))
     {
         *out_eax = '\0';
         return;
     }
     iVar2 = (YkPartyListBase_GetPartyInfo(out_eax), ((struct o_10201690_v1 *)(*out_eax)));
-    if (((int8_t)iVar2->f_16_1) != '\0')
+    if (((int8_t)iVar2->f_16) != '\0')
     {
         *out_eax = '\x01';
         return;
     }
-    if (((int32_t)iVar2->f_4) == 0)
+    if (((int32_t)iVar2->a_4[0]) == 0)
     {
         *out_eax = '\x02';
         return;
     }
-    cVar1 = YkWndSearchMain_fn_10201f00(-4, (uintptr_t)((void *)(*out_ecx)), g_104dfd98, &pnx_callee_ecx, out_edx);
+    cVar1 = ((uint32_t)YkWndSearchMain_fn_10201f00(-4, (uintptr_t)((void *)(*out_ecx)), g_104dfd98, &pnx_callee_ecx, out_edx));
     *out_eax = (uint32_t)((cVar1 != '\0') + '\x03');
     return;
 }

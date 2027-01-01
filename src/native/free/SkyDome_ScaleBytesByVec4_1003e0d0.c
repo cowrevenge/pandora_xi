@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void SkyDome_ScaleBytesByVec4(struct o_1003df90_0 *self, uint32_t *arg1, uint32_t in_edx, uint32_t in_fswx, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SkyDome_ScaleBytesByVec4(struct o_1003df90_0 *self, struct o_100013c0_t3 *arg1, uint32_t in_edx, uint32_t in_fswx, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d10;
     double d15;
@@ -118,17 +118,17 @@ void SkyDome_ScaleBytesByVec4(struct o_1003df90_0 *self, uint32_t *arg1, uint32_
     }
     loc_8 = (loc_8 & 0xffffff00u) | ((uint8_t)eax);
     x0 = d15;
-    *arg1 = (uint32_t)(loc_8 & 0xffffffu);
+    arg1->f_0 = (uint32_t)(loc_8 & 0xffffffu);
     return;
 L_1003e1a3:;
     xi_fpush(pnx_st, pnx_top, x0);
     t16 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     t17 = (loc_8 & 0xffffffu) | (((uint8_t)t16) << 0x18u);
-    *arg1 = t17;
+    arg1->f_0 = t17;
     return;
 }
 
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SkyDome_ScaleBytesByVec4(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) SkyDome_ScaleBytesByVec4((struct o_1003df90_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define SkyDome_ScaleBytesByVec4(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) SkyDome_ScaleBytesByVec4((struct o_1003df90_0 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

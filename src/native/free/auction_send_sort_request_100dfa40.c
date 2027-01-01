@@ -31,7 +31,7 @@ uint32_t auction_send_sort_request(void *self, uintptr_t arg1, uintptr_t in_eax,
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (uintptr_t)send_0x04E_auc(0xau, 0u, out_ecx);
+    t1 = send_0x04E_auc(0xau, 0u, out_ecx);
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (t1 == 0)
@@ -49,8 +49,8 @@ uint32_t auction_send_sort_request(void *self, uintptr_t arg1, uintptr_t in_eax,
     t4 = (auction_send_and_close_shared_step(arg1), 0u);
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
-    ((struct o_100dfa40_v9 *)esi)->f_5_1 = (uint8_t)((uint8_t)arg1);
-    t7 = (RecvClose((struct o_10098010_v11 *)esi, 0u, out_ecx, out_edx), 0u);
+    ((struct o_10076ff0_v1865 *)esi)->f_5 = (uint8_t)((uint8_t)arg1);
+    t7 = (RecvClose(esi, 0u, out_ecx, out_edx), 0u);
     return (t7 & 0xffffff00u) | 1u;
 L_100dfa79:;
     return (uint32_t)eax & 0xffffff00u;

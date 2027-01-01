@@ -8,7 +8,7 @@ uintptr_t CSourceSeeking_SetRate(struct o_10268300_0 *arg1, uint32_t arg2, uint3
     uint32_t t1;
     uint32_t t2;
     uintptr_t t3;
-    struct o_100412b0_v747 *t4;
+    struct o_100412b0_v748 *t4;
     uintptr_t t5;
     uintptr_t t6;
     t1 = arg1->f_34;

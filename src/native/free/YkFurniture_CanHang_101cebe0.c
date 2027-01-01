@@ -4,7 +4,7 @@
 
 uintptr_t YkFurniture_CanHang(struct x_YkFurniture *self)
 {
-    return self->fp->f_0_1 & 1u;
+    return self->fp->f_0 & 1u;
     return 0u;
 }
 

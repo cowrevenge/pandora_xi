@@ -2,8 +2,9 @@
 #define XI_TYPED
 #include "lobby_thread_clear_handle_10037340.h"
 
-void lobby_thread_clear_handle(void)
+uint32_t lobby_thread_clear_handle(void)
 {
-    g_10463944 = 0;
-    return;
+    uint32_t in_eax = 0u;
+    g_10463944 = 0u;
+    return in_eax;
 }

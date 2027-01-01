@@ -22,17 +22,17 @@ void YkWindows_ResetState(struct o_10210d60_0 *self)
     uintptr_t ecx;
     if (self->f_34 != 0u)
     {
-        if (self->f_1c->f_1 != 0u)
+        if (((struct o_1003e640_0 *)self->f_1c)->f_1 != 0u)
         {
-            eax = (uintptr_t)self->f_1c;
+            eax = self->f_1c;
             if (g_1057847c != 0)
             {
                 ecx = g_1057847c;
-                TargetMenu_SetText(-12, ecx, 0u, 2u, eax, 0u, 0u, &pnx_callee_edx);
+                ((uint32_t)TargetMenu_SetText(-12, ecx, 0u, 2u, eax, 0u, 0u, &pnx_callee_edx));
             }
         }
     }
-    self->f_1c = 0;
+    self->f_1c = 0u;
     self->f_14 = 0u;
     self->f_18 = 0u;
     self->f_40 = 0u;

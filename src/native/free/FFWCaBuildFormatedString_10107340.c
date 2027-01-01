@@ -12,14 +12,14 @@ extern void NetCellFont_LookupMaskedTable(uintptr_t, uintptr_t, uintptr_t, uintp
 void FFWCaBuildFormatedString(uint32_t param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = param_2;
-    uint32_t pcVar1;
+    uintptr_t pcVar1;
     if ((((uint16_t)param_2) == 0) || (299 < ((uint16_t)param_2)))
     {
         *out_eax = (uintptr_t)(&g_1036be5c);
         return;
     }
-    pcVar1 = (NetCellFont_LookupMaskedTable((*out_eax), 255u, (uintptr_t)(&g_10364d80), out_eax), (uint32_t)(*out_eax));
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (pcVar1 & 0xffffu));
+    pcVar1 = (NetCellFont_LookupMaskedTable((*out_eax), 255u, (uintptr_t)(&g_10364d80), out_eax), (*out_eax));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | ((uint32_t)pcVar1 & 0xffffu));
     return;
 }
 

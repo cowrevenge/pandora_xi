@@ -8,13 +8,14 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
     XI_ENTER
 #ifdef XI_STACK
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
@@ -28,9 +29,9 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
     uint32_t sf;
     uintptr_t t1;
     uintptr_t t2;
-    uintptr_t t3;
+    uint32_t t3;
     uintptr_t t4;
-    uintptr_t t5;
+    uint32_t t5;
     uintptr_t t6;
     uint32_t zf;
     switch (pnx_entry)
@@ -47,10 +48,10 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ddcc;
         case 2:
             eax = (*out_eax);
@@ -65,10 +66,10 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             sf = in_sf;
             of = in_of;
             loc_c = l_c;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007dde0;
         case 3:
             eax = (*out_eax);
@@ -83,10 +84,10 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             sf = in_sf;
             of = in_of;
             loc_c = l_c;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ddee;
         case 4:
             eax = (*out_eax);
@@ -100,10 +101,10 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ddf5;
         case 5:
             ecx = (*out_ecx);
@@ -116,10 +117,10 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007de10;
         case 6:
             eax = (*out_eax);
@@ -133,10 +134,10 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007de15;
         case 7:
             eax = (*out_eax);
@@ -150,10 +151,10 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007de19;
         case 8:
             eax = (*out_eax);
@@ -167,10 +168,10 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007de1c;
         case 9:
             ecx = (*out_ecx);
@@ -183,10 +184,10 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007de2e;
         case 10:
             eax = (*out_eax);
@@ -200,10 +201,10 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007de33;
         case 11:
             eax = (*out_eax);
@@ -217,10 +218,10 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007de37;
         case 12:
             eax = (*out_eax);
@@ -235,21 +236,20 @@ uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, uintptr_t self, uint32_t
             sf = in_sf;
             of = in_of;
             loc_c = l_c;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007de47;
         default:
             break;
     }
-E_1007ddc0:;
     if (g_1047d490 == 2u)
     {
         goto L_1007ddf5;
     }
 E_1007ddcc:;
-    t1 = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | (((~((struct o_10014220_v6 *)g_104dfd98)->f_2cfdb_1) >> 3u) & 1u)));
+    t1 = ((uint32_t)self & 0xffffff00u) | (((~((struct o_10014220_v6 *)g_104dfd98)->f_2cfdb_1) >> 3u) & 1u);
     eax = g_104dfd98;
     ecx = t1;
     edx = in_edx;
@@ -258,7 +258,7 @@ L_1007dde0:;
 E_1007dde0:;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = gcConfSet2(0xau, loc_c, out_eax, out_ecx);
+    t3 = (uint32_t)gcConfSet2(0xau, loc_c, &pnx_callee_eax, out_ecx);
     t4 = (*out_edx);
     if (((uint8_t)t3) != 1u)
     {
@@ -274,7 +274,7 @@ E_1007ddee:;
     return arg3;
 L_1007ddf5:;
 E_1007ddf5:;
-    t2 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
+    t2 = ((struct o_10078260_v92 *)g_103551e0)->f_4;
     esi = t2;
     edi = (uintptr_t)(&g_10357d7c);
     ecx = 3u;
@@ -373,7 +373,7 @@ E_1007de33:;
 E_1007de37:;
     *out_eax = eax;
     *out_edx = edx;
-    t5 = gcConfSet2(0xau, 1u, out_eax, out_ecx);
+    t5 = (uint32_t)gcConfSet2(0xau, 1u, &pnx_callee_eax, out_ecx);
     t6 = (*out_edx);
     if (((uint8_t)t5) == 1u)
     {
@@ -387,7 +387,6 @@ E_1007de47:;
     *out_edi = in_edi;
     *out_edx = edx;
     return -arg3;
-    return (uint32_t)eax;
 }
 
 #undef l_4

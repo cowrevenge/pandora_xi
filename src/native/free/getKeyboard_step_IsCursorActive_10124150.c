@@ -30,13 +30,13 @@ uint32_t getKeyboard_step_IsCursorActive(struct x_menu_conf1 *self, uint32_t arg
     struct x_menu_conf1 *t25;
     uintptr_t t26;
     uint32_t t27;
-    uintptr_t t28;
+    uint32_t t28;
     uintptr_t t29;
     struct x_menu_conf1 *t3;
-    uintptr_t t30;
-    uintptr_t t31;
+    uint32_t t30;
+    uint32_t t31;
     uintptr_t t32;
-    uintptr_t t33;
+    uint32_t t33;
     uintptr_t t4;
     uintptr_t t5;
     struct x_menu_conf1 *t6;
@@ -67,14 +67,14 @@ uint32_t getKeyboard_step_IsCursorActive(struct x_menu_conf1 *self, uint32_t arg
     return 0u;
 L_10124165:;
     *out_edx = in_edx;
-    t31 = Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x4du, 0x4du, &pnx_callee_eax);
+    t31 = (uint32_t)Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x4du, 0x4du, &pnx_callee_eax);
     t32 = (*out_edx);
     if (((uint8_t)t31) != 0u)
     {
         goto L_101241be;
     }
     edx = t32;
-    t33 = Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x4bu, 0x4bu, &pnx_callee_eax);
+    t33 = (uint32_t)Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x4bu, 0x4bu, &pnx_callee_eax);
     if (((uint8_t)t33) == 0u)
     {
         goto L_1012426d;
@@ -83,14 +83,14 @@ L_10124165:;
     return 0u;
 L_10124194:;
     *out_edx = in_edx;
-    t28 = Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x48u, 0x48u, &pnx_callee_eax);
+    t28 = (uint32_t)Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x48u, 0x48u, &pnx_callee_eax);
     t29 = (*out_edx);
     if (((uint8_t)t28) != 0u)
     {
         goto L_10124264;
     }
     edx = t29;
-    t30 = Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x50u, 0x50u, &pnx_callee_eax);
+    t30 = (uint32_t)Input_IsCursorActive((struct o_10008830_0 *)g_10455c20, 0x50u, 0x50u, &pnx_callee_eax);
     if (((uint8_t)t30) == 0u)
     {
         goto L_1012426d;

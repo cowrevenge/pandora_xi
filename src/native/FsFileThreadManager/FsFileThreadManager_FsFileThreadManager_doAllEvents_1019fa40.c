@@ -9,7 +9,9 @@ uint32_t FsFileThreadManager_FsFileThreadManager_doAllEvents(struct o_1019fa40_0
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_esi = 0u;
     uint32_t eax;
     uintptr_t edx;
     struct o_1019fa40_v0 *t1;
@@ -30,7 +32,12 @@ uint32_t FsFileThreadManager_FsFileThreadManager_doAllEvents(struct o_1019fa40_0
     }
     edx = t3;
 L_1019fa52:;
-    t4 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        reg_ecx = (uintptr_t)self->f_8;
+        *out_edx = edx;
+        t4 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &reg_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
     t5 = (*out_edx);
     if (((int32_t)t4) < 0)
     {
@@ -38,7 +45,11 @@ L_1019fa52:;
         goto L_1019fa85;
     }
     edx = t5;
-    t6 = ((XI_AT(-12) FsFileThreadSync_mainSleep((uintptr_t)self->f_8, 0x3e8u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_edx = edx;
+        t6 = ((XI_AT(-12) FsFileThreadSync_mainSleep((uintptr_t)self->f_8, 0x3e8u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    }
     t7 = (*out_edx);
     if (((int32_t)t6) < 0)
     {
@@ -57,7 +68,6 @@ L_1019fa7e:;
     return 1u;
 L_1019fa85:;
     return 0xffffffffu;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

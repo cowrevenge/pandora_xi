@@ -8,13 +8,13 @@ uintptr_t fclose_wrapper(void *arg1, uintptr_t in_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_n18684 *)(uintptr_t)(xi_my + (-40)))
+#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_n18816 *)(uintptr_t)(xi_my + (-40)))
 #else
-    uintptr_t l_30;
-    uintptr_t l_2c;
-    struct o_n18684 l_28;
+    struct o_10010020_4 l_30;
+    struct o_10010020_4 l_2c;
+    struct o_n18816 l_28;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -25,8 +25,8 @@ uintptr_t fclose_wrapper(void *arg1, uintptr_t in_eax, uintptr_t *out_ecx)
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    l_2c = (uintptr_t)(&l_28);
-    l_30 = (uintptr_t)arg1;
+    l_2c.f_0 = (uintptr_t)(&l_28);
+    l_30.f_0 = (uintptr_t)arg1;
     t1 = (XI_AT(-52) fclose_do_mdlview_printf_to_output(arg1, (uintptr_t)arg1, (struct o_102a8890_2 *)(&l_28), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edx, &pnx_callee_esi));
     t2 = (*out_ecx);
     if (t1 != 0)
@@ -37,8 +37,8 @@ uintptr_t fclose_wrapper(void *arg1, uintptr_t in_eax, uintptr_t *out_ecx)
     eax = t1;
     return (uint32_t)eax & 0xffffff00u;
 L_102a8e6f:;
-    t3 = *(&l_28.f_c);
-    l_2c = t3;
+    t3 = ((struct o_10002780_0 *)&l_28.a_8[1])->f_0;
+    l_2c.f_0 = t3;
     (XI_AT(-48) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)t3, 0u, t3, &pnx_callee_eax, out_ecx, &pnx_callee_edi, &pnx_callee_edx));
     return l_28.f_0 == 0x1dau;
     return eax;

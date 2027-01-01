@@ -19,24 +19,24 @@ uint32_t FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112880(uint32_t arg4, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1020 (*(uintptr_t *)(uintptr_t)(xi_my + (-4128)))
-#define l_101c (*(uintptr_t *)(uintptr_t)(xi_my + (-4124)))
-#define l_1018 (*(uintptr_t *)(uintptr_t)(xi_my + (-4120)))
-#define l_1014 (*(uint32_t *)(uintptr_t)(xi_my + (-4116)))
-#define l_1010 (*(uint32_t *)(uintptr_t)(xi_my + (-4112)))
-#define l_100c (*(uintptr_t *)(uintptr_t)(xi_my + (-4108)))
-#define l_1008 (*(uint32_t *)(uintptr_t)(xi_my + (-4104)))
-#define l_1004 (*(uint32_t *)(uintptr_t)(xi_my + (-4100)))
+#define l_1020 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4128)))
+#define l_101c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4124)))
+#define l_1018 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4120)))
+#define l_1014 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4116)))
+#define l_1010 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4112)))
+#define l_100c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4108)))
+#define l_1008 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4104)))
+#define l_1004 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4100)))
 #define l_1000 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-4096)))
 #else
-    uintptr_t l_1020;
-    uintptr_t l_101c;
-    uintptr_t l_1018;
-    uint32_t l_1014;
-    uint32_t l_1010;
-    uintptr_t l_100c;
-    uint32_t l_1008;
-    uint32_t l_1004;
+    struct o_10010020_4 l_1020;
+    struct o_10010020_4 l_101c;
+    struct o_10010020_4 l_1018;
+    struct o_100013c0_t3 l_1014;
+    struct o_100013c0_t3 l_1010;
+    struct o_10010020_4 l_100c;
+    struct o_100013c0_t3 l_1008;
+    struct o_100013c0_t3 l_1004;
     struct x_menu_conf1 l_1000;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
@@ -49,8 +49,8 @@ uint32_t FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112880(uint32_t arg4, ui
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    l_1004 = in_esi;
-    l_1008 = (uint32_t)in_edi;
+    l_1004.f_0 = in_esi;
+    l_1008.f_0 = (uint32_t)in_edi;
     if (((int32_t)arg2) <= 0)
     {
         goto L_101128ad;
@@ -59,7 +59,7 @@ uint32_t FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112880(uint32_t arg4, ui
     edx = in_edx;
     esi = arg2;
 L_1011289e:;
-    l_100c = (uintptr_t)(&g_1036bfe4);
+    l_100c.f_0 = (uintptr_t)(&g_1036bfe4);
     *out_eax = eax;
     *out_edx = edx;
     t1 = ((XI_AT(-16) FDtFileWriter_PutData(arg1, (uintptr_t)(&g_1036bfe4), (struct x_menu_conf1 *)(&g_1036bfe4), in_edi, &pnx_callee_edi)), 0u);
@@ -72,15 +72,15 @@ L_1011289e:;
         goto L_1011289e;
     }
 L_101128ad:;
-    l_100c = arg6;
-    l_1010 = arg5;
-    l_1014 = arg4;
-    l_1018 = arg3;
-    l_101c = (uintptr_t)(&g_1036bff4);
-    l_1020 = (uintptr_t)(&l_1000);
+    l_100c.f_0 = arg6;
+    l_1010.f_0 = arg5;
+    l_1014.f_0 = arg4;
+    l_1018.f_0 = arg3;
+    l_101c.f_0 = (uintptr_t)(&g_1036bff4);
+    l_1020.f_0 = (uintptr_t)(&l_1000);
     *out_eax = arg3;
     t3 = ((uint32_t)fn_10312031(-36, 0x0u, (*out_ecx), (uintptr_t)(&l_1000), (uintptr_t)(&g_1036bff4), in_ebp, edx, esi, esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_1000), (uintptr_t)(&g_1036bff4)));
-    l_100c = (uintptr_t)(&l_1000);
+    l_100c.f_0 = (uintptr_t)(&l_1000);
     t4 = ((XI_AT(-16) FDtFileWriter_PutData(arg1, (uintptr_t)(&l_1000), &l_1000, in_edi, &pnx_callee_edi)), 0u);
     return (t4 & 0xffffff00u) | 1u;
     return eax;

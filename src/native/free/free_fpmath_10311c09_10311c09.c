@@ -9,6 +9,7 @@ uint32_t free_fpmath_10311c09(void *self, uint32_t in_edx, uintptr_t *out_ecx, u
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = 0u;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -19,19 +20,22 @@ uint32_t free_fpmath_10311c09(void *self, uint32_t in_edx, uintptr_t *out_ecx, u
     uint32_t t8;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (free_cfltcvt_init_10311c21(), 0u);
+    free_cfltcvt_init_10311c21();
+    t1 = 0u;
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    t4 = ((XI_AT(-4) free_ms_p5_mp_test_fdiv_10317fb9(0u, (void *)t2, t3, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        t4 = ((XI_AT(-4) free_ms_p5_mp_test_fdiv_10317fb9(0u, (void *)t2, t3, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    }
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     g_109b26a4 = t4;
     *out_edx = t6;
-    t7 = ((XI_AT(-4) free_setdefaultprecision_10317f69(t5, 0u, out_edx)), 0u);
+    t7 = free_setdefaultprecision_10317f69(t5, reg_eax, out_edx);
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
     return t7;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

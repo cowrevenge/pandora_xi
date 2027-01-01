@@ -5,16 +5,15 @@
 
 uint32_t png_sig_cmp(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t eax;
+    uint32_t reg_edx = 0u;
+    uint32_t eax;
     uint32_t t1;
     uint32_t t2;
-;
+
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(uintptr_t)(self));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)(self)));
+    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)(self)));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(8u));
     xi_st8(pnx_sp0 + (-12), (uint8_t)(0x89u));
     xi_st8(pnx_sp0 + (-11), (uint8_t)(0x50u));
@@ -41,12 +40,10 @@ L_102c3592: ;
         eax = 8u - arg2;
     }
     xi_st32(pnx_sp0 + (-16), (uint32_t)(eax));
-    t1 = arg2 + (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
+    t1 = arg2 + pnx_sp0_src - 0xcu;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1 + arg2));
     *out_eax = arg1 + arg2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t2 = fn_10317270(XI_CAST(unsigned char *, arg2), arg1 + arg2, t1, eax, 0u, 0u, &pnx_callee_edx);
+    t2 = fn_10317270(XI_CAST(unsigned char *, arg2), arg1 + arg2, t1, eax, 0u, reg_edx, &reg_edx);
     return t2;
-    return eax;
 }

@@ -15,7 +15,7 @@ uintptr_t App_InitScene_step_ctor_wrapper_a(struct o_10018430_0 *self, uintptr_t
     uintptr_t t1;
     uintptr_t t2;
     *out_edx = in_edx;
-    (XiFileBase_ctor_wrapper_a((struct o_10018350_0 *)(&self->f_18), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    (XiFileBase_ctor_wrapper_a((struct o_10018350_0 *)(&self->a_18[0]), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     t1 = (*out_edx);
     edx = t1;
     esi = (uintptr_t)(&self->a_184[0]);

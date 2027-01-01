@@ -1,82 +1,61 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a8100 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a8100.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF_102a8100.h"
 #include "game_in_file_sqimImageTIFF_102a81f0.h"
-
-/* not converted yet: sq_debug_printf */
-#ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
-#ifdef XI_STACK
-#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
-#endif
-uint32_t sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF(struct o_102a8100_0 *arg1, uint32_t in_edi, uintptr_t *out_eax)
+
+uint32_t sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF(uint32_t arg1, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t eax;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ecx = 0u;
+    uint32_t reg_edx = 0u;
+    uint32_t eax;
     uint32_t edi;
     uint32_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     uint32_t t3;
-    uintptr_t t4;
-    t1 = arg1->f_638;
-    t2 = arg1->f_62c;
-    t3 = (XI_AT(-24) game_in_file_sqimImageTIFF((struct o_102a81f0_0 *)arg1, (uintptr_t)c_102a8270, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx));
-    if (((uint8_t)t3) != 0u)
+    uint32_t t4;
+
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x638u));
+    t2 = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x62cu));
+    { xi_st32(pnx_sp0 + (-12), (uint32_t)(0x102a83a0u)); t3 = game_in_file_sqimImageTIFF(arg1, 0x102a8270u, reg_edx, (pnx_sp0_src - 0x18u), &pnx_callee_eax, &reg_ecx, &reg_edx); }
+    if ((uint8_t)t3 != 0u)
     {
-        edi = t1 * (uint32_t)t2;
+        edi = t1 * t2;
         goto L_102a812d;
     }
     eax = t3;
-    return (uint32_t)eax;
-L_102a812d:;
+    return eax;
+L_102a812d: ;
     eax = 0xffu;
-L_102a8139:;
-    ((struct o_109a2896 *)&g_109a2890.a_0[0].p_6)->a_0[(int32_t)((uint32_t)eax)].f_0 = (uint8_t)((uint8_t)((uint32_t)eax));
-    ((struct o_109a2897 *)&g_109a2890.a_0[0].p_7)->a_0[(int32_t)((uint32_t)eax)].f_0 = (uint8_t)((uint8_t)((uint32_t)eax));
-    ((struct o_109a2894 *)&g_109a2890.a_0[0].p_4)->a_0[(int32_t)((uint32_t)eax)].f_0 = (uint16_t)1u;
-    g_109a2890.a_0[(int32_t)((uint32_t)eax)].f_0 = 0;
-    if (((int32_t)(((uint32_t)eax) - 1u)) >= 0)
+L_102a8139: ;
+    xi_st8(XI_PTR(unsigned char *, 0x109a2896u + eax * 8u), (uint8_t)((uint8_t)eax));
+    xi_st8(XI_PTR(unsigned char *, 0x109a2897u + eax * 8u), (uint8_t)((uint8_t)eax));
+    xi_st16(XI_PTR(unsigned char *, 0x109a2894u + eax * 8u), (uint16_t)(1u));
+    xi_st32(XI_PTR(unsigned char *, 0x109a2890u + eax * 8u), (uint32_t)(0u));
+    if ((int32_t)(eax - 1u) >= 0)
     {
-        eax = ((uint32_t)eax) - 1u;
+        eax = eax - 1u;
         goto L_102a8139;
     }
-    if (arg1->f_0->f_0 != 0u)
-    {
-        goto L_102a8180;
-    }
-    eax = (uintptr_t)arg1->f_0;
-    if (!(((struct o_100eb1b0_v3 *)eax)->f_1 & 1u))
-    {
-        goto L_102a8180;
-    }
-    *out_eax = (uintptr_t)((struct o_100eb1b0_v3 *)eax);
-    t4 = sq_debug_printf(-16, (uintptr_t)(&g_103be4a0), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103be4a0));
-    g_109a2870 = (uintptr_t)c_102a8490;
-    return (uint32_t)t4 & 0xffffff00u;
-L_102a8180:;
-    g_109a2880 = 0u;
-    g_109a2878 = 0u;
-    g_109aa894 = (uint32_t)(edi * 8u);
-    *((uint16_t *)((unsigned char *)&g_109aaab0.f_0_4 + 2)) = (uint16_t)0x1feu;
-    g_109aaab0.f_0_2 = (uint16_t)9u;
-    g_109a2868 = 0x1ffu;
-    *(&g_109a2888.f_4) = (uintptr_t)(&g_109a30a0);
-    g_109a287c = (struct o_10005130_9 *)(&g_109a2888);
-    g_109aaaac = (uintptr_t)(&g_109a3880);
-    g_109a2870 = (uintptr_t)c_102a8490;
-    return ((edi * 8u) & 0xffffff00u) | ((uint8_t)((edi * 8u) | 0xffu));
-    return (uint32_t)eax;
+    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1)))) != 0u) goto L_102a8180;
+    eax = xi_ld32(XI_PTR(unsigned char *, arg1));
+    if (!(xi_ld8(XI_PTR(unsigned char *, eax + 1u)) & 1u)) goto L_102a8180;
+    *out_eax = eax;
+    { xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi)); t4 = sq_debug_printf(0x103be4a0u, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &reg_ecx, &reg_edx); }
+    XI_GLOBAL(uint32_t, 0x109a2870u) = (uint32_t)(0x102a8490u);
+    return t4 & 0xffffff00u;
+L_102a8180: ;
+    XI_GLOBAL(uint32_t, 0x109a2880u) = (uint32_t)(0u);
+    XI_GLOBAL(uint32_t, 0x109a2878u) = (uint32_t)(0u);
+    XI_GLOBAL(uint32_t, 0x109aa894u) = (uint32_t)(edi * 8u);
+    XI_GLOBAL(uint16_t, 0x109aaab2u) = (uint16_t)(0x1feu);
+    XI_GLOBAL(uint16_t, 0x109aaab0u) = (uint16_t)(9u);
+    XI_GLOBAL(uint32_t, 0x109a2868u) = (uint32_t)(0x1ffu);
+    XI_GLOBAL(uint32_t, 0x109a288cu) = (uint32_t)(0x109a30a0u);
+    XI_GLOBAL(uint32_t, 0x109a287cu) = (uint32_t)(0x109a2888u);
+    XI_GLOBAL(uint32_t, 0x109aaaacu) = (uint32_t)(0x109a3880u);
+    XI_GLOBAL(uint32_t, 0x109a2870u) = (uint32_t)(0x102a8490u);
+    return (edi * 8u & 0xffffff00u) | (uint8_t)(edi * 8u | 0xffu);
 }
-
-#undef sq_debug_printf
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF(a0, a1, a2, a3) (XI_SP(a2) sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF((struct o_102a8100_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

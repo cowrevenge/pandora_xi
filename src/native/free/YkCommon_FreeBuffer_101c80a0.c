@@ -3,18 +3,18 @@
 #include "YkCommon_FreeBuffer_101c80a0.h"
 #include "operator_delete_10311bf0.h"
 
-void YkCommon_FreeBuffer(struct o_101c80a0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void YkCommon_FreeBuffer(struct o_101c8070_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (uintptr_t)param_1->f_54;
+    *out_esi = (*out_ecx);
+    *out_eax = 0u;
     param_1->f_50 = 0xffffffff;
-    (XI_AT(-8) operator_delete(param_1->f_54, out_eax, &pnx_callee_ecx));
+    (XI_AT(-12) operator_delete(param_1->f_54, out_eax, &pnx_callee_ecx));
     param_1->f_54 = 0;
     param_1->f_58 = 0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkCommon_FreeBuffer(a0, a1, a2, a3, a4, a5) (XI_SP(a1) YkCommon_FreeBuffer((struct o_101c80a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YkCommon_FreeBuffer(a0, a1, a2, a3, a4, a5) (XI_SP(a1) YkCommon_FreeBuffer((struct o_101c8070_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

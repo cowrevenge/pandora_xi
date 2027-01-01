@@ -2,11 +2,13 @@
 #define XI_TYPED
 #include "CXiSkeletonActor_SetModel_inner_step_a_10022270.h"
 
-void CXiSkeletonActor_SetModel_inner_step_a(struct o_10022270_0 *param_1, struct o_1000da80_t3 *param_2)
+uint32_t CXiSkeletonActor_SetModel_inner_step_a(struct o_10022270_0 *param_1, struct o_1000da80_t3 *param_2)
 {
+    uint32_t t1;
     param_1->f_14 = param_2->f_0;
-    param_1->f_18 = param_2->f_4;
-    return;
+    t1 = param_2->f_4;
+    param_1->f_18 = t1;
+    return t1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

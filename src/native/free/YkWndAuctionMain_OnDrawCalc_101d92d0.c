@@ -20,9 +20,9 @@ uintptr_t YkWndAuctionMain_OnDrawCalc(struct o_101d92d0_0 *self, uint32_t in_eax
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    if (((struct o_1066344c *)&g_10662e98.f_5b4)->f_0_1 == 0u)
+    if (g_1066344c == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | ((struct o_1066344c *)&g_10662e98.f_5b4)->f_0_1;
+        eax = (in_eax & 0xffffff00u) | g_1066344c;
         goto L_101d92fb;
     }
     *out_edx = in_edx;

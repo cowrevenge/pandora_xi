@@ -4,9 +4,10 @@
 
 uintptr_t CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de40_1 *self, uintptr_t in_eax, struct o_1003de40_1 *in_ecx, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    uint32_t l_8;
-    uint32_t l_4;
-    uintptr_t eax = in_eax;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -17,77 +18,76 @@ uintptr_t CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1
             ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1003de46;
         case 2:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1003de52;
         case 3:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1003de5d;
         case 4:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1003de5f;
         case 5:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1003de64;
         case 6:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1003de6d;
         case 7:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1003de72;
         case 8:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1003de79;
         case 9:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1003de7d;
         default:
             break;
     }
-E_1003de40:;
     ecx = (uintptr_t)self;
     esi = 0u;
 L_1003de46:;
@@ -134,7 +134,7 @@ E_1003de79:;
     goto L_1003de46;
 L_1003de7d:;
 E_1003de7d:;
-    return eax;
+    return reg_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -1,18 +1,25 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100bab20 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100bab20.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_XiEvent_actor_is_registered_100bab20.h"
 
-void XiEvent_XiEvent_actor_is_registered(struct o_100a2160_v16 *param_1, uint32_t param_2)
+uint32_t XiEvent_XiEvent_actor_is_registered(uint32_t param_1, uint32_t param_2)
 {
-    uint32_t *puVar1;
-    if ((param_1->f_260->f_180 & 1) != 0)
-    {
-        param_1->f_260->f_184 = param_2;
-        puVar1 = &param_1->f_260->f_180;
-        *puVar1 = (uint32_t)((*puVar1) & 0xfffffffe);
-    }
-    return;
-}
+    uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_XiEvent_actor_is_registered(a0, a1) XiEvent_XiEvent_actor_is_registered((struct o_100a2160_v16 *)(uintptr_t)(a0), (a1))
+    if (!(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 0x260u)) + 0x180u)) & 1u))
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x260u));
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x260u));
+        xi_st32(XI_PTR(unsigned char *, eax + 0x184u), (uint32_t)(param_2));
+        t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 0x260u)) + 0x180u));
+        t2 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x260u));
+        xi_st32(XI_PTR(unsigned char *, t2 + 0x180u), (uint32_t)(t1 & 0xfffffffeu));
+        eax = t2;
+    }
+    return eax;
+}

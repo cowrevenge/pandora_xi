@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiActor_XiActor_clear_debug_counters(void);
+uint32_t XiActor_XiActor_clear_debug_counters(void);

@@ -14,21 +14,20 @@
 extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
 #endif
-uintptr_t BlueMagicSetListMenu_virtual_call_routine(struct o_101ec360_0 *self, uintptr_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t BlueMagicSetListMenu_virtual_call_routine(struct o_101ec360_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    struct o_100446a0_v227 *t4;
+    struct o_100446a0_v233 *t4;
     uintptr_t t5;
-    uint32_t t6;
-    if ((uint32_t)((int16_t)self->f_1c) != arg1)
+    uintptr_t t6;
+    if (((uint32_t)((int16_t)self->f_1c)) != arg1)
     {
         edx = in_edx;
         goto L_101ec37b;
@@ -47,8 +46,8 @@ L_101ec37b:;
     {
         *out_eax = arg1;
         *out_edx = (uint32_t)((int16_t)arg1);
-        t1 = StringPageDestroyAll(0, 0u, (uint32_t)((int16_t)arg2), 0u, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        t2 = (uint32_t)(*out_edx);
+        t1 = StringPageDestroyAll(-16, (uintptr_t)((struct o_101ec360_0 *)reg_ecx), (uint32_t)((int16_t)arg2), (*out_edx), (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), &pnx_callee_eax, &reg_ecx, out_edx);
+        t2 = (*out_edx);
         self->f_20 = t1;
         edx = t2;
     }
@@ -67,8 +66,8 @@ L_101ec37b:;
         *out_eax = (uintptr_t)self->f_0;
         *out_edx = edx;
         t4 = self->f_0;
-        t5 = XI_CALL_AT(-4, (uintptr_t)t4->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)0u);
-        t6 = (uint32_t)(*out_edx);
+        t5 = XI_CALL_AT(-4, (uintptr_t)t4->f_28, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)0u);
+        t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
@@ -80,4 +79,4 @@ L_101ec3bb:;
 #undef StringPageDestroyAll
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define BlueMagicSetListMenu_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) BlueMagicSetListMenu_virtual_call_routine((struct o_101ec360_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define BlueMagicSetListMenu_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) BlueMagicSetListMenu_virtual_call_routine((struct o_101ec360_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

@@ -11,10 +11,10 @@
 #else
 extern uintptr_t CTkDrawCtrlButton_SetMenuCtrlID(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void CTkDrawCtrlButton_ctor(struct o_101198d0_0 *param_1, uint32_t param_2, struct o_10118260_v570 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void CTkDrawCtrlButton_ctor(struct o_101198d0_0 *param_1, uint32_t param_2, struct o_10118260_v579 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (NetCellFont_ClearWords((struct o_10023290_v51 *)param_1), 0u);
+    *out_eax = (NetCellFont_ClearWords((struct o_10023290_v50 *)param_1), 0u);
     param_1->f_32 = (uint16_t)0;
     param_1->f_34 = (uint16_t)0;
     param_1->f_36 = (uint16_t)0;
@@ -53,4 +53,4 @@ void CTkDrawCtrlButton_ctor(struct o_101198d0_0 *param_1, uint32_t param_2, stru
 #undef CTkDrawCtrlButton_SetMenuCtrlID
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDrawCtrlButton_ctor(a0, a1, a2, a3, a4, a5, a6) CTkDrawCtrlButton_ctor((struct o_101198d0_0 *)(uintptr_t)(a0), (a1), (struct o_10118260_v570 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define CTkDrawCtrlButton_ctor(a0, a1, a2, a3, a4, a5, a6) CTkDrawCtrlButton_ctor((struct o_101198d0_0 *)(uintptr_t)(a0), (a1), (struct o_10118260_v579 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

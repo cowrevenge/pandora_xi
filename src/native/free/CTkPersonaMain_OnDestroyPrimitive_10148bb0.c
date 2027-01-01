@@ -1,23 +1,36 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10148bb0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10148bb0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaMain_OnDestroyPrimitive_10148bb0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "CTkPersonaMain_menu_btlskill_10148ac0.h"
 
-void CTkPersonaMain_OnDestroyPrimitive(uint32_t esi, uint32_t arg_0x0, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void CTkPersonaMain_OnDestroyPrimitive(uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    XI_ENTER
-    *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (XI_AT(-12) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_1036f818), 0u, out_edx));
-    *out_eax = (XI_AT(-12) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_103715d0), 0u, out_edx));
-    {
-        uint32_t v = arg_0x0;
-        *out_esi = v;
-    }
-    ((XI_AT(0) CTkPersonaMain_menu_btlskill(out_eax, out_edx)), (uint32_t)(*out_eax));
-    return;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t in0_ecx = (*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+
+    *out_edx = in_edx;
+    t1 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f818u, (*out_esi), (pnx_sp0_src - 0xcu), out_edx);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_eax = eax;
+    *out_edx = edx;
+    t3 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103715d0u, (*out_esi), (pnx_sp0_src - 0xcu), out_edx);
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    *out_esi = esi;
+    *out_edx = edx;
+    { pnx_callee_eax = eax; *out_edx = edx; { *out_eax = (CTkPersonaMain_menu_btlskill((pnx_sp0_src - 0x0u), &pnx_callee_eax, out_edx), pnx_callee_eax); return; } }
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkPersonaMain_OnDestroyPrimitive(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a1) CTkPersonaMain_OnDestroyPrimitive((a0), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -3,12 +3,12 @@
 #include "TkInit_step_ClearWords_1014d970.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-uintptr_t TkInit_step_ClearWords(struct o_1014d970_0 *self, uint32_t in_df)
+uintptr_t TkInit_step_ClearWords(struct o_1014d970_0 *self, uintptr_t in_df)
 {
     uint32_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    (NetCellFont_ClearWords((struct o_10023290_v51 *)(&self->p_4)), 0u);
+    (NetCellFont_ClearWords((struct o_10023290_v50 *)(&self->p_4)), 0u);
     self->f_e = (uint16_t)0xffffu;
     self->f_8 = 0;
     self->f_c = (uint8_t)1u;
@@ -32,7 +32,7 @@ uintptr_t TkInit_step_ClearWords(struct o_1014d970_0 *self, uint32_t in_df)
     ecx = 8u;
     while (ecx)
     {
-        *((uint32_t *)edi) = eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -51,4 +51,4 @@ uintptr_t TkInit_step_ClearWords(struct o_1014d970_0 *self, uint32_t in_df)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TkInit_step_ClearWords(a0, a1, a2) ((uint32_t)(uintptr_t)TkInit_step_ClearWords((struct o_1014d970_0 *)(uintptr_t)(a0), (a1)))
+#define TkInit_step_ClearWords(a0, a1, a2) ((uint32_t)(uintptr_t)TkInit_step_ClearWords((struct o_1014d970_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

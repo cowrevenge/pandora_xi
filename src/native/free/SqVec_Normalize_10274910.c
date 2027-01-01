@@ -3,13 +3,14 @@
 #include "SqVec_Normalize_10274910.h"
 #include "SqVec_Length_102746e0.h"
 
-void SqVec_Normalize(struct o_1001e6d0_1 *arg1, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t SqVec_Normalize(struct o_1001e6d0_1 *arg1, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d4;
     double d5;
     double d6;
     double d7;
     double d8;
+    uint32_t eax;
     struct o_1001e6d0_1 *ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -18,20 +19,21 @@ void SqVec_Normalize(struct o_1001e6d0_1 *arg1, uintptr_t in_edx, double *pnx_st
     double x0;
     *out_ecx = (uintptr_t)arg1;
     *out_edx = in_edx;
-    t1 = SqVec_Length((struct o_10003640_1 *)arg1, edx, pnx_st, pnx_top, 0u, out_edx);
+    t1 = SqVec_Length((struct x_menu_lnowin *)arg1, (*out_edx), pnx_st, pnx_top, pnx_fcw, out_edx);
     t2 = ((struct o_1001e6d0_1 *)(*out_ecx));
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
-    if (d4 == ((double)g_103295d8))
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    x0 = d4;
+    if (x0 == ((double)g_103295d8))
     {
-        edx = t3;
-        x0 = d4;
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_103295d8, (*pnx_top), 1u, 0u));
     }
     else
     {
-        ecx = t2;
-        edx = t3;
-        x0 = d4;
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_103295d8, (*pnx_top), 1u, 0u));
         d5 = xi_fr(pnx_fcw, ((double)g_1032961c) / x0);
         d6 = xi_fr(pnx_fcw, d5 * ((double)ecx->f_0));
         ecx->f_0 = (float)((float)d6);
@@ -42,7 +44,7 @@ void SqVec_Normalize(struct o_1001e6d0_1 *arg1, uintptr_t in_edx, double *pnx_st
     }
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

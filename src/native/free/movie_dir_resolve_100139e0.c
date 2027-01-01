@@ -34,12 +34,15 @@ extern uintptr_t fn_10313560(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 uint32_t movie_dir_resolve(struct o_100139e0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uint32_t edx;
     uintptr_t t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uintptr_t t12;
     uint32_t t13;
     uintptr_t t14;
@@ -48,12 +51,12 @@ uint32_t movie_dir_resolve(struct o_100139e0_0 *self, uint32_t in_edx, uintptr_t
     uint32_t t17;
     uintptr_t t18;
     uint32_t t2;
-    struct o_10001cc0_1 *t3;
+    struct o_100013c0_v172 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
     if (((uint32_t)((int16_t)self->f_4_2)) == 0u)
     {
@@ -67,7 +70,10 @@ uint32_t movie_dir_resolve(struct o_100139e0_0 *self, uint32_t in_edx, uintptr_t
     }
     eax = ((uint32_t)eax) - 1u;
     *out_edx = in_edx;
-    t1 = (OpeningSubtitle_IsStateFour((struct o_10018840_0 *)g_10456d1c, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)eax;
+        t1 = (OpeningSubtitle_IsStateFour((struct o_10018840_0 *)g_10456d1c, &pnx_callee_eax), pnx_callee_eax);
+    }
     t2 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) != 1u)
     {
@@ -79,21 +85,21 @@ uint32_t movie_dir_resolve(struct o_100139e0_0 *self, uint32_t in_edx, uintptr_t
     if (g_10456d1c != 0)
     {
         ecx = (uintptr_t)g_10456d1c;
-        *out_eax = (uintptr_t)((struct o_100108b0_v2 *)ecx)->f_0;
-        t3 = ((struct o_100108b0_v2 *)ecx)->f_0;
-        t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v2 *)ecx), (uintptr_t)1u);
+        *out_eax = (uintptr_t)((struct o_100108b0_v5 *)ecx)->f_0;
+        t3 = ((struct o_100108b0_v5 *)ecx)->f_0;
+        t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100108b0_v5 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         g_10456d1c = 0;
         eax = t4;
     }
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_10013a25:;
-    if (((int32_t)((struct o_10002bc0_v1 *)g_103d3cb8)->f_20) <= 0)
+    if (((int32_t)((struct o_10002bc0_v2 *)g_103d3cb8)->f_20) <= 0)
     {
-        eax = ((struct o_10002bc0_v1 *)g_103d3cb8)->f_20;
+        eax = ((struct o_10002bc0_v2 *)g_103d3cb8)->f_20;
         ecx = g_103d3cb8;
         goto L_10013a5d;
     }
-    eax = ((struct o_10002bc0_v1 *)g_103d3cb8)->f_20;
+    eax = ((struct o_10002bc0_v2 *)g_103d3cb8)->f_20;
     ecx = g_103d3cb8;
     if (((int32_t)eax) > 2)
     {
@@ -101,20 +107,20 @@ L_10013a25:;
     }
     *out_eax = eax;
     *out_edx = in_edx;
-    t5 = XI_CALL_AT(-4, (uintptr_t)g_10329118, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)0x104u, (uintptr_t)(&g_10456798));
+    t5 = XI_CALL_AT(-4, (uintptr_t)g_10329118, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)0x104u, (uintptr_t)(&g_10456798));
     t6 = (uint32_t)(*out_ecx);
     t7 = (*out_edx);
     *out_ecx = t6;
-    t8 = ((uint32_t)fn_10313560((uintptr_t)(&g_10456798), (uintptr_t)(((struct o_10350324 *)&g_1034f7e0.f_b44)), 0x103u, t5, t7, out_edx));
+    t8 = fn_10313560((uintptr_t)(&g_10456798), (uintptr_t)(&g_10350324), 0x103u, t5, t7, out_edx);
     t9 = (uint32_t)(*out_ecx);
     t10 = (uint32_t)(*out_edx);
     eax = t8;
     ecx = t9;
     edx = t10;
 L_10013a71:;
-    *out_eax = (uint32_t)eax;
+    *out_eax = eax;
     *out_edx = edx;
-    t14 = (XI_AT(-12) Mem_AllocDefault(0x128u, edx, out_ecx, out_edx));
+    t14 = (XI_AT(-12) Mem_AllocDefault(0x128u, (*out_edx), out_ecx, out_edx));
     t15 = (uint32_t)(*out_edx);
     if (t14 == 0)
     {
@@ -123,10 +129,10 @@ L_10013a71:;
     }
     eax = t14;
     edx = t15;
-    *out_edx = (uint32_t)edx;
-    t16 = CXiOpening_ctor_alt(-12, eax, (uintptr_t)(&g_10456798), 0u, (uint32_t)edx, 0u, out_eax, out_ecx, out_edx);
+    *out_edx = edx;
+    t16 = CXiOpening_ctor_alt(-12, eax, (uintptr_t)(&g_10456798), reg_ebx, (uint32_t)(*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx);
     t17 = (uint32_t)(*out_edx);
-    g_10456d1c = (struct o_100108b0_v2 *)t16;
+    g_10456d1c = (struct o_100108b0_v5 *)t16;
     if (t16 != 0)
     {
         eax = t16;
@@ -138,7 +144,7 @@ L_10013a71:;
 L_10013a5d:;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t11 = ((uint32_t)fn_10312090((uintptr_t)(&g_10456798), (uintptr_t)(((struct o_10350310 *)&g_1034f7e0.f_b30)), 0x103u, eax, (*out_edx), out_edx));
+    t11 = fn_10312090((uintptr_t)(&g_10456798), (uintptr_t)(&g_10350310), 0x103u, eax, (*out_edx), out_edx);
     t12 = (*out_ecx);
     t13 = (uint32_t)(*out_edx);
     eax = t11;
@@ -150,11 +156,10 @@ L_10013a9e:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_10013aac:;
     *out_eax = eax;
-    t18 = (uint32_t)((uint32_t)(App_AdvanceSeqStep((struct o_10010d00_0 *)self), 0u));
+    t18 = App_AdvanceSeqStep((struct o_10010d00_0 *)self);
     eax = t18;
 L_10013ab3:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
 }
 
 #undef CXiOpening_ctor_alt

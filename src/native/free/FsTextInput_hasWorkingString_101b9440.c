@@ -6,9 +6,9 @@ uint32_t FsTextInput_hasWorkingString(uint32_t pnx_entry, struct o_101b9440_1 *s
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uint32_t ecx;
@@ -26,21 +26,20 @@ uint32_t FsTextInput_hasWorkingString(uint32_t pnx_entry, struct o_101b9440_1 *s
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b9462;
         case 2:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b9474;
         default:
             break;
     }
-E_101b9440:;
     t1 = (uint32_t)self->f_10;
     t2 = (uint32_t)self->f_c;
     *out_eax = (uintptr_t)(&self->p_8);
@@ -73,7 +72,6 @@ E_101b9474:;
     *out_esi = in_esi;
     *out_edx = edx;
     return 0xffffffffu;
-    return (uint32_t)eax;
 }
 
 #undef l_4

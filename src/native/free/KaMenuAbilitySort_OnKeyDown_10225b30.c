@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "KaMenuAbilitySort_OnKeyDown_10225b30.h"
 
-uint32_t KaMenuAbilitySort_OnKeyDown(struct o_10225b30_0 *self, uintptr_t in_df, uintptr_t in_eax)
+uintptr_t KaMenuAbilitySort_OnKeyDown(struct o_10225b30_0 *self, uintptr_t in_df, uintptr_t in_eax)
 {
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uint32_t of;
@@ -42,7 +42,7 @@ uint32_t KaMenuAbilitySort_OnKeyDown(struct o_10225b30_0 *self, uintptr_t in_df,
         goto L_10225b79;
     }
     eax = ((uint32_t)eax * 8u) + (uint32_t)self->f_20;
-    ecx = (uint32_t)self->f_20;
+    ecx = self->f_20;
     t1 = *((uint32_t *)eax);
     edi = ((uint32_t)edx + ((*((uint32_t *)eax)) * 0x20u)) + 0xcu;
     eax = 0u;
@@ -53,7 +53,7 @@ uint32_t KaMenuAbilitySort_OnKeyDown(struct o_10225b30_0 *self, uintptr_t in_df,
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx)
+    while ((uint32_t)ecx)
     {
         {
             uint8_t a = (uint8_t)eax;
@@ -73,7 +73,7 @@ uint32_t KaMenuAbilitySort_OnKeyDown(struct o_10225b30_0 *self, uintptr_t in_df,
             break;
         }
     }
-    if ((~ecx) != 1u)
+    if ((~((uint32_t)ecx)) != 1u)
     {
         goto L_10225b79;
     }
@@ -85,8 +85,8 @@ uint32_t KaMenuAbilitySort_OnKeyDown(struct o_10225b30_0 *self, uintptr_t in_df,
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_10225b79:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuAbilitySort_OnKeyDown(a0, a1, a2) KaMenuAbilitySort_OnKeyDown((struct o_10225b30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
+#define KaMenuAbilitySort_OnKeyDown(a0, a1, a2) ((uint32_t)(uintptr_t)KaMenuAbilitySort_OnKeyDown((struct o_10225b30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

@@ -4,7 +4,7 @@
 
 uint32_t YkWndMapMain_fn_101f7fe0(struct YkWndMapMain *self)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -26,7 +26,7 @@ L_101f7ff6: ;
 L_101f8002: ;
     if (eax == 0x10u)
     {
-        xi_st8(XI_PTR(unsigned char *, ecx) + (19), (uint8_t)(0u));
+        xi_st8(XI_PTR(unsigned char *, ecx + 0x13u), (uint8_t)(0u));
     }
     if (edx != 1u)
     {
@@ -41,5 +41,4 @@ L_101f8002: ;
         goto L_101f7fef;
     }
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }

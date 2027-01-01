@@ -13,23 +13,23 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_102defd5_1 **)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_20;
-    uint32_t l_1c;
-    uint32_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
+    struct o_100013c0_t3 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
     struct o_102defd5_1 *l_c;
     uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uint32_t af;
     uint32_t cf;
@@ -46,7 +46,7 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
     uint32_t pf;
     uint32_t sf;
     uint32_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -66,11 +66,11 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
             goto E_102defef;
         case 2:
             eax = (*out_eax);
@@ -85,11 +85,11 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
             goto E_102deff9;
         case 3:
             eax = (*out_eax);
@@ -103,13 +103,13 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df005;
         case 4:
             eax = (*out_eax);
@@ -123,13 +123,13 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df017;
         case 5:
             eax = (*out_eax);
@@ -143,14 +143,14 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df02c;
         case 6:
             eax = (*out_eax);
@@ -164,14 +164,14 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df03e;
         case 7:
             eax = (*out_eax);
@@ -186,14 +186,14 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df043;
         case 8:
             eax = (*out_eax);
@@ -207,14 +207,14 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df04f;
         case 9:
             eax = (*out_eax);
@@ -229,14 +229,14 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df054;
         case 10:
             eax = (*out_eax);
@@ -251,14 +251,14 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df05e;
         case 11:
             eax = (*out_eax);
@@ -273,14 +273,14 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df06d;
         case 12:
             eax = (*out_eax);
@@ -295,14 +295,14 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df07e;
         case 13:
             eax = (*out_eax);
@@ -317,17 +317,17 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df080;
         case 14:
             eax = (*out_eax);
@@ -342,16 +342,16 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df083;
         case 15:
             eax = (*out_eax);
@@ -366,17 +366,17 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df0ae;
         case 16:
             eax = (*out_eax);
@@ -391,17 +391,17 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df0eb;
         case 17:
             eax = (*out_eax);
@@ -416,16 +416,16 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df0ff;
         case 18:
             eax = (*out_eax);
@@ -440,14 +440,14 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df103;
         case 19:
             eax = (*out_eax);
@@ -462,16 +462,16 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_20;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            in_esi = l_20.f_0;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_20;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_20.f_0;
             goto E_102df108;
         case 20:
             eax = (*out_eax);
@@ -486,26 +486,25 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_ebx = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            in_edi = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_1c.f_0;
             goto E_102df109;
         default:
             break;
     }
-E_102defd5:;
     if (self->f_4->f_4 == self->f_0->f_4)
     {
         eax = (uintptr_t)self->f_4;
         ecx = (uintptr_t)self->f_0;
         edx = self->f_4->f_4;
     E_102deff9:;
-        if (((struct o_1000c050_v3 *)ecx)->f_10 != 0u)
+        if (((struct o_1000c050_v5 *)ecx)->f_10 != 0u)
         {
             goto L_102df103;
         }
@@ -531,14 +530,14 @@ E_102defd5:;
         }
         edx = ((struct o_102defd5_v244 *)eax)->f_1060;
     E_102df03e:;
-        if (((struct o_10009710_1 *)eax)->f_c != 0u)
+        if (((struct o_100057d0_v234 *)eax)->f_c != 0u)
         {
             goto L_102df04f;
         }
     E_102df043:;
         *out_eax = eax;
         *out_edx = edx;
-        t2 = CD3DXBlt_BltSame_DXTn((uintptr_t)self, in_df, out_edx);
+        t2 = ((uint32_t)CD3DXBlt_BltSame_DXTn((uintptr_t)self, in_df, out_edx));
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
@@ -559,7 +558,7 @@ E_102df109:;
     return eax;
 L_102df04f:;
 E_102df04f:;
-    if (((struct o_10028cd0_v254 *)eax)->f_14 == 0u)
+    if (((struct o_10028cd0_v255 *)eax)->f_14 == 0u)
     {
         goto L_102df06d;
     }
@@ -611,7 +610,7 @@ E_102df06d:;
     {
     E_102df07e:;
         loc_8 = 0u;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
     L_102df083:;
     E_102df083:;
         if (loc_14 == 0u)
@@ -631,7 +630,7 @@ E_102df06d:;
         ecx = t4 >> 2u;
         while ((uint32_t)ecx)
         {
-            *((uint32_t *)edi) = *((uint32_t *)esi);
+            ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -675,7 +674,7 @@ L_102df103:;
 E_102df103:;
     eax = 0x80004005u;
     goto L_102df108;
-    return eax;
+    return 0u;
 }
 
 #undef CD3DXBlt_BltSame_DXTn

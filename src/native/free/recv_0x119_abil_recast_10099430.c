@@ -6,26 +6,57 @@
 
 void recv_0x119_abil_recast(uint32_t param_1, uint32_t param_2, struct o_10099430_2 *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (uintptr_t)(&g_10485724);
-    uintptr_t puVar1;
-    uintptr_t puVar2;
-    puVar1 = (uintptr_t)(&g_10485724);
-    puVar2 = (uintptr_t)(&param_3->p_4);
-    do
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    eax = (uintptr_t)(&g_10485724);
+    ecx = (uintptr_t)(&param_3->p_4);
+L_1009943d:;
+    ((struct o_1003f440_v384 *)eax)->f_0 = ((struct o_1003f440_v384 *)ecx)->f_0;
+    t1 = ((struct o_1003f440_v384 *)ecx)->f_4;
+    ((struct o_1003f440_v384 *)eax)->f_4 = t1;
+    if ((uintptr_t)((((struct o_1003f440_v384 *)eax) + (1))) < (uintptr_t)(&g_1048581c))
     {
-        ((struct o_10099430_v1 *)puVar1)->f_0 = ((struct o_100631b0_v34 *)puVar2)->f_0;
-        ((struct o_10099430_v1 *)puVar1)->f_4 = ((struct o_100631b0_v34 *)puVar2)->f_4;
-        puVar1 = (uintptr_t)((((struct o_10099430_v1 *)puVar1) + (1)));
-        puVar2 = (uintptr_t)((((struct o_100631b0_v34 *)puVar2) + (1)));
+        eax = (uintptr_t)((((struct o_1003f440_v384 *)eax) + (1)));
+        ecx = (uintptr_t)((((struct o_1003f440_v384 *)ecx) + (1)));
+        goto L_1009943d;
     }
-    while (puVar1 < (uintptr_t)(&g_1048581c));
-    (recv_0x119_abil_recast_inner_step_a((uintptr_t)(&g_10485724), (uintptr_t)(&g_10485724), &pnx_callee_ecx, out_edx), 0u);
-    g_1048581c = param_3->f_fc;
-    g_10485820 = param_3->f_100;
-    (recv_0x119_abil_recast_inner_step((uintptr_t)(&g_1048581c), (struct o_10003710_t3 *)(&g_10485724), &pnx_callee_ecx, out_edx), 0u);
-    g_10485824.f_0_4 = (uint32_t)(g_10485824.f_0_4 | 1);
-    return;
+    eax = (uintptr_t)((((struct o_1003f440_v384 *)eax) + (1)));
+    ecx = (uintptr_t)((((struct o_1003f440_v384 *)ecx) + (1)));
+    edx = t1;
+    *out_edx = edx;
+    recv_0x119_abil_recast_inner_step_a((uintptr_t)(&g_10485724), (uint32_t)(*out_eax), out_ecx, out_edx);
+    t2 = (uint32_t)(*out_edx);
+    edx = t2;
+    t3 = param_3->f_fc;
+    g_1048581c.f_0 = t3;
+    t4 = param_3->f_100;
+    *((uint32_t *)&g_1048581c.p_4) = t4;
+    *out_eax = t3;
+    *out_ecx = t4;
+    *out_edx = edx;
+    t5 = recv_0x119_abil_recast_inner_step((struct o_10003710_t3 *)(&g_1048581c), (uint32_t)(*out_eax), out_ecx, out_edx);
+    t6 = (uint32_t)(*out_ecx);
+    t7 = (uint32_t)(*out_edx);
+    eax = t5;
+    ecx = t6;
+    edx = t7;
+    g_10485824.f_0_1 = (uint8_t)(g_10485824.f_0_1 | 1u);
+    reg_esi = in_esi;
+    *out_edx = edx;
+    {
+        *out_eax = (((uint32_t)eax) & 0xffffff00u) | 1u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

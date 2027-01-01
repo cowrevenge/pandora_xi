@@ -1,58 +1,67 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102aea30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "game_in_file_sqshCurves_shared_step_102aea30.h"
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102aea30 */
+#define XI_TYPED
 #include "game_in_file_sqshCurves_shared_step_102aea30.h"
 
-void game_in_file_sqshCurves_shared_step(uint32_t arg3, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t game_in_file_sqshCurves_shared_step(uint32_t arg3, uint32_t in_fswx, uintptr_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d8;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_ebx = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
+    uint32_t in_ebp = 0u;
+    double d8;
     double d9;
-    uint32_t ebp;
+    uintptr_t eax;
+    uintptr_t ebp;
     uint32_t ecx;
-    uint32_t edi;
+    struct o_102aea30_3 *edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t loc_4;
-    uint32_t t1;
+    uintptr_t esi;
+    uintptr_t loc_4;
+    struct o_102aea30_v7 *t1;
     uint32_t t10;
-    uint32_t t11;
+    struct o_102aea30_v7 *t11;
     uint32_t t12;
     uint32_t t13;
-    uint32_t t14;
+    struct o_102aea30_v7 *t14;
     uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t2;
+    uintptr_t t16;
+    struct o_102aea30_v7 *t17;
+    struct o_10001e70_v187 *t18;
+    struct o_10001e70_v187 *t2;
     uint32_t t3;
-    uint32_t t4;
+    struct o_102aea30_3 *t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (100));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (104));
+    t1 = ((struct o_102aea30_3 *)arg_0x4)->f_64;
+    t2 = ((struct o_102aea30_3 *)arg_0x4)->f_68;
     t3 = arg_0x8;
-    t4 = arg_0x4;
-    arg_0x4 = (uint32_t)(t2);
-    if ((int32_t)t3 >= (int32_t)arg3)
+    t4 = ((struct o_102aea30_3 *)arg_0x4);
+    arg_0x4 = (uintptr_t)t2;
+    if (((int32_t)t3) >= ((int32_t)arg3))
     {
-        loc_4 = t1;
+        eax = (uintptr_t)t2;
+        loc_4 = (uintptr_t)t1;
         goto L_102aeaf2;
     }
     ecx = t3;
-    ebp = t1;
-    esi = t1;
+    ebp = (uintptr_t)t1;
+    esi = (uintptr_t)t1;
     edi = t4;
-    loc_4 = t1;
-L_102aea59: ;
-    t5 = xi_ld32(XI_PTR(unsigned char *, ecx * 4u + esi));
-    arg_0x8 = (uint32_t)(t5);
-    t6 = xi_ld32(XI_PTR(unsigned char *, esi + (uint32_t)((int32_t)(arg3 + ecx - (uint32_t)((int32_t)(arg3 + ecx) >> 0x1fu)) >> 1u) * 4u));
-    xi_st32(XI_PTR(unsigned char *, ecx * 4u + esi), (uint32_t)(t6));
+    loc_4 = (uintptr_t)t1;
+L_102aea59:;
+    t5 = ((uint32_t *)esi)[(int32_t)ecx];
+    arg_0x8 = t5;
+    t6 = ((uint32_t *)esi)[(int32_t)((uint32_t)(((int32_t)((arg3 + ecx) - ((uint32_t)(((int32_t)(arg3 + ecx)) >> 0x1fu)))) >> 1u))];
+    ((uint32_t *)esi)[(int32_t)ecx] = t6;
     t7 = arg_0x8;
-    xi_st32(XI_PTR(unsigned char *, esi + (uint32_t)((int32_t)(arg3 + ecx - (uint32_t)((int32_t)(arg3 + ecx) >> 0x1fu)) >> 1u) * 4u), (uint32_t)(t7));
-    if ((int32_t)(ecx + 1u) > (int32_t)arg3)
+    ((uint32_t *)esi)[(int32_t)((uint32_t)(((int32_t)((arg3 + ecx) - ((uint32_t)(((int32_t)(arg3 + ecx)) >> 0x1fu)))) >> 1u))] = t7;
+    if (((int32_t)(ecx + 1u)) > ((int32_t)arg3))
     {
         esi = ecx;
     }
@@ -60,46 +69,55 @@ L_102aea59: ;
     {
         edx = ecx + 1u;
         esi = ecx;
-L_102aea86: ;
-        d8 = (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4 + xi_ld32(XI_PTR(unsigned char *, ebp + edx * 4u)) * 4u));
-        d9 = (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4 + xi_ld32(XI_PTR(unsigned char *, ebp + ecx * 4u)) * 4u));
+    L_102aea86:;
+        d8 = (double)((float *)arg_0x4)[(int32_t)(((uint32_t *)ebp)[(int32_t)edx])];
+        d9 = (double)((float *)arg_0x4)[(int32_t)(((uint32_t *)ebp)[(int32_t)ecx])];
         if ((xi_fsw(d8, d9, (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)
         {
-            t10 = xi_ld32(XI_PTR(unsigned char *, edx * 4u + xi_ld32(XI_PTR(unsigned char *, edi) + (100))));
-            t11 = xi_ld32(XI_PTR(unsigned char *, edi) + (100));
-            t12 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(XI_PTR(unsigned char *, edi) + (100)) + 4u));
-            xi_st32(XI_PTR(unsigned char *, esi * 4u + t11 + 4u), (uint32_t)(t10));
-            xi_st32(XI_PTR(unsigned char *, edx * 4u + t11), (uint32_t)(t12));
-            esi = esi + 1u;
+            t10 = edi->f_64->a_0[(int32_t)edx];
+            t11 = edi->f_64;
+            t12 = edi->f_64->a_4[(int32_t)((uint32_t)esi)];
+            t11->a_4[(int32_t)((uint32_t)esi)] = t10;
+            t11->a_0[(int32_t)edx] = t12;
+            esi = ((uint32_t)esi) + 1u;
         }
-        if ((int32_t)(edx + 1u) <= (int32_t)arg3)
+        if (((int32_t)(edx + 1u)) <= ((int32_t)arg3))
         {
             edx = edx + 1u;
             goto L_102aea82;
         }
     }
-    t13 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(XI_PTR(unsigned char *, edi) + (100))));
-    t14 = xi_ld32(XI_PTR(unsigned char *, edi) + (100));
-    t15 = xi_ld32(XI_PTR(unsigned char *, ecx * 4u + xi_ld32(XI_PTR(unsigned char *, edi) + (100))));
-    xi_st32(XI_PTR(unsigned char *, ecx * 4u + t14), (uint32_t)(t13));
-    xi_st32(XI_PTR(unsigned char *, esi * 4u + t14), (uint32_t)(t15));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (game_in_file_sqshCurves_shared_step(esi - 1u, edi, ecx, edi, ecx, pnx_st, pnx_top, 0u), 0u);
-    t16 = xi_ld32(XI_PTR(unsigned char *, edi) + (100));
-    t17 = xi_ld32(XI_PTR(unsigned char *, edi) + (104));
-    arg_0x4 = (uint32_t)(t17);
-    if ((int32_t)(esi + 1u) < (int32_t)arg3)
+    t13 = edi->f_64->a_0[(int32_t)((uint32_t)esi)];
+    t14 = edi->f_64;
+    t15 = edi->f_64->a_0[(int32_t)ecx];
+    t14->a_0[(int32_t)ecx] = t13;
+    t14->a_0[(int32_t)((uint32_t)esi)] = t15;
+    reg_eax = ((uint32_t)esi) - 1u;
+    t16 = game_in_file_sqshCurves_shared_step(((uint32_t)esi) - 1u, in_fswx, (uintptr_t)edi, ecx, pnx_st, pnx_top, pnx_fcw);
+    eax = t16;
+    t17 = edi->f_64;
+    t18 = edi->f_68;
+    arg_0x4 = (uintptr_t)t18;
+    if (((int32_t)(((uint32_t)esi) + 1u)) < ((int32_t)arg3))
     {
-        ecx = esi + 1u;
-        ebp = t16;
-        esi = t16;
-        loc_4 = t16;
+        ecx = ((uint32_t)esi) + 1u;
+        ebp = (uintptr_t)t17;
+        esi = (uintptr_t)t17;
+        loc_4 = (uintptr_t)t17;
         goto L_102aea59;
     }
-    loc_4 = t16;
-L_102aeaf2: ;
-    return;
-L_102aea82: ;
-    ebp = loc_4;
+    loc_4 = (uintptr_t)t17;
+L_102aeaf2:;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    return eax;
+L_102aea82:;
+    ebp = (uintptr_t)((struct o_10001e70_v187 *)loc_4);
     goto L_102aea86;
+    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_in_file_sqshCurves_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)game_in_file_sqshCurves_shared_step((a0), (a1), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7)))

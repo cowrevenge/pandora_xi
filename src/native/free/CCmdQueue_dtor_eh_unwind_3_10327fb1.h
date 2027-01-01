@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CCmdQueue_dtor_eh_unwind_3(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
+void CCmdQueue_dtor_eh_unwind_3(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uint32_t in_ebp);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CCmdQueue_dtor_eh_unwind_3(a0, a1, a2) CCmdQueue_dtor_eh_unwind_3((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CCmdQueue_dtor_eh_unwind_3(a0, a1, a2, a3) CCmdQueue_dtor_eh_unwind_3((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3))
 #endif

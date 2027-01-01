@@ -25,8 +25,8 @@ void FsMPaletteTwoMenu_SetHelp(struct o_101a43b0_0 *self, uint32_t arg1, uintptr
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_101a43b0_v4 *t1;
-    uint32_t t2;
+    struct o_101a3d00_v7 *t1;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
@@ -49,14 +49,14 @@ L_101a43c9:;
     t2 = self->f_20->f_1db8;
     t3 = (TextInputFiles_GetEntryPtr((uintptr_t)t1, 0xffffffffu, out_eax), (*out_eax));
     t4 = (*out_ecx);
-    t5 = (uint32_t)(((int32_t)(t2 - ((uint32_t)(((int32_t)t2) >> 0x1fu)))) >> 1u);
+    t5 = (uint32_t)(((int32_t)((uint32_t)t2 - ((uint32_t)(((int32_t)t2) >> 0x1fu)))) >> 1u);
     *out_ebx = t2;
     *out_eax = t5;
     *out_edx = (uint32_t)(((int32_t)t2) >> 0x1fu);
-    t6 = XI_CALL_AT(-12, (uintptr_t)c_101a3d60, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)(&self->p_2a), (uintptr_t)t5, (uintptr_t)t3, (uintptr_t)in_edi, (uintptr_t)in_ebx);
+    t6 = XI_CALL_AT(-12, (uintptr_t)c_101a3d60, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)(((unsigned char *)&self->a_24[1] + 2)), (uintptr_t)t5, (uintptr_t)t3, (uintptr_t)in_edi, (uintptr_t)in_ebx);
     t7 = (*out_edx);
-    *out_edi = (uintptr_t)(&self->p_2a);
-    (NetCellFont_AddEntry(-20, (uintptr_t)self->f_8, (uintptr_t)(&self->p_2a), 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_edx), 0u);
+    *out_edi = (uintptr_t)(((unsigned char *)&self->a_24[1] + 2));
+    (((uint32_t)NetCellFont_AddEntry(-20, (uintptr_t)self->f_8, (uintptr_t)(((unsigned char *)&self->a_24[1] + 2)), 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_edx)), 0u);
     t8 = self->f_20->f_1dbc;
     self->f_4c = t8;
 L_101a4407:;

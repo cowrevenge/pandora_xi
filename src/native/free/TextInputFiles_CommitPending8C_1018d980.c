@@ -2,26 +2,37 @@
 #define XI_TYPED
 #include "TextInputFiles_CommitPending8C_1018d980.h"
 
-void TextInputFiles_CommitPending8C(struct o_1018d980_0 *param_1)
+uintptr_t TextInputFiles_CommitPending8C(struct o_1018d980_0 *param_1)
 {
-    uint32_t iVar1;
-    uintptr_t puVar2;
-    uintptr_t puVar3;
-    if ((((int8_t)param_1->f_10d) != '\x01') && (((int8_t)param_1->f_10c) == '\x01'))
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    t1 = param_1->f_10d;
+    if (((uint8_t)t1) != 1u)
     {
-        param_1->f_10c = (uint8_t)0;
-        puVar2 = (uintptr_t)(&param_1->p_8);
-        puVar3 = (uintptr_t)(&param_1->p_8c);
-        for (iVar1 = 0x20; iVar1 != 0; iVar1 = iVar1 + (-1))
+        t2 = param_1->f_10c;
+        if (((uint8_t)t2) == 1u)
         {
-            *((uint32_t *)puVar3) = *((uint32_t *)puVar2);
-            puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
-            puVar3 = (uintptr_t)(((uint32_t *)puVar3) + (1));
+            param_1->f_10c = (uint8_t)0u;
+            esi = (uintptr_t)(&param_1->p_8);
+            edi = (uintptr_t)(&param_1->p_8c);
+            ecx = 0x20u;
+            while (ecx)
+            {
+                ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+                esi = (uint32_t)esi + (0u ? (-4) : 4u);
+                edi = (uint32_t)edi + (0u ? (-4) : 4u);
+                ecx--;
+            }
+            t3 = param_1->f_4;
+            param_1->f_88 = t3;
         }
-        param_1->f_88 = param_1->f_4;
     }
-    return;
+    return 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_CommitPending8C(a0) TextInputFiles_CommitPending8C((struct o_1018d980_0 *)(uintptr_t)(a0))
+#define TextInputFiles_CommitPending8C(a0) ((uint32_t)(uintptr_t)TextInputFiles_CommitPending8C((struct o_1018d980_0 *)(uintptr_t)(a0)))

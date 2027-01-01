@@ -1,80 +1,112 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022b850.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1022b850 */
+#define XI_TYPED
 #include "MenuPanels_SetTargetValuesFromList7A70_1022b850.h"
 #include "CTkInputCtrl_fn_10157780_10157780.h"
 #include "CTkInputCtrl_fn_10157860_10157860.h"
 #include "menu_miss00_fn_1022c770_1022c770.h"
 
-void MenuPanels_SetTargetValuesFromList7A70(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, uint32_t *out_eax, uint32_t *out_edx)
+void MenuPanels_SetTargetValuesFromList7A70(uintptr_t self, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#else
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    uintptr_t l_4;
+    struct o_10001e70_v187 a_4;
+    a_4.f_0_4 = (uint32_t)arg_0x4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = self;
+    uintptr_t eax;
     uint32_t ebx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t loc_4;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebx));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
-    if ((int32_t)arg_0x4 < 0)
+    uintptr_t t5;
+    l_4 = self;
+    l_8.f_0 = in_ebx;
+    l_c.f_0 = in_esi;
+    l_10.f_0 = in_edi;
+    if (((int32_t)arg_0x4) < 0)
     {
         eax = in_eax;
         edx = in_edx;
-        ebx = in_ebx & 0xffffff00u;
+        ebx = (uint32_t)in_ebx & 0xffffff00u;
         esi = 0u;
         edi = arg_0x4;
-    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) & 0xffffffu);
+        loc_4 = (uint32_t)self & 0xffffffu;
     }
     else
     {
         edi = arg_0x4;
-        xi_st32(pnx_sp0 + (-20), (uint32_t)(edi));
+        l_14.f_0 = edi;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-        t1 = (menu_miss00_fn_1022c770(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10667a70u))), edi, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        {
+            pnx_callee_eax = (*out_eax);
+            t1 = (menu_miss00_fn_1022c770((struct o_1022c770_0 *)g_10667a70, edi, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+        }
         t2 = (*out_edx);
-        if (t1 == 0u)
+        if (t1 == 0)
         {
             eax = t1;
             edx = t2;
-            ebx = in_ebx & 0xffffff00u;
-    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) & 0xffffffu);
+            ebx = (uint32_t)in_ebx & 0xffffff00u;
+            loc_4 = (uint32_t)self & 0xffffffu;
         }
         else
         {
             eax = t1;
             edx = t2;
-            edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, 0x103644a8u + xi_ld8(XI_PTR(unsigned char *, eax) + (69)) * 2u));
-            ebx = (in_ebx & 0xffffff00u) | (xi_ld8(XI_PTR(unsigned char *, eax) + (68)) >> 5u & 1u);
-            loc_4 = (xi_ld32(pnx_sp0 + (-4)) & 0xffffffu) | xi_ld8(XI_PTR(unsigned char *, 0x103644a8u + xi_ld8(XI_PTR(unsigned char *, eax) + (69)) * 2u)) << 0x18u;
+            edx = ((uint32_t)edx & 0xffffff00u) | g_103644a8.a_0[((struct o_1022b850_v16 *)eax)->f_45].f_0;
+            ebx = ((uint32_t)in_ebx & 0xffffff00u) | ((((struct o_1022b850_v16 *)eax)->f_44 >> 5u) & 1u);
+            loc_4 = ((uint32_t)l_4 & 0xffffffu) | (g_103644a8.a_0[((struct o_1022b850_v16 *)eax)->f_45].f_0 << 0x18u);
         }
-        esi = 0x1022b8e0u;
+        esi = (uintptr_t)c_1022b8e0;
     }
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
-    t3 = (XI_GLOBAL(uint32_t, 0x1057876cu));
-    arg_0x4 = (uint32_t)(1u);
-    arg_0x5 = (uint32_t)(loc_4 >> 0x18u);
-    arg_0x6 = (uint32_t)(0u);
-    arg_0x7 = (uint32_t)(1u);
-    *out_eax = (eax & 0xffffff00u) | loc_4 >> 0x18u;
+    l_14.f_0 = 1u;
+    l_18.f_0 = (uintptr_t)(&a_4);
+    t3 = g_1057876c;
+    arg_0x4 = ((uint32_t)arg_0x4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)1u)) << 0);
+    arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 8))) | (((uint32_t)((uint8_t)(loc_4 >> 0x18u))) << 8);
+    arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 16))) | (((uint32_t)((uint8_t)0u)) << 16);
+    arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 24))) | (((uint32_t)((uint8_t)1u)) << 24);
+    *out_eax = ((uint32_t)eax & 0xffffff00u) | (loc_4 >> 0x18u);
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, t3), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 1u);
+    t4 = CTkInputCtrl_fn_10157780((struct o_10157780_0 *)t3, (uint32_t *)(&a_4), 1u);
     t5 = (*out_edx);
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(edi));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(esi));
-    (CTkInputCtrl_fn_10157860(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), esi, edi, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (88), (uint8_t)((uint8_t)ebx));
+    l_14.f_0 = edi;
+    l_18.f_0 = esi;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        (CTkInputCtrl_fn_10157860((struct o_10157860_0 *)g_1057876c, esi, edi, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    }
+    ((struct o_10079810_v28 *)g_1057876c)->f_58 = (uint8_t)((uint8_t)ebx);
     return;
 }
+
+#undef a_4
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_SetTargetValuesFromList7A70(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a6) MenuPanels_SetTargetValuesFromList7A70((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

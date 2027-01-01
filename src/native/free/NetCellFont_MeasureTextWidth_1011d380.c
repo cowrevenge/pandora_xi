@@ -15,31 +15,31 @@
 extern uintptr_t font_usgaiji_shape_find(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define font_usgaiji_shape_find(sp, ...) (font_usgaiji_shape_find)(__VA_ARGS__)
 #endif
-uint32_t NetCellFont_MeasureTextWidth(uintptr_t self, uintptr_t arg3, uintptr_t in_edx, uintptr_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t NetCellFont_MeasureTextWidth(uintptr_t self, uintptr_t arg3, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    struct o_1011d380_4 *ebx;
+    struct o_1006b630_0 *ebx;
     uintptr_t ecx;
     uint8_t *edi;
     uintptr_t edx;
     uintptr_t esi;
-    uint32_t loc_4;
+    uintptr_t loc_4;
     uint32_t t1;
     uintptr_t t10;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uintptr_t t9;
-    if (((struct o_1011d380_4 *)arg_0x4) != 0)
+    uint32_t t9;
+    if (((struct o_1006b630_0 *)arg_0x4) != 0)
     {
-        ebx = ((struct o_1011d380_4 *)arg_0x4);
+        ebx = ((struct o_1006b630_0 *)arg_0x4);
         goto L_1011d394;
     }
     return 0xffffffffu;
@@ -58,13 +58,13 @@ L_1011d394:;
     esi = 0u;
     loc_4 = 0u;
 L_1011d3a3:;
-    if (arg_0x8 == 0u)
+    if (arg_0x8 == 0)
     {
         eax = arg_0x8;
         goto L_1011d3af;
     }
     eax = arg_0x8;
-    if ((uint32_t)esi >= ((uint32_t)eax))
+    if ((uint32_t)esi >= (uint32_t)eax)
     {
         goto L_1011d41e;
     }
@@ -82,10 +82,10 @@ L_1011d3af:;
             edx = t4;
             t8 = ebx->a_1[(int32_t)((uint32_t)esi)] | ((*edi) << 8u);
             *out_edx = edx;
-            t9 = font_usgaiji_shape_find(-24, t8, ecx, esi, &pnx_callee_eax, out_edx, &pnx_callee_esi);
+            t9 = ((uint32_t)font_usgaiji_shape_find(-24, t8, ecx, esi, &pnx_callee_eax, out_edx, &pnx_callee_esi));
             t10 = (*out_edx);
             eax = t9;
-            ecx = (uint32_t)t9 + (uint32_t)arg_0x4;
+            ecx = t9 + (uint32_t)arg_0x4;
             edx = t10;
             esi = (uint32_t)esi + 2u;
         }
@@ -96,10 +96,10 @@ L_1011d3af:;
             edx = t4;
             t5 = ((uint32_t)eax & 0xffff0000u) | (*edi);
             *out_edx = edx;
-            t6 = font_usgaiji_shape_find(-24, t5, ecx, esi, &pnx_callee_eax, out_edx, &pnx_callee_esi);
+            t6 = ((uint32_t)font_usgaiji_shape_find(-24, t5, ecx, esi, &pnx_callee_eax, out_edx, &pnx_callee_esi));
             t7 = (*out_edx);
             eax = t6;
-            ecx = (uint32_t)t6 + (uint32_t)arg_0x4;
+            ecx = t6 + (uint32_t)arg_0x4;
             edx = t7;
             esi = (uint32_t)esi + 1u;
         }
@@ -107,37 +107,37 @@ L_1011d3af:;
     }
     else
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | ebx->a_0[(int32_t)((uint32_t)esi)];
+        eax = ((uint32_t)eax & 0xffffff00u) | ebx->a_0[(int32_t)((uint32_t)esi)];
         esi = (uint32_t)esi + 1u;
     }
-    if (((int16_t)(uint32_t)arg_0x4) > ((int16_t)(uint32_t)arg3))
+    if (((int16_t)arg_0x4) > ((int16_t)arg3))
     {
         goto L_1011d416;
     }
     edx = ((uint32_t)edx & 0xffff0000u) | (uint32_t)arg_0x4;
     if (ebx->a_0[(int32_t)((uint32_t)esi)] != 0u)
     {
-        loc_4 = (uint32_t)esi;
+        loc_4 = esi;
         goto L_1011d3a3;
     }
-    loc_4 = (uint32_t)esi;
+    loc_4 = esi;
 L_1011d41e:;
     if (((int16_t)arg_0x4) <= ((int16_t)arg3))
     {
-        eax = (uint32_t)esi;
+        eax = esi;
     }
     else
     {
         eax = arg_0x8;
     }
-    return (uint32_t)eax;
+    return eax;
 L_1011d416:;
     arg_0x8 = loc_4;
     goto L_1011d41e;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef font_usgaiji_shape_find
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_MeasureTextWidth(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) NetCellFont_MeasureTextWidth((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define NetCellFont_MeasureTextWidth(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a3) NetCellFont_MeasureTextWidth((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

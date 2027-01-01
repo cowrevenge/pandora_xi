@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_phase_mode_set(uintptr_t param_1);
+uintptr_t menu_phase_mode_set(uintptr_t param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define menu_phase_mode_set(a0) menu_phase_mode_set((uintptr_t)(uintptr_t)(a0))
+#define menu_phase_mode_set(a0) ((uint32_t)(uintptr_t)menu_phase_mode_set((uintptr_t)(uintptr_t)(a0)))
 #endif

@@ -9,35 +9,38 @@ void ntTcpClient_do_perror_fragment_wrapper_m(void *self, struct o_1026d2f9_1 *a
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_c;
-    uintptr_t l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_af = 0u;
     uintptr_t pnx_callee_cf = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t pnx_callee_of = 0u;
     uintptr_t pnx_callee_pf = 0u;
     uintptr_t pnx_callee_sf = 0u;
     uintptr_t pnx_callee_zf = 0u;
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_esi = in_esi;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t loc_8;
+    uintptr_t loc_8;
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    l_4 = in_ebp;
-    l_8 = (uintptr_t)self;
-    l_8 = 0xccccccccu;
-    l_8 = 0u;
+    l_4.f_0 = in_ebp;
+    l_8.f_0 = (uintptr_t)self;
+    l_8.f_0 = 0xccccccccu;
+    l_8.f_0 = 0u;
     if (arg1->f_10 == 0xffffffffu)
     {
         edx = in_edx;
@@ -46,9 +49,14 @@ void ntTcpClient_do_perror_fragment_wrapper_m(void *self, struct o_1026d2f9_1 *a
     else
     {
         t1 = arg1->f_10;
-        l_c = t1;
+        l_c.f_0 = t1;
         *out_eax = (uintptr_t)arg1;
-        t2 = ((XI_AT(-16) perror_fragment_wrapper_m(0u, (void *)arg1, (uint32_t)t1, in_ebp, (uint32_t)t1, in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (*out_eax));
+        {
+            l_8.f_0 = 0u;
+            l_4.f_0 = in_ebp;
+            pnx_callee_eax = (*out_eax);
+            t2 = ((XI_AT(-16) perror_fragment_wrapper_m(0u, (void *)arg1, (uint32_t)t1, reg_ebp, (uint32_t)t1, reg_esi, reg_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), pnx_callee_eax);
+        }
         t3 = (uint32_t)(*out_edx);
         if (t2 != 0xffffffffu)
         {
@@ -58,7 +66,7 @@ void ntTcpClient_do_perror_fragment_wrapper_m(void *self, struct o_1026d2f9_1 *a
         else
         {
             edx = t3;
-            l_8 = 0xffffffffu;
+            l_8.f_0 = 0xffffffffu;
             loc_8 = 0xffffffffu;
         }
         arg1->f_10 = 0xffffffffu;
@@ -69,10 +77,15 @@ void ntTcpClient_do_perror_fragment_wrapper_m(void *self, struct o_1026d2f9_1 *a
     }
     else
     {
-        l_c = (uintptr_t)arg1;
+        l_c.f_0 = (uintptr_t)arg1;
         *out_eax = (uintptr_t)arg1;
         *out_ecx = (uintptr_t)arg1;
-        t4 = ((XI_AT(-16) perror_fragment_wrapper_l(0u, (uintptr_t)arg1, in_ebp, (uintptr_t)arg1, in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (*out_eax));
+        {
+            l_8.f_0 = loc_8;
+            l_4.f_0 = in_ebp;
+            pnx_callee_eax = (*out_eax);
+            t4 = ((XI_AT(-16) perror_fragment_wrapper_l(0u, (uintptr_t)arg1, reg_ebp, (uintptr_t)arg1, reg_esi, reg_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), pnx_callee_eax);
+        }
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if (t4 != 0)
@@ -84,7 +97,7 @@ void ntTcpClient_do_perror_fragment_wrapper_m(void *self, struct o_1026d2f9_1 *a
         {
             ecx = t5;
             edx = t6;
-            l_8 = 0xffffffffu;
+            l_8.f_0 = 0xffffffffu;
             loc_8 = 0xffffffffu;
         }
         arg1->f_1004c = 0u;
@@ -95,7 +108,7 @@ void ntTcpClient_do_perror_fragment_wrapper_m(void *self, struct o_1026d2f9_1 *a
     *out_zf = 1u;
     *out_sf = 0u;
     *out_of = 0u;
-    (perror_fragment(0u), 0u);
+    perror_fragment(0u);
     return;
 }
 

@@ -25,7 +25,7 @@ uintptr_t KmItem_fn_1021c7c0(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t t1;
-    t1 = (in_eax & 0xffffff00u) | g_10666e74.f_0_1;
+    t1 = (in_eax & 0xffffff00u) | g_10666e74;
     return FaqHelp_Rebuild(-20, 0x0u, (uintptr_t)self, t1, arg1, arg2, arg3, in_df, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 }
 

@@ -31,8 +31,8 @@ void YkWndGuildMain_dtor(struct o_101ed610_0 *self, uint32_t in_eax, uint32_t in
     uint32_t t7;
     uintptr_t t8;
     uint32_t t9;
-    self->f_0 = (struct o_10001cc0_1 *)c_10339fa0;
-    if ((*(&g_10662e98.f_818)) == 0)
+    self->f_0 = (struct o_100013c0_v172 *)c_10339fa0;
+    if (g_106636b0 == 0)
     {
         eax = in_eax;
         ecx = (uintptr_t)self;
@@ -40,9 +40,9 @@ void YkWndGuildMain_dtor(struct o_101ed610_0 *self, uint32_t in_eax, uint32_t in
     }
     else
     {
-        esi = (uintptr_t)(*(&g_10662e98.f_818));
+        esi = (uintptr_t)g_106636b0;
         t1 = (uintptr_t)((struct o_101ecc70_v10 *)esi)->f_8;
-        ((struct o_101ecc70_v10 *)esi)->f_0 = (struct o_n17547 *)c_10339f70;
+        ((struct o_101ecc70_v10 *)esi)->f_0 = (uintptr_t)c_10339f70;
         if (t1 == 0)
         {
             eax = t1;
@@ -65,16 +65,16 @@ void YkWndGuildMain_dtor(struct o_101ed610_0 *self, uint32_t in_eax, uint32_t in
         t5 = (uint32_t)(XI_AT(-20) operator_delete((uintptr_t)((struct o_101ecc70_v10 *)esi), out_eax, out_ecx));
         t6 = (uint32_t)(*out_ecx);
         t7 = (uint32_t)(*out_edx);
-        *(&g_10662e98.f_818) = 0;
+        g_106636b0 = 0;
         eax = t5;
         ecx = t6;
         edx = t7;
     }
-    if ((*(&g_10662e98.f_81c)) != 0)
+    if (g_106636b4 != 0)
     {
-        esi = *(&g_10662e98.f_81c);
-        t8 = (uintptr_t)((struct o_101ed430_v1 *)esi)->f_8;
-        ((struct o_101ed430_v1 *)esi)->f_0 = (struct o_n17547 *)c_10339f44;
+        esi = (uintptr_t)g_106636b4;
+        t8 = (uintptr_t)((struct o_101ed430_v4 *)esi)->f_8;
+        ((struct o_101ed430_v4 *)esi)->f_0 = (uintptr_t)c_10339f44;
         if (t8 == 0)
         {
             eax = t8;
@@ -86,25 +86,25 @@ void YkWndGuildMain_dtor(struct o_101ed610_0 *self, uint32_t in_eax, uint32_t in
             t9 = (uint32_t)(XI_AT(-20) operator_delete(eax, out_eax, out_ecx));
             t10 = (uint32_t)(*out_ecx);
             t11 = (uint32_t)(*out_edx);
-            ((struct o_101ed430_v1 *)esi)->f_8 = 0;
+            ((struct o_101ed430_v4 *)esi)->f_8 = 0;
             eax = t9;
             ecx = t10;
             edx = t11;
         }
         *out_eax = eax;
-        t12 = (uint32_t)(XI_AT(-20) operator_delete(esi, out_eax, out_ecx));
+        t12 = (uint32_t)(XI_AT(-20) operator_delete((uintptr_t)((struct o_101ed430_v4 *)esi), out_eax, out_ecx));
         t13 = (uint32_t)(*out_ecx);
         t14 = (uint32_t)(*out_edx);
-        *(&g_10662e98.f_81c) = 0u;
+        g_106636b4 = 0;
         eax = t12;
         ecx = t13;
         edx = t14;
     }
-    if ((*(&g_10662e98.f_820)) != 0)
+    if (g_106636b8 != 0)
     {
-        esi = (uintptr_t)(*(&g_10662e98.f_820));
+        esi = (uintptr_t)g_106636b8;
         t15 = (uintptr_t)((struct o_101ecf60_v10 *)esi)->f_8;
-        ((struct o_101ecf60_v10 *)esi)->f_0 = (struct o_n17547 *)c_10339f18;
+        ((struct o_101ecf60_v10 *)esi)->f_0 = (uintptr_t)c_10339f18;
         if (t15 == 0)
         {
             eax = t15;
@@ -124,11 +124,11 @@ void YkWndGuildMain_dtor(struct o_101ed610_0 *self, uint32_t in_eax, uint32_t in
         *out_eax = eax;
         t19 = (uint32_t)(XI_AT(-20) operator_delete((uintptr_t)((struct o_101ecf60_v10 *)esi), out_eax, out_ecx));
         t20 = (uint32_t)(*out_edx);
-        *(&g_10662e98.f_820) = 0;
+        g_106636b8 = 0;
         eax = t19;
         edx = t20;
     }
-    self->f_0 = (struct o_10001cc0_1 *)c_10333360;
+    self->f_0 = (struct o_100013c0_v172 *)c_10333360;
     *out_edx = edx;
     CTkObject_dtor();
     return;

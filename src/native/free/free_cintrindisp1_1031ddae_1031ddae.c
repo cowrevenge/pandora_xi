@@ -18,17 +18,17 @@ uintptr_t free_cintrindisp1_1031ddae(uint32_t pnx_entry, void *self, uint32_t in
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2d8 (*(uint32_t *)(uintptr_t)(xi_my + (-728)))
+#define l_2d8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-728)))
 #define l_2cc (*(uint8_t *)(uintptr_t)(xi_my + (-716)))
 #define l_a8 (*(uint16_t *)(uintptr_t)(xi_my + (-168)))
 #define l_8a (*(double *)(uintptr_t)(xi_my + (-138)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_2d8;
+    struct o_100013c0_t3 l_2d8;
     uint8_t l_2cc;
     uint16_t l_a8;
     double l_8a;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_c0 = 0u;
     uintptr_t pnx_callee_c2 = 0u;
@@ -74,8 +74,8 @@ uintptr_t free_cintrindisp1_1031ddae(uint32_t pnx_entry, void *self, uint32_t in
             break;
     }
 E_1031ddae:;
-    l_4 = in_ebp;
-    l_2d8 = in_ebx;
+    l_4.f_0 = in_ebp;
+    l_2d8.f_0 = in_ebx;
     l_a8 = (uint16_t)((uint16_t)pnx_fcw);
     t1 = g_103d3810;
     if (t1 == 0u)
@@ -116,8 +116,8 @@ E_1031ddcd:;
     edx = t10;
     x0 = d11;
 E_1031dde0:;
-    *out_ebx = l_2d8;
-    *out_ebp = l_4;
+    *out_ebx = l_2d8.f_0;
+    *out_ebp = l_4.f_0;
     *out_edx = edx;
     (*pnx_top) = ((*pnx_top) + 1u) & 7u;
     xi_fpush(pnx_st, pnx_top, x0);

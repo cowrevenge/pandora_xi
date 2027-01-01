@@ -3,19 +3,16 @@
 #include "YkWndConquestMain_OnInitialUpdatePrimitive_101e7ee0.h"
 #include "OnDrawCalc_fn_101ee440_101ee440.h"
 
-void YkWndConquestMain_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndConquestMain_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t t1;
 
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (134), (uint8_t)(0));
-    OnDrawCalc_fn_101ee440(XI_CAST(struct OnDrawCalc *, XI_CAST(struct OnDrawCalc *, (*out_ecx))), pnx_esp, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
-    return;
-      return;
-/* COW_LIFTED END */
+    t1 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
+    xi_st8(XI_PTR(unsigned char *, t1 + 0x86u), (uint8_t)(0u));
+    { *out_edx = in_edx; { OnDrawCalc_fn_101ee440(XI_CAST(struct OnDrawCalc *, param_1), (pnx_sp0_src - 0x0u), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx); return 0u; } }
+    return 0u;
 }

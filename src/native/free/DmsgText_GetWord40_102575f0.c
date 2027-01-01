@@ -4,7 +4,7 @@
 
 void DmsgText_GetWord40(struct o_102575f0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)param_1->f_40_2));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)param_1->f_40));
     return;
 }
 

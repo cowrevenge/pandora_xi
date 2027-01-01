@@ -5,11 +5,11 @@
 uint32_t FDtXiCallbackInfo_GetMessageCB(uint32_t arg1)
 {
     uintptr_t ecx;
-    if ((*(&g_104e1958.a_0[0].f_214)) == 0)
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_214)) == 0)
     {
         goto L_10114a5c;
     }
-    ecx = *(&g_104e1958.a_0[0].f_214);
+    ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_214);
     if (((int16_t)arg1) < 0)
     {
         goto L_10114a55;

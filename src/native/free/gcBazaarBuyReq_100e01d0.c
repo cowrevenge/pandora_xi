@@ -10,7 +10,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t gcBazaarBuyReq(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t *out_eax, uintptr_t *out_ecx)
+uint32_t gcBazaarBuyReq(void *self, uintptr_t arg1, uint32_t arg2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
@@ -36,8 +36,8 @@ uint32_t gcBazaarBuyReq(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t *o
 L_100e01ee:;
     return (uint32_t)eax & 0xffffff00u;
 L_100e01f1:;
-    ((struct o_100e01d0_v6 *)eax)->f_4_1 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100e01d0_v6 *)eax)->f_8 = arg2;
+    ((struct o_10003700_0 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
+    ((struct o_10003700_0 *)eax)->f_8 = arg2;
     *out_eax = eax;
     t3 = enQueSet((struct o_100ddd20_0 *)eax, 0xcu, 0u, &pnx_callee_edx);
     return ((uint32_t)t3 & 0xffffff00u) | 1u;
@@ -47,4 +47,4 @@ L_100e01f1:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcBazaarBuyReq(a0, a1, a2, a3, a4, a5) gcBazaarBuyReq((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define gcBazaarBuyReq(a0, a1, a2, a3, a4, a5) gcBazaarBuyReq((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

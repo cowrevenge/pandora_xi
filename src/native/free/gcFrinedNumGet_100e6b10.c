@@ -1,13 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e6b10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e6b10 */
+#define XI_TYPED
 #include "gcFrinedNumGet_100e6b10.h"
 
-void gcFrinedNumGet(uint32_t *out_eax)
+void gcFrinedNumGet(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)((((uint32_t)((short)((uint32_t)(XI_GLOBAL(uint32_t, 0x104df770u)) >> 0x10)) & 0xffffu) << 16 | ((uint32_t)(xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (306))) & 0xffffu))); return;
-/* COW_LIFTED END */
+    {
+        *out_eax = ((uint32_t)g_104df770 & 0xffff0000u) | ((struct o_100e19a0_v0 *)g_104df770)->f_132;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcFrinedNumGet(a0) gcFrinedNumGet((uintptr_t *)(uintptr_t)(a0))

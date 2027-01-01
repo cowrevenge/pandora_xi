@@ -26,19 +26,20 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
     XI_ENTER
 #ifdef XI_STACK
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_1c;
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    uintptr_t l_14;
+    struct o_100013c0_t3 l_10;
+    uintptr_t l_c;
+    uintptr_t l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -49,9 +50,9 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
     double d4;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi = in_edi;
-    uintptr_t edx = in_edx;
-    uintptr_t esi = in_esi;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
     uintptr_t loc_1c;
     uint32_t loc_4;
     uint32_t t1;
@@ -62,7 +63,7 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
     uintptr_t t16;
     uintptr_t t17;
     uint32_t t2;
-    uintptr_t t5;
+    uint32_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -75,14 +76,14 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
             in_edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebp = l_c;
             in_ebx = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c;
             *out_ebx = l_8;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_1011a187;
         case 2:
             eax = (*out_eax);
@@ -90,14 +91,14 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
             in_edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebp = l_c;
             in_ebx = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c;
             *out_ebx = l_8;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_1011a18f;
         case 3:
             eax = (*out_eax);
@@ -107,14 +108,14 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
             edi = machine_edi;
             loc_1c = l_1c;
             in_edi = l_14;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebp = l_c;
             in_ebx = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c;
             *out_ebx = l_8;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_1011a1cb;
         case 4:
             eax = (*out_eax);
@@ -124,14 +125,14 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
             edi = machine_edi;
             loc_1c = l_1c;
             in_edi = l_14;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebp = l_c;
             in_ebx = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c;
             *out_ebx = l_8;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_1011a1ff;
         case 5:
             eax = (*out_eax);
@@ -141,14 +142,14 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
             edi = machine_edi;
             loc_1c = l_1c;
             in_edi = l_14;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebp = l_c;
             in_ebx = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c;
             *out_ebx = l_8;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_1011a204;
         case 6:
             eax = (*out_eax);
@@ -157,14 +158,14 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
             edi = machine_edi;
             loc_1c = l_1c;
             in_edi = l_14;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebp = l_c;
             in_ebx = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c;
             *out_ebx = l_8;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_1011a21f;
         case 7:
             eax = (*out_eax);
@@ -173,14 +174,14 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
             edi = machine_edi;
             loc_1c = l_1c;
             in_edi = l_14;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebp = l_c;
             in_ebx = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c;
             *out_ebx = l_8;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_1011a223;
         case 8:
             eax = (*out_eax);
@@ -189,14 +190,14 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
             edi = machine_edi;
             loc_1c = l_1c;
             in_edi = l_14;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebp = l_c;
             in_ebx = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c;
             *out_ebx = l_8;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_1011a225;
         case 9:
             eax = (*out_eax);
@@ -206,21 +207,20 @@ uintptr_t CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t a
             edi = machine_edi;
             loc_1c = l_1c;
             in_edi = l_14;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebp = l_c;
             in_ebx = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c;
             *out_ebx = l_8;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_1011a23f;
         default:
             break;
     }
-E_1011a150:;
-    t1 = (uint32_t)((int16_t)arg_0x10);
-    t2 = t1 - ((uint32_t)((int16_t)arg_0x14));
+    t1 = (uint32_t)((int16_t)((uint16_t)arg_0x10));
+    t2 = t1 - ((uint32_t)((int16_t)((uint16_t)arg_0x14)));
     arg_0x10 = t2;
     d3 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x10))) / ((double)((int32_t)t1)));
     arg_0x10 = xi_as_u32((float)((float)d3));
@@ -235,13 +235,16 @@ E_1011a150:;
         arg_0x10 = 0u;
     }
 E_1011a18f:;
-    d4 = (double)arg_0x10;
-    t5 = arg_0xc;
+    d4 = (double)xi_as_f32((uint32_t)arg_0x10);
+    t5 = (uint16_t)arg_0xc;
     arg_0x14 = xi_as_u32((float)((float)xi_fr(pnx_fcw, d4 * d4)));
     t6 = arg_0x14;
     *out_eax = t6;
     *out_edx = in_edx;
-    t7 = YmMenuShape_ExtraDraw(-56, 0x0u, arg1, t6, 0x80808080u, 0u, 0u, (uint32_t)((int16_t)arg2), (uint32_t)((int16_t)t5), t6, 0u, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, t6, t6, 1u, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    {
+        pnx_callee_eax = (*out_eax);
+        t7 = YmMenuShape_ExtraDraw(-56, 0x0u, arg1, t6, 0x80808080u, 0u, 0u, (uint32_t)((int16_t)arg2), (uint32_t)((int16_t)t5), t6, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32((uint32_t)t6), xi_as_f32((uint32_t)t6), 1u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
     t8 = (*out_ecx);
     t9 = (*out_edx);
     arg_0x14 = 1u;
@@ -252,7 +255,7 @@ E_1011a18f:;
     edi = (uint32_t)((int16_t)t5);
 L_1011a1cb:;
 E_1011a1cb:;
-    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)arg_0x14)) * ((double)arg_0x10)) * ((double)g_10329a30)) + ((double)arg_0x10));
+    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)arg_0x14)) * ((double)xi_as_f32((uint32_t)arg_0x10))) * ((double)g_10329a30)) + ((double)xi_as_f32((uint32_t)arg_0x10)));
     arg_0xc = xi_as_u32((float)((float)d10));
     *out_edx = edx;
     d11 = xi_fr(pnx_fcw, ((double)g_1032ae60) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, d10 * ((double)g_1032d444)) * ((double)g_1032ae60)));
@@ -287,7 +290,10 @@ E_1011a204:;
     }
 E_1011a225:;
     *out_edx = edx;
-    YmMenuShape_ExtraDraw(-56, 0x0u, arg1, eax, esi, loc_1c, 0u, (uint32_t)((int16_t)arg2), edi, eax, 0u, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, eax, eax, 1u, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    {
+        pnx_callee_eax = (*out_eax);
+        YmMenuShape_ExtraDraw(-56, 0x0u, arg1, eax, esi, loc_1c, 0u, (uint32_t)((int16_t)arg2), edi, eax, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32((uint32_t)eax), xi_as_f32((uint32_t)eax), 1u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
     t14 = (*out_ecx);
     t15 = (*out_edx);
     t16 = (uint32_t)arg_0x14 + 1u;

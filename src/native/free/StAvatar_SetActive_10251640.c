@@ -1,61 +1,91 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10251640.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10251640 */
+#define XI_TYPED
 #include "StAvatar_SetActive_10251640.h"
 #include "StAvatarFini_102504f0.h"
 #include "StAvatar_ReleaseMemory_10251d00.h"
 #include "StDancer_fn_10251940_10251940.h"
 
-void StAvatar_SetActive(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void StAvatar_SetActive(struct o_10251640_0 *param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4, uint32_t param_5, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
-*out_edx = (*out_eax);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uint32_t uVar2;
-    uVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u)));
-      if ((uVar1 & 1) != 0) {
-        if (param_5 == -1) {
-          uVar2 = uVar1 ^ 4;
-        }
-        else if (param_5 == 0) {
-          uVar2 = uVar1 & 0xfffffffb;
-        }
-        else {
-          if ((uVar1 & 4) != 0) {
-            return;
-          }
-          uVar2 = uVar1 | 4;
-        }
-        *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uVar2);
-;
-        if ((uVar2 & 4) != 0) {
-          *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uVar2 & 0xfffffff7);
-;
-        }
-        if (((*(uint32_t *)((char *)(param_1) + 4u)) & 4) != 0) {
-          *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(param_4);
-;
-          *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u)) & 0xfffffffb);
-;
-          *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(param_2);
-;
-          *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(param_3);
-;
-          *out_eax = (StDancer_fn_10251940(XI_CAST(uint32_t *, (*out_ecx)), 0u), 0u);
-          return;
-        }
-        if ((uVar1 & 4) != 0) {
-          *out_eax = StAvatarFini(XI_CAST(unsigned char *, (*out_ecx)), 275157336u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx);
-          *out_eax = StAvatar_ReleaseMemory(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_ecx, out_edx);
-        }
-        *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u)) & 0xfffffffd);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uint32_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uintptr_t t5;
+    uint32_t t6;
+    t1 = param_1->f_4;
+    if (!(t1 & 1u))
+    {
+        goto L_102516c5;
+    }
+    eax = t1;
+    edx = t1 & 4u;
+    if (param_5 != 0xffffffffu)
+    {
+        goto L_1025165d;
+    }
+    eax = eax ^ 4u;
+L_1025166b:;
+    param_1->f_4 = eax;
+    if ((eax & 4u) != 0u)
+    {
+        t2 = (eax & 0xffffff00u) | (eax & 0xf7u);
+        param_1->f_4 = t2;
+    }
+    if ((param_1->f_4 & 4u) == 0u)
+    {
+        eax = param_1->f_4;
+        goto L_102516a5;
+    }
+    eax = param_1->f_4;
+    param_1->f_10 = param_4;
+    t3 = (eax & 0xffffff00u) | (eax & 0xfbu);
+    param_1->f_4 = t3;
+    param_1->f_8 = param_2;
+    param_1->f_c = param_3;
+    StDancer_fn_10251940((struct o_10251940_0 *)param_1, 0u);
+    *out_esi = in_esi;
+    return;
+L_1025165d:;
+    if (param_5 == 0u)
+    {
+        goto L_10251669;
+    }
+    if (edx != 0)
+    {
+        goto L_102516c5;
+    }
+    eax = (eax & 0xffffff00u) | ((uint8_t)(eax | 4u));
+    goto L_1025166b;
+L_10251669:;
+    eax = (eax & 0xffffff00u) | (eax & 0xfbu);
+    goto L_1025166b;
+L_102516a5:;
+    if (edx != 0)
+    {
+        *out_eax = eax;
+        *out_edx = edx;
+        t4 = (XI_AT(-12) StAvatarFini(((void *)(*out_ecx)), (struct o_102504f0_1 *)(&g_10669158), 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        t5 = (*out_edx);
+        eax = t4;
+        edx = t5;
+        (XI_AT(-8) StAvatar_ReleaseMemory(((void *)(*out_ecx)), edx, out_ecx, out_edx));
+    }
+    t6 = (param_1->f_4 & 0xffffff00u) | (param_1->f_4 & 0xfdu);
+    param_1->f_4 = t6;
+L_102516c5:;
+    *out_esi = in_esi;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StAvatar_SetActive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) StAvatar_SetActive((struct o_10251640_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

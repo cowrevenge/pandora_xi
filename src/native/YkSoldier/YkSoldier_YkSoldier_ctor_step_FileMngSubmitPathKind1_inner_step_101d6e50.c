@@ -8,7 +8,7 @@ void YkSoldier_YkSoldier_ctor_step_FileMngSubmitPathKind1_inner_step(struct o_10
     uintptr_t addr = (uintptr_t)(&self->p_c);
     for (uint32_t count = 0x64u; count != 0u; --count)
     {
-        *((uint32_t *)addr) = 0xFFFFFFFFu;
+        ((struct o_100013c0_t3 *)addr)->f_0 = 0xFFFFFFFFu;
         addr = (uint32_t)addr + (8u);
     }
 }

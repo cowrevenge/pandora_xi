@@ -7,9 +7,8 @@
 uint32_t menu_abisortw_fn_10225aa0(struct menu_abisortw *self, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = 0u;
+    uint32_t reg_eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t t1;
@@ -18,28 +17,26 @@ uint32_t eax = 0u;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    t1 = (self->field_0x30);
+
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x30u));
     *out_ecx = (uint32_t)(uintptr_t)(self);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (menu_abisortw_fn_10225370(t1, 0u, out_edx), 0u);
+    menu_abisortw_fn_10225370(t1, (*out_edx), out_edx);
     t2 = (*out_ecx);
     if ((int32_t)t1 < 0) goto L_10225af5;
     ecx = t2;
     edi = t1;
-    if ((int32_t)edi >= (int32_t)(uintptr_t)(self->field_0x44)) goto L_10225af5;
-    if (edi * 8u + (self->field_0x20) == 0u) goto L_10225af5;
-    eax = edi * 8u + (self->field_0x20);
-    t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+    if ((int32_t)edi >= (int32_t)xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x44u))) goto L_10225af5;
+    if (edi * 8u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u)) == 0u) goto L_10225af5;
+    eax = edi * 8u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u));
+    t3 = xi_ld32(XI_PTR(unsigned char *, eax));
     t4 = (XI_GLOBAL(uint8_t, 0x1066716eu));
-    t5 = (self->field_0x64);
+    t5 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x64u));
     XI_GLOBAL(uint8_t, 0x1066716eu) = (uint8_t)((uint8_t)(t4 + 1u));
-;
     t6 = xi_ld16(XI_PTR(unsigned char *, t3 * 0x20u + t5 + 4u));
     xi_st16(XI_PTR(unsigned char *, 0x10666eacu + (uint8_t)(t4 + 1u) * 2u), (uint16_t)((uint16_t)t6));
-    pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = (uint8_t)(t4 + 1u);
-    menu_abisortw_fn_102258b0(pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return (uint32_t)(eax);
-    return 0u;
+    { pnx_callee_eax = (t3 << 5u & 0xffff0000u) | t6; *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)); *out_edx = (uint8_t)(t4 + 1u); reg_eax = (menu_abisortw_fn_102258b0((pnx_sp0_src - 0x0u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    return reg_eax;
 L_10225af5: ;
-    return (uint32_t)(eax);
+    return reg_eax;
 }

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkWndPasswd_Clear(struct o_10206420_0 *param_1);
+uintptr_t YkWndPasswd_Clear(struct o_10206420_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndPasswd_Clear(a0) YkWndPasswd_Clear((struct o_10206420_0 *)(uintptr_t)(a0))
+#define YkWndPasswd_Clear(a0) ((uint32_t)(uintptr_t)YkWndPasswd_Clear((struct o_10206420_0 *)(uintptr_t)(a0)))
 #endif

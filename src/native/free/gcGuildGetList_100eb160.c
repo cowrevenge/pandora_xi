@@ -9,7 +9,7 @@
 #else
 extern uintptr_t gcGuildGetList_shared_step(uintptr_t, uintptr_t *);
 #endif
-uint32_t gcGuildGetList(uint32_t arg1, uintptr_t arg2, uintptr_t *arg3, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t gcGuildGetList(uint32_t arg1, uintptr_t arg2, struct o_10004ed0_0 *arg3, uintptr_t in_edx, uintptr_t *out_edx)
 {
     struct o_100eb160_v4 *eax;
     uintptr_t edx;
@@ -45,7 +45,7 @@ L_100eb182:;
     return 1u;
 L_100eb193:;
     t3 = &eax->a_4[(uint8_t)arg2];
-    *arg3 = (uintptr_t)t3;
+    arg3->f_0 = (uintptr_t)t3;
     eax->f_0 = (uint8_t)1u;
     *out_edx = (uintptr_t)arg3;
     return 0u;
@@ -54,4 +54,4 @@ L_100eb193:;
 #undef gcGuildGetList_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcGuildGetList(a0, a1, a2, a3, a4) gcGuildGetList((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define gcGuildGetList(a0, a1, a2, a3, a4) gcGuildGetList((a0), (uintptr_t)(uintptr_t)(a1), (struct o_10004ed0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

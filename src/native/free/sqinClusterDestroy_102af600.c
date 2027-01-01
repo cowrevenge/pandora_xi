@@ -15,17 +15,34 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void sqinClusterDestroy(uintptr_t *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqinClusterDestroy(struct o_10004ed0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (SqinSkin_in_file_sqinSkin_a_shared_step((*out_ecx), (*out_eax), (*out_eax)), 0u);
-    *out_eax = (uintptr_t)((struct o_1029a080_2 *)sqMemFree(-24, *param_1, (uintptr_t)(&g_103bf580), 0xd0, 0u, out_eax, &pnx_callee_ecx, out_edx));
-    *param_1 = 0;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in_esi = 0u;
+    uint32_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uint32_t t2;
+    uintptr_t t3;
+    *out_eax = param_1->f_0;
+    *out_edx = in_edx;
+    t1 = param_1->f_0;
+    (XI_AT(-12) SqinSkin_in_file_sqinSkin_a_shared_step(t1, (*out_eax), t1, (*out_ecx), (*out_edx)));
+    t2 = 0u;
+    t3 = (*out_edx);
+    eax = t2;
+    edx = t3;
+    ((uint32_t)sqMemFree(-24, param_1->f_0, (uintptr_t)(&g_103bf580), 0xd0u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+    param_1->f_0 = 0u;
+    reg_esi = in_esi;
     return;
 }
 
 #undef sqMemFree
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqinClusterDestroy(a0, a1, a2, a3, a4) (XI_SP(a1) sqinClusterDestroy((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define sqinClusterDestroy(a0, a1, a2, a3, a4) (XI_SP(a1) sqinClusterDestroy((struct o_10004ed0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

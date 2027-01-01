@@ -27,26 +27,26 @@ extern uintptr_t Shader_do__snprintf_shared_step_a(uintptr_t, uintptr_t, uintptr
 extern uintptr_t free_snprintf_10313507(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, ...);
 #define free_snprintf_10313507(sp, ...) (free_snprintf_10313507)(__VA_ARGS__)
 #endif
-uint32_t Shader_do__snprintf(struct o_10017b00_0 *self, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t Shader_do__snprintf(struct o_10017590_0 *self, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-8)))
 #else
-    uintptr_t l_24;
-    uint32_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uint32_t l_c;
+    struct o_10010020_4 l_24;
+    struct o_100013c0_t3 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
     struct x_YmMcb l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -64,8 +64,8 @@ uint32_t Shader_do__snprintf(struct o_10017b00_0 *self, uint32_t in_ebx, uintptr
     uintptr_t t7;
     uint32_t t8;
     uintptr_t t9;
-    l_c = in_ebx;
-    l_10 = in_edi;
+    l_c.f_0 = in_ebx;
+    l_10.f_0 = in_edi;
     if (self->f_14 == 0u)
     {
         eax = self->f_14;
@@ -90,41 +90,41 @@ L_10017b17:;
     *out_ebx = in_ebx;
     return ((uint32_t)eax) & 0xffffff00u;
 L_10017b1f:;
-    if (((struct o_103507dc *)&g_1034f7e0.a_ffc[0])->a_0[0].f_0 == 0)
+    if (g_103507dc.a_0[0].f_0 == 0)
     {
-        eax = ((struct o_103507dc *)&g_1034f7e0.a_ffc[0])->a_0[0].f_0;
+        eax = g_103507dc.a_0[0].f_0;
         edx = in_edx;
         ebx = (in_ebx & 0xffffff00u) | 1u;
         esi = in_esi;
     }
     else
     {
-        l_14 = in_esi;
+        l_14.f_0 = in_esi;
         edx = in_edx;
         ebx = (in_ebx & 0xffffff00u) | 1u;
-        esi = (uintptr_t)(((struct o_103507dc *)&g_1034f7e0.a_ffc[0]));
+        esi = (uintptr_t)(&g_103507dc);
     L_10017b2e:;
         t1 = ((struct o_100179e0_v8 *)esi)->f_4;
-        l_18 = t1;
-        l_1c = (uintptr_t)(((struct o_10350958 *)&g_1034f7e0.f_1178));
-        l_20 = 5u;
-        l_24 = (uintptr_t)(&l_8);
+        l_18.f_0 = t1;
+        l_1c.f_0 = (uintptr_t)(&g_10350958);
+        l_20.f_0 = 5u;
+        l_24.f_0 = (uintptr_t)(&l_8);
         *out_ebx = ebx;
         *out_edx = edx;
-        ((uint32_t)free_snprintf_10313507(-40, (uintptr_t)(&l_8), 5u, (uintptr_t)(((struct o_10350958 *)&g_1034f7e0.f_1178)), t1, in_esi, ebx, in_edi, edx, (uintptr_t)((struct o_100179e0_v8 *)esi), 0u, 0u, &pnx_callee_ecx, 5u, (uintptr_t)(((struct o_10350958 *)&g_1034f7e0.f_1178)), t1));
+        ((uint32_t)free_snprintf_10313507(-40, (uintptr_t)(&l_8), 5u, (uintptr_t)(&g_10350958), t1, in_esi, ebx, in_edi, edx, (uintptr_t)((struct o_100179e0_v8 *)esi), 0u, 0u, &pnx_callee_ecx, 5u, (uintptr_t)(&g_10350958), t1));
         t2 = (*out_edx);
-        if (((struct o_100179e0_v8 *)esi)[-1].f_8 == 0)
+        if (((struct o_100179e0_v8 *)esi)[-1].f_8 == 0u)
         {
             goto L_10017b63;
         }
         eax = ((struct o_100179e0_v8 *)esi)[-1].f_8;
         edx = t2;
-        if (eax != 1u)
+        if (((uint32_t)eax) != 1u)
         {
             goto L_10017b7b;
         }
-        l_18 = (uintptr_t)(&l_8);
-        l_1c = ((struct o_100179e0_v8 *)esi)->f_0;
+        l_18.f_0 = (uintptr_t)(&l_8);
+        l_1c.f_0 = ((struct o_100179e0_v8 *)esi)->f_0;
         t3 = ((struct o_100179e0_v8 *)esi)->f_0;
         t4 = (XI_AT(-32) Shader_do__snprintf_shared_step((struct o_10019030_0 *)(&self->f_c), t3, (uintptr_t)(&l_8), (uintptr_t)(&l_8), &pnx_callee_eax, out_edx));
         t5 = (*out_edx);
@@ -142,7 +142,7 @@ L_10017b1f:;
             goto L_10017b2e;
         }
         eax = ((struct o_100179e0_v8 *)esi)[1].f_0;
-        esi = l_14;
+        esi = l_14.f_0;
     }
 L_10017b86:;
     *out_ebx = in_ebx;
@@ -150,8 +150,8 @@ L_10017b86:;
     *out_edx = edx;
     return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)ebx);
 L_10017b63:;
-    l_18 = (uintptr_t)(&l_8);
-    l_1c = *((uintptr_t *)((struct o_100179e0_v8 *)esi)->f_0);
+    l_18.f_0 = (uintptr_t)(&l_8);
+    l_1c.f_0 = *((uintptr_t *)((struct o_100179e0_v8 *)esi)->f_0);
     *out_edx = ((struct o_100179e0_v8 *)esi)->f_0;
     t6 = (uint32_t)(*((uintptr_t *)((struct o_100179e0_v8 *)esi)->f_0));
     t7 = ((struct o_100179e0_v8 *)esi)->f_0;
@@ -175,4 +175,4 @@ L_10017b63:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Shader_do__snprintf(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) Shader_do__snprintf((struct o_10017b00_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define Shader_do__snprintf(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) Shader_do__snprintf((struct o_10017590_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

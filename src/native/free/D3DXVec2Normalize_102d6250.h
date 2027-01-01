@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void D3DXVec2Normalize(void *self, uint32_t in_eax, uint32_t in_edx);
+uintptr_t D3DXVec2Normalize(void *self, uint32_t in_eax, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define D3DXVec2Normalize(a0, a1, a2) D3DXVec2Normalize((void *)(uintptr_t)(a0), (a1), (a2))
+#define D3DXVec2Normalize(a0, a1, a2) ((uint32_t)(uintptr_t)D3DXVec2Normalize((void *)(uintptr_t)(a0), (a1), (a2)))
 #endif

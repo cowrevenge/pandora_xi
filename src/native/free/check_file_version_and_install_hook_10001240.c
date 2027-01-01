@@ -17,15 +17,15 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uint32_t af;
@@ -72,14 +72,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001269;
         case 2:
             eax = (*out_eax);
@@ -94,14 +94,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001273;
         case 3:
             eax = (*out_eax);
@@ -116,14 +116,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1000127d;
         case 4:
             eax = (*out_eax);
@@ -137,14 +137,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001292;
         case 5:
             eax = (*out_eax);
@@ -159,14 +159,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1000129c;
         case 6:
             eax = (*out_eax);
@@ -181,14 +181,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100012a6;
         case 7:
             eax = (*out_eax);
@@ -203,14 +203,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100012ba;
         case 8:
             eax = (*out_eax);
@@ -225,14 +225,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100012ca;
         case 9:
             eax = (*out_eax);
@@ -247,14 +247,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100012d0;
         case 10:
             eax = (*out_eax);
@@ -269,14 +269,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100012d5;
         case 11:
             eax = (*out_eax);
@@ -291,14 +291,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100012e6;
         case 12:
             eax = (*out_eax);
@@ -313,14 +313,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100012f0;
         case 13:
             eax = (*out_eax);
@@ -335,14 +335,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100012fa;
         case 14:
             eax = (*out_eax);
@@ -356,14 +356,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1000132b;
         case 15:
             eax = (*out_eax);
@@ -377,14 +377,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001332;
         case 16:
             eax = (*out_eax);
@@ -398,14 +398,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001339;
         case 17:
             eax = (*out_eax);
@@ -419,14 +419,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001340;
         case 18:
             eax = (*out_eax);
@@ -440,14 +440,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001346;
         case 19:
             eax = (*out_eax);
@@ -462,14 +462,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1000134e;
         case 20:
             eax = (*out_eax);
@@ -484,14 +484,14 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001359;
         default:
             break;
@@ -700,9 +700,9 @@ E_1000132b:;
     else
     {
     E_10001332:;
-        *out_eax = (uintptr_t)((struct x_menu_album *)eax);
+        *out_eax = (uintptr_t)((struct x_CEnv *)eax);
         *out_edx = (uint32_t)edx;
-        t17 = (CEnv_ctor((struct o_1000d380_0 *)((struct x_menu_album *)eax), out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        t17 = (CEnv_ctor((struct o_1000d380_0 *)((struct x_CEnv *)eax), out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         t18 = (uint32_t)(*out_edx);
         eax = t17;
         edx = t18;

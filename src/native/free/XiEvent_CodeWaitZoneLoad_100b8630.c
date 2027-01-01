@@ -5,16 +5,25 @@
 
 void XiEvent_CodeWaitZoneLoad(struct o_100b0380_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (*out_ecx);
-    *out_ecx = g_1065cb04;
-    char cVar1;
-    cVar1 = (XiZone_IsReadingExtData(in_eax, out_edx), 0u);
-    if (cVar1 == '\0')
+    uintptr_t reg_eax = in_eax;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
+    t1 = (uint32_t)XiZone_IsReadingExtData(reg_eax, out_edx);
+    eax = t1;
+    if (((uint8_t)eax) == 0u)
     {
-        param_1->f_256 = (uint16_t)((uint32_t)(((int16_t)param_1->f_256) + 1));
-        return;
+        goto L_100b864b;
     }
-    param_1->f_25a = (uint8_t)1;
+    param_1->f_25a = (uint8_t)1u;
+    *out_esi = in_esi;
+    return;
+L_100b864b:;
+    t2 = param_1->f_256;
+    param_1->f_256 = (uint16_t)((uint16_t)(t2 + 1u));
+    *out_esi = in_esi;
     return;
 }
 

@@ -21,20 +21,20 @@ void game_in_file_sqshSuQuadMesh_a_inner_step_a(uint32_t pnx_entry, void *self, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
     uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
@@ -63,12 +63,12 @@ void game_in_file_sqshSuQuadMesh_a_inner_step_a(uint32_t pnx_entry, void *self, 
             in_edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebx = l_8;
-            *out_ebx = l_8;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_102b733c;
         case 2:
             eax = (*out_eax);
@@ -76,12 +76,12 @@ void game_in_file_sqshSuQuadMesh_a_inner_step_a(uint32_t pnx_entry, void *self, 
             in_edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebx = l_8;
-            *out_ebx = l_8;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_102b7343;
         case 3:
             eax = (*out_eax);
@@ -208,29 +208,28 @@ void game_in_file_sqshSuQuadMesh_a_inner_step_a(uint32_t pnx_entry, void *self, 
         default:
             break;
     }
-E_102b7320:;
     l_4 = (uintptr_t)self;
-    l_8 = in_ebx;
-    l_c = in_esi;
-    l_10 = in_edi;
+    l_8.f_0 = in_ebx;
+    l_c.f_0 = in_esi;
+    l_10.f_0 = in_edi;
     arg2->a_0[9] = 0u;
     l_4 = 0u;
     if (arg1->f_34 == 0)
     {
-        eax = arg1->f_34;
+        eax = (uintptr_t)arg1->f_34;
         ecx = (uintptr_t)self;
         edi = 0u;
     }
     else
     {
-        eax = arg1->f_34;
+        eax = (uintptr_t)arg1->f_34;
     E_102b733c:;
         ecx = arg1->f_44;
         edi = (uintptr_t)((struct o_102b7320_v103 *)eax)->a_54[(int32_t)(arg1->f_44)];
     }
 E_102b7343:;
-    l_14 = (uintptr_t)arg2;
-    l_18 = (uintptr_t)((uintptr_t *)edi);
+    l_14.f_0 = (uintptr_t)arg2;
+    l_18.f_0 = (uintptr_t)((uintptr_t *)edi);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
@@ -242,13 +241,13 @@ E_102b7343:;
         ecx = t2;
         edx = t3;
     E_102b7401:;
-        l_14 = (uintptr_t)(&l_4);
-        l_18 = (uintptr_t)arg2;
-        l_1c = (uintptr_t)((uintptr_t *)edi);
+        l_14.f_0 = (uintptr_t)(&l_4);
+        l_18.f_0 = (uintptr_t)arg2;
+        l_1c.f_0 = (uintptr_t)((uintptr_t *)edi);
         *out_eax = (uintptr_t)(&l_4);
         *out_ecx = ecx;
         *out_edx = (uint32_t)edx;
-        t9 = game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_a(0u, ((uintptr_t *)edi), (uint32_t *)arg2, &l_4, eax, &pnx_callee_esi);
+        t9 = game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_a(0u, ((uintptr_t *)edi), (uint32_t *)arg2, (struct o_10004ed0_0 *)(&l_4), (*out_eax), &pnx_callee_esi);
         t10 = (*out_ecx);
         t11 = (uint32_t)(*out_edx);
         t12 = (((uint8_t)t9) != 0u) + 1u;
@@ -263,12 +262,12 @@ E_102b7343:;
         eax = t1;
         ecx = t2;
     E_102b7355:;
-        l_14 = (uintptr_t)(&l_4);
-        l_18 = (uintptr_t)arg2;
-        l_1c = (uintptr_t)((uintptr_t *)edi);
+        l_14.f_0 = (uintptr_t)(&l_4);
+        l_18.f_0 = (uintptr_t)arg2;
+        l_1c.f_0 = (uintptr_t)((uintptr_t *)edi);
         *out_eax = eax;
         *out_edx = (uintptr_t)(&l_4);
-        t4 = game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_b(((uintptr_t *)edi), (uint32_t *)arg2, &l_4);
+        t4 = game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_b(((uintptr_t *)edi), (uint32_t *)arg2, (struct o_10004ed0_0 *)(&l_4));
         t5 = (*out_edx);
         if (((uint8_t)t4) == 0u)
         {
@@ -278,7 +277,7 @@ E_102b7343:;
             ecx = (uintptr_t)(&arg2->a_0[4]);
         L_102b73d9:;
         E_102b73d9:;
-            if ((*((uint32_t *)ecx)) == 0u)
+            if (((struct o_100013c0_t3 *)ecx)->f_0 == 0u)
             {
                 goto L_102b73f4;
             }
@@ -307,7 +306,7 @@ E_102b7343:;
             eax = l_4;
             ecx = ((uintptr_t *)edi)[(int32_t)(arg2->a_0[(int32_t)(g_103c7b60.a_0[(int32_t)((uint32_t)l_4)].f_0_4)])];
         E_102b737e:;
-            l_14 = in_ebp;
+            l_14.f_0 = in_ebp;
             if (((uintptr_t *)edi)[(int32_t)(arg2->a_0[(int32_t)(g_103c7b80.a_0[(int32_t)((uint32_t)eax)].f_0_4)])] != 3u)
             {
                 goto L_102b739e;
@@ -323,16 +322,19 @@ E_102b741e:;
     if (eax != 0)
     {
     E_102b7422:;
-        l_14 = eax;
-        l_18 = (uintptr_t)arg2;
-        l_1c = (uintptr_t)arg1;
-        game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step(-16, eax, 0u, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (uint32_t)(*out_esi), (uintptr_t)arg2);
+        l_14.f_0 = eax;
+        l_18.f_0 = (uintptr_t)arg2;
+        l_1c.f_0 = (uintptr_t)arg1;
+        {
+            l_1c.f_0 = (uintptr_t)arg1;
+            game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step(-32, eax, 0u, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (uint32_t)(*out_esi), (uintptr_t)arg2);
+        }
         loc_4 = l_4;
     }
 E_102b742d:;
-    *out_ebx = l_8;
-    *out_esi = l_c;
-    *out_edi = l_10;
+    *out_ebx = l_8.f_0;
+    *out_esi = l_c.f_0;
+    *out_edi = l_10.f_0;
     *out_ebp = (uint32_t)in_ebp;
     return;
 L_102b739e:;
@@ -368,6 +370,7 @@ E_102b73f4:;
     arg2->a_0[9] = 3u;
     loc_4 = eax;
     goto L_102b741e;
+    return;
 }
 
 #undef game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step

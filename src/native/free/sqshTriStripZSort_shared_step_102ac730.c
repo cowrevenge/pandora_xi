@@ -5,10 +5,10 @@
 
 void sqshTriStripZSort_shared_step(unsigned char *self, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edi)
 {
-    uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d15;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t reg_esi = in_esi;
+    double d15;
     double d16;
     double d17;
     double d18;
@@ -66,15 +66,16 @@ double d15;
     uint32_t t8;
     uint32_t t9;
     uint32_t zf;
+
     if ((int32_t)(arg2 - arg_0x4) < (int32_t)(XI_GLOBAL(uint32_t, 0x103be97cu)))
     {
-    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        loc_4 = (uint32_t)(uintptr_t)(self);
     }
     else
     {
         ecx = arg_0x4;
         edi = in_edi;
-    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        loc_4 = (uint32_t)(uintptr_t)(self);
 L_102ac753: ;
         t1 = arg2 + ecx - (uint32_t)((int32_t)(arg2 + ecx) >> 0x1fu);
         if ((int32_t)ecx >= (int32_t)(uint32_t)((int32_t)t1 >> 1u))
@@ -294,9 +295,8 @@ L_102ac85a: ;
         }
         t49 = arg_0x4;
         *out_edi = edi;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (sqshTriStripZSort_shared_step(XI_CAST(unsigned char *, esi - 1u), esi - 1u, in_edi, in_esi, in_esi, (pnx_sp0_src - 0x20u), t49, pnx_st, pnx_top, 0u, &pnx_callee_edi), 0u);
-        arg_0x4 = (uint32_t)(esi + 1u);
+        { xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi)); sqshTriStripZSort_shared_step(XI_CAST(unsigned char *, esi - 1u), esi - 1u, (*out_edi), reg_esi, in_fswx, (pnx_sp0_src - 0x20u), t49, pnx_st, pnx_top, pnx_fcw, &pnx_callee_edi); }
+        arg_0x4 = esi + 1u;
         if ((int32_t)(arg2 - (esi + 1u)) >= (int32_t)(XI_GLOBAL(uint32_t, 0x103be97cu))) goto L_102ac74f;
     }
     *out_edi = in_edi;
@@ -308,4 +308,5 @@ L_102ac856: ;
     eax = arg2;
     ebp = loc_4;
     goto L_102ac85a;
+    return;
 }

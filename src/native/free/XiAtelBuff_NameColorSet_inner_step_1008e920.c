@@ -13,21 +13,21 @@ uint32_t XiAtelBuff_NameColorSet_inner_step(uintptr_t self, uintptr_t arg1, uint
         eax = in_eax;
         goto L_1008e999;
     }
-    if (((struct o_1008e8d0_0 *)self)->f_1ff < 0x28u)
+    if (((struct o_1008e8d0_1 *)self)->f_1ff < 0x28u)
     {
-        eax = ((uint32_t)in_eax & 0xffffff00u) | ((struct o_1008e8d0_0 *)self)->f_1ff;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | ((struct o_1008e8d0_1 *)self)->f_1ff;
         goto L_1008e999;
     }
-    eax = ((uint32_t)in_eax & 0xffffff00u) | ((struct o_1008e8d0_0 *)self)->f_1ff;
+    eax = ((uint32_t)in_eax & 0xffffff00u) | ((struct o_1008e8d0_1 *)self)->f_1ff;
     if (((uint8_t)eax) > 0x2bu)
     {
         goto L_1008e999;
     }
-    if (((struct o_1008e8d0_0 *)arg1)->f_1ff < 0x28u)
+    if (((struct o_10076ff0_v2110 *)arg1)->f_1ff < 0x28u)
     {
         goto L_1008e999;
     }
-    edx = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_1008e8d0_0 *)arg1)->f_1ff;
+    edx = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_10076ff0_v2110 *)arg1)->f_1ff;
     if (((uint8_t)edx) > 0x2bu)
     {
         goto L_1008e999;

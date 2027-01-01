@@ -5,7 +5,7 @@
 uint32_t cpu_touch_globals_indirect_a(uint32_t edx, uintptr_t *out_edx)
 {
     uintptr_t ptr = g_104566e8;
-    uint32_t result = ((uint32_t)ptr & 0xFFFFFF00u) | ((uint32_t)((uint8_t)((struct o_1000bb90_v17 *)ptr)->f_b_1));
+    uint32_t result = ((uint32_t)ptr & 0xFFFFFF00u) | ((uint32_t)((uint8_t)((struct o_1000bb90_v17 *)ptr)->f_b));
     *out_edx = (uint32_t)(*out_edx);
     return result;
     return 0u;

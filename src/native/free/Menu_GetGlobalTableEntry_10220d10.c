@@ -4,12 +4,12 @@
 
 void Menu_GetGlobalTableEntry(uint32_t param_1, uintptr_t *out_eax)
 {
-    if ((*((struct o_n17924 **)&g_10621838.f_bc)) == 0)
+    if ((*((struct o_10003710_t3 ****)&g_10621838.f_bc)) == 0)
     {
         *out_eax = 0;
         return;
     }
-    *out_eax = (uintptr_t)(*((struct o_n17924 **)&g_10621838.f_bc))->f_0[(int32_t)param_1];
+    *out_eax = (uintptr_t)(*(*((struct o_10003710_t3 ****)&g_10621838.f_bc)))[(int32_t)param_1];
     return;
 }
 

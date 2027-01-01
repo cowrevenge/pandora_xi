@@ -1,31 +1,34 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e3040 */
 #define XI_TYPED
 #include "gcCacheSubmitQueryForUserMsg_100e3040.h"
-
-/* not converted yet: gcCacheSubmitQueryForUserMsg_inner_step */
-#ifdef XI_JUDGE32
 #include "gcCacheSubmitQueryForUserMsg_inner_step_100e2fd0.h"
-#ifdef XI_STACK
-#define gcCacheSubmitQueryForUserMsg_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11) ((uintptr_t)(uint32_t)(gcCacheSubmitQueryForUserMsg_inner_step)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define gcCacheSubmitQueryForUserMsg_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11) ((uintptr_t)(uint32_t)(gcCacheSubmitQueryForUserMsg_inner_step)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t gcCacheSubmitQueryForUserMsg_inner_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define gcCacheSubmitQueryForUserMsg_inner_step(sp, ...) (gcCacheSubmitQueryForUserMsg_inner_step)(__VA_ARGS__)
-#endif
-void gcCacheSubmitQueryForUserMsg(uint32_t param_1, uint32_t param_2, uint32_t param_3, void *param_4, uint32_t param_5, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void gcCacheSubmitQueryForUserMsg(uintptr_t param_1, uint32_t param_2, uint32_t param_3, void *param_4, uintptr_t param_5, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_4;
+#endif
     uintptr_t pnx_callee_eax = 0u;
-    *out_eax = param_5;
-    *out_ecx = (uintptr_t)param_4;
-    *out_edx = param_3;
-    *out_eax = gcCacheSubmitQueryForUserMsg_inner_step(-28, 0x0u, (uintptr_t)param_4, param_5, param_1, param_3, in_df, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax);
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
+    {
+        l_14.f_0 = param_2;
+        l_4.f_0 = 1u;
+        pnx_callee_eax = (*out_eax);
+        (XI_AT(-28) gcCacheSubmitQueryForUserMsg_inner_step(0u, param_4, param_5, param_1, param_3, in_df, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax));
+    }
     return;
 }
 
-#undef gcCacheSubmitQueryForUserMsg_inner_step
+#undef l_14
+#undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcCacheSubmitQueryForUserMsg(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a10) gcCacheSubmitQueryForUserMsg((a0), (a1), (a2), (void *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define gcCacheSubmitQueryForUserMsg(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a10) gcCacheSubmitQueryForUserMsg((uintptr_t)(uintptr_t)(a0), (a1), (a2), (void *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

@@ -18,7 +18,7 @@ void CTkInputCtrl_SetTargetActionCallBack_wrapper(uintptr_t *out_eax, uintptr_t 
 {
     XI_ENTER
     *out_ecx = g_1057876c;
-    *out_eax = CTkInputCtrl_SetTargetActionCallBack(-12, (*out_ecx), 269751744u, 32u, (*out_edx), out_eax, out_edx);
+    *out_eax = ((uint32_t)CTkInputCtrl_SetTargetActionCallBack(-12, (*out_ecx), 269751744u, 32u, (*out_edx), out_eax, out_edx));
     return;
 }
 

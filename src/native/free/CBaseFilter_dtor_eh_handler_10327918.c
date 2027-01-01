@@ -3,14 +3,13 @@
 #include "CBaseFilter_dtor_eh_handler_10327918.h"
 #include "free_CxxFrameHandler_10316337_10316337.h"
 
-void CBaseFilter_dtor_eh_handler(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0xc, uintptr_t arg_0x10)
+uint32_t CBaseFilter_dtor_eh_handler(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0xc, uintptr_t arg_0x10)
 {
     XI_ENTER
     uintptr_t pnx_callee_df = 0u;
     uintptr_t pnx_callee_eax = 0u;
-    (XI_AT(0) free_CxxFrameHandler_10316337(self, arg_0x4, arg_0x8, arg_0xc, (uintptr_t)(&g_1034bb58), 0u, 0u, 0u, in_edx, 0u, 0u, arg_0x10, &pnx_callee_df, &pnx_callee_eax));
-    return;
-    return;
+    return (XI_AT(0) free_CxxFrameHandler_10316337(self, arg_0x4, arg_0x8, arg_0xc, (uintptr_t)(&g_1034bb58), 0u, 0u, 0u, in_edx, 0u, 0u, arg_0x10, &pnx_callee_df, &pnx_callee_eax));
+
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

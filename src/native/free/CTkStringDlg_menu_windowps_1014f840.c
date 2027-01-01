@@ -1,76 +1,83 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014f840 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014f840.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkStringDlg_menu_windowps_1014f840.h"
 #include "NetCellFont_ClearWords_10126320.h"
-
-/* not converted yet: ShapeMng_FindShape */
-#ifdef XI_JUDGE32
 #include "ShapeMng_FindShape_10120450.h"
-#ifdef XI_STACK
-#define ShapeMng_FindShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(ShapeMng_FindShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define ShapeMng_FindShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(ShapeMng_FindShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t ShapeMng_FindShape(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define ShapeMng_FindShape(sp, ...) (ShapeMng_FindShape)(__VA_ARGS__)
-#endif
-void CTkStringDlg_menu_windowps(struct o_1014f840_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+
+void CTkStringDlg_menu_windowps(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ebp = 0u;
-    uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uintptr_t)((struct o_10023290_v51 *)(*out_ecx));
-    short sVar1;
-    struct o_n17902 **piVar2;
-    uintptr_t psVar3;
-    uintptr_t puVar4;
-    uintptr_t puVar5;
-    uintptr_t puVar6;
-    *out_eax = (NetCellFont_ClearWords(((struct o_10023290_v51 *)(*out_ecx))), 0u);
-    param_1->f_e_2 = (uint16_t)0xffff;
-    param_1->a_0_148[0].f_8 = 0;
-    param_1->f_c_1 = (uint8_t)1;
-    param_1->f_14_2 = (uint16_t)0;
-    param_1->f_16_2 = (uint16_t)0;
-    param_1->f_18_2 = (uint16_t)0;
-    param_1->f_1a_2 = (uint16_t)0;
-    param_1->a_0_148[0].f_0 = (uintptr_t)c_10334eb8;
-    param_1->a_0_148[0].f_28 = 0;
-    piVar2 = ((struct o_n17902 **)ShapeMng_FindShape(-16, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].f_2a0)), (uintptr_t)(((struct o_1036ffb4 *)&g_1036fdc4.f_1f0)), (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    if (piVar2 != 0)
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in_ebx = 0u;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+
+    *out_edx = in_edx;
+    t1 = NetCellFont_ClearWords(XI_CAST(uint32_t *, param_1 + 4u));
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0xeu), (uint16_t)(0xffffu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 8u), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0xcu), (uint8_t)(1u));
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x14u), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x16u), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x18u), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x1au), (uint16_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x10334eb8u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x28u), (uint32_t)(0u));
+    *out_eax = eax;
+    t3 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036ffb4u, (*out_eax), reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), (pnx_sp0_src - 0x10u), &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    eax = t3;
+    if (eax != 0u)
     {
-        psVar3 = (uintptr_t)(&g_10371b6c);
-        puVar6 = (uintptr_t)(&param_1->a_0_148[0].f_38);
-        do
+        ecx = 0x10371b6cu;
+        edx = param_1 + 0x38u;
+L_1014f890: ;
+        t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax)) + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ecx)) * 4u));
+        xi_st32(XI_PTR(unsigned char *, edx), (uint32_t)(t4));
+        if ((int32_t)(ecx + 2u) < (int32_t)0x10371b7eu)
         {
-            sVar1 = *((uint16_t *)psVar3);
-            psVar3 = (uintptr_t)(((uint16_t *)psVar3) + (1));
-            *((uintptr_t *)puVar6) = (uintptr_t)(*piVar2)->a_0[sVar1];
-            puVar6 = (uintptr_t)(((uintptr_t *)puVar6) + (1));
+            ecx = ecx + 2u;
+            edx = edx + 4u;
+            goto L_1014f890;
         }
-        while (psVar3 < (uintptr_t)(&g_10371b7e));
-        puVar4 = (uintptr_t)(&g_10371b82);
-        puVar6 = (uintptr_t)(&param_1->a_0_148[0].f_80);
-        do
+        ecx = 0x10371b82u;
+        edx = param_1 + 0x80u;
+L_1014f8b4: ;
+        t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax)) + xi_ld16(XI_PTR(unsigned char *, ecx - 2u)) * 4u));
+        xi_st32(XI_PTR(unsigned char *, edx - 0x24u), (uint32_t)(t5));
+        t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld16(XI_PTR(unsigned char *, ecx)) * 4u + xi_ld32(XI_PTR(unsigned char *, eax))));
+        xi_st32(XI_PTR(unsigned char *, edx), (uint32_t)(t6));
+        if ((int32_t)(ecx + 4u) < (int32_t)0x10371ba6u)
         {
-            puVar5 = (uintptr_t)(((uint16_t *)puVar4) + (2));
-            ((uintptr_t *)puVar6)[-9] = (uintptr_t)(*piVar2)->a_0[(int32_t)((uint32_t)((uint16_t *)puVar4)[-1])];
-            *((uintptr_t *)puVar6) = (uintptr_t)(*piVar2)->a_0[(int32_t)((uint32_t)(*((uint16_t *)puVar4)))];
-            puVar4 = puVar5;
-            puVar6 = (uintptr_t)(((uintptr_t *)puVar6) + (1));
+            ecx = ecx + 4u;
+            edx = edx + 4u;
+            goto L_1014f8b4;
         }
-        while (puVar5 < (uintptr_t)(&g_10371ba6));
-        param_1->f_a4 = (*piVar2)->f_b90;
+        t7 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax)) + 0xb90u));
+        xi_st32(XI_PTR(unsigned char *, param_1 + 0xa4u), (uint32_t)(t7));
     }
-    *out_eax = (uintptr_t)param_1;
-    return;
+    reg_ebx = in_ebx;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    { *out_eax = param_1; return; }
 }
-
-#undef ShapeMng_FindShape
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkStringDlg_menu_windowps(a0, a1, a2, a3, a4, a5) (XI_SP(a1) CTkStringDlg_menu_windowps((struct o_1014f840_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

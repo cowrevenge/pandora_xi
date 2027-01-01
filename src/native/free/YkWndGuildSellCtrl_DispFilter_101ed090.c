@@ -15,17 +15,21 @@
 extern uintptr_t CTkEquip_IsEquipment(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkEquip_IsEquipment(sp, ...) (CTkEquip_IsEquipment)(__VA_ARGS__)
 #endif
-uint32_t YkWndGuildSellCtrl_DispFilter(struct o_101ed090_0 *self, struct o_101d9690_1 *arg1, struct o_101ed090_2 *arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t YkWndGuildSellCtrl_DispFilter(struct o_101ed090_0 *self, struct o_101d9690_1 *arg1, struct o_1013f460_v48 *arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
     uint32_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -60,7 +64,7 @@ L_101ed0ca:;
 L_101ed0da:;
     t1 = (eax & 0xffffff00u) | arg1->f_2;
     *out_eax = t1;
-    t2 = CTkEquip_IsEquipment(-20, g_105781a8, t1, 0u, 0u, in_edx, &pnx_callee_ebx, out_ecx, out_edx);
+    t2 = ((uint32_t)CTkEquip_IsEquipment(-20, g_105781a8, t1, 0u, reg_ebx, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
     t3 = (*out_edx);
     if (((uint8_t)t2) == 0u)
     {
@@ -83,7 +87,11 @@ L_101ed114:;
     t4 = (eax & 0xffff0000u) | arg1->f_0;
     *out_eax = t4;
     *out_edx = edx;
-    t5 = ((XI_AT(-16) YkWndGuildSellCtrl_SearchSell((uintptr_t)self, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = (uintptr_t)self;
+        t5 = ((XI_AT(-16) YkWndGuildSellCtrl_SearchSell(t4, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    }
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (((uint8_t)t5) != 0u)
@@ -112,10 +120,9 @@ L_101ed143:;
 L_101ed148:;
     *out_edx = edx;
     return eax;
-    return eax;
 }
 
 #undef CTkEquip_IsEquipment
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndGuildSellCtrl_DispFilter(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) YkWndGuildSellCtrl_DispFilter((struct o_101ed090_0 *)(uintptr_t)(a0), (struct o_101d9690_1 *)(uintptr_t)(a1), (struct o_101ed090_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define YkWndGuildSellCtrl_DispFilter(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) YkWndGuildSellCtrl_DispFilter((struct o_101ed090_0 *)(uintptr_t)(a0), (struct o_101d9690_1 *)(uintptr_t)(a1), (struct o_1013f460_v48 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

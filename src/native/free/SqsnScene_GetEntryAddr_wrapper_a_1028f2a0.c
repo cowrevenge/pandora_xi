@@ -15,8 +15,8 @@ void SqsnScene_GetEntryAddr_wrapper_a(struct o_10278c10_5 *param_1, uintptr_t pa
     *out_eax = param_2;
     *out_ecx = (uintptr_t)param_1;
     *out_edx = param_3;
-    struct o_10009730_1 *iVar1;
-    iVar1 = (SqsnScene_GetEntryAddr((uintptr_t)((struct o_10278c10_5 *)(*out_ecx)), (*out_eax), out_eax, &pnx_callee_ecx), ((struct o_10009730_1 *)(*out_eax)));
+    struct o_100db120_0 *iVar1;
+    iVar1 = (SqsnScene_GetEntryAddr((uintptr_t)((struct o_10278c10_5 *)(*out_ecx)), (*out_eax), out_eax, &pnx_callee_ecx), ((struct o_100db120_0 *)(*out_eax)));
     iVar1->f_88 = param_3;
     return;
 }

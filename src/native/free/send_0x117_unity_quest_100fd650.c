@@ -10,11 +10,11 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-void send_0x117_unity_quest(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void send_0x117_unity_quest(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_1007c220_v57 *iVar1;
-    iVar1 = ((struct o_1007c220_v57 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 279u, out_eax, &pnx_callee_ecx, out_edx, 279u, 0u, 0u));
+    struct o_1000be50_v51 *iVar1;
+    iVar1 = ((struct o_1000be50_v51 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 279u, out_eax, &pnx_callee_ecx, out_edx, 279u, 0u, 0u));
     if (iVar1 == 0)
     {
         *out_eax = 0;
@@ -29,4 +29,4 @@ void send_0x117_unity_quest(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *ou
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x117_unity_quest(a0, a1, a2, a3) send_0x117_unity_quest((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define send_0x117_unity_quest(a0, a1, a2, a3) send_0x117_unity_quest((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

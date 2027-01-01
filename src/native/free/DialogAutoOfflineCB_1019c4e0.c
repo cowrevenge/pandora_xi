@@ -6,10 +6,31 @@
 
 void DialogAutoOfflineCB(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_eax = (Camera_ClearByte0A(), 0u);
-    EnableXiErr();
-    return;
-    return;
+    uint32_t in0_ecx = (uint32_t)(*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    *out_ecx = self;
+    *out_edx = in_edx;
+    Camera_ClearByte0A();
+    t1 = 0u;
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (uint32_t)(*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    *out_edx = edx;
+    {
+        EnableXiErr();
+        *out_eax = 0u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

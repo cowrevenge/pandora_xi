@@ -5,7 +5,7 @@
 uint32_t XiActor_XiActor_has_name_prefix(struct o_10084bc0_0 *self, uint32_t ecx, uintptr_t *out_ecx)
 {
     uintptr_t eax = 0u;
-    eax = self->a_34[15];
+    eax = self->f_70;
     if (eax == 0)
     {
         return 0u;

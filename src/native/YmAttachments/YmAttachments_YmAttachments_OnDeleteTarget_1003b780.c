@@ -1,30 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003b780.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003b780 */
+#define XI_TYPED
 #include "YmAttachments_YmAttachments_OnDeleteTarget_1003b780.h"
 #include "ActorHandle_SetFields_10081530.h"
 #include "YmAttachments_fn_1003c700_1003c700.h"
 
-void YmAttachments_YmAttachments_OnDeleteTarget(struct YmAttachments *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t YmAttachments_YmAttachments_OnDeleteTarget(struct o_1003b780_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t edx = in_edx;
-    uint32_t t1;
-    if ((uint8_t)arg1 == 0u)
+    XI_ENTER
+    uint32_t reg_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if (((uint8_t)arg1) == 0u)
     {
         edx = in_edx;
     }
     else
     {
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (YmAttachments_fn_1003c700(XI_PTRP(struct YmAttachments *, self), edx, (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XI_AT(-8) YmAttachments_fn_1003c700((void *)self, (*out_edx), out_edx));
         t1 = (*out_edx);
         edx = t1;
     }
-    self->field_0x10 = (uint32_t)(0u);
-;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (ActorHandle_SetFields(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x20u), (XI_GLOBAL(uint32_t, 0x10351d10u)), (XI_GLOBAL(uint32_t, 0x10351d14u))), 0u);
-    return;
+    self->f_10 = 0u;
+    reg_eax = g_10351d14;
+    t2 = g_10351d14;
+    t3 = ActorHandle_SetFields((struct o_10081530_0 *)(&self->a_20[0]), g_10351d10, t2);
+    eax = t3;
+    reg_esi = in_esi;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmAttachments_YmAttachments_OnDeleteTarget(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) YmAttachments_YmAttachments_OnDeleteTarget((struct o_1003b780_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

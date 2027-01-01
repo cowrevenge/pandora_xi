@@ -15,7 +15,7 @@ uint32_t recv_0x03E_shop_open(uint32_t in_df, uintptr_t *out_edx)
     ecx = 0x463u;
     while (ecx)
     {
-        *((uint32_t *)edi) = eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

@@ -6,9 +6,9 @@ uint32_t D3DX_jpeg_input_complete(uint32_t pnx_entry, struct o_102ed45e_1 *arg1,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uint32_t eax;
     uint32_t edx;
@@ -19,20 +19,20 @@ uint32_t D3DX_jpeg_input_complete(uint32_t pnx_entry, struct o_102ed45e_1 *arg1,
         case 1:
             eax = in_eax;
             in_edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102ed46d;
         case 2:
             eax = in_eax;
             in_edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102ed474;
         case 3:
             eax = in_eax;
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102ed48b;
         default:
             break;
@@ -62,7 +62,7 @@ L_102ed48b:;
 E_102ed48b:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return ((uint32_t)arg1->f_18c & 0xffffff00u) | ((struct o_101ce7a0_v320 *)arg1->f_18c)->f_11;
+    return ((uint32_t)arg1->f_18c & 0xffffff00u) | ((struct o_101ce7a0_v328 *)arg1->f_18c)->f_11;
     return eax;
 }
 

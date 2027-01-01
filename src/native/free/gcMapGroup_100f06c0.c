@@ -10,13 +10,13 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-void gcMapGroup(uintptr_t param_1, uint32_t param_2, uint32_t param_3, uint32_t eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void gcMapGroup(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t cow_eax_base = param_3;
-    struct o_1007c220_v57 *iVar1;
-    iVar1 = ((struct o_1007c220_v57 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 210u, out_eax, &pnx_callee_ecx, out_edx, 210u, 0u, 0u));
+    struct o_1000be50_v51 *iVar1;
+    iVar1 = ((struct o_1000be50_v51 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 210u, out_eax, &pnx_callee_ecx, out_edx, 210u, 0u, 0u));
     if (iVar1 == 0)
     {
         *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
@@ -33,4 +33,4 @@ void gcMapGroup(uintptr_t param_1, uint32_t param_2, uint32_t param_3, uint32_t 
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcMapGroup(a0, a1, a2, a3, a4, a5, a6, a7) gcMapGroup((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define gcMapGroup(a0, a1, a2, a3, a4, a5, a6, a7) gcMapGroup((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

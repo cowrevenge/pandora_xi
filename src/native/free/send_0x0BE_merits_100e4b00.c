@@ -43,9 +43,9 @@ uint32_t send_0x0BE_merits(void *self, uint32_t arg4, uint32_t arg1, uint32_t ar
 L_100e4b1e:;
     return (uint32_t)eax & 0xffffff00u;
 L_100e4b21:;
-    ((struct o_100e4b00_v12 *)eax)->f_5_1 = (uint8_t)((uint8_t)arg2);
-    ((struct o_100e4b00_v12 *)eax)->f_4_1 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100e4b00_v12 *)eax)->f_6_2 = (uint16_t)((uint16_t)arg3);
+    ((struct o_100e4b00_v12 *)eax)->f_5 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100e4b00_v12 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e4b00_v12 *)eax)->f_6 = (uint16_t)((uint16_t)arg3);
     ((struct o_100e4b00_v12 *)eax)->f_8 = (uint32_t)((uint16_t)arg4);
     *out_eax = eax;
     t4 = enQueSet((struct o_100ddd20_0 *)eax, 0xcu, 0u, &pnx_callee_edx);

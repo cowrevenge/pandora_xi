@@ -9,7 +9,7 @@ uint32_t ntUdpClose_inner_step(void)
     {
         return 0u;
     }
-    ((struct o_10014220_v6 *)p)->f_1a698_1 = (uint8_t)0u;
+    ((struct o_10014220_v6 *)p)->f_1a698 = (uint8_t)0u;
     return ((uint32_t)p & 0xFFFFFF00u) | 1u;
     return 0u;
 }

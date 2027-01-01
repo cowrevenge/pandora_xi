@@ -1,27 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c8d10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c8d10 */
+#define XI_TYPED
 #include "sqLocalTime_101c8d10.h"
 #include "localtime_10314dd1.h"
 
-uint32_t sqLocalTime(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t sqLocalTime(uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax = 0u;
-    uint32_t ecx;
-    uint32_t edx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#else
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
+    struct o_10001e70_v187 a_4;
+    a_4.f_0_4 = (uint32_t)arg_0x4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t esi;
     int64_t q2;
-    uint32_t t1;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t1;
+    struct o_10028cd0_v255 *t3;
+    uintptr_t t4;
     uint32_t t5;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
+    l_4.f_0 = in_esi;
     t1 = arg_0x4;
-    arg_0x4 = (uint32_t)(t1);
-    if (t1 < 0x7fe81780u)
+    arg_0x4 = t1;
+    if ((uint32_t)t1 < 0x7fe81780u)
     {
         ecx = t1;
         edx = in_edx;
@@ -31,27 +43,33 @@ uint32_t eax = 0u;
     {
         eax = t1;
         ecx = t1;
-        q2 = (uint64_t)cow_mulu(0x4dc56229u, eax - 0x4b3d3b00u);
+        q2 = (uint64_t)cow_mulu(0x4dc56229u, (uint32_t)eax - 0x4b3d3b00u);
         edx = cow_qhi(q2) >> 0x1cu;
         esi = (cow_qhi(q2) >> 0x1cu) * 0x1cu;
-L_101c8d40: ;
-        if (edx != 1u)
+    L_101c8d40:;
+        if (((uint32_t)edx) != 1u)
         {
-            ecx = ecx - 0x34aadc80u;
-            edx = edx - 1u;
+            ecx = (uint32_t)ecx - 0x34aadc80u;
+            edx = ((uint32_t)edx) - 1u;
             goto L_101c8d40;
         }
-        ecx = ecx - 0x34aadc80u;
-        edx = edx - 1u;
-        arg_0x4 = (uint32_t)(ecx);
+        ecx = (uint32_t)ecx - 0x34aadc80u;
+        edx = ((uint32_t)edx) - 1u;
+        arg_0x4 = (uint32_t)ecx;
     }
-    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    l_8.f_0 = (uintptr_t)(&a_4);
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
-    t3 = localtime(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, edx, esi, (pnx_sp0_src - 0xcu), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = ((struct o_10028cd0_v255 *)(XI_AT(-12) localtime((void *)(*out_ecx), reg_ebp, reg_edi, (*out_edx), reg_esi, (uintptr_t)(&a_4), &pnx_callee_eax, out_ecx, out_edx)));
     t4 = (*out_edx);
-    t5 = esi + xi_ld32(XI_PTR(unsigned char *, t3) + (20));
-    xi_st32(XI_PTR(unsigned char *, t3) + (20), (uint32_t)(t5));
+    t5 = esi + t3->f_14;
+    t3->f_14 = t5;
     *out_edx = t4;
-    return (uint32_t)(eax);
+    return reg_eax;
 }
+
+#undef a_4
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqLocalTime(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) sqLocalTime((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

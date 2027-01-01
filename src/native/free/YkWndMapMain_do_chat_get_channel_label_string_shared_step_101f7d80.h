@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkWndMapMain_do_chat_get_channel_label_string_shared_step(struct o_1014b950_v46 *arg1, uintptr_t *out_edx);
+void YkWndMapMain_do_chat_get_channel_label_string_shared_step(struct o_100aec70_v15 *arg1, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndMapMain_do_chat_get_channel_label_string_shared_step(a0, a1) YkWndMapMain_do_chat_get_channel_label_string_shared_step((struct o_1014b950_v46 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define YkWndMapMain_do_chat_get_channel_label_string_shared_step(a0, a1) YkWndMapMain_do_chat_get_channel_label_string_shared_step((struct o_100aec70_v15 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

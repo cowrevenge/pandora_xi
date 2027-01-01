@@ -1,22 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015dd50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015dd50 */
+#define XI_TYPED
 #include "CTkMenuMng_CTkMenuMng_read_members_for_Input_HandleChar_1015dd50.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_forward_101185c0.h"
 
-uint32_t CTkMenuMng_CTkMenuMng_read_members_for_Input_HandleChar(uint32_t *param_1, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t CTkMenuMng_CTkMenuMng_read_members_for_Input_HandleChar(struct o_1015dd50_0 *param_1, uintptr_t in_eax, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((int32_t)(*(uint32_t *)((char *)(param_1) + 84u)) == 0) {
-        return 0;
-      }
-      return (CTkMenuCtrlData_CTkMenuCtrlData_forward(XI_CAST(struct CTkMenuCtrlData *, (*out_ecx)), (*out_edx), arg_0x4, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      return 1;
-    return 0;   /* fell through: no tail call taken, run the epilogue */
-/* COW_LIFTED END */
-    return 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = in_eax;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    struct o_101185c0_0 *ecx;
+    uintptr_t t1;
+    if (param_1->f_54 == 0)
+    {
+        goto L_1015dd64;
+    }
+    ecx = param_1->f_54;
+    t1 = arg_0x4;
+    arg_0x4 = t1;
+    reg_eax = ((XI_AT(-64) CTkMenuCtrlData_CTkMenuCtrlData_forward(ecx, arg_0x4, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    return reg_eax;
+L_1015dd64:;
+    return reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_CTkMenuMng_read_members_for_Input_HandleChar(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CTkMenuMng_CTkMenuMng_read_members_for_Input_HandleChar((struct o_1015dd50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

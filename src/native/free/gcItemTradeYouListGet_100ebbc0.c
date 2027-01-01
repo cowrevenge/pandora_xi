@@ -4,7 +4,7 @@
 
 uint32_t gcItemTradeYouListGet(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
 
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
@@ -26,8 +26,7 @@ L_100ebbd8: ;
     *out_edx = (uint8_t)arg2 * 5u;
     return eax & 0xffffff00u;
 L_100ebbf4: ;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(eax));
+    xi_st32(XI_PTR(unsigned char *, arg1), (uint32_t)(eax));
     *out_edx = (uint8_t)arg2 * 5u;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }

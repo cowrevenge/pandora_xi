@@ -8,7 +8,7 @@ void YmScheduler_dtor_thunk(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    (XI_AT(0) YmScheduler_deleting_dtor_a((struct o_10071b20_0 *)((struct o_10071a40_0 *)(*out_ecx)), (uint32_t)(*out_edx), in_eax, (uint32_t)(*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    (XI_AT(0) YmScheduler_deleting_dtor_a((struct o_10056270_0 *)((void *)(*out_ecx)), (*out_edx), in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     return;
     return;
 }

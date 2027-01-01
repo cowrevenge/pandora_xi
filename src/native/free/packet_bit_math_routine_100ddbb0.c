@@ -188,7 +188,6 @@ L_100ddc3f:;
 L_100ddd02:;
     *out_edx = edx;
     return 0u;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

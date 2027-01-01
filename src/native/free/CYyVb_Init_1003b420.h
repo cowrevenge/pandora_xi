@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CYyVb_Init(struct o_1003b420_0 *param_1);
+uintptr_t CYyVb_Init(struct o_1003b420_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CYyVb_Init(a0) CYyVb_Init((struct o_1003b420_0 *)(uintptr_t)(a0))
+#define CYyVb_Init(a0) ((uint32_t)(uintptr_t)CYyVb_Init((struct o_1003b420_0 *)(uintptr_t)(a0)))
 #endif

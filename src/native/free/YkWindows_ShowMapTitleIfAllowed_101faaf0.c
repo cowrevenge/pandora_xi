@@ -2,33 +2,48 @@
 #define XI_TYPED
 #include "YkWindows_ShowMapTitleIfAllowed_101faaf0.h"
 #include "YkWindows_CanShowMapTitle_101faab0.h"
-
-/* not converted yet: map_request_conquest_and_status */
-#ifdef XI_JUDGE32
 #include "map_request_conquest_and_status_101fa680.h"
-#ifdef XI_STACK
-#define map_request_conquest_and_status(sp, a0) (map_request_conquest_and_status)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)))
-#else
-#define map_request_conquest_and_status(sp, a0) (map_request_conquest_and_status)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
-#endif
-#else
-extern void map_request_conquest_and_status(uintptr_t);
-#define map_request_conquest_and_status(sp, ...) (map_request_conquest_and_status)(__VA_ARGS__)
-#endif
+
 void YkWindows_ShowMapTitleIfAllowed(struct o_101faaf0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10010020_4 l_c;
+    struct o_100013c0_t3 l_8;
+#endif
     uintptr_t pnx_callee_eax = 0u;
-    char cVar1;
-    cVar1 = (YkWindows_CanShowMapTitle((struct o_101faab0_0 *)param_1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
-    if (cVar1 != '\0')
+    uintptr_t reg_eax = in_eax;
+    uint32_t eax;
+    struct o_1000bb30_v15 *ecx;
+    uint32_t t1;
+    struct o_1000bb30_v15 *t2;
+    uint32_t t3;
+    uintptr_t t4;
     {
-        (map_request_conquest_and_status(-16, 2), 0u);
+        pnx_callee_eax = reg_eax;
+        t1 = (YkWindows_CanShowMapTitle((struct o_101faab0_0 *)param_1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+    t2 = ((struct o_1000bb30_v15 *)(*out_ecx));
+    eax = t1;
+    ecx = t2;
+    if (((uint8_t)eax) != 0u)
+    {
+        t3 = ecx->f_fc;
+        t4 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c350_4;
+        {
+            l_c.f_0 = t4;
+            l_8.f_0 = t3;
+            map_request_conquest_and_status(2u);
+        }
     }
     return;
 }
 
-#undef map_request_conquest_and_status
+#undef l_8
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWindows_ShowMapTitleIfAllowed(a0, a1, a2, a3, a4) (XI_SP(a2) YkWindows_ShowMapTitleIfAllowed((struct o_101faaf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void script_eval_logical_expression_shared_step_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx);
+uint32_t script_eval_logical_expression_shared_step_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx);

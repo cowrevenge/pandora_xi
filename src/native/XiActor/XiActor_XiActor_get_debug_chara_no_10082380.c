@@ -4,7 +4,7 @@
 
 void XiActor_XiActor_get_debug_chara_no(struct o_10082370_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->a_34[29];
+    *out_eax = param_1->f_a8;
     return;
 }
 

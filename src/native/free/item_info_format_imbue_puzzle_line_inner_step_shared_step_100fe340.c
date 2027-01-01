@@ -1,26 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fe340 */
 #define XI_TYPED
 #include "item_info_format_imbue_puzzle_line_inner_step_shared_step_100fe340.h"
-
-/* not converted yet: item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step */
-#ifdef XI_JUDGE32
 #include "item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step_100fe150.h"
-#ifdef XI_STACK
-#define item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(sp, a0, a1, a2, a4, a5, ...) ((uintptr_t)(uint32_t)(item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5)))
-#else
-#define item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(sp, a0, a1, a2, a4, a5, ...) ((uintptr_t)(uint32_t)(item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, ...);
-#define item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(sp, ...) (item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step)(__VA_ARGS__)
-#endif
+
 uintptr_t item_info_format_imbue_puzzle_line_inner_step_shared_step(struct o_100fe340_0 *arg4, uintptr_t arg6, uintptr_t arg7, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_eax, uintptr_t machine_eax)
 {
-    XI_ENTER
     uintptr_t eax;
     uint32_t ecx;
     uint32_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     uintptr_t t3;
     if (((uint16_t)arg2) == 0xffffu)
     {
@@ -159,7 +147,7 @@ L_100fe3c0:;
         eax = arg1 - 1u;
         goto L_100fe42c;
     }
-    t3 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(-16, arg7, arg6, arg7, (uintptr_t)(&arg4->f_c), arg6, (uintptr_t)(&arg4->f_c), arg6, arg7);
+    t3 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg7, arg6, arg7, (uintptr_t)(&arg4->f_c), arg6);
     return t3;
 L_100fe3e7:;
     return arg4->f_c != 0u;
@@ -173,7 +161,7 @@ L_100fe3f6:;
         eax = arg1 - 1u;
         goto L_100fe42c;
     }
-    t2 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(-16, arg7, arg6, (uintptr_t)(&arg4->f_a), (uintptr_t)(&arg4->f_a), arg6, (uintptr_t)(&arg4->f_a), arg6, arg7);
+    t2 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg7, arg6, (uintptr_t)(&arg4->f_a), (uintptr_t)(&arg4->f_a), arg6);
     return t2;
 L_100fe41d:;
     return arg4->f_a != 0u;
@@ -182,7 +170,5 @@ L_100fe42c:;
     return eax;
 }
 
-#undef item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_info_format_imbue_puzzle_line_inner_step_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a8) item_info_format_imbue_puzzle_line_inner_step_shared_step((struct o_100fe340_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7))))
+#define item_info_format_imbue_puzzle_line_inner_step_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)item_info_format_imbue_puzzle_line_inner_step_shared_step((struct o_100fe340_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7)))

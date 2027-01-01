@@ -9,15 +9,15 @@ void perror_fragment_wrapper_n(void *self, uintptr_t arg1, uint32_t in_ebp, uint
     XI_ENTER
 #ifdef XI_STACK
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    l_4 = in_ebp;
+    l_4.f_0 = in_ebp;
     l_8 = (uint32_t)((uint32_t)arg1 + 0x4034u);
     *out_eax = (uint32_t)arg1 + 0x4034u;
     *out_edx = in_edx;
@@ -30,7 +30,7 @@ void perror_fragment_wrapper_n(void *self, uintptr_t arg1, uint32_t in_ebp, uint
     *out_zf = 1u;
     *out_sf = 0u;
     *out_of = 0u;
-    (perror_fragment(0u), 0u);
+    perror_fragment(0u);
     return;
 }
 

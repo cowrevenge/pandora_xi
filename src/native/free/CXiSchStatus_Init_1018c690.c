@@ -9,8 +9,8 @@ void CXiSchStatus_Init(struct o_1018c690_0 *param_1)
     param_1->f_c = 0;
     param_1->f_0_2 = (uint16_t)0;
     param_1->f_3_1 = (uint8_t)0;
-    param_1->f_8 = (uint16_t)0;
-    param_1->f_a = (uint16_t)0;
+    param_1->f_8_2 = (uint16_t)0;
+    param_1->f_a_2 = (uint16_t)0;
     return;
 }
 

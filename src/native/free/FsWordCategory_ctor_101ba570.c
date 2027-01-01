@@ -19,10 +19,10 @@ void FsWordCategory_ctor(struct o_101ba570_0 *param_1, uintptr_t *out_eax, uintp
     puVar2 = (uintptr_t)(&param_1->p_2c);
     for (iVar1 = 0x70; iVar1 != 0; iVar1 = iVar1 + (-1))
     {
-        ((struct o_10103e10_v6 *)puVar2)->f_0_4 = 0;
-        puVar2 = (uintptr_t)((((struct o_10103e10_v6 *)puVar2) + (1)));
+        ((struct o_101ba570_v11 *)puVar2)->f_0_4 = 0;
+        puVar2 = (uintptr_t)((((struct o_101ba570_v11 *)puVar2) + (1)));
     }
-    ((struct o_10103e10_v6 *)puVar2)->f_0_2 = (uint16_t)0;
+    ((struct o_101ba570_v11 *)puVar2)->f_0_2 = (uint16_t)0;
     *out_eax = (uintptr_t)param_1;
     return;
 }

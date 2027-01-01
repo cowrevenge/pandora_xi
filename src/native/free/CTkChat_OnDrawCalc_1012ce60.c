@@ -24,7 +24,7 @@ uint32_t CTkChat_OnDrawCalc(struct o_1012ce60_0 *self, uint32_t in_eax, uint32_t
         *out_eax = (uintptr_t)self->f_0;
         *out_edx = in_edx;
         t1 = self->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+        t2 = XI_CALL_AT(-4, (uintptr_t)t1->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
         t3 = (uint32_t)(*out_edx);
         self->f_18 = (uint8_t)1u;
         eax = t2;
@@ -33,7 +33,7 @@ uint32_t CTkChat_OnDrawCalc(struct o_1012ce60_0 *self, uint32_t in_eax, uint32_t
     t4 = (edx & 0xffff0000u) | self->f_8->f_4c;
     *out_eax = eax;
     *out_edx = t4;
-    t5 = (CTkChat_SetChatMode(t4), 0u);
+    t5 = CTkChat_SetChatMode(t4);
     t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
     return t5;

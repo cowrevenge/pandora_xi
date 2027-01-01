@@ -13,7 +13,7 @@ void gcZone_copy_block_small(uint32_t param_1, uint32_t param_2, uintptr_t param
     puVar2 = (uint32_t)(param_1 + 0x3c409);
     for (iVar1 = 0xc; (param_3 = (uint32_t)param_3 + (4u * 1), iVar1 != 0); iVar1 = iVar1 + (-1))
     {
-        *((uint32_t *)puVar2) = *((uint32_t *)param_3);
+        *((uint32_t *)puVar2) = ((struct o_100013c0_t3 *)param_3)->f_0;
         puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
     }
     *out_eax = (uint32_t)(((uint32_t)cow_eax_base & 0xffffff00u) | (1 & 0xffu));

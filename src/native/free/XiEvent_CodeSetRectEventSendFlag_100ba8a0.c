@@ -4,7 +4,7 @@
 
 void XiEvent_CodeSetRectEventSendFlag(struct o_100afee0_0 *param_1)
 {
-    g_104898fc = (uint32_t)((uint32_t)(param_1->f_20->a_1[(int32_t)((uint32_t)param_1->f_256)] == '\0'));
+    *((uintptr_t *)&g_10489108.a_6f0[65]) = (uint32_t)((uint32_t)(param_1->f_20->a_1[(int32_t)((uint32_t)param_1->f_256)] == '\0'));
     param_1->f_256 = (uint16_t)(param_1->f_256 + 2);
     return;
 }

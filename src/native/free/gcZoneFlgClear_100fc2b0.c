@@ -7,7 +7,9 @@ uint32_t gcZoneFlgClear(uint32_t arg_0x4, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uint32_t t1;
     uintptr_t t2;
@@ -26,8 +28,10 @@ L_100fc2bc:;
     t3 = (uint32_t)t2 & (~t1);
     ((struct o_10014220_v6 *)eax)->f_3c35c = t3;
     *out_edx = t3;
-    return (XI_AT(0) gcZoneFlgOrSet(~t1, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
-    return (uint32_t)eax;
+    {
+        *out_edx = t3;
+        return (XI_AT(0) gcZoneFlgOrSet(arg_0x4, reg_ebp, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx));
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

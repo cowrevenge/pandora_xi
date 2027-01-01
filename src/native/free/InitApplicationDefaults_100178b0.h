@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void InitApplicationDefaults(void);
+uint32_t InitApplicationDefaults(void);

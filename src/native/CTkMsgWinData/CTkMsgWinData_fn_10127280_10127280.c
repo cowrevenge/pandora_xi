@@ -74,7 +74,7 @@ uintptr_t CTkMsgWinData_fn_10127280(struct o_10127280_0 *self, uintptr_t in_df, 
     ecx = 0x200u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

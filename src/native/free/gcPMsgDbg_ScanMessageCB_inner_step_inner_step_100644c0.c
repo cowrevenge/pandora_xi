@@ -4,7 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 
-void gcPMsgDbg_ScanMessageCB_inner_step_inner_step(uint32_t *self, uintptr_t arg1, uint32_t in_df, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void gcPMsgDbg_ScanMessageCB_inner_step_inner_step(struct o_100013c0_t3 *self, uintptr_t arg1, uint32_t in_df, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t af;
@@ -21,14 +21,14 @@ void gcPMsgDbg_ScanMessageCB_inner_step_inner_step(uint32_t *self, uintptr_t arg
     uint32_t t3;
     uint32_t t4;
     uint32_t zf;
-    if ((*self) == 0u)
+    if (self->f_0 == 0u)
     {
         ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
-        eax = *self;
+        eax = self->f_0;
         *out_eax = (XI_AT(-20) operator_delete(eax, out_eax, out_ecx));
         t1 = (uint32_t)(*out_ecx);
         t2 = (*out_edx);
@@ -65,7 +65,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step_inner_step(uint32_t *self, uintptr_t arg
         }
     }
     t3 = (uint32_t)(XI_AT(-20) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), out_eax, out_ecx, out_edx));
-    *self = t3;
+    self->f_0 = t3;
     if (t3 != 0u)
     {
         eax = t3;
@@ -85,4 +85,4 @@ void gcPMsgDbg_ScanMessageCB_inner_step_inner_step(uint32_t *self, uintptr_t arg
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcPMsgDbg_ScanMessageCB_inner_step_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) gcPMsgDbg_ScanMessageCB_inner_step_inner_step((uint32_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define gcPMsgDbg_ScanMessageCB_inner_step_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) gcPMsgDbg_ScanMessageCB_inner_step_inner_step((struct o_100013c0_t3 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

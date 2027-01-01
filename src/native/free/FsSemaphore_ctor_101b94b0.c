@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "FsSemaphore_ctor_101b94b0.h"
 
-struct o_101a07e0_11 *FsSemaphore_ctor(uint32_t pnx_entry, struct o_1001b4e0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t in_esi, struct o_1001b4e0_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t FsSemaphore_ctor(uint32_t pnx_entry, struct o_1001b4e0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t in_esi, struct o_1001b4e0_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -23,21 +23,20 @@ struct o_101a07e0_11 *FsSemaphore_ctor(uint32_t pnx_entry, struct o_1001b4e0_0 *
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b94d4;
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b94da;
         default:
             break;
     }
-E_101b94b0:;
     self->f_0 = (uintptr_t)c_10337b14;
     *out_eax = arg1;
     *out_ecx = arg2;
@@ -56,8 +55,7 @@ E_101b94b0:;
     }
 E_101b94da:;
     *out_esi = in_esi;
-    return (struct o_101a07e0_11 *)self;
-    return ((struct o_101a07e0_11 *)eax);
+    return (uintptr_t)self;
 }
 
 #undef l_4

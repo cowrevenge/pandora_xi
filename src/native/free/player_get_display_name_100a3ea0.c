@@ -5,20 +5,36 @@
 
 void player_get_display_name(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    struct o_10079810_v36 *iVar1;
-    iVar1 = ((struct o_10079810_v36 *)menu_fulllog_fn_101cc4f0());
-    if (iVar1 == 0)
+    uint32_t in0_eax = (uint32_t)(*out_eax);
+    uint32_t in_eax = in0_eax;
+    struct o_10079810_v39 *eax;
+    struct o_10079810_v39 *t1;
+    uint32_t t2;
+    t1 = ((struct o_10079810_v39 *)menu_fulllog_fn_101cc4f0());
+    eax = t1;
+    if (eax != 0)
+    {
+        goto L_100a3eaf;
+    }
     {
         *out_eax = (uintptr_t)(&g_103d3c84);
         return;
     }
-    if (((int16_t)iVar1->f_210) == 0)
+L_100a3eaf:;
+    t2 = eax->f_210;
+    if (((uint16_t)t2) == 0u)
     {
-        *out_eax = (uintptr_t)(&iVar1->p_7c);
+        goto L_100a3ebf;
+    }
+    {
+        *out_eax = (uintptr_t)(&eax->p_214);
         return;
     }
-    *out_eax = (uintptr_t)(&iVar1->p_214);
-    return;
+L_100a3ebf:;
+    {
+        *out_eax = (uintptr_t)(&eax->p_7c);
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

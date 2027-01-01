@@ -17,10 +17,15 @@ extern uintptr_t CXiSchStatus_CXiSchStatus_build_message(uintptr_t, uintptr_t, u
 void CXiSchStatus_PutMessageSP(struct o_1018c870_0 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = param_2;
-    *out_edx = 0u;
-    CXiSchStatus_CXiSchStatus_build_message(-16, (uintptr_t)param_1, (uint32_t)(*out_eax), (uint32_t)(*out_eax), 0u, 0u, (*out_edx), 0u, (*out_edx), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)param_1, (*out_edx), (uint32_t)(*out_eax));
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)param_1;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t t1;
+    t1 = param_1->f_a_2;
+    CXiSchStatus_CXiSchStatus_build_message(-16, (uintptr_t)param_1, param_2, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, t1, &pnx_callee_eax, &reg_ecx, out_edx, (uintptr_t)param_1, t1, param_2);
     return;
 }
 

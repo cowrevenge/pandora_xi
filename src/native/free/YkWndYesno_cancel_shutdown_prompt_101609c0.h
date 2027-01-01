@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndYesno_cancel_shutdown_prompt(uint32_t pnx_sp0_src, uint32_t *out_edx);
+uint32_t YkWndYesno_cancel_shutdown_prompt(uint32_t pnx_sp0_src, uint32_t *out_edx);

@@ -10,12 +10,12 @@ uint32_t Cell_switch_routine(uint32_t arg1, uint32_t in_eax)
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    if ((*(&g_104e1958.a_0[0].f_3ec)) == 0)
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)) == 0)
     {
         eax = in_eax;
         goto L_10120f06;
     }
-    ecx = *(&g_104e1958.a_0[0].f_3ec);
+    ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
     if (arg1 > 5u)
     {
         eax = arg1;

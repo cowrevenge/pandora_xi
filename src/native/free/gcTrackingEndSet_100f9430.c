@@ -43,7 +43,7 @@ uint32_t gcTrackingEndSet(void *self, uintptr_t in_edx, uintptr_t *out_eax, uint
 L_100f944e:;
     return (uint32_t)eax & 0xffffff00u;
 L_100f9451:;
-    ((struct o_1007c220_v57 *)eax)->f_4 = 0u;
+    ((struct o_1000be50_v51 *)eax)->f_4 = 0u;
     enQueSet((struct o_100ddd20_0 *)eax, 8u, 0u, &pnx_callee_edx);
     t4 = g_104dfd98;
     ((struct o_10014220_v6 *)t4)->f_3aea8_2 = (uint16_t)0u;

@@ -1,19 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fd370.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fd370 */
+#define XI_TYPED
 #include "YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step_100fd370.h"
 
-void YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step(uint32_t param_1, uint32_t *out_eax)
+void YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step(struct o_100fd370_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((param_1 == 0) && (param_1 = (XI_GLOBAL(uint32_t, 0x104dfd98u)), (XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0)) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      if ((xi_ld16(XI_PTR(unsigned char *, param_1) + (246618)) == 0) || (999 < xi_ld16(XI_PTR(unsigned char *, param_1) + (246618)))) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    if (param_1 != 0)
+    {
+        eax = (uintptr_t)param_1;
+        goto L_100fd381;
+    }
+    if (g_104dfd98 == 0)
+    {
+        eax = g_104dfd98;
+        goto L_100fd39c;
+    }
+    eax = g_104dfd98;
+L_100fd381:;
+    if (((struct o_100fd370_v2 *)eax)->f_3c35a == 0u)
+    {
+        goto L_100fd399;
+    }
+    eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_100fd370_v2 *)eax)->f_3c35a;
+    if (((uint16_t)((uint32_t)eax)) >= 0x3e8u)
+    {
+        goto L_100fd399;
+    }
+    {
+        *out_eax = 1u;
+        return;
+    }
+L_100fd399:;
+    {
+        *out_eax = 0u;
+        return;
+    }
+L_100fd39c:;
+    {
+        *out_eax = (uint32_t)eax & 0xffffff00u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step(a0, a1) YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step((struct o_100fd370_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

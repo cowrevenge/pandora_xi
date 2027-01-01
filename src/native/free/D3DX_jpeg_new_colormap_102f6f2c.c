@@ -11,7 +11,7 @@ uintptr_t D3DX_jpeg_new_colormap(void *self, struct o_102f6f2c_1 *arg1, uint32_t
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    struct o_10009710_1 *t3;
+    struct o_100057d0_v234 *t3;
     uintptr_t t4;
     uint32_t t5;
     struct o_102ed1f4_t3 *t6;

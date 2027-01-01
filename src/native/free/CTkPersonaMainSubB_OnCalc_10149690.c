@@ -1,51 +1,68 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10149690.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10149690 */
+#define XI_TYPED
 #include "CTkPersonaMainSubB_OnCalc_10149690.h"
 #include "CTkPersonaMainSubB_OnCalc_inner_step_100e4c60.h"
 #include "CTkPersonaMainSubB_OnCalc_shared_step_101ec330.h"
 #include "CTkPersonaMainSubB_OnCalc_step_SetItem_10149490.h"
-#include "CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_101610c0.h"
 #include "CTkPersonaMainSubB_wraps_GetCurPos_a_10149070.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-uint32_t CTkPersonaMainSubB_OnCalc(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: CTkPersonaMainSubB_OnCalc_step_reset_thunk_a */
+#ifdef XI_JUDGE32
+#include "CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_101610c0.h"
+#ifdef XI_STACK
+#define CTkPersonaMainSubB_OnCalc_step_reset_thunk_a(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) ((uintptr_t)(uint32_t)(CTkPersonaMainSubB_OnCalc_step_reset_thunk_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+#define CTkPersonaMainSubB_OnCalc_step_reset_thunk_a(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) ((uintptr_t)(uint32_t)(CTkPersonaMainSubB_OnCalc_step_reset_thunk_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#endif
+#else
+extern uintptr_t CTkPersonaMainSubB_OnCalc_step_reset_thunk_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define CTkPersonaMainSubB_OnCalc_step_reset_thunk_a(sp, ...) (CTkPersonaMainSubB_OnCalc_step_reset_thunk_a)(__VA_ARGS__)
+#endif
+uintptr_t CTkPersonaMainSubB_OnCalc(struct o_10149690_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = (*out_eax);
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
     uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
-    uint32_t t20;
-    uint32_t t3;
+    uintptr_t t19;
+    uintptr_t t2;
+    uintptr_t t20;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     *out_edx = in_edx;
-    t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (CTkPersonaMainSubB_OnCalc_inner_step(t1, out_eax), (*out_eax));
-    t3 = (*out_edx);
-    if (xi_ld32(self + (88)) == t2)
+    t1 = g_104dfd98;
     {
-        eax = xi_ld32(self + (88));
+        pnx_callee_eax = (*out_eax);
+        t2 = (CTkPersonaMainSubB_OnCalc_inner_step((struct o_100e4c60_0 *)t1, &pnx_callee_eax), pnx_callee_eax);
+    }
+    t3 = (*out_edx);
+    if (self->f_58 == t2)
+    {
+        eax = self->f_58;
         edx = t3;
     }
     else
@@ -53,34 +70,31 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t3;
         edi = t2;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));
+        t4 = (uint32_t)YkWndList_GetCurPos((struct o_101f7100_0 *)self, (*out_eax), (uintptr_t)self, (*out_edx), &reg_ecx);
         t5 = (*out_edx);
-        xi_st32(self + (88), (uint32_t)(edi));
-        xi_st8(self + (83), (uint8_t)((uint8_t)((uint8_t)t4 + 1u)));
-        eax = (t4 & 0xffffff00u) | (uint8_t)((uint8_t)t4 + 1u);
+        self->f_58 = edi;
+        self->f_53 = (uint8_t)((uint8_t)(((uint8_t)t4) + 1u));
+        eax = (t4 & 0xffffff00u) | ((uint8_t)(((uint8_t)t4) + 1u));
         edx = t5;
     }
-    if (xi_ld8(self + (83)) == 0u)
+    if (self->f_53 == 0u)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(self + (83));
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_53;
     }
     else
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(self + (83));
-        *out_eax = eax;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_53;
+        *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = (uint32_t)(uintptr_t)((CTkPersonaMainSubB_OnCalc_step_SetItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edi, edx, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+        t6 = ((XI_AT(-12) CTkPersonaMainSubB_OnCalc_step_SetItem((struct o_10149490_0 *)self, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }
-    if (xi_ld8(self + (80)) != 0u)
+    if (self->f_50 != 0u)
     {
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-    t10 = (uint32_t)(uintptr_t)(CTkPersonaMainSubB_wraps_GetCurPos_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u)));
+        t10 = CTkPersonaMainSubB_wraps_GetCurPos_a((struct o_10149070_0 *)self);
         t11 = (*out_edx);
         edx = t11;
         edi = t10;
@@ -88,48 +102,45 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     else
     {
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));
+        t8 = (uint32_t)YkWndList_GetCurPos((struct o_101f7100_0 *)self, (*out_eax), (uintptr_t)self, (*out_edx), &reg_ecx);
         t9 = (*out_edx);
         edx = t9;
         edi = t8 + 1u;
     }
-    xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))) + (42), (uint16_t)(0xcu));
+    ((struct o_10142170_v36 *)g_106636a0)->f_2a_2 = (uint16_t)0xcu;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t12 = CTkPersonaMainSubB_OnCalc_step_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), edi, 0u, 0u, edi, edx, 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = CTkPersonaMainSubB_OnCalc_step_reset_thunk_a(-16, (uintptr_t)g_106218fc, edi, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_edx);
     t13 = (*out_edx);
     *out_edx = t13;
-    (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t12, t12, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XI_AT(-16) CTkPersonaMainSubB_OnCalc_shared_step((struct o_101ec330_0 *)g_106636a0, t12, out_edx));
     t14 = (*out_edx);
-    t15 = (XI_GLOBAL(uint32_t, 0x106636a0u));
-    xi_st32(XI_PTR(unsigned char *, t15) + (48), (uint32_t)(0x10149650u));
-    xi_st32(XI_PTR(unsigned char *, t15) + (56), (uint32_t)(edi));
-    if ((XI_GLOBAL(uint32_t, 0x1057841cu)) == 0u)
+    t15 = g_106636a0;
+    ((struct o_10142170_v36 *)t15)->f_30 = (uintptr_t)c_10149650;
+    ((struct o_10142170_v36 *)t15)->f_38 = edi;
+    if (g_1057841c == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x1057841cu));
+        eax = g_1057841c;
         edx = t14;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x1057841cu));
+        eax = g_1057841c;
         edx = t14;
-        if (xi_ld8(self + (80)) != 0u)
+        if (self->f_50 != 0u)
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(self + (80));
+            eax = ((uint32_t)eax & 0xffffff00u) | self->f_50;
         }
         else
         {
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x8u;
-    t16 = (uint32_t)(uintptr_t)(CTkPersonaMainSubB_wraps_GetCurPos_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u)));
+            t16 = CTkPersonaMainSubB_wraps_GetCurPos_a((struct o_10149070_0 *)self);
             t17 = (*out_edx);
             *out_edx = t17;
-    t18 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));
+            t18 = (uint32_t)YkWndList_GetCurPos((struct o_101f7100_0 *)self, (*out_eax), (uintptr_t)self, (*out_edx), &reg_ecx);
             t19 = (*out_edx);
-            t20 = (XI_GLOBAL(uint32_t, 0x1057841cu));
-            xi_st32(XI_PTR(unsigned char *, t20) + (20), (uint32_t)(t18 + 1u));
-            xi_st32(XI_PTR(unsigned char *, t20) + (24), (uint32_t)(t16));
+            t20 = g_1057841c;
+            ((struct o_10146c60_v112 *)t20)->f_14 = (uint32_t)(t18 + 1u);
+            ((struct o_10146c60_v112 *)t20)->f_18 = t16;
             eax = t18 + 1u;
             edx = t19;
         }
@@ -137,3 +148,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return eax;
 }
+
+#undef CTkPersonaMainSubB_OnCalc_step_reset_thunk_a
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPersonaMainSubB_OnCalc(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkPersonaMainSubB_OnCalc((struct o_10149690_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

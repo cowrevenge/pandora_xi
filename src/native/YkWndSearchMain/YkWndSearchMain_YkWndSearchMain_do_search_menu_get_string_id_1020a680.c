@@ -14,7 +14,7 @@ uintptr_t YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id(uintptr_t
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_100e4ca0_v313 *t4;
+    struct o_1002d9a0_2 *t4;
     uintptr_t t5;
     uintptr_t t6;
     *out_ecx = self;
@@ -33,7 +33,7 @@ uintptr_t YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id(uintptr_t
 L_1020a697:;
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = (search_menu_get_string_id(edx, &pnx_callee_eax), ((struct o_100e4ca0_v313 *)pnx_callee_eax));
+    t4 = (search_menu_get_string_id(edx, &pnx_callee_eax), ((struct o_1002d9a0_2 *)pnx_callee_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0)
@@ -46,12 +46,12 @@ L_1020a697:;
     eax = (uintptr_t)t4;
     ecx = t5;
     edx = t6;
-    if (((struct o_100e4ca0_v313 *)eax)->f_0_2 == 0u)
+    if (((struct o_1002d9a0_2 *)eax)->f_0 == 0u)
     {
-        ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_100e4ca0_v313 *)eax)->f_0_2;
+        ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_1002d9a0_2 *)eax)->f_0;
         goto L_1020a6c2;
     }
-    ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_100e4ca0_v313 *)eax)->f_0_2;
+    ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_1002d9a0_2 *)eax)->f_0;
 L_1020a6ac:;
     if ((uint16_t)((uint32_t)ecx) == arg1)
     {

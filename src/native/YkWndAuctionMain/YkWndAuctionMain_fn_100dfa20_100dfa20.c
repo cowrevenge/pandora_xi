@@ -6,17 +6,41 @@
 
 void YkWndAuctionMain_fn_100dfa20(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    struct o_10098010_v11 *iVar1;
-    iVar1 = ((struct o_10098010_v11 *)send_0x04E_auc(5u, 0u, &pnx_callee_ecx));
-    if (iVar1 == 0)
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    *out_ecx = self;
+    *out_edx = in_edx;
+    t1 = send_0x04E_auc(5u, 0u, out_ecx);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (eax == 0)
     {
-        *out_eax = 0;
+        goto L_100dfa3c;
+    }
+    *out_eax = eax;
+    t4 = RecvClose(eax, 0u, out_ecx, out_edx);
+    eax = t4;
+    {
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | 1u;
         return;
     }
-    *out_eax = (RecvClose(iVar1, 0, &pnx_callee_ecx, out_edx), 0u);
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
-    return;
+L_100dfa3c:;
+    {
+        *out_eax = (uint32_t)eax & 0xffffff00u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

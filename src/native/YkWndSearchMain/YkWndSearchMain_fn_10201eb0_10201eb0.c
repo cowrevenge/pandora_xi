@@ -5,11 +5,11 @@
 uintptr_t YkWndSearchMain_fn_10201eb0(uintptr_t param)
 {
     uintptr_t eax = param;
-    if (((uint8_t)((struct o_10201eb0_0 *)param)->f_7a_1) == 0u)
+    if (((uint8_t)((struct o_10201eb0_0 *)param)->f_7a) == 0u)
     {
         return (uint32_t)eax & 0xFFFFFF00u;
     }
-    if (((uint16_t)((struct o_10201eb0_0 *)param)->f_1c_2) < 0x700u)
+    if (((uint16_t)((struct o_10201eb0_0 *)param)->f_1c) < 0x700u)
     {
         return (uint32_t)eax & 0xFFFFFF00u;
     }

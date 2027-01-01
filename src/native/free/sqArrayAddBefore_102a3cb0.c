@@ -30,21 +30,32 @@ extern void sqArrayInsert(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_
 uint32_t sqArrayAddBefore(void *self, struct o_102a3c50_2 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#else
+    struct o_100013c0_t3 l_1c;
+    struct o_10010020_4 l_14;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqArrayAddAfter_shared_step((struct o_102a3b00_0 *)arg1, arg2, out_eax, out_ecx), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t1 = (sqArrayAddAfter_shared_step((struct o_102a3b00_0 *)arg1, arg2, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+    }
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (t1 != 0xffffffffu)
@@ -54,32 +65,42 @@ uint32_t sqArrayAddBefore(void *self, struct o_102a3c50_2 *arg1, uint32_t arg2, 
         esi = t1;
         goto L_102a3cf4;
     }
-    eax = t1;
+    eax = (uint32_t)t1;
     ecx = t2;
     edx = t3;
     esi = t1;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = sq_debug_printf(-28, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_14.f_0 = (uintptr_t)(&g_103bd72c);
+        t4 = sq_debug_printf(-28, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_edx = t6;
-    sq_debug_printf(-36, (uintptr_t)(&g_103bd858), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bd858));
+    {
+        l_1c.f_0 = arg2;
+        sq_debug_printf(-36, (uintptr_t)(&g_103bd858), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bd858));
+    }
     t7 = (*out_edx);
     *out_edx = t7;
-    return esi;
+    return (uint32_t)esi;
 L_102a3cf4:;
     *out_edx = edx;
-    (sqArrayInsert(-28, (uintptr_t)arg1, esi, arg3, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
-    t8 = (uint32_t)(*out_edx);
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        (sqArrayInsert(-28, (uintptr_t)arg1, esi, arg3, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
+    t8 = (*out_edx);
     *out_edx = t8;
-    return esi;
-    return eax;
+    return (uint32_t)esi;
 }
 
 #undef sq_debug_printf
 #undef sqArrayInsert
+#undef l_14
+#undef l_1c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqArrayAddBefore(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) sqArrayAddBefore((void *)(uintptr_t)(a0), (struct o_102a3c50_2 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

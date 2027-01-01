@@ -3,47 +3,47 @@
 #include "c_D3DXMatrixInverse_102d745b.h"
 #include "free_finite_10314508_10314508.h"
 
-uintptr_t c_D3DXMatrixInverse(uint32_t pnx_entry, struct o_10028170_0 *arg1, float *arg2, uint32_t in_edx, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t c_D3DXMatrixInverse(uint32_t pnx_entry, struct o_10028170_0 *arg1, struct o_10014390_v713 *arg2, uint32_t in_edx, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_60 (*(double *)(uintptr_t)(xi_my + (-96)))
-#define l_58 (*(float *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(float *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(float *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(float *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(float *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(float *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(float *)(uintptr_t)(xi_my + (-64)))
-#define l_38 (*(float *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(float *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(float *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(float *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(float *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(float *)(uintptr_t)(xi_my + (-36)))
-#define l_14 (*(float *)(uintptr_t)(xi_my + (-20)))
-#define l_c (*(float *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_58 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-64)))
+#define l_38 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-36)))
+#define l_14 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-20)))
+#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     double l_60;
-    float l_58;
-    float l_54;
-    float l_50;
-    float l_4c;
-    float l_48;
-    float l_44;
-    float l_40;
-    float l_38;
-    float l_34;
-    float l_30;
-    float l_2c;
-    float l_28;
-    float l_24;
-    float l_14;
-    float l_c;
-    float l_8;
-    uint32_t l_4;
+    struct o_10014390_v713 l_58;
+    struct o_10014390_v713 l_54;
+    struct o_10014390_v713 l_50;
+    struct o_10014390_v713 l_4c;
+    struct o_10014390_v713 l_48;
+    struct o_10014390_v713 l_44;
+    struct o_10014390_v713 l_40;
+    struct o_10014390_v713 l_38;
+    struct o_10014390_v713 l_34;
+    struct o_10014390_v713 l_30;
+    struct o_10014390_v713 l_2c;
+    struct o_10014390_v713 l_28;
+    struct o_10014390_v713 l_24;
+    struct o_10014390_v713 l_14;
+    struct o_10014390_v713 l_c;
+    struct o_10014390_v713 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     double d10;
     double d12;
@@ -129,117 +129,117 @@ uintptr_t c_D3DXMatrixInverse(uint32_t pnx_entry, struct o_10028170_0 *arg1, flo
         case 1:
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
-            loc_58_f = l_58;
-            loc_54_f = l_54;
-            loc_50_f = l_50;
-            loc_4c_f = l_4c;
-            loc_48_f = l_48;
-            loc_44_f = l_44;
-            loc_40_f = l_40;
-            loc_38_f = l_38;
-            loc_34_f = l_34;
-            loc_30_f = l_30;
-            loc_2c_f = l_2c;
-            loc_28_f = l_28;
-            loc_24_f = l_24;
-            loc_14_f = l_14;
-            loc_c_f = l_c;
-            loc_8_f = l_8;
+            loc_58_f = l_58.f_0;
+            loc_54_f = l_54.f_0;
+            loc_50_f = l_50.f_0;
+            loc_4c_f = l_4c.f_0;
+            loc_48_f = l_48.f_0;
+            loc_44_f = l_44.f_0;
+            loc_40_f = l_40.f_0;
+            loc_38_f = l_38.f_0;
+            loc_34_f = l_34.f_0;
+            loc_30_f = l_30.f_0;
+            loc_2c_f = l_2c.f_0;
+            loc_28_f = l_28.f_0;
+            loc_24_f = l_24.f_0;
+            loc_14_f = l_14.f_0;
+            loc_c_f = l_c.f_0;
+            loc_8_f = l_8.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-            *out_ebp = l_4;
+            *out_ebp = l_4.f_0;
             goto E_102d773b;
         case 2:
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
-            loc_58_f = l_58;
-            loc_54_f = l_54;
-            loc_50_f = l_50;
-            loc_4c_f = l_4c;
-            loc_48_f = l_48;
-            loc_44_f = l_44;
-            loc_40_f = l_40;
-            loc_38_f = l_38;
-            loc_34_f = l_34;
-            loc_30_f = l_30;
-            loc_2c_f = l_2c;
-            loc_28_f = l_28;
-            loc_24_f = l_24;
-            loc_14_f = l_14;
-            loc_c_f = l_c;
-            loc_8_f = l_8;
+            loc_58_f = l_58.f_0;
+            loc_54_f = l_54.f_0;
+            loc_50_f = l_50.f_0;
+            loc_4c_f = l_4c.f_0;
+            loc_48_f = l_48.f_0;
+            loc_44_f = l_44.f_0;
+            loc_40_f = l_40.f_0;
+            loc_38_f = l_38.f_0;
+            loc_34_f = l_34.f_0;
+            loc_30_f = l_30.f_0;
+            loc_2c_f = l_2c.f_0;
+            loc_28_f = l_28.f_0;
+            loc_24_f = l_24.f_0;
+            loc_14_f = l_14.f_0;
+            loc_c_f = l_c.f_0;
+            loc_8_f = l_8.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-            *out_ebp = l_4;
+            *out_ebp = l_4.f_0;
             goto E_102d773d;
         case 3:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             loc_60_d = l_60;
-            loc_58_f = l_58;
-            loc_54_f = l_54;
-            loc_50_f = l_50;
-            loc_4c_f = l_4c;
-            loc_48_f = l_48;
-            loc_44_f = l_44;
-            loc_40_f = l_40;
-            loc_38_f = l_38;
-            loc_34_f = l_34;
-            loc_30_f = l_30;
-            loc_2c_f = l_2c;
-            loc_28_f = l_28;
-            loc_24_f = l_24;
-            loc_14_f = l_14;
-            loc_c_f = l_c;
-            loc_8_f = l_8;
-            *out_ebp = l_4;
+            loc_58_f = l_58.f_0;
+            loc_54_f = l_54.f_0;
+            loc_50_f = l_50.f_0;
+            loc_4c_f = l_4c.f_0;
+            loc_48_f = l_48.f_0;
+            loc_44_f = l_44.f_0;
+            loc_40_f = l_40.f_0;
+            loc_38_f = l_38.f_0;
+            loc_34_f = l_34.f_0;
+            loc_30_f = l_30.f_0;
+            loc_2c_f = l_2c.f_0;
+            loc_28_f = l_28.f_0;
+            loc_24_f = l_24.f_0;
+            loc_14_f = l_14.f_0;
+            loc_c_f = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102d7753;
         case 4:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             loc_60_d = l_60;
-            loc_58_f = l_58;
-            loc_54_f = l_54;
-            loc_50_f = l_50;
-            loc_4c_f = l_4c;
-            loc_48_f = l_48;
-            loc_44_f = l_44;
-            loc_40_f = l_40;
-            loc_38_f = l_38;
-            loc_34_f = l_34;
-            loc_30_f = l_30;
-            loc_2c_f = l_2c;
-            loc_28_f = l_28;
-            loc_24_f = l_24;
-            loc_14_f = l_14;
-            loc_c_f = l_c;
-            loc_8_f = l_8;
-            *out_ebp = l_4;
+            loc_58_f = l_58.f_0;
+            loc_54_f = l_54.f_0;
+            loc_50_f = l_50.f_0;
+            loc_4c_f = l_4c.f_0;
+            loc_48_f = l_48.f_0;
+            loc_44_f = l_44.f_0;
+            loc_40_f = l_40.f_0;
+            loc_38_f = l_38.f_0;
+            loc_34_f = l_34.f_0;
+            loc_30_f = l_30.f_0;
+            loc_2c_f = l_2c.f_0;
+            loc_28_f = l_28.f_0;
+            loc_24_f = l_24.f_0;
+            loc_14_f = l_14.f_0;
+            loc_c_f = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102d775d;
         case 5:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             loc_60_d = l_60;
-            loc_58_f = l_58;
-            loc_54_f = l_54;
-            loc_50_f = l_50;
-            loc_4c_f = l_4c;
-            loc_48_f = l_48;
-            loc_44_f = l_44;
-            loc_40_f = l_40;
-            loc_38_f = l_38;
-            loc_34_f = l_34;
-            loc_30_f = l_30;
-            loc_2c_f = l_2c;
-            loc_28_f = l_28;
-            loc_24_f = l_24;
-            loc_14_f = l_14;
-            loc_c_f = l_c;
-            loc_8_f = l_8;
-            *out_ebp = l_4;
+            loc_58_f = l_58.f_0;
+            loc_54_f = l_54.f_0;
+            loc_50_f = l_50.f_0;
+            loc_4c_f = l_4c.f_0;
+            loc_48_f = l_48.f_0;
+            loc_44_f = l_44.f_0;
+            loc_40_f = l_40.f_0;
+            loc_38_f = l_38.f_0;
+            loc_34_f = l_34.f_0;
+            loc_30_f = l_30.f_0;
+            loc_2c_f = l_2c.f_0;
+            loc_28_f = l_28.f_0;
+            loc_24_f = l_24.f_0;
+            loc_14_f = l_14.f_0;
+            loc_c_f = l_c.f_0;
+            loc_8_f = l_8.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102d77e4;
         default:
             break;
@@ -367,7 +367,7 @@ E_102d745b:;
         loc_40_f = d32;
         x0 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, d48 * cow_bits2f(t39)), xi_fr(pnx_fcw, d49 * cow_bits2f(t37)))), xi_fr(pnx_fcw, d50 * cow_bits2f(t36)))), xi_fr(pnx_fcw, d51 * cow_bits2f(t41))));
     E_102d773b:;
-        *arg2 = (float)((float)x0);
+        arg2->f_0 = (float)((float)x0);
     }
 E_102d773d:;
     d55 = (double)((float)xi_fr(pnx_fcw, 1.0 / x0));
@@ -427,4 +427,4 @@ E_102d77e4:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXMatrixInverse(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a4) c_D3DXMatrixInverse(((a0) == 0x102d773bu ? 1u : (a0) == 0x102d773du ? 2u : (a0) == 0x102d7753u ? 3u : (a0) == 0x102d775du ? 4u : (a0) == 0x102d77e4u ? 5u : 0u), (struct o_10028170_0 *)(uintptr_t)(a1), (float *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))
+#define c_D3DXMatrixInverse(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a4) c_D3DXMatrixInverse(((a0) == 0x102d773bu ? 1u : (a0) == 0x102d773du ? 2u : (a0) == 0x102d7753u ? 3u : (a0) == 0x102d775du ? 4u : (a0) == 0x102d77e4u ? 5u : 0u), (struct o_10028170_0 *)(uintptr_t)(a1), (struct o_10014390_v713 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

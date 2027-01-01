@@ -7,7 +7,7 @@ void FFPMsg_global_state_small(uintptr_t *out_eax)
     *out_eax = g_104df908;
     if (g_104df908 != 0)
     {
-        ((struct o_100f7020_v1 *)g_104df908)->f_e = (uint16_t)0;
+        ((struct o_100f6ef0_v0 *)g_104df908)->f_e = (uint16_t)0;
     }
     return;
 }

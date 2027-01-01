@@ -53,7 +53,7 @@ L_100d80cb:;
     ((struct o_100d80b0_v28 *)eax)->f_3 = (uint8_t)((uint8_t)((uint32_t)ecx));
     ((struct o_100d80b0_v28 *)eax)->f_44 = arg1;
     ((struct o_100d80b0_v28 *)eax)->f_48 = arg2;
-    ((uint32_t)fn_10312090((uintptr_t)(&((struct o_100d80b0_v28 *)eax)->p_4), arg3, 0x40u, (uintptr_t)(&((struct o_100d80b0_v28 *)eax)->p_4), (*out_edx), out_edx));
+    fn_10312090((uintptr_t)(&((struct o_100d80b0_v28 *)eax)->p_4), arg3, 0x40u, (uintptr_t)(&((struct o_100d80b0_v28 *)eax)->p_4), (*out_edx), out_edx);
     t3 = ((struct o_100d7f60_v6 *)g_1048b6b4)->f_12c8 + 1u;
     t4 = g_1048b6b4;
     ((struct o_100d7f60_v6 *)t4)->f_12c8 = t3;

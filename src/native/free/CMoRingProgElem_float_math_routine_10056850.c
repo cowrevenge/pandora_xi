@@ -14,7 +14,7 @@ uintptr_t CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struc
     double d7;
     double d8;
     double d9;
-    uintptr_t eax = 0u;
+    uintptr_t eax;
     uintptr_t ebp;
     uintptr_t ecx;
     uintptr_t edx;
@@ -46,8 +46,7 @@ uintptr_t CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struc
             {
                 eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
                 d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10056850_v7 *)ecx)->f_c) / ((double)((struct o_10056850_v7 *)ecx)->f_8)) * ((double)g_1032a378));
-                float arg_0x10_f;
-                arg_0x10_f = (float)(d3);
+                arg_0x10 = xi_as_u32((float)((float)d3));
                 if (((int32_t)arg2) > 0)
                 {
                     edx = arg1 + 4u;
@@ -66,7 +65,7 @@ uintptr_t CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struc
                     {
                         eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(d6, d7, (*pnx_top), 1u, in_fswx));
                         x0 = d6;
-                        d8 = xi_fr(pnx_fcw, ((double)((struct o_10056850_v20 *)edx)->f_0) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10056850_v7 *)ecx)->f_8) - x0) / ((double)((struct o_10056850_v7 *)ecx)->f_8)) * ((double)g_1032b7b8)))) * ((double)arg_0x10_f)));
+                        d8 = xi_fr(pnx_fcw, ((double)((struct o_10056850_v20 *)edx)->f_0) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10056850_v7 *)ecx)->f_8) - x0) / ((double)((struct o_10056850_v7 *)ecx)->f_8)) * ((double)g_1032b7b8)))) * ((double)xi_as_f32((uint32_t)arg_0x10))));
                         ((struct o_10056850_v20 *)edx)->f_0 = (float)((float)d8);
                     }
                     if (esi != 1u)
@@ -81,7 +80,7 @@ uintptr_t CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struc
             d9 = xi_fr(pnx_fcw, ((double)((struct o_10056850_v7 *)ecx)->f_c) - ((double)g_1032b7b4));
             ((struct o_10056850_v7 *)ecx)->f_c = (float)((float)d9);
             t10 = g_1047bfa8;
-            d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10040220_v651 *)g_1047bfa8)->f_eb0) * ((double)g_1032b7b4)) + ((double)((struct o_10056850_v7 *)ecx)->f_8));
+            d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10040220_v657 *)g_1047bfa8)->f_eb0) * ((double)g_1032b7b4)) + ((double)((struct o_10056850_v7 *)ecx)->f_8));
             ((struct o_10056850_v7 *)ecx)->f_8 = (float)((float)d11);
             eax = t10;
             ecx = (uintptr_t)((((struct o_10056850_v7 *)ecx) + (1)));

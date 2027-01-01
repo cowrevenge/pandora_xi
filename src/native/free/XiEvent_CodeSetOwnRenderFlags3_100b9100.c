@@ -5,9 +5,9 @@
 void XiEvent_CodeSetOwnRenderFlags3(struct o_100b3540_0 *param_1)
 {
     uintptr_t puVar1;
-    if (g_10480af0[(int32_t)((uint32_t)param_1->f_2_2)] != 0)
+    if (g_10480af0.a_0[(int32_t)((uint32_t)param_1->f_2_2)] != 0)
     {
-        puVar1 = g_10480af0[(int32_t)((uint32_t)param_1->f_2_2)] + 300;
+        puVar1 = g_10480af0.a_0[(int32_t)((uint32_t)param_1->f_2_2)] + 300;
         *((uintptr_t *)puVar1) = (uint32_t)((uint32_t)(*((uintptr_t *)puVar1)) | 1);
     }
     param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 1);

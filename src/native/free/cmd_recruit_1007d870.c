@@ -1,16 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007d870 */
 #define XI_TYPED
 #include "cmd_recruit_1007d870.h"
+#include "cmd_recruit_get_global_helper_102031c0.h"
 #include "gcConfSet2_100e46a0.h"
 #include "gcConfSet_100e4520.h"
 
-/* not converted yet: cmd_recruit_get_global_helper */
-#ifdef XI_JUDGE32
-#include "cmd_recruit_get_global_helper_102031c0.h"
-#define cmd_recruit_get_global_helper(a0) (cmd_recruit_get_global_helper)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void cmd_recruit_get_global_helper(uintptr_t *);
-#endif
 uint32_t cmd_recruit(uint32_t arg3, uint32_t in_df, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
@@ -33,15 +27,15 @@ uint32_t cmd_recruit(uint32_t arg3, uint32_t in_df, uint32_t in_eax, uintptr_t i
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     uint32_t zf;
-    if (((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0 == 0)
+    if (g_106643a8 == 0)
     {
-        ecx = ((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0;
+        ecx = g_106643a8;
         edx = in_edx;
         goto L_1007d885;
     }
-    ecx = ((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0;
+    ecx = g_106643a8;
     *out_ecx = ecx;
     *out_edx = in_edx;
     t1 = (cmd_recruit_get_global_helper(&pnx_callee_eax), pnx_callee_eax);
@@ -73,7 +67,7 @@ L_1007d89d:;
     *out_edx = edx;
     return arg3;
 L_1007d8a4:;
-    t6 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
+    t6 = ((struct o_10078260_v92 *)g_103551e0)->f_4;
     esi = t6;
     edi = (uintptr_t)(&g_10357d7c);
     ecx = 3u;
@@ -168,7 +162,7 @@ L_1007d8d5:;
         goto L_1007d89d;
     }
     *out_edx = edx;
-    t9 = gcConfSet2(0xbu, eax, &pnx_callee_eax, out_ecx);
+    t9 = (uint32_t)gcConfSet2(0xbu, eax, &pnx_callee_eax, out_ecx);
     t10 = (*out_edx);
     if (((uint8_t)t9) == 1u)
     {
@@ -181,8 +175,6 @@ L_1007d8ff:;
     return -arg3;
     return (uint32_t)eax;
 }
-
-#undef cmd_recruit_get_global_helper
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define cmd_recruit(a0, a1, a2, a3, a4, a5, a6) cmd_recruit((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

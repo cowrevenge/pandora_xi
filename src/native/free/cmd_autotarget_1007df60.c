@@ -16,35 +16,37 @@
 extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define system_message_show_formatted(sp, ...) (system_message_show_formatted)(__VA_ARGS__)
 #endif
-uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_68 (*(uintptr_t *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(uint32_t *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
+#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10077ed0_v105 *)(uintptr_t)(xi_my + (-84)))
 #else
-    uintptr_t l_68;
-    uint32_t l_64;
-    uintptr_t l_60;
-    uint32_t l_5c;
-    uint32_t l_58;
-    struct o_10077ed0_v111 l_54;
+    struct o_10010020_4 l_68;
+    struct o_100013c0_t3 l_64;
+    struct o_10010020_4 l_60;
+    struct o_100013c0_t3 l_5c;
+    struct o_100013c0_t3 l_58;
+    struct o_10077ed0_v105 l_54;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ebp = in_ebp;
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi = in_esi;
+    uintptr_t esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -72,10 +74,10 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007df7a;
         case 2:
             eax = in_eax;
@@ -87,10 +89,10 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007df87;
         case 3:
             eax = in_eax;
@@ -102,10 +104,10 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007dfa9;
         case 4:
             eax = in_eax;
@@ -119,10 +121,10 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007dfcb;
         case 5:
             ecx = (*out_ecx);
@@ -135,10 +137,10 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007dfe6;
         case 6:
             eax = in_eax;
@@ -152,10 +154,10 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007dfeb;
         case 7:
             eax = in_eax;
@@ -169,10 +171,10 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007dfef;
         case 8:
             eax = in_eax;
@@ -186,10 +188,10 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007e022;
         case 9:
             ecx = (*out_ecx);
@@ -202,10 +204,10 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007e034;
         case 10:
             eax = in_eax;
@@ -219,10 +221,10 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007e039;
         case 11:
             eax = in_eax;
@@ -236,10 +238,10 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007e03d;
         case 12:
             eax = in_eax;
@@ -253,18 +255,17 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_5c;
-            in_esi = l_58;
-            *out_edi = l_5c;
-            *out_esi = l_58;
+            in_edi = l_5c.f_0;
+            in_esi = l_58.f_0;
+            *out_edi = l_5c.f_0;
+            *out_esi = l_58.f_0;
             goto E_1007e071;
         default:
             break;
     }
-E_1007df60:;
-    l_58 = in_esi;
-    l_5c = in_edi;
-    l_60 = 5u;
+    l_58.f_0 = in_esi;
+    l_5c.f_0 = in_edi;
+    l_60.f_0 = 5u;
     *out_edx = in_edx;
     t1 = gcConfFlagGet(5u);
     t2 = (*out_edx);
@@ -285,14 +286,17 @@ E_1007df87:;
     ecx = 0x15u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
     *((uint16_t *)&l_54.p_8) = (uint16_t)0x7fu;
-    l_60 = (uintptr_t)(&l_54);
+    l_60.f_0 = (uintptr_t)(&l_54);
     *out_edx = edx;
-    system_message_show_formatted(-100, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    {
+        pnx_callee_eax = reg_eax;
+        system_message_show_formatted(-100, 0x0u, (uintptr_t)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
     t3 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -305,14 +309,17 @@ E_1007dfa9:;
     ecx = 0x15u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
     *((uint16_t *)&l_54.p_8) = (uint16_t)0x80u;
-    l_60 = (uintptr_t)(&l_54);
+    l_60.f_0 = (uintptr_t)(&l_54);
     *out_edx = edx;
-    system_message_show_formatted(-100, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    {
+        pnx_callee_eax = reg_eax;
+        system_message_show_formatted(-100, 0x0u, (uintptr_t)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
     t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -320,7 +327,7 @@ E_1007dfa9:;
     return arg3;
 L_1007dfcb:;
 E_1007dfcb:;
-    t5 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
+    t5 = ((struct o_10078260_v92 *)g_103551e0)->f_4;
     esi = t5;
     edi = (uintptr_t)(&g_10357d7c);
     ecx = 3u;
@@ -368,8 +375,8 @@ E_1007dfeb:;
         goto L_1007e022;
     }
 E_1007dfef:;
-    l_60 = eax;
-    l_64 = 5u;
+    l_60.f_0 = eax;
+    l_64.f_0 = 5u;
     *out_edx = edx;
     gcConfSet2(5u, eax, &pnx_callee_eax, out_ecx);
     t6 = (*out_edx);
@@ -378,14 +385,17 @@ E_1007dfef:;
     ecx = 0x15u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
     *((uint16_t *)&l_54.p_8) = (uint16_t)0x7fu;
-    l_68 = (uintptr_t)(&l_54);
+    l_68.f_0 = (uintptr_t)(&l_54);
     *out_edx = t6;
-    system_message_show_formatted(-108, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    {
+        pnx_callee_eax = reg_eax;
+        system_message_show_formatted(-108, 0x0u, (uintptr_t)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
     t7 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -438,8 +448,8 @@ E_1007e039:;
         goto L_1007e071;
     }
 E_1007e03d:;
-    l_60 = 1u;
-    l_64 = 5u;
+    l_60.f_0 = 1u;
+    l_64.f_0 = 5u;
     *out_edx = edx;
     gcConfSet2(5u, 1u, &pnx_callee_eax, out_ecx);
     t8 = (*out_edx);
@@ -448,14 +458,17 @@ E_1007e03d:;
     ecx = 0x15u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
     *((uint16_t *)&l_54.p_8) = (uint16_t)0x80u;
-    l_68 = (uintptr_t)(&l_54);
+    l_68.f_0 = (uintptr_t)(&l_54);
     *out_edx = t8;
-    system_message_show_formatted(-108, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    {
+        pnx_callee_eax = reg_eax;
+        system_message_show_formatted(-108, 0x0u, (uintptr_t)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
     t9 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -467,7 +480,6 @@ E_1007e071:;
     *out_edi = in_edi;
     *out_edx = edx;
     return -arg3;
-    return (uint32_t)eax;
 }
 
 #undef system_message_show_formatted
@@ -479,4 +491,4 @@ E_1007e071:;
 #undef l_68
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_autotarget(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a16) cmd_autotarget(((a0) == 0x1007df7au ? 1u : (a0) == 0x1007df87u ? 2u : (a0) == 0x1007dfa9u ? 3u : (a0) == 0x1007dfcbu ? 4u : (a0) == 0x1007dfe6u ? 5u : (a0) == 0x1007dfebu ? 6u : (a0) == 0x1007dfefu ? 7u : (a0) == 0x1007e022u ? 8u : (a0) == 0x1007e034u ? 9u : (a0) == 0x1007e039u ? 10u : (a0) == 0x1007e03du ? 11u : (a0) == 0x1007e071u ? 12u : 0u), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define cmd_autotarget(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a16) cmd_autotarget(((a0) == 0x1007df7au ? 1u : (a0) == 0x1007df87u ? 2u : (a0) == 0x1007dfa9u ? 3u : (a0) == 0x1007dfcbu ? 4u : (a0) == 0x1007dfe6u ? 5u : (a0) == 0x1007dfebu ? 6u : (a0) == 0x1007dfefu ? 7u : (a0) == 0x1007e022u ? 8u : (a0) == 0x1007e034u ? 9u : (a0) == 0x1007e039u ? 10u : (a0) == 0x1007e03du ? 11u : (a0) == 0x1007e071u ? 12u : 0u), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

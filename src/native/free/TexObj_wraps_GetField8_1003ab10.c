@@ -9,8 +9,8 @@ void TexObj_wraps_GetField8(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *ou
     uintptr_t iVar1;
     uintptr_t piVar2;
     TexMgr_GetField8((*out_ecx), &pnx_callee_eax);
-    piVar2 = (uintptr_t)((struct o_100399d0_v9 **)pnx_callee_eax);
-    iVar1 = (uintptr_t)(*((struct o_100399d0_v9 **)piVar2));
+    piVar2 = (uintptr_t)((struct o_100399d0_v10 **)pnx_callee_eax);
+    iVar1 = (uintptr_t)(*((struct o_100399d0_v10 **)piVar2));
     while (1)
     {
         if (((struct o_1003ab10_v4 *)iVar1) == 0)

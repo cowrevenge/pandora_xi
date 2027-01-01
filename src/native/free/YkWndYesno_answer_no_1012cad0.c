@@ -4,7 +4,7 @@
 
 void YkWndYesno_answer_no(struct o_1012cad0_0 *param_1)
 {
-    param_1->f_24 = (uint8_t)0;
+    param_1->f_24_1 = (uint8_t)0;
     param_1->f_1c = param_1->f_18;
     param_1->f_20 = 0;
     return;

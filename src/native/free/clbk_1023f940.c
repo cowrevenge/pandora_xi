@@ -7,10 +7,10 @@ uintptr_t clbk(uint32_t arg1, struct o_1023f940_1 *arg3, uint32_t in_edx, uintpt
     XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10001cc0_1 *t1;
+    struct o_100013c0_v172 *t1;
     uintptr_t t2;
     uint32_t t3;
-    struct o_10001cc0_1 *t4;
+    struct o_100013c0_v172 *t4;
     uintptr_t t5;
     uintptr_t t6;
     if (arg3->f_24 != 0u)
@@ -38,8 +38,7 @@ uintptr_t clbk(uint32_t arg1, struct o_1023f940_1 *arg3, uint32_t in_edx, uintpt
     *out_eax = (uintptr_t)arg3->f_0;
     *out_edx = in_edx;
     t1 = arg3->f_0;
-    XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)5u, (uintptr_t)3u);
-    t2 = (uint32_t)(*out_eax);
+    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)5u, (uintptr_t)3u);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return t2;
@@ -47,8 +46,7 @@ L_1023f964:;
     *out_eax = arg1;
     *out_edx = (uintptr_t)arg3->f_0;
     t4 = arg3->f_0;
-    XI_CALL_AT(0, (uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)5u, (uintptr_t)2u);
-    t5 = (uint32_t)(*out_eax);
+    t5 = XI_CALL_AT(0, (uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)5u, (uintptr_t)2u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

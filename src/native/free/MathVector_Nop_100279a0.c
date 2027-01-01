@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100279a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100279a0 */
+#define XI_TYPED
 #include "MathVector_Nop_100279a0.h"
 
-void MathVector_Nop()
+uintptr_t MathVector_Nop(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    return;
-/* COW_LIFTED END */
+    uintptr_t in_eax = 0u;
+    return in_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MathVector_Nop() ((uint32_t)(uintptr_t)MathVector_Nop())

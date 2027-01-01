@@ -4,8 +4,7 @@
 
 void free_ShrMan_1032363e(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t arg_0x8)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t ebx;
+    uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -20,11 +19,12 @@ uint32_t ebx;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
+
     t1 = xi_divs(arg_0x8, 0x20u);
     t2 = xi_mods(arg_0x8, 0x20u);
     t3 = xi_divs(arg_0x8, 0x20u);
     t4 = xi_mods(arg_0x8, 0x20u);
-    arg_0x8 = (uint32_t)(0u);
+    arg_0x8 = 0u;
     edx = t4;
     ebx = 0x20u - t4;
     esi = ~(0xffffffffu << (t4 & 0x1fu));
@@ -32,11 +32,11 @@ uint32_t ebx;
     loc_8 = 3u;
     loc_10 = t1;
 L_10323674: ;
-    t5 = xi_ld32(XI_PTR(unsigned char *, edi) + (0)) & esi;
-    t6 = xi_ld32(XI_PTR(unsigned char *, edi) + (0)) >> (edx & 0x1fu) | arg_0x8;
-    xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t6));
+    t5 = xi_ld32(XI_PTR(unsigned char *, edi)) & esi;
+    t6 = xi_ld32(XI_PTR(unsigned char *, edi)) >> (edx & 0x1fu) | arg_0x8;
+    xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(t6));
     t7 = t5 << (ebx & 0x1fu);
-    arg_0x8 = (uint32_t)(t7);
+    arg_0x8 = t7;
     if (loc_8 != 1u)
     {
         edi = edi + 4u;

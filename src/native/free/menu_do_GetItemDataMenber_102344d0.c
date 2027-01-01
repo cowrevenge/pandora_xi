@@ -26,14 +26,14 @@ uintptr_t menu_do_GetItemDataMenber(uintptr_t self, struct o_1022f5c0_1 *arg1, u
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax = 0u;
-    struct o_1022f3d0_v71 *ecx;
+    struct o_1022f540_v10 *ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_102342c0_v26 *t4;
+    struct o_102342c0_v28 *t4;
     uintptr_t t5;
-    struct o_1020ffd0_v328 *t6;
+    struct o_101fe0b0_v43 *t6;
     if (g_10668ed4 != 0)
     {
         ecx = g_10668ed4;
@@ -46,26 +46,26 @@ uintptr_t menu_do_GetItemDataMenber(uintptr_t self, struct o_1022f5c0_1 *arg1, u
             eax = t2;
             edx = t3;
             *out_edx = edx;
-            t4 = ((struct o_102342c0_v26 *)CTkItemData_GetItemDataMenber(-8, 0x0u, (uintptr_t)g_10621808, eax, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t4 = ((struct o_102342c0_v28 *)CTkItemData_GetItemDataMenber(-8, 0x0u, (uintptr_t)g_10621808, eax, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t5 = (*out_edx);
             if (t4 != 0)
             {
                 eax = (uintptr_t)t4;
                 edx = t5;
-                if (((struct o_102342c0_v26 *)eax)->f_1598 != 0)
+                if (((struct o_102342c0_v28 *)eax)->f_1598 != 0)
                 {
-                    eax = (uintptr_t)((struct o_102342c0_v26 *)eax)->f_1598;
+                    eax = (uintptr_t)((struct o_102342c0_v28 *)eax)->f_1598;
                     if (((uintptr_t *)eax)[(int32_t)arg2] != 0)
                     {
                         eax = ((uintptr_t *)eax)[(int32_t)arg2];
-                        t6 = ((struct o_1020ffd0_v328 *)CTkItemData_GetItemDataMenber(-8, 0x0u, (uintptr_t)g_10621808, eax, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                        t6 = ((struct o_101fe0b0_v43 *)CTkItemData_GetItemDataMenber(-8, 0x0u, (uintptr_t)g_10621808, eax, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                         if (t6 != 0)
                         {
                             eax = (uintptr_t)t6;
-                            if (((struct o_1020ffd0_v328 *)eax)->f_14c8 != 0)
+                            if (((struct o_101fe0b0_v43 *)eax)->f_14c8 != 0)
                             {
-                                eax = ((struct o_1020ffd0_v328 *)eax)->f_14c8;
-                                (XI_AT(-20) menu_button_draw_text_shadow((struct o_10117020_0 *)arg1, arg3, 0x10u, 0u, eax, 0u));
+                                eax = ((struct o_101fe0b0_v43 *)eax)->f_14c8;
+                                (XI_AT(-20) menu_button_draw_text_shadow((struct o_101170f0_0 *)arg1, arg3, 0x10u, 0u, eax, 0u));
                             }
                         }
                     }

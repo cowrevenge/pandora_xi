@@ -6,15 +6,31 @@
 
 void YmScheduler_LoadAndExecute_wrapper(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_ecx = (*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
 
-    *out_eax = YmScheduler_LoadAndExecute(0u, 0u, 33193u, 1953457779u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x18u), out_eax, out_edx);
-    Iw_wraps_WaitForState1((*out_eax), pnx_esp, &pnx_callee_ecx, out_edx);
+    *out_ecx = self;
+    *out_edx = in_edx;
+    t1 = YmScheduler_LoadAndExecute(0u, 0u, 0x81a9u, 0x746f6673u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_edx);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    *out_edx = edx;
+    { *out_ecx = ecx; *out_edx = edx; Iw_wraps_WaitForState1(eax, (pnx_sp0_src - 0x0u), out_ecx, out_edx); }
     return;
-      return;
-/* COW_LIFTED END */
 }

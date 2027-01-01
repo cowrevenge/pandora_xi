@@ -6,37 +6,37 @@ uintptr_t CMoTask_DestroyChain(uint32_t pnx_entry, struct o_10074890_1 *self, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_10001cc0_1 *t2;
+    struct o_100013c0_v172 *t2;
     uintptr_t t3;
     switch (pnx_entry)
     {
         case 1:
-            in_eax = (*out_eax);
+            in_eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct o_10074890_8 *)(*out_ecx));
             in_edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007489a;
         case 2:
             ecx = (uintptr_t)((struct o_10074890_8 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007489f;
         default:
             break;
     }
-E_10074890:;
     if (self->f_28 == 0)
     {
         edx = in_edx;
@@ -45,7 +45,7 @@ E_10074890:;
     {
         ecx = (uintptr_t)self->f_28;
     E_1007489a:;
-        (XI_AT(-8) CMoTask_DestroyChain(0u, (struct o_10074890_1 *)((struct o_10074890_8 *)ecx), in_eax, in_edx, in_esi, (struct o_10074890_1 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi));
+        (XI_AT(-8) CMoTask_DestroyChain(0u, (struct o_10074890_1 *)((struct o_10074890_8 *)ecx), in_eax, in_edx, (*out_esi), (struct o_10074890_1 *)(*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
         t1 = (*out_edx);
         edx = t1;
     }
@@ -53,7 +53,7 @@ E_1007489f:;
     self->f_10 = 0u;
     *out_eax = (uintptr_t)self->f_0;
     t2 = self->f_0;
-    t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     *out_esi = in_esi;
     return t3;
 }

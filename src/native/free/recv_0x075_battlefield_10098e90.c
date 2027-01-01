@@ -15,7 +15,7 @@ uint32_t recv_0x075_battlefield(uintptr_t self, struct o_10098e90_1 *arg3, uint3
     uint32_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uint32_t t10;
     uint32_t t11;
     uintptr_t t12;
@@ -96,7 +96,7 @@ uint32_t recv_0x075_battlefield(uintptr_t self, struct o_10098e90_1 *arg3, uint3
     {
         *out_eax = eax;
         *out_edx = edx;
-        t14 = recv_0x075_battlefield_inner_step_c(&arg3->f_28, 0u, eax);
+        t14 = recv_0x075_battlefield_inner_step_c((struct o_10002760_0 *)(&arg3->f_28), 0u, eax);
         t15 = (*out_ecx);
         t16 = (uint32_t)(*out_edx);
         eax = t14;

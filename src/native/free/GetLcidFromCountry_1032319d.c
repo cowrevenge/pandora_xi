@@ -13,11 +13,12 @@ uintptr_t GetLcidFromCountry(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t eax = in_eax;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t eax;
     uintptr_t edx;
     uintptr_t loc_4;
     uintptr_t t1;
@@ -31,27 +32,26 @@ uintptr_t GetLcidFromCountry(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_
         case 1:
             eax = machine_eax;
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103231a8;
         case 2:
             eax = machine_eax;
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103231c3;
         case 3:
             eax = machine_eax;
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103231cc;
         case 4:
             eax = machine_eax;
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103231d3;
         default:
             break;
     }
-E_1032319d:;
     *out_edx = in_edx;
     t1 = (uintptr_t)g_109b2a30;
     t2 = fn_10317480(t1, in_eax, (*out_edx), out_edx);
@@ -68,11 +68,11 @@ E_103231c3:;
     if ((t5 & 4u) == 0u)
     {
     E_103231cc:;
-        t6 = (uint32_t)g_109b2a34.f_0_4;
+        t6 = g_109b2a34.f_0_4;
         g_109b2a34.f_0_4 = 0u;
     }
 E_103231d3:;
-    return eax;
+    return reg_eax;
 }
 
 #undef fn_10317480

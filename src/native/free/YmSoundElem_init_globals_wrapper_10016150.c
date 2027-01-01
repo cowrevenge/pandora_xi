@@ -2,20 +2,31 @@
 #define XI_TYPED
 #include "YmSoundElem_init_globals_wrapper_10016150.h"
 #include "Allocator_Generic_10311bfb.h"
-#include "YmSoundElem_YmSoundElem_init_globals_100355f0.h"
 #include "operator_delete_10311bf0.h"
 
+/* not converted yet: YmSoundElem_YmSoundElem_init_globals */
+#ifdef XI_JUDGE32
+#include "YmSoundElem_YmSoundElem_init_globals_100355f0.h"
+#ifdef XI_STACK
+#define YmSoundElem_YmSoundElem_init_globals(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(YmSoundElem_YmSoundElem_init_globals)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
+#else
+#define YmSoundElem_YmSoundElem_init_globals(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(YmSoundElem_YmSoundElem_init_globals)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
+#endif
+#else
+extern uintptr_t YmSoundElem_YmSoundElem_init_globals(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YmSoundElem_YmSoundElem_init_globals(sp, ...) (YmSoundElem_YmSoundElem_init_globals)(__VA_ARGS__)
+#endif
 uintptr_t YmSoundElem_init_globals_wrapper(uint32_t pnx_entry, void *self, uintptr_t in_df, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -47,12 +58,12 @@ uintptr_t YmSoundElem_init_globals_wrapper(uint32_t pnx_entry, void *self, uintp
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10016185;
         case 2:
             eax = (*out_eax);
@@ -60,12 +71,12 @@ uintptr_t YmSoundElem_init_globals_wrapper(uint32_t pnx_entry, void *self, uintp
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1001618e;
         default:
             break;
@@ -81,14 +92,14 @@ E_10016150:;
     t6 = (uint32_t)(*out_ecx);
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
-    *out_eax = XI_CALL_AT(-12, (uintptr_t)t1, 0x10u, (uintptr_t)t6, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)t5);
+    *out_eax = XI_CALL_AT(-12, (uintptr_t)t1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t6, (uintptr_t)t2, (uintptr_t)t5);
     t8 = (uint32_t)(*out_ecx);
     t9 = (uint32_t)(*out_edx);
     *out_eax = g_104569a8;
     *out_ecx = t8;
     *out_edx = t9;
     t10 = g_104569a8;
-    t11 = (XI_AT(-24) YmSoundElem_YmSoundElem_init_globals(0u, t10, t5, in_df, ebx, in_edi, edx, esi, in_edi, esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t11 = YmSoundElem_YmSoundElem_init_globals(-24, 0x0u, t10, t5, in_df, ebx, in_edi, edx, esi, in_edi, esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (t5 == 0)
@@ -116,6 +127,7 @@ E_1001618e:;
     return eax;
 }
 
+#undef YmSoundElem_YmSoundElem_init_globals
 #undef l_4
 #undef l_8
 #undef l_c

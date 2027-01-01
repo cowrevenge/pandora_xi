@@ -3,20 +3,20 @@
 #include "CheckUse_i_shared_step_inner_step_10101f00.h"
 #include "CheckUse_i_shared_step_inner_step_inner_step_10102030.h"
 
-uint32_t CheckUse_i_shared_step_inner_step(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CheckUse_i_shared_step_inner_step(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax = in_eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx = (*out_ecx);
-    uint32_t edx = in_edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
@@ -55,7 +55,7 @@ L_10101f49:;
     {
         eax = arg1;
         ecx = ((((uint8_t)arg2) - 2u) & 0xffffff00u) | 1u;
-        edx = (in_edx & 0xffffff00u) | ((uint8_t)arg11);
+        edx = ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)arg11);
     }
     else
     {
@@ -63,12 +63,12 @@ L_10101f49:;
         {
             eax = arg1;
             ecx = ((((uint8_t)arg2) - 2u) & 0xffffff00u) | 1u;
-            edx = (in_edx & 0xffffff00u) | ((uint8_t)arg11);
+            edx = ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)arg11);
         }
         else
         {
             *out_ecx = ((((uint8_t)arg2) - 2u) & 0xffffff00u) | 1u;
-            *out_edx = (in_edx & 0xffffff00u) | ((uint8_t)arg11);
+            *out_edx = ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)arg11);
             t2 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0xc8u, eax, ecx, edx);
             t3 = (uint32_t)(*out_ecx);
             t4 = (uint32_t)(*out_edx);
@@ -77,7 +77,7 @@ L_10101f49:;
             edx = t4;
         }
     }
-    edx = (edx & 0xffffff00u) | ((uint8_t)arg10);
+    edx = (((uint32_t)edx) & 0xffffff00u) | ((uint8_t)arg10);
 L_10101fcd:;
     if (((uint8_t)edx) == 0u)
     {
@@ -115,7 +115,7 @@ L_10101f9c:;
     {
         eax = arg1;
         ecx = ((((uint8_t)arg2) - 1u) & 0xffffff00u) | 1u;
-        edx = (in_edx & 0xffffff00u) | ((uint8_t)arg9);
+        edx = ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)arg9);
     }
     else
     {
@@ -123,12 +123,12 @@ L_10101f9c:;
         {
             eax = arg1;
             ecx = ((((uint8_t)arg2) - 1u) & 0xffffff00u) | 1u;
-            edx = (in_edx & 0xffffff00u) | ((uint8_t)arg9);
+            edx = ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)arg9);
         }
         else
         {
             *out_ecx = ((((uint8_t)arg2) - 1u) & 0xffffff00u) | 1u;
-            *out_edx = (in_edx & 0xffffff00u) | ((uint8_t)arg9);
+            *out_edx = ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)arg9);
             t6 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0xc8u, eax, ecx, edx);
             t7 = (uint32_t)(*out_ecx);
             t8 = (uint32_t)(*out_edx);
@@ -137,7 +137,7 @@ L_10101f9c:;
             edx = t8;
         }
     }
-    edx = (edx & 0xffffff00u) | ((uint8_t)arg8);
+    edx = (((uint32_t)edx) & 0xffffff00u) | ((uint8_t)arg8);
     goto L_10101fcd;
 L_10101fe2:;
     if (((uint8_t)ecx) == 0u)
@@ -160,4 +160,4 @@ L_10102010:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CheckUse_i_shared_step_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) CheckUse_i_shared_step_inner_step((a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))
+#define CheckUse_i_shared_step_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)CheckUse_i_shared_step_inner_step((a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

@@ -31,9 +31,9 @@ uintptr_t YkWndClinkItem_fn_101e49e0(uintptr_t in_edx, uintptr_t arg_0x4, uintpt
         goto L_101e4a1a;
     }
 L_101e49f2:;
-    t1 = *(&g_10662e98.f_688);
+    t1 = g_10663520;
     arg_0x8 = 0u;
-    t2 = ((struct o_101d1e90_v156 *)t1)->f_8;
+    t2 = ((struct o_10140400_v598 *)t1)->f_8;
     arg_0x4 = t2;
     return CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), arg_0x4, arg_0x8, in_edx, out_edx);
 L_101e4a10:;

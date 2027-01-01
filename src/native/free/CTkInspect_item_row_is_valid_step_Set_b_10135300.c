@@ -2,24 +2,19 @@
 #define XI_TYPED
 #include "CTkInspect_item_row_is_valid_step_Set_b_10135300.h"
 #include "YkWndListItem_Set_101f4b20.h"
-
-/* not converted yet: get_font_by_index */
-#ifdef XI_JUDGE32
 #include "get_font_by_index_101c8c30.h"
-#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void get_font_by_index(uintptr_t, uintptr_t *);
-#endif
+
 uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10135300_1 *self, struct o_10130c00_2 *arg1, uintptr_t in_edx, uintptr_t in_esi, struct o_10135300_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_c;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t loc_c;
@@ -60,184 +55,183 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
         case 1:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1013530d;
         case 2:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10135319;
         case 3:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10135325;
         case 4:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10135331;
         case 5:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1013533d;
         case 6:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10135346;
         case 7:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10135352;
         case 8:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1013535b;
         case 9:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10135367;
         case 10:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10135370;
         case 11:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1013537c;
         case 12:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10135385;
         case 13:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10135391;
         case 14:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1013539a;
         case 15:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101353ab;
         case 16:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101353af;
         case 17:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             loc_c = l_c;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101353b1;
         default:
             break;
     }
-E_10135300:;
-    *out_eax = self->a_0[0].f_0;
+    *out_eax = self->f_0;
     *out_edx = in_edx;
-    t1 = self->a_0[0].f_0;
-    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_1012e1a0_v135 *)t1)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t1 = self->f_0;
+    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t1)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t3 = (*out_edx);
     if (t2 != 0x10u)
     {
         eax = t2;
     E_10135319:;
         *out_eax = eax;
-        *out_edx = self->a_0[0].f_0;
-        t4 = self->a_0[0].f_0;
-        t5 = XI_CALL_AT(-4, (uintptr_t)((struct o_1012e1a0_v135 *)t4)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+        *out_edx = self->f_0;
+        t4 = self->f_0;
+        t5 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t4)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
         t6 = (*out_edx);
         if (t5 != 0xfu)
         {
             edx = t6;
         E_10135331:;
-            *out_eax = self->a_0[0].f_0;
+            *out_eax = self->f_0;
             *out_edx = edx;
-            t7 = self->a_0[0].f_0;
-            t8 = XI_CALL_AT(-4, (uintptr_t)((struct o_1012e1a0_v135 *)t7)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+            t7 = self->f_0;
+            t8 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t7)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
             t9 = (*out_edx);
             if (t8 != 0xeu)
             {
                 eax = t8;
             E_10135346:;
                 *out_eax = eax;
-                *out_edx = self->a_0[0].f_0;
-                t10 = self->a_0[0].f_0;
-                t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_1012e1a0_v135 *)t10)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+                *out_edx = self->f_0;
+                t10 = self->f_0;
+                t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t10)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
                 t12 = (*out_edx);
                 if (t11 != 0xdu)
                 {
                     edx = t12;
                 E_1013535b:;
-                    *out_eax = self->a_0[0].f_0;
+                    *out_eax = self->f_0;
                     *out_edx = edx;
-                    t13 = self->a_0[0].f_0;
-                    t14 = XI_CALL_AT(-4, (uintptr_t)((struct o_1012e1a0_v135 *)t13)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+                    t13 = self->f_0;
+                    t14 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t13)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
                     t15 = (*out_edx);
                     if (t14 != 0xcu)
                     {
                         eax = t14;
                     E_10135370:;
                         *out_eax = eax;
-                        *out_edx = self->a_0[0].f_0;
-                        t16 = self->a_0[0].f_0;
-                        t17 = XI_CALL_AT(-4, (uintptr_t)((struct o_1012e1a0_v135 *)t16)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+                        *out_edx = self->f_0;
+                        t16 = self->f_0;
+                        t17 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t16)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
                         t18 = (*out_edx);
                         if (t17 != 0xbu)
                         {
                             edx = t18;
                         E_10135385:;
-                            *out_eax = self->a_0[0].f_0;
+                            *out_eax = self->f_0;
                             *out_edx = edx;
-                            t19 = self->a_0[0].f_0;
-                            t20 = XI_CALL_AT(-4, (uintptr_t)((struct o_1012e1a0_v135 *)t19)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+                            t19 = self->f_0;
+                            t20 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t19)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
                             t21 = (*out_edx);
                             if (t20 != 0xau)
                             {
                                 eax = t20;
                             E_1013539a:;
                                 *out_eax = eax;
-                                *out_edx = self->a_0[0].f_0;
-                                t22 = self->a_0[0].f_0;
-                                t23 = XI_CALL_AT(-4, (uintptr_t)((struct o_1012e1a0_v135 *)t22)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+                                *out_edx = self->f_0;
+                                t22 = self->f_0;
+                                t23 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t22)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
                                 t24 = (*out_edx);
                                 if (t23 != 8u)
                                 {
@@ -315,20 +309,18 @@ E_101353b1:;
     t26 = (uint32_t)(*out_ecx);
     t27 = (*out_edx);
     *out_edx = t27;
-    t28 = (get_font_by_index(4u, out_eax), ((struct o_10130c00_v51 **)(*out_eax)));
+    t28 = (get_font_by_index(4u, &pnx_callee_eax), ((struct o_10130c00_v51 **)pnx_callee_eax));
     t29 = (*out_edx);
     t30 = (*t28)->f_2e4;
     *out_eax = (uintptr_t)(*t28);
     t31 = (uintptr_t)(*t28);
     t32 = (uint32_t)YkWndListItem_Set((struct o_101f4b20_0 *)arg1, 0x80808080u, 1u, 0x41u, t30, t29, out_edx);
-    arg1->f_4c = 0u;
-    arg1->f_48 = 0xffffffffu;
+    arg1->a_28[9] = 0u;
+    arg1->a_28[8] = 0xffffffffu;
     *out_esi = in_esi;
     return (t32 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
 }
 
-#undef get_font_by_index
 #undef l_4
 #undef l_c
 

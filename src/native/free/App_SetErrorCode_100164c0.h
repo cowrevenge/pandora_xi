@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void App_SetErrorCode(uint32_t param_1);
+uint32_t App_SetErrorCode(uint32_t param_1);

@@ -5,17 +5,32 @@
 
 void Skel_get_first_entry_data(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    uint32_t iVar1;
-    iVar1 = (Skel_GetEntryAt(0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
-    if (iVar1 == 0)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    struct o_10035290_v7 *eax;
+    struct o_10035290_v7 *t1;
     {
-        *out_eax = 0;
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = self;
+        t1 = ((XI_AT(-8) Skel_GetEntryAt(0u, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_10035290_v7 *)pnx_callee_eax));
+    }
+    eax = t1;
+    if (eax != 0)
+    {
+        goto L_1003529c;
+    }
+    {
+        *out_eax = (uintptr_t)eax;
         return;
     }
-    *out_eax = (uint32_t)(iVar1 + 0x24);
-    return;
+L_1003529c:;
+    {
+        *out_eax = (uintptr_t)(&eax->p_24);
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Skel_get_first_entry_data(a0, a1, a2, a3) Skel_get_first_entry_data((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define Skel_get_first_entry_data(a0, a1, a2, a3) (XI_SP(a0) Skel_get_first_entry_data((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

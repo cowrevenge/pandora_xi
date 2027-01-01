@@ -1,15 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100dbc10 */
 #define XI_TYPED
 #include "NT_SYS_setDataFileParam2_100dbc10.h"
+#include "NT_NT_SYS_modeGet_100db140.h"
 #include "gcLoginGetWorldNameForKita_10017630.h"
 
-/* not converted yet: NT_NT_SYS_modeGet */
-#ifdef XI_JUDGE32
-#include "NT_NT_SYS_modeGet_100db140.h"
-#define NT_NT_SYS_modeGet(a0, a1) (NT_NT_SYS_modeGet)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void NT_NT_SYS_modeGet(uintptr_t, uintptr_t *);
-#endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -26,16 +20,16 @@ uint32_t NT_SYS_setDataFileParam2(struct o_100dbb50_0 *self, uintptr_t in_ebp, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_184 (*(uintptr_t *)(uintptr_t)(xi_my + (-388)))
-#define l_180 (*(uint32_t *)(uintptr_t)(xi_my + (-384)))
-#define l_17c (*(uintptr_t *)(uintptr_t)(xi_my + (-380)))
-#define l_178 (*(uintptr_t *)(uintptr_t)(xi_my + (-376)))
+#define l_184 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-388)))
+#define l_180 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-384)))
+#define l_17c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-380)))
+#define l_178 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-376)))
 #define l_174 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-372)))
 #else
-    uintptr_t l_184;
-    uint32_t l_180;
-    uintptr_t l_17c;
-    uintptr_t l_178;
+    struct o_10010020_4 l_184;
+    struct o_100013c0_t3 l_180;
+    struct o_10010020_4 l_17c;
+    struct o_10010020_4 l_178;
     struct x_YmMcb l_174;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -50,7 +44,7 @@ uint32_t NT_SYS_setDataFileParam2(struct o_100dbb50_0 *self, uintptr_t in_ebp, u
     uint32_t t5;
     uint32_t t6;
     *out_edx = in_edx;
-    t1 = (NT_NT_SYS_modeGet((uintptr_t)self, &pnx_callee_eax), pnx_callee_eax);
+    t1 = (NT_NT_SYS_modeGet((struct o_100db140_0 *)self, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (t1 == 0x64u)
@@ -61,13 +55,13 @@ uint32_t NT_SYS_setDataFileParam2(struct o_100dbb50_0 *self, uintptr_t in_ebp, u
     {
         ecx = t2;
         edx = t3;
-        l_178 = (uintptr_t)(&g_10360304);
-        l_17c = (uintptr_t)(&l_174);
+        l_178.f_0 = (uintptr_t)(&g_10360304);
+        l_17c.f_0 = (uintptr_t)(&l_174);
         *out_edx = edx;
         t4 = ((uint32_t)fn_10312031(-384, 0x0u, (*out_ecx), (uintptr_t)(&l_174), (uintptr_t)(&g_10360304), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_174), (uintptr_t)(&g_10360304)));
         t5 = (uint32_t)(*out_edx);
-        l_180 = 1u;
-        l_184 = (uintptr_t)(&l_174);
+        l_180.f_0 = 1u;
+        l_184.f_0 = (uintptr_t)(&l_174);
         *out_edx = t5;
         (gcLoginGetWorldNameForKita(0u, ((void *)(*out_ecx)), (uintptr_t)(&l_174), 1u, &pnx_callee_eax, out_ecx), pnx_callee_eax);
         t6 = (uint32_t)(*out_edx);
@@ -78,7 +72,6 @@ uint32_t NT_SYS_setDataFileParam2(struct o_100dbb50_0 *self, uintptr_t in_ebp, u
     return 0u;
 }
 
-#undef NT_NT_SYS_modeGet
 #undef fn_10312031
 #undef l_174
 #undef l_178

@@ -13,7 +13,7 @@ uintptr_t YmResource_GetPrev(void *self, uintptr_t *out_edx)
     else
     {
         edx = (uintptr_t)g_1047d124;
-        edx = (uintptr_t)(*((struct o_n17719 **)edx));
+        edx = (uintptr_t)(*((struct o_n17938 **)edx));
     }
     if (edx == 0)
     {

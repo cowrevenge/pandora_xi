@@ -6,21 +6,35 @@
 
 void YkWndShop_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (YkWndShop_dtor(0u, XI_CAST(unsigned char *, param_1), (uint32_t)((*out_eax)), in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_esi, (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
-      if ((param_2 & 1) != 0) {
-        *out_eax = operator_delete(in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx);
-      }
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    t1 = (YkWndShop_dtor(0u, XI_CAST(unsigned char *, param_1), (*out_eax), reg_ebx, reg_edi, in_edx, (*out_esi), reg_ebx, (*out_esi), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (param_2 & 1u)
+    {
+        operator_delete(param_1, (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx);
+        t4 = (*out_edx);
+        edx = t4;
+    }
+    *out_esi = in_esi;
+    *out_edx = edx;
+    { *out_eax = param_1; return; }
 }

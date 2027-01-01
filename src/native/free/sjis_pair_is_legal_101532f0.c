@@ -19,7 +19,7 @@ uint32_t sjis_pair_is_legal(uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *ou
     arg_0x4 = ecx;
     a_4 = ecx;
     *out_eax = (IsMbcLegal(ecx, out_eax), 0u);
-    *out_edx = (uint32_t)(*out_edx);
+    *out_edx = (*out_edx);
     return (uint32_t)(*out_eax);
     return 0u;
 }

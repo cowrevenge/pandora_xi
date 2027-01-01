@@ -35,8 +35,8 @@ uintptr_t SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper(void *self, struct
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t7;
+    uintptr_t t8;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = SqmoFrameChannel_in_file_sqmoFrameChannel_b(-16, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg2, in_esi, in_esi, 0u, in_esi, (uintptr_t)arg1, arg2, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)arg1, arg2);
@@ -50,14 +50,14 @@ uintptr_t SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper(void *self, struct
     else
     {
         eax = t1;
-        t4 = arg1->f_34;
+        t4 = (uintptr_t)arg1->f_34;
         t5 = arg1->f_1c;
         t6 = arg1->f_38;
-        t7 = (uint32_t)arg1->f_30;
+        t7 = (uintptr_t)arg1->f_30;
         *out_edx = t7;
         SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step(t7, eax, t6, t5, t4, &pnx_callee_eax);
-        t8 = (uint32_t)(*out_edx);
-        eax = arg1->f_30;
+        t8 = (*out_edx);
+        eax = (uintptr_t)arg1->f_30;
         edx = t8;
     }
     *out_edx = edx;

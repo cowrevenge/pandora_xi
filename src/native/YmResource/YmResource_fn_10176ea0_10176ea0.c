@@ -9,15 +9,15 @@ uintptr_t YmResource_fn_10176ea0(struct o_10176ea0_0 *self, uint32_t arg1, uintp
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     uint32_t eax;
-    uintptr_t ecx;
+    uint32_t ecx;
     uintptr_t edx;
     uint32_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
     t1 = ((XI_AT(-8) YmResource_dtor_thunk_10176ec0((struct o_10176ec0_0 *)self, in_eax, out_ecx, out_edx)), 0u);
-    t2 = (*out_ecx);
+    t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (!(arg1 & 1u))
     {

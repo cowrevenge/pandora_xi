@@ -5,14 +5,14 @@
 void CYyObject_CYyObject_dtor_inner_step(struct o_10039490_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
-    uintptr_t ecx;
+    struct o_10039490_v3 *eax;
+    struct o_10039490_v3 *ecx;
     uint32_t edi;
     uint32_t edx;
-    uintptr_t *esi;
+    struct o_10039490_v3 **esi;
     uint32_t t1;
-    self->f_0 = (void *)c_1032a9f8;
-    self->f_4_1 = (uint8_t)0u;
+    self->f_0 = (uintptr_t)c_1032a9f8;
+    self->f_4 = (uint8_t)0u;
     edx = in_edx;
     esi = &self->a_c[0];
     edi = 8u;
@@ -20,17 +20,17 @@ L_100394a4:;
     if ((*esi) != 0)
     {
         eax = *esi;
-        if (((struct o_10039490_v3 *)eax)->f_8 != 0)
+        if (eax->f_8 != 0u)
         {
-            ((struct o_10039490_v3 *)eax)->f_6 = (uint8_t)1u;
+            eax->f_6 = (uint8_t)1u;
         }
         if ((*esi) != 0)
         {
             ecx = *esi;
             *out_edx = edx;
-            XI_CALL_AT(0, (uintptr_t)(*((struct o_10039490_v3 *)ecx)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+            XI_CALL_AT(-8, (uintptr_t)ecx->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
             t1 = (uint32_t)(*out_edx);
-            *esi = 0u;
+            *esi = 0;
             edx = t1;
         }
     }

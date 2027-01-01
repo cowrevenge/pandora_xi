@@ -9,7 +9,7 @@ uintptr_t evb_clear_block_small(struct o_10004e90_0 *self, uintptr_t *out_ecx, u
     p = (uintptr_t)(&self->p_4);
     for (uint32_t i = 0; i < 0x200u; ++i)
     {
-        *((uint32_t *)p) = 0u;
+        ((struct o_100013c0_t3 *)p)->f_0 = 0u;
         p = (uint32_t)p + (4u);
     }
     *out_edx = (uintptr_t)self;

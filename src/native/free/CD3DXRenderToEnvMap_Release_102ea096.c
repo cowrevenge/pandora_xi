@@ -8,7 +8,7 @@ uint32_t CD3DXRenderToEnvMap_Release(struct o_102ea096_0 *arg1, uint32_t in_edx,
     XI_ENTER
     uint32_t eax;
     uint32_t edx;
-    uintptr_t esi;
+    uint32_t esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -29,7 +29,7 @@ uint32_t CD3DXRenderToEnvMap_Release(struct o_102ea096_0 *arg1, uint32_t in_edx,
         edx = t3;
     }
     *out_edx = edx;
-    return (uint32_t)esi;
+    return esi;
     return eax;
 }
 

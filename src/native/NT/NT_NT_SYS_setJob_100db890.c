@@ -3,14 +3,14 @@
 #include "NT_NT_SYS_setJob_100db890.h"
 #include "matsui_setjob_100e3e50.h"
 
-void NT_NT_SYS_setJob(uintptr_t *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void NT_NT_SYS_setJob(struct o_100c2d00_1 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = param_2;
     *out_ecx = (uintptr_t)param_1;
-    (matsui_setjob((struct o_100e3e50_0 *)((uintptr_t *)(*out_ecx)), (*out_eax)), 0u);
+    (matsui_setjob((struct o_1005e2a0_0 *)((struct o_100c2d00_1 *)(*out_ecx)), (*out_eax)), 0u);
     *out_eax = 1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NT_NT_SYS_setJob(a0, a1, a2, a3, a4) NT_NT_SYS_setJob((uintptr_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define NT_NT_SYS_setJob(a0, a1, a2, a3, a4) NT_NT_SYS_setJob((struct o_100c2d00_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

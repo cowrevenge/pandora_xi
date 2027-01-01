@@ -6,7 +6,7 @@
 uint32_t module_bit_math_small_k(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
@@ -14,7 +14,7 @@ uint32_t eax;
     uint32_t t2;
 
     *out_edx = in_edx;
-    t1 = (game_test_member_indirect(arg1, arg2, &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = arg2; t1 = (game_test_member_indirect(arg1, arg2, &pnx_callee_eax), pnx_callee_eax); }
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
@@ -46,5 +46,4 @@ L_100fe95f: ;
 L_100fe971: ;
     *out_edx = edx;
     return eax & 0xffffff00u;
-    return eax;
 }

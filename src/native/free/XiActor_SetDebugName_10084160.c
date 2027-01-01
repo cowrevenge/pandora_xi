@@ -4,17 +4,17 @@
 
 void XiActor_SetDebugName(unsigned char *self, uint32_t arg1)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
 
-    if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (9)) == 0u)
+    if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu)) + 9u)) == 0u)
     {
         eax = arg1;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uint32_t)(uintptr_t)(self);
 L_10084178: ;
-        t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-        xi_st8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) - arg1 + 0xb8u), (uint8_t)((uint8_t)t1));
+        t1 = xi_ld8(XI_PTR(unsigned char *, eax));
+        xi_st8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)(self) - arg1 + 0xb8u), (uint8_t)((uint8_t)t1));
         if ((uint8_t)t1 != 0u)
         {
             eax = eax + 1u;

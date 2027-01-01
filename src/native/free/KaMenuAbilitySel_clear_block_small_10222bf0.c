@@ -13,7 +13,7 @@ uint32_t KaMenuAbilitySel_clear_block_small(uint32_t in_df, uintptr_t *out_edx)
     ecx = 0x3eu;
     while (ecx)
     {
-        *((uint32_t *)edi) = eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

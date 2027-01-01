@@ -20,17 +20,17 @@ uintptr_t CTkLootMenu_OnInitialUpdatePrimitive(struct o_1013f3c0_0 *self, uintpt
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10018370_0 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_1c (*(struct o_n18246 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10018370_0 l_1c;
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
+    struct o_n18246 l_1c;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
     uintptr_t l_8;
     uintptr_t l_4;
 #endif
@@ -52,21 +52,21 @@ uintptr_t CTkLootMenu_OnInitialUpdatePrimitive(struct o_1013f3c0_0 *self, uintpt
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    l_c = in_esi;
-    l_10 = 0u;
+    l_c.f_0 = in_esi;
+    l_10.f_0 = 0u;
     t1 = self->f_18;
     l_4 = t1;
-    l_14 = 0u;
-    *(&l_1c.f_4) = (uintptr_t)(&l_8);
+    l_14.f_0 = 0u;
+    ((struct o_10002780_0 *)&l_1c.a_0[1])->f_0 = (uintptr_t)(&l_8);
     t2 = self->f_14;
     l_8 = t2;
     *out_edx = (uintptr_t)(&l_8);
-    (CTkMenuMng_fn_101602f0((struct o_101602f0_0 *)(&g_10621838), (uintptr_t)(&l_8), 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
+    (CTkMenuMng_fn_101602f0((struct o_101602f0_0 *)(&g_10621838), (uintptr_t)(&l_1c), 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
     t3 = (*out_edx);
     t4 = l_4;
-    l_10 = t4;
+    l_10.f_0 = t4;
     t5 = l_8;
-    l_14 = t5;
+    l_14.f_0 = t5;
     *out_edx = t3;
     t6 = CTkMenuCtrlData_RePosition(-24, 0x0u, self->f_8, t5, t4, t4, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t7 = (*out_edx);
@@ -81,8 +81,8 @@ uintptr_t CTkLootMenu_OnInitialUpdatePrimitive(struct o_1013f3c0_0 *self, uintpt
         edx = t7;
         if (((uint16_t)eax) != 0xffffu)
         {
-            l_10 = 1u;
-            l_14 = 5u;
+            l_10.f_0 = 1u;
+            l_14.f_0 = 5u;
             *out_eax = eax;
             *out_edx = edx;
             t8 = (XI_AT(-24) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->f_8, 5u, 1u, 0u, edx, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));

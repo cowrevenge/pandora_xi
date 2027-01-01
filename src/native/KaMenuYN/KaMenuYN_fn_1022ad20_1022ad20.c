@@ -16,11 +16,12 @@
 extern void KaMenuEvitem_LBoxOnDrawCalc(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define KaMenuEvitem_LBoxOnDrawCalc(sp, ...) (KaMenuEvitem_LBoxOnDrawCalc)(__VA_ARGS__)
 #endif
-void KaMenuYN_fn_1022ad20(struct o_1022ad20_0 *self, uint32_t in_eax, struct o_1022ad20_2 *in_edx, uint32_t arg_0x4, uintptr_t *out_edx)
+uint32_t KaMenuYN_fn_1022ad20(struct o_1022ad20_0 *self, uint32_t in_eax, uintptr_t in_edx, uint32_t arg_0x4, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_esi = 0u;
     uint32_t eax;
     uint32_t t1;
     uint32_t t2;
@@ -32,8 +33,14 @@ void KaMenuYN_fn_1022ad20(struct o_1022ad20_0 *self, uint32_t in_eax, struct o_1
     }
     t1 = arg_0x4;
     arg_0x4 = t1;
-    send_0x10F_currencies_1_wrapper_wrapper((struct o_1022aca0_0 *)self, t1, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
-    return;
+    {
+        *out_edx = in_edx;
+        pnx_callee_esi = reg_esi;
+        {
+            send_0x10F_currencies_1_wrapper_wrapper((struct o_1022aca0_0 *)self, t1, &reg_ecx, out_edx, &pnx_callee_esi);
+            return 0u;
+        }
+    }
 L_1022ad37:;
     if (((uint8_t)eax) != 2u)
     {
@@ -42,16 +49,24 @@ L_1022ad37:;
     t2 = arg_0x4;
     arg_0x4 = t2;
     *out_edx = t2;
-    send_0x115_currencies_2_wrapper_wrapper((struct o_1022ace0_0 *)self, eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
-    return;
+    {
+        *out_edx = t2;
+        pnx_callee_esi = reg_esi;
+        {
+            send_0x115_currencies_2_wrapper_wrapper((struct o_1022ace0_0 *)self, eax, &reg_ecx, out_edx, &pnx_callee_esi);
+            return 0u;
+        }
+    }
 L_1022ad48:;
     t3 = arg_0x4;
     arg_0x4 = t3;
-    KaMenuEvitem_LBoxOnDrawCalc(0, (uintptr_t)in_edx, (uintptr_t)self, arg_0x4, &pnx_callee_ecx, out_edx);
-    return;
+    {
+        KaMenuEvitem_LBoxOnDrawCalc(0, (uintptr_t)self, in_edx, arg_0x4, &reg_ecx, out_edx);
+        return 0u;
+    }
 }
 
 #undef KaMenuEvitem_LBoxOnDrawCalc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuYN_fn_1022ad20(a0, a1, a2, a3, a4, a5) (XI_SP(a3) KaMenuYN_fn_1022ad20((struct o_1022ad20_0 *)(uintptr_t)(a0), (a1), (struct o_1022ad20_2 *)(uintptr_t)(a2), (a4), (uintptr_t *)(uintptr_t)(a5)))
+#define KaMenuYN_fn_1022ad20(a0, a1, a2, a3, a4, a5) (XI_SP(a3) KaMenuYN_fn_1022ad20((struct o_1022ad20_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -7,11 +7,11 @@ uintptr_t XiDateTime_do_SetResult(uint32_t pnx_entry, uint32_t arg1, uint32_t ar
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax = in_eax;
     uint32_t ebx;
@@ -38,10 +38,10 @@ uintptr_t XiDateTime_do_SetResult(uint32_t pnx_entry, uint32_t arg1, uint32_t ar
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1018c510;
         case 3:
             eax = in_eax;
@@ -49,10 +49,10 @@ uintptr_t XiDateTime_do_SetResult(uint32_t pnx_entry, uint32_t arg1, uint32_t ar
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1018c538;
         case 4:
             eax = in_eax;
@@ -60,10 +60,10 @@ uintptr_t XiDateTime_do_SetResult(uint32_t pnx_entry, uint32_t arg1, uint32_t ar
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1018c545;
         case 5:
             eax = in_eax;
@@ -71,10 +71,10 @@ uintptr_t XiDateTime_do_SetResult(uint32_t pnx_entry, uint32_t arg1, uint32_t ar
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1018c54a;
         case 6:
             eax = in_eax;

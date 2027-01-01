@@ -12,7 +12,7 @@ uintptr_t YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step_wra
     uint32_t t3;
     *out_eax = arg1;
     *out_edx = in_edx;
-    t1 = YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step(arg1, arg2, (uint32_t)eax);
+    t1 = YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_shared_step(arg1, (struct o_100013c0_t3 *)arg2, (uint32_t)eax);
     t2 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) != 0u)
     {

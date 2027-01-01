@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10231000 */
 #define XI_TYPED
 #include "get_do_GetItemDataMenber_wrapper_a_step_get_do_get_job_level_wrapper_b_10231000.h"
-
-/* not converted yet: get_do_get_job_level_wrapper_b */
-#ifdef XI_JUDGE32
 #include "get_do_get_job_level_wrapper_b_10230f60.h"
-#ifdef XI_STACK
-#define get_do_get_job_level_wrapper_b(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(get_do_get_job_level_wrapper_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define get_do_get_job_level_wrapper_b(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(get_do_get_job_level_wrapper_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t get_do_get_job_level_wrapper_b(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define get_do_get_job_level_wrapper_b(sp, ...) (get_do_get_job_level_wrapper_b)(__VA_ARGS__)
-#endif
-uint32_t get_do_GetItemDataMenber_wrapper_a_step_get_do_get_job_level_wrapper_b(uintptr_t self, struct o_10231000_1 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+uint32_t get_do_GetItemDataMenber_wrapper_a_step_get_do_get_job_level_wrapper_b(uintptr_t self, struct o_10231000_1 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -56,7 +45,7 @@ L_10231016:;
             if (((uint16_t)eax) != 0u)
             {
                 *out_edx = edx;
-                t1 = get_do_get_job_level_wrapper_b(-16, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&((struct o_10231000_v7 *)esi)->p_4), eax, edi, edx, (uintptr_t)((struct o_10231000_v7 *)esi), out_ecx, out_edx);
+                t1 = (XI_AT(-24) get_do_get_job_level_wrapper_b(((void *)(*out_ecx)), (uintptr_t)(&((struct o_10231000_v7 *)esi)->p_4), eax, edi, edx, (uintptr_t)((struct o_10231000_v7 *)esi), out_ecx, out_edx));
                 t2 = (*out_edx);
                 if (((uint8_t)t1) == 0u)
                 {
@@ -67,7 +56,7 @@ L_10231016:;
                 {
                     edx = t2;
                     t3 = ((struct o_10231000_v7 *)esi)->f_0;
-                    ((uint16_t *)arg2)[(uint8_t)loc_4] = (uint16_t)((uint16_t)t3);
+                    ((struct o_10040220_v766 *)arg2)->a_0[(uint8_t)loc_4] = (uint16_t)((uint16_t)t3);
                     eax = ((uint32_t)arg2 & 0xffffff00u) | ((uint8_t)(((uint8_t)loc_4) + 1u));
                     edx = ((uint32_t)edx & 0xffff0000u) | t3;
                     loc_4 = (loc_4 & 0xffffff00u) | ((uint8_t)(((uint8_t)loc_4) + 1u));
@@ -86,7 +75,5 @@ L_10231016:;
     return (uint32_t)eax;
 }
 
-#undef get_do_get_job_level_wrapper_b
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define get_do_GetItemDataMenber_wrapper_a_step_get_do_get_job_level_wrapper_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) get_do_GetItemDataMenber_wrapper_a_step_get_do_get_job_level_wrapper_b((uintptr_t)(uintptr_t)(a0), (struct o_10231000_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define get_do_GetItemDataMenber_wrapper_a_step_get_do_get_job_level_wrapper_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) get_do_GetItemDataMenber_wrapper_a_step_get_do_get_job_level_wrapper_b((uintptr_t)(uintptr_t)(a0), (struct o_10231000_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

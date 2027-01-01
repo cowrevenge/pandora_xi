@@ -7,9 +7,7 @@
 uint32_t CKaTarget_SetTargetActor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = in_eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -18,8 +16,8 @@ uint32_t eax = in_eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((CKaTarget_CheckValidTarget((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
+
+    { pnx_callee_eax = in_eax; *out_edx = in_edx; t1 = (CKaTarget_CheckValidTarget((uint32_t)(uintptr_t)(self), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -30,11 +28,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t1;
     ecx = t2;
-    if (xi_ld8(self + (33)) == 0u)
+    if (xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x21u)) == 0u)
     {
-        t4 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 4u));
-        t5 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 4u));
-        xi_st32(self + (8), (uint32_t)(t4));
+        t4 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, eax)) * 4u));
+        t5 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, eax)) * 4u));
+        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u), (uint32_t)(t4));
         if (t5 == 0u)
         {
             eax = t4;
@@ -42,13 +40,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         else
         {
             eax = t4;
-            t6 = xi_ld32(XI_PTR(unsigned char *, eax) + (160));
-            xi_st32(self + (12), (uint32_t)(t6));
+            t6 = xi_ld32(XI_PTR(unsigned char *, eax + 0xa0u));
+            xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu), (uint32_t)(t6));
         }
     }
-    return (uint32_t)(eax);
+    return eax;
 L_101597ae: ;
-    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    CKaTarget_ClearTarget((uint32_t *)(uintptr_t)(uintptr_t)(self)); return (uint32_t)(eax);
+    return CKaTarget_ClearTarget(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self)));
 }

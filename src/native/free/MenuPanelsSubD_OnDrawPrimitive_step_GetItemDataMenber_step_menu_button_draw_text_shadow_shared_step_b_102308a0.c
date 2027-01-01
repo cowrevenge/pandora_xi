@@ -4,7 +4,7 @@
 
 uint32_t MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_b(uint32_t arg1, uint32_t in_eax)
 {
-uint32_t eax;
+    uint32_t eax;
 
     if (((XI_GLOBAL(uint8_t, 0x104807ecu)) & 2u) == 0u)
     {
@@ -18,7 +18,7 @@ uint32_t eax;
     }
     eax = 0x104804e0u;
 L_102308c4: ;
-    if ((uint16_t)(arg1 + 0x2000u) == (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) & 0xfffu)) goto L_102308dd;
+    if ((uint16_t)(arg1 + 0x2000u) == (xi_ld32(XI_PTR(unsigned char *, eax)) & 0xfffu)) goto L_102308dd;
     if ((int32_t)(eax + 4u) < (int32_t)0x104805e0u)
     {
         eax = eax + 4u;
@@ -29,5 +29,4 @@ L_102308da: ;
     return eax & 0xffffff00u;
 L_102308dd: ;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }

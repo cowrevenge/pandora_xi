@@ -2,21 +2,36 @@
 #define XI_TYPED
 #include "CMoTask_unlink_from_list_10055250.h"
 
-void CMoTask_unlink_from_list(uintptr_t param_1)
+uintptr_t CMoTask_unlink_from_list(uintptr_t param_1)
 {
-    if (((struct o_10055250_0 *)param_1)->f_14 != 0)
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (((struct o_10055250_0 *)param_1)->f_14 == 0)
+    {
+        eax = ((struct o_10055250_0 *)param_1)->f_14;
+    }
+    else
     {
         if (((struct o_10055250_0 *)param_1)->f_4 != 0)
         {
-            ((struct o_10055250_0 *)param_1)->f_4->f_10 = (uintptr_t)((struct o_10055250_0 *)param_1)->f_10;
+            eax = (uintptr_t)((struct o_10055250_0 *)param_1)->f_4;
+            t1 = (uintptr_t)((struct o_10055250_0 *)param_1)->f_10;
+            ((struct o_10055250_v5 *)eax)->f_10 = t1;
         }
-        if (((struct o_10055250_0 *)param_1)->f_10 != 0)
+        if (((struct o_10055250_0 *)param_1)->f_10 == 0)
         {
-            ((struct o_10055250_0 *)param_1)->f_10->f_4 = (uintptr_t)((struct o_10055250_0 *)param_1)->f_4;
+            eax = (uintptr_t)((struct o_10055250_0 *)param_1)->f_10;
+        }
+        else
+        {
+            eax = (uintptr_t)((struct o_10055250_0 *)param_1)->f_10;
+            t2 = (uintptr_t)((struct o_10055250_0 *)param_1)->f_4;
+            ((struct o_10029f50_0 *)eax)->f_4 = t2;
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoTask_unlink_from_list(a0) CMoTask_unlink_from_list((uintptr_t)(uintptr_t)(a0))
+#define CMoTask_unlink_from_list(a0) ((uint32_t)(uintptr_t)CMoTask_unlink_from_list((uintptr_t)(uintptr_t)(a0)))

@@ -7,12 +7,13 @@ uint32_t script_open_source_file_thunk(struct o_100673b0_0 *self, uintptr_t arg0
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    uint32_t result = 0u;
-    result = (XI_AT(0) script_open_source_file((struct o_10065e00_0 *)(&self->p_20), arg0, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
-    return result;
-    return 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    return (XI_AT(0) script_open_source_file((struct o_10065e00_0 *)(&self->p_20), arg0, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

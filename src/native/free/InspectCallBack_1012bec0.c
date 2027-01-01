@@ -1,25 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012bec0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012bec0 */
+#define XI_TYPED
 #include "InspectCallBack_1012bec0.h"
-#include "CTkInspect_BeginInspect_101347b0.h"
 
-uint32_t InspectCallBack(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t InspectCallBack(void *self, uint32_t arg1, struct o_1000be50_v51 *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    if ((XI_GLOBAL(uint32_t, 0x1057876cu)) == 0u)
+    if (g_1057876c == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x1057876cu));
+        eax = g_1057876c;
         edx = in_edx;
     }
     else
@@ -31,17 +24,16 @@ uint32_t eax;
         }
         else
         {
-            if (arg2 == 0u)
+            if (arg2 == 0)
             {
-                eax = arg2;
+                eax = (uintptr_t)arg2;
                 edx = in_edx;
             }
             else
             {
-                t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t2 = (CTkInspect_BeginInspect(0u, t1, 0u, 0u, t1, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x10u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
-                t3 = (*out_edx);
+                t1 = arg2->f_4;
+                t2 = XI_CALL_AT(0, (uintptr_t)c_101347b0, 0x7u, (uintptr_t)t1, (uintptr_t)self, (uintptr_t)in_edx, 3u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u);
+                t3 = (uint32_t)(*out_edx);
                 eax = t2;
                 edx = t3;
             }
@@ -50,3 +42,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define InspectCallBack(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a9) InspectCallBack((void *)(uintptr_t)(a0), (a1), (struct o_1000be50_v51 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10))))

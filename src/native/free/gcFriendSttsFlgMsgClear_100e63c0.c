@@ -2,11 +2,13 @@
 #define XI_TYPED
 #include "gcFriendSttsFlgMsgClear_100e63c0.h"
 
-void gcFriendSttsFlgMsgClear(struct o_100e63c0_0 *param_1)
+uintptr_t gcFriendSttsFlgMsgClear(struct o_100e63c0_0 *param_1)
 {
-    param_1->f_fc = (uint32_t)((uint32_t)(param_1->f_fc & 0xfffffffd));
-    return;
+    uint32_t t1;
+    t1 = param_1->f_fc;
+    param_1->f_fc = (uint32_t)(t1 & 0xfffffffdu);
+    return (uintptr_t)param_1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcFriendSttsFlgMsgClear(a0) gcFriendSttsFlgMsgClear((struct o_100e63c0_0 *)(uintptr_t)(a0))
+#define gcFriendSttsFlgMsgClear(a0) ((uint32_t)(uintptr_t)gcFriendSttsFlgMsgClear((struct o_100e63c0_0 *)(uintptr_t)(a0)))

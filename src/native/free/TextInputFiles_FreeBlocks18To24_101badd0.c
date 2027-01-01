@@ -14,7 +14,7 @@ uint32_t TextInputFiles_FreeBlocks18To24(struct o_101badd0_0 *self, uint32_t in_
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    if (self->f_18 == 0u)
+    if (self->f_18 == 0)
     {
         ecx = (uintptr_t)self;
         edx = in_edx;
@@ -24,7 +24,7 @@ uint32_t TextInputFiles_FreeBlocks18To24(struct o_101badd0_0 *self, uint32_t in_
         eax = self->f_18;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        *out_eax = XI_CALL_AT(0, (uintptr_t)c_101907d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uint32_t)eax));
+        *out_eax = XI_CALL_AT(0, (uintptr_t)c_101907d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
         t1 = (*out_ecx);
         t2 = (uint32_t)(*out_edx);
         self->f_18 = 0u;
@@ -32,12 +32,12 @@ uint32_t TextInputFiles_FreeBlocks18To24(struct o_101badd0_0 *self, uint32_t in_
         ecx = t1;
         edx = t2;
     }
-    if (self->f_20 != 0u)
+    if (self->f_20 != 0)
     {
         eax = self->f_20;
         *out_ecx = ecx;
         *out_edx = edx;
-        *out_eax = XI_CALL_AT(-8, (uintptr_t)c_101907d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uint32_t)eax));
+        *out_eax = XI_CALL_AT(-8, (uintptr_t)c_101907d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
         t3 = (*out_ecx);
         t4 = (uint32_t)(*out_edx);
         self->f_20 = 0u;

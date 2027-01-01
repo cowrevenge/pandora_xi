@@ -8,19 +8,19 @@
 
 uint32_t CTkHandOver_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x34u;
-uint32_t eax;
-    uint32_t ebp = in_ebp;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t eax;
+    uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi = in_edi;
-    uint32_t edx = in_edx;
-    uint32_t esi = in_esi;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
     uint32_t loc_24;
     uint32_t t1;
     uint32_t t10;
@@ -36,10 +36,10 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-;
+
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
-    t1 = xi_ld32(self + (8));
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
     xi_st16(pnx_sp0 + (-8), (uint16_t)(0u));
     xi_st16(pnx_sp0 + (-6), (uint16_t)(0u));
     xi_st16(pnx_sp0 + (-4), (uint16_t)(0u));
@@ -62,37 +62,35 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
         *out_ebx = (uint32_t)(uintptr_t)(self);
         *out_edi = 0u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
-        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, ecx), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0xbu, 1u, 0u, edi, edx, (pnx_sp0_src - 0x2cu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, ecx), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0xbu, 1u, (*out_ebx), (*out_edi), (*out_edx), (pnx_sp0_src - 0x2cu), out_edx);
         xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
         t2 = xi_ld32(pnx_sp0 + (-6)) + 1u;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t2));
         t3 = xi_ld32(pnx_sp0 + (-4)) + 8u;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t3));
-        t4 = xi_ld32(self + (60));
+        t4 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x3cu));
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t4));
         *out_ebx = (uint32_t)(uintptr_t)(self);
         *out_eax = t4;
         *out_edx = t3;
-        t5 = CTkMoney_DrawMoneyStringRA(1u, t4, t3, t2, ebp, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x2cu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t5 = CTkMoney_DrawMoneyStringRA(1u, t4, t3, t2, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x2cu), &pnx_callee_eax, &reg_ecx, out_edx);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
         ebp = 0u;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u);
+        esi = (uint32_t)(uintptr_t)(self) + 0x18u;
 L_10139c2f: ;
-        if (xi_ld16(XI_PTR(unsigned char *, esi) + (0)) == 0u)
+        if (xi_ld16(XI_PTR(unsigned char *, esi)) == 0u)
         {
-            eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (0));
+            eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi));
         }
         else
         {
-            eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (0));
+            eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi));
             xi_st32(pnx_sp0 + (-28), (uint32_t)((uint16_t)eax));
             *out_eax = (uint16_t)eax;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x18u;
-            t7 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), (uint16_t)eax, eax, ebp, in_ebx, edi, edx, esi, ebp, edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t7 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), (uint16_t)eax, (*out_eax), (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebp), (*out_edi), (*out_esi), (pnx_sp0_src - 0x20u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
             t8 = (*out_edx);
             if (t7 == 0u)
             {
@@ -109,22 +107,21 @@ L_10139c2f: ;
                 xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
                 *out_ebx = (uint32_t)(uintptr_t)(self);
                 *out_edi = edi;
-                pnx_esp = pnx_sp0_src - 0x18u;
-                (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), ebp + 1u, 1u, 0u, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-                if (xi_ld32(XI_PTR(unsigned char *, edi) + (5312)) == 0u)
+                CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), ebp + 1u, 1u, (*out_ebx), (*out_edi), (*out_edx), (pnx_sp0_src - 0x2cu), out_edx);
+                if (xi_ld32(XI_PTR(unsigned char *, edi + 0x14c0u)) == 0u)
                 {
-                    eax = xi_ld32(XI_PTR(unsigned char *, edi) + (5312));
+                    eax = xi_ld32(XI_PTR(unsigned char *, edi + 0x14c0u));
                     goto L_10139c87;
                 }
-                eax = xi_ld32(XI_PTR(unsigned char *, edi) + (5312));
-                if (xi_ld16(XI_PTR(unsigned char *, eax) + (0)) <= 1u)
+                eax = xi_ld32(XI_PTR(unsigned char *, edi + 0x14c0u));
+                if (xi_ld16(XI_PTR(unsigned char *, eax)) <= 1u)
                 {
-                    eax = (eax & 0xffffff00u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0)) > 1u;
+                    eax = (eax & 0xffffff00u) | xi_ld16(XI_PTR(unsigned char *, eax)) > 1u;
                     goto L_10139c87;
                 }
                 xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(0x80808080u));
-                t9 = xi_ld8(XI_PTR(unsigned char *, esi) + (3));
+                t9 = xi_ld8(XI_PTR(unsigned char *, esi + 3u));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(t9));
                 eax = t9;
                 loc_24 = t9;
@@ -134,12 +131,11 @@ L_10139c90: ;
                 xi_st32(pnx_sp0 + (-44), (uint32_t)(t10));
                 t11 = xi_ld32(pnx_sp0 + (-8));
                 xi_st32(pnx_sp0 + (-48), (uint32_t)(t11));
-                t12 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (0));
+                t12 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi));
                 xi_st32(pnx_sp0 + (-52), (uint32_t)(t12));
                 *out_eax = t12;
                 *out_edx = t11;
-                pnx_esp = pnx_sp0_src - 0x18u;
-                t13 = (CTkItemData_IsLoaded(t12, t11, t10, 0x3f800000u, loc_24, 0x80808080u, 0u, ebp, ebp, 0u, esi, (pnx_esp - 0x20u), (pnx_esp - 0x20u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                { pnx_callee_eax = (*out_eax); reg_ecx = (XI_GLOBAL(uint32_t, 0x10621808u)); t13 = (CTkItemData_IsLoaded(t12, t11, t10, 0x3f800000u, loc_24, 0x80808080u, 0u, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (pnx_sp0_src - 0x38u), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax); }
                 t14 = (*out_edx);
                 eax = t13;
                 edx = t14;
@@ -168,4 +164,5 @@ L_10139c87: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
     loc_24 = 0u;
     goto L_10139c90;
+    return 0u;
 }

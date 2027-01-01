@@ -1,20 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10157620.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10157620 */
+#define XI_TYPED
 #include "CTkInputCtrl_ResetAllFlg_10157620.h"
 #include "CTkMenuMng_SetCurMCD_1015e850.h"
 
-void CTkInputCtrl_ResetAllFlg(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t CTkInputCtrl_ResetAllFlg(struct o_10157620_0 *param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint16_t *)((char *)(param_1) + 104u) = (uint16_t)(0);
-;
-      (CTkMenuMng_SetCurMCD(XI_CAST(unsigned char *, 274864184u), 0u, in_eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t t1;
+    param_1->f_68 = (uint16_t)0u;
+    t1 = ((XI_AT(-8) CTkMenuMng_SetCurMCD((struct o_1015e850_0 *)(&g_10621838), 0, reg_eax, in_edx, &pnx_callee_eax, out_edx)), pnx_callee_eax);
+    eax = t1;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkInputCtrl_ResetAllFlg(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkInputCtrl_ResetAllFlg((struct o_10157620_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "sqskIOSaveFile_in_file_sqskSkeleton_shared_step_102917e0.h"
 
-void sqskIOSaveFile_in_file_sqskSkeleton_shared_step(struct o_10251090_v202 *param_1, uint32_t *param_2)
+void sqskIOSaveFile_in_file_sqskSkeleton_shared_step(struct o_102917e0_0 *param_1, struct o_100013c0_t3 *param_2)
 {
-    *param_2 = param_1->f_98;
+    param_2->f_0 = param_1->f_98;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqskIOSaveFile_in_file_sqskSkeleton_shared_step(a0, a1) sqskIOSaveFile_in_file_sqskSkeleton_shared_step((struct o_10251090_v202 *)(uintptr_t)(a0), (a1))
+#define sqskIOSaveFile_in_file_sqskSkeleton_shared_step(a0, a1) sqskIOSaveFile_in_file_sqskSkeleton_shared_step((struct o_102917e0_0 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1))

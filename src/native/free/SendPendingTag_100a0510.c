@@ -1,40 +1,37 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a0510 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a0510.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SendPendingTag_100a0510.h"
 #include "enQueSet_100ddd20.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 #include "net_get_pending_tag_buffer_100a0570.h"
 #include "net_get_pending_tag_count_100a0580.h"
 
-/* not converted yet: gcZoneSendQueSearch */
-#ifdef XI_JUDGE32
-#include "gcZoneSendQueSearch_100fc3c0.h"
-#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#endif
-uint32_t SendPendingTag(uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t SendPendingTag(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
-    uintptr_t edx = in_edx;
-    uintptr_t esi;
-    uintptr_t t1;
-    uintptr_t t10;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
     uint32_t t11;
-    uintptr_t t12;
-    uintptr_t t2;
-    uintptr_t t3;
+    uint32_t t12;
+    uint32_t t2;
+    uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    uintptr_t t7;
+    uint32_t t7;
     uint32_t t8;
-    uintptr_t t9;
+    uint32_t t9;
+
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x5bu, &pnx_callee_eax, out_ecx, out_edx, 0x5bu, 0u, 0u);
+    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, reg_ebp, (*out_ecx), reg_edi, (*out_edx), (*out_edx), 0x5bu, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_edx);
-    if (t1 == 0)
+    if (t1 == 0u)
     {
         eax = t1;
         goto L_100a056b;
@@ -42,33 +39,27 @@ uint32_t SendPendingTag(uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
     eax = t1;
     edx = t2;
     esi = t1;
-    ((struct o_100a0510_v10 *)esi)->f_c_2 = (uint16_t)(*((uint16_t *)((unsigned char *)&g_10482f18.f_0_4 + 2)));
-    t3 = g_10480aa4;
-    ((struct o_100a0510_v10 *)esi)->f_4 = t3;
-    t4 = *((uint16_t *)((unsigned char *)&g_10485f7a.f_0_4 + 2));
-    ((struct o_100a0510_v10 *)esi)->f_10_2 = (uint16_t)((uint16_t)t4);
+    xi_st16(XI_PTR(unsigned char *, esi + 0xcu), (uint16_t)((XI_GLOBAL(uint16_t, 0x10482f1au))));
+    t3 = (XI_GLOBAL(uint32_t, 0x10480aa4u));
+    xi_st32(XI_PTR(unsigned char *, esi + 4u), (uint32_t)(t3));
+    t4 = (XI_GLOBAL(uint16_t, 0x10485f7cu));
+    xi_st16(XI_PTR(unsigned char *, esi + 0x10u), (uint16_t)((uint16_t)t4));
     *out_ecx = t3;
-    *out_edx = ((uint32_t)edx & 0xffff0000u) | t4;
-    t5 = *((uint16_t *)((unsigned char *)&g_10482f18.f_0_4 + 2));
-    t6 = (net_get_pending_tag_count(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    *out_edx = (edx & 0xffff0000u) | t4;
+    t5 = (XI_GLOBAL(uint16_t, 0x10482f1au));
+    { pnx_callee_eax = reg_eax; t6 = (net_get_pending_tag_count(&pnx_callee_eax), pnx_callee_eax); }
     t7 = (*out_ecx);
-    t8 = (uint32_t)(*out_edx);
-    ((struct o_100a0510_v10 *)esi)->f_12_2 = (uint16_t)((uint16_t)t6);
-    ((struct o_100a0510_v10 *)esi)->f_e_2 = (uint16_t)1u;
+    t8 = (*out_edx);
+    xi_st16(XI_PTR(unsigned char *, esi + 0x12u), (uint16_t)((uint16_t)t6));
+    xi_st16(XI_PTR(unsigned char *, esi + 0xeu), (uint16_t)(1u));
     *out_ecx = t7;
     *out_edx = t8;
-    t9 = (net_get_pending_tag_buffer(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t9 = (net_get_pending_tag_buffer(&pnx_callee_eax), pnx_callee_eax); }
     t10 = (*out_ecx);
-    t11 = (uint32_t)(*out_edx);
-    ((struct o_100a0510_v10 *)esi)->f_8 = t9;
-    t12 = enQueSet((struct o_100ddd20_0 *)esi, 0x14u, 0u, &pnx_callee_edx);
-    return ((uint32_t)t12 & 0xffffff00u) | 1u;
-L_100a056b:;
-    return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    t11 = (*out_edx);
+    xi_st32(XI_PTR(unsigned char *, esi + 8u), (uint32_t)(t9));
+    t12 = enQueSet(esi, 0x14u, 0u, out_edx);
+    return (t12 & 0xffffff00u) | 1u;
+L_100a056b: ;
+    return eax & 0xffffff00u;
 }
-
-#undef gcZoneSendQueSearch
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define SendPendingTag(a0, a1, a2, a3) SendPendingTag((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

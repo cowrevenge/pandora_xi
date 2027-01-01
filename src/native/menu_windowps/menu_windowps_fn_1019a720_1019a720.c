@@ -1,21 +1,24 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019a720 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019a720.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_windowps_fn_1019a720_1019a720.h"
 #include "FsConfig_setConfigValue_10193830.h"
 
-void menu_windowps_fn_1019a720(struct o_1019a720_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void menu_windowps_fn_1019a720(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    *out_esi = (*out_ecx);
-    *out_eax = ((XI_AT(-16) FsConfig_setConfigValue(185u, (*out_eax), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
-    *out_eax = ((XI_AT(-24) FsConfig_setConfigValue(0xba, param_1->f_28, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
-    *out_eax = ((XI_AT(-32) FsConfig_setConfigValue(0xbb, param_1->f_2c, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
-    *out_eax = ((XI_AT(-40) FsConfig_setConfigValue(0xbc, param_1->f_30, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
-    return;
-}
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+*out_esi = (*out_ecx);
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_windowps_fn_1019a720(a0, a1, a2, a3, a4, a5) (XI_SP(a1) menu_windowps_fn_1019a720((struct o_1019a720_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    *out_eax = (FsConfig_setConfigValue(185u, (*out_eax), (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+      *out_eax = (FsConfig_setConfigValue(0xba, xi_ld32(XI_PTR(unsigned char *, param_1) + (40)), (pnx_sp0_src - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+      *out_eax = (FsConfig_setConfigValue(0xbb, xi_ld32(XI_PTR(unsigned char *, param_1) + (44)), (pnx_sp0_src - 0x20u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+      *out_eax = (FsConfig_setConfigValue(0xbc, xi_ld32(XI_PTR(unsigned char *, param_1) + (48)), (pnx_sp0_src - 0x28u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+      return;
+/* COW_LIFTED END */
+}

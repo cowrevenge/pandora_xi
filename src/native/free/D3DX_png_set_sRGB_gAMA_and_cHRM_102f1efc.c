@@ -8,9 +8,9 @@ void D3DX_png_set_sRGB_gAMA_and_cHRM(uint32_t pnx_entry, void *self, uint32_t ar
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -25,41 +25,40 @@ void D3DX_png_set_sRGB_gAMA_and_cHRM(uint32_t pnx_entry, void *self, uint32_t ar
             in_eax = (uint32_t)(*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102f1f05;
         case 2:
             in_eax = (uint32_t)(*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102f1f0b;
         case 3:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102f1f19;
         case 4:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102f1f30;
         case 5:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102f1f33;
         default:
             break;
     }
-E_102f1efc:;
     if (arg1 == 0u)
     {
         edx = in_edx;
@@ -76,7 +75,7 @@ E_102f1efc:;
         E_102f1f0b:;
             *out_eax = in_eax;
             *out_edx = in_edx;
-            t1 = D3DX_png_set_sRGB((uintptr_t)self, arg1, (struct o_102c8507_1 *)arg2, arg3, out_ecx, out_edx);
+            t1 = D3DX_png_set_sRGB((*out_eax), arg1, (struct o_102c8507_1 *)arg2, arg3, out_ecx, out_edx);
             t2 = (*out_ecx);
             t3 = (uint32_t)(*out_edx);
             eax = t1;
@@ -84,7 +83,7 @@ E_102f1efc:;
             edx = t3;
         E_102f1f19:;
             *out_edx = edx;
-            (D3DX_png_set_gAMA(arg1, (struct o_102f1e01_1 *)arg2, cow_dlo(g_10343428)), 0u);
+            D3DX_png_set_gAMA(arg1, (struct o_102f1e01_1 *)arg2, cow_dlo(g_10343428));
             t4 = (uint32_t)(*out_edx);
             edx = t4;
         E_102f1f30:;

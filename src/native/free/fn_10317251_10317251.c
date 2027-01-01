@@ -27,58 +27,66 @@ extern uintptr_t fn_103185ec(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_
 extern void free_NMSG_WRITE_10321d5c(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define free_NMSG_WRITE_10321d5c(sp, ...) (free_NMSG_WRITE_10321d5c)(__VA_ARGS__)
 #endif
-void fn_10317251(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void fn_10317251(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10317251_8 *t1;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10317251_8 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10313448_t3 *)(*out_eax));
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             goto E_10317258;
         case 2:
-            eax = (uintptr_t)((struct o_10317251_8 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10313448_t3 *)(*out_eax));
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             goto E_1031725f;
         default:
             break;
     }
-E_10317251:;
     *out_ecx = self;
     *out_edx = in_edx;
-    t1 = (free_NMSG_WRITE_10321d5c(-8, 0x0u, 0xau, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xau), ((struct o_10317251_8 *)(*out_eax)));
+    {
+        pnx_callee_eax = (uintptr_t)((struct o_10313448_t3 *)(*out_eax));
+        t1 = (free_NMSG_WRITE_10321d5c(-8, 0x0u, 0xau, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xau), pnx_callee_eax);
+    }
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
-    eax = (uintptr_t)t1;
+    eax = t1;
     ecx = t2;
     edx = t3;
 E_10317258:;
-    *out_eax = (uintptr_t)((struct o_10317251_8 *)eax);
-    t4 = ((uint32_t)fn_103185ec(-12, 0x0u, ecx, 0x16u, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    t5 = (uint32_t)(*out_edx);
+    *out_eax = eax;
+    t4 = ((uint32_t)fn_103185ec(-12, 0x0u, ecx, 0x16u, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t5 = (*out_edx);
     eax = t4;
     edx = t5;
 E_1031725f:;
-    (XI_AT(-8) free_exit_103158ff((void *)(*out_ecx), 3u, eax, in_ebx, in_edi, edx, in_esi, out_edx));
-    XI_TRAP(0x317263u, "no way on");
+    (XI_AT(-8) free_exit_103158ff((void *)(*out_ecx), 3u, (*out_eax), reg_ebx, reg_edi, (*out_edx), reg_esi, out_edx));
+    XI_TRAP(0u, "switch");
+    return;
 }
 
 #undef fn_103185ec
 #undef free_NMSG_WRITE_10321d5c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_10317251(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) fn_10317251(((a0) == 0x10317258u ? 1u : (a0) == 0x1031725fu ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define fn_10317251(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) fn_10317251(((a0) == 0x10317258u ? 1u : (a0) == 0x1031725fu ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

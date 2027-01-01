@@ -8,8 +8,8 @@ uint32_t CBaseList_node_cache_push(struct o_10269ff0_0 *self, struct o_10269ff0_
     uint32_t edi;
     uintptr_t edx;
     uintptr_t t1;
-    uintptr_t *t2;
-    uintptr_t *t3;
+    struct o_10004eb0_0 *t2;
+    struct o_10004eb0_0 *t3;
     uint32_t t4;
     uint32_t t5;
     if (arg1 == 0)
@@ -31,13 +31,13 @@ uint32_t CBaseList_node_cache_push(struct o_10269ff0_0 *self, struct o_10269ff0_
         if (arg2->f_4 != 0)
         {
             edx = (uintptr_t)arg2->f_4;
-            ((struct o_1001b0f0_v30 *)edx)->f_4 = (uintptr_t)self->f_0;
+            ((struct o_1001b0f0_v31 *)edx)->f_4 = (uintptr_t)self->f_0;
         }
         if (self->f_0 != 0)
         {
             edx = (uintptr_t)self->f_0;
             t1 = (uintptr_t)arg2->f_4;
-            *((uintptr_t *)edx) = t1;
+            ((struct o_10004ed0_0 *)edx)->f_0 = t1;
         }
         if (arg2->f_0 == 0)
         {
@@ -45,17 +45,17 @@ uint32_t CBaseList_node_cache_push(struct o_10269ff0_0 *self, struct o_10269ff0_
         }
         t2 = arg1->f_4;
         t3 = arg1->f_4;
-        self->f_0 = t2;
+        self->f_0 = (struct o_10004ed0_0 *)t2;
         if (t3 == 0)
         {
             edx = (uintptr_t)t2;
             self->f_4 = edx;
         }
-        arg2->f_4 = (struct o_1001b0f0_v30 *)arg1;
+        arg2->f_4 = (struct o_1001b0f0_v31 *)arg1;
         if (self->f_0 != 0)
         {
             edx = (uintptr_t)self->f_0;
-            *((uintptr_t *)edx) = 0u;
+            ((struct o_10004ed0_0 *)edx)->f_0 = 0u;
         }
         arg1->f_4 = 0;
         t4 = self->f_8 - edi;

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t DmsgText_CallFreeData_on_static_object_b(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uintptr_t *out_edx);
+uintptr_t DmsgText_CallFreeData_on_static_object_b(uintptr_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DmsgText_CallFreeData_on_static_object_b(a0, a1, a2, a3, a4, a5) (XI_SP(a4) DmsgText_CallFreeData_on_static_object_b((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define DmsgText_CallFreeData_on_static_object_b(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) DmsgText_CallFreeData_on_static_object_b((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))))
 #endif

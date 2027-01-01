@@ -6,15 +6,38 @@
 void FDtHist_NumberOfDispSlots_wrapper(struct o_1010a510_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint16_t uVar1;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_eax = (uint32_t)(*out_eax);
+    uint32_t in_eax = in0_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t eax;
+    struct o_1010a420_v4 *ecx;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
     if (param_1->f_8f0 == 0)
     {
-        *out_eax = 0;
+        goto L_1010a525;
+    }
+    ecx = param_1->f_8f0;
+    *out_eax = in_eax;
+    *out_edx = in_edx;
+    t1 = (XI_AT(-4) FDtHist_NumberOfDispSlots(ecx, (*out_edx), reg_esi, &pnx_callee_eax, out_edx));
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    {
+        *out_eax = (uint16_t)eax;
         return;
     }
-    uVar1 = (XI_AT(-4) FDtHist_NumberOfDispSlots(((struct o_1010a420_v4 *)(*out_ecx)), (*out_edx), 0u, out_eax, out_edx));
-    *out_eax = (uint32_t)uVar1;
-    return;
+L_1010a525:;
+    {
+        *out_eax = 0u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

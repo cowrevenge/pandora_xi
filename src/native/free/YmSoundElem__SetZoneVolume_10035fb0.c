@@ -56,7 +56,7 @@ uintptr_t YmSoundElem__SetZoneVolume(void *self, uintptr_t in_edx, uint32_t in_f
     t7 = (*out_edx);
     *out_eax = g_10463910;
     t8 = g_10463910;
-    t9 = SqsSeVolumeDirect(t8, t5, 0u, (uint32_t)eax, out_eax);
+    t9 = SqsSeVolumeDirect(t8, t5, 0u, eax, out_eax);
     return t9;
 L_1003600e:;
 L_10036010:;

@@ -4,8 +4,8 @@
 
 uint32_t CIwHnYesNo_OnInitialUpdatePrimitive(struct o_10164a60_0 *self, uintptr_t *out_edx)
 {
-    uint32_t t1;
-    struct o_10164a60_v1 *t2;
+    uintptr_t t1;
+    struct o_10164860_v3 *t2;
     if (((int32_t)self->f_2c) < 0)
     {
         self->f_2c = 0u;

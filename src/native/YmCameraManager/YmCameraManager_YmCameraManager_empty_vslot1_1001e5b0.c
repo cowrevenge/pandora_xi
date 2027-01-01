@@ -13,7 +13,7 @@ uintptr_t YmCameraManager_YmCameraManager_empty_vslot1(uint32_t *arg1, uint32_t 
     uintptr_t edx;
     uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     struct o_1001e5b0_v25 *t5;
     uintptr_t t6;
@@ -46,7 +46,7 @@ L_1001e5c0:;
         edx = t2;
         *out_eax = eax;
         *out_edx = (uint32_t)edx;
-        t3 = (camera_manager_set_current_camera(0, out_eax, &pnx_callee_ecx), (uint32_t)(*out_eax));
+        t3 = (camera_manager_set_current_camera(0, out_eax, &pnx_callee_ecx), (*out_eax));
         t4 = (uint32_t)(*out_edx);
         eax = t3;
         ecx = g_10456d6c;

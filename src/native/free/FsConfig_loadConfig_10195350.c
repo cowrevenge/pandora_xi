@@ -39,26 +39,72 @@ extern uintptr_t FsConfig__loadCharacterConfig(uint32_t, uintptr_t, uintptr_t, u
 extern void FsConfig_FsConfig_apply_chat_filter_values(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsConfig_FsConfig_apply_chat_filter_values(sp, ...) (FsConfig_FsConfig_apply_chat_filter_values)(__VA_ARGS__)
 #endif
-void FsConfig_loadConfig(struct o_10195350_0 *param_1, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void FsConfig_loadConfig(uintptr_t param_1, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t iVar1;
-    *out_eax = (XI_AT(-64) StAvatarInfo_SendBytePairKind0(0, (*out_eax), 8, 0u, out_eax));
-    iVar1 = ((uint32_t)FsConfig__loadCharacterConfig(-8, 0x0u, (uintptr_t)param_1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    if (iVar1 < 0)
+    uint32_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uint32_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    *out_edx = in_edx;
+    t1 = (XI_AT(-16) StAvatarInfo_SendBytePairKind0(0u, in_eax, 8u, 8u >> 8, &pnx_callee_eax));
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_eax = (uint32_t)eax;
+    *out_edx = edx;
+    t3 = FsConfig__loadCharacterConfig(-8, 0x0u, param_1, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    if (((int32_t)eax) < 0)
     {
-        *out_eax = (FsConfig_FsConfig_apply_chat_filter_values(-12, (uintptr_t)param_1, 1u, (*out_eax), in_ebx, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        *out_edx = edx;
+        t5 = (FsConfig_FsConfig_apply_chat_filter_values(-12, param_1, 1u, eax, reg_ebx, (*out_edx), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        t6 = (uint32_t)(*out_edx);
+        eax = t5;
+        edx = t6;
     }
-    *out_eax = FsConfig_FsConfig_readConfigFile(-8, 0x0u, (uintptr_t)((struct x_FsConfig *)(*out_ecx)), (uintptr_t)((struct x_FsConfig *)(*out_ecx)), in_cf, in_df, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-    *out_eax = (XI_AT(-64) StAvatarInfo_SendBytePairKind0(1u, (*out_eax), 8u, 0u, out_eax));
-    param_1->f_9 = (uint8_t)1;
-    *out_eax = 1;
-    return;
+    reg_esi = param_1;
+    *out_eax = eax;
+    *out_edx = edx;
+    {
+        pnx_callee_eax = (*out_eax);
+        t7 = FsConfig_FsConfig_readConfigFile(-8, 0x0u, param_1, 0u, in_cf, in_df, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
+    eax = t7;
+    ecx = t8;
+    edx = t9;
+    (XI_AT(-16) StAvatarInfo_SendBytePairKind0(1u, eax, 8u, 8u >> 8, &pnx_callee_eax));
+    ((struct o_10195350_0 *)param_1)->f_9 = (uint8_t)1u;
+    reg_esi = in_esi;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
 
 #undef FsConfig_FsConfig_readConfigFile
@@ -66,4 +112,4 @@ void FsConfig_loadConfig(struct o_10195350_0 *param_1, uint32_t in_cf, uint32_t 
 #undef FsConfig_FsConfig_apply_chat_filter_values
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsConfig_loadConfig(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a11) FsConfig_loadConfig((struct o_10195350_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define FsConfig_loadConfig(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a11) FsConfig_loadConfig((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

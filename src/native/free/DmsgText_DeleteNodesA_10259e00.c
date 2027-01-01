@@ -6,79 +6,79 @@ uintptr_t DmsgText_DeleteNodesA(uint32_t pnx_entry, struct o_10259e00_1 *self, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t eax = in_eax;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10259e00_v20 *t1;
-    uint32_t *t2;
+    uintptr_t t1;
+    struct o_100013c0_t3 *t2;
     uintptr_t t3;
     switch (pnx_entry)
     {
         case 1:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10259e0a;
         case 2:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10259e14;
         case 3:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10259e1a;
         case 4:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10259e21;
         default:
             break;
     }
-E_10259e00:;
     if (self->f_4 == 0)
     {
         edx = in_edx;
         goto L_10259e21;
     }
-    ecx = (uintptr_t)self->f_4;
+    ecx = self->f_4;
     edx = in_edx;
 L_10259e0a:;
 E_10259e0a:;
-    t1 = ((struct o_10259e00_v19 *)ecx)->f_4;
+    t1 = ((struct o_1000be50_v51 *)ecx)->f_4;
     self->f_4 = t1;
-    if (((struct o_10259e00_v19 *)ecx) != 0)
+    if (((struct o_1000be50_v51 *)ecx) != 0)
     {
-        eax = (uintptr_t)t1;
+        eax = t1;
     E_10259e14:;
-        *out_edx = (uintptr_t)((struct o_10259e00_v23 *)ecx)->f_0;
-        t2 = ((struct o_10259e00_v23 *)ecx)->f_0;
-        XI_CALL_AT(-4, (uintptr_t)(*t2), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10259e00_v23 *)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
+        t2 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        XI_CALL_AT(-4, (uintptr_t)t2->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t3 = (*out_edx);
         edx = t3;
     }
 E_10259e1a:;
     if (self->f_4 != 0)
     {
-        ecx = (uintptr_t)self->f_4;
+        ecx = self->f_4;
         goto L_10259e0a;
     }
 L_10259e21:;
@@ -87,7 +87,7 @@ E_10259e21:;
     self->f_0 = 0u;
     *out_esi = in_esi;
     *out_edx = edx;
-    return eax;
+    return reg_eax;
 }
 
 #undef l_4

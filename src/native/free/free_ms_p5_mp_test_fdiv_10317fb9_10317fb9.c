@@ -21,24 +21,23 @@ void free_ms_p5_mp_test_fdiv_10317fb9(uint32_t pnx_entry, void *self, uintptr_t 
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             goto E_10317fc8;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             goto E_10317fd8;
         case 3:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             goto E_10317fdd;
         default:
             break;
     }
-E_10317fb9:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = XI_CALL_AT(0, (uintptr_t)g_1032914c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_1034a2f4));
@@ -72,13 +71,12 @@ E_10317fc8:;
     ecx = t5;
     edx = t6;
 E_10317fd8:;
-    XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)0u);
+    XI_CALL_AT(0, (uintptr_t)eax, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)0u);
     return;
 L_10317fdd:;
 E_10317fdd:;
     *out_edx = edx;
-    free_ms_p5_test_fdiv_10317f7b(0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp);
-    return;
+    *out_eax = free_ms_p5_test_fdiv_10317f7b(0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_ebp);
     return;
 }
 

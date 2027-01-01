@@ -2,11 +2,14 @@
 #define XI_TYPED
 #include "vec2_add_scalar_10027050.h"
 
-void vec2_add_scalar(struct o_10026f50_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
+void vec2_add_scalar(struct o_10026f50_0 *param_1, float param_2, uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)param_1;
-    param_1->f_0 = (float)((*(float *)&param_2) + param_1->f_0);
-    param_1->f_4 = (float)((*(float *)&param_2) + param_1->f_4);
+    double d1;
+    double d2;
+    d1 = xi_fr(0x27fu, ((double)param_2) + ((double)param_1->f_0));
+    param_1->f_0 = (float)((float)d1);
+    d2 = xi_fr(0x27fu, ((double)param_2) + ((double)param_1->f_4));
+    param_1->f_4 = (float)((float)d2);
     return;
 }
 

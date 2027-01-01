@@ -1,39 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b3d70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b3d70 */
+#define XI_TYPED
 #include "XiEvent_fn_100b3d70_100b3d70.h"
 #include "SearchUniqueID_100b3660.h"
 #include "XiEvent_XiEvent_store_members_for_event_find_actor_by_unique_id_100b3820.h"
 
-uint32_t XiEvent_fn_100b3d70(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiEvent_fn_100b3d70(uintptr_t arg1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
-    t1 = SearchUniqueID(arg1, edx, (pnx_esp - 0x8u), &pnx_callee_edx);
-    if (t1 == 0u)
+    uintptr_t *t1;
+    t1 = ((uintptr_t *)SearchUniqueID(arg1, (*out_edx), out_edx));
+    if (t1 == 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         goto L_100b3db1;
     }
-    eax = t1;
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 4u)) == 0u)
+    eax = (uintptr_t)t1;
+    if (g_10480af0.a_0[(int32_t)((uint32_t)(*((uintptr_t *)eax)))] == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 4u));
+        eax = g_10480af0.a_0[(int32_t)((uint32_t)(*((uintptr_t *)eax)))];
         goto L_100b3db1;
     }
-    ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 4u));
-    if (!(xi_ld32(XI_PTR(unsigned char *, eax) + (288)) >> 7u & 1u)) goto L_100b3db1;
-    edx = xi_ld32(XI_PTR(unsigned char *, eax) + (288)) >> 7u;
-    if ((int8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (288)) >= 0) goto L_100b3db1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    ecx = *((uintptr_t *)eax);
+    eax = g_10480af0.a_0[(int32_t)((uint32_t)(*((uintptr_t *)eax)))];
+    if (!(((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 7u) & 1u))
+    {
+        goto L_100b3db1;
+    }
+    edx = (uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 7u;
+    if (((int8_t)((struct o_10077cf0_v12 *)eax)->f_120_1) >= 0)
+    {
+        goto L_100b3db1;
+    }
     *out_edx = edx;
-    return (XiEvent_XiEvent_store_members_for_event_find_actor_by_unique_id(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, eax) + (212))), (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
-L_100b3db1: ;
+    {
+        pnx_callee_eax = eax;
+        return (XiEvent_XiEvent_store_members_for_event_find_actor_by_unique_id((struct o_100b3820_0 *)((struct o_10077cf0_v12 *)eax)->f_d4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+L_100b3db1:;
     return 0xffffffffu;
-    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_fn_100b3d70(a0, a1, a2, a3) XiEvent_fn_100b3d70((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

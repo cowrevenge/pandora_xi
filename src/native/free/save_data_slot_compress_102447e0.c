@@ -22,18 +22,24 @@ uint32_t save_data_slot_compress(uint32_t pnx_entry, struct o_102447e0_1 *arg1, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edi = in_edi;
+    uint32_t edi;
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t10;
@@ -41,7 +47,7 @@ uint32_t save_data_slot_compress(uint32_t pnx_entry, struct o_102447e0_1 *arg1, 
     uintptr_t t12;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -54,62 +60,61 @@ uint32_t save_data_slot_compress(uint32_t pnx_entry, struct o_102447e0_1 *arg1, 
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102447f2;
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102447f7;
         case 3:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1024483b;
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1024484b;
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10244852;
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10244862;
         default:
             break;
     }
-E_102447e0:;
-    t1 = (XI_AT(-12) YkZip_ctor_alt((struct o_10244870_0 *)arg1, in_edx, out_eax, out_ecx, out_edx));
+    t1 = (XI_AT(-12) YkZip_ctor_alt((struct o_10244870_0 *)arg1, in_edx, &pnx_callee_eax, out_ecx, out_edx));
     t2 = (*out_edx);
     if (((uint8_t)t1) != 0u)
     {
@@ -124,14 +129,26 @@ E_102447f2:;
 L_102447f7:;
 E_102447f7:;
     t3 = arg1->f_14;
-    *out_eax = ((uint32_t)fn_10312031(-28, 0x0u, (*out_ecx), (uintptr_t)(&arg1->p_118), (uintptr_t)(&g_103888b8), in_ebp, edx, in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&arg1->p_118), (uintptr_t)(&g_103888b8)));
-    t4 = (uint32_t)((struct o_n18552 *)arg1->f_c)->f_8;
+    {
+        l_10.f_0 = arg2;
+        l_c.f_0 = (uint32_t)t3;
+        l_8.f_0 = in_edi;
+        pnx_callee_eax = (*out_eax);
+        ((uint32_t)fn_10312031(-28, 0x0u, (*out_ecx), (uintptr_t)(&arg1->p_118), (uintptr_t)(&g_103888b8), reg_ebp, (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&arg1->p_118), (uintptr_t)(&g_103888b8)));
+    }
+    t4 = ((struct o_10244b60_v92 *)arg1->f_c)->f_8;
     t5 = arg1->f_10;
     *out_eax = t5;
     *out_edx = arg1->f_c;
     t6 = g_10662dcc;
     t7 = arg1->f_c;
-    t8 = ((XI_AT(-32) XiFileManager_XiFileManager_forward_for_save_data_slot_compress(t6, (uintptr_t)(&arg1->p_18), (uintptr_t)(&arg1->p_118), 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (struct x_menu_conf1 *)(&arg1->p_18), (uintptr_t)(&arg1->p_118), t5, out_ecx, out_edx)), 0u);
+    {
+        l_10.f_0 = t4;
+        l_c.f_0 = 0u;
+        *out_ecx = t6;
+        (XI_AT(-32) XiFileManager_XiFileManager_forward_for_save_data_slot_compress(0u, 0u, (*out_eax), reg_ebp, reg_ebx, (uint32_t)(*out_edi), (*out_esi), 0u, 0u, 0u, 0u, (struct x_menu_conf1 *)(&arg1->p_18), (uintptr_t)(&arg1->p_118), t5, out_ecx, out_edx));
+        t8 = 0u;
+    }
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (arg1->f_c == 0)
@@ -149,7 +166,7 @@ E_102447f7:;
     E_1024483b:;
         *out_ecx = ecx;
         *out_edx = edx;
-        *out_eax = Mem_FreeBlockMergeNeighbours(0u, eax, &pnx_callee_edx);
+        Mem_FreeBlockMergeNeighbours((*out_edx), eax, out_edx);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         arg1->f_c = 0u;
@@ -161,19 +178,20 @@ E_1024484b:;
     {
         eax = arg1->f_10;
     E_10244852:;
-        *out_eax = (XI_AT(-16) operator_delete(eax, out_eax, out_ecx));
+        (XI_AT(-16) operator_delete(eax, &pnx_callee_eax, out_ecx));
         arg1->f_10 = 0u;
     }
 E_10244862:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return (((((int32_t)edi) > 0) - 1u) & 0xffffff00u) | (((((int32_t)edi) > 0) - 1u) & 0xfeu);
-    return (uint32_t)eax;
 }
 
 #undef fn_10312031
+#undef l_10
 #undef l_4
 #undef l_8
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define save_data_slot_compress(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) save_data_slot_compress(((a0) == 0x102447f2u ? 1u : (a0) == 0x102447f7u ? 2u : (a0) == 0x1024483bu ? 3u : (a0) == 0x1024484bu ? 4u : (a0) == 0x10244852u ? 5u : (a0) == 0x10244862u ? 6u : 0u), (struct o_102447e0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

@@ -10,16 +10,16 @@ uintptr_t DmsgCodeNode_deleting_dtor_r(struct o_1025b060_0 *self, uint32_t arg1,
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     self->f_0 = (uintptr_t)c_1033cee4;
     *out_edx = in_edx;
     t1 = (uint32_t)((uint32_t)((XI_AT(-8) XiString_dtor((uintptr_t)(&self->p_18), eax, out_ecx, out_edx, &pnx_callee_esi)), 0u));
-    t2 = (uint32_t)(*out_ecx);
+    t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     self->f_0 = (uintptr_t)c_1033cee0;
     if (!(arg1 & 1u))

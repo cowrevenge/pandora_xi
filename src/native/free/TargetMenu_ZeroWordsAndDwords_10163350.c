@@ -7,11 +7,11 @@ void TargetMenu_ZeroWordsAndDwords(struct o_10163350_0 *param_1, uintptr_t *out_
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    param_1->f_0 = (uint16_t)0;
-    param_1->f_2 = (uint16_t)0;
+    param_1->f_0_2 = (uint16_t)0;
+    param_1->f_2_2 = (uint16_t)0;
     param_1->f_4 = (uint16_t)0;
     param_1->f_6 = (uint16_t)0;
-    (TargetMenu_ZeroDwords((struct o_1000d950_0 *)param_1, (uintptr_t)param_1, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (TargetMenu_ZeroDwords((struct o_101633d0_0 *)param_1, (uintptr_t)param_1, &pnx_callee_eax, &pnx_callee_edx), 0u);
     *out_eax = (uintptr_t)param_1;
     return;
 }

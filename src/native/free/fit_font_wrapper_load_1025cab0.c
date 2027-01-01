@@ -1,42 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025cab0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025cab0 */
+#define XI_TYPED
 #include "fit_font_wrapper_load_1025cab0.h"
 
-uint32_t fit_font_wrapper_load(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t fit_font_wrapper_load(uint32_t pnx_entry, void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    ;
+    uintptr_t t4;
     switch (pnx_entry)
     {
-    case 0x1025cab9u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1025cab9;
-    case 0x1025cac8u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1025cac8;
-    case 0x1025cacbu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1025cacb;
-    case 0x1025cadcu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1025cadc;
-    default: break;
+        case 1:
+            eax = (*out_eax);
+            self = ((void *)(*out_ecx));
+            in_edx = (uint32_t)(*out_edx);
+            goto E_1025cab9;
+        case 2:
+            eax = (*out_eax);
+            ecx = (uintptr_t)((void *)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            goto E_1025cac8;
+        case 3:
+            eax = (*out_eax);
+            ecx = (uintptr_t)((void *)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            goto E_1025cacb;
+        case 4:
+            eax = (*out_eax);
+            ecx = (uintptr_t)((void *)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            goto E_1025cadc;
+        default:
+            break;
     }
-E_1025cab0:
-    if ((XI_GLOBAL(uint32_t, 0x10669468u)) != 0u)
+    if (g_10669468 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10669468u));
+        eax = g_10669468;
         goto L_1025cadc;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x10669468u));
-E_1025cab9:
+    eax = g_10669468;
+E_1025cab9:;
     *out_eax = eax;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329134u))), 0x10u, 0u, 0u, 0u, 1u, 0x1038ad90u);   /* kernel32.dll!LoadLibraryA */
+    t1 = XI_CALL_AT(0, (uintptr_t)g_10329134, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_1038ad90));
     t2 = (*out_ecx);
-    t3 = (*out_edx);
-    if (t1 != 0u)
+    t3 = (uint32_t)(*out_edx);
+    if (t1 != 0)
     {
         eax = t1;
         ecx = t2;
@@ -44,18 +58,18 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         goto L_1025cacb;
     }
     eax = t1;
-E_1025cac8:
-    return eax & 0xffffff00u;
-L_1025cacb: ;
-E_1025cacb:
+E_1025cac8:;
+    return (uint32_t)eax & 0xffffff00u;
+L_1025cacb:;
+E_1025cacb:;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329138u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 0x1038ad40u);   /* kernel32.dll!GetProcAddress */
-    XI_GLOBAL(uint32_t, 0x1066946cu) = (uint32_t)(t4);
-;
+    t4 = XI_CALL_AT(0, (uintptr_t)g_10329138, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)(&g_1038ad40));
+    g_1066946c = t4;
     eax = t4;
-L_1025cadc: ;
-E_1025cadc:
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+L_1025cadc:;
+E_1025cadc:;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fit_font_wrapper_load(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) fit_font_wrapper_load(((a0) == 0x1025cab9u ? 1u : (a0) == 0x1025cac8u ? 2u : (a0) == 0x1025cacbu ? 3u : (a0) == 0x1025cadcu ? 4u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

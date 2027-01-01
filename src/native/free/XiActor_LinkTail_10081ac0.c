@@ -18,7 +18,7 @@ uint32_t XiActor_LinkTail(struct o_10081ac0_0 *self, uint32_t eax, uint32_t ecx,
     if (r != 0)
     {
         *out_eax = (XiActor_Link_P7XiActor(r, (struct o_10081b30_1 *)((struct o_10081ac0_0 *)esi), &pnx_callee_eax), 0u);
-        *out_edx = (uint32_t)(*out_edx);
+        *out_edx = (*out_edx);
         return (uint32_t)(*out_eax);
     }
     *out_eax = (CXiActor_LinkIntoDrawList((struct o_10081ae0_0 *)((struct o_10081ac0_0 *)esi), (uintptr_t)((struct o_10081ac0_v1 *)(*out_eax)), &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);

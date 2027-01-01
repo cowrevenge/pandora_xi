@@ -21,7 +21,7 @@ extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void png_set_gAMA(void *self, struct o_102c3756_1 *arg1, struct o_102c7f2d_2 *arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, double arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void png_set_gAMA(void *self, struct o_102bcafa_1 *arg1, struct o_102c7f2d_2 *arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, double arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -44,14 +44,14 @@ void png_set_gAMA(void *self, struct o_102c3756_1 *arg1, struct o_102c7f2d_2 *ar
             d1 = arg_0xc;
             if (((xi_fsw(d1, g_103433d8, (*pnx_top), 0u, in_fswx) >> 8u) & 0x41u) != 0u)
             {
-                eax = (in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, g_103433d8, (*pnx_top), 0u, in_fswx));
+                eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, g_103433d8, (*pnx_top), 0u, in_fswx));
                 ecx = (uintptr_t)self;
                 edx = in_edx;
                 x0 = arg_0xc;
             }
             else
             {
-                eax = (in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, g_103433d8, (*pnx_top), 0u, in_fswx));
+                eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, g_103433d8, (*pnx_top), 0u, in_fswx));
                 *out_eax = eax;
                 *out_edx = in_edx;
                 t2 = png_warning(-20, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9690), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
@@ -88,4 +88,4 @@ void png_set_gAMA(void *self, struct o_102c3756_1 *arg1, struct o_102c7f2d_2 *ar
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_gAMA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a7) png_set_gAMA((void *)(uintptr_t)(a0), (struct o_102c3756_1 *)(uintptr_t)(a1), (struct o_102c7f2d_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define png_set_gAMA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a7) png_set_gAMA((void *)(uintptr_t)(a0), (struct o_102bcafa_1 *)(uintptr_t)(a1), (struct o_102c7f2d_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

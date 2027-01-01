@@ -23,7 +23,7 @@ void XiFileManager_XiFileManager_forward_for_CharMakeProcess(uintptr_t in_eax, u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    ((uint32_t)XiFileImpl_XiFileImpl_restart_file_thread(0, (uintptr_t)((struct o_101c1460_0 *)(*out_ecx)), 0u, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    ((uint32_t)XiFileImpl_XiFileImpl_restart_file_thread(0, (uintptr_t)((struct o_101c4cd0_2 *)(*out_ecx)), 0u, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
     return;
 }

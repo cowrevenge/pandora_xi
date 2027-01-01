@@ -4,7 +4,7 @@
 
 void YkPartyListBase_GetPartyInfo(uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)(((struct o_10664390 *)&g_10662e98.f_14f8));
+    *out_eax = (uintptr_t)(&g_10664390);
     return;
 }
 

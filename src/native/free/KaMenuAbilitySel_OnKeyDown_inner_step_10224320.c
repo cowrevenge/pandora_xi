@@ -1,99 +1,126 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10224320.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10224320 */
+#define XI_TYPED
 #include "KaMenuAbilitySel_OnKeyDown_inner_step_10224320.h"
 #include "KaMenuAbilitySel_OnKeyDown_inner_step_inner_step_102240b0.h"
 
-uint32_t KaMenuAbilitySel_OnKeyDown_inner_step(unsigned char *self, uint32_t in_df, uint32_t pnx_sp0_src)
+uint32_t KaMenuAbilitySel_OnKeyDown_inner_step(uintptr_t self, uintptr_t in_df)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t cf;
-    uint32_t eax = 0u;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_ebp = 0u;
+    uintptr_t reg_edx = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t cf;
+    uintptr_t eax;
+    uintptr_t ebx;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t loc_4;
+    uintptr_t esi;
+    uintptr_t loc_4;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t zf;
-    if ((int32_t)xi_ld32(self + (48)) < 0) goto L_10224338;
-    eax = xi_ld32(self + (48));
-    if ((int32_t)eax >= (int32_t)xi_ld32(self + (68))) goto L_10224338;
-    ecx = eax * 8u + xi_ld32(self + (32));
-L_1022433a: ;
-    if ((int32_t)xi_ld32(self + (108)) < 0) goto L_1022434e;
-    eax = xi_ld32(self + (108));
-    if ((int32_t)eax >= (int32_t)xi_ld32(self + (68))) goto L_1022434e;
-    eax = eax * 8u + xi_ld32(self + (32));
-L_10224350: ;
-    if (ecx == 0u)
+    if (((int32_t)((struct o_10224320_0 *)self)->f_30) < 0)
     {
-    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        goto L_10224338;
+    }
+    eax = ((struct o_10224320_0 *)self)->f_30;
+    if (((int32_t)((uint32_t)eax)) >= ((int32_t)((struct o_10224320_0 *)self)->f_44))
+    {
+        goto L_10224338;
+    }
+    ecx = (((uint32_t)eax) * 8u) + ((struct o_10224320_0 *)self)->f_20;
+L_1022433a:;
+    if (((int32_t)((struct o_10224320_0 *)self)->f_6c) < 0)
+    {
+        goto L_1022434e;
+    }
+    eax = ((struct o_10224320_0 *)self)->f_6c;
+    if (((int32_t)((uint32_t)eax)) >= ((int32_t)((struct o_10224320_0 *)self)->f_44))
+    {
+        goto L_1022434e;
+    }
+    eax = (((uint32_t)eax) * 8u) + ((struct o_10224320_0 *)self)->f_20;
+L_10224350:;
+    if (ecx == 0)
+    {
+        loc_4 = self;
     }
     else
     {
-        if (eax == 0u)
+        if (((uint32_t *)eax) == 0)
         {
-    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+            loc_4 = self;
         }
         else
         {
-            if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) >= xi_ld32(XI_PTR(unsigned char *, ecx) + (0)))
+            if ((*((uint32_t *)eax)) >= (*((uint32_t *)ecx)))
             {
-                edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-                ebx = (XI_GLOBAL(uint32_t, 0x10667150u));
-                edi = xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 2u + (XI_GLOBAL(uint32_t, 0x10667150u)) + 0x160u;
-                cf = xi_ld32(XI_PTR(unsigned char *, eax) + (0)) < xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-                zf = xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-                ecx = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 2u + (XI_GLOBAL(uint32_t, 0x10667150u)) + 0x160u));
-    loc_4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 2u + (XI_GLOBAL(uint32_t, 0x10667150u)) + 0x160u)));
-                eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+                edx = *((uint32_t *)ecx);
+                ebx = (uintptr_t)g_10667150;
+                edi = (uintptr_t)(&g_10667150->a_160[(int32_t)(*((uint32_t *)eax))]);
+                cf = (*((uint32_t *)eax)) < (*((uint32_t *)ecx));
+                zf = (*((uint32_t *)eax)) == (*((uint32_t *)ecx));
+                ecx = ((uint32_t)ecx & 0xffff0000u) | g_10667150->a_160[(int32_t)(*((uint32_t *)eax))];
+                loc_4 = ((uint32_t)self & 0xffff0000u) | g_10667150->a_160[(int32_t)(*((uint32_t *)eax))];
+                eax = *((uint32_t *)eax);
                 if (!(cf || zf))
                 {
-                    eax = eax - edx;
-L_10224392: ;
-                    t1 = xi_ld16(XI_PTR(unsigned char *, edi) + (-2));
-                    xi_st16(XI_PTR(unsigned char *, edi) + (0), (uint16_t)((uint16_t)t1));
-                    if (eax != 1u)
+                    eax = ((uint32_t)eax) - edx;
+                L_10224392:;
+                    t1 = ((uint16_t *)edi)[-1];
+                    *((uint16_t *)edi) = (uint16_t)((uint16_t)t1);
+                    if (((uint32_t)eax) != 1u)
                     {
-                        eax = eax - 1u;
-                        ecx = (ecx & 0xffff0000u) | t1;
-                        edi = edi - 2u;
+                        eax = ((uint32_t)eax) - 1u;
+                        ecx = (((uint32_t)ecx) & 0xffff0000u) | t1;
+                        edi = (uintptr_t)(((uint16_t *)edi) + (-1));
                         goto L_10224392;
                     }
-                    eax = eax - 1u;
+                    eax = ((uint32_t)eax) - 1u;
                 }
             }
             else
             {
-                edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-                ebx = (XI_GLOBAL(uint32_t, 0x10667150u));
-                edi = xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 2u + (XI_GLOBAL(uint32_t, 0x10667150u)) + 0x160u;
-    loc_4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 2u + (XI_GLOBAL(uint32_t, 0x10667150u)) + 0x160u)));
-                eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-                esi = eax * 2u + ebx + 0x162u;
-                ecx = edx - eax;
-                while (ecx) { xi_st16(XI_PTR(unsigned char *, edi) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-2 : 2u); edi += (in_df ? (uint32_t)-2 : 2u); ecx--; }
+                edx = *((uint32_t *)ecx);
+                ebx = (uintptr_t)g_10667150;
+                edi = (uintptr_t)(&g_10667150->a_160[(int32_t)(*((uint32_t *)eax))]);
+                loc_4 = ((uint32_t)self & 0xffff0000u) | g_10667150->a_160[(int32_t)(*((uint32_t *)eax))];
+                eax = *((uint32_t *)eax);
+                esi = ((((uint32_t)eax) * 2u) + (uint32_t)ebx) + 0x162u;
+                ecx = edx - ((uint32_t)eax);
+                while ((uint32_t)ecx)
+                {
+                    *((uint16_t *)edi) = (uint16_t)(*((uint16_t *)esi));
+                    esi = (uint32_t)esi + (in_df ? (-2) : 2u);
+                    edi = (uint32_t)edi + (in_df ? (-2) : 2u);
+                    ecx--;
+                }
             }
-            xi_st16(XI_PTR(unsigned char *, ebx + edx * 2u + 0x160u), (uint16_t)((uint16_t)loc_4));
-            t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667150u))) + (5984));
-            t3 = xi_ld32(self + (100));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (KaMenuAbilitySel_OnKeyDown_inner_step_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self), t3, t2, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
+            ((struct o_10224320_v47 *)ebx)->a_160[(int32_t)edx] = (uint16_t)((uint16_t)((uint32_t)loc_4));
+            t2 = g_10667150->f_1760;
+            t3 = ((struct o_10224320_0 *)self)->f_64;
+            {
+                pnx_callee_eax = reg_eax;
+                pnx_callee_ebp = reg_ebp;
+                pnx_callee_esi = reg_esi;
+                (KaMenuAbilitySel_OnKeyDown_inner_step_inner_step((struct o_10222490_0 *)self, t3, t2, &pnx_callee_eax, &pnx_callee_ebp, &reg_edx, &pnx_callee_esi), pnx_callee_eax);
+            }
         }
     }
-    return (uint32_t)(eax);
-L_10224338: ;
+    return reg_eax;
+L_10224338:;
     ecx = 0u;
     goto L_1022433a;
-L_1022434e: ;
+L_1022434e:;
     eax = 0u;
     goto L_10224350;
+    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuAbilitySel_OnKeyDown_inner_step(a0, a1, a2) KaMenuAbilitySel_OnKeyDown_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

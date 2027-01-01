@@ -3,14 +3,16 @@
 #include "CBaseInputPin_AddRef_W3AGKXZ_10260c40.h"
 #include "CBaseInputPin_AddRef_1025f950.h"
 
-void CBaseInputPin_AddRef_W3AGKXZ(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4)
+uint32_t CBaseInputPin_AddRef_W3AGKXZ(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
     uint32_t t1;
     t1 = (uint32_t)arg_0x4;
-    arg_0x4 = (uint32_t)(t1 - 4u);
-    (XI_AT(0) CBaseInputPin_AddRef((uintptr_t)self, arg_0x4));
-    return;
+    arg_0x4 = t1 - 4u;
+    {
+        (XI_AT(0) CBaseInputPin_AddRef(in_edx, arg_0x4));
+        return 0u;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

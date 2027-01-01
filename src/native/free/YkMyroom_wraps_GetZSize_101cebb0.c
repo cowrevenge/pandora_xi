@@ -3,7 +3,7 @@
 #include "YkMyroom_wraps_GetZSize_101cebb0.h"
 #include "YkFurniture_GetZSize_101ceb40.h"
 
-uint32_t YkMyroom_wraps_GetZSize(uintptr_t self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t YkMyroom_wraps_GetZSize(uintptr_t self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t t1;
@@ -14,4 +14,4 @@ uint32_t YkMyroom_wraps_GetZSize(uintptr_t self, double *pnx_st, unsigned *pnx_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkMyroom_wraps_GetZSize(a0, a1, a2, a3, a4) YkMyroom_wraps_GetZSize((uintptr_t)(uintptr_t)(a0), (a2), (a3), (a4))
+#define YkMyroom_wraps_GetZSize(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YkMyroom_wraps_GetZSize((uintptr_t)(uintptr_t)(a0), (a2), (a3), (a4)))

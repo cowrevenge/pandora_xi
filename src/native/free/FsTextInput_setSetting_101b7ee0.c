@@ -6,7 +6,7 @@ void FsTextInput_setSetting(uintptr_t *out_eax)
 {
     uintptr_t uVar1;
     uVar1 = 0;
-    if (((g_1066276c == 0) || (uVar1 = g_1066276c->f_44, uVar1 == 0)) || ((uVar1 != 1) && (uVar1 = (uint32_t)uVar1 - 2, uVar1 != 0)))
+    if (((g_1066276c == 0) || (uVar1 = ((struct o_101a8d60_v1088 *)g_1066276c)->f_44, uVar1 == 0)) || ((uVar1 != 1) && (uVar1 = (uint32_t)uVar1 - 2, uVar1 != 0)))
     {
         *out_eax = (uint32_t)((uint32_t)uVar1 & 0xffffff00);
         return;

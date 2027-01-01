@@ -3,21 +3,38 @@
 #include "YmMusicServer_FadeOut_10037a70.h"
 #include "SqsMusicVolumeFadeOut_102467c0.h"
 
-void YmMusicServer_FadeOut(uint32_t arg1)
+uint32_t YmMusicServer_FadeOut(uint32_t arg1)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = 0u;
+    uintptr_t reg_esi = 0u;
+    uint32_t in_eax = 0u;
+    uint32_t eax;
     uintptr_t ecx;
-    if (g_104638f5.f_0 != 0u)
+    uint32_t t1;
+    if (g_104638f5.f_0 == 0u)
     {
+        eax = (in_eax & 0xffffff00u) | g_104638f5.f_0;
+    }
+    else
+    {
+        eax = (in_eax & 0xffffff00u) | g_104638f5.f_0;
         if (g_1046393c != 0)
         {
             ecx = (uintptr_t)g_1046393c;
-            (SqsMusicVolumeFadeOut(0xffffffffu, arg1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+            reg_eax = arg1;
+            {
+                pnx_callee_eax = reg_eax;
+                t1 = (SqsMusicVolumeFadeOut(0xffffffffu, arg1, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx), (uint32_t)pnx_callee_eax);
+            }
+            eax = t1;
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -27,10 +27,18 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 extern void sqsnSceneAddShadowLight(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqsnSceneAddShadowLight(sp, ...) (sqsnSceneAddShadowLight)(__VA_ARGS__)
 #endif
-void sqmdModelAddShadowLightInLayer(void *self, uint32_t arg4, uint32_t arg5, struct o_102789b0_2 *arg1, struct o_10278ae0_3 *arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqmdModelAddShadowLightInLayer(void *self, uint32_t arg4, uint32_t arg5, struct o_102789b0_2 *arg1, struct o_102789b0_3 *arg2, uintptr_t arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+#ifdef XI_STACK
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#else
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_10;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     uintptr_t ecx;
     uint32_t edi;
     uintptr_t edx;
@@ -40,26 +48,35 @@ void sqmdModelAddShadowLightInLayer(void *self, uint32_t arg4, uint32_t arg5, st
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-16) sqmdModelValidate((uintptr_t)arg1, out_eax, out_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = ((XI_AT(-16) sqmdModelValidate((uintptr_t)arg1, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) != 0u)
     {
         goto L_10278bac;
     }
-    eax = (uint32_t)t1;
+    eax = t1;
     ecx = t2;
     edx = t3;
-    *out_eax = eax;
+    *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_10.f_0 = (uintptr_t)(&g_103b37ec);
+        t4 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    sq_debug_printf(-32, (uintptr_t)(&g_103b3ae4), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b3ae4));
+    {
+        l_18.f_0 = (uintptr_t)(&g_103b3ba4);
+        sq_debug_printf(-32, (uintptr_t)(&g_103b3ae4), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b3ae4));
+    }
     return;
 L_10278bac:;
     if (((int32_t)arg1->f_a4) > 0)
@@ -71,17 +88,17 @@ L_10278bac:;
         {
             goto L_10278bdc;
         }
-        if (((int8_t)arg1->f_54->a_0[(int32_t)(arg1->f_a0[(int32_t)edi])].f_0) >= 0)
+        if (((int8_t)arg1->f_54->a_0[(int32_t)((uint32_t)arg1->f_a0[(int32_t)edi])].f_0) >= 0)
         {
             goto L_10278bfd;
         }
     L_10278bdc:;
         t7 = arg1->f_9c[(int32_t)edi];
-        if (((uint32_t)(((int32_t)t7) >> 0x10u)) == arg3)
+        if ((uint32_t)(((int32_t)t7) >> 0x10u) == arg3)
         {
             eax = t7;
             ecx = (uint32_t)(((int32_t)t7) >> 0x10u);
-            (sqsnSceneAddShadowLight(-32, (uintptr_t)arg2, eax, arg4, out_eax, out_ecx, out_edx), (*out_eax));
+            (sqsnSceneAddShadowLight(-32, (uintptr_t)arg2, eax, arg4, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
         }
     L_10278bfd:;
         if (((int32_t)(edi + 1u)) < ((int32_t)arg1->f_a4))
@@ -96,6 +113,8 @@ L_10278bac:;
 
 #undef sq_debug_printf
 #undef sqsnSceneAddShadowLight
+#undef l_10
+#undef l_18
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdModelAddShadowLightInLayer(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) sqmdModelAddShadowLightInLayer((void *)(uintptr_t)(a0), (a1), (a2), (struct o_102789b0_2 *)(uintptr_t)(a3), (struct o_10278ae0_3 *)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define sqmdModelAddShadowLightInLayer(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) sqmdModelAddShadowLightInLayer((void *)(uintptr_t)(a0), (a1), (a2), (struct o_102789b0_2 *)(uintptr_t)(a3), (struct o_102789b0_3 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

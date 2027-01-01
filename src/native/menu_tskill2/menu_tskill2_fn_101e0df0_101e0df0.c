@@ -1,19 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e0df0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e0df0 */
+#define XI_TYPED
 #include "menu_tskill2_fn_101e0df0_101e0df0.h"
 
-uint32_t menu_tskill2_fn_101e0df0(struct menu_tskill2 *self, uint32_t ch)
+uint32_t menu_tskill2_fn_101e0df0(struct o_101e0df0_0 *self, uint32_t ch)
 {
-const uint8_t target = (uint8_t)ch;
-
-    for (uint32_t i = 0u; i < 10u; ++i)
+    uint32_t eax;
+    uint32_t t1;
+    eax = 0u;
+L_101e0df6:;
+    t1 = self->a_15[(int32_t)eax];
+    if (((uint8_t)t1) == ((uint8_t)ch))
     {
-        if (xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x15u + i)) == target)
-        {
-            return 1u;
-        }
+        goto L_101e0e07;
     }
-
-    return 0u;
-    return 0u;
+    if (((int32_t)(eax + 1u)) < 10)
+    {
+        eax = eax + 1u;
+        goto L_101e0df6;
+    }
+    eax = eax + 1u;
+    return eax & 0xffffff00u;
+L_101e0e07:;
+    return (eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_tskill2_fn_101e0df0(a0, a1) menu_tskill2_fn_101e0df0((struct o_101e0df0_0 *)(uintptr_t)(a0), (a1))

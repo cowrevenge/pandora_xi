@@ -18,7 +18,6 @@ uintptr_t CBaseOutputPin_DeliverBeginFlush(uint32_t pnx_entry, struct o_102632b0
         default:
             break;
     }
-E_102632b0:;
     if (self->f_18 != 0)
     {
         eax = (uintptr_t)self->f_18;
@@ -29,9 +28,8 @@ E_102632b7:;
 L_102632bd:;
 E_102632bd:;
     *out_eax = (uintptr_t)((struct o_100035b0_v27 **)eax);
-    t1 = XI_CALL_AT(0, (uintptr_t)(*((struct o_100035b0_v27 **)eax))->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100035b0_v27 **)eax)), (uintptr_t)((struct o_100035b0_v27 **)eax));
+    t1 = XI_CALL_AT(0, (uintptr_t)(*((struct o_100035b0_v27 **)eax))->f_3c, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_100035b0_v27 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_100035b0_v27 **)eax));
     return t1;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

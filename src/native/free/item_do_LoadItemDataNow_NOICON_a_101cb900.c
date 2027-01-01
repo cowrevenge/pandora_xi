@@ -6,14 +6,15 @@
 
 uint32_t item_do_LoadItemDataNow_NOICON_a(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_ecx = 0u;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edx = in_edx;
+    uint32_t edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
@@ -22,6 +23,7 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
+
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
     {
         edx = in_edx;
@@ -31,8 +33,7 @@ uint32_t eax;
     t1 = xi_ld16(XI_PTR(unsigned char *, arg1 * 0x2cu + ecx + 0x9868u));
     *out_eax = arg1 * 0xbu;
     *out_edx = arg1 * 5u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t1, in_edi, edx, esi, in_edi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    { pnx_callee_eax = (*out_eax); t2 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t1, reg_edi, (*out_edx), reg_esi, reg_edi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
     t3 = (*out_edx);
     if (t2 != 0u)
     {
@@ -44,19 +45,17 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_101cb931: ;
     if (arg2 != 0u)
     {
-        xi_st8(XI_PTR(unsigned char *, arg2) + (0), (uint8_t)(0xffu));
+        xi_st8(XI_PTR(unsigned char *, arg2), (uint8_t)(0xffu));
     }
     *out_edx = edx;
     return (arg2 & 0xffffff00u) | 1u;
 L_101cb940: ;
-    t4 = xi_ld16(XI_PTR(unsigned char *, eax) + (4));
-    t5 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (0));
+    t4 = xi_ld16(XI_PTR(unsigned char *, eax + 4u));
+    t5 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi));
     *out_eax = t5;
     *out_edx = t4;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(arg2, t5, t4, esi + 0x10u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(arg2, t5, t4, esi + 0x10u, (pnx_sp0_src - 0x18u), out_edx);
     t7 = (*out_edx);
     *out_edx = t7;
     return t6;
-    return eax;
 }

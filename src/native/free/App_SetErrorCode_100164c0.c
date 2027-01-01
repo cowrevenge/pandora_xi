@@ -2,8 +2,8 @@
 #define XI_TYPED
 #include "App_SetErrorCode_100164c0.h"
 
-void App_SetErrorCode(uint32_t param_1)
+uint32_t App_SetErrorCode(uint32_t param_1)
 {
     g_104569f8 = param_1;
-    return;
+    return param_1;
 }

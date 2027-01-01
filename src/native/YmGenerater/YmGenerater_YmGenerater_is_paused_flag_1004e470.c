@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmGenerater_YmGenerater_is_paused_flag_1004e470.h"
 
-uint32_t YmGenerater_YmGenerater_is_paused_flag(struct o_10044ae0_v152 *self, uint32_t ecx, uint32_t edx, uintptr_t *out_ecx)
+uint32_t YmGenerater_YmGenerater_is_paused_flag(struct o_1004e470_0 *self, uint32_t ecx, uint32_t edx, uintptr_t *out_ecx)
 {
     uint32_t masked = 0u;
     masked = (uint32_t)((uint32_t)((uint32_t)((uint32_t)((uint32_t)self->f_d8 & 0x20000000u))));
@@ -14,4 +14,4 @@ uint32_t YmGenerater_YmGenerater_is_paused_flag(struct o_10044ae0_v152 *self, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmGenerater_YmGenerater_is_paused_flag(a0, a1, a2, a3) YmGenerater_YmGenerater_is_paused_flag((struct o_10044ae0_v152 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define YmGenerater_YmGenerater_is_paused_flag(a0, a1, a2, a3) YmGenerater_YmGenerater_is_paused_flag((struct o_1004e470_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))

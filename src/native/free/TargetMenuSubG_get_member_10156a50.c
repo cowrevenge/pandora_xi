@@ -4,7 +4,7 @@
 
 void TargetMenuSubG_get_member(struct o_10156430_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->a_8[0];
+    *out_eax = param_1->f_8;
     return;
 }
 

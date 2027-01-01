@@ -1,27 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10060af0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10060af0 */
+#define XI_TYPED
 #include "OnDeleteTarget__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv_10060af0.h"
 
-uint32_t OnDeleteTarget__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv(unsigned char *self, uint32_t eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t OnDeleteTarget__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv(uintptr_t self, uintptr_t eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t ecx = 0u;
-ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
-    if (ecx != 0u)
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uintptr_t v_eax;
+    uint32_t edx;
+    struct o_10060ac0_v18 *t1;
+    uintptr_t t2;
+    uint32_t t3;
+    if (self == 0x34u)
     {
-        uint32_t eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        uint32_t target = xi_ld32(XI_PTR(unsigned char *, eax) + (24));
-
-        *out_ecx = ecx;
-        *out_eax = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-
-        *out_eax = ((*out_eax) & 0xFFFFFF00u) | 1u;
-        *out_edx = (*out_edx);
-        return (*out_eax);
+        v_eax = eax;
+        edx = in_edx;
     }
-
-    *out_ecx = ecx;
-    *out_eax = ((*out_eax) & 0xFFFFFF00u) | 1u;
-    *out_edx = (*out_edx);
-    return (*out_eax);
-    return eax;
+    else
+    {
+        *out_eax = (uintptr_t)((struct o_10060ac0_v18 **)self)[-13];
+        *out_edx = in_edx;
+        t1 = ((struct o_10060ac0_v18 **)self)[-13];
+        t2 = XI_CALL((uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t3 = (uint32_t)(*out_edx);
+        v_eax = t2;
+        edx = t3;
+    }
+    *out_edx = edx;
+    return ((uint32_t)v_eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define OnDeleteTarget__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv(a0, a1, a2, a3, a4) OnDeleteTarget__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

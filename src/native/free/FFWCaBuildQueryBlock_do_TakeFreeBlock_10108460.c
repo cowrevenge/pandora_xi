@@ -32,26 +32,27 @@ uint32_t FFWCaBuildQueryBlock_do_TakeFreeBlock(uint32_t pnx_entry, void *self, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_24;
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uint32_t l_c;
-    uintptr_t l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_24;
+    struct o_10010020_4 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_10010020_4 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -59,7 +60,7 @@ uint32_t FFWCaBuildQueryBlock_do_TakeFreeBlock(uint32_t pnx_entry, void *self, u
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edi = in_edi;
+    uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t loc_10;
@@ -98,10 +99,10 @@ uint32_t FFWCaBuildQueryBlock_do_TakeFreeBlock(uint32_t pnx_entry, void *self, u
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_1c = l_1c;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_1c = l_1c.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             goto E_10108478;
         case 2:
             eax = (*out_eax);
@@ -109,10 +110,10 @@ uint32_t FFWCaBuildQueryBlock_do_TakeFreeBlock(uint32_t pnx_entry, void *self, u
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_1c = l_1c;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_1c = l_1c.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             goto E_1010847f;
         case 3:
             eax = (*out_eax);
@@ -141,10 +142,10 @@ uint32_t FFWCaBuildQueryBlock_do_TakeFreeBlock(uint32_t pnx_entry, void *self, u
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_1c = l_1c;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_1c = l_1c.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             goto E_101084a0;
         case 7:
             eax = (*out_eax);
@@ -152,10 +153,10 @@ uint32_t FFWCaBuildQueryBlock_do_TakeFreeBlock(uint32_t pnx_entry, void *self, u
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_1c = l_1c;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_1c = l_1c.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             goto E_101084a7;
         case 8:
             eax = (*out_eax);
@@ -170,10 +171,10 @@ uint32_t FFWCaBuildQueryBlock_do_TakeFreeBlock(uint32_t pnx_entry, void *self, u
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_1c = l_1c;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_1c = l_1c.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             goto E_101084b2;
         case 10:
             eax = (*out_eax);
@@ -242,11 +243,10 @@ uint32_t FFWCaBuildQueryBlock_do_TakeFreeBlock(uint32_t pnx_entry, void *self, u
         default:
             break;
     }
-E_10108460:;
-    l_10 = in_ebx;
-    l_14 = in_ebp;
-    l_18 = in_esi;
-    l_1c = in_edi;
+    l_10.f_0 = in_ebx;
+    l_14.f_0 = in_ebp;
+    l_18.f_0 = in_esi;
+    l_1c.f_0 = in_edi;
     if (arg2->f_4 == 0u)
     {
         ecx = (uintptr_t)self;
@@ -275,11 +275,14 @@ E_10108478:;
         goto L_101084a0;
     }
 E_1010847f:;
-    l_20 = arg1;
+    l_20.f_0 = arg1;
     *out_ebp = arg1;
     *out_eax = eax;
     *out_edx = edx;
-    t2 = NetCellFont_TakeFreeBlock(-36, 0x0u, esi, arg1, in_ebp, ebx, edi, esi, in_ebp, ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    {
+        pnx_callee_eax = (*out_eax);
+        t2 = NetCellFont_TakeFreeBlock(-36, 0x0u, esi, arg1, (*out_ebp), (uint32_t)(*out_ebx), (*out_edi), (*out_esi), (*out_ebp), (uint32_t)(*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;
@@ -295,10 +298,10 @@ E_1010848f:;
     {
         ebx = (uintptr_t)((struct o_1000be50_v51 *)esi);
         esi = ((struct o_1000be50_v51 *)esi)->f_4;
-        loc_10 = l_10;
-        loc_14 = l_14;
-        loc_18 = l_18;
-        loc_1c = l_1c;
+        loc_10 = l_10.f_0;
+        loc_14 = l_14.f_0;
+        loc_18 = l_18.f_0;
+        loc_1c = l_1c.f_0;
         goto L_10108478;
     }
     ebx = (uintptr_t)((struct o_1000be50_v51 *)esi);
@@ -307,10 +310,10 @@ E_10108498:;
     {
         goto L_10108539;
     }
-    loc_10 = l_10;
-    loc_14 = l_14;
-    loc_18 = l_18;
-    loc_1c = l_1c;
+    loc_10 = l_10.f_0;
+    loc_14 = l_14.f_0;
+    loc_18 = l_18.f_0;
+    loc_1c = l_1c.f_0;
 L_101084a0:;
 E_101084a0:;
     if (arg2->f_8 == 0u)
@@ -318,9 +321,13 @@ E_101084a0:;
         eax = arg2->f_8;
     E_101084b2:;
         t9 = arg2->f_10;
-        l_20 = t9;
+        l_20.f_0 = t9;
         *out_eax = eax;
-        t10 = (XI_AT(-36) fn_10312fd6(t9, out_ecx));
+        {
+            l_1c.f_0 = loc_1c;
+            l_18.f_0 = loc_18;
+            t10 = (XI_AT(-36) fn_10312fd6(t9, out_ecx));
+        }
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;
@@ -332,10 +339,10 @@ E_101084a0:;
         eax = arg2->f_8;
     E_101084a7:;
         t5 = arg2->f_10;
-        l_20 = t5;
+        l_20.f_0 = t5;
         *out_eax = eax;
         *out_edx = edx;
-        t6 = XI_CALL_AT(-28, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)t5);
+        t6 = XI_CALL_AT(-28, (uintptr_t)eax, 0x12u, (uintptr_t)0u, (uintptr_t)t5, (uintptr_t)0u, 1u, (uintptr_t)t5);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;
@@ -353,14 +360,17 @@ E_101084be:;
         esi = eax;
     E_101084c7:;
         t13 = ((uint32_t)eax & 0xffff0000u) | arg2->f_10;
-        l_4 = t13;
-        l_20 = (uintptr_t)(&g_1034b694);
-        l_24 = (uintptr_t)(&l_c);
-        l_c = 0u;
-        l_8 = arg1;
+        l_4.f_0 = t13;
+        l_20.f_0 = (uintptr_t)(&g_1034b694);
+        l_24.f_0 = (uintptr_t)(&l_c);
+        l_c.f_0 = 0u;
+        l_8.f_0 = arg1;
         *out_eax = (uintptr_t)(&l_c);
         *out_ecx = 0u;
-        t14 = ((uint32_t)free_CxxThrowException_10315aae(-40, 0x0u, (uintptr_t)(&l_c), (uintptr_t)(&g_1034b694), edi, edx, esi, edi, esi, (uintptr_t)(&l_c), (uintptr_t)(&g_1034b694), out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        {
+            pnx_callee_eax = (*out_eax);
+            t14 = ((uint32_t)free_CxxThrowException_10315aae(-40, 0x0u, in_df, (*out_ebp), (*out_edi), edx, (*out_esi), (*out_edi), (*out_esi), (uintptr_t)(&l_c), (uintptr_t)(&g_1034b694), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        }
         t15 = (*out_ecx);
         t16 = (uint32_t)(*out_edx);
         eax = t14;
@@ -369,32 +379,35 @@ E_101084be:;
     }
 E_101084e8:;
     t17 = ((uint32_t)ecx & 0xffff0000u) | arg2->f_10;
-    l_20 = t17;
-    l_24 = (uintptr_t)arg2;
-    *out_eax = (NetCellFont_InitBlock((struct o_101086c0_0 *)esi, (uintptr_t)arg2, t17, out_edx), 0u);
+    l_20.f_0 = t17;
+    l_24.f_0 = (uintptr_t)arg2;
+    NetCellFont_InitBlock((struct o_101086c0_0 *)esi, (uintptr_t)arg2, t17, out_edx);
 E_101084f5:;
-    ((struct o_10108460_v200 *)esi)->f_0 = (uintptr_t)((struct o_1007a1c0_v615 *)ebx);
-    t18 = ((struct o_1007a1c0_v615 *)ebx)->f_4;
-    ((struct o_10108460_v200 *)esi)->f_4 = t18;
-    ((struct o_1007a1c0_v615 *)ebx)->f_4 = (uintptr_t)((struct o_10108460_v200 *)esi);
-    if (((struct o_10108460_v200 *)esi)->f_4 == 0)
+    ((struct o_1005e3a0_1 *)esi)->f_0 = (uintptr_t)((struct o_100213e0_2 *)ebx);
+    t18 = ((struct o_100213e0_2 *)ebx)->f_4;
+    ((struct o_1005e3a0_1 *)esi)->f_4 = t18;
+    ((struct o_100213e0_2 *)ebx)->f_4 = (uintptr_t)((struct o_1005e3a0_1 *)esi);
+    if (((struct o_1005e3a0_1 *)esi)->f_4 == 0)
     {
-        eax = ((struct o_10108460_v200 *)esi)->f_4;
+        eax = ((struct o_1005e3a0_1 *)esi)->f_4;
         edx = t18;
     }
     else
     {
-        eax = ((struct o_10108460_v200 *)esi)->f_4;
+        eax = ((struct o_1005e3a0_1 *)esi)->f_4;
         edx = t18;
     E_10108507:;
-        *((uintptr_t *)eax) = esi;
+        ((struct o_10010020_4 *)eax)->f_0 = esi;
     }
 E_10108509:;
-    l_20 = arg1;
+    l_20.f_0 = arg1;
     *out_ebp = arg1;
     *out_eax = eax;
     *out_edx = edx;
-    t19 = NetCellFont_TakeFreeBlock(-36, 0x0u, esi, arg1, in_ebp, ebx, edi, esi, in_ebp, ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    {
+        pnx_callee_eax = (*out_eax);
+        t19 = NetCellFont_TakeFreeBlock(-36, 0x0u, esi, arg1, (*out_ebp), (uint32_t)(*out_ebx), (*out_edi), (*out_esi), (*out_ebp), (uint32_t)(*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
@@ -403,13 +416,16 @@ E_10108511:;
     {
     E_10108515:;
         t21 = ((uint32_t)eax & 0xffff0000u) | arg2->f_10;
-        l_4 = t21;
-        l_20 = (uintptr_t)(&g_1034b694);
-        l_24 = (uintptr_t)(&l_c);
-        l_c = 1u;
-        l_8 = arg1;
+        l_4.f_0 = t21;
+        l_20.f_0 = (uintptr_t)(&g_1034b694);
+        l_24.f_0 = (uintptr_t)(&l_c);
+        l_c.f_0 = 1u;
+        l_8.f_0 = arg1;
         *out_eax = (uintptr_t)(&l_c);
-        t22 = ((uint32_t)free_CxxThrowException_10315aae(-40, 0x0u, (uintptr_t)(&l_c), (uintptr_t)(&g_1034b694), edi, edx, esi, edi, esi, (uintptr_t)(&l_c), (uintptr_t)(&g_1034b694), out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        {
+            pnx_callee_eax = (*out_eax);
+            t22 = ((uint32_t)free_CxxThrowException_10315aae(-40, 0x0u, in_df, (*out_ebp), (*out_edi), edx, (*out_esi), (*out_edi), (*out_esi), (uintptr_t)(&l_c), (uintptr_t)(&g_1034b694), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        }
         eax = t22;
     }
 L_10108539:;
@@ -421,7 +437,7 @@ E_10108539:;
     ecx = t23 >> 2u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -437,7 +453,7 @@ E_10108539:;
     ecx = (uint32_t)arg1 >> 2u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -448,13 +464,12 @@ E_10108539:;
         edi = (uint32_t)edi + (in_df ? (-1) : 1u);
         ecx--;
     }
-    *out_ebx = l_10;
-    *out_esi = l_18;
-    *out_edi = l_1c;
-    *out_ebp = l_14;
+    *out_ebx = l_10.f_0;
+    *out_esi = l_18.f_0;
+    *out_edi = l_1c.f_0;
+    *out_ebp = l_14.f_0;
     *out_edx = (uint32_t)t24 + 8u;
     return (uint32_t)t24 + 8u;
-    return (uint32_t)eax;
 }
 
 #undef NetCellFont_TakeFreeBlock

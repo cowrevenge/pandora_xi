@@ -3,7 +3,7 @@
 #include "CD3DXCodec_Create_eh_unwind_19_103283b9.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXCodec_Create_eh_unwind_19(struct o_100030c0_v14 *in_ebp, uintptr_t *out_eax)
+uint32_t CD3DXCodec_Create_eh_unwind_19(struct o_100030c0_v5 *in_ebp, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -14,4 +14,4 @@ uint32_t CD3DXCodec_Create_eh_unwind_19(struct o_100030c0_v14 *in_ebp, uintptr_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXCodec_Create_eh_unwind_19(a0, a1, a2) (XI_SP(a1) CD3DXCodec_Create_eh_unwind_19((struct o_100030c0_v14 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))
+#define CD3DXCodec_Create_eh_unwind_19(a0, a1, a2) (XI_SP(a1) CD3DXCodec_Create_eh_unwind_19((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

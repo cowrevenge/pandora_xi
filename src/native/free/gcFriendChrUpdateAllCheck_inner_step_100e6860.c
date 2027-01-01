@@ -1,13 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e6860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e6860 */
+#define XI_TYPED
 #include "gcFriendChrUpdateAllCheck_inner_step_100e6860.h"
 
-void gcFriendChrUpdateAllCheck_inner_step(uint32_t *out_eax)
+void gcFriendChrUpdateAllCheck_inner_step(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)((0x0u & 0xffffff00u) | ((uint32_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (320)) == 0) & 0xffu)); return;
-/* COW_LIFTED END */
+    uint32_t t1;
+    t1 = ((struct o_100e19a0_v0 *)g_104df770)->f_140;
+    {
+        *out_eax = ((uint16_t)t1) == 0u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcFriendChrUpdateAllCheck_inner_step(a0) gcFriendChrUpdateAllCheck_inner_step((uintptr_t *)(uintptr_t)(a0))

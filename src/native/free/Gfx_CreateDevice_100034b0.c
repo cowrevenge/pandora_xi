@@ -15,7 +15,7 @@ uint32_t Gfx_CreateDevice(struct o_100034b0_0 *self, uint32_t arg4, uint32_t arg
     uintptr_t t5;
     t1 = self->f_4;
     *out_eax = (uintptr_t)t1;
-    t2 = XI_CALL_AT(0, (uintptr_t)(*t1)->f_34, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)(*t1), (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)arg8);
+    t2 = XI_CALL_AT(-16, (uintptr_t)(*t1)->f_34, 0x12u, (uintptr_t)0u, (uintptr_t)(*t1), (uintptr_t)0u, 4u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)arg8);
     if (((int32_t)t2) < 0)
     {
         eax = t2;
@@ -26,7 +26,7 @@ uint32_t Gfx_CreateDevice(struct o_100034b0_0 *self, uint32_t arg4, uint32_t arg
     ecx = 0xdu;
     while (ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -39,7 +39,7 @@ uint32_t Gfx_CreateDevice(struct o_100034b0_0 *self, uint32_t arg4, uint32_t arg
     else
     {
         self->f_28 = 0u;
-        if (((struct o_10002bc0_v1 *)g_103d3cb8)->f_68 == 0u)
+        if (((struct o_10002bc0_v2 *)g_103d3cb8)->f_68 == 0u)
         {
             if ((arg8->f_14_4 & 0x80000000u) == 0u)
             {
@@ -76,7 +76,7 @@ uint32_t Gfx_CreateDevice(struct o_100034b0_0 *self, uint32_t arg4, uint32_t arg
     eax = (uintptr_t)t3;
     edi = (uintptr_t)(*t3);
     *out_eax = eax;
-    t4 = XI_CALL_AT(-16, (uintptr_t)((struct o_100034b0_v23 *)edi)->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)arg1, (uintptr_t)eax, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)arg1, (uintptr_t)0x20u, (uintptr_t)(&self->f_c), (uintptr_t)(&self->p_8));
+    t4 = XI_CALL_AT(-16, (uintptr_t)((struct o_100034b0_v23 *)edi)->f_3c, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 7u, (uintptr_t)eax, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)arg1, (uintptr_t)0x20u, (uintptr_t)(&self->f_c), (uintptr_t)(&self->p_8));
     if (((int32_t)t4) < 0)
     {
         eax = t4;
@@ -87,7 +87,7 @@ L_10003575:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_1000357e:;
     *out_eax = eax;
-    t5 = XI_CALL_AT(-16, (uintptr_t)((struct o_100034b0_v23 *)edi)->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)arg1, (uintptr_t)eax, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)arg1, (uintptr_t)0x40u, (uintptr_t)(&self->f_c), (uintptr_t)(&self->p_8));
+    t5 = XI_CALL_AT(-16, (uintptr_t)((struct o_100034b0_v23 *)edi)->f_3c, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 7u, (uintptr_t)eax, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)arg1, (uintptr_t)0x40u, (uintptr_t)(&self->f_c), (uintptr_t)(&self->p_8));
     if (((int32_t)t5) >= 0)
     {
         eax = t5;
@@ -96,7 +96,6 @@ L_1000357e:;
     eax = t5;
 L_10003591:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

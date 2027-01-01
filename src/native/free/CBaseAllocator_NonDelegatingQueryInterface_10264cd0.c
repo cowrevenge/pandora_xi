@@ -1,27 +1,17 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10264cd0 */
 #define XI_TYPED
 #include "CBaseAllocator_NonDelegatingQueryInterface_10264cd0.h"
+#include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
 #include "GetInterface_10265b00.h"
 
-/* not converted yet: CUnknown_NonDelegatingQueryInterface */
-#ifdef XI_JUDGE32
-#include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
-#ifdef XI_STACK
-#define CUnknown_NonDelegatingQueryInterface(sp, a0, a1, a2, a4) (CUnknown_NonDelegatingQueryInterface)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4))
-#else
-#define CUnknown_NonDelegatingQueryInterface(sp, a0, a1, a2, a4) (CUnknown_NonDelegatingQueryInterface)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4))
-#endif
-#else
-extern void CUnknown_NonDelegatingQueryInterface(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define CUnknown_NonDelegatingQueryInterface(sp, ...) (CUnknown_NonDelegatingQueryInterface)(__VA_ARGS__)
-#endif
-uintptr_t CBaseAllocator_NonDelegatingQueryInterface(uintptr_t *arg3, uint32_t in_df, uint32_t in_eax, struct o_10264cd0_4 *arg_0x4, uintptr_t *arg_0x8, uintptr_t *arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CBaseAllocator_NonDelegatingQueryInterface(struct o_10004eb0_0 *arg3, uint32_t in_df, uint32_t in_eax, struct o_10264cd0_4 *arg_0x4, struct o_10004eb0_0 *arg_0x8, uint32_t arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = in_eax;
     uint32_t af;
     uint32_t cf;
-    uintptr_t eax = in_eax;
+    struct o_10004eb0_0 *eax;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
@@ -29,7 +19,7 @@ uintptr_t CBaseAllocator_NonDelegatingQueryInterface(uintptr_t *arg3, uint32_t i
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    uintptr_t *t1;
+    struct o_10004eb0_0 *t1;
     struct o_10264cd0_4 *t2;
     uint32_t t3;
     uint32_t t4;
@@ -73,9 +63,9 @@ uintptr_t CBaseAllocator_NonDelegatingQueryInterface(uintptr_t *arg3, uint32_t i
         edx = (uintptr_t)t2;
         goto L_10264d16;
     }
-    eax = (uintptr_t)t1;
+    eax = t1;
     edx = (uintptr_t)t2;
-    esi = (uintptr_t)((uintptr_t *)eax);
+    esi = (uintptr_t)eax;
     edi = (uintptr_t)(&g_1033e8b8);
     ecx = 4u;
     cf = 0u;
@@ -116,28 +106,25 @@ uintptr_t CBaseAllocator_NonDelegatingQueryInterface(uintptr_t *arg3, uint32_t i
     }
     ecx = ((struct o_10264cd0_4 *)edx)->f_5c;
 L_10264d07:;
-    arg_0x8 = ((uintptr_t *)eax);
+    arg_0x8 = eax;
     arg_0x4 = ((struct o_10264cd0_4 *)edx);
     *out_edx = (uintptr_t)((struct o_10264cd0_4 *)edx);
-    CUnknown_NonDelegatingQueryInterface(0, (uintptr_t)arg_0x4, (uintptr_t)arg_0x8, (uintptr_t)arg_0xc, &pnx_callee_eax);
-    return (uintptr_t)((uintptr_t *)eax);
+    return ((XI_AT(0) CUnknown_NonDelegatingQueryInterface((struct o_1000be50_v51 **)arg_0x4, arg_0x8, (struct o_10004ed0_0 *)arg3, &pnx_callee_eax)), (uint32_t)pnx_callee_eax);
 L_10264d16:;
     if (edx == 0)
     {
         goto L_10264d2d;
     }
-    t3 = (XI_AT(-20) GetInterface((uint32_t)edx + 0xcu, arg3));
+    t3 = (XI_AT(-20) GetInterface((uint32_t)edx + 0xcu, (struct o_10004ed0_0 *)arg3));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    return eax;
+    return t3;
 L_10264d2d:;
-    t5 = (XI_AT(-20) GetInterface(0u, arg3));
+    t5 = (XI_AT(-20) GetInterface(0u, (struct o_10004ed0_0 *)arg3));
     t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
-    return eax;
+    return t5;
 }
 
-#undef CUnknown_NonDelegatingQueryInterface
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseAllocator_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a3) CBaseAllocator_NonDelegatingQueryInterface((uintptr_t *)(uintptr_t)(a0), (a1), (a2), (struct o_10264cd0_4 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define CBaseAllocator_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a3) CBaseAllocator_NonDelegatingQueryInterface((struct o_10004eb0_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_10264cd0_4 *)(uintptr_t)(a4), (struct o_10004eb0_0 *)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10214cd0 */
 #define XI_TYPED
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C_10214cd0.h"
+#include "CTkMouse_fn_10037b30_10037b30.h"
 #include "game_call_helper_indirect_h_shared_step_step_C_shared_step_10215010.h"
 
-/* not converted yet: CTkMouse_fn_10037b30 */
-#ifdef XI_JUDGE32
-#include "CTkMouse_fn_10037b30_10037b30.h"
-#ifdef XI_STACK
-#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t CTkMouse_fn_10037b30(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define CTkMouse_fn_10037b30(sp, ...) (CTkMouse_fn_10037b30)(__VA_ARGS__)
-#endif
 /* not converted yet: CTkMouse_CTkMouse_SetMousePoint */
 #ifdef XI_JUDGE32
 #include "CTkMouse_CTkMouse_SetMousePoint_10124700.h"
@@ -27,24 +16,24 @@ extern uintptr_t CTkMouse_fn_10037b30(uintptr_t, uintptr_t, uintptr_t, double *,
 extern uintptr_t CTkMouse_CTkMouse_SetMousePoint(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMouse_CTkMouse_SetMousePoint(sp, ...) (CTkMouse_CTkMouse_SetMousePoint)(__VA_ARGS__)
 #endif
-uintptr_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C(struct o_10214cd0_0 *self, uintptr_t arg4, uint32_t arg5, struct o_10214980_1 *arg3, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C(struct o_10214cd0_0 *self, uintptr_t arg4, uint32_t arg5, struct o_10214980_1 *arg3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_10156bb0_0 *)(uintptr_t)(xi_my + (-8)))
 #else
-    uintptr_t l_20;
-    uint32_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uint32_t l_c;
+    struct o_10010020_4 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_10010020_4 l_c;
     struct o_10156bb0_0 l_8;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
@@ -53,7 +42,7 @@ uintptr_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C(stru
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
-    uintptr_t ebp;
+    uint32_t ebp;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
@@ -63,7 +52,7 @@ uintptr_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C(stru
     uintptr_t t11;
     uintptr_t t12;
     uint32_t t2;
-    struct o_10118cb0_1 *t3;
+    struct o_10118c50_1 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
@@ -71,14 +60,14 @@ uintptr_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C(stru
     uintptr_t t8;
     uint32_t t9;
     uint32_t zf;
-    l_c = in_ebx;
-    l_10 = in_ebp;
-    l_14 = in_esi;
-    l_18 = in_edi;
+    l_c.f_0 = in_ebx;
+    l_10.f_0 = in_ebp;
+    l_14.f_0 = (uint32_t)in_esi;
+    l_18.f_0 = in_edi;
     t1 = arg_0x4;
     t2 = self->f_17c;
-    t3 = ((struct o_10118cb0_1 *)arg_0x8);
-    t4 = ((struct o_10118cb0_1 *)arg_0x8)->f_0;
+    t3 = ((struct o_10118c50_1 *)arg_0x8);
+    t4 = ((struct o_10118c50_1 *)arg_0x8)->f_0;
     arg_0x4 = t1;
     if (((int32_t)t4) < ((int16_t)t2))
     {
@@ -94,13 +83,13 @@ uintptr_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C(stru
         goto L_10214e58;
     }
     ebx = (uint32_t)eax + self->f_184;
-    if (((int32_t)((struct o_10118cb0_1 *)ecx)->f_4) < ((int16_t)self->f_17e))
+    if (((int32_t)((struct o_10118c50_1 *)ecx)->f_4) < ((int16_t)self->f_17e))
     {
         eax = (uint32_t)((int16_t)self->f_17e);
         goto L_10214e58;
     }
     eax = (uint32_t)((int16_t)self->f_17e);
-    ebp = ((struct o_10118cb0_1 *)ecx)->f_4;
+    ebp = ((struct o_10118c50_1 *)ecx)->f_4;
     if (((int32_t)ebp) > ((int32_t)((uint32_t)eax + self->f_186)))
     {
         goto L_10214e58;
@@ -109,12 +98,12 @@ uintptr_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C(stru
     {
         goto L_10214e58;
     }
-    if ((*(&g_104e1958.a_0[0].f_3f4)) == 0)
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)) == 0)
     {
-        eax = *(&g_104e1958.a_0[0].f_3f4);
+        eax = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
         goto L_10214e58;
     }
-    eax = *(&g_104e1958.a_0[0].f_3f4);
+    eax = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
     t5 = ((uint32_t)eax & 0xffffff00u) | (((uint8_t)self->f_178_2) >> 4u);
     t6 = self->f_178_2;
     arg_0x8 = (uint32_t)(t5 & 0xfu);
@@ -164,7 +153,7 @@ L_10214d9e:;
         goto L_10214e02;
     }
     edx = (uint32_t)((int16_t)((struct o_10214980_1 *)arg4)->f_2);
-    if (((int32_t)ebp) > ((int32_t)(((uint32_t)edx) + ((struct o_10214980_1 *)arg4)->f_a)))
+    if (((int32_t)ebp) > ((int32_t)((uint32_t)edx + ((struct o_10214980_1 *)arg4)->f_a)))
     {
         goto L_10214e02;
     }
@@ -177,7 +166,7 @@ L_10214dc5:;
     {
         *out_eax = arg4;
         *out_edx = edx;
-        t7 = CTkMouse_fn_10037b30(-28, ecx, edx, in_esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
+        t7 = (XI_AT(-28) CTkMouse_fn_10037b30((void *)ecx, edx, in_esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx));
         t8 = (*out_edx);
         eax = t7;
         edx = t8;
@@ -203,13 +192,13 @@ L_10214e05:;
         }
         else
         {
-            l_1c = 0u;
+            l_1c.f_0 = 0u;
             t10 = ((uint32_t)((int16_t)((struct o_10214980_1 *)arg4)->f_0)) + (((struct o_10214980_1 *)arg4)->f_8 >> 1u);
             l_8.f_0 = t10;
-            l_20 = (uintptr_t)(&l_8);
+            l_20.f_0 = (uintptr_t)(&l_8);
             t11 = ((uint32_t)((int16_t)((struct o_10214980_1 *)arg4)->f_2)) + (((struct o_10214980_1 *)arg4)->f_a >> 1u);
-            *(&l_8.f_4) = t11;
-            t12 = CTkMouse_CTkMouse_SetMousePoint(-36, *(&g_104e1958.a_0[0].f_3f4), (uintptr_t)(&l_8), 0u, edi, in_esi, 0u, (uintptr_t)(&l_8), 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            ((struct o_10002780_0 *)&l_8.f_4)->f_0 = t11;
+            t12 = CTkMouse_CTkMouse_SetMousePoint(-36, *((uintptr_t *)&g_104e1958.a_0[0].p_3f4), (uintptr_t)(&l_8), 0u, edi, in_esi, 0u, (uintptr_t)(&l_8), 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
             self->f_178_1 = (uint8_t)0u;
             arg_0x4 = 1u;
             eax = t12;
@@ -220,7 +209,6 @@ L_10214e58:;
     return eax;
 }
 
-#undef CTkMouse_fn_10037b30
 #undef CTkMouse_CTkMouse_SetMousePoint
 #undef l_10
 #undef l_14
@@ -231,4 +219,4 @@ L_10214e58:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a8) menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C((struct o_10214cd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_10214980_1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))
+#define menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a8) menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_step_C((struct o_10214cd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_10214980_1 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

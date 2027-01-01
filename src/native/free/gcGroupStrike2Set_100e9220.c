@@ -34,7 +34,7 @@ uintptr_t gcGroupStrike2Set(void *self, uint32_t arg1, uintptr_t arg2, uint32_t 
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -63,8 +63,8 @@ uintptr_t gcGroupStrike2Set(void *self, uint32_t arg1, uintptr_t arg2, uint32_t 
     ecx = t2;
     edx = t3;
     esi = t1;
-    ((struct o_100e9220_v13 *)esi)->f_a_1 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100e9220_v13 *)esi)->f_8_2 = (uint16_t)0u;
+    ((struct o_100e9220_v13 *)esi)->f_a = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e9220_v13 *)esi)->f_8 = (uint16_t)0u;
     ((struct o_100e9220_v13 *)esi)->f_4 = 0u;
     edi = arg2;
     eax = 0u;
@@ -104,7 +104,7 @@ L_100e9273:;
 L_100e9278:;
     *out_ecx = esi + 0xcu;
     *out_edx = edx;
-    t4 = ((uint32_t)fn_10312090(esi + 0xcu, arg2, 0xfu, eax, (*out_edx), out_edx));
+    t4 = fn_10312090(esi + 0xcu, arg2, 0xfu, eax, (*out_edx), out_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     t7 = enQueSet((struct o_100ddd20_0 *)esi, 0x1cu, 0u, &pnx_callee_edx);

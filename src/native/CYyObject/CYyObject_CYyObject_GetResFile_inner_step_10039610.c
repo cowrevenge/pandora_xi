@@ -6,32 +6,32 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ebp;
     uintptr_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t10;
     uint32_t t11;
-    uintptr_t t12;
+    uint32_t t12;
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
-    uintptr_t t8;
+    uint32_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -41,10 +41,10 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
             in_edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_10039623;
         case 2:
             eax = (*out_eax);
@@ -53,12 +53,12 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
             in_ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1003962e;
         case 3:
             eax = (*out_eax);
@@ -67,12 +67,12 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
             in_ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10039635;
         case 4:
             eax = (*out_eax);
@@ -81,14 +81,14 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_ebp = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebp = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1003963c;
         case 5:
             eax = (*out_eax);
@@ -97,14 +97,14 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_ebp = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebp = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10039640;
         case 6:
             eax = (*out_eax);
@@ -113,14 +113,14 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_ebp = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebp = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10039647;
         case 7:
             eax = (*out_eax);
@@ -129,14 +129,14 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_ebp = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebp = l_10.f_0;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1003964e;
         case 8:
             eax = (*out_eax);
@@ -145,12 +145,12 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
             in_ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1003964f;
         case 9:
             eax = (*out_eax);
@@ -159,12 +159,12 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
             in_ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10039659;
         case 10:
             eax = (*out_eax);
@@ -173,18 +173,17 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
             in_ebp = machine_ebp;
             self = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1003965a;
         default:
             break;
     }
-E_10039610:;
-    t1 = self->f_8;
-    self->f_0 = (void *)c_1032aa14;
-    if (t1 != 0)
+    t1 = (uint32_t)self->f_8;
+    self->f_0 = (uintptr_t)c_1032aa14;
+    if (t1 != 0u)
     {
         eax = t1;
     E_10039623:;
@@ -207,16 +206,16 @@ E_10039610:;
         L_1003963c:;
         E_1003963c:;
             *out_edx = edx;
-            XI_CALL_AT(-16, (uintptr_t)ebp, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+            XI_CALL_AT(-16, (uintptr_t)ebp, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
             t6 = (*out_ecx);
             t7 = (uint32_t)(*out_edx);
             ecx = t6;
             edx = t7;
         E_10039640:;
-            t8 = self->f_8;
+            t8 = (uint32_t)self->f_8;
             *out_eax = t8;
             *out_edx = edx;
-            t9 = XI_CALL_AT(-16, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t8, (uintptr_t)0u);
+            t9 = XI_CALL_AT(-16, (uintptr_t)edi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t8, (uintptr_t)0u);
             t10 = (*out_ecx);
             t11 = (uint32_t)(*out_edx);
             eax = t9;
@@ -230,15 +229,15 @@ E_10039610:;
         E_1003964e:;
         }
     E_1003964f:;
-        t12 = self->f_8;
+        t12 = (uint32_t)self->f_8;
         XI_CALL_AT(-12, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t12);
     E_10039659:;
     }
 E_1003965a:;
-    self->f_4_1 = (uint8_t)0u;
-    self->f_5_1 = (uint8_t)0u;
+    self->f_4 = (uint8_t)0u;
+    self->f_5 = (uint8_t)0u;
     self->f_8 = 0u;
-    self->a_c[0] = 0u;
+    self->f_c = 0u;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

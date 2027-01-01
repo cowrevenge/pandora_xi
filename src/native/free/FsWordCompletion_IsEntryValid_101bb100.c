@@ -5,7 +5,7 @@
 uint32_t FsWordCompletion_IsEntryValid(uintptr_t arg1)
 {
     uint32_t eax;
-    if (((struct o_101bb100_0 *)arg1)->f_1b4 != 0x2eu)
+    if (((struct o_101bb100_0 *)arg1)->f_1b4_1 != 0x2eu)
     {
         goto L_101bb110;
     }

@@ -19,25 +19,27 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
     XI_ENTER
 #ifdef XI_STACK
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_102eb17e_1 **)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
     struct o_102eb17e_1 *l_c;
     uintptr_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ebx = in_ebx;
     uint32_t cf;
-    uintptr_t eax = in_eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
@@ -59,12 +61,12 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb23f;
         case 2:
             ecx = (*out_ecx);
@@ -74,12 +76,12 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb244;
         case 3:
             ecx = (*out_ecx);
@@ -92,13 +94,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb247;
         case 4:
             ecx = (*out_ecx);
@@ -111,13 +113,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb24d;
         case 5:
             ecx = (*out_ecx);
@@ -130,13 +132,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb255;
         case 6:
             ecx = (*out_ecx);
@@ -149,13 +151,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb257;
         case 7:
             ecx = (*out_ecx);
@@ -168,13 +170,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb25c;
         case 8:
             ecx = (*out_ecx);
@@ -187,13 +189,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb25f;
         case 9:
             ecx = (*out_ecx);
@@ -206,13 +208,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb264;
         case 10:
             ecx = (*out_ecx);
@@ -225,13 +227,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb269;
         case 11:
             ecx = (*out_ecx);
@@ -244,13 +246,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb26b;
         case 12:
             ecx = (*out_ecx);
@@ -263,13 +265,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb26c;
         case 13:
             ecx = (*out_ecx);
@@ -282,13 +284,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb27a;
         case 14:
             ecx = (*out_ecx);
@@ -301,13 +303,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb27f;
         case 15:
             ecx = (*out_ecx);
@@ -320,13 +322,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb29f;
         case 16:
             ecx = (*out_ecx);
@@ -339,13 +341,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb2a1;
         case 17:
             ecx = (*out_ecx);
@@ -358,13 +360,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb2a4;
         case 18:
             ecx = (*out_ecx);
@@ -377,13 +379,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb2a9;
         case 19:
             ecx = (*out_ecx);
@@ -396,13 +398,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb2ac;
         case 20:
             ecx = (*out_ecx);
@@ -415,13 +417,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb2af;
         case 21:
             ecx = (*out_ecx);
@@ -434,13 +436,13 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             self = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb2b3;
         case 22:
             eax = in_eax;
@@ -454,12 +456,12 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb2b8;
         case 23:
             eax = in_eax;
@@ -472,12 +474,12 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb2bd;
         case 24:
             eax = in_eax;
@@ -491,17 +493,16 @@ uintptr_t CD3DXAssembler_DecodeSwizzle(uint32_t pnx_entry, struct o_102eb17e_1 *
             sf = in_sf;
             of = in_of;
             loc_18 = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102eb2c2;
         default:
             break;
     }
-E_102eb227:;
     if (arg1 == 0)
     {
         goto L_102eb2bd;
@@ -600,7 +601,12 @@ E_102eb27a:;
     }
 L_102eb27f:;
 E_102eb27f:;
-    (((uint32_t)CD3DXAssembler_Error(-36, 0x0u, (uintptr_t)self, (uintptr_t)(&g_10346798), in_af, cf, in_df, eax, in_ebp, in_ebx, edi, esi, of, pf, sf, zf, edi, esi, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)self, (uintptr_t)(&g_10346798))), 0u);
+    {
+        l_18 = (uintptr_t)arg1;
+        l_14.f_0 = in_edi;
+        l_10.f_0 = in_esi;
+        ((uint32_t)CD3DXAssembler_Error(-36, 0x0u, (uintptr_t)self, (uintptr_t)(&g_10346798), in_af, in_cf, in_df, reg_eax, (uint32_t)(*out_ebp), reg_ebx, (*out_edi), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_edi), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)self, (uintptr_t)(&g_10346798)));
+    }
     self->f_98 = 1u;
     eax = 0u;
 L_102eb2c2:;
@@ -652,7 +658,7 @@ L_102eb2bd:;
 E_102eb2bd:;
     eax = 0xe40000u;
     goto L_102eb2c2;
-    return eax;
+    return 0u;
 }
 
 #undef CD3DXAssembler_Error

@@ -16,7 +16,7 @@ uintptr_t fn_1000e070(uintptr_t self, uint8_t *arg1, uint32_t arg2, uint32_t in_
     {
         goto L_1000e096;
     }
-    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | (*arg1)));
+    ecx = ((uint32_t)self & 0xffffff00u) | (*arg1);
     eax = (uintptr_t)arg1;
     edx = in_edx;
     esi = g_10329370;
@@ -27,7 +27,7 @@ L_1000e089:;
     }
     *out_eax = eax;
     *out_edx = edx;
-    t1 = (uint8_t *)((uint8_t *)(XI_CALL_AT(0, (uintptr_t)esi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax)));
+    t1 = (uint8_t *)((uint8_t *)(XI_CALL_AT(-12, (uintptr_t)esi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)eax)));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if ((*t1) != 0u)
@@ -40,7 +40,6 @@ L_1000e089:;
 L_1000e096:;
     eax = 0u;
 L_1000e098:;
-    return eax;
     return eax;
 }
 

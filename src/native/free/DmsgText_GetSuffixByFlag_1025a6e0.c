@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "DmsgText_GetSuffixByFlag_1025a6e0.h"
 
-void DmsgText_GetSuffixByFlag(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax)
+void DmsgText_GetSuffixByFlag(uint32_t param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
     uintptr_t puVar1;
     if (param_1 != 0)
@@ -20,4 +20,4 @@ void DmsgText_GetSuffixByFlag(uintptr_t param_1, uintptr_t param_2, uintptr_t *o
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_GetSuffixByFlag(a0, a1, a2) DmsgText_GetSuffixByFlag((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define DmsgText_GetSuffixByFlag(a0, a1, a2) DmsgText_GetSuffixByFlag((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

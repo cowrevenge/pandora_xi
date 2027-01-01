@@ -18,7 +18,7 @@ uintptr_t free_CIpow_10312cd0(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fc
     xi_fpush(pnx_st, pnx_top, s0);
     l_10 = (double)s1;
     l_8.f_0 = (double)s0;
-    *out_eax = *((uint32_t *)((unsigned char *)&l_8.f_0 + 4));
+    *out_eax = ((struct o_100013c0_t3 *)((unsigned char *)&l_8.f_0 + 4))->f_0;
     *out_eax = XI_CALL_AT(0, (uintptr_t)c_10312cf2, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     return (*out_eax);
     return 0u;

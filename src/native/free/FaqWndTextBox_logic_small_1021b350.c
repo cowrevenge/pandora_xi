@@ -3,12 +3,12 @@
 #include "FaqWndTextBox_logic_small_1021b350.h"
 #include "FaqWndTextBox_compare_small_1021b370.h"
 
-void FaqWndTextBox_logic_small(struct o_10003640_1 *param_1, struct o_10003640_1 *param_2, uintptr_t *out_eax, uintptr_t *out_edx)
+void FaqWndTextBox_logic_small(struct x_menu_lnowin *param_1, struct x_menu_lnowin *param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    (FaqWndTextBox_compare_small((struct o_10215440_v198 *)param_1, (struct o_10215440_v198 *)param_2), 0u);
+    (FaqWndTextBox_compare_small((struct o_10215440_v199 *)param_1, (struct o_10215440_v199 *)param_2), 0u);
     *out_eax = (uintptr_t)param_1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FaqWndTextBox_logic_small(a0, a1, a2, a3) FaqWndTextBox_logic_small((struct o_10003640_1 *)(uintptr_t)(a0), (struct o_10003640_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define FaqWndTextBox_logic_small(a0, a1, a2, a3) FaqWndTextBox_logic_small((struct x_menu_lnowin *)(uintptr_t)(a0), (struct x_menu_lnowin *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

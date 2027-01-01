@@ -10,7 +10,7 @@
 #else
 extern void SqsnScene_SetItemFloat14(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void SqsnScene_SetItemFloat14_wrapper(struct o_1024fe10_v6 *self, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_edx)
+void SqsnScene_SetItemFloat14_wrapper(void *self, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
@@ -23,19 +23,18 @@ void SqsnScene_SetItemFloat14_wrapper(struct o_1024fe10_v6 *self, uintptr_t arg_
     }
     eax = (uint32_t)arg_0x4;
     t1 = arg_0x8;
-    (SqsnScene_SetItemFloat14((uintptr_t)(&g_1099b13c), eax, t1, &pnx_callee_eax), 0u);
+    (SqsnScene_SetItemFloat14((uintptr_t)(&g_1099b13c), eax, t1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     return;
 L_10271c0c:;
     t2 = arg_0x8;
     arg_0x4 = (uintptr_t)(&g_1099b13c);
     arg_0x8 = t2;
     *out_edx = t2;
-    game_compute_indirect_ae((struct o_1028ec00_0 *)self, t2);
-    return;
+    game_compute_indirect_ae((struct o_1028ec00_0 *)((struct o_1099b13c *)arg_0x4), arg_0x8);
     return;
 }
 
 #undef SqsnScene_SetItemFloat14
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsnScene_SetItemFloat14_wrapper(a0, a1, a2, a3, a4) SqsnScene_SetItemFloat14_wrapper((struct o_1024fe10_v6 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define SqsnScene_SetItemFloat14_wrapper(a0, a1, a2, a3, a4) SqsnScene_SetItemFloat14_wrapper((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

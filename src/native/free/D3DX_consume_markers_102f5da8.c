@@ -22,7 +22,7 @@ uintptr_t D3DX_consume_markers(void *self, struct o_102f5da8_1 *arg1, uint32_t i
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    struct o_102f5da8_v53 *t7;
+    struct o_101f2bb0_v462 *t7;
     uintptr_t t8;
     uint32_t t9;
     if (arg1->f_18c->f_11 == 0u)

@@ -10,13 +10,16 @@ uint32_t CYyMotionQue_StartMotion(unsigned char *self, uint32_t arg4, uint32_t a
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = 0u;
-    uint32_t edx = in_edx;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
+    uint32_t eax;
+    uint32_t edx;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t2;
@@ -27,7 +30,8 @@ uint32_t eax = 0u;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = xi_ld32(self + (16));
+
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u));
     if (arg4 != 0u)
     {
         loc_4 = t1;
@@ -40,16 +44,15 @@ uint32_t eax = 0u;
             loc_4 = 0x3f800000u;
         }
     }
-    if (xi_ld32(self + (52)) == 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u)) == 0u)
     {
-        eax = xi_ld32(self + (52));
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u));
         edx = in_edx;
     }
     else
     {
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(YmResource_fn_10071060((struct YmResource *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx)));
+        t2 = YmResource_fn_10071060(XI_CAST(struct YmResource *, (uint32_t)(uintptr_t)(self) + 0x34u), (*out_edx), (pnx_sp0_src - 0x14u), out_edx);
         t3 = (*out_edx);
         if ((uint8_t)t2 == 0u)
         {
@@ -58,19 +61,17 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
         else
         {
-            t4 = xi_ld32(self + (36));
-            t5 = xi_ld32(self + (52));
+            t4 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u));
+            t5 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u));
             *out_edx = loc_4;
-            pnx_esp = pnx_sp0_src - 0x10u;
-            t6 = (YmResourceFile_fn_10072fb0(t5, &pnx_callee_eax), pnx_callee_eax);
+            { pnx_callee_eax = reg_eax; t6 = (YmResourceFile_fn_10072fb0(t5, &pnx_callee_eax), pnx_callee_eax); }
             t7 = (*out_edx);
-            pnx_esp = pnx_sp0_src - 0x20u;
-            t8 = MotionQueue_ApplyPolicy(0u, XI_CAST(unsigned char *, t6), arg3, arg1, t4, loc_4, t6, in_ebp, in_ebx, in_edi, t7, in_esi, in_sf, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x24u), loc_4, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t8 = MotionQueue_ApplyPolicy(0u, XI_CAST(unsigned char *, t6), arg3, arg1, t4, loc_4, t6, reg_ebp, reg_ebx, reg_edi, t7, reg_esi, in_sf, reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x24u), xi_as_f32(loc_4), &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
             t9 = (*out_edx);
             eax = t8;
             edx = t9;
         }
     }
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }

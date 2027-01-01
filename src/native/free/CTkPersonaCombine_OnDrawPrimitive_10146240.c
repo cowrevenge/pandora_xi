@@ -7,11 +7,11 @@ uint32_t CTkPersonaCombine_OnDrawPrimitive(uint32_t pnx_entry, struct o_10146240
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uint32_t af;
     uint32_t cf;
@@ -43,10 +43,10 @@ uint32_t CTkPersonaCombine_OnDrawPrimitive(uint32_t pnx_entry, struct o_10146240
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10146258;
         case 2:
             eax = (uint32_t)(*out_eax);
@@ -60,10 +60,10 @@ uint32_t CTkPersonaCombine_OnDrawPrimitive(uint32_t pnx_entry, struct o_10146240
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10146275;
         case 3:
             eax = (uint32_t)(*out_eax);
@@ -76,10 +76,10 @@ uint32_t CTkPersonaCombine_OnDrawPrimitive(uint32_t pnx_entry, struct o_10146240
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10146289;
         case 4:
             eax = (uint32_t)(*out_eax);
@@ -92,16 +92,16 @@ uint32_t CTkPersonaCombine_OnDrawPrimitive(uint32_t pnx_entry, struct o_10146240
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_101462a6;
         default:
             break;
     }
 E_10146240:;
-    edi = (uintptr_t)(&self->p_94);
+    edi = (uintptr_t)(&self->f_94);
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -114,7 +114,7 @@ E_10146240:;
     {
         {
             uint8_t a = (uint8_t)eax;
-            uint8_t b = *((uint8_t *)edi);
+            uint8_t b = ((struct o_10038720_v130 *)edi)->f_0_1;
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -140,7 +140,7 @@ E_10146240:;
         t1 = self->f_118;
         t2 = self->f_114;
         *out_ecx = t2;
-        ((XI_AT(-32) mojishadow(t2, t1, (uintptr_t)(&self->p_94), eax, 0x80808080u, out_eax, out_ecx, out_edx)), 0u);
+        ((XI_AT(-32) mojishadow(t2, t1, (uintptr_t)(&self->f_94), eax, 0x80808080u, out_eax, out_ecx, out_edx)), 0u);
         t3 = (uint32_t)(*out_ecx);
         ecx = t3;
     }

@@ -6,220 +6,220 @@ void Resource_FindInChainByKind(uint32_t pnx_entry, struct o_10072540_1 *self, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t esi;
     uint32_t loc_4;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     switch (pnx_entry)
     {
         case 1:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10072561;
         case 2:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10072574;
         case 3:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10072578;
         case 4:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1007257c;
         case 5:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10072587;
         case 6:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1007258b;
         case 7:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1007258f;
         case 8:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10072593;
         case 9:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10072598;
         case 10:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1007259f;
         case 11:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_100725a6;
         case 12:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_100725ad;
         case 13:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_100725b1;
         case 14:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_100725b3;
         case 15:
             eax = (*out_eax);
             esi = (uintptr_t)machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_100725b7;
         default:
             break;
@@ -296,7 +296,7 @@ E_100725a6:;
     {
         esi = (uintptr_t)((struct o_10072540_v51 *)esi)->f_8;
     E_100725ad:;
-        esi = (uintptr_t)(*((struct o_1018aac0_5 **)esi));
+        esi = (uintptr_t)(*((struct o_n17942 **)esi));
     }
 E_100725b3:;
     if (esi != 0)

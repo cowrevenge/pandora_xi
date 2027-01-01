@@ -17,18 +17,18 @@
 extern uintptr_t CTkEquip_IsEquipment(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkEquip_IsEquipment(sp, ...) (CTkEquip_IsEquipment)(__VA_ARGS__)
 #endif
-uint32_t YkWndItemCtrlUse_item_is_usable(struct o_101cc3a0_1 *arg1, struct o_101f0810_1 *arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t YkWndItemCtrlUse_item_is_usable(struct o_101f0810_0 *arg1, struct o_101f0810_1 *arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uint32_t eax;
     uintptr_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t10;
     uintptr_t t2;
     uintptr_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
@@ -61,7 +61,7 @@ L_101f0822:;
         goto L_101f08a2;
     }
     t3 = ((uint32_t)edx & 0xffffff00u) | arg1->f_2;
-    t4 = CTkEquip_IsEquipment(-20, g_105781a8, t3, *(&g_10662e98.f_8e8), 0u, t3, &pnx_callee_ebx, out_ecx, out_edx);
+    t4 = ((uint32_t)CTkEquip_IsEquipment(-20, g_105781a8, t3, g_10663780, 0u, t3, &pnx_callee_ebx, out_ecx, out_edx));
     t5 = (*out_edx);
     if (((uint8_t)t4) == 0u)
     {
@@ -94,4 +94,4 @@ L_101f08a2:;
 #undef CTkEquip_IsEquipment
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlUse_item_is_usable(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YkWndItemCtrlUse_item_is_usable((struct o_101cc3a0_1 *)(uintptr_t)(a0), (struct o_101f0810_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define YkWndItemCtrlUse_item_is_usable(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YkWndItemCtrlUse_item_is_usable((struct o_101f0810_0 *)(uintptr_t)(a0), (struct o_101f0810_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

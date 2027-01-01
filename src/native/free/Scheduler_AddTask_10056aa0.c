@@ -26,23 +26,26 @@ extern uintptr_t YmResource_YmResource_Unlink(uintptr_t, uintptr_t, uintptr_t, u
 extern uintptr_t YmTask_fn_10074cf0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YmTask_fn_10074cf0(sp, ...) (YmTask_fn_10074cf0)(__VA_ARGS__)
 #endif
-uintptr_t Scheduler_AddTask(struct o_10056aa0_0 *self, uint32_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
+uintptr_t Scheduler_AddTask(struct o_10056aa0_0 *self, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
     uintptr_t t1;
     uintptr_t t2;
-    t1 = YmTask_fn_10074cf0(-16, 0x0u, g_1047d140, (uintptr_t)self, 0x4d730000u, in_eax, in_ebx, in_edi, in_edx, in_esi, in_eax, in_ebx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-    t2 = (uint32_t)(*out_edx);
+    t1 = YmTask_fn_10074cf0(-16, 0x0u, g_1047d140, (uintptr_t)self, 0x4d730000u, in_eax, reg_ebx, reg_edi, in_edx, reg_esi, in_eax, reg_ebx, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t2 = (*out_edx);
     *out_edx = t2;
-    return YmResource_YmResource_Unlink(-4, (uintptr_t)self, 0u, t2, 0u, &pnx_callee_edi, out_edx);
+    return YmResource_YmResource_Unlink(0, (uintptr_t)self, reg_edi, t2, reg_esi, &pnx_callee_edi, out_edx);
 }
 
 #undef YmResource_YmResource_Unlink
 #undef YmTask_fn_10074cf0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Scheduler_AddTask(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a6) Scheduler_AddTask((struct o_10056aa0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7))))
+#define Scheduler_AddTask(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a6) Scheduler_AddTask((struct o_10056aa0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7))))

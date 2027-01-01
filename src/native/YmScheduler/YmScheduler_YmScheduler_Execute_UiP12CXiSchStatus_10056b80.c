@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus_10056b80.h"
 #include "Task_RunAsCurrent_100748c0.h"
+#include "YmResource_AddRef_10071e90.h"
 
 /* not converted yet: Scheduler_CreateTask */
 #ifdef XI_JUDGE32
@@ -15,20 +16,13 @@
 extern uintptr_t Scheduler_CreateTask(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define Scheduler_CreateTask(sp, ...) (Scheduler_CreateTask)(__VA_ARGS__)
 #endif
-/* not converted yet: YmResource_AddRef */
-#ifdef XI_JUDGE32
-#include "YmResource_AddRef_10071e90.h"
-#define YmResource_AddRef(a0, a1, a2, a3, a4, a5) (YmResource_AddRef)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-extern void YmResource_AddRef(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
 uintptr_t YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus(uint32_t pnx_entry, struct o_10056b80_1 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10056b80_8 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -45,15 +39,15 @@ uintptr_t YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus(uint32_t pnx_entry, 
             eax = (*out_eax);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10056ba3;
         case 2:
             eax = (*out_eax);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10056baa;
         default:
             break;
@@ -76,7 +70,7 @@ E_10056b80:;
         edx = t3;
         esi = (uintptr_t)t2;
     E_10056ba3:;
-        (Task_RunAsCurrent((struct o_100748c0_0 *)((struct o_10056b80_8 *)esi), out_edx), 0u);
+        (Task_RunAsCurrent((struct o_10056b20_v74 *)((struct o_10056b80_8 *)esi), out_edx), 0u);
     }
 E_10056baa:;
     *out_esi = in_esi;
@@ -85,7 +79,6 @@ E_10056baa:;
 }
 
 #undef Scheduler_CreateTask
-#undef YmResource_AddRef
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

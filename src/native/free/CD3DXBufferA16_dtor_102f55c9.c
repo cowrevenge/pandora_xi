@@ -8,7 +8,7 @@ void CD3DXBufferA16_dtor(struct o_102f55c9_0 *self, uintptr_t ecx, uint32_t edx,
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax = self->f_c;
-    self->f_0 = (struct o_n17252 *)c_103485fc;
+    self->f_0 = (struct o_10028cd0_v255 *)c_103485fc;
     if (eax != 0)
     {
         uint32_t edx = (uint32_t)((uint8_t *)eax)[-1];

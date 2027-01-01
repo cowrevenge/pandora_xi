@@ -6,18 +6,21 @@
 uint32_t diary_do_diary_entry_delete(unsigned char *self, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edi = 0u;
+    uint32_t reg_edx = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
     uint32_t ecx;
-    if ((int32_t)xi_ld32(self + (924)) >= 100) goto L_101cc6c1;
-    eax = xi_ld32(self + (924));
-    ecx = (uint32_t)(uintptr_t)(eax * 8u + (uint32_t)(uintptr_t)(self) + 8u);
+
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x39cu)) >= 100) goto L_101cc6c1;
+    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x39cu));
+    ecx = eax * 8u + (uint32_t)(uintptr_t)(self) + 8u;
 L_101cc6b2: ;
-    if (xi_ld16(XI_PTR(unsigned char *, ecx) + (0)) == 0xffffu) goto L_101cc6d8;
+    if (xi_ld16(XI_PTR(unsigned char *, ecx)) == 0xffffu) goto L_101cc6d8;
     if ((int32_t)(eax + 1u) < 100)
     {
         eax = eax + 1u;
@@ -26,9 +29,9 @@ L_101cc6b2: ;
     }
 L_101cc6c1: ;
     eax = 0u;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xau);
+    ecx = (uint32_t)(uintptr_t)(self) + 0xau;
 L_101cc6c6: ;
-    if (!(xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) & 1u)) goto L_101cc6de;
+    if (!(xi_ld8(XI_PTR(unsigned char *, ecx)) & 1u)) goto L_101cc6de;
     if ((int32_t)(eax + 1u) < 100)
     {
         eax = eax + 1u;
@@ -37,10 +40,8 @@ L_101cc6c6: ;
     }
     return 0u;
 L_101cc6d8: ;
-    return (uint32_t)(uintptr_t)(eax * 8u + (uint32_t)(uintptr_t)(self) + 4u);
+    return eax * 8u + (uint32_t)(uintptr_t)(self) + 4u;
 L_101cc6de: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    diary_entry_delete((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
-    return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x31cu);
-    return eax;
+    diary_entry_delete(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), eax, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0xcu), &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx);
+    return (uint32_t)(uintptr_t)(self) + 0x31cu;
 }

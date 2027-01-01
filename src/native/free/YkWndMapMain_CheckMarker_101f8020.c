@@ -1,61 +1,63 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f8020.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f8020 */
+#define XI_TYPED
 #include "YkWndMapMain_CheckMarker_101f8020.h"
 
-void YkWndMapMain_CheckMarker(unsigned char *self, uint32_t in_ebp, uint32_t in_edx)
+void YkWndMapMain_CheckMarker(struct o_101f8020_0 *self, uintptr_t in_ebp, uintptr_t in_edx)
 {
-uint32_t eax;
-    uint32_t ebp;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ebp;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t2;
-
-    xi_st32(self + (1740), (uint32_t)(0x58494d4bu));
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6d6u);
+    self->f_6cc = 0x58494d4bu;
+    ecx = (uintptr_t)(&self->p_6d6);
     edx = in_edx;
     ebp = in_ebp;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17au);
+    esi = (uintptr_t)(&self->a_17a[0]);
     loc_4 = 0u;
-L_101f8041: ;
-    eax = esi;
-    edx = (edx & 0xffffff00u) | (uint8_t)((uint8_t)loc_4 + 3u);
+L_101f8041:;
+    eax = (uintptr_t)((struct o_101f8020_v2 *)esi);
+    edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)(((uint8_t)loc_4) + 3u));
     edi = 0xau;
-L_101f804f: ;
-    xi_st8(XI_PTR(unsigned char *, ecx) + (18), (uint8_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, ecx) + (-2), (uint16_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, ecx) + (0), (uint16_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, ecx) + (2), (uint8_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, eax) + (-6), (uint16_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, eax) + (-4), (uint8_t)((uint8_t)edx));
-    t1 = xi_ld16(XI_PTR(unsigned char *, ecx) + (-2));
-    xi_st16(XI_PTR(unsigned char *, eax) + (0), (uint16_t)((uint16_t)t1));
-    t2 = xi_ld16(XI_PTR(unsigned char *, ecx) + (0));
-    xi_st16(XI_PTR(unsigned char *, eax) + (2), (uint16_t)((uint16_t)t2));
-    xi_st16(XI_PTR(unsigned char *, eax) + (4), (uint16_t)(0x10u));
-    xi_st16(XI_PTR(unsigned char *, eax) + (6), (uint16_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (18), (uint32_t)(ecx + 2u));
-    xi_st16(XI_PTR(unsigned char *, eax) + (10), (uint16_t)(2u));
+L_101f804f:;
+    ((struct o_101f8020_v5 *)ecx)->f_12 = (uint8_t)0u;
+    ((struct o_101f8020_v5 *)ecx)[-1].f_14 = (uint16_t)0u;
+    ((struct o_101f8020_v5 *)ecx)->f_0 = (uint16_t)0u;
+    ((struct o_101f8020_v5 *)ecx)->f_2 = (uint8_t)0u;
+    ((struct o_101f8020_v9 *)eax)[-1].f_1a = (uint16_t)0u;
+    ((struct o_101f8020_v9 *)eax)[-1].f_1c = (uint8_t)((uint8_t)edx);
+    t1 = ((struct o_101f8020_v5 *)ecx)[-1].f_14;
+    ((struct o_101f8020_v9 *)eax)->f_0_2 = (uint16_t)((uint16_t)t1);
+    t2 = ((struct o_101f8020_v5 *)ecx)->f_0;
+    ((struct o_101f8020_v9 *)eax)->f_2_2 = (uint16_t)((uint16_t)t2);
+    ((struct o_101f8020_v9 *)eax)->f_4 = (uint16_t)0x10u;
+    ((struct o_101f8020_v9 *)eax)->f_6 = (uint16_t)1u;
+    ((struct o_101f8020_v9 *)eax)->f_12 = (uintptr_t)(&((struct o_101f8020_v5 *)ecx)->f_2);
+    ((struct o_101f8020_v9 *)eax)->f_a = (uint16_t)2u;
     if (edi != 1u)
     {
-        eax = eax + 0x20u;
-        ecx = ecx + 0x16u;
-        ebp = ((ebp | t1) & 0xffff0000u) | t2;
+        eax = (uintptr_t)((((struct o_101f8020_v9 *)eax) + (1)));
+        ecx = (uintptr_t)((((struct o_101f8020_v5 *)ecx) + (1)));
+        ebp = (((uint32_t)ebp | t1) & 0xffff0000u) | t2;
         edi = edi - 1u;
         goto L_101f804f;
     }
-    eax = eax + 0x20u;
-    ecx = ecx + 0x16u;
-    ebp = ((ebp | t1) & 0xffff0000u) | t2;
-    if ((int32_t)(loc_4 + 1u) < 2)
+    eax = (uintptr_t)((((struct o_101f8020_v9 *)eax) + (1)));
+    ecx = (uintptr_t)((((struct o_101f8020_v5 *)ecx) + (1)));
+    ebp = (((uint32_t)ebp | t1) & 0xffff0000u) | t2;
+    if (((int32_t)(loc_4 + 1u)) < 2)
     {
-        esi = eax;
+        esi = (uintptr_t)((struct o_101f8020_v9 *)eax);
         loc_4 = loc_4 + 1u;
         goto L_101f8041;
     }
     loc_4 = loc_4 + 1u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMapMain_CheckMarker(a0, a1, a2) YkWndMapMain_CheckMarker((struct o_101f8020_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

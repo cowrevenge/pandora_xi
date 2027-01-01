@@ -4,17 +4,23 @@
 
 uint32_t menu_mcrselop_fn_101a6560(struct menu_mcrselop *self, uint32_t flagByte, uint32_t in_eax, uint32_t *out_edx)
 {
-uint32_t eax = (in_eax & 0xFFFFFF00u) | (uint8_t)flagByte;
-    uint32_t edx = ((*out_edx) & 0xFFFFFF00u);
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t t1;
+    uint32_t edx;
 
-    if ((uint8_t)eax != 0u)
+    if ((uint8_t)flagByte == 0u)
     {
-    eax = (uint32_t)(uintptr_t)((self->field_0x14));
-        xi_st8(XI_PTR(unsigned char *, eax) + (9054), (uint8_t)((uint8_t)edx));
-        xi_st8(XI_PTR(unsigned char *, eax) + (9053), (uint8_t)((uint8_t)edx));
+        eax = (in_eax & 0xffffff00u) | (uint8_t)flagByte;
     }
-
-    *out_edx = edx;
-    return eax;
+    else
+    {
+        t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
+        xi_st8(XI_PTR(unsigned char *, t1 + 0x235eu), (uint8_t)(0u));
+        xi_st8(XI_PTR(unsigned char *, t1 + 0x235du), (uint8_t)(0u));
+        eax = t1;
+    }
+    *out_edx = in_edx & 0xffffff00u;
     return eax;
 }

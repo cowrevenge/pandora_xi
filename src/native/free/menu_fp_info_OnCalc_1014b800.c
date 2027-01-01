@@ -1,84 +1,120 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014b800.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014b800 */
+#define XI_TYPED
 #include "menu_fp_info_OnCalc_1014b800.h"
 #include "CTkMenuMng_fn_10161740_10161740.h"
 #include "CTkPersonaMainSubB_OnCalc_shared_step_101ec330.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 #include "menu_do_GetCurPos_1014b900.h"
 
-uint32_t menu_fp_info_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uintptr_t menu_fp_info_OnCalc(uint32_t pnx_entry, struct o_1012c0f0_2 *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    ;
     switch (pnx_entry)
     {
-    case 0x1014b810u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1014b810;
-    case 0x1014b81fu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1014b81f;
-    case 0x1014b84au: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1014b84a;
-    case 0x1014b855u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1014b855;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            esi = machine_esi;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
+            goto E_1014b810;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            esi = machine_esi;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
+            goto E_1014b81f;
+        case 3:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            esi = machine_esi;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
+            goto E_1014b84a;
+        case 4:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            esi = machine_esi;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
+            goto E_1014b855;
+        default:
+            break;
     }
-E_1014b800:
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (uint32_t)(uintptr_t)((menu_do_GetCurPos((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
-    t2 = (*out_edx);
-    if ((uint8_t)arg1 == 0u)
     {
-        eax = (t1 & 0xffffff00u) | (uint8_t)arg1;
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t1 = (menu_do_GetCurPos((struct o_1014b900_0 *)self, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    }
+    t2 = (uint32_t)(*out_edx);
+    if (((uint8_t)arg1) == 0u)
+    {
+        eax = ((uint32_t)t1 & 0xffffff00u) | ((uint8_t)arg1);
         edx = t2;
         goto L_1014b855;
     }
     edx = t2;
     esi = t1;
-E_1014b810:
-    t3 = (XI_GLOBAL(uint32_t, 0x106636a0u));
-    xi_st16(XI_PTR(unsigned char *, t3) + (42), (uint16_t)(0xcu));
-    if ((int32_t)esi <= 0)
+E_1014b810:;
+    t3 = g_106636a0;
+    ((struct o_10142170_v36 *)t3)->f_2a_2 = (uint16_t)0xcu;
+    if (((int32_t)esi) <= 0)
     {
         eax = t3;
         goto L_1014b84a;
     }
     eax = t3;
-E_1014b81f:
+E_1014b81f:;
     *out_eax = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t4 = CTkMenuMng_fn_10161740(XI_CAST(struct CTkMenuMng *, (XI_GLOBAL(uint32_t, 0x10578448u))), esi, 0u, 0u, esi, (pnx_esp - 0x8u), esi, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (XI_AT(-12) CTkMenuMng_fn_10161740(g_10578448, reg_ebp, reg_ebx, reg_edi, (uint32_t)(*out_esi), esi, out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
-    (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t4, t4, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XI_AT(-12) CTkPersonaMainSubB_OnCalc_shared_step((struct o_101ec330_0 *)g_106636a0, t4, out_edx));
     t6 = (*out_edx);
-    t7 = (XI_GLOBAL(uint32_t, 0x106636a0u));
-    xi_st32(XI_PTR(unsigned char *, t7) + (56), (uint32_t)(esi));
-    xi_st32(XI_PTR(unsigned char *, t7) + (48), (uint32_t)(0x1014b8c0u));
+    t7 = g_106636a0;
+    ((struct o_10142170_v36 *)t7)->f_38 = esi;
+    ((struct o_10142170_v36 *)t7)->f_30 = (uintptr_t)c_1014b8c0;
     *out_esi = in_esi;
     *out_edx = t6;
     return t7;
-L_1014b84a: ;
-E_1014b84a:
+L_1014b84a:;
+E_1014b84a:;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t8 = (YkWindows_InitFields1CTo3C(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106636a0u)))), 0u);
-    t9 = (*out_edx);
+    t8 = (uint32_t)YkWindows_InitFields1CTo3C((struct o_101ec3c0_0 *)g_106636a0);
+    t9 = (uint32_t)(*out_edx);
     eax = t8;
     edx = t9;
-L_1014b855: ;
-E_1014b855:
+L_1014b855:;
+E_1014b855:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return eax;
+    return (uint32_t)eax;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_fp_info_OnCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) menu_fp_info_OnCalc(((a0) == 0x1014b810u ? 1u : (a0) == 0x1014b81fu ? 2u : (a0) == 0x1014b84au ? 3u : (a0) == 0x1014b855u ? 4u : 0u), (struct o_1012c0f0_2 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

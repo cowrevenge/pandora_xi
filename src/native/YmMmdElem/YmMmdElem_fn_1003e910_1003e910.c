@@ -7,28 +7,58 @@
 
 void YmMmdElem_fn_1003e910(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t *param_4, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t in_ebx = 0u;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uint32_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t psVar1;
-    if ((*(uint32_t *)((char *)(param_1) + 60u)) != 0) {
-        if ((int)(*(uint16_t *)((char *)(param_1) + 50u)) <= (int)(uint32_t)(*(uint16_t *)((char *)(param_4) + 368u))) {
-          *(uint16_t *)((char *)(param_4) + 368u) = (uint16_t)(0);
-;
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x3cu)) != 0u)
+    {
+        if ((int32_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_4) + 0x170u)) >= (int16_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x32u)))
+        {
+            xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_4) + 0x170u), (uint16_t)(0u));
         }
-    psVar1 = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 68u)) + (uint32_t)(*(uint16_t *)((char *)(param_4) + 368u)) * 4));
-        *out_eax = (TexRef_SetTexture(XI_CAST(unsigned char *, (*out_ecx)), 0u, (pnx_sp0_src - 0x14u)), 0u);
-        *out_eax = YmMmdElem_fn_1003e9a0(XI_CAST(struct YmMmdElem *, (*out_ecx)), 0u, (*out_edx), 0u, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772))) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772))), 0xeu, 0u);
-        if ((*(uint32_t *)((char *)(param_1) + 60u)) != 0) {
-          *out_eax = (CMoVuElem_Draw((uint32_t)((*out_ecx)), 0, (uint32_t)((int)xi_ld16((uint32_t)(psVar1 + 2u * (uint32_t)(1)))), (uint32_t)(xi_ld16((uint32_t)psVar1) * 2), 4, 0u, (pnx_esp - 0x18u), &pnx_callee_ebx, &pnx_callee_ecx, out_edx), 0u);
+        *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x44u));
+        *out_edx = xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_4) + 0x170u));
+        t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x44u));
+        t2 = xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_4) + 0x170u));
+        TexRef_SetTexture(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x38u), 0u, (pnx_sp0_src - 0x14u)); t3 = 0u;
+        t4 = (*out_edx);
+        eax = t3;
+        edx = t4;
+        ebx = t2 * 4u + t1;
+        YmMmdElem_fn_1003e9a0(XI_CAST(struct YmMmdElem *, (uint32_t)(uintptr_t)(param_4)), reg_ebx, edx, (*out_esi), (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, out_edx);
+        t5 = (*out_edx);
+        edx = t5;
+        t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u)) + 0xebcu));
+        pnx_gcall_at((pnx_sp0_src - 0xcu), xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t6)) + 0xc8u)), 0x12u, 0u, xi_ld32(XI_PTR(unsigned char *, t6)), 0u, 3u, t6, 0xeu, 0u);
+        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x3cu)) != 0u)
+        {
+            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x3cu));
+            t7 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ebx)) * 2u;
+            t8 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ebx + 2u));
+            { xi_st32(pnx_sp0 + (-12), (uint32_t)(0xffffffffu)); CMoVuElem_Draw(XI_CAST(unsigned char *, ecx), 0u, t8, t7, 4u, reg_ebx, (pnx_sp0_src - 0x20u), &pnx_callee_ebx, out_ecx, out_edx); }
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    reg_ebx = in_ebx;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    return;
 }

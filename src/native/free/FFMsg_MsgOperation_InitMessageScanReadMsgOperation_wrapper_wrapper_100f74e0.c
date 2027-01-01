@@ -7,17 +7,17 @@ uintptr_t FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper_wrapper(uin
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_1007eb60_v96 *)(uintptr_t)(xi_my + (-8)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_1007eb60_v100 *)(uintptr_t)(xi_my + (-8)))
 #else
-    uintptr_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    struct o_1007eb60_v96 l_8;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_1007eb60_v100 l_8;
 #endif
     uintptr_t ecx;
     uintptr_t t1;
@@ -30,11 +30,11 @@ uintptr_t FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper_wrapper(uin
     return 2u;
 L_100f74f8:;
     l_8.f_0 = 0u;
-    *(&l_8.f_4) = 0u;
-    l_c = arg2;
-    l_10 = arg1;
-    l_14 = 0xffffffffu;
-    l_18 = (uintptr_t)(&l_8);
+    ((struct o_10002780_0 *)&l_8.f_4)->f_0 = 0u;
+    l_c.f_0 = arg2;
+    l_10.f_0 = arg1;
+    l_14.f_0 = 0xffffffffu;
+    l_18.f_0 = (uintptr_t)(&l_8);
     *out_edx = arg1;
     t1 = (XI_AT(-28) FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper((struct o_100f24b0_0 *)ecx, arg2, (uintptr_t)(&l_8), 0xffffffffu, arg1));
     t2 = (uint32_t)(*out_edx);

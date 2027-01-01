@@ -7,12 +7,17 @@ void Cursor_HasTargetHover(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *ou
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uint32_t iVar1;
-    iVar1 = ((XI_AT(-4) CTkInputCtrl_GetMouseTarget((struct o_10158d90_0 *)((struct o_10126270_2 *)(*out_ecx)), (uint32_t)(*out_eax), 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi)), 0u);
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(iVar1 != 0)) & 0xffu));
-    return;
+    uintptr_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    t1 = (XI_AT(-4) CTkInputCtrl_GetMouseTarget((struct o_10158d90_0 *)g_1057876c, (*out_eax), reg_ebx, reg_edi, reg_esi, 0u, out_ecx, out_edx, &pnx_callee_esi));
+    eax = t1;
+    {
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | (eax != 0);
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

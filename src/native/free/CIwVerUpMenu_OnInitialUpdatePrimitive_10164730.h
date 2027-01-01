@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CIwVerUpMenu_OnInitialUpdatePrimitive(uint32_t param_1);
+uint32_t CIwVerUpMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax);

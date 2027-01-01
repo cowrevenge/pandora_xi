@@ -12,7 +12,7 @@ void gm_debug_prefix(uintptr_t *out_eax)
     uintptr_t psVar6;
     if (((g_10485824.f_0_4 & 1) != 0) && (g_104dfd98 != 0))
     {
-        uVar1 = ((struct o_10014220_v6 *)g_104dfd98)->f_40d7c;
+        uVar1 = ((struct o_10014220_v6 *)g_104dfd98)->f_40d7c_2;
         iVar5 = 0;
         psVar6 = (uintptr_t)(&g_1035b680);
         do

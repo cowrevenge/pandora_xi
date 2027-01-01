@@ -7,40 +7,36 @@
 
 uint32_t XiDancerActor_XiDancerActor_allocate_geom_actor(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t esi = in_esi;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    ;
     switch (pnx_entry)
     {
     case 0x100ab116u: esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100ab116;
     case 0x100ab133u: esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100ab133;
     default: break;
     }
-E_100ab0f0:
+
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0xcb8u, 4u, 0u, 0u, esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0xcb8u, 4u, reg_ebx, reg_edi, (*out_esi), (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x4u;
-    YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, (uint32_t *)(uintptr_t)(out_edx));
+    YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
-;
     if (t1 == 0u) goto L_100ab133;
     esi = t1;
-E_100ab116:
+    E_100ab116: ;
     *out_eax = arg1;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (XiDancerActor_fn_100ab1b0(esi, arg1, arg2, arg3, arg4, 0u, 0u, esi, 0u, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    { pnx_callee_eax = (*out_eax); t3 = (XiDancerActor_fn_100ab1b0(esi, arg1, arg2, arg3, arg4, reg_ebx, reg_edi, (*out_esi), 0u, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax); }
     *out_esi = in_esi;
     return t3;
 L_100ab133: ;
-E_100ab133:
+    E_100ab133: ;
     *out_esi = in_esi;
-    return 0u;
     return 0u;
 }

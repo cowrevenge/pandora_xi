@@ -26,32 +26,62 @@ extern uintptr_t ntSysChatPrint(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintp
 extern uintptr_t chat_text_count_display_chars(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define chat_text_count_display_chars(sp, ...) (chat_text_count_display_chars)(__VA_ARGS__)
 #endif
-uint32_t RecvStdChat_step_chat_text_count_display_chars(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg7, struct x_menu_conf1 *arg8, struct x_menu_conf1 *arg9, uint32_t arg10, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t RecvStdChat_step_chat_text_count_display_chars(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg7, struct x_menu_conf1 *arg8, struct x_menu_conf1 *arg9, uint32_t arg10, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#else
+    struct o_100013c0_t3 l_20;
+    struct o_100013c0_t3 l_18;
+#endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t t1;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     *out_edx = in_edx;
-    ((uint32_t)chat_text_count_display_chars(-16, (uintptr_t)self, (uint32_t)(*out_edx), (uintptr_t)arg8, out_ecx, out_edx));
+    {
+        *out_ecx = (uintptr_t)self;
+        ((uint32_t)chat_text_count_display_chars(-16, 0u, (uint32_t)(*out_edx), (uintptr_t)arg8, out_ecx, out_edx));
+    }
     t1 = (uint32_t)(*out_ecx);
     t2 = (uint32_t)(*out_edx);
-    t3 = ((uint32_t)chat_text_count_display_chars(-20, t1, (uint32_t)(*out_edx), (uintptr_t)arg9, out_ecx, out_edx));
+    {
+        *out_ecx = t1;
+        t3 = ((uint32_t)chat_text_count_display_chars(-20, 0u, (uint32_t)(*out_edx), (uintptr_t)arg9, out_ecx, out_edx));
+    }
     if (((uint8_t)arg10) == 0u)
     {
         goto L_100da3de;
     }
-    return ((uint32_t)ntSysChatPrint(-60, 0x0u, arg4, arg5, (uintptr_t)(&g_10360200), arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1, arg2, arg3, arg4, arg5, (uintptr_t)(&g_10360200)));
+    {
+        l_20.f_0 = arg7;
+        pnx_callee_eax = reg_eax;
+        ntSysChatPrint(-60, 0x0u, arg4, arg5, (uintptr_t)(&g_10360200), arg1, arg2, arg3, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1, arg2, arg3, arg4, arg5, (uintptr_t)(&g_10360200));
+    }
+    return reg_eax;
 L_100da3de:;
-    return ((uint32_t)ntSysChatPrint(-52, 0x0u, arg4, arg5, (uintptr_t)(&g_1036022c), arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1, arg2, arg3, arg4, arg5, (uintptr_t)(&g_1036022c)));
+    {
+        l_18.f_0 = arg7;
+        pnx_callee_eax = reg_eax;
+        ntSysChatPrint(-52, 0x0u, arg4, arg5, (uintptr_t)(&g_1036022c), arg1, arg2, arg3, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1, arg2, arg3, arg4, arg5, (uintptr_t)(&g_1036022c));
+    }
+    return reg_eax;
 }
 
 #undef ntSysChatPrint
 #undef chat_text_count_display_chars
+#undef l_18
+#undef l_20
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvStdChat_step_chat_text_count_display_chars(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a11) RecvStdChat_step_chat_text_count_display_chars((void *)(uintptr_t)(a0), (a1), (a2), (a3), (struct x_menu_conf1 *)(uintptr_t)(a4), (struct x_menu_conf1 *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define RecvStdChat_step_chat_text_count_display_chars(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a11) RecvStdChat_step_chat_text_count_display_chars((void *)(uintptr_t)(a0), (a1), (a2), (a3), (struct x_menu_conf1 *)(uintptr_t)(a4), (struct x_menu_conf1 *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

@@ -1,35 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101447e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101447e0 */
+#define XI_TYPED
 #include "menu_level_fn_101447e0_101447e0.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 
-uint32_t menu_level_fn_101447e0(struct menu_level *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
+uintptr_t menu_level_fn_101447e0(struct o_101447e0_0 *self, uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = edx;
+    uintptr_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-const uint32_t b = (self->field_0x10);
-
-    if (b == 0u)
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t v_eax;
+    uintptr_t v_edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (self->f_10 == 0u)
     {
-        /* mov al, byte ptr [ecx + 0x10] leaves the upper 24 bits of eax unchanged. */
-        return ((*out_eax) & 0xFFFFFF00u) | (b & 0xFFu);
+        v_eax = (eax & 0xffffff00u) | self->f_10;
+        v_edx = edx;
     }
-
+    else
     {
-        const uint32_t arg = (uint32_t)(uintptr_t)(self) + 0x18u;
-        const uint32_t this = (self->field_0x8);
-
-        /* Match the register state at the original call site. */
-        *out_eax = arg;
-        *out_ecx = this;
-
-        *out_eax = CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, this), arg, 0u, (pnx_esp - 0x8u), arg, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx);
-
-        /* eax and edx are whatever the callee left in them. */
-        return (*out_eax);
+        reg_edx = edx;
+        t1 = (XI_AT(-8) CTkMenuCtrlData_GetWindowLocate((struct o_10118f70_0 *)self->f_8, reg_edi, reg_esi, (uintptr_t)(&self->p_18), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, &reg_edx));
+        t2 = reg_edx;
+        v_eax = t1;
+        v_edx = t2;
     }
-    return 0u;
+    reg_edx = v_edx;
+    return v_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_level_fn_101447e0(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) menu_level_fn_101447e0((struct o_101447e0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

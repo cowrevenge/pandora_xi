@@ -4,7 +4,7 @@
 #include "YkWndGuildMain_dtor_101ed610.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndGuildMain_deleting_dtor(struct o_101d11c0_v1164 *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void YkWndGuildMain_deleting_dtor(struct o_101d11c0_v1262 *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -19,4 +19,4 @@ void YkWndGuildMain_deleting_dtor(struct o_101d11c0_v1164 *param_1, uint32_t par
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndGuildMain_deleting_dtor(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) YkWndGuildMain_deleting_dtor((struct o_101d11c0_v1164 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define YkWndGuildMain_deleting_dtor(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) YkWndGuildMain_deleting_dtor((struct o_101d11c0_v1262 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

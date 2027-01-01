@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_raid2_fn_101d87c0(void);
+uint32_t menu_raid2_fn_101d87c0(uint32_t in_eax);

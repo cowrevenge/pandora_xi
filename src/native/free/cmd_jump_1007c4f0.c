@@ -1,38 +1,94 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007c4f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007c4f0 */
+#define XI_TYPED
 #include "cmd_jump_1007c4f0.h"
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "player_is_camping_flag_100882c0.h"
 
-void cmd_jump(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void cmd_jump(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    char cVar3;
-    if ((XI_GLOBAL(uint32_t, 0x10485f7au)) == 0) {
-        *out_eax = (uint32_t)(-param_3); return;
-      }
-      if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)((XI_GLOBAL(uint32_t, 0x10485f7au))))) == 0) {
-        *out_eax = (uint32_t)(-param_3); return;
-      }
-      cVar3 = player_is_camping_flag((*out_eax));
-      if (cVar3 != '\0') {
-        cVar3 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, (*out_ecx)), 119u, 0u, (*out_eax), 0u, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_ebx, &pnx_callee_ecx, out_edx);
-        if (cVar3 != '\0') {
-          iVar2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)((XI_GLOBAL(uint32_t, 0x10485f7au)))))) + (368));
-          if ((iVar2 != 0) && (iVar2 != 1)) {
-            *out_eax = (uint32_t)(-param_3); return;
-          }
-          puVar1 = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)((XI_GLOBAL(uint32_t, 0x10485f7au))))) + 0x13c);
-          xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)) | 0x400000));
-        }
-      }
-      *out_eax = (uint32_t)(param_3); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t reg_ebx = 0u;
+    uint32_t in0_eax = (uint32_t)(*out_eax);
+    uint32_t in_eax = in0_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uint32_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    if (g_10485f7a.f_0_2 != 0u)
+    {
+        eax = (in_eax & 0xffff0000u) | g_10485f7a.f_0_2;
+        goto L_1007c502;
+    }
+    {
+        *out_eax = -param_3;
+        return;
+    }
+L_1007c502:;
+    if (g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)((uint32_t)eax)))] != 0)
+    {
+        ecx = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)((uint32_t)eax)))];
+        eax = (uint32_t)((int16_t)((uint32_t)eax));
+        goto L_1007c517;
+    }
+    {
+        *out_eax = -param_3;
+        return;
+    }
+L_1007c517:;
+    *out_ecx = ecx;
+    *out_edx = in_edx;
+    t1 = player_is_camping_flag((uint32_t)eax);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (((uint8_t)eax) == 0u)
+    {
+        goto L_1007c55e;
+    }
+    t4 = (uint32_t)(XI_AT(-12) YkMyroom_fn_101cc0d0((*out_ecx), 0x77u, 0u, eax, reg_ebx, edx, &pnx_callee_ebx, out_ecx, out_edx));
+    t5 = (*out_edx);
+    eax = t4;
+    edx = t5;
+    if (((uint8_t)((uint32_t)eax)) == 0u)
+    {
+        goto L_1007c55e;
+    }
+    if (((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))])->f_170 == 0)
+    {
+        eax = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))];
+        goto L_1007c554;
+    }
+    eax = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))];
+    ecx = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))])->f_170;
+    if (ecx == 1u)
+    {
+        goto L_1007c554;
+    }
+    *out_edx = edx;
+    {
+        *out_eax = -param_3;
+        return;
+    }
+L_1007c554:;
+    t6 = ((struct o_1007c4f0_v32 *)eax)->f_13c;
+    ((struct o_1007c4f0_v32 *)eax)->f_13c = (uint32_t)((uint32_t)t6 | 0x400000u);
+L_1007c55e:;
+    *out_edx = edx;
+    {
+        *out_eax = param_3;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define cmd_jump(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) cmd_jump((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

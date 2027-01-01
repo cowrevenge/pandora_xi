@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Actor_MapPercentScaleIndex_10022170.h"
 
-void Actor_MapPercentScaleIndex(uint32_t param_1, uintptr_t *out_eax)
+void Actor_MapPercentScaleIndex(uintptr_t param_1, uintptr_t *out_eax)
 {
     uint32_t uVar1;
     uVar1 = 0xffffffff;
@@ -23,4 +23,4 @@ void Actor_MapPercentScaleIndex(uint32_t param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Actor_MapPercentScaleIndex(a0, a1) Actor_MapPercentScaleIndex((a0), (uintptr_t *)(uintptr_t)(a1))
+#define Actor_MapPercentScaleIndex(a0, a1) Actor_MapPercentScaleIndex((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

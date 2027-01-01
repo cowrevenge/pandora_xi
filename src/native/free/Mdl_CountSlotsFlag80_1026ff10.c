@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Mdl_CountSlotsFlag80_1026ff10.h"
 
-void Mdl_CountSlotsFlag80(uint32_t *arg1)
+void Mdl_CountSlotsFlag80(struct o_100013c0_t3 *arg1)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -18,7 +18,7 @@ void Mdl_CountSlotsFlag80(uint32_t *arg1)
         goto L_1026ff3b;
     }
     ecx = g_1099aecc;
-    eax = ((struct o_1026ec10_v25 *)eax)->f_0 & 0x80u;
+    eax = ((struct o_1026ec10_v50 *)eax)->f_0 & 0x80u;
     edx = 0u;
 L_1026ff2c:;
     if (((uint32_t)eax) != 0u)
@@ -31,12 +31,12 @@ L_1026ff2c:;
         goto L_1026ff2c;
     }
 L_1026ff34:;
-    *arg1 = edx;
+    arg1->f_0 = edx;
     return;
 L_1026ff3b:;
-    *arg1 = 0u;
+    arg1->f_0 = 0u;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Mdl_CountSlotsFlag80(a0) Mdl_CountSlotsFlag80((uint32_t *)(uintptr_t)(a0))
+#define Mdl_CountSlotsFlag80(a0) Mdl_CountSlotsFlag80((struct o_100013c0_t3 *)(uintptr_t)(a0))

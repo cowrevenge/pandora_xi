@@ -4,7 +4,7 @@
 
 void Chn_bit_math_small(struct o_1026f830_0 *param_1, uintptr_t *out_eax)
 {
-    if ((param_1->f_b4 == 0) || ((*param_1->f_b4) != 0x50001))
+    if ((param_1->f_b4 == 0) || (param_1->f_b4->f_0 != 0x50001))
     {
         *out_eax = 0;
         return;

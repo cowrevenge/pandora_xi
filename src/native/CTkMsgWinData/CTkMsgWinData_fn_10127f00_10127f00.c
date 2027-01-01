@@ -8,10 +8,10 @@ void CTkMsgWinData_fn_10127f00(struct o_10127f00_0 *self, uintptr_t *out_eax, ui
     {
         self->a_0[(int32_t)i] = 0u;
     }
-    self->a_0[30] = 0u;
+    self->f_78 = 0u;
     *out_eax = 0u;
     *out_ecx = 0u;
-    *out_edx = (uintptr_t)(&self->a_0[30]);
+    *out_edx = (uintptr_t)(&self->f_78);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

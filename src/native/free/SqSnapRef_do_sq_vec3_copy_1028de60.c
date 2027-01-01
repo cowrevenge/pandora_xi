@@ -5,9 +5,7 @@
 
 void SqSnapRef_do_sq_vec3_copy(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0xc)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -15,22 +13,23 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    if (xi_ld32(XI_PTR(unsigned char *, arg_0xc) + (52)) != 0u)
+
+    if (xi_ld32(XI_PTR(unsigned char *, arg_0xc + 0x34u)) != 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg_0xc) + (52));
-        ecx = xi_ld32(XI_PTR(unsigned char *, arg2) + (52));
-        t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (84));
-        arg_0xc = (uint32_t)(t1);
+        eax = xi_ld32(XI_PTR(unsigned char *, arg_0xc + 0x34u));
+        ecx = xi_ld32(XI_PTR(unsigned char *, arg2 + 0x34u));
+        t1 = xi_ld32(XI_PTR(unsigned char *, eax + 0x54u));
+        arg_0xc = t1;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg_0xc) + (52));
-        ecx = xi_ld32(XI_PTR(unsigned char *, arg2) + (52));
-        arg_0xc = (uint32_t)(eax);
+        eax = xi_ld32(XI_PTR(unsigned char *, arg_0xc + 0x34u));
+        ecx = xi_ld32(XI_PTR(unsigned char *, arg2 + 0x34u));
+        arg_0xc = eax;
     }
     if (ecx != 0u)
     {
-        ebp = xi_ld32(XI_PTR(unsigned char *, ecx) + (84));
+        ebp = xi_ld32(XI_PTR(unsigned char *, ecx + 0x54u));
     }
     else
     {
@@ -42,9 +41,8 @@ uint32_t eax;
         esi = arg4;
 L_1028dea0: ;
         t2 = arg_0xc + xi_ld32(XI_PTR(unsigned char *, arg5 + esi - arg4)) * 0xcu;
-        t3 = ebp + xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 0xcu;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (sq_vec3_copy(XI_CAST(uint32_t *, t3), XI_CAST(uint32_t *, t2)), 0u);
+        t3 = ebp + xi_ld32(XI_PTR(unsigned char *, esi)) * 0xcu;
+        sq_vec3_copy(XI_CAST(uint32_t *, t3), XI_CAST(uint32_t *, t2));
         if (ebx != 1u)
         {
             ebx = ebx - 1u;

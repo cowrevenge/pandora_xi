@@ -1,20 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10281b00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10281b00 */
+#define XI_TYPED
 #include "SqPlanarShadow_do_FreeSlot_inner_step_10281b00.h"
 
-void SqPlanarShadow_do_FreeSlot_inner_step(uint32_t param, uint32_t *out_eax, uint32_t *out_ecx)
+void SqPlanarShadow_do_FreeSlot_inner_step(uint32_t param, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-uint32_t idx = (uint32_t)(param + param * 4u);
-    uint32_t obj = xi_ld32(XI_PTR(unsigned char *, idx * 8u + 0x1099d63cu));
-
-    if (obj != 0u)
+    uintptr_t eax;
+    if (((struct o_1099d63c *)&g_1099d608.a_30[1])->a_0[(int32_t)param].f_0 != 0)
     {
-        uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, obj) + (0));
-        uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (8));
-
-        *out_eax = obj;
-        *out_ecx = vtable;
-
-        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(obj));
+        eax = ((struct o_1099d63c *)&g_1099d608.a_30[1])->a_0[(int32_t)param].f_0;
+        XI_CALL((uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)eax);
     }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqPlanarShadow_do_FreeSlot_inner_step(a0, a1, a2) SqPlanarShadow_do_FreeSlot_inner_step((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

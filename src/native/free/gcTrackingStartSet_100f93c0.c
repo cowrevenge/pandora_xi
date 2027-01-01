@@ -10,7 +10,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t gcTrackingStartSet(void *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t gcTrackingStartSet(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
@@ -43,7 +43,7 @@ uint32_t gcTrackingStartSet(void *self, uintptr_t arg1, uint32_t in_edx, uintptr
 L_100f93de:;
     return (uint32_t)eax & 0xffffff00u;
 L_100f93e1:;
-    ((struct o_1007c220_v57 *)eax)->f_4 = arg1;
+    ((struct o_1000be50_v51 *)eax)->f_4 = arg1;
     enQueSet((struct o_100ddd20_0 *)eax, 8u, 0u, &pnx_callee_edx);
     t4 = g_104dfd98;
     ((struct o_10014220_v6 *)t4)->f_3ae98 = 0u;
@@ -59,4 +59,4 @@ L_100f93e1:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcTrackingStartSet(a0, a1, a2, a3, a4, a5, a6) gcTrackingStartSet((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define gcTrackingStartSet(a0, a1, a2, a3, a4, a5, a6) gcTrackingStartSet((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

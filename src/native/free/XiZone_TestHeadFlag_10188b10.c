@@ -61,7 +61,6 @@ uint32_t XiZone_TestHeadFlag(uint32_t pnx_entry, struct o_10188b10_1 *self, uint
         default:
             break;
     }
-E_10188b10:;
     if (((struct o_10046380_v14 *)g_1065cb04)->f_1b4 == 0xb6u)
     {
         edx = g_1065cb04;
@@ -123,7 +122,6 @@ L_10188b60:;
 E_10188b60:;
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

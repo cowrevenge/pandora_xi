@@ -17,53 +17,54 @@
 extern void TextInputFiles_DrawTextLines_step_ExtraDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define TextInputFiles_DrawTextLines_step_ExtraDraw(sp, ...) (TextInputFiles_DrawTextLines_step_ExtraDraw)(__VA_ARGS__)
 #endif
-uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *self, uintptr_t arg4, uint32_t arg5, uintptr_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_1019edb0_1 *machine_esi, uintptr_t arg_0xc, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *self, uintptr_t arg4, uint32_t arg5, uintptr_t arg1, uint32_t arg2, uint32_t in_df, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uintptr_t machine_edi, struct o_1019edb0_1 *machine_esi, uintptr_t arg_0xc, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_6c (*(uintptr_t *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(uintptr_t *)(uintptr_t)(xi_my + (-104)))
+#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
 #define l_64 (*(uintptr_t *)(uintptr_t)(xi_my + (-100)))
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(uint32_t *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(uintptr_t *)(uintptr_t)(xi_my + (-80)))
+#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(uintptr_t *)(uintptr_t)(xi_my + (-72)))
+#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uintptr_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_n18354 *)(uintptr_t)(xi_my + (-64)))
+#define l_40 (*(struct o_n18364 *)(uintptr_t)(xi_my + (-64)))
 #else
-    uintptr_t l_6c;
-    uintptr_t l_68;
+    struct o_10010020_4 l_6c;
+    struct o_10010020_4 l_68;
     uintptr_t l_64;
     uintptr_t l_60;
-    uintptr_t l_5c;
-    uintptr_t l_58;
-    uint32_t l_54;
-    uintptr_t l_50;
+    struct o_10010020_4 l_5c;
+    struct o_10010020_4 l_58;
+    struct o_100013c0_t3 l_54;
+    struct o_100013c0_t3 l_50;
     uintptr_t l_4c;
-    uintptr_t l_48;
+    struct o_10010020_4 l_48;
     uintptr_t l_44;
-    struct o_n18354 l_40;
+    struct o_n18364 l_40;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = in_eax;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
-    uintptr_t ebp = in_ebp;
-    uintptr_t ebx = in_ebx;
+    uint32_t ebp;
+    uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t loc_44;
     uintptr_t loc_48;
     uintptr_t loc_4c;
-    uintptr_t loc_50;
+    uint32_t loc_50;
     uint32_t loc_54;
     uintptr_t loc_60;
     uintptr_t loc_64;
@@ -96,10 +97,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             in_ebp = machine_ebp;
             self = machine_esi;
             in_edi = l_4c;
-            in_esi = l_48;
+            in_esi = l_48.f_0;
             loc_44 = l_44;
             *out_edi = l_4c;
-            *out_esi = l_48;
+            *out_esi = l_48.f_0;
             goto E_1019edd1;
         case 2:
             eax = in_eax;
@@ -107,10 +108,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019eddb;
         case 3:
@@ -119,10 +120,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019edeb;
         case 4:
@@ -131,10 +132,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019edfa;
         case 5:
@@ -143,10 +144,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019ee0f;
         case 6:
@@ -155,10 +156,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019ee16;
         case 7:
@@ -167,10 +168,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019ee40;
         case 8:
@@ -186,10 +187,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019ee7b;
         case 10:
@@ -198,10 +199,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019ee82;
         case 11:
@@ -210,10 +211,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019ee8b;
         case 12:
@@ -222,7 +223,7 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_68 = l_68;
+            loc_68 = l_68.f_0;
             goto E_1019eea2;
         case 13:
             eax = in_eax;
@@ -230,10 +231,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019eeba;
         case 14:
@@ -242,10 +243,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019eebf;
         case 15:
@@ -254,10 +255,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019eed3;
         case 16:
@@ -268,10 +269,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edi = machine_edi;
             loc_64 = l_64;
             loc_60 = l_60;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019eeda;
         case 17:
@@ -280,10 +281,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019ef0b;
         case 18:
@@ -292,10 +293,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019ef27;
         case 19:
@@ -304,10 +305,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019ef2c;
         case 20:
@@ -317,10 +318,10 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             ebx = machine_ebx;
             ebp = machine_ebp;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019ef3e;
         case 21:
@@ -330,17 +331,16 @@ uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, struct o_1019edb0_1 *s
             ebx = machine_ebx;
             ebp = machine_ebp;
             edi = machine_edi;
-            loc_54 = l_54;
-            loc_50 = l_50;
+            loc_54 = l_54.f_0;
+            loc_50 = l_50.f_0;
             loc_4c = l_4c;
-            loc_48 = l_48;
+            loc_48 = l_48.f_0;
             loc_44 = l_44;
             goto E_1019ef40;
         default:
             break;
     }
-E_1019edb0:;
-    l_48 = in_esi;
+    l_48.f_0 = in_esi;
     l_4c = in_edi;
     t1 = arg_0xc;
     l_44 = t1;
@@ -358,8 +358,8 @@ E_1019edb0:;
     {
         loc_44 = t1;
     E_1019edd1:;
-        l_50 = in_ebx;
-        l_54 = in_ebp;
+        l_50.f_0 = in_ebx;
+        l_54.f_0 = in_ebp;
         eax = 0u;
         edi = 0u;
         loc_48 = in_esi;
@@ -384,44 +384,47 @@ E_1019edb0:;
     E_1019edfa:;
         t3 = ((struct o_1003e640_0 *)edx)->f_1;
         l_40.a_0[(int32_t)((uint32_t)eax)] = (uint8_t)0u;
-        l_58 = arg4;
+        l_58.f_0 = arg4;
         if (((uint8_t)t3) != 0xau)
         {
-            eax = (((uint32_t)eax) & 0xffffff00u) | l_40.a_0[0];
+            eax = ((uint32_t)eax & 0xffffff00u) | l_40.a_0[0];
             ecx = self->f_4c;
             goto L_1019ee7b;
         }
-        eax = (((uint32_t)eax) & 0xffffff00u) | l_40.a_0[0];
+        eax = ((uint32_t)eax & 0xffffff00u) | l_40.a_0[0];
         ecx = self->f_4c;
     E_1019ee0f:;
-        if (((uint8_t)((uint32_t)eax)) != 9u)
+        if (((uint8_t)eax) != 9u)
         {
             eax = self->f_50;
         E_1019ee40:;
-            l_5c = (uintptr_t)(&l_40);
+            l_5c.f_0 = (uintptr_t)(&l_40);
             l_60 = eax;
             l_64 = ecx;
-            l_68 = edi;
-            t7 = (uint32_t)((uint32_t)(text_input_scale_y((struct o_1019ed50_0 *)self, edi, eax, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx), 0u));
-            l_68 = (uint32_t)(arg2 + t7);
-            l_6c = arg1;
-            (XI_AT(-112) TextInputFiles_DrawTextLines_step_ExtraDraw_a(0u, (uintptr_t)(&self->p_4), l_60, (struct o_1011d380_4 *)(&l_40), arg4, arg2 + t7, l_64, (uintptr_t)(&l_40), arg4, in_df, ebp, ebx, edi, arg1, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, arg1, l_64, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            l_68.f_0 = edi;
+            t7 = (uint32_t)text_input_scale_y((struct o_1019ed50_0 *)self, edi, eax, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+            l_68.f_0 = (uint32_t)(arg2 + t7);
+            l_6c.f_0 = arg1;
+            (XI_AT(-112) TextInputFiles_DrawTextLines_step_ExtraDraw_a(0u, (uintptr_t)(&self->p_4), l_60, (struct o_1006b630_0 *)(&l_40), arg4, arg2 + t7, l_64, 0u, 0u, in_df, (*out_ebp), (*out_ebx), (*out_edi), arg1, (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), arg1, xi_as_f32((uint32_t)l_64), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         else
         {
             eax = self->f_50;
         E_1019ee16:;
-            l_5c = (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1]));
+            l_5c.f_0 = (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1]));
             l_60 = eax;
             l_64 = ecx;
-            l_68 = edi;
+            l_68.f_0 = edi;
             *out_edx = (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1]));
-            t4 = (uint32_t)((uint32_t)(text_input_scale_y((struct o_1019ed50_0 *)self, edi, eax, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx), 0u));
+            t4 = (uint32_t)text_input_scale_y((struct o_1019ed50_0 *)self, edi, eax, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
             t5 = (*out_edx);
-            l_68 = (uint32_t)(arg2 + t4);
-            t6 = (uint32_t)((uint32_t)(text_input_get_char_width((struct o_1019ed10_0 *)self, arg2 + t4, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u), 0u));
-            l_6c = (uint32_t)((uint32_t)arg1 + t6);
-            (TextInputFiles_DrawTextLines_step_ExtraDraw(-112, 0x0u, (uintptr_t)(&self->p_4), l_60, (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1])), arg4, l_68, l_64, (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1])), arg4, in_df, ebp, ebx, edi, arg1, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (uint32_t)arg1 + t6, l_64, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+            l_68.f_0 = (uint32_t)(arg2 + t4);
+            t6 = text_input_get_char_width((struct o_1019ed10_0 *)self, arg2 + t4, (*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu);
+            l_6c.f_0 = (uint32_t)((uint32_t)arg1 + t6);
+            {
+                pnx_callee_eax = reg_eax;
+                (TextInputFiles_DrawTextLines_step_ExtraDraw(-112, 0x0u, (uintptr_t)(&self->p_4), l_60, (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1])), arg4, l_68.f_0, l_64, 0u, 0u, in_df, (*out_ebp), (*out_ebx), (*out_edi), arg1, (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (uint32_t)arg1 + t6, xi_as_f32((uint32_t)l_64), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+            }
         }
     E_1019ee5f:;
         t8 = (uint32_t)arg_0xc + 1u;
@@ -431,19 +434,19 @@ E_1019edb0:;
         eax = 0u;
         edi = (uint32_t)edi + 0xeu;
         loc_44 = (uint32_t)t9 + 1u;
-        loc_48 = l_48;
+        loc_48 = l_48.f_0;
         loc_4c = l_4c;
-        loc_50 = l_50;
-        loc_54 = l_54;
+        loc_50 = l_50.f_0;
+        loc_54 = l_54.f_0;
     L_1019ef2c:;
     E_1019ef2c:;
-        l_44 = (uintptr_t)((((struct o_10004f10_v366 *)loc_44) + (1)));
-        if (((struct o_10004f10_v366 *)loc_44)[1].f_0 != 0u)
+        l_44 = (uintptr_t)((((struct o_10004f10_v370 *)loc_44) + (1)));
+        if (((struct o_10004f10_v370 *)loc_44)[1].f_0 != 0u)
         {
-            loc_44 = (uintptr_t)((((struct o_10004f10_v366 *)loc_44) + (1)));
+            loc_44 = (uintptr_t)((((struct o_10004f10_v370 *)loc_44) + (1)));
             goto L_1019eddb;
         }
-        loc_44 = (uintptr_t)((((struct o_10004f10_v366 *)loc_44) + (1)));
+        loc_44 = (uintptr_t)((((struct o_10004f10_v370 *)loc_44) + (1)));
     L_1019ef3e:;
     E_1019ef3e:;
         ebx = loc_50;
@@ -453,18 +456,18 @@ E_1019ef40:;
     *out_ebx = ebx;
     *out_esi = loc_48;
     *out_edi = loc_4c;
-    *out_ebp = (uint32_t)ebp;
+    *out_ebp = ebp;
     return ((loc_44 != 0) * 2u) - 1u;
 L_1019ee7b:;
 E_1019ee7b:;
-    if (((uint8_t)((uint32_t)eax)) != 9u)
+    if (((uint8_t)eax) != 9u)
     {
         eax = self->f_50;
         goto L_1019ee8b;
     }
     eax = self->f_50;
 E_1019ee82:;
-    l_5c = (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1]));
+    l_5c.f_0 = (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1]));
     l_60 = eax;
     l_64 = ecx;
     edx = (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1]));
@@ -472,48 +475,51 @@ E_1019ee82:;
     loc_64 = ecx;
 L_1019eeda:;
 E_1019eeda:;
-    l_68 = edi;
+    l_68.f_0 = edi;
     *out_edx = edx;
-    t13 = (uint32_t)((uint32_t)(text_input_scale_y((struct o_1019ed50_0 *)self, edi, eax, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx), 0u));
+    t13 = (uint32_t)text_input_scale_y((struct o_1019ed50_0 *)self, edi, eax, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
     t14 = (*out_edx);
-    l_68 = (uint32_t)(arg2 + t13);
-    t15 = (uint32_t)((uint32_t)(text_input_get_char_width((struct o_1019ed10_0 *)self, arg2 + t13, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u), 0u));
-    l_6c = (uint32_t)((uint32_t)arg1 + t15);
-    (TextInputFiles_DrawTextLines_step_ExtraDraw(-112, 0x0u, (uintptr_t)(&self->p_4), l_60, (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1])), arg4, l_68, l_64, (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1])), arg4, in_df, ebp, ebx, edi, arg1, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (uint32_t)arg1 + t15, l_64, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    l_68.f_0 = (uint32_t)(arg2 + t13);
+    t15 = text_input_get_char_width((struct o_1019ed10_0 *)self, arg2 + t13, (*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu);
+    l_6c.f_0 = (uint32_t)((uint32_t)arg1 + t15);
+    {
+        pnx_callee_eax = reg_eax;
+        (TextInputFiles_DrawTextLines_step_ExtraDraw(-112, 0x0u, (uintptr_t)(&self->p_4), l_60, (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1])), arg4, l_68.f_0, l_64, 0u, 0u, in_df, (*out_ebp), (*out_ebx), (*out_edi), arg1, (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (uint32_t)arg1 + t15, xi_as_f32((uint32_t)l_64), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    }
     t16 = (uint32_t)arg_0xc + 1u;
     arg_0xc = t16;
     eax = 0u;
     edi = (uint32_t)edi + 0xeu;
     loc_44 = l_44;
-    loc_48 = l_48;
+    loc_48 = l_48.f_0;
     loc_4c = l_4c;
-    loc_50 = l_50;
-    loc_54 = l_54;
+    loc_50 = l_50.f_0;
+    loc_54 = l_54.f_0;
     goto L_1019ef2c;
 L_1019ee8b:;
 E_1019ee8b:;
-    l_5c = (uintptr_t)(&l_40);
+    l_5c.f_0 = (uintptr_t)(&l_40);
     l_60 = eax;
     l_64 = ecx;
-    l_68 = edi;
-    t10 = (uint32_t)((uint32_t)(text_input_scale_y((struct o_1019ed50_0 *)self, edi, eax, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx), 0u));
-    l_68 = (uint32_t)(arg2 + t10);
-    l_6c = arg1;
+    l_68.f_0 = edi;
+    t10 = (uint32_t)text_input_scale_y((struct o_1019ed50_0 *)self, edi, eax, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+    l_68.f_0 = (uint32_t)(arg2 + t10);
+    l_6c.f_0 = arg1;
     eax = arg2 + t10;
     edx = arg1;
     loc_68 = arg2 + t10;
 L_1019eea2:;
 E_1019eea2:;
-    (XI_AT(-112) TextInputFiles_DrawTextLines_step_ExtraDraw_a(0u, (uintptr_t)(&self->p_4), l_60, (struct o_1011d380_4 *)(&l_40), l_58, loc_68, l_64, (uintptr_t)(&l_40), l_58, in_df, ebp, ebx, edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, arg1, l_64, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-112) TextInputFiles_DrawTextLines_step_ExtraDraw_a(0u, (uintptr_t)(&self->p_4), l_60, (struct o_1006b630_0 *)(&l_40), l_58.f_0, loc_68, l_64, 0u, 0u, in_df, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), arg1, xi_as_f32((uint32_t)l_64), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t19 = (uint32_t)arg_0xc + 1u;
     arg_0xc = t19;
     eax = 0u;
     edi = (uint32_t)edi + 0xeu;
     loc_44 = l_44;
-    loc_48 = l_48;
+    loc_48 = l_48.f_0;
     loc_4c = l_4c;
-    loc_50 = l_50;
-    loc_54 = l_54;
+    loc_50 = l_50.f_0;
+    loc_54 = l_54.f_0;
     goto L_1019ef2c;
 L_1019eeba:;
 E_1019eeba:;
@@ -525,7 +531,7 @@ E_1019eebf:;
     t11 = self->f_50;
     t12 = self->f_4c;
     l_40.a_0[(int32_t)((uint32_t)eax)] = (uint8_t)0u;
-    l_58 = arg4;
+    l_58.f_0 = arg4;
     if (l_40.a_0[0] != 9u)
     {
         ecx = t11;
@@ -535,7 +541,7 @@ E_1019eebf:;
     ecx = t11;
     edx = t12;
 E_1019eed3:;
-    l_5c = (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1]));
+    l_5c.f_0 = (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1]));
     l_60 = ecx;
     l_64 = edx;
     eax = (uintptr_t)(((struct x_menu_conf1 *)&l_40.a_0[1]));
@@ -544,15 +550,15 @@ E_1019eed3:;
     goto L_1019eeda;
 L_1019ef0b:;
 E_1019ef0b:;
-    l_5c = (uintptr_t)(&l_40);
+    l_5c.f_0 = (uintptr_t)(&l_40);
     l_60 = ecx;
     l_64 = edx;
-    l_68 = edi;
+    l_68.f_0 = edi;
     *out_edx = edx;
-    t17 = (uint32_t)((uint32_t)(text_input_scale_y((struct o_1019ed50_0 *)self, edi, (uintptr_t)(&l_40), pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx), 0u));
+    t17 = (uint32_t)text_input_scale_y((struct o_1019ed50_0 *)self, edi, (uintptr_t)(&l_40), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
     t18 = (*out_edx);
-    l_68 = (uint32_t)(arg2 + t17);
-    l_6c = arg1;
+    l_68.f_0 = (uint32_t)(arg2 + t17);
+    l_6c.f_0 = arg1;
     eax = arg1;
     edx = t18;
     loc_68 = arg2 + t17;
@@ -560,9 +566,9 @@ E_1019ef0b:;
 L_1019ef27:;
 E_1019ef27:;
     l_40.a_0[(int32_t)((uint32_t)eax)] = (uint8_t)((uint8_t)ecx);
-    eax = ((uint32_t)eax) + 1u;
+    eax = (uint32_t)eax + 1u;
     goto L_1019ef2c;
-    return (uint32_t)eax;
+    return 0u;
 }
 
 #undef TextInputFiles_DrawTextLines_step_ExtraDraw
@@ -580,4 +586,4 @@ E_1019ef27:;
 #undef l_6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_DrawTextLines(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28) (XI_SP(a21) TextInputFiles_DrawTextLines(((a0) == 0x1019edd1u ? 1u : (a0) == 0x1019eddbu ? 2u : (a0) == 0x1019edebu ? 3u : (a0) == 0x1019edfau ? 4u : (a0) == 0x1019ee0fu ? 5u : (a0) == 0x1019ee16u ? 6u : (a0) == 0x1019ee40u ? 7u : (a0) == 0x1019ee5fu ? 8u : (a0) == 0x1019ee7bu ? 9u : (a0) == 0x1019ee82u ? 10u : (a0) == 0x1019ee8bu ? 11u : (a0) == 0x1019eea2u ? 12u : (a0) == 0x1019eebau ? 13u : (a0) == 0x1019eebfu ? 14u : (a0) == 0x1019eed3u ? 15u : (a0) == 0x1019eedau ? 16u : (a0) == 0x1019ef0bu ? 17u : (a0) == 0x1019ef27u ? 18u : (a0) == 0x1019ef2cu ? 19u : (a0) == 0x1019ef3eu ? 20u : (a0) == 0x1019ef40u ? 21u : 0u), (struct o_1019edb0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (a16), (a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t)(uintptr_t)(a19), (struct o_1019edb0_1 *)(uintptr_t)(a20), (uintptr_t)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28)))
+#define TextInputFiles_DrawTextLines(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28) (XI_SP(a21) TextInputFiles_DrawTextLines(((a0) == 0x1019edd1u ? 1u : (a0) == 0x1019eddbu ? 2u : (a0) == 0x1019edebu ? 3u : (a0) == 0x1019edfau ? 4u : (a0) == 0x1019ee0fu ? 5u : (a0) == 0x1019ee16u ? 6u : (a0) == 0x1019ee40u ? 7u : (a0) == 0x1019ee5fu ? 8u : (a0) == 0x1019ee7bu ? 9u : (a0) == 0x1019ee82u ? 10u : (a0) == 0x1019ee8bu ? 11u : (a0) == 0x1019eea2u ? 12u : (a0) == 0x1019eebau ? 13u : (a0) == 0x1019eebfu ? 14u : (a0) == 0x1019eed3u ? 15u : (a0) == 0x1019eedau ? 16u : (a0) == 0x1019ef0bu ? 17u : (a0) == 0x1019ef27u ? 18u : (a0) == 0x1019ef2cu ? 19u : (a0) == 0x1019ef3eu ? 20u : (a0) == 0x1019ef40u ? 21u : 0u), (struct o_1019edb0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (a16), (a17), (a18), (uintptr_t)(uintptr_t)(a19), (struct o_1019edb0_1 *)(uintptr_t)(a20), (uintptr_t)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28)))

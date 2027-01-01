@@ -10,7 +10,7 @@ void text_is_vowel_wrapper(struct o_101550b0_0 *param_1, uintptr_t *out_eax, uin
     uint32_t uVar1;
     if (param_1->f_10 == 0)
     {
-        *out_eax = param_1->a_0[1];
+        *out_eax = param_1->f_4;
         return;
     }
     uVar1 = text_is_vowel(((void *)(*out_ecx)), (struct o_102589b0_1 *)param_1->f_10, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);

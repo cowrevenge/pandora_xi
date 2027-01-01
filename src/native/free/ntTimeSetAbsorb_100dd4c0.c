@@ -4,7 +4,7 @@
 
 uint32_t ntTimeSetAbsorb(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
 
@@ -28,6 +28,5 @@ L_100dd4d2: ;
         edx = xi_ld8(XI_PTR(unsigned char *, arg1 + ecx));
     }
     *out_edx = edx;
-    return eax;
     return eax;
 }

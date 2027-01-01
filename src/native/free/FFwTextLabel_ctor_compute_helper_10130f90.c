@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "FFwTextLabel_ctor_compute_helper_10130f90.h"
 
-void FFwTextLabel_ctor_compute_helper(uintptr_t *param_1)
+void FFwTextLabel_ctor_compute_helper(struct o_10002780_0 *param_1)
 {
-    *param_1 = (uintptr_t)c_10333648;
+    param_1->f_0 = (uintptr_t)c_10333648;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFwTextLabel_ctor_compute_helper(a0) FFwTextLabel_ctor_compute_helper((uintptr_t *)(uintptr_t)(a0))
+#define FFwTextLabel_ctor_compute_helper(a0) FFwTextLabel_ctor_compute_helper((struct o_10002780_0 *)(uintptr_t)(a0))

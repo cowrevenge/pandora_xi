@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007e0d0 */
 #define XI_TYPED
 #include "cmdf_COM_ST_ONLINE_1007e0d0.h"
+#include "POLSTAT_OnlineStatSet_100f7a90.h"
 #include "gcConfSet2_100e46a0.h"
 
 /* not converted yet: system_message_show_formatted */
@@ -15,26 +16,19 @@
 extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define system_message_show_formatted(sp, ...) (system_message_show_formatted)(__VA_ARGS__)
 #endif
-/* not converted yet: POLSTAT_OnlineStatSet */
-#ifdef XI_JUDGE32
-#include "POLSTAT_OnlineStatSet_100f7a90.h"
-#define POLSTAT_OnlineStatSet(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(POLSTAT_OnlineStatSet)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t POLSTAT_OnlineStatSet(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
 uint32_t cmdf_COM_ST_ONLINE(void *self, uint32_t arg3, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
+#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10077ed0_v105 *)(uintptr_t)(xi_my + (-84)))
 #else
-    uintptr_t l_60;
-    uint32_t l_5c;
-    uint32_t l_58;
-    struct o_10077ed0_v111 l_54;
+    struct o_10010020_4 l_60;
+    struct o_100013c0_t3 l_5c;
+    struct o_100013c0_t3 l_58;
+    struct o_10077ed0_v105 l_54;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -44,16 +38,16 @@ uint32_t cmdf_COM_ST_ONLINE(void *self, uint32_t arg3, uintptr_t in_df, uintptr_
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    l_58 = 0u;
-    l_5c = 1u;
+    l_58.f_0 = 0u;
+    l_5c.f_0 = 1u;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcConfSet2(1u, 0u, &pnx_callee_eax, out_ecx);
+    t1 = (uint32_t)gcConfSet2(1u, 0u, &pnx_callee_eax, out_ecx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -64,22 +58,22 @@ uint32_t cmdf_COM_ST_ONLINE(void *self, uint32_t arg3, uintptr_t in_df, uintptr_
     eax = t1;
     ecx = t2;
     edx = t3;
-    l_58 = in_edi;
-    l_5c = 0u;
+    l_58.f_0 = in_edi;
+    l_5c.f_0 = 0u;
     *out_edx = edx;
-    ((uint32_t)POLSTAT_OnlineStatSet(0u, eax, out_ecx, out_edx));
+    POLSTAT_OnlineStatSet(0u, eax, out_ecx, out_edx);
     t4 = (*out_edx);
     edi = (uintptr_t)(&l_54);
     eax = 0u;
     ecx = 0x15u;
     while ((uint32_t)ecx)
     {
-        *((uintptr_t *)edi) = eax;
+        ((struct o_10004ed0_0 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
     *((uint16_t *)&l_54.p_8) = (uint16_t)0x76u;
-    l_60 = (uintptr_t)(&l_54);
+    l_60.f_0 = (uintptr_t)(&l_54);
     *out_edx = t4;
     system_message_show_formatted(-100, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, in_esi, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t5 = (*out_edx);
@@ -92,7 +86,6 @@ L_1007e115:;
 }
 
 #undef system_message_show_formatted
-#undef POLSTAT_OnlineStatSet
 #undef l_54
 #undef l_58
 #undef l_5c

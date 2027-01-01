@@ -7,7 +7,7 @@ uintptr_t recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b(struct o_100a
     uintptr_t eax;
     struct o_100a2c70_v11 *ecx;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     if (((int32_t)arg1->f_10) < 0)
     {
         eax = in_eax;
@@ -58,7 +58,7 @@ uintptr_t recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b(struct o_100a
     {
         goto L_100a2cbf;
     }
-    if (((int32_t)eax) < ((int32_t)(edx + esi)))
+    if (((int32_t)eax) < ((int32_t)(edx + (uint32_t)esi)))
     {
         goto L_100a2cbf;
     }

@@ -22,11 +22,22 @@ extern uintptr_t fn_10313cef(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 uint32_t script_file_stack_push(struct o_100647c0_0 *self, uintptr_t arg1, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_100647c0_v8 *eax;
+    uintptr_t reg_esi = in_esi;
+    struct o_100647c0_v15 *eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi = in_esi;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -34,22 +45,31 @@ uint32_t script_file_stack_push(struct o_100647c0_0 *self, uintptr_t arg1, uint3
     uint32_t t13;
     uint32_t t14;
     uint32_t t15;
-    struct o_100647c0_v8 *t2;
+    struct o_100647c0_v15 *t2;
     uint32_t t3;
-    struct o_100647c0_v14 *t4;
+    struct o_100647c0_v15 *t4;
     uint32_t t5;
-    uint32_t t6;
-    uintptr_t t7;
-    uintptr_t t8;
+    uintptr_t t6;
+    uint32_t t7;
+    uint32_t t8;
     uint32_t t9;
     if (self->f_22c != 0x40u)
     {
         goto L_100647e8;
     }
-    t1 = ((uint32_t)fn_10313cef(-24, (uintptr_t)self, (uintptr_t)(&g_10353ae8), 0u, 0u, in_edx, esi, out_eax, out_ecx, out_edx, (uintptr_t)(&g_10353ae8)));
+    {
+        l_10.f_0 = arg1;
+        t1 = ((uint32_t)fn_10313cef(-24, (uintptr_t)self, (uintptr_t)(&g_10353ae8), (*out_ebx), (*out_edi), in_edx, reg_esi, &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_10353ae8)));
+    }
     return t1 & 0xffffff00u;
 L_100647e8:;
-    t2 = ((struct o_100647c0_v8 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
+    {
+        l_c.f_0 = in_edi;
+        l_8.f_0 = in_esi;
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        *out_edx = in_edx;
+        t2 = ((struct o_100647c0_v15 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(0xcu), &pnx_callee_eax, out_ecx, out_edx)));
+    }
     t3 = (uint32_t)(*out_edx);
     if (t2 == 0)
     {
@@ -59,7 +79,7 @@ L_100647e8:;
     edx = t3;
     *out_eax = (uintptr_t)eax;
     *out_edx = (uint32_t)edx;
-    t4 = (gcPMsgDbg_ScanMessageCB_shared_step((struct o_1006b7a0_0 *)eax), (struct o_100647c0_v14 *)0);
+    t4 = ((struct o_100647c0_v15 *)gcPMsgDbg_ScanMessageCB_shared_step((struct o_1006b7a0_0 *)eax));
     t5 = (uint32_t)(*out_edx);
     if (t4 == 0)
     {
@@ -69,25 +89,32 @@ L_100647e8:;
     edx = t5;
     esi = (uintptr_t)t4;
     *out_edi = (uintptr_t)self;
-    *out_edx = edx;
-    t6 = (XI_AT(-28) script_file_open_push((struct o_1006b7c0_0 *)((struct o_100647c0_v14 *)esi), arg1, 1u, 0x1000u, edx, out_eax, out_ecx, out_edx));
-    t7 = (*out_ecx);
-    t8 = (*out_edx);
-    if (t6 != 0u)
+    *out_edx = (uint32_t)edx;
+    t6 = (XI_AT(-28) script_file_open_push((struct o_1006b7c0_0 *)((struct o_100647c0_v15 *)esi), arg1, 1u, 0x1000u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
+    t7 = (uint32_t)(*out_ecx);
+    t8 = (uint32_t)(*out_edx);
+    if (t6 != 0)
     {
         goto L_10064842;
     }
     ecx = t7;
     edx = t8;
     *out_ebx = arg1;
-    t9 = ((uint32_t)fn_10313cef(-24, ecx, (uintptr_t)(&g_10353ad8), 0u, 0u, edx, (uintptr_t)((struct o_100647c0_v14 *)esi), out_eax, out_ecx, out_edx, (uintptr_t)(&g_10353ad8)));
+    {
+        l_10.f_0 = arg1;
+        t9 = ((uint32_t)fn_10313cef(-24, ecx, (uintptr_t)(&g_10353ad8), (*out_ebx), (*out_edi), edx, reg_esi, &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_10353ad8)));
+    }
     t10 = (uint32_t)(*out_edx);
     *out_edi = (uintptr_t)self;
     *out_edx = t10;
-    t11 = ((XI_AT(-16) script_file_close_and_free((struct o_1006b820_0 *)((struct o_100647c0_v14 *)esi), out_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        pnx_callee_esi = reg_esi;
+        t11 = ((XI_AT(-16) script_file_close_and_free((struct o_1006b820_0 *)((struct o_100647c0_v15 *)esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+    }
     t12 = (uint32_t)(*out_ecx);
     t13 = (uint32_t)(*out_edx);
-    t14 = (uint32_t)(XI_AT(-20) operator_delete((uintptr_t)((struct o_100647c0_v14 *)esi), out_eax, out_ecx));
+    t14 = (uint32_t)(XI_AT(-20) operator_delete((uintptr_t)((struct o_100647c0_v15 *)esi), &pnx_callee_eax, out_ecx));
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     return t14 & 0xffffff00u;
@@ -103,6 +130,9 @@ L_10064842:;
 }
 
 #undef fn_10313cef
+#undef l_10
+#undef l_8
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define script_file_stack_push(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) script_file_stack_push((struct o_100647c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

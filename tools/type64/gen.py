@@ -41,10 +41,12 @@ SLOT={}          # object -> offsets where a pointer lies in another view of the
 if not hasattr(C,'haswide_'): C.haswide_=C.haswide
 def haswide(o,_a=()):
     o=fo(o)
-    if SLOT.get(id(o)): return True
+    if SLOT.get(id(o)) or PM.get(id(o)): return True
     return C.haswide_(o,_a)
 C.haswide=haswide
 SIM={}; ACT=[]; CYC=set()
+CAPB=1<<18; CAPM=(1<<CAPB)-1          # what lies further out in one object than this is looked at field by field only
+PM={}            # object -> bit per byte offset: a pointer lies there. ONE map for the whole program, every layout is made from it
 def simple(o):
     """T when the object is only ever a T or an array of T"""
     o=fo(o); k=id(o)
@@ -57,7 +59,7 @@ def simple(o):
     return SIM[k]
 def simple_(o):
     if o.names or o.subs or o.step and o.step!=max([w for _z,w in o.cells]+[0]): return None
-    if o.wm&~1 or o.bad or SLOT.get(id(o)): return None
+    if (o.wm|PM.get(id(o),0))&~1 or o.bad or SLOT.get(id(o)): return None
     ks=set(o.cells); ws=set(w for _o,w in ks)|set(st for _o,st in o.idx)
     if any(off for off,_ in ks) or any(off for off,_ in o.idx) or len(ws)!=1: return None
     w=ws.pop()
@@ -120,20 +122,20 @@ def _layout(o):
         if sm: return (q,None) if d==0 and w==st and sm==ct else None
         if (d,w) in e.cells and ctype(e.cells[(d,w)],w)==ct: return q,look(e,d,w)
         return None
-    have=set(o.cells)
-    bits=bin(o.wm)[:1:-1]; a=bits.find('1')-0; wa=[(b,st,e) for b,st,e,_s in ar if haswide(e)]; nb=[]
-    while a>=0: nb.append(a); a=bits.find('1',a+1)
-    for a in nb:
-        if (a,4) not in have:
-            if any(b<=a and (fo(e).wm>>((a-b)%st)&1 or ((a-b)%st,4) in e.cells) for b,st,e in wa): continue
-            t=o.cells[(a,4)]=TV(); t.cp=1
-    sl=SLOT.get(id(o),())
-    for x in sl:
-        if (x,4) not in o.cells: t=o.cells[(x,4)]=TV(); t.cp=1; ADDED.append((o,x))
+    pm=pmof(o); gr=lambda a: (pm&((1<<a-3)-1)).bit_count() if a>3 else 0; have=set(o.cells); nb=bits_(pm); fit={}; inarr=set()
+    for b,st,e,sm in ar:                                          # an array goes on as long as the map repeats what an element holds
+        if not haswide(e): continue
+        one=(1<<st)-1; P=pmof(e)&one; n=0
+        while n<4096 and (pm>>(b+n*st))&one==P: n+=1
+        fit[(b,st)]=n
+        for k_ in range(n): inarr.update(b+k_*st+z for z in bits_(P))
+    lost+=[(b,st) for b,st,_e,_s in ar if fit.get((b,st))==0]; ar=[a for a in ar if fit.get((a[0],a[1]))!=0]
+    sl=set(nb)
+    left=[a for a in nb if (a,4) not in have and a not in inarr]
     it=[]; al={}
     for (x,w),t in o.cells.items():
         if x<0: continue
-        if x in sl and w==4 and not wide(t): it.append((x,w,'cell',WT)); continue
+        if x in sl and w==4 and not wide(t) and x not in inarr: it.append((x,w,'cell',WT)); continue
         ct=ctype(t,w); hit=None
         for a in ar:
             r=element(x,w,ct,a)
@@ -143,15 +145,23 @@ def _layout(o):
     out=list(it)
     for a in ar:
         b,st,e,sm=a
-        nx=[x for x,w,_k,_t in it if x>=b+st]+[c[0] for c in ar if c[0]>=b+st]
+        nx=[x for x,w,_k,_t in it if x>=b+st]+[c[0] for c in ar if c[0]>=b+st]+left[bisect.bisect_left(left,b+st):][:1]
         cnt=(min(nx)-b)//st if nx else max((size-b)//st,1)
-        if (id(o),b,st) in AEND: cnt=max(1,min(cnt,(AEND[(id(o),b,st)]-b)//st))
+        if (b,st) in fit: cnt=max(1,min(cnt,fit[(b,st)]))
         out.append((b,cnt*st,'arr',(st,cnt,e,sm)))
     end={(b,z[0]):z[1] for b,_n,k,z in out if k=='arr'}
     for (x,w),(a,r) in al.items():
         q,inner=r; b,st,e,sm=a
         if q<end[(b,st)]: ali[(x,w)]=((b,st),'[%d]%s'%(q,'' if inner is None else inner[0]),e.cells[(0,st)] if inner is None else inner[1])
         else: out.append((x,w,'cell',o.cells[(x,w)]))
+    cov=sorted((v[0],v[0]+v[1]) for v in out); st_=[c[0] for c in cov]; mx=[]; m_=0; run=[]
+    for c in cov: m_=max(m_,c[1]); mx.append(m_)
+    for a in left+[None]:                                         # pointers other views know: one word, or many in a row
+        fr=a is not None and not((lambda i: i>=0 and mx[i]>a)(bisect.bisect_left(st_,a+4)-1))
+        if run and (not fr or a!=run[-1]+4):
+            out.append((run[0],4,'cell',WT) if len(run)==1 else (run[0],4*len(run),'arr',(4,len(run),WOBJ,'uintptr_t'))); run=[]
+        if fr: run.append(a)
+        elif a is not None: out.append((a,4,'cell',WT))
     num=lambda v: scal(v[3],v[1]) if v[2]=='cell' else v[3][3] is not None and not v[3][3].endswith('*') and v[3][3]!='uintptr_t'
     big=[v for v in out if not num(v)]; cf=CONF[id(o)]=set((b,-st) for b,st in lost); keep=[]
     big.sort(key=lambda x:(x[0],x[2]!='cell',-x[1])); at_=-1
@@ -162,22 +172,9 @@ def _layout(o):
     iv=[(v[0],v[0]+v[1]) for v in keep]; big_=list(keep)
     for v in out:
         if num(v):
-            if v[2]=='cell' and (lambda h: len(h)==1 and h[0][0]<=v[0] and (h[0][2]=='cell' and v[0]+v[1]<=h[0][0]+4 or h[0][2]=='arr' and v[0]+v[1]<=h[0][0]+h[0][1] and grow1(h[0],v[0])==grow1(h[0],v[0]+v[1]-1)))([z for z in big_ if z[0]<v[0]+v[1] and v[0]<z[0]+z[1]]): keep.append(v)     # low bytes of the pointer: they lie the same in 64-bit
+            if v[2]=='cell' and (lambda h: len(h)==1 and h[0][0]<=v[0] and (h[0][2]=='cell' and v[0]+v[1]<=h[0][0]+4 or h[0][2]=='arr' and v[0]+v[1]<=h[0][0]+h[0][1] and gr(v[0])==gr(v[0]+v[1]-1)))([z for z in big_ if z[0]<v[0]+v[1] and v[0]<z[0]+z[1]]): keep.append(v)     # low bytes of the pointer: they lie the same in 64-bit
             elif any(a<v[0]+v[1] and v[0]<b for a,b in iv): cf.add((v[0],v[1]) if v[2]=='cell' else (v[0],-v[3][0]))
             else: keep.append(v)
-    if o.wm:                                                      # a pointer another view knows, behind the end an array has in this one
-        got=set(); cov=sorted((v[0],v[0]+v[1]) for v in keep); st_=[c[0] for c in cov]; mx=[]; m_=0
-        for c in cov: m_=max(m_,c[1]); mx.append(m_)
-        for v in keep:
-            if v[2]=='cell' and v[1]==4 and wide(v[3]): got.add(v[0])
-            if v[2]=='arr' and haswide(v[3][2]):
-                q=[0] if v[3][3] else ptrs(v[3][2])
-                for i in range(min(v[3][1],4096)): got.update(v[0]+i*v[3][0]+z for z in q)
-        for a in nb:
-            if a in got or o.step and a+4>o.step: continue
-            i=bisect.bisect_left(st_,a+4)-1
-            if i>=0 and mx[i]>a: continue
-            t=o.cells.get((a,4)) or TV(); f(t).cp=1; o.cells[(a,4)]=t; keep.append((a,4,'cell',t))
     out=keep; out.sort(key=lambda x:(x[0],-x[1])); res=[]
     for a in out:
         if res and res[-1][0]+res[-1][1]>a[0]:
@@ -187,7 +184,7 @@ def _layout(o):
     if res and res[-1][0]+res[-1][1]>size and o.step: raise No('elements overlap')
     return res
 CONF={}
-WT=TV(); WT.cp=1
+WT=TV(); WT.cp=1; WOBJ=C.Obj(); WOBJ.cells[(0,4)]=WT
 def inuni(o,off,k,st=None):
     for x in layout(o):
         if x[2]=='uni' and any(v[0]==off and v[2]==k and (v[1]==st if k=='cell' else v[3][0]==st) for v in x[3]): return True
@@ -197,7 +194,7 @@ def look(o,off,w,fk=None):
     layout(o); o=fo(o)
     if (off,w) in ALI[id(o)]:
         (b,st),tx,t=ALI[id(o)][(off,w)]; return '.%s%s'%(arrn(b,st,inuni(o,b,'arr',st)),tx),t
-    if (off,w) not in o.cells: raise No('no member')
+    if (off,w) not in o.cells: LAST[:]=['mem',o,off,w]; raise No('no member')
     if (off,w) in CONF.get(id(o),()): LAST[:]=['conf',o,off,w]; raise No('a pointer overlaps another field')
     return ('.f_%x_%d'%(off,w) if inuni(o,off,'cell',w) else '.'+fname(o,off,w)),o.cells[(off,w)]
 def arrof(o,off,st):
@@ -205,7 +202,7 @@ def arrof(o,off,st):
     for x in layout(o):
         for y in x[3] if x[2]=='uni' else [x]:
             if y[2]=='arr' and y[3][0]==st and y[0]<=off<y[0]+st: return y[0],y[3][2],off-y[0],y[3][3]
-    raise No('an array over other fields' if any(z[1]<0 for z in CONF.get(id(fo(o)),())) else 'no array member')
+    LAST[:]=['arr',fo(o),off,st]; raise No('an array over other fields' if any(z[1]<0 for z in CONF.get(id(fo(o)),())) else 'no array member')
 def looki(o,off,st,w,ix):
     b,e,d,sm=arrof(o,off,st); n='.%s[%s]'%(arrn(b,st,inuni(o,b,'arr',st)),ix)
     if sm:
@@ -233,30 +230,35 @@ def at(o,off,ix=None,st=None):
                 r,ty=at(y[3][2],d); return n+r,ty
         for y in x[3] if x[2]=='uni' else [x]:
             if y[0]<=off<y[0]+y[1]:
-                if y[2]=='cell' and scal(y[3],y[1]): return look(o,y[0],y[1])[0],'+%d'%(off-y[0])
+                if y[2]=='cell' and (scal(y[3],y[1]) or wide(y[3]) and off-y[0]<4): return look(o,y[0],y[1])[0],'+%d'%(off-y[0])       # the low bytes of a pointer lie where they lay
+                if y[2]=='arr' and y[3][3]=='uintptr_t' and off-y[0]&3: return '.%s[%d]'%(arrn(y[0],y[3][0],x[2]=='uni'),(off-y[0])//4),'+%d'%(off-y[0]&3)
                 if y[2]=='arr' and y[3][3] and scal(next(iter(fo(y[3][2]).cells.values())),y[3][0]): return '.%s'%arrn(y[0],y[3][0],x[2]=='uni'),'+%d'%(off-y[0])
     if o.step and off>=o.step: raise No('past the element')
+    LAST[:]=['mid',o,off]
+    if any(y[0]<off<y[0]+y[1] for x in L for y in (x[3] if x[2]=='uni' else [x]) if y[2] in('cell','arr')): raise No('the middle of a field')
     MARK.setdefault(id(o),set()).add(off); need(o); return '.p_%x'%off,'unsigned char *'
-GRC={}
+PL={}
+def pmof(o):
+    """bit per byte offset where a pointer lies in o: the shared map, or for an object nobody else sees its own fields"""
+    o=fo(o); k=id(o)
+    if k in PM: return PM[k]
+    if k in PL: return PL[k]
+    PL[k]=0; m=o.wm&CAPM&ALIGNED
+    for (a,w),t in o.cells.items():
+        if w==4 and a>=0 and not a&3 and wide(t): m|=1<<a
+    st_=sorted([a for a,_w in o.cells]+[a for a,_s in o.idx])
+    for (b,st),e in o.idx.items():
+        e=fo(e)
+        if b<0 or e is o or not haswide(e): continue
+        P=pmof(e)&((1<<st)-1); i=bisect.bisect_left(st_,b+st)
+        end=st_[i] if i<len(st_) else max(b+st,min(o.siz,b+4096*st))
+        for n in range(max(1,min((end-b)//st,4096))): m|=P<<(b+n*st) if b+n*st<CAPB else 0
+    PL[k]=m; return m
 def grown(o,a):
-    """by how many bytes the 64-bit layout has moved byte a of o"""
-    o=fo(o)
-    if id(o) not in GRC:
-        S=[]; Q=[]; n=0
-        for x in layout(o):
-            S.append(x[0]); Q.append((n,x)); n+=grow1(x,1<<30)
-        GRC[id(o)]=(S,Q)
-    S,Q=GRC[id(o)]; i=bisect.bisect_left(S,a)-1
-    if i<0: return 0
-    n,x=Q[i]; return n+grow1(x,a)
+    """by how many bytes the 64-bit layout has moved byte a of o. The low bytes of a pointer stay with it"""
+    return 4*(pmof(o)&((1<<a-3)-1)).bit_count() if a>3 else 0
+def ptrs(o): return bits_(pmof(o))
 def punned(x): return x[2]=='uni' and any(y[2]=='cell' and y[1]==4 and wide(y[3]) or y[2]=='arr' and haswide(y[3][2]) for y in x[3])
-def grow1(x,a):
-    if x[2]=='cell' and x[1]==4 and wide(x[3]): return 4 if a-x[0]>=4 else 0
-    if x[2]=='uni': return max([grow1(y,a) for y in x[3] if y[0]<a]+[0])
-    if x[2]=='arr':
-        st,cnt,e,sm=x[3]; g=grown(e,st) if not sm else 4 if st==4 and wide(e.cells[(0,4)]) else 0
-        if g: q,d=divmod(min(a-x[0],x[1]),st); return q*g+(grown(e,d) if d and not sm else 0)
-    return 0
 SAME={}
 def same_bytes(s_,off,v):
     """what is read through v must lie, in the 64-bit layout too, where s_ has it"""
@@ -269,24 +271,26 @@ def same_bytes(s_,off,v):
         except No as x: SAME[k]=None if v.bad or s_.bad and not haswide(v) and not haswide(s_) else str(x)
     if SAME[k]: LAST[:]=['same',s_,off,v]; raise No(SAME[k])
 def same_(s_,off,v):
-    if not haswide(s_) and not haswide(v): return None
-    if s_.step and off>=s_.step: off%=s_.step
-    if s_.step and not v.step and C.extent(v)>s_.step: return 'a view of several elements'
-    if v.step and v.step!=s_.step and any(x[0]>=off+v.step or x[2]=='arr' and x[0]<=off<x[0]+x[1] for x in layout(s_)):
-        for x in layout(s_):
-            if x[2]=='arr' and x[0]<=off and x[3][0]==v.step: return same_(fo(x[3][2]),off-x[0],v) if off-x[0]<v.step and off==x[0] else None
-        return 'an array seen as something else' if haswide(v) or any(o_>=off for o_ in ptrs(s_)) else None
-    g0=grown(s_,off); LV=layout(v); ptrs(s_)
-    for x in LV:
-        for y in x[3] if x[2]=='uni' else [x]:
-            if grown(s_,off+y[0])-g0!=grown(v,y[0]): return 'two kinds of object in one place'
-            if x[2]=='uni' and y[2]=='cell' and not wide(y[3]) and punned(x): continue
-            if y[2]=='cell' and y[1]==4 and wide(y[3])!=(off+y[0] in PTS[id(s_)]) and (off+y[0]<C.extent(s_) or wide(y[3])): return 'a pointer to one, a number to the other'
-            if y[2]=='arr' and not haswide(y[3][2]) and reach(ptrs(s_),off+y[0],off+y[0]+y[1] if x is not LV[-1] else 1<<40): return 'bytes of an object that holds pointers'
+    """the pointers of v lie where s_ has pointers, and nowhere else: then every byte of v is where s_ has it, in 64-bit too"""
+    ms,mv=pmof(s_),pmof(v)
+    if not ms and not mv: return None
+    e=C.extent(v); one=(1<<e)-1; S=s_.step
+    if S:
+        off%=S
+        if not v.step and e>S: return 'a view of several elements'
+        ms=C.spreadout(ms&((1<<S)-1),S,min(off+e+S,64*S)) if e+off>S else ms
+    if off+e>CAPB: one=(1<<max(CAPB-off,0))-1
+    if (ms>>off)&one!=mv&one:
+        x=(ms>>off&one)^(mv&one); return 'two kinds of object in one place' if x&(x-1) else 'a pointer to one, a number to the other'
+    if v.step and v.step!=S and not S:
+        q=v.step; n=1; o1=(1<<q)-1
+        while off+(n+1)*q<=C.extent(s_) and n<64:
+            if (ms>>off+n*q)&o1!=mv&o1: return 'an array seen as something else' if n==1 else None
+            n+=1
     return None
 TAINT=set(); BLAME={}; SAMEO={}
 def fresh_():
-    for z in(LAY,SAME,PT,PTS,ALI,CONF,GRC,INNER,MARK,SIM,CYC): z.clear()
+    for z in(LAY,SAME,PL,ALI,CONF,INNER,MARK,SIM,CYC): z.clear()
     C.HW.clear()
 def free4(o,x,odd=0):
     """the four bytes at x of o are one number or nothing at all"""
@@ -312,11 +316,135 @@ def rels():
         if a is b and not d or (id(a),d,id(b)) in seen: continue
         seen.add((id(a),d,id(b))); yield a,d,b
 def items(o): return [y for x in layout(o) for y in (x[3] if x[2]=='uni' else [x])]
-def shorter(o,y,end):
-    k=(id(fo(o)),y[0],y[3][0]); end=max(end,y[0]+y[3][0])
-    if end>=y[0]+y[1] or AEND.get(k,1<<40)<=end: return 0
-    AEND[k]=end; return 1
-CAP=24
+def bits_(m):
+    r=[]
+    while m: b=m&-m; r.append(b.bit_length()-1); m^=b
+    return r
+NOPM=collections.Counter(); CUTR=set()
+ALIGNED=int('1000'[::-1]*((1<<18)//4),2)&CAPM if 0 else (((1<<(1<<18))-1)//15)
+def plainpair(a,d,b):
+    a,b=fo(a),fo(b); return not(a.step or b.step or a.idx or b.idx or a.bad or b.bad) and 4<C.ext0(b)<=4096 and 0<=d<=4096 and len(b.cells)>1
+def pmaps():
+    """where the pointers are, for every object at once: what one view of the bytes knows, every view of them knows. A place
+    that some view uses as a float or as part of a plain array stays what it is there, and that one spot is reported"""
+    from collections import deque
+    restore(); SLOT.clear(); AEND.clear(); ADDED.clear(); PM.clear(); NOPM.clear(); fresh_()
+    M={}; X={}; NO={}; O={}
+    def put(o):
+        k=id(o)
+        if k in M: return
+        O[k]=o; m=(o.wm|(C.arrbits(o) if C.ext0(o)<=CAPB else 0))&CAPM; no=0
+        for (a,w),t in o.cells.items():
+            if a<0: continue
+            if w==4 and wide(t): m|=1<<a
+            elif w==4 and f(t).flt and not f(t).num: no|=1<<a
+            elif w==8: no|=(1<<a)|(1<<(a+4))
+        for (a,w),t in o.cells.items():                  # a pointer cannot start in the middle of another field, nor end in one
+            if a<0: continue
+            if w<=4: no|=(7<<(a+1) if w==4 else ((1<<w)-1)<<(a+1)&~(1<<(a+w))) if w>1 else 0; no|=(7<<a)>>3 if a>=3 else (1<<a)-1
+            elif w==8: no|=((1<<11)-1)<<a>>3
+        m&=ALIGNED; M[k]=m; X[k]=C.ext0(o); NO[k]=no&~m       # packed packets hold numbers: the game keeps every pointer on a multiple of 4
+    R=[]; seen=set(); RK={}; CUTR.clear()
+    for a,d,b in [x[:3] for x in C.REL]+[x for x in SAMEO.values() if plainpair(*x)]:
+        a,b=fo(a),fo(b)
+        if a is b or a.bad or b.bad: continue
+        if a.step: d%=a.step
+        if (id(a),d,id(b)) in seen or d<0: continue
+        seen.add((id(a),d,id(b))); put(a); put(b)
+        if b.step and b.step!=a.step and b.step<8: continue
+        if a.step&3 or b.step&3: continue                              # walked byte by byte or in halves: no pointer lives in such a view
+        R.append((id(a),d,id(b),a.step,0)); RK[len(R)-1]=(id(a),d,id(b))
+    for o in {id(q):q for q in (fo(q) for q in C.ALLO)}.values():
+        if o.bad: continue
+        for (b,st),e in o.idx.items():
+            e=fo(e)
+            if b<0 or st<8 or e is o or e.bad: continue
+            if C.ext0(e)>st: continue
+            put(o); put(e); R.append((id(o),b,id(e),0,st))
+    adj={}
+    for i,(a,d,b,st,el) in enumerate(R): adj.setdefault(a,[]).append(i); adj.setdefault(b,[]).append(i)
+    V=os.environ.get('PMV') or (open('/tmp/pmv').read().strip() if os.path.exists('/tmp/pmv') else 'a')
+    M0=dict(M); CUT=set(); n=0
+    for tour in range(12 if 'x' in V else 1):
+        M.update(M0); bad=set(); q=deque(range(len(R))); inq=[True]*len(R)
+        n+=spread(q,inq,R,M,X,NO,adj,V,CUT,bad)
+        if 'x' not in V or not bad: break
+        CUT|=bad
+        print('      links that contradict what is known: %d'%len(CUT),flush=True)
+    CUTR.update(RK[i] for i in CUT if i in RK); PM.update(M); PS.clear(); PS.update(R=R,M=M,X=X,NO=NO,O=O,adj=adj,CUT=CUT,put=put,V=V)
+    new=sum((m&~O[k].wm).bit_count() for k,m in PM.items()); fresh_()
+    print('    pointer map: %d objects, %d places more than their own view knew, %d steps, %d links cut'%(len(PM),new,n,len(CUT)),flush=True)
+PS={}; WN=collections.Counter(); WX=collections.Counter(); WP={}
+O_=lambda k: PS['O'][k]
+def join(pairs,limit=96):
+    """views the text brings together that the map never linked: linked now, one by one, where nothing known anywhere contradicts
+    it and it stays a small matter"""
+    from collections import deque
+    R,M,X,NO,adj,CUT=(PS[k] for k in('R','M','X','NO','adj','CUT')); ok=no=0
+    for a,d,b in pairs:
+        a,b=fo(a),fo(b)
+        if a is b or a.bad or b.bad or d&3 or d<0: no+=1; WN['odd']+=1; continue
+        if a.step or b.step: no+=1; WN['step']+=1; continue
+        PS['put'](a); PS['put'](b); i=len(R); R.append((id(a),d,id(b),0,0)); adj.setdefault(id(a),[]).append(i); adj.setdefault(id(b),[]).append(i)
+        old={}; q=deque([i]); n=0; good=True
+        while q and good:
+            j=q.popleft()
+            if j in CUT: continue
+            ka,dd,kb,st,el=R[j]; e=el or X[kb]
+            if dd&3 or not e: continue
+            one=(1<<e)-1; ma,mb=M[ka],M[kb]
+            if st:
+                if e>64*st: continue
+                y=C.spreadout((ma>>dd)|(ma<<(st-dd))&((1<<st)-1),st,e)&one; x=C.fold((mb&one)<<dd,st)
+            else: y=ma>>dd&one; x=(mb&one)<<dd
+            if y&NO[kb] or x&NO[ka]:
+                good=False; WN['direct' if j==i else 'further on']+=1; k_,z_=(kb,y&NO[kb]) if y&NO[kb] else (ka,x&NO[ka]); WX[(oname(O_(k_)),(z_&-z_).bit_length()-1)]+=1; WP.setdefault((oname(O_(k_)),(z_&-z_).bit_length()-1),(a,d,b)); break
+            nb,na=mb|y,ma|x
+            if el: nb,na=mb,ma
+            for k,v,w in((ka,na&CAPM,ma),(kb,nb&CAPM,mb)):
+                if v!=w:
+                    old.setdefault(k,w); n+=(v^w).bit_count(); M[k]=v; q.extend(adj[k])
+            if n>limit: good=False; WN['too wide']+=1
+        if good: ok+=1; continue
+        for k,v in old.items(): M[k]=v
+        R.pop(); adj[id(a)].pop(); adj[id(b)].pop() if id(a)!=id(b) else None; no+=1
+    PM.update(M); fresh_()
+    print('      joined %d pairs, %d cannot be'%(ok,no),flush=True); return ok
+def addcells(ms):
+    """a place the text reads that the shared view has no field for"""
+    n=0
+    for o,off,w in ms:
+        o=fo(o)
+        if o.bad or off<0 or (off,w) in o.cells or o.step and off+w>o.step: continue
+        t=TV(); f(t).num=1; o.cells[(off,w)]=t; n+=1
+        try: o.ext=max(getattr(o,'ext',0) or 0,off+w)
+        except Exception: pass
+    C.EXT.clear(); fresh_(); print('      %d fields added'%n,flush=True); return n
+def spread(q,inq,R,M,X,NO,adj,V,CUT,bad):
+    n=0
+    while q:
+        i=q.popleft(); inq[i]=False; n+=1
+        if i in CUT or i in bad: continue
+        a,d,b,st,el=R[i]; e=el or X[b]
+        if d&3 and 'u' not in V: continue
+        if not e: continue
+        one=(1<<e)-1; ma,mb=M[a],M[b]
+        if st:
+            if e>64*st: continue
+            if el: pass
+            y=C.spreadout((ma>>d)|(ma<<(st-d))&((1<<st)-1),st,e)&one; x=C.fold((mb&one)<<d,st)
+        else: y=ma>>d&one; x=(mb&one)<<d
+        if (y&NO[b] or x&NO[a]) and 'x' in V: bad.add(i); continue
+        nb=mb|(y&~NO[b]); na=ma|(x&~NO[a])
+        if el and 'e' not in V: nb=mb
+        if el and 'o' not in V: na=ma
+        na&=CAPM; nb&=CAPM
+        for k,v,w in((a,na,ma),(b,nb,mb)):
+            if v!=w:
+                M[k]=v
+                for z in adj[k]:
+                    if not inq[z]: inq[z]=True; q.append(z)
+    return n
 def restore():
     """the objects as the analysis left them: what a layout added since is taken off again"""
     S=C.__dict__.setdefault('SNAP',{})
@@ -325,91 +453,6 @@ def restore():
             o=fo(o); S[id(o)]=(o,len(o.cells))
     for o,n in S.values():
         while len(o.cells)>n: o.cells.popitem()
-def agree(rounds=14):
-    """How long an array is, no single view knows: it ends where any view of the same bytes has something else. The same for
-    a pointer at an odd place of a packed record. Brought to every view until nothing moves."""
-    AEND.clear(); SLOT.clear(); ADDED.clear(); restore()
-    for rnd in range(rounds):
-        fresh_(); n=m=bad=0
-        for o in {id(o):o for o in (fo(q) for q in C.ALLO) if o.wm and o.idx}.values():      # what other views know lies inside an array of structs
-            try: L_=items(o)
-            except (No,RecursionError): continue
-            for y in L_:
-                if y[2]!='arr' or y[3][3] or y[3][0]<0x40 or y[3][0]<=0x48 and not haswide(y[3][2]) or y[0]&3 or y[3][0]&3: continue
-                e=fo(y[3][2]); st=y[3][0]; w_=o.wm>>y[0]&((1<<y[1])-1); q_=0
-                while w_: q_|=w_&((1<<st)-1); w_>>=st
-                if not q_: continue
-                try: p=set(ptrs(e))
-                except No: continue
-                for x in range(0,st,4):
-                    if q_>>x&1 and x not in p and free4(e,x): SLOT.setdefault(id(e),set()).add(x); m+=1
-        for a,d,b in list(rels()):
-            try: same_bytes(a,d,b); continue
-            except No: bad+=1
-            if a.step and d>=a.step: d%=a.step
-            if b.step and b.step!=a.step or a.step and not b.step and C.extent(b)>a.step: continue
-            try: A,B_=items(a),items(b); pa,pb=set(ptrs(a)),set(ptrs(b))
-            except (No,KeyError): continue
-            eb=C.extent(b)
-            for o,O_,p,P_,s_ in((a,A,b,B_,d),(b,B_,a,A,-d)):             # s_: where the other one lies in this one
-                for y in O_:
-                    if y[2]!='arr' or not haswide(y[3][2]): continue
-                    st=y[3][0]; e=y[0]+y[1]
-                    for z in P_:
-                        q=z[0]+s_
-                        if q<=y[0] or q>=e: 
-                            if z[2]=='arr' and z[3][0]==st and (q-y[0])%st==0 and q<=y[0]<q+z[1] and haswide(z[3][2]) and q+z[1]<e: n+=shorter(o,y,q+z[1])
-                            continue
-                        if z[2]=='cell' and z[1]==4 and (wide(z[3]) and (st==4 and y[3][3] or any((q-y[0])%st==t_ for t_ in (ptrs(y[3][2]) if not y[3][3] else [0]))) or not wide(z[3]) and not y[3][3] and (q-y[0])%st not in ptrs(y[3][2])): continue
-                        if z[2]=='cell' and not y[3][3] and not wide(z[3]) and not any(t_<(q-y[0])%st+z[1] and (q-y[0])%st<t_+4 for t_ in ptrs(y[3][2])): continue
-                        if z[2]=='arr' and z[3][0]==st and (q-y[0])%st==0 and haswide(z[3][2]):
-                            if q+z[1]<e: n+=shorter(o,y,q+z[1])
-                            continue
-                        n+=shorter(o,y,q)
-            for o,oth,p,P_,s_ in() if d&3 or a.step or b.step else ((a,b,pa,B_,d),(b,a,pb,A,-d)):     # a slot one view was given, the other needs too
-                for z in P_:
-                    q=z[0]+s_
-                    if z[0] in SLOT.get(id(oth),()) and not z[0]&3 and z[2]=='cell' and q not in p and 0<=q<C.extent(o) and free4(o,q): SLOT.setdefault(id(o),set()).add(q); m+=1
-            for o,O_,p,P_,s_ in() if d&3 else ((a,A,pa,B_,d),(b,B_,pb,A,-d)):
-                for z in P_:
-                    q=z[0]+s_
-                    if z[2]=='cell' and z[1]==4 and wide(z[3]) and z[0]&3 and z[0]>=0x30 and q>=0x30 and q not in p and 0<=q<C.extent(o) and free4(o,q,1): SLOT.setdefault(id(o),set()).add(q); m+=1
-        print('    agree %d: %d relations disagree, %d arrays end sooner, %d pointers at odd places'%(rnd,bad,n,m),flush=True)
-        if not n and not m or rnd>2 and not n and m<3 or sum(map(len,SLOT.values()))>20000: break
-    if sum(map(len,SLOT.values()))>20000: unslot()
-    fresh_()
-def same_slots(rounds=12):
-    """Two views of the same bytes: where one holds a pointer, the other gets a slot as wide as a pointer. What is read and
-    written through it stays the number it was. An object that still disagrees at the end gets none, nor what it is joined to."""
-    SLOT.clear(); R=list(rels()); obj={}; dead=set()
-    for a,d,b in R: obj[id(a)]=a; obj[id(b)]=b
-    def grow_():
-        for rnd in range(rounds):
-            fresh_(); n=0; blk=collections.Counter(); bad=[]
-            for a,d,b in R:
-                try: same_bytes(a,d,b); continue
-                except No as z: bad.append((a,d,b,str(z)))
-            for a,d,b,z in bad:
-                if id(a) in dead or id(b) in dead: continue
-                if a.step and d>=a.step: d%=a.step
-                if b.step and b.step!=a.step or a.step and not b.step and C.extent(b)>a.step: blk['array']+=1; continue
-                try: pa=set(ptrs(a)); pb=set(ptrs(b)); ea,eb=C.extent(a),C.extent(b)
-                except (No,KeyError): blk['no layout']+=1; continue
-                na=pb-set(p-d for p in pa); nb=[p-d for p in pa-set(x+d for x in pb) if 0<=p-d<eb]
-                if len(na)+len(nb)>CAP: blk['too many']+=1; continue
-                for x in pb-set(p-d for p in pa):
-                    if free4(a,x+d): SLOT.setdefault(id(a),set()).add(x+d); n+=1
-                    else: blk['taken in the whole']+=1
-                for p in pa-set(x+d for x in pb):
-                    if 0<=p-d<eb:
-                        if free4(b,p-d): SLOT.setdefault(id(b),set()).add(p-d); n+=1
-                        else: blk['taken in the view']+=1
-            print('    slots round %d: %d relations disagree, %d new slots %s'%(rnd,len(bad),n,dict(blk)),flush=True)
-            if not n: break
-            if sum(map(len,SLOT.values()))>60000: print('    too many, none kept',flush=True); unslot(); break
-        return bad
-    bad=grow_()
-    print('  %d objects have %d slots'%(len(SLOT),sum(map(len,SLOT.values()))),flush=True); fresh_()
 BADAT=set(); BADG=set()
 def small(o):
     o=fo(o); return C.extent(o)<=4 and not o.idx and len(o.cells)<=1 and not o.step>4
@@ -427,6 +470,7 @@ def taint():
         done.add((id(a),d,id(b),e))
         try: same_bytes(a,d,b)
         except No as z:
+            if not e and (id(a),d%a.step if a.step else d,id(b)) in CUTR: continue   # one field, objects of different kinds: each reader has its own
             if not e and (a.bad or b.bad) and plain_(b): continue               # one or two plain numbers: nothing in them can move
             if e: BLAME[e]=1; TREL[e]=(a,d,b,tg,str(z))
             elif tg=='inside' or tg[0]=='nest':      # a plain number or one pointer: every place of the program
@@ -434,26 +478,6 @@ def taint():
                 else: BADG.add(tg[2])
             else: k=id(a) if simple(b) or small(b) else id(b); TAINT.add(k); TREL.setdefault(k,[]).append((a,d,b,tg,str(z)))
     return len(TAINT)
-PT={}
-def ptrs(o):
-    """offsets of all pointer-wide fields"""
-    o=fo(o)
-    if id(o) in PT: return PT[id(o)]
-    r=[]
-    for x in layout(o):
-        for y in x[3] if x[2]=='uni' else ():
-            if y[2]=='cell' and y[1]==4 and wide(y[3]): r.append(y[0])
-        if x[2]=='cell' and x[1]==4 and wide(x[3]): r.append(x[0])
-        for x in x[3] if x[2]=='uni' else [x]:
-            if x[2]!='arr': continue
-            st,cnt,e,sm=x[3]
-            if haswide(e):
-                q=[0] if sm else ptrs(e)
-                for i in range(min(cnt,4096)): r+=[x[0]+i*st+z for z in q]
-    r.sort(); PT[id(o)]=r; PTS[id(o)]=set(r); return r
-def reach(r,a,b):
-    i=bisect.bisect_left(r,a); return i<len(r) and r[i]<b
-PTS={}
 FN={}
 def fname(o,off,w):
     o=fo(o)
@@ -468,7 +492,7 @@ def need(o):
     """o is read here: its layout must be known. What it only points at may stay a name."""
     o=fo(o); k=id(o)
     if k in STR: return
-    if k in TAINT: HIT[k]+=1; raise No('seen in two ways that do not agree')
+    if k in TAINT: HIT[k]+=1; LAST[:]=['taint']+[x for x in (TAINT[k] if isinstance(TAINT,dict) and isinstance(TAINT[k],(list,tuple)) else [])][:4]; raise No('seen in two ways that do not agree')
     if k in NF: HIT[NF[k][1]]+=1; raise No(NF[k][0])
     L=layout(o); STR.add(k)
     try:
@@ -1168,11 +1192,11 @@ def door(u):
     if r not in(u.ret,): c='((uint32_t)(uintptr_t)%s)'%c; chg=True
     return '#define %s(%s) %s'%(u.name,', '.join(ps),c) if chg and u.params else ('#define %s() %s'%(u.name,c) if chg else '')
 def decl(ct,n): return ct+('' if ct.endswith('*') else ' ')+n+';'
-def views(vs,base,ind):
+def views(vs,base,ind,o):
     """members that share bytes. What lies behind pointers of the longest one is pushed back with them in 64-bit"""
-    L=[ind+'union {']; un=(base,0,'uni',vs)
+    L=[ind+'union {']
     for v in vs:
-        x=member(v,True); g=grow1(un,v[0]) if v[0]>base else 0
+        x=member(v,True); g=grown(o,v[0])-grown(o,base)
         L.append(ind+'    '+(x if v[0]==base else 'struct { char over_%x_%d[%s]; %s };'%(v[0],v[1],'%d + (sizeof(void *) - 4) / 4 * %d'%(v[0]-base,g) if g else v[0]-base,x)))
     return L+[ind+'};']
 def member(v,u=False,o=None):
@@ -1200,7 +1224,7 @@ def structs():
                 if m>p: L.append('    XI_PAD(%x, %d)'%(p,m-p) if i==0 else '    unsigned char p_%x[%d];'%(p,m-p))
         for x in LY:
             if x[0]>at_: gap(at_,x[0])
-            if x[2]=='uni': L.extend(views(x[3],x[0],'    '))
+            if x[2]=='uni': L.extend(views(x[3],x[0],'    ',o))
             else: L.append('    '+member(x,False,o))
             at_=x[0]+x[1]
         size=max(C.extent(o),max(mk+[-1])+1 if not o.step else 0)

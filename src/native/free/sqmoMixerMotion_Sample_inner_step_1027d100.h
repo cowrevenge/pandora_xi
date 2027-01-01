@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t sqmoMixerMotion_Sample_inner_step(uintptr_t arg1, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+uintptr_t sqmoMixerMotion_Sample_inner_step(uintptr_t arg1, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sqmoMixerMotion_Sample_inner_step(a0, a1, a2, a3, a4, a5) sqmoMixerMotion_Sample_inner_step((uintptr_t)(uintptr_t)(a0), (a2), (a3), (a4), (a5))
+#define sqmoMixerMotion_Sample_inner_step(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)sqmoMixerMotion_Sample_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5)))
 #endif

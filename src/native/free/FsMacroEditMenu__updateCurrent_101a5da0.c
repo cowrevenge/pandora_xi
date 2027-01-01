@@ -21,15 +21,15 @@ void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, struct o_101a5da0_1 *sel
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ebp;
@@ -41,11 +41,11 @@ void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, struct o_101a5da0_1 *sel
     uintptr_t t11;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_10002f00_r *t4;
+    struct o_1012d7f0_v6 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct o_10002f00_r *t8;
+    struct o_1012d7f0_v6 *t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -56,14 +56,14 @@ void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, struct o_101a5da0_1 *sel
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_101a5dba;
         case 2:
             eax = (*out_eax);
@@ -72,14 +72,14 @@ void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, struct o_101a5da0_1 *sel
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_101a5dc9;
         case 3:
             eax = (*out_eax);
@@ -88,14 +88,14 @@ void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, struct o_101a5da0_1 *sel
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_101a5dd3;
         case 4:
             eax = (*out_eax);
@@ -104,14 +104,14 @@ void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, struct o_101a5da0_1 *sel
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_101a5dd8;
         case 5:
             eax = (*out_eax);
@@ -120,14 +120,14 @@ void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, struct o_101a5da0_1 *sel
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_101a5de1;
         case 6:
             eax = (*out_eax);
@@ -136,14 +136,14 @@ void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, struct o_101a5da0_1 *sel
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_101a5dec;
         case 7:
             eax = (*out_eax);
@@ -151,14 +151,14 @@ void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, struct o_101a5da0_1 *sel
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_101a5df5;
         default:
             break;
@@ -172,15 +172,15 @@ E_101a5da0:;
     edx = t3;
 E_101a5dba:;
     *out_edx = edx;
-    t4 = ((struct o_10002f00_r *)XiTextInputContext_getString(-24, self->f_44, 0u, 0u, eax, (*out_edx), out_eax, out_edx));
+    t4 = ((struct o_1012d7f0_v6 *)XiTextInputContext_getString(-24, self->f_44, 0u, 0u, eax, (*out_edx), out_eax, out_edx));
     t5 = (*out_edx);
     ebp = (uint32_t)edx + ((uint32_t)((int8_t)eax));
     eax = (uintptr_t)t4;
     edx = t5;
 E_101a5dc9:;
-    *out_eax = (uintptr_t)((struct o_10002f00_r *)eax);
+    *out_eax = (uintptr_t)((struct o_1012d7f0_v6 *)eax);
     *out_edx = edx;
-    t6 = FsMacroContainer_FsMacroContainer_setName((struct o_101a1b90_0 *)self->f_14, ebp, ((struct o_10002f00_r *)eax), out_edx);
+    t6 = FsMacroContainer_FsMacroContainer_setName((struct o_101a1b90_0 *)self->f_14, ebp, ((struct o_1012d7f0_v6 *)eax), out_edx);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
@@ -190,7 +190,7 @@ E_101a5dd3:;
 L_101a5dd8:;
 E_101a5dd8:;
     *out_edx = edx;
-    t8 = ((struct o_10002f00_r *)XiTextInputContext_getString(-24, ((struct o_101a5da0_v63 *)ebx)->f_0, 0u, 0u, eax, (*out_edx), out_eax, out_edx));
+    t8 = ((struct o_1012d7f0_v6 *)XiTextInputContext_getString(-24, ((struct o_101a5da0_v63 *)ebx)->f_0, 0u, 0u, eax, (*out_edx), out_eax, out_edx));
     t9 = (*out_edx);
     eax = (uintptr_t)t8;
     edx = t9;

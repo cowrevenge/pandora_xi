@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiDateTime_DisableGameTimer(void);
+uintptr_t XiDateTime_DisableGameTimer(uintptr_t in_eax);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define XiDateTime_DisableGameTimer(a0) ((uint32_t)(uintptr_t)XiDateTime_DisableGameTimer((uintptr_t)(uintptr_t)(a0)))
+#endif

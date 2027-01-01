@@ -19,7 +19,7 @@ uint32_t SkyDome_AddScaledToByte3(struct o_1003e660_0 *self, uint32_t in_edx, ui
     uint32_t t6;
     t1 = self->f_3;
     t2 = g_1047bfa8;
-    d3 = xi_fr(pnx_fcw, ((double)((struct o_10040220_v651 *)g_1047bfa8)->f_eac) * ((double)((int32_t)arg_0x4)));
+    d3 = xi_fr(pnx_fcw, ((double)((struct o_10040220_v657 *)g_1047bfa8)->f_eac) * ((double)((int32_t)arg_0x4)));
     arg_0x4 = t1;
     *out_edx = in_edx;
     d4 = xi_fr(pnx_fcw, d3 + ((double)((int32_t)arg_0x4)));

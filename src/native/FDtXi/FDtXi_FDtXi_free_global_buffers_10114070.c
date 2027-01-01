@@ -27,12 +27,12 @@ void FDtXi_FDtXi_free_global_buffers(struct o_10114070_0 *self, uintptr_t in_edi
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
-    if ((uintptr_t)self == *(&g_104e1958.a_0[0].f_214))
+    uintptr_t t4;
+    if ((uintptr_t)self == *((uintptr_t *)&g_104e1958.a_0[0].p_214))
     {
-        *(&g_104e1958.a_0[0].f_214) = 0u;
+        *((uintptr_t *)&g_104e1958.a_0[0].p_214) = 0u;
     }
-    *out_eax = XI_CALL_AT(0, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)self->a_0[0].f_0);
+    *out_eax = XI_CALL_AT(0, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)self->f_0);
     esi = &self->a_110[0];
     edi = 0x10u;
 L_1011409b:;
@@ -60,7 +60,7 @@ L_1011409b:;
                 eax = (*esi)->f_4;
                 *out_eax = eax;
                 t3 = ((uint32_t)fn_10312eed(-24, ecx, eax, 0u, 0u, edi, edx, (uintptr_t)esi, 0u, out_eax, &pnx_callee_ecx, out_edx));
-                t4 = (uint32_t)(*out_edx);
+                t4 = (*out_edx);
                 eax = t3;
                 edx = t4;
             }

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "NT_float_math_routine_100db9e0.h"
 
-uintptr_t NT_float_math_routine(uintptr_t arg1, uint32_t arg2, float arg_0xc, float arg_0x10, float arg_0x14, float arg_0x18, uintptr_t *out_edx)
+uintptr_t NT_float_math_routine(uint32_t arg1, uint32_t arg2, float arg_0xc, float arg_0x10, float arg_0x14, float arg_0x18, uintptr_t *out_edx)
 {
     double d1;
     double d3;
@@ -35,4 +35,4 @@ L_100db9ec:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NT_float_math_routine(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)NT_float_math_routine((uintptr_t)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7)))
+#define NT_float_math_routine(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)NT_float_math_routine((a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7)))

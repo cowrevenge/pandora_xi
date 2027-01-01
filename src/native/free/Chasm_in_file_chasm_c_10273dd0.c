@@ -23,8 +23,8 @@ void Chasm_in_file_chasm_c(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi,
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10003640_1 *uVar1;
-    uVar1 = ((struct o_10003640_1 *)sqMemPoolAlloc(-20, 0x0u, 313u, 1u, 4u, (uintptr_t)(&g_103b24f4), 313u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    struct x_menu_lnowin *uVar1;
+    uVar1 = ((struct x_menu_lnowin *)sqMemPoolAlloc(-20, 0x0u, 313u, 1u, 4u, (uintptr_t)(&g_103b24f4), 313u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     Chasm_in_file_chasm_c_shared_step((struct o_1000d950_0 *)uVar1, &pnx_callee_ecx);
     *out_eax = (uint32_t)(*out_edx);
     return;

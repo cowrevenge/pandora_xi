@@ -15,7 +15,7 @@
 extern uintptr_t fn_10312eed(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_10312eed(sp, ...) (fn_10312eed)(__VA_ARGS__)
 #endif
-uint32_t atrac3_dec_create(void *self, uintptr_t *arg1, uint32_t in_eax, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t atrac3_dec_create(void *self, struct o_10010020_4 *arg1, uint32_t in_eax, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -35,7 +35,7 @@ uint32_t atrac3_dec_create(void *self, uintptr_t *arg1, uint32_t in_eax, uintptr
     t1 = ((struct o_102ca150_v5 *)(XI_AT(0) fn_10312fd6(0x30u, &pnx_callee_ecx)));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
-    *arg1 = 0u;
+    arg1->f_0 = 0u;
     if (t1 != 0)
     {
         ecx = t2;
@@ -62,7 +62,7 @@ L_102ca174:;
     ((uint32_t)fn_10312eed(-16, ecx, (uintptr_t)esi, 0u, 0u, in_edi, edx, (uintptr_t)esi, 0u, &pnx_callee_eax, out_ecx, out_edx));
     return 0x80000003u;
 L_102ca1a0:;
-    *arg1 = (uintptr_t)esi;
+    arg1->f_0 = (uintptr_t)esi;
     return 0u;
     return eax;
 }
@@ -70,4 +70,4 @@ L_102ca1a0:;
 #undef fn_10312eed
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define atrac3_dec_create(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) atrac3_dec_create((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define atrac3_dec_create(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) atrac3_dec_create((void *)(uintptr_t)(a0), (struct o_10010020_4 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

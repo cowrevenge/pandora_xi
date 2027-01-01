@@ -6,10 +6,7 @@
 void free_IncMan_1032351a(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -26,6 +23,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     t1 = xi_divs(arg2, 0x20u);
     t2 = xi_mods(arg2, 0x20u);
     t3 = xi_divs(arg2, 0x20u);
@@ -35,8 +33,7 @@ uint32_t eax;
     *out_eax = t6;
     *out_ecx = 0x1fu - t4;
     *out_edx = t4;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t7 = (free_addl_10325e41(xi_ld32(XI_PTR(unsigned char *, t5) + (0)), t6, t5, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+    { pnx_callee_eax = (*out_eax); t7 = (free_addl_10325e41(xi_ld32(XI_PTR(unsigned char *, t5)), t6, t5, &pnx_callee_eax, out_edx), pnx_callee_eax); }
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((int32_t)(t1 - 1u) >= 0)
@@ -51,8 +48,7 @@ L_10323553: ;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t10 = (free_addl_10325e41(xi_ld32(XI_PTR(unsigned char *, edi) + (0)), 1u, edi, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+        { pnx_callee_eax = (*out_eax); t10 = (free_addl_10325e41(xi_ld32(XI_PTR(unsigned char *, edi)), 1u, edi, &pnx_callee_eax, out_edx), pnx_callee_eax); }
         t11 = (*out_ecx);
         t12 = (*out_edx);
         if ((int32_t)(esi - 1u) >= 0)

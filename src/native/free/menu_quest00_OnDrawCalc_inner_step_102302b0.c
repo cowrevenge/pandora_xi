@@ -13,11 +13,11 @@ void menu_quest00_OnDrawCalc_inner_step(struct o_102302b0_0 *self, uintptr_t in_
     {
         uint8_t d = (uint8_t)(v - 1u);
         self->f_6f = (uint8_t)d;
-        *out_eax = ((uint32_t)(*out_eax) & 0xFFFFFF00u) | ((uint32_t)d);
+        *out_eax = (((uint32_t)(*out_eax)) & 0xFFFFFF00u) | ((uint32_t)d);
     }
     else
     {
-        *out_eax = ((uint32_t)(*out_eax) & 0xFFFFFF00u) | ((uint32_t)v);
+        *out_eax = (((uint32_t)(*out_eax)) & 0xFFFFFF00u) | ((uint32_t)v);
     }
     ((XI_AT(-4) send_0x118_unity_toggle_wrapper(0u, (uintptr_t)self, in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_esi)), 0u);
 }

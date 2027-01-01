@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqinIOPrintClusters_shared_step_1029a400.h"
 
-uint32_t sqinIOPrintClusters_shared_step(struct o_1029a400_0 *arg1, uintptr_t arg2)
+uintptr_t sqinIOPrintClusters_shared_step(struct o_1029a400_0 *arg1, uintptr_t arg2)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -47,8 +47,8 @@ L_1029a433:;
     eax = 0xffffffffu;
 L_1029a436:;
     return (uint32_t)eax;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqinIOPrintClusters_shared_step(a0, a1) sqinIOPrintClusters_shared_step((struct o_1029a400_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define sqinIOPrintClusters_shared_step(a0, a1) ((uint32_t)(uintptr_t)sqinIOPrintClusters_shared_step((struct o_1029a400_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

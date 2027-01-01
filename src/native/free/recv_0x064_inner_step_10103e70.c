@@ -2,42 +2,50 @@
 #define XI_TYPED
 #include "recv_0x064_inner_step_10103e70.h"
 
-void recv_0x064_inner_step(uint32_t param_1, uintptr_t param_2, uint32_t param_3, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t recv_0x064_inner_step(uintptr_t param_1, struct o_10001e70_v187 *param_2, uint32_t param_3, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_ecx = param_3;
-    *out_edx = param_1;
-    *out_edx = param_1;
-    uint32_t iVar1;
-    uint32_t uVar2;
-    uint32_t uVar3;
-    uintptr_t puVar4;
-    puVar4 = (uint32_t)((param_3 * 0x32) + param_1);
-    if ((((param_3 * 5) + 5) * 10) < 0x40)
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t esi;
+    uint32_t t1;
+    if (((int32_t)((param_3 * 0x32u) + 0x32u)) >= 64)
     {
-        for (iVar1 = 0xc; iVar1 != 0; iVar1 = iVar1 + (-1))
-        {
-            ((struct o_10103e10_v6 *)puVar4)->f_0_4 = ((struct o_10103e10_v6 *)param_2)->f_0_4;
-            param_2 = (uintptr_t)((((struct o_10103e10_v6 *)param_2) + (1)));
-            puVar4 = (uintptr_t)((((struct o_10103e10_v6 *)puVar4) + (1)));
-        }
-        ((struct o_10103e10_v6 *)puVar4)->f_0_2 = (uint16_t)((struct o_10103e10_v6 *)param_2)->f_0_2;
-        return;
+        goto L_10103ea3;
     }
-    uVar2 = (param_3 * (-0x32)) + 0x40;
-    for (uVar3 = uVar2 >> 2; uVar3 != 0; uVar3 = uVar3 - 1)
+    esi = (uintptr_t)param_2;
+    edi = (uint32_t)param_1 + (param_3 * 0x32u);
+    ecx = 0xcu;
+    while (ecx)
     {
-        *((uint32_t *)puVar4) = *((uint32_t *)param_2);
-        param_2 = (uintptr_t)(((uint32_t *)param_2) + (1));
-        puVar4 = (uintptr_t)(((uint32_t *)puVar4) + (1));
+        ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
+        esi = (uint32_t)esi + (0u ? (-4) : 4u);
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
     }
-    for (uVar2 = uVar2 & 3; uVar2 != 0; uVar2 = uVar2 - 1)
+    ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((struct o_10015cb0_v964 *)esi)->f_0_2;
+    return param_3 * 0x32u;
+L_10103ea3:;
+    t1 = 0x40u - (param_3 * 0x32u);
+    esi = (uintptr_t)param_2;
+    edi = (uint32_t)param_1 + (param_3 * 0x32u);
+    ecx = t1 >> 2u;
+    while (ecx)
     {
-        *((uint8_t *)puVar4) = (uint8_t)(*((uint8_t *)param_2));
-        param_2 = (uintptr_t)(((uint8_t *)param_2) + (1));
-        puVar4 = (uintptr_t)(((uint8_t *)puVar4) + (1));
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        esi = (uint32_t)esi + (0u ? (-4) : 4u);
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
     }
-    return;
+    ecx = t1 & 3u;
+    while (ecx)
+    {
+        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+        esi = (uint32_t)esi + (0u ? (-1) : 1u);
+        edi = (uint32_t)edi + (0u ? (-1) : 1u);
+        ecx--;
+    }
+    return t1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x064_inner_step(a0, a1, a2, a3, a4) recv_0x064_inner_step((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define recv_0x064_inner_step(a0, a1, a2, a3, a4) recv_0x064_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void RecvItemTradeMyList(struct o_100eaf70_0 *arg1, struct o_100eaf70_1 *arg2, uint32_t in_edi);
+void RecvItemTradeMyList(struct o_100eaf70_0 *arg1, struct o_100eaf70_1 *arg2, uintptr_t in_edi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define RecvItemTradeMyList(a0, a1, a2) RecvItemTradeMyList((struct o_100eaf70_0 *)(uintptr_t)(a0), (struct o_100eaf70_1 *)(uintptr_t)(a1), (a2))
+#define RecvItemTradeMyList(a0, a1, a2) RecvItemTradeMyList((struct o_100eaf70_0 *)(uintptr_t)(a0), (struct o_100eaf70_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
 #endif

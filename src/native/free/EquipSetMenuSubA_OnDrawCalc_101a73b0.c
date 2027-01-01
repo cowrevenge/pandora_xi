@@ -5,7 +5,7 @@
 #include "player_can_use_item_gate_10097d50.h"
 #include "style_lock_cooldown_elapsed_101a7d00.h"
 
-uintptr_t EquipSetMenuSubA_OnDrawCalc(struct o_1003b4e0_v34 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t EquipSetMenuSubA_OnDrawCalc(struct o_1012e6d0_v172 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
@@ -13,7 +13,7 @@ uintptr_t EquipSetMenuSubA_OnDrawCalc(struct o_1003b4e0_v34 *self, uintptr_t in_
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -24,7 +24,7 @@ uintptr_t EquipSetMenuSubA_OnDrawCalc(struct o_1003b4e0_v34 *self, uintptr_t in_
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = style_lock_cooldown_elapsed();
+    t1 = (uint32_t)style_lock_cooldown_elapsed();
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -36,7 +36,7 @@ uintptr_t EquipSetMenuSubA_OnDrawCalc(struct o_1003b4e0_v34 *self, uintptr_t in_
     eax = t1;
     ecx = t2;
     edx = t3;
-    *out_eax = eax;
+    *out_eax = (uint32_t)eax;
     *out_edx = edx;
     t4 = player_can_use_item_gate();
     t5 = (*out_edx);
@@ -64,4 +64,4 @@ L_101a73d5:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EquipSetMenuSubA_OnDrawCalc(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) EquipSetMenuSubA_OnDrawCalc((struct o_1003b4e0_v34 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define EquipSetMenuSubA_OnDrawCalc(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) EquipSetMenuSubA_OnDrawCalc((struct o_1012e6d0_v172 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

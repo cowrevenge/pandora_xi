@@ -1,39 +1,63 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102afcb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102afcb0 */
+#define XI_TYPED
 #include "sqmdParseInt_102afcb0.h"
-#include "free_ftol_10311c6c_10311c6c.h"
 #include "sqmdParseFloat_102afce0.h"
 
-uint32_t sqmdParseInt(uint32_t param_1, uint32_t eax, uint32_t ecx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
+#include "free_ftol_10311c6c_10311c6c.h"
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+uintptr_t sqmdParseInt(uintptr_t param_1, uintptr_t eax, uintptr_t ecx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-const unsigned char *local_addr = pnx_sp0 - (4);
-    /* push ecx; lea eax,[esp]; push eax; call FUN_102afce0; add esp,4 */
-    uint32_t result = sqmdParseFloat((uint32_t)(uintptr_t)(local_addr), 0u, 0u, 0u, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-
-    /* test al,al ; je fail */
-    if ((result & 0xFFu) == 0u)
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10002780_0 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10010020_4 l_8;
+    struct o_10002780_0 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = eax;
+    uintptr_t reg_ecx = ecx;
+    uintptr_t reg_edx = 0u;
+    uint32_t in_edx = 0u;
+    uint32_t v_eax;
+    uintptr_t v_ecx;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uint32_t t4;
+    l_4.f_0 = ecx;
+    l_8.f_0 = (uintptr_t)(&l_4);
+    reg_eax = (uintptr_t)(&l_4);
+    reg_edx = in_edx;
+    t1 = (uint32_t)(XI_AT(-12) sqmdParseFloat((uintptr_t)(&l_4), reg_eax, ecx, reg_edx, &pnx_callee_eax, &reg_ecx, &reg_edx));
+    t2 = reg_ecx;
+    t3 = reg_edx;
+    v_eax = t1;
+    v_ecx = t2;
+    edx = t3;
+    if (((uint8_t)v_eax) == 0u)
     {
-        return 0u;
+        goto L_102afcd5;
     }
-
-    /* fld dword ptr [esp] ? esp points to the local float buffer (after add esp,4 it's back at local_addr) */
-    double val = xi_ldf32(pnx_sp0 + (-4));
-    xi_fpush(pnx_st, pnx_top, val);
-
-    /* call __ftol */
-    uint32_t ftol_result = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-
-    /* mov ecx,[esp+8] ? this is param_1 (the original stack arg) */
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(ftol_result));
-
-    /* or al,0xff ? set low byte to 0xff, keep upper bytes of eax from __ftol */
-    uint32_t ret_val = (ftol_result & 0xFFFFFF00u) | 0xFFu;
-
-    return ret_val;
-    return 0u;
+    xi_fpush(pnx_st, pnx_top, cow_bits2f((uint32_t)ecx));
+    t4 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &reg_edx));
+    v_eax = t4;
+    ((struct o_100013c0_t3 *)param_1)->f_0 = v_eax;
+    return (v_eax & 0xffffff00u) | ((uint8_t)(v_eax | 0xffu));
+L_102afcd5:;
+    return v_eax & 0xffffff00u;
 }
+
+#undef free_ftol_10311c6c
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmdParseInt(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) sqmdParseInt((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a4), (a5), (a6))))

@@ -11,17 +11,33 @@ extern void gcGroupChangeSet2(uintptr_t *, uintptr_t *, uintptr_t *);
 #endif
 void YkWndParty_MasterCallBack(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_ecx = ((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0;
-    uintptr_t iVar1;
-    if (((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0 == 0)
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    if (g_106643a8 != 0)
     {
-        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+        ecx = g_106643a8;
+        goto L_1020542d;
+    }
+    {
+        *out_eax = (uint32_t)in_eax & 0xffffff00u;
         return;
     }
-    iVar1 = (gcGroupChangeSet2(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-    *out_eax = (uint32_t)(iVar1 != 0);
-    return;
+L_1020542d:;
+    *out_eax = in_eax;
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = ecx;
+        t1 = (gcGroupChangeSet2(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    }
+    eax = t1;
+    {
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | (eax != 0);
+        return;
+    }
 }
 
 #undef gcGroupChangeSet2

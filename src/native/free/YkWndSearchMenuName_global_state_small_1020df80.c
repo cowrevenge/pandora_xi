@@ -7,15 +7,15 @@ uint32_t YkWndSearchMenuName_global_state_small(uintptr_t *out_edx)
     uint32_t ecx;
     uint32_t edx;
     uintptr_t t1;
-    if (!(g_1048569a & 1u))
+    if (!((*((uint8_t *)((unsigned char *)&g_10485698.f_0 + 2))) & 1u))
     {
         ecx = 0u;
         edx = 0u;
     }
     else
     {
-        ecx = g_10485699;
-        edx = g_10485699;
+        ecx = *((uint8_t *)((unsigned char *)&g_10485698.f_0 + 1));
+        edx = *((uint8_t *)((unsigned char *)&g_10485698.f_0 + 1));
     }
     t1 = g_106644d4;
     ((struct o_1020dc40_v0 *)t1)->f_18 = (uint16_t)((uint16_t)ecx);

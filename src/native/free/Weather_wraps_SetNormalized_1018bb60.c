@@ -6,7 +6,7 @@
 uintptr_t Weather_wraps_SetNormalized(uint32_t in_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    return (Time_SetNormalized((struct x_XiDateTime *)(g_1065cb1c), 2592000u, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    return (Time_SetNormalized((struct x_XiDateTime *)(&g_1065cb1c), 2592000u, &pnx_callee_eax, out_edx), pnx_callee_eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

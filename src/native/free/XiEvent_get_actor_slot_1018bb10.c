@@ -5,7 +5,7 @@
 void XiEvent_get_actor_slot(struct o_1018bb10_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     *out_ecx = param_2;
-    *out_eax = param_1->f_1d8[(int32_t)((uint32_t)param_2)];
+    *out_eax = (uintptr_t)param_1->f_1d8[(int32_t)((uint32_t)param_2)];
     return;
 }
 

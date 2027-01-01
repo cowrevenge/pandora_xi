@@ -2,21 +2,9 @@
 #define XI_TYPED
 #include "YkWndConquestMain_Open_step_OnZoneChange_101e8c00.h"
 #include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_101e6d80.h"
-
-/* not converted yet: YkWndConquestMain_Open_step_OnZoneChange_inner_step_b */
-#ifdef XI_JUDGE32
-#include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_b_101e6ce0.h"
-#define YkWndConquestMain_Open_step_OnZoneChange_inner_step_b(a0, a1) ((uintptr_t)(uint32_t)(YkWndConquestMain_Open_step_OnZoneChange_inner_step_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t YkWndConquestMain_Open_step_OnZoneChange_inner_step_b(uintptr_t, uintptr_t);
-#endif
-/* not converted yet: YkWndConquestMain_Open_step_OnZoneChange_inner_step_a */
-#ifdef XI_JUDGE32
 #include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_a_101e6d30.h"
-#define YkWndConquestMain_Open_step_OnZoneChange_inner_step_a(a0, a1) ((uintptr_t)(uint32_t)(YkWndConquestMain_Open_step_OnZoneChange_inner_step_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t YkWndConquestMain_Open_step_OnZoneChange_inner_step_a(uintptr_t, uintptr_t);
-#endif
+#include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_b_101e6ce0.h"
+
 /* not converted yet: YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a */
 #ifdef XI_JUDGE32
 #include "YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a_101e6eb0.h"
@@ -42,7 +30,7 @@ void YkWndConquestMain_Open_step_OnZoneChange(struct o_101e8c00_0 *self, uint32_
     uint32_t ebx;
     uint32_t edi;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
@@ -72,14 +60,14 @@ void YkWndConquestMain_Open_step_OnZoneChange(struct o_101e8c00_0 *self, uint32_
     uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
-    struct o_101e8c00_v21 *t7;
+    struct o_100f8ad0_0 *t7;
     uintptr_t t8;
     uint32_t t9;
     uint32_t zf;
     t1 = self->f_160;
     t2 = arg_0x4;
     *out_edx = in_edx;
-    (((uint32_t)YkWndConquestMain_OnZoneChange(-24, (uintptr_t)((void *)(*out_ecx)), edx, out_ecx, out_edx)), 0u);
+    ((uint32_t)YkWndConquestMain_OnZoneChange(-24, (uintptr_t)((void *)(*out_ecx)), (*out_edx), out_ecx, out_edx));
     t3 = (*out_edx);
     if (((int32_t)t2) < 0)
     {
@@ -108,9 +96,10 @@ void YkWndConquestMain_Open_step_OnZoneChange(struct o_101e8c00_0 *self, uint32_
     }
     edi = self->f_170;
     *out_edx = edx;
-    t7 = ((struct o_101e8c00_v21 *)YkWndConquestMain_Open_step_OnZoneChange_inner_step_b((uintptr_t)self, edi));
+    t7 = ((struct o_100f8ad0_0 *)YkWndConquestMain_Open_step_OnZoneChange_inner_step_b((struct o_101e6ce0_0 *)self, edi));
     t8 = (*out_edx);
-    t9 = (uint32_t)((uint32_t)(YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a((uintptr_t)self, edi), 0u));
+    YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a((uintptr_t)self, edi);
+    t9 = 0u;
     t10 = t7->f_8;
     t11 = t7->f_6;
     t12 = self->f_1c;
@@ -131,7 +120,7 @@ L_101e8c9b:;
     {
         goto L_101e8ce6;
     }
-    t18 = ((struct o_101e8c00_v38 *)YkWndConquestMain_Open_step_OnZoneChange_inner_step_a((uintptr_t)self, ebx));
+    t18 = ((struct o_101e8c00_v38 *)YkWndConquestMain_Open_step_OnZoneChange_inner_step_a((struct o_101e6d30_0 *)self, ebx));
     t19 = (*out_ecx);
     t18->f_0 = (uint8_t)(t18->f_0 | 1u);
     t20 = t18->f_6;
@@ -166,8 +155,6 @@ L_101e8d17:;
     return;
 }
 
-#undef YkWndConquestMain_Open_step_OnZoneChange_inner_step_b
-#undef YkWndConquestMain_Open_step_OnZoneChange_inner_step_a
 #undef YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a
 #undef YkWndConquestMain_OnZoneChange
 

@@ -7,7 +7,7 @@ void CMoDistModelElem_IsDistortedMode(struct o_1003fcb0_0 *param_1, uintptr_t *o
     uint8_t uVar1;
     uint8_t bVar2;
     uVar1 = 0;
-    if (((param_1->f_34 == '\0') && (bVar2 = param_1->f_30 & 0xf, 4 < bVar2)) && (bVar2 < 8))
+    if (((param_1->f_34 == '\0') && (bVar2 = param_1->f_30_1 & 0xf, 4 < bVar2)) && (bVar2 < 8))
     {
         uVar1 = 1;
     }

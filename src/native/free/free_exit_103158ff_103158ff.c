@@ -13,7 +13,7 @@ uint32_t free_exit_103158ff(void *self, uintptr_t arg1, uintptr_t in_eax, uintpt
     uintptr_t pnx_callee_esi = 0u;
     uint32_t t1;
     uint32_t t2;
-    t1 = ((XI_AT(-16) doexit(0u, self, arg1, 1u, 0u, in_ebx, in_edi, in_edx, in_esi, in_ebx, (struct o_10001e70_v183 *)in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+    t1 = ((XI_AT(-16) doexit(0u, self, arg1, 1u, 0u, in_ebx, in_edi, in_edx, in_esi, in_ebx, (struct o_10001e70_v187 *)in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;

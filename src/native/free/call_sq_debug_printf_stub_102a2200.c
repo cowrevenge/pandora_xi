@@ -14,7 +14,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void call_sq_debug_printf_stub(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
+void call_sq_debug_printf_stub(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -25,4 +25,4 @@ void call_sq_debug_printf_stub(uint32_t param_1, uintptr_t *out_eax, uintptr_t *
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define call_sq_debug_printf_stub(a0, a1, a2, a3) (XI_SP(a1) call_sq_debug_printf_stub((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define call_sq_debug_printf_stub(a0, a1, a2, a3) (XI_SP(a1) call_sq_debug_printf_stub((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

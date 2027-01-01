@@ -6,7 +6,7 @@
 void call_KaMenuMagicOpenMenu_stub(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    ((XI_AT(-16) KaMenuMagicOpenMenu(0u, 0u, 0u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u)), 0u);
+    ((XI_AT(-16) KaMenuMagicOpenMenu(0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u)), 0u);
     return;
 }
 

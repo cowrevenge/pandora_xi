@@ -9,7 +9,7 @@ void gcZoneActIndex(uintptr_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)g_104dfd98 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_10014220_v6 *)g_104dfd98)->f_40da8) & 0xffffu));
+    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)g_104dfd98 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_10014220_v6 *)g_104dfd98)->f_40da8_2) & 0xffffu));
     return;
 }
 

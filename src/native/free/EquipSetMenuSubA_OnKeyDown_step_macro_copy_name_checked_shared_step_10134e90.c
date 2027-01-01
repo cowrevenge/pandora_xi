@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_10134e90.h"
 
-uintptr_t EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(struct o_10134e90_0 *arg1, struct o_10134e90_0 *arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(struct o_10134e90_0 *arg1, struct o_10134e90_0 *arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -23,4 +23,4 @@ uintptr_t EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(st
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step((struct o_10134e90_0 *)(uintptr_t)(a0), (struct o_10134e90_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(a0, a1, a2, a3, a4) EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step((struct o_10134e90_0 *)(uintptr_t)(a0), (struct o_10134e90_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

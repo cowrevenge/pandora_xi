@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void DmsgText_Clear_on_static_object(uint32_t in_eax, uintptr_t *out_edx);
+uintptr_t DmsgText_Clear_on_static_object(uint32_t in_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DmsgText_Clear_on_static_object(a0, a1) DmsgText_Clear_on_static_object((a0), (uintptr_t *)(uintptr_t)(a1))
+#define DmsgText_Clear_on_static_object(a0, a1) ((uint32_t)(uintptr_t)DmsgText_Clear_on_static_object((a0), (uintptr_t *)(uintptr_t)(a1)))
 #endif

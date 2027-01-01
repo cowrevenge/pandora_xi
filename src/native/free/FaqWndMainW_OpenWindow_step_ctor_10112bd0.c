@@ -11,7 +11,7 @@ void FaqWndMainW_OpenWindow_step_ctor(struct o_10112bd0_0 *param_1, uintptr_t pa
     *out_eax = param_3;
     *out_esi = (*out_ecx);
     ((XI_AT(-20) FDtBrowser_ctor((struct o_1010a290_0 *)in_esi, param_2, param_3, 0, 0, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
-    param_1->f_0 = (struct x_KzFQuat *)c_10332f50;
+    param_1->f_0 = (uintptr_t)c_10332f50;
     param_1->f_900 = (uint8_t *)param_4;
     param_1->f_8f4 = 0x16b5;
     param_1->f_8f8 = 0;

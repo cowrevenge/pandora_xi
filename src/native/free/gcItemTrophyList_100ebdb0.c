@@ -4,7 +4,7 @@
 
 uint32_t gcItemTrophyList(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
 
@@ -27,12 +27,12 @@ L_100ebdd0: ;
 L_100ebde6: ;
     if (arg1 != 0u)
     {
-        xi_st16(XI_PTR(unsigned char *, arg1) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg4 * 0x58u + ecx + 0x19520u))));
+        xi_st16(XI_PTR(unsigned char *, arg1), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg4 * 0x58u + ecx + 0x19520u))));
         ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     }
     if (arg2 != 0u)
     {
-        xi_st8(XI_PTR(unsigned char *, arg2) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg4 * 0x58u + ecx + 0x19524u))));
+        xi_st8(XI_PTR(unsigned char *, arg2), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg4 * 0x58u + ecx + 0x19524u))));
         ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     }
     if (arg3 == 0u)
@@ -42,10 +42,9 @@ L_100ebde6: ;
     else
     {
         t1 = xi_ld32(XI_PTR(unsigned char *, arg4 * 0x58u + ecx + 0x1954cu));
-        xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t1));
+        xi_st32(XI_PTR(unsigned char *, arg3), (uint32_t)(t1));
         eax = t1;
     }
     *out_edx = arg3;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }

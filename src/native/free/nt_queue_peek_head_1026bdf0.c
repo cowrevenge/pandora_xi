@@ -2,23 +2,29 @@
 #define XI_TYPED
 #include "nt_queue_peek_head_1026bdf0.h"
 
-void nt_queue_peek_head(struct o_1026bdf0_0 *arg1)
+uintptr_t nt_queue_peek_head(struct o_1026bdf0_0 *arg1)
 {
-    struct o_1019cff0_v83 *loc_8;
+    uintptr_t eax;
+    struct o_10073ba0_v61 *loc_8;
     uintptr_t loc_c;
-    struct o_10119550_v363 *t1;
-    struct o_1019cff0_v83 *t2;
+    struct o_1026bdf0_v2 *t1;
+    struct o_10073ba0_v61 *t2;
     t1 = arg1->f_14;
     t2 = arg1->f_18;
     t1->f_18 = (uintptr_t)t2;
-    if (t2 != 0)
+    if (t2 == 0)
+    {
+        eax = (uintptr_t)t2;
+    }
+    else
     {
         loc_c = (uintptr_t)t1;
         loc_8 = t2;
         loc_8->f_14 = loc_c;
+        eax = (uintptr_t)loc_8;
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define nt_queue_peek_head(a0) nt_queue_peek_head((struct o_1026bdf0_0 *)(uintptr_t)(a0))
+#define nt_queue_peek_head(a0) ((uint32_t)(uintptr_t)nt_queue_peek_head((struct o_1026bdf0_0 *)(uintptr_t)(a0)))

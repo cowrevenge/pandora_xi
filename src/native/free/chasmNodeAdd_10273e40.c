@@ -5,29 +5,47 @@
 
 void chasmNodeAdd(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = param_2;
-*out_edx = param_1;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    if (param_2 == -1) {
-        param_2 = xi_ld32(XI_PTR(unsigned char *, param_1) + (8));
-      }
-      if (((int32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) <= (int32_t)(param_2))) {
-        sq_debug_printf(272311972u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
-        *out_eax = (uint32_t)(-1); return;
-      }
-      puVar1 = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (16)) + param_2 * 0xc);
-      xi_st32(XI_PTR(unsigned char *, puVar1) + (4), (uint32_t)(param_3));
-      xi_st32(XI_PTR(unsigned char *, puVar1) + (8), (uint32_t)(param_4));
-      xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)) | 2));
-      if (((int32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) <= (int32_t)(param_2))) {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) + 1));
-      }
-      *out_eax = (uint32_t)(param_2); return;
-/* COW_LIFTED END */
+    if (param_2 != 0xffffffffu)
+    {
+        eax = param_2;
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
+    }
+    if ((int32_t)eax < (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0xcu))) goto L_10273e66;
+    *out_eax = eax;
+    *out_edx = param_1;
+    t1 = sq_debug_printf(0x103b26a4u, (pnx_sp0_src - 0x8u), &pnx_callee_eax, out_ecx, out_edx);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    reg_esi = in_esi;
+    *out_edx = edx;
+    { *out_eax = 0xffffffffu; return; }
+L_10273e66: ;
+    t3 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x10u));
+    xi_st32(XI_PTR(unsigned char *, eax * 0xcu + t3 + 4u), (uint32_t)(param_3));
+    xi_st32(XI_PTR(unsigned char *, eax * 0xcu + t3 + 8u), (uint32_t)(param_4));
+    t4 = xi_ld32(XI_PTR(unsigned char *, eax * 0xcu + t3)) | 2u;
+    xi_st32(XI_PTR(unsigned char *, eax * 0xcu + t3), (uint32_t)(t4));
+    if ((int32_t)eax >= (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)))
+    {
+        ecx = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
+        xi_st32(XI_PTR(unsigned char *, param_1 + 8u), (uint32_t)(ecx + 1u));
+    }
+    reg_esi = in_esi;
+    *out_edx = param_1;
+    { *out_eax = eax; return; }
 }

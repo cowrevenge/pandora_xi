@@ -31,7 +31,7 @@ void XiEvent_CodeGetAppFlag(struct o_100afee0_0 *self)
         goto L_100bbae6;
     }
     eax = eax - 1u;
-    ((XI_AT(-16) XiEvent_setwork(2u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
+    ((XI_AT(-16) XiEvent_setwork(2u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 4u));
     return;
 L_100bbaa7:;

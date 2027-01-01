@@ -10,20 +10,60 @@
 #else
 extern uintptr_t isModKeyboardB(uintptr_t, uintptr_t);
 #endif
-void Config_do_mouse_wheel_mode_is_camera(struct o_1019d320_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void Config_do_mouse_wheel_mode_is_camera(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (*out_ecx);
-    uint32_t uVar1;
-    uVar1 = (mouse_wheel_mode_is_camera(out_eax), (uint32_t)(*out_eax));
-    if (((char)uVar1) != '\0')
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_ecx = param_1;
+    *out_edx = in_edx;
     {
-        *out_eax = ((uint32_t)isModKeyboardB(0xaa, ((((uint32_t)(uVar1 >> 8)) & 0xffffffu) << 8) | (((uint32_t)param_1->f_45) & 0xffu)));
-        *out_eax = ((uint32_t)isModKeyboardB(0xa9, ((((uint32_t)((uint32_t)(*out_ecx) >> 8)) & 0xffffffu) << 8) | (((uint32_t)param_1->f_46) & 0xffu)));
+        pnx_callee_eax = (*out_eax);
+        t1 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
-    return;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (((uint8_t)eax) != 0u)
+    {
+        t4 = (eax & 0xffffff00u) | ((struct o_1019d320_0 *)param_1)->f_45;
+        *out_eax = t4;
+        *out_edx = edx;
+        t5 = ((uint32_t)isModKeyboardB(0xaau, t4));
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
+        eax = t5;
+        ecx = t6;
+        edx = t7;
+        t8 = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1019d320_0 *)param_1)->f_46;
+        *out_eax = eax;
+        t9 = ((uint32_t)isModKeyboardB(0xa9u, t8));
+        eax = t9;
+    }
+    *out_esi = in_esi;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
 
 #undef isModKeyboardB
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Config_do_mouse_wheel_mode_is_camera(a0, a1, a2, a3, a4) Config_do_mouse_wheel_mode_is_camera((struct o_1019d320_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define Config_do_mouse_wheel_mode_is_camera(a0, a1, a2, a3, a4) Config_do_mouse_wheel_mode_is_camera((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

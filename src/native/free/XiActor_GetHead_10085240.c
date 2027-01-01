@@ -5,26 +5,55 @@
 
 void XiActor_GetHead(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (uintptr_t)g_1047d578;
-    uintptr_t iVar1;
-    char cVar2;
-    iVar1 = (uintptr_t)g_1047d578;
-    while (1)
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (g_1047d578 == 0)
     {
-        if (((struct o_10085240_v0 *)iVar1) == 0)
-        {
-            *out_eax = 0;
-            return;
-        }
-        cVar2 = CYyObject_IsKindOf((uintptr_t *)(*out_ecx), (uintptr_t)(&g_1032f910), (*out_edx), out_eax, out_edx);
-        if (cVar2 == '\0')
-        {
-            break;
-        }
-        iVar1 = (uintptr_t)((struct o_10085240_v0 *)iVar1)->f_54;
+        edx = in_edx;
+        goto L_10085262;
     }
-    *out_eax = (uintptr_t)((struct o_10085240_v0 *)iVar1);
-    return;
+    eax = in_eax;
+    edx = in_edx;
+    esi = (uintptr_t)g_1047d578;
+L_1008524b:;
+    *out_eax = eax;
+    t1 = CYyObject_IsKindOf((uintptr_t *)((struct o_10085240_v10 *)esi), (uintptr_t)(&g_1032f910), edx, &pnx_callee_eax, out_edx);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    if (((uint8_t)eax) == 0u)
+    {
+        goto L_10085266;
+    }
+    if (((struct o_10085240_v10 *)esi)->f_54 != 0)
+    {
+        esi = (uintptr_t)((struct o_10085240_v10 *)esi)->f_54;
+        goto L_1008524b;
+    }
+L_10085262:;
+    *out_esi = in_esi;
+    *out_edx = edx;
+    {
+        *out_eax = 0u;
+        return;
+    }
+L_10085266:;
+    *out_esi = in_esi;
+    *out_edx = edx;
+    {
+        *out_eax = (uintptr_t)((struct o_10085240_v10 *)esi);
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

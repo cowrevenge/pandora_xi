@@ -15,24 +15,51 @@
 extern uintptr_t sqParserProcessFile(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqParserProcessFile(sp, ...) (sqParserProcessFile)(__VA_ARGS__)
 #endif
-void sqParserProcessFile_wrapper(struct x_menu_conf1 *param_1, struct x_menu_conf1 *param_2, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqParserProcessFile_wrapper(struct o_100da750_v752 *param_1, struct o_100da750_v752 *param_2, uintptr_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t ebx;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uint32_t t4;
     *out_eax = (uintptr_t)param_1;
-    *out_ecx = (uintptr_t)param_2;
-    uint8_t uVar1;
-    uVar1 = ((uint32_t)sqParserProcessFile(-20, 0x0u, (uintptr_t)((struct x_menu_conf1 *)(*out_ecx)), (uintptr_t)param_2, (uintptr_t)param_2, (uintptr_t)param_1, (uintptr_t)param_1, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    ((XI_AT(-8) game_in_file_sqmdScript_a((*out_edx), &pnx_callee_ecx, out_edx)), 0u);
-    *out_eax = (uint32_t)uVar1;
-    return;
+    *out_edx = in_edx;
+    {
+        pnx_callee_eax = (uintptr_t)((struct o_100da750_v752 *)(*out_eax));
+        t1 = ((uint32_t)sqParserProcessFile(-20, 0x0u, (uintptr_t)param_2, (uintptr_t)param_2, (uintptr_t)(&g_103bc858), (uintptr_t)param_1, 0u, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (uint32_t)(*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    *out_eax = eax;
+    t4 = (XI_AT(-8) game_in_file_sqmdScript_a((*out_edx), out_ecx, out_edx));
+    ebx = (in_ebx & 0xffffff00u) | ((uint8_t)eax);
+    eax = t4;
+    reg_ebx = in_ebx;
+    {
+        *out_eax = (eax & 0xffffff00u) | ((uint8_t)ebx);
+        return;
+    }
 }
 
 #undef sqParserProcessFile
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqParserProcessFile_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a12) sqParserProcessFile_wrapper((struct x_menu_conf1 *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define sqParserProcessFile_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a12) sqParserProcessFile_wrapper((struct o_100da750_v752 *)(uintptr_t)(a0), (struct o_100da750_v752 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

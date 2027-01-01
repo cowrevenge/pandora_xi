@@ -4,7 +4,7 @@
 
 uint32_t SqgxVertexShaderRelease_GetFloat20(struct o_10284f40_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    xi_fpush(pnx_st, pnx_top, (double)arg1->f_20_4);
+    xi_fpush(pnx_st, pnx_top, (double)arg1->f_20);
     return 0u;
     return 0u;
 }

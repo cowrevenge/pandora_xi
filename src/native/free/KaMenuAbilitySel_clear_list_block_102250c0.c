@@ -2,28 +2,33 @@
 #define XI_TYPED
 #include "KaMenuAbilitySel_clear_list_block_102250c0.h"
 
-void KaMenuAbilitySel_clear_list_block(uint32_t *param_1, uintptr_t *out_ecx, uintptr_t *out_edx)
+void KaMenuAbilitySel_clear_list_block(uint32_t param_1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_ecx = (uintptr_t)(&g_10666ec0);
-    *out_edx = (uintptr_t)(&g_10666ec0);
-    uint32_t iVar1;
-    uint32_t iVar2;
-    uint32_t *puVar3;
-    iVar1 = 0;
-    puVar3 = param_1;
-    for (iVar2 = 0x3e; iVar2 != 0; iVar2 = iVar2 + (-1))
+    struct o_102250c0_1 *in0_ecx = ((struct o_102250c0_1 *)(*out_ecx));
+    struct o_102250c0_1 *self = in0_ecx;
+    uint32_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    uint32_t t1;
+    edi = (uintptr_t)self;
+    eax = 0u;
+    ecx = 0x3eu;
+    while (ecx)
     {
-        *puVar3 = 0;
-        puVar3 = puVar3 + (1);
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
     }
-    do
+L_102250cf:;
+    t1 = self->a_0[(int32_t)eax].f_0 | 0xff000000u;
+    self->a_0[(int32_t)eax].f_0 = t1;
+    if (((int32_t)(eax + 1u)) < 31)
     {
-        param_1[(int32_t)((uint32_t)(iVar1 * 2))] = (uint32_t)(param_1[(int32_t)((uint32_t)(iVar1 * 2))] | 0xff000000);
-        iVar1 = iVar1 + 1;
+        eax = eax + 1u;
+        goto L_102250cf;
     }
-    while (iVar1 < 0x1f);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuAbilitySel_clear_list_block(a0, a1, a2) KaMenuAbilitySel_clear_list_block((uint32_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define KaMenuAbilitySel_clear_list_block(a0, a1, a2) KaMenuAbilitySel_clear_list_block((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

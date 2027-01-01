@@ -3,7 +3,7 @@
 #include "CTkMenuResource_dtor_101c7fd0.h"
 #include "CTkMenuResource_free_buffers_101c7fe0.h"
 
-uint32_t CTkMenuResource_dtor(struct o_10072610_v134 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CTkMenuResource_dtor(struct o_10004ed0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -15,4 +15,4 @@ uint32_t CTkMenuResource_dtor(struct o_10072610_v134 *param_1, uint32_t in_eax, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuResource_dtor(a0, a1, a2, a3, a4) (XI_SP(a2) CTkMenuResource_dtor((struct o_10072610_v134 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define CTkMenuResource_dtor(a0, a1, a2, a3, a4) (XI_SP(a2) CTkMenuResource_dtor((struct o_10004ed0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

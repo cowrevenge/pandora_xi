@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "VCalibrate2_es_anmo_inner_step_c_inner_step_10178720.h"
 
-void VCalibrate2_es_anmo_inner_step_c_inner_step(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
+void VCalibrate2_es_anmo_inner_step_c_inner_step(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     *out_eax = (uintptr_t)(&g_10632040);
     *out_edx = 0u;
@@ -28,4 +28,4 @@ void VCalibrate2_es_anmo_inner_step_c_inner_step(uint32_t param_1, uintptr_t *ou
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_es_anmo_inner_step_c_inner_step(a0, a1, a2) VCalibrate2_es_anmo_inner_step_c_inner_step((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define VCalibrate2_es_anmo_inner_step_c_inner_step(a0, a1, a2) VCalibrate2_es_anmo_inner_step_c_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -11,7 +11,7 @@ uintptr_t init_D3DXVec3TransformNormal(uint32_t arg_0x4, uint32_t arg_0x8, uint3
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     (XI_AT(-8) D3DXCpuOptimizations(1u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u, 1u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
-    uintptr_t target = *(&g_103cc410.f_18);
+    uintptr_t target = *(&g_103cc410.a_4[5]);
     uint32_t a0 = arg_0x4;
     uint32_t a1 = arg_0x8;
     uint32_t a2 = arg_0xc;

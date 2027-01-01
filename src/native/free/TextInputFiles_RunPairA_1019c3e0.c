@@ -8,10 +8,10 @@ void TextInputFiles_RunPairA(uint32_t pnx_entry, void *self, uint32_t in_eax, ui
 {
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
+    uint32_t edx;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     switch (pnx_entry)
     {
         case 1:
@@ -27,17 +27,17 @@ void TextInputFiles_RunPairA(uint32_t pnx_entry, void *self, uint32_t in_eax, ui
         default:
             break;
     }
-E_1019c3e0:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqPolconSetNonOperationFunc(((void *)(*out_ecx)), edx), 0u);
+    sqPolconSetNonOperationFunc(((void *)(*out_ecx)), (*out_edx));
+    t1 = 0u;
     t2 = (uintptr_t)((void *)(*out_ecx));
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
-    edx = t3;
+    edx = (uint32_t)t3;
 E_1019c3ef:;
-    (sqPolconSetNonOperationTimeEnable(((void *)(*out_ecx)), edx), 0u);
+    sqPolconSetNonOperationTimeEnable(((void *)(*out_ecx)), (*out_edx));
 E_1019c3f6:;
     return;
 }

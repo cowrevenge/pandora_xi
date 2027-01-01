@@ -15,19 +15,19 @@ uint32_t PriceYnCallBack_step_gcItemIndex(void *self, uintptr_t arg4, uintptr_t 
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
-    uintptr_t ecx;
+    uint32_t ecx;
     uint32_t edx;
     uintptr_t esi;
     uintptr_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uintptr_t t5;
+    uint32_t t5;
     uintptr_t t6;
     *out_edx = in_edx;
     PriceYnCallBack_step_gcItemIndex_inner_step((uintptr_t)self, &pnx_callee_eax);
     t1 = pnx_callee_eax;
-    t2 = (*out_ecx);
+    t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)
     {
@@ -43,7 +43,7 @@ L_101d7344:;
     *out_eax = eax;
     *out_ecx = ecx;
     t4 = CTkInspect_fn_100eb490(0u, arg1, out_edx);
-    t5 = (*out_ecx);
+    t5 = (uint32_t)(*out_ecx);
     if (t4 != 0)
     {
         eax = t4;

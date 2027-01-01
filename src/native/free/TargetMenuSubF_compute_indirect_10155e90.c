@@ -5,7 +5,7 @@
 void TargetMenuSubF_compute_indirect(struct o_10155e60_0 *param_1, uintptr_t in_ecx, uintptr_t *out_eax)
 {
     *out_eax = in_ecx;
-    param_1->f_0 = (struct o_n17355 *)c_10335180;
+    param_1->f_0 = (struct o_n18275 *)c_10335180;
     return;
 }
 

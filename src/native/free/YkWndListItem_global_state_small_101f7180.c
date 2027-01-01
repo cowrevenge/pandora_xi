@@ -4,10 +4,10 @@
 
 uint32_t YkWndListItem_global_state_small(uint32_t entry_edx, uintptr_t *out_edx)
 {
-    uint32_t b = ((struct o_106637a8 *)&g_10662e98.f_910)->f_0_1;
-    uintptr_t m = ((struct o_106637dc *)&g_10662e98.a_944[0])->a_0[0].f_0;
+    uint32_t b = g_106637a8.f_0_1;
+    uint32_t m = g_106637dc;
     *out_edx = entry_edx;
-    return ((b != 0u) ? 0xFFFFFFFFu : 0u) & (uint32_t)m;
+    return ((b != 0u) ? 0xFFFFFFFFu : 0u) & m;
     return 0u;
 }
 

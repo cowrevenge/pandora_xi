@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CXiActor_AddLock(struct o_1003b740_v3 *param_1);
+void CXiActor_AddLock(struct o_100833b0_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CXiActor_AddLock(a0) CXiActor_AddLock((struct o_1003b740_v3 *)(uintptr_t)(a0))
+#define CXiActor_AddLock(a0) CXiActor_AddLock((struct o_100833b0_0 *)(uintptr_t)(a0))
 #endif

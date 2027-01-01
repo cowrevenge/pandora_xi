@@ -4,9 +4,9 @@
 
 uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, struct o_10003710_t3 *machine_eax, uint32_t machine_ebx, uintptr_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
     uintptr_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -42,8 +42,8 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             in_ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a828d;
         case 2:
             eax = (uintptr_t)machine_eax;
@@ -52,10 +52,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a8299;
         case 3:
             eax = (uintptr_t)machine_eax;
@@ -64,10 +64,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a82a4;
         case 4:
             eax = (uintptr_t)machine_eax;
@@ -76,10 +76,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a82c8;
         case 5:
             eax = (uintptr_t)machine_eax;
@@ -88,8 +88,8 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             in_ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a82cc;
         case 6:
             eax = (uintptr_t)machine_eax;
@@ -98,10 +98,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a82d2;
         case 7:
             eax = (uintptr_t)machine_eax;
@@ -110,10 +110,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a82e9;
         case 8:
             eax = (uintptr_t)machine_eax;
@@ -122,10 +122,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a8326;
         case 9:
             eax = (uintptr_t)machine_eax;
@@ -134,10 +134,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a832a;
         case 10:
             eax = (uintptr_t)machine_eax;
@@ -146,10 +146,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a8331;
         case 11:
             eax = (uintptr_t)machine_eax;
@@ -158,10 +158,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a8334;
         case 12:
             eax = (uintptr_t)machine_eax;
@@ -170,10 +170,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a8337;
         case 13:
             eax = (uintptr_t)machine_eax;
@@ -182,10 +182,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a833e;
         case 14:
             eax = (uintptr_t)machine_eax;
@@ -194,10 +194,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a8358;
         case 15:
             eax = (uintptr_t)machine_eax;
@@ -206,10 +206,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a836f;
         case 16:
             eax = (uintptr_t)machine_eax;
@@ -218,10 +218,10 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a8386;
         case 17:
             eax = (uintptr_t)machine_eax;
@@ -230,15 +230,14 @@ uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint3
             ebx = machine_ebx;
             esi = in_esi;
             edi = in_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a8394;
         default:
             break;
     }
-E_102a8270:;
     if (((int32_t)arg_0x8) <= ((int32_t)((uint16_t)g_109aaaa8.f_0_4)))
     {
         eax = in_eax;

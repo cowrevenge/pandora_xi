@@ -3,14 +3,13 @@
 #include "YkWndClinkData_dtor_101e57a0.h"
 #include "CTkObject_dtor_10126330.h"
 
-void YkWndClinkData_dtor(struct o_1000d3d0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YkWndClinkData_dtor(struct o_1012ac00_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    void pnx_tail_10126330_101e57a0(void);
-param_1->a_0[0].f_0 = (uintptr_t)c_10333360;
-pnx_tail_10126330_101e57a0();
+    param_1->f_0 = (uintptr_t)c_10333360;
+    CTkObject_dtor();
     return;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndClinkData_dtor(a0, a1, a2, a3) YkWndClinkData_dtor((struct o_1000d3d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define YkWndClinkData_dtor(a0, a1, a2, a3) YkWndClinkData_dtor((struct o_1012ac00_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

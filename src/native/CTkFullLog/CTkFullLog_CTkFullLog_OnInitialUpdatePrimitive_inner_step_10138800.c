@@ -8,8 +8,8 @@
 uint32_t CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step(struct CTkFullLog *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -33,16 +33,16 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (config_get_value(0xb4u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    { pnx_callee_eax = in_eax; t1 = (config_get_value(0xb4u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t2 = (*out_edx);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     t3 = xi_ld32(pnx_sp0 + (-8));
     t4 = CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_inner_step(0u, t1);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    if (xi_ld8(XI_PTR(unsigned char *, t4) + (1)) == 0xbu)
+    if (xi_ld8(XI_PTR(unsigned char *, t4 + 1u)) == 0xbu)
     {
         eax = t4;
         ecx = t5;
@@ -64,10 +64,9 @@ L_10138836: ;
             goto L_1013884c;
         }
         eax = (eax & 0xffffff00u) | loc_8 >> 0x18u;
-        pnx_esp = pnx_sp0_src - 0x18u;
         t7 = CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_inner_step(edi, eax);
         t8 = (*out_edx);
-        if (xi_ld8(XI_PTR(unsigned char *, t7) + (1)) == 1u)
+        if (xi_ld8(XI_PTR(unsigned char *, t7 + 1u)) == 1u)
         {
             eax = t7;
             edx = t8;
@@ -77,22 +76,20 @@ L_10138836: ;
         edx = t8;
 L_1013884c: ;
         *out_ecx = (uint32_t)(uintptr_t)(self);
-        pnx_esp = pnx_sp0_src - 0x18u;
         t9 = CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_inner_step(edi, eax);
         t10 = (*out_ecx);
         t11 = (*out_edx);
-        xi_st16(XI_PTR(unsigned char *, loc_4) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, t9) + (0))));
+        xi_st16(XI_PTR(unsigned char *, loc_4), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, t9))));
         eax = t9;
         edx = t11;
         ebx = ebx + 1u;
         loc_4 = loc_4 + 2u;
 L_10138869: ;
         *out_ecx = (uint32_t)(uintptr_t)(self);
-        pnx_esp = pnx_sp0_src - 0x18u;
         t12 = CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_inner_step(edi + 1u, eax);
         t13 = (*out_ecx);
         t14 = (*out_edx);
-        if (xi_ld8(XI_PTR(unsigned char *, t12) + (1)) != 0xbu)
+        if (xi_ld8(XI_PTR(unsigned char *, t12 + 1u)) != 0xbu)
         {
             eax = t12;
             edx = t14;
@@ -106,16 +103,15 @@ L_10138869: ;
     xi_st8(XI_PTR(unsigned char *, ebx * 2u + (uint32_t)(uintptr_t)(self) + 0x68u), (uint8_t)(0xbu));
     xi_st8(XI_PTR(unsigned char *, ebx * 2u + (uint32_t)(uintptr_t)(self) + 0x69u), (uint8_t)(0xbu));
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t15 = (get_font_by_index(0xfu, out_eax), (*out_eax));
+    t15 = (get_font_by_index(0xfu, &pnx_callee_eax), pnx_callee_eax);
     edx = (uint32_t)(uintptr_t)(self) + 0x80u;
     ebp = t15;
     edi = 0x10333b4cu;
 L_10138899: ;
     ecx = 0u;
 L_1013889b: ;
-    t16 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (0)) + xi_ld8(XI_PTR(unsigned char *, ecx + edi)) * 4u));
-    xi_st32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)(t16));
+    t16 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp)) + xi_ld8(XI_PTR(unsigned char *, ecx + edi)) * 4u));
+    xi_st32(XI_PTR(unsigned char *, edx), (uint32_t)(t16));
     if ((int32_t)(ecx + 1u) < 2)
     {
         ecx = ecx + 1u;

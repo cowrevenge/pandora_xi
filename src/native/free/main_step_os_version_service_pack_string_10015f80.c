@@ -19,25 +19,73 @@ extern uintptr_t os_version_service_pack_string(uint32_t, uintptr_t, uintptr_t, 
 void main_step_os_version_service_pack_string(uintptr_t in_edi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    char cVar1;
-    cVar1 = ((uint32_t)os_version_service_pack_string(-24, 0x0u, 0u, 0u, 4u, 10u, 5u, 0u, in_edi, in_zf, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi));
-    if (cVar1 == '\0')
+    uintptr_t reg_edi = in_edi;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uint32_t t8;
+    *out_ecx = self;
     {
-        *out_eax = (App_SetErrorCode(6u), 0u);
-        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
+        pnx_callee_eax = (*out_eax);
+        t1 = ((uint32_t)os_version_service_pack_string(-24, 0x0u, 0u, 0u, 4u, 0xau, 5u, 0u, reg_edi, in_zf, reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi));
+    }
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (((uint8_t)eax) != 0u)
+    {
+        goto L_10015fa3;
+    }
+    *out_eax = eax;
+    t4 = App_SetErrorCode(6u);
+    eax = t4;
+    {
+        *out_eax = eax & 0xffffff00u;
         return;
     }
-    cVar1 = (os_return_true_indirect(out_eax), (uint32_t)(*out_eax));
-    if (cVar1 == '\0')
+L_10015fa3:;
+    *out_ecx = ecx;
+    *out_edx = edx;
     {
-        *out_eax = (App_SetErrorCode(7u), 0u);
-        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
+        pnx_callee_eax = eax;
+        t5 = (os_return_true_indirect(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
+    eax = t5;
+    ecx = t6;
+    edx = t7;
+    if (((uint8_t)eax) != 0u)
+    {
+        goto L_10015fb9;
+    }
+    *out_eax = eax;
+    t8 = App_SetErrorCode(7u);
+    eax = t8;
+    {
+        *out_eax = eax & 0xffffff00u;
         return;
     }
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
-    return;
+L_10015fb9:;
+    {
+        *out_eax = (eax & 0xffffff00u) | 1u;
+        return;
+    }
 }
 
 #undef os_version_service_pack_string

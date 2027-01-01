@@ -1,63 +1,86 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013d1f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013d1f0 */
+#define XI_TYPED
 #include "CTkItemInfo_draw_name_row_1013d1f0.h"
 #include "BlueMagicSetListMenuSubA_OnDrawPrimitive_shared_step_1015b240.h"
-#include "IsBothHandSkill_1015b1f0.h"
 #include "mojishadow_10129f00.h"
 
-void CTkItemInfo_draw_name_row(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx)
+/* not converted yet: IsBothHandSkill */
+#ifdef XI_JUDGE32
+#include "IsBothHandSkill_1015b1f0.h"
+#define IsBothHandSkill(a0, a1, a2) ((uintptr_t)(uint32_t)(IsBothHandSkill)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
+#else
+extern uintptr_t IsBothHandSkill(uintptr_t, uintptr_t, uintptr_t);
+#endif
+void CTkItemInfo_draw_name_row(struct o_1013d1f0_0 *self, uint32_t arg1, uintptr_t arg_0x8, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebp;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t eax;
+    uintptr_t ebp;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) >= 0)
+    uintptr_t t4;
+    uintptr_t t5;
+    if (((int8_t)((struct o_10001240_v326 *)g_10456a28)->f_18_1) >= 0)
     {
-        eax = (uint32_t)(int16_t)xi_ld16(self + (846));
-        edx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
-        ebp = (uint32_t)(int16_t)xi_ld16(self + (846)) + 3u;
-        esi = (uint8_t)arg_0x8 - 0xau;
+        eax = (uint32_t)((int16_t)self->f_34e);
+        edx = ((struct o_10001240_v326 *)g_10456a28)->f_8_4;
+        ebp = ((uint32_t)((int16_t)self->f_34e)) + 3u;
+        esi = ((uint8_t)((uint32_t)arg_0x8)) - 0xau;
         goto L_1013d22b;
     }
-    eax = (uint32_t)(int16_t)xi_ld16(self + (846));
-    edx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
-    ebp = (uint32_t)(int16_t)xi_ld16(self + (846)) + 3u;
-    esi = (uint8_t)arg_0x8 - 0xau;
-    if (edx == 2u) goto L_1013d234;
-    if (edx == 3u) goto L_1013d234;
-L_1013d22b: ;
-    if (edx != 0u) goto L_1013d234;
-    if ((uint8_t)arg1 >= 3u) goto L_1013d237;
-L_1013d234: ;
-    ebp = eax + 0x33u;
-L_1013d237: ;
+    eax = (uint32_t)((int16_t)self->f_34e);
+    edx = ((struct o_10001240_v326 *)g_10456a28)->f_8_4;
+    ebp = ((uint32_t)((int16_t)self->f_34e)) + 3u;
+    esi = ((uint8_t)((uint32_t)arg_0x8)) - 0xau;
+    if (edx == 2u)
+    {
+        goto L_1013d234;
+    }
+    if (edx == 3u)
+    {
+        goto L_1013d234;
+    }
+L_1013d22b:;
+    if (edx != 0)
+    {
+        goto L_1013d234;
+    }
+    if (((uint8_t)arg1) >= 3u)
+    {
+        goto L_1013d237;
+    }
+L_1013d234:;
+    ebp = ((uint32_t)eax) + 0x33u;
+L_1013d237:;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = IsBothHandSkill(XI_CAST(unsigned char *, xi_ld32(self + (28))), 0u, esi);
+    t1 = IsBothHandSkill((uintptr_t)self->f_1c, 0u, esi);
     t2 = (*out_edx);
-    arg_0x8 = (uint32_t)(t1);
-    if (t1 != 0u)
+    arg_0x8 = t1;
+    if (t1 != 0)
     {
         edx = t2;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        t3 = BlueMagicSetListMenuSubA_OnDrawPrimitive_shared_step(XI_CAST(unsigned char *, xi_ld32(self + (28))), 0u, esi);
-        if ((int32_t)t3 > 0)
+        t3 = BlueMagicSetListMenuSubA_OnDrawPrimitive_shared_step((struct o_1015b240_0 *)self->f_1c, 0u, esi);
+        if (((int32_t)t3) > 0)
         {
             eax = t3;
             t4 = arg_0x8;
-            t5 = (uint8_t)arg1 * 0x10u + (uint32_t)(int16_t)xi_ld16(self + (848)) + 4u;
-            pnx_esp = pnx_sp0_src - 0x10u;
-            (mojishadow(ebp, t5, t4, eax, 0x80808080u, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+            t5 = ((((uint8_t)arg1) * 0x10u) + ((uint32_t)((int16_t)self->f_350))) + 4u;
+            {
+                pnx_callee_eax = reg_eax;
+                ((XI_AT(-40) mojishadow(ebp, t5, t4, eax, 0x80808080u, &pnx_callee_eax, &reg_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+            }
         }
     }
     return;
 }
+
+#undef IsBothHandSkill
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkItemInfo_draw_name_row(a0, a1, a2, a3, a4) (XI_SP(a2) CTkItemInfo_draw_name_row((struct o_1013d1f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

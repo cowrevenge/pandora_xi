@@ -37,15 +37,15 @@ void KO_RectData_RotClamp(struct o_10170b30_0 *arg1, struct o_10170b30_1 *arg2, 
     d6 = xi_fr(pnx_fcw, ((double)((struct o_10170b30_3 *)arg_0x10)->f_1c) - ((double)((struct o_10170b30_3 *)arg_0xc)->f_1c));
     d7 = xi_fr(pnx_fcw, ((double)((struct o_10170b30_3 *)arg_0x10)->f_4) - ((double)((struct o_10170b30_3 *)arg_0xc)->f_4));
     d8 = xi_fr(pnx_fcw, ((double)((struct o_10170b30_3 *)arg_0x10)->f_0) - ((double)((struct o_10170b30_3 *)arg_0xc)->f_0));
-    arg_0xc = (float)((float)d6);
+    arg_0xc = xi_as_u32((float)((float)d6));
     d9 = xi_fr(pnx_fcw, ((double)arg2->f_1c) - ((double)t5->f_1c));
-    arg_0x10 = (float)((float)d9);
-    d10 = (double)((float)xi_fr(pnx_fcw, d8 * ((double)((uint32_t)arg_0x10))));
-    d11 = (double)((float)xi_fr(pnx_fcw, d4 * ((double)((uint32_t)arg_0xc))));
-    d12 = (double)((float)xi_fr(pnx_fcw, d10 - xi_fr(pnx_fcw, d2 * ((double)((uint32_t)arg_0xc)))));
-    d13 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d7 * ((double)((uint32_t)arg_0x10))) - xi_fr(pnx_fcw, d3 * ((double)((uint32_t)arg_0xc)))));
-    d14 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * ((double)((uint32_t)arg_0x10))) - d11));
-    d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * ((double)((uint32_t)arg_0x10))) - d11) * d14) + xi_fr(pnx_fcw, d13 * d13)) + xi_fr(pnx_fcw, d12 * d12));
+    arg_0x10 = xi_as_u32((float)((float)d9));
+    d10 = (double)((float)xi_fr(pnx_fcw, d8 * ((double)xi_as_f32((uint32_t)arg_0x10))));
+    d11 = (double)((float)xi_fr(pnx_fcw, d4 * ((double)xi_as_f32((uint32_t)arg_0xc))));
+    d12 = (double)((float)xi_fr(pnx_fcw, d10 - xi_fr(pnx_fcw, d2 * ((double)xi_as_f32((uint32_t)arg_0xc)))));
+    d13 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d7 * ((double)xi_as_f32((uint32_t)arg_0x10))) - xi_fr(pnx_fcw, d3 * ((double)xi_as_f32((uint32_t)arg_0xc)))));
+    d14 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * ((double)xi_as_f32((uint32_t)arg_0x10))) - d11));
+    d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * ((double)xi_as_f32((uint32_t)arg_0x10))) - d11) * d14) + xi_fr(pnx_fcw, d13 * d13)) + xi_fr(pnx_fcw, d12 * d12));
     if (d15 == ((double)g_103295d8))
     {
         x0 = d15;
@@ -60,10 +60,10 @@ void KO_RectData_RotClamp(struct o_10170b30_0 *arg1, struct o_10170b30_1 *arg2, 
         loc_14_f = d13;
         x0 = d15;
         d16 = xi_fr(pnx_fcw, ((double)g_1032961c) / xi_fr(pnx_fcw, sqrt(x0)));
-        arg_0x10 = (float)((float)d16);
-        x2 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x10)) * loc_10_f);
-        x1 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x10)) * loc_14_f);
-        x0 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x10)) * loc_18_f);
+        arg_0x10 = xi_as_u32((float)((float)d16));
+        x2 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg_0x10)) * loc_10_f);
+        x1 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg_0x10)) * loc_14_f);
+        x0 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg_0x10)) * loc_18_f);
     }
     d17 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x1 * ((double)arg2->f_14)) - xi_fr(pnx_fcw, x2 * ((double)arg2->f_10)));
     arg1->f_24 = (float)((float)d17);

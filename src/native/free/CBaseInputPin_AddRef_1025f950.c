@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseInputPin_AddRef_1025f950.h"
 
-void CBaseInputPin_AddRef(uintptr_t in_edx, uintptr_t arg_0x4)
+void CBaseInputPin_AddRef(uint32_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
     struct o_1000be50_v51 **t1;
@@ -14,4 +14,4 @@ void CBaseInputPin_AddRef(uintptr_t in_edx, uintptr_t arg_0x4)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseInputPin_AddRef(a0, a1, a2) (XI_SP(a1) CBaseInputPin_AddRef((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2)))
+#define CBaseInputPin_AddRef(a0, a1, a2) (XI_SP(a1) CBaseInputPin_AddRef((a0), (uintptr_t)(uintptr_t)(a2)))

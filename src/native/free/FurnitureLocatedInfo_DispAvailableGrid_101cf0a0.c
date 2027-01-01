@@ -20,7 +20,7 @@
 extern uintptr_t FurnitureLocatedInfo_DispAvailableGrid_shared_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FurnitureLocatedInfo_DispAvailableGrid_shared_step(sp, ...) (FurnitureLocatedInfo_DispAvailableGrid_shared_step)(__VA_ARGS__)
 #endif
-uint32_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, struct x_YkFurniture *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, struct x_YkFurniture *arg1, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -28,9 +28,13 @@ uint32_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, struc
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uint32_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     struct o_101cf0a0_6 *ecx;
     uintptr_t edx;
-    uintptr_t loc_c;
+    uint32_t loc_c;
     uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -59,11 +63,17 @@ uint32_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, struc
     }
     ecx = t2;
     edx = t3;
-    t4 = (YkFurniture_GetX((struct o_101ceac0_0 *)ecx, &pnx_callee_eax), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        t4 = (YkFurniture_GetX((struct o_101ceac0_0 *)ecx, &pnx_callee_eax), pnx_callee_eax);
+    }
     return ((uint32_t)t4 & 0xffffff00u) | (self->a_1042[(int32_t)((uint32_t)t4)].f_0 == 4u);
 L_101cf0d3:;
     *out_edx = edx;
-    t5 = (YkFurniture_GetY((struct o_101cead0_0 *)ecx, &pnx_callee_eax), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        t5 = (YkFurniture_GetY((struct o_101cead0_0 *)ecx, &pnx_callee_eax), pnx_callee_eax);
+    }
     t6 = (*out_edx);
     if (t5 != 0)
     {
@@ -76,24 +86,35 @@ L_101cf0d3:;
         loc_c = 1u;
     }
     *out_edx = edx;
-    t7 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)arg1, &pnx_callee_eax), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        t7 = (YkFurniture_GetZSize((struct o_101ceaf0_0 *)arg1, &pnx_callee_eax), pnx_callee_eax);
+    }
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)arg1, &pnx_callee_eax), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        t9 = (YkFurniture_GetXSize((struct o_101ceaf0_0 *)arg1, &pnx_callee_eax), pnx_callee_eax);
+    }
     t10 = (*out_edx);
     *out_edx = t10;
-    t11 = (YkFurniture_GetZ((struct o_101ceae0_0 *)arg1, &pnx_callee_eax), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        t11 = (YkFurniture_GetZ((struct o_101ceae0_0 *)arg1, &pnx_callee_eax), pnx_callee_eax);
+    }
     t12 = ((struct o_101cf0a0_6 *)(*out_ecx));
     t13 = (*out_edx);
     *out_edx = t13;
-    t14 = (YkFurniture_GetX((struct o_101ceac0_0 *)t12, &pnx_callee_eax), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        t14 = (YkFurniture_GetX((struct o_101ceac0_0 *)t12, &pnx_callee_eax), pnx_callee_eax);
+    }
     t15 = (*out_edx);
-    t16 = ((uint32_t)FurnitureLocatedInfo_DispAvailableGrid_shared_step(-32, 0x0u, (uintptr_t)self, t7, loc_c, t11, t7, loc_c, (uintptr_t)self, in_edi, in_esi, t14, t9, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t16 = ((uint32_t)FurnitureLocatedInfo_DispAvailableGrid_shared_step(-32, 0x0u, (uintptr_t)self, t7, loc_c, t11, reg_eax, reg_ebp, (uintptr_t)self, reg_edi, reg_esi, t14, t9, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return t16;
-    return 0u;
 }
 
 #undef FurnitureLocatedInfo_DispAvailableGrid_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FurnitureLocatedInfo_DispAvailableGrid(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) FurnitureLocatedInfo_DispAvailableGrid((struct o_101cf0a0_0 *)(uintptr_t)(a0), (struct x_YkFurniture *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define FurnitureLocatedInfo_DispAvailableGrid(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) FurnitureLocatedInfo_DispAvailableGrid((struct o_101cf0a0_0 *)(uintptr_t)(a0), (struct x_YkFurniture *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

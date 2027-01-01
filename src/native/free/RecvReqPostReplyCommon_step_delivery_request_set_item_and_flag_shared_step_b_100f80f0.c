@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b_100f80f0.h"
 
-uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(uintptr_t arg4, struct o_100f80f0_1 *arg5, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_df)
+uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(struct o_100f80f0_0 *arg4, struct o_100f80f0_1 *arg5, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_df)
 {
     uintptr_t eax;
     uint32_t ebp;
@@ -42,7 +42,7 @@ uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_s
         eax = arg3;
         goto L_100f81da;
     }
-    if (((struct o_100f80f0_0 *)arg4)->f_0 == arg5->f_0)
+    if (arg4->f_0 == arg5->f_0)
     {
         eax = arg5->f_0;
         ebp = 0u;
@@ -52,13 +52,13 @@ uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_s
         eax = arg5->f_0;
         ebp = 1u;
     }
-    ((struct o_100f80f0_0 *)arg4)->f_0 = (uint32_t)eax;
+    arg4->f_0 = (uint32_t)eax;
     esi = (uintptr_t)(&arg5->p_4);
-    edi = arg4 + 4u;
+    edi = (uintptr_t)(&arg4->p_4);
     ecx = 7u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -66,26 +66,26 @@ uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_s
     if (arg5->f_0 != 0u)
     {
         eax = arg5->f_0;
-        ((struct o_100f80f0_0 *)arg4)->f_20 = (uint16_t)arg5->f_20;
+        arg4->f_20 = (uint16_t)arg5->f_20;
         t1 = arg5->f_24;
-        ((struct o_100f80f0_0 *)arg4)->f_24 = t1;
+        arg4->f_24 = t1;
         t2 = arg5->f_28;
-        ((struct o_100f80f0_0 *)arg4)->f_28 = t2;
-        edi = arg4 + 0x2cu;
+        arg4->f_28 = t2;
+        edi = (uintptr_t)(&arg4->f_2c);
         eax = 0u;
         ecx = 7u;
         while (ecx)
         {
-            *((uintptr_t *)edi) = eax;
+            ((struct o_10002780_0 *)edi)->f_0 = eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
         esi = (uintptr_t)(&arg5->f_2c);
-        edi = arg4 + 0x2cu;
+        edi = (uintptr_t)(&arg4->f_2c);
         ecx = 6u;
         while (ecx)
         {
-            *((uintptr_t *)edi) = *((uintptr_t *)esi);
+            ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -93,15 +93,15 @@ uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_s
     }
     else
     {
-        ((struct o_100f80f0_0 *)arg4)->f_20 = (uint16_t)0u;
-        ((struct o_100f80f0_0 *)arg4)->f_24 = 0u;
-        ((struct o_100f80f0_0 *)arg4)->f_28 = 0u;
-        edi = arg4 + 0x2cu;
+        arg4->f_20 = (uint16_t)0u;
+        arg4->f_24 = 0u;
+        arg4->f_28 = 0u;
+        edi = (uintptr_t)(&arg4->f_2c);
         eax = 0u;
         ecx = 7u;
         while (ecx)
         {
-            *((uintptr_t *)edi) = eax;
+            ((struct o_10002780_0 *)edi)->f_0 = eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
@@ -138,8 +138,7 @@ L_100f81b3:;
     goto L_100f81b8;
 L_100f81da:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(a0, a1, a2, a3, a4, a5) RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b((uintptr_t)(uintptr_t)(a0), (struct o_100f80f0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5))
+#define RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(a0, a1, a2, a3, a4, a5) RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b((struct o_100f80f0_0 *)(uintptr_t)(a0), (struct o_100f80f0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5))

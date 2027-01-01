@@ -4,15 +4,15 @@
 
 uintptr_t CTkItemData_compute_indirect(uintptr_t in_eax, struct o_1015bedd_1 *in_edi, uintptr_t in_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
     in_edi->f_14cc = in_esi;
-    *out_ebx = l_8;
-    *out_esi = l_10;
-    *out_edi = l_14;
-    *out_ebp = l_c;
+    *out_ebx = l_8.f_0;
+    *out_esi = l_10.f_0;
+    *out_edi = l_14.f_0;
+    *out_ebp = l_c.f_0;
     return in_eax;
 }
 

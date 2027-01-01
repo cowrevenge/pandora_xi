@@ -1,16 +1,18 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10198390 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10198390.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsChatFilterConfigMenu_fn_10198390_10198390.h"
 #include "FsConfig_setConfigValue_10193830.h"
 
-void FsChatFilterConfigMenu_fn_10198390(uint32_t param_1, uintptr_t in_eax, uintptr_t *out_edx)
+void FsChatFilterConfigMenu_fn_10198390(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    ((XI_AT(-12) FsConfig_setConfigValue(146u, in_eax, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
-    return;
-}
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FsChatFilterConfigMenu_fn_10198390(a0, a1, a2, a3) (XI_SP(a2) FsChatFilterConfigMenu_fn_10198390((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+    (FsConfig_setConfigValue(146u, in_eax, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+      return;
+/* COW_LIFTED END */
+}

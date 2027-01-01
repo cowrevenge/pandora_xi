@@ -6,7 +6,7 @@ void RecvServRes(uint32_t param_1, uintptr_t *out_eax)
 {
     if (param_1 < 0x901)
     {
-        *out_eax = g_10480af0[(int32_t)param_1];
+        *out_eax = g_10480af0.a_0[(int32_t)param_1];
         return;
     }
     *out_eax = 0;

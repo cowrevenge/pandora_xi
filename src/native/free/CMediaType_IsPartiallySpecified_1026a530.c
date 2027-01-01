@@ -4,10 +4,10 @@
 
 void CMediaType_IsPartiallySpecified(struct o_1026a530_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_eax = (uint32_t)(*out_ecx);
+    *out_eax = (*out_ecx);
     *out_ecx = 4u;
     *out_edi = (uintptr_t)(&g_1034a118);
-    *out_esi = (uint32_t)(*out_eax);
+    *out_esi = (*out_eax);
     *out_edx = 0u;
     *out_edx = 0x0u;
     uint32_t iVar1;

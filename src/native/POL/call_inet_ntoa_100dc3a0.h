@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void call_inet_ntoa(uint32_t pnx_entry, uintptr_t arg1);
+uintptr_t call_inet_ntoa(uint32_t pnx_entry, uintptr_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define call_inet_ntoa(a0, a1) call_inet_ntoa(((a0) == 0x100dc3abu ? 1u : 0u), (uintptr_t)(uintptr_t)(a1))
+#define call_inet_ntoa(a0, a1) ((uint32_t)(uintptr_t)call_inet_ntoa(((a0) == 0x100dc3abu ? 1u : 0u), (uintptr_t)(uintptr_t)(a1)))
 #endif

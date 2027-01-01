@@ -15,34 +15,63 @@
 extern uintptr_t word_filter_list_filenames_step_forward_o(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define word_filter_list_filenames_step_forward_o(sp, ...) (word_filter_list_filenames_step_forward_o)(__VA_ARGS__)
 #endif
-void word_filter_list_filenames(struct o_101bd820_0 *param_1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, struct o_101bd820_4 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void word_filter_list_filenames(struct o_101bd820_0 *param_1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
-    uint32_t iVar1;
-    (TextInputFiles_ClearTwoBuffers((struct o_101bcf30_0 *)param_1, 0u), 0u);
-    iVar1 = ((uint32_t)word_filter_list_filenames_step_forward_o(-20, 0x0u, (uintptr_t)in_esi, (uintptr_t)(&g_1037cb24), (uintptr_t)(&in_esi->p_8), (uintptr_t)(&in_esi->p_2718), (uintptr_t)(&in_esi->p_2718), in_ebp, in_ebx, in_edi, (*out_edx), (uintptr_t)in_esi, in_ebp, in_ebx, in_edi, (uintptr_t)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1037cb24), (uintptr_t)(&in_esi->p_8), (uintptr_t)(&in_esi->p_2718)));
-    if (iVar1 != 1)
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    *out_edx = in_edx;
+    TextInputFiles_ClearTwoBuffers((struct o_101bcf30_0 *)param_1, 0u);
+    t1 = (uint32_t)(*out_edx);
+    edx = t1;
+    *out_eax = (uintptr_t)(&param_1->p_2718);
     {
-        *out_eax = 0xffffffff;
+        pnx_callee_eax = (*out_eax);
+        t2 = ((uint32_t)word_filter_list_filenames_step_forward_o(-20, 0x0u, (uintptr_t)param_1, (uintptr_t)(&g_1037cb24), (uintptr_t)(&param_1->p_8), (uintptr_t)(&param_1->p_2718), 0u, reg_ebp, reg_ebx, reg_edi, (uint32_t)(*out_edx), (uint32_t)(*out_esi), reg_ebp, reg_ebx, reg_edi, (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1037cb24), (uintptr_t)(&param_1->p_8), (uintptr_t)(&param_1->p_2718)));
+    }
+    eax = t2;
+    if (eax != 1u)
+    {
+        goto L_101bd873;
+    }
+    param_1->f_5 = (uint8_t)((uint8_t)eax);
+    *out_eax = (uintptr_t)(&param_1->p_2720);
+    {
+        pnx_callee_eax = (*out_eax);
+        t3 = ((uint32_t)word_filter_list_filenames_step_forward_o(-20, 0x0u, (uintptr_t)param_1, (uintptr_t)(&g_1037cb18), (uintptr_t)(&param_1->p_2720), (uintptr_t)(&param_1->p_4e30), 0u, reg_ebp, reg_ebx, reg_edi, (uint32_t)(*out_edx), (uint32_t)(*out_esi), reg_ebp, reg_ebx, reg_edi, (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1037cb18), (uintptr_t)(&param_1->p_2720), (uintptr_t)(&param_1->p_4e30)));
+    }
+    eax = t3;
+    if (eax == 1u)
+    {
+        param_1->f_271c = (uint8_t)((uint8_t)eax);
+    }
+    *out_esi = in_esi;
+    {
+        *out_eax = 1u;
         return;
     }
-    param_1->f_5 = (uint8_t)1;
-    iVar1 = ((uint32_t)word_filter_list_filenames_step_forward_o(-20, 0x0u, (uintptr_t)in_esi, (uintptr_t)(&g_1037cb18), (uintptr_t)(&in_esi->p_2720), (uintptr_t)(&in_esi->p_4e30), (uintptr_t)(&in_esi->p_4e30), in_ebp, in_ebx, in_edi, (uintptr_t)(&in_esi->p_4e30), (uintptr_t)in_esi, in_ebp, in_ebx, in_edi, (uintptr_t)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1037cb18), (uintptr_t)(&in_esi->p_2720), (uintptr_t)(&in_esi->p_4e30)));
-    if (iVar1 == 1)
+L_101bd873:;
+    *out_esi = in_esi;
     {
-        param_1->f_271c = (uint8_t)1;
+        *out_eax = 0xffffffffu;
+        return;
     }
-    *out_eax = 1;
-    return;
 }
 
 #undef word_filter_list_filenames_step_forward_o
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define word_filter_list_filenames(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) word_filter_list_filenames((struct o_101bd820_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_101bd820_4 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define word_filter_list_filenames(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) word_filter_list_filenames((struct o_101bd820_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

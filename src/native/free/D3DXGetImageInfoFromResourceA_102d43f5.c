@@ -17,25 +17,25 @@
 extern void D3DXGetImageInfoFromFileInMemory(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define D3DXGetImageInfoFromFileInMemory(sp, ...) (D3DXGetImageInfoFromFileInMemory)(__VA_ARGS__)
 #endif
-uintptr_t D3DXGetImageInfoFromResourceA(uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t D3DXGetImageInfoFromResourceA(uint32_t arg1, uintptr_t arg2, struct o_102d2840_2 *arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_100ab9a0_2 *)(uintptr_t)(xi_my + (-16)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_n18857 *)(uintptr_t)(xi_my + (-16)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_24;
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    struct o_100ab9a0_2 l_10;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_24;
+    struct o_10010020_4 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_n18857 l_10;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -49,21 +49,21 @@ uintptr_t D3DXGetImageInfoFromResourceA(uint32_t arg1, uintptr_t arg2, uintptr_t
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uintptr_t t5;
-    uintptr_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    struct o_102d2840_1 *t5;
+    struct o_102d43f5_v32 *t6;
+    uintptr_t t7;
+    uintptr_t t8;
     uintptr_t t9;
-    l_4 = in_ebp;
-    l_14 = in_esi;
+    l_4.f_0 = (uint32_t)in_ebp;
+    l_14.f_0 = (uint32_t)in_esi;
     *out_edx = in_edx;
-    (CD3DXResource_ctor((struct o_100ab830_1 *)(&l_10)), 0u);
+    (CD3DXResource_ctor((struct o_100ab880_1 *)(&l_10)), 0u);
     t1 = (*out_edx);
-    l_18 = 0u;
-    l_1c = 1u;
-    l_20 = arg2;
-    l_24 = arg1;
-    t2 = (XI_AT(-40) CD3DXResource_Open(0u, (struct o_100ab830_1 *)(&l_10), 0u, arg1, (uint32_t)arg2, 1u, eax, in_ebp, in_ebx, in_edi, t1, in_esi, (struct o_100ab830_1 *)in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    l_18.f_0 = 0u;
+    l_1c.f_0 = 1u;
+    l_20.f_0 = arg2;
+    l_24.f_0 = arg1;
+    t2 = (XI_AT(-40) CD3DXResource_Open(0u, (struct o_100ab880_1 *)(&l_10), 0u, arg1, (uint32_t)arg2, 1u, eax, in_ebp, in_ebx, in_edi, t1, in_esi, (struct o_100ab880_1 *)in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((int32_t)t2) < 0)
@@ -75,18 +75,18 @@ uintptr_t D3DXGetImageInfoFromResourceA(uint32_t arg1, uintptr_t arg2, uintptr_t
     {
         ecx = t3;
         edx = t4;
-        l_18 = arg3;
+        l_18.f_0 = (uintptr_t)arg3;
         t5 = *(&l_10.f_8);
-        l_1c = t5;
+        l_1c.f_0 = (uintptr_t)t5;
         t6 = *(&l_10.f_4);
-        l_20 = t6;
+        l_20.f_0 = (uintptr_t)t6;
         *out_edx = edx;
-        t7 = (D3DXGetImageInfoFromFileInMemory(-36, t6, t5, arg3, in_ebp, 0u, 0u, in_esi, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
-        t8 = (uint32_t)(*out_edx);
+        t7 = (D3DXGetImageInfoFromFileInMemory(-36, (uintptr_t)t6, (uintptr_t)t5, (uintptr_t)arg3, in_ebp, 0u, 0u, in_esi, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }
-    (CD3DXResource_dtor((uintptr_t *)(&l_10)), 0u);
+    (CD3DXResource_dtor((struct o_10004ed0_0 *)(&l_10)), 0u);
     t9 = (*out_edx);
     *out_edx = t9;
     return eax;
@@ -103,4 +103,4 @@ uintptr_t D3DXGetImageInfoFromResourceA(uint32_t arg1, uintptr_t arg2, uintptr_t
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXGetImageInfoFromResourceA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) D3DXGetImageInfoFromResourceA((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define D3DXGetImageInfoFromResourceA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) D3DXGetImageInfoFromResourceA((a0), (uintptr_t)(uintptr_t)(a1), (struct o_102d2840_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

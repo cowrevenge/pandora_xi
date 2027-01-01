@@ -4,7 +4,7 @@
 
 void CYyMotionQue_SetResource(struct o_1001a850_0 *param_1, uintptr_t param_2)
 {
-    param_1->a_34[0] = param_2;
+    param_1->f_34 = param_2;
     return;
 }
 

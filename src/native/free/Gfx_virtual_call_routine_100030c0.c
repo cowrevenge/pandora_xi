@@ -1,68 +1,68 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100030c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100030c0 */
+#define XI_TYPED
 #include "Gfx_virtual_call_routine_100030c0.h"
 #include "operator_delete_10311bf0.h"
 
-void Gfx_virtual_call_routine(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void Gfx_virtual_call_routine(struct o_100030c0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    struct o_100030c0_v5 **t1;
+    struct o_100030c0_v5 *t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    struct o_100030c0_v5 *t5;
+    uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
-    t1 = xi_ld32(self + (8));
-    xi_st32(self + (0), (uint32_t)(0x1032963cu));
-    if (t1 == 0u)
+    uintptr_t t8;
+    t1 = self->f_8;
+    self->f_0 = (uintptr_t)c_1032963c;
+    if (t1 == 0)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         *out_edx = in_edx;
-        t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(eax));
-        t3 = (*out_ecx);
-        t4 = (*out_edx);
-        xi_st32(self + (8), (uint32_t)(0u));
+        t2 = *((struct o_100030c0_v5 **)eax);
+        XI_CALL_AT(-4, (uintptr_t)t2->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t3 = (uint32_t)(*out_ecx);
+        t4 = (uint32_t)(*out_edx);
+        self->f_8 = 0;
         ecx = t3;
         edx = t4;
     }
-    if (xi_ld32(self + (4)) == 0u)
+    if (self->f_4 == 0)
     {
-        eax = xi_ld32(self + (4));
+        eax = (uintptr_t)self->f_4;
     }
     else
     {
-        eax = xi_ld32(self + (4));
-        *out_eax = eax;
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t6 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
-        t7 = (*out_ecx);
+        eax = (uintptr_t)self->f_4;
+        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
+        *out_edx = (uintptr_t)(*((struct o_100030c0_v5 **)eax));
+        t5 = *((struct o_100030c0_v5 **)eax);
+        t6 = XI_CALL_AT(-4, (uintptr_t)t5->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t7 = (uint32_t)(*out_ecx);
         t8 = (*out_edx);
-        xi_st32(self + (4), (uint32_t)(0u));
+        self->f_4 = 0;
         eax = t6;
         ecx = t7;
         edx = t8;
     }
-    if (xi_ld32(self + (68)) != 0u)
+    if (self->f_44 != 0u)
     {
-        esi = xi_ld32(self + (68));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        *out_eax = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+        esi = self->f_44;
+        (XI_AT(-12) operator_delete(esi, &pnx_callee_eax, out_ecx));
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Gfx_virtual_call_routine(a0, a1, a2, a3, a4, a5) (XI_SP(a2) Gfx_virtual_call_routine((struct o_100030c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

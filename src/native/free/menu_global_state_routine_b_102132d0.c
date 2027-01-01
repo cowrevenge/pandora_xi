@@ -35,7 +35,7 @@ extern void menu_do_doKeydown(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 #else
 extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-uintptr_t menu_global_state_routine_b(uint32_t arg1, struct o_102132d0_1 *arg3, uintptr_t in_ebx, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t menu_global_state_routine_b(uint32_t arg1, struct o_102132d0_1 *arg3, uint32_t in_ebx, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -45,7 +45,7 @@ uintptr_t menu_global_state_routine_b(uint32_t arg1, struct o_102132d0_1 *arg3, 
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
     uint32_t t2;
     uintptr_t t3;
@@ -69,7 +69,7 @@ uintptr_t menu_global_state_routine_b(uint32_t arg1, struct o_102132d0_1 *arg3, 
         edx = t2;
     }
     *out_edx = (uint32_t)edx;
-    ((XI_AT(-12) XiTextInputManager_textInputManagerOn((uintptr_t)g_10662da0, 0, edi, in_esi, out_eax, out_ecx, out_edx)), (*out_eax));
+    ((XI_AT(-12) XiTextInputManager_textInputManagerOn((struct o_101c6870_0 *)g_10662da0, 0, edi, in_esi, out_eax, out_ecx, out_edx)), (*out_eax));
     t3 = (*out_edx);
     arg3->f_10c = 0u;
     if (arg1 == 0u)
@@ -98,12 +98,12 @@ L_10213321:;
             edi = arg3->f_140;
             *out_edx = edx;
             t6 = arg3->f_108;
-            t7 = ((struct o_1006d9c0_v116 *)arg3->f_108)->f_24;
+            t7 = ((struct o_1006d9c0_v114 *)arg3->f_108)->f_24;
             t8 = XiTextInputContext_getString(-20, t7, 1u, 0u, t6, (*out_edx), out_eax, out_edx);
             t9 = (*out_ecx);
             t10 = (*out_edx);
             *out_edx = t10;
-            t11 = ((uint32_t)fn_10312090(edi, t8, 0x20u, t8, (*out_edx), out_edx));
+            t11 = fn_10312090(edi, t8, 0x20u, t8, (*out_edx), out_edx);
             t12 = (uint32_t)(*out_edx);
             eax = t11;
             edx = t12;
@@ -122,4 +122,4 @@ L_10213366:;
 #undef fn_10312090
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_global_state_routine_b(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) menu_global_state_routine_b((a0), (struct o_102132d0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define menu_global_state_routine_b(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) menu_global_state_routine_b((a0), (struct o_102132d0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

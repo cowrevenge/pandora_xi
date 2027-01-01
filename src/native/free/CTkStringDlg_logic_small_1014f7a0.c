@@ -13,7 +13,7 @@ uintptr_t CTkStringDlg_logic_small(struct o_1014f7a0_0 *self, uintptr_t arg1, ui
 {
     uintptr_t eax = 0u;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     if (arg1 == 0)
     {
@@ -23,7 +23,7 @@ uintptr_t CTkStringDlg_logic_small(struct o_1014f7a0_0 *self, uintptr_t arg1, ui
     else
     {
         *out_edx = in_edx;
-        t1 = ((uint32_t)fn_10312090((uintptr_t)(&self->p_d8), arg1, 0x3fu, (uintptr_t)(&self->p_d8), (*out_edx), out_edx));
+        t1 = fn_10312090((uintptr_t)(&self->p_d8), arg1, 0x3fu, (uintptr_t)(&self->p_d8), (*out_edx), out_edx);
         t2 = (uint32_t)(*out_edx);
         self->f_117 = (uint8_t)0u;
         eax = t1;

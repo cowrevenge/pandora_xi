@@ -51,18 +51,18 @@ uint32_t IsArriveItemNo(uintptr_t self, struct o_1015b300_1 *arg1, uint32_t in_e
         esi = (uintptr_t)(&arg1->p_4);
         edi = 0x7fu;
     L_1015b32f:;
-        t10 = ((uint32_t)edx & 0xffff0000u) | ((struct o_1009afe0_v115 *)esi)->f_0;
+        t10 = ((uint32_t)edx & 0xffff0000u) | ((struct o_1009afe0_v116 *)esi)->f_0;
         *out_ecx = ecx;
         *out_edx = t10;
         t11 = (ByteSwap_Swap16(t10, &pnx_callee_eax), pnx_callee_eax);
         t12 = (*out_ecx);
         t13 = (*out_edx);
-        ((struct o_1009afe0_v115 *)esi)->f_0 = (uint16_t)((uint16_t)t11);
+        ((struct o_1009afe0_v116 *)esi)->f_0 = (uint16_t)((uint16_t)t11);
         if (edi != 1u)
         {
             ecx = t12;
             edx = t13;
-            esi = (uintptr_t)((((struct o_1009afe0_v115 *)esi) + (1)));
+            esi = (uintptr_t)((((struct o_1009afe0_v116 *)esi) + (1)));
             edi = edi - 1u;
             goto L_1015b32f;
         }

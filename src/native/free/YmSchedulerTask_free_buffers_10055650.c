@@ -15,19 +15,19 @@
 extern uintptr_t CXiSchStatus_Destructor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CXiSchStatus_Destructor(sp, ...) (CXiSchStatus_Destructor)(__VA_ARGS__)
 #endif
-void YmSchedulerTask_free_buffers(struct o_10018e90_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YmSchedulerTask_free_buffers(struct o_10055650_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     if (self->f_4 == 0)
     {
@@ -38,7 +38,7 @@ void YmSchedulerTask_free_buffers(struct o_10018e90_0 *self, uintptr_t in_edx, u
     {
         eax = self->f_4;
         *out_eax = (XI_AT(-12) operator_delete(eax, out_eax, out_ecx));
-        t1 = (uint32_t)(*out_ecx);
+        t1 = (*out_ecx);
         t2 = (*out_edx);
         ecx = t1;
         edx = t2;
@@ -61,7 +61,7 @@ void YmSchedulerTask_free_buffers(struct o_10018e90_0 *self, uintptr_t in_edx, u
         esi = self->f_0;
         *out_edx = edx;
         t5 = CXiSchStatus_Destructor(-8, esi, eax, (*out_edx), out_eax, out_ecx, out_edx);
-        t6 = (uint32_t)(*out_ecx);
+        t6 = (*out_ecx);
         t7 = (*out_edx);
         *out_eax = (XI_AT(-12) operator_delete(esi, out_eax, out_ecx));
     }
@@ -71,4 +71,4 @@ void YmSchedulerTask_free_buffers(struct o_10018e90_0 *self, uintptr_t in_edx, u
 #undef CXiSchStatus_Destructor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSchedulerTask_free_buffers(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YmSchedulerTask_free_buffers((struct o_10018e90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YmSchedulerTask_free_buffers(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YmSchedulerTask_free_buffers((struct o_10055650_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

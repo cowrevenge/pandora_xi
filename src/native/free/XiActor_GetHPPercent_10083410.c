@@ -8,7 +8,7 @@ uint32_t XiActor_GetHPPercent(struct o_10083410_0 *self)
     if (eax != 0)
     {
         uintptr_t ptr = eax;
-        eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint32_t)((struct o_10083410_v0 *)ptr)->f_ec);
+        eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint32_t)((struct o_10076ff0_v1726 *)ptr)->f_ec);
     }
     else
     {

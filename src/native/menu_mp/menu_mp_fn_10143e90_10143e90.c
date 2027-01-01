@@ -32,13 +32,13 @@ void menu_mp_fn_10143e90(uint32_t pnx_entry, struct o_10143e90_1 *self, uintptr_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -72,12 +72,12 @@ void menu_mp_fn_10143e90(uint32_t pnx_entry, struct o_10143e90_1 *self, uintptr_
             self = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
             in_ebx = l_4;
             *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10143eaa;
         case 2:
             eax = (*out_eax);
@@ -85,12 +85,12 @@ void menu_mp_fn_10143e90(uint32_t pnx_entry, struct o_10143e90_1 *self, uintptr_
             edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
             in_ebx = l_4;
             *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10143eb2;
         case 3:
             eax = (*out_eax);
@@ -98,12 +98,12 @@ void menu_mp_fn_10143e90(uint32_t pnx_entry, struct o_10143e90_1 *self, uintptr_
             edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
             in_ebx = l_4;
             *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10143eb4;
         case 4:
             eax = (*out_eax);
@@ -111,12 +111,12 @@ void menu_mp_fn_10143e90(uint32_t pnx_entry, struct o_10143e90_1 *self, uintptr_
             edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
             in_ebx = l_4;
             *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10143eba;
         case 5:
             eax = (*out_eax);
@@ -124,12 +124,12 @@ void menu_mp_fn_10143e90(uint32_t pnx_entry, struct o_10143e90_1 *self, uintptr_
             edx = (*out_edx);
             self = machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
             in_ebx = l_4;
             *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10143ecb;
         case 6:
             eax = (*out_eax);
@@ -137,12 +137,12 @@ void menu_mp_fn_10143e90(uint32_t pnx_entry, struct o_10143e90_1 *self, uintptr_
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
             in_ebx = l_4;
             *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10143ed1;
         case 7:
             eax = (*out_eax);
@@ -151,12 +151,12 @@ void menu_mp_fn_10143e90(uint32_t pnx_entry, struct o_10143e90_1 *self, uintptr_
             self = machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
             in_ebx = l_4;
             *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10143ed7;
         case 8:
             eax = (*out_eax);
@@ -164,12 +164,12 @@ void menu_mp_fn_10143e90(uint32_t pnx_entry, struct o_10143e90_1 *self, uintptr_
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
             in_ebx = l_4;
             *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10143eed;
         case 9:
             eax = (*out_eax);
@@ -177,12 +177,12 @@ void menu_mp_fn_10143e90(uint32_t pnx_entry, struct o_10143e90_1 *self, uintptr_
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
             in_ebx = l_4;
             *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10143ef4;
         default:
             break;

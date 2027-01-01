@@ -1,27 +1,60 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026dbee.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026dbee */
+#define XI_TYPED
 #include "perror_fragment_wrapper_o_1026dbee.h"
 #include "ntTcpClient_do_perror_fragment_1026d0ea.h"
 #include "perror_fragment_10316dab.h"
 
-void perror_fragment_wrapper_o(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void perror_fragment_wrapper_o(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_af = 0u;
-    uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_of = 0u;
-    uint32_t pnx_callee_pf = 0u;
-    uint32_t pnx_callee_sf = 0u;
-    uint32_t pnx_callee_zf = 0u;
-*out_eax = param_2;
-*out_ecx = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (ntTcpClient_do_perror_fragment(XI_CAST(unsigned char *, (*out_ecx)), param_1 + 0x4034, param_2, 0u, (pnx_sp0_src - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
-      (perror_fragment(0u), 0u);
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_100013c0_t3 l_4;
+#endif
+    uintptr_t pnx_callee_af = 0u;
+    uintptr_t pnx_callee_cf = 0u;
+    uintptr_t pnx_callee_of = 0u;
+    uintptr_t pnx_callee_pf = 0u;
+    uintptr_t pnx_callee_sf = 0u;
+    uintptr_t pnx_callee_zf = 0u;
+    uint32_t reg_ebp = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in_ebp = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uint32_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    l_4.f_0 = in_ebp;
+    t1 = param_2;
+    l_8.f_0 = t1;
+    t2 = (uint32_t)param_1 + 0x4034u;
+    l_c.f_0 = t2;
+    *out_eax = t1;
+    *out_edx = in_edx;
+    t3 = (uint32_t)(XI_AT(-16) ntTcpClient_do_perror_fragment((void *)t2, t2, t1, reg_ebp, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
+    eax = t3;
+    ecx = t4;
+    edx = t5;
+    perror_fragment(0u);
+    reg_ebp = l_4.f_0;
+    return;
 }
+
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define perror_fragment_wrapper_o(a0, a1, a2, a3, a4, a5) (XI_SP(a2) perror_fragment_wrapper_o((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

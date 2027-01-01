@@ -6,10 +6,9 @@
 uint32_t YkWndMessageReply1_OnKeyDown_shared_step(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t ecx;
+    uint32_t ecx;
     uint32_t t1;
-;
+
     if ((XI_GLOBAL(uint32_t, 0x104df908u)) != 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x104df908u));
@@ -23,8 +22,6 @@ L_100f75a0: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     t1 = YkWndMessageReply1_do_do_StartCallbacks_a(XI_CAST(unsigned char *, ecx), arg5, arg6, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, arg4, (pnx_sp0_src - 0x18u));
     return t1;
-    return 0u;
 }

@@ -5,7 +5,7 @@
 uint32_t Cell_global_state_small_b(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t t1;
-    t1 = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_250 - 0x80u;
+    t1 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_250 - 0x80u;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, ((double)((int32_t)t1)) * ((double)g_1032a778)));
     return t1;
     return 0u;

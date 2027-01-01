@@ -28,15 +28,15 @@ void YmElem_fn_10045800(struct x_KzFQuat *arg1, uint32_t in_eax, uintptr_t in_fs
     loc_8 = (uintptr_t)arg1;
     loc_c = (uintptr_t)arg1;
 L_10045827:;
-    if (((double)(*((float *)esi))) != ((double)g_103295d8))
+    if (((double)((struct o_10014390_v713 *)esi)->f_0) != ((double)g_103295d8))
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)esi)), (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx));
-        x0 = (double)(*((float *)esi));
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10014390_v713 *)esi)->f_0, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx));
+        x0 = (double)((struct o_10014390_v713 *)esi)->f_0;
     }
     else
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)esi)), (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx));
-        x0 = (double)(*((float *)esi));
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10014390_v713 *)esi)->f_0, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx));
+        x0 = (double)((struct o_10014390_v713 *)esi)->f_0;
         x0 = (double)g_1032961c;
     }
     d1 = xi_fr(pnx_fcw, ((double)g_1032961c) / x0);
@@ -50,7 +50,7 @@ L_10045827:;
         x0 = (double)g_1032961c;
     }
     eax = 4u;
-    edx = (uintptr_t)((struct o_10001e70_v183 *)ebp);
+    edx = (uintptr_t)((struct o_10001e70_v187 *)ebp);
 L_10045862:;
     d2 = xi_fr(pnx_fcw, x0 * ((double)(*((float *)edx))));
     *((float *)edx) = (float)((float)d2);
@@ -62,9 +62,9 @@ L_10045862:;
     }
     eax = eax - 1u;
     edx = (uintptr_t)(((float *)edx) + (1));
-    *((float *)esi) = (float)((float)x0);
+    ((struct o_10014390_v713 *)esi)->f_0 = (float)((float)x0);
     ebx = 0u;
-    esi = (uintptr_t)((struct o_100283c0_v5 *)loc_8);
+    esi = (uintptr_t)((struct o_100283c0_v7 *)loc_8);
     edi = (uintptr_t)arg1;
     loc_4 = ((float *)edx);
 L_1004587b:;
@@ -72,7 +72,7 @@ L_1004587b:;
     {
         eax = 0u;
         ecx = (uintptr_t)((struct o_10045800_v28 *)edi);
-        edx = (uintptr_t)((struct o_10001e70_v183 *)ebp);
+        edx = (uintptr_t)((struct o_10001e70_v187 *)ebp);
         x1 = (double)((struct o_10045800_v30 *)esi)->f_0;
     L_10045887:;
         if (eax == loc_10)
@@ -106,10 +106,10 @@ L_1004587b:;
     }
     if (((int32_t)(((uint32_t)ecx) + 1u)) < 4)
     {
-        ebp = (uintptr_t)((struct o_10001e70_v183 *)edx);
+        ebp = (uintptr_t)((struct o_10001e70_v187 *)edx);
         loc_10 = ((uint32_t)ecx) + 1u;
         ecx = ((uint32_t)ecx) + 1u;
-        loc_8 = (uintptr_t)((((struct o_100283c0_v5 *)loc_8) + (1)));
+        loc_8 = (uintptr_t)((((struct o_100283c0_v7 *)loc_8) + (1)));
         loc_c = (uint32_t)loc_c + 0x14u;
         goto L_1004581f;
     }

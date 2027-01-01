@@ -6,17 +6,71 @@
 void TargetMenu_LoadMessageBlocksSetA(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    char cVar1;
-    cVar1 = (XI_AT(-16) StringPageLoad(0, 0x2d, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx));
-    if (((cVar1 == '\0') || (cVar1 = (XI_AT(-16) StringPageLoad(8u, 30u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)), cVar1 == '\0')) || (cVar1 = (XI_AT(-16) StringPageLoad(10u, 32u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)), cVar1 == '\0'))
+    uintptr_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in_ebx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    reg_ebx = in_ebx & 0xffffff00u;
+    *out_ecx = self;
+    *out_edx = in_edx;
+    t1 = (XI_AT(-16) StringPageLoad(0u, 0x2du, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (((uint8_t)eax) == 0u)
     {
-        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+        goto L_10153b25;
+    }
+    reg_ebx = in_ebx & 0xffffff00u;
+    *out_eax = eax;
+    *out_ecx = ecx;
+    *out_edx = edx;
+    t4 = (XI_AT(-16) StringPageLoad(8u, 0x1eu, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
+    eax = t4;
+    ecx = t5;
+    edx = t6;
+    if (((uint8_t)eax) == 0u)
+    {
+        goto L_10153b25;
+    }
+    reg_ebx = in_ebx & 0xffffff00u;
+    *out_eax = eax;
+    t7 = (XI_AT(-16) StringPageLoad(0xau, 0x20u, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
+    eax = t7;
+    if (((uint8_t)eax) != 0u)
+    {
+        eax = ((uint32_t)eax & 0xffffff00u) | 1u;
+        goto L_10153b27;
+    }
+    eax = ((uint32_t)eax & 0xffffff00u) | 1u;
+L_10153b25:;
+    eax = (uint32_t)eax & 0xffffff00u;
+L_10153b27:;
+    reg_ebx = in_ebx;
+    {
+        *out_eax = (uint32_t)eax;
         return;
     }
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
-    return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

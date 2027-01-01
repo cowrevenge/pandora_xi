@@ -23,8 +23,8 @@ void ShapeMng_FindShape_wrapper(uintptr_t param_1, uintptr_t *out_eax, uintptr_t
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
-    *out_ecx = (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].f_2a0));
-    *out_eax = ShapeMng_FindShape(-8, (uintptr_t)((struct o_104e1bf8 *)(*out_ecx)), (*out_eax), param_1, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    *out_ecx = (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0));
+    *out_eax = ((uint32_t)ShapeMng_FindShape(-8, (uintptr_t)((struct o_104e1bf8 *)(*out_ecx)), (*out_eax), param_1, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

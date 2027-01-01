@@ -3,7 +3,7 @@
 #include "D3DX_png_get_IHDR_102efdea.h"
 #include "D3DX_png_warning_102ef252.h"
 
-uint32_t D3DX_png_get_IHDR(uint32_t *arg4, uint32_t *arg5, uint32_t *arg6, uint32_t *arg7, uint32_t *arg8, uint32_t *arg9, struct o_102ef28c_0 *arg1, struct o_102efdea_7 *arg2, uint32_t *arg3, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t D3DX_png_get_IHDR(struct o_100013c0_t3 *arg4, uint32_t *arg5, uint32_t *arg6, struct o_100013c0_t3 *arg7, struct o_100013c0_t3 *arg8, struct o_100013c0_t3 *arg9, struct o_102ef28c_0 *arg1, struct o_102efdea_7 *arg2, uint32_t *arg3, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t eax;
@@ -50,7 +50,7 @@ uint32_t D3DX_png_get_IHDR(uint32_t *arg4, uint32_t *arg5, uint32_t *arg6, uint3
     }
     *arg3 = arg2->f_0;
     t1 = arg2->f_4;
-    *arg4 = t1;
+    arg4->f_0 = t1;
     t2 = arg2->f_18;
     *arg5 = t2;
     t3 = arg2->f_19;
@@ -58,17 +58,17 @@ uint32_t D3DX_png_get_IHDR(uint32_t *arg4, uint32_t *arg5, uint32_t *arg6, uint3
     if (arg8 != 0)
     {
         t4 = arg2->f_1a;
-        *arg8 = t4;
+        arg8->f_0 = t4;
     }
     if (arg9 != 0)
     {
         t5 = arg2->f_1b;
-        *arg9 = t5;
+        arg9->f_0 = t5;
     }
     if (arg7 != 0)
     {
         t6 = arg2->f_1c;
-        *arg7 = t6;
+        arg7->f_0 = t6;
     }
     if ((*arg6) != 3u)
     {
@@ -110,4 +110,4 @@ L_102efeb5:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_get_IHDR(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a11) D3DX_png_get_IHDR((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (struct o_102ef28c_0 *)(uintptr_t)(a6), (struct o_102efdea_7 *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define D3DX_png_get_IHDR(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a11) D3DX_png_get_IHDR((struct o_100013c0_t3 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (struct o_100013c0_t3 *)(uintptr_t)(a3), (struct o_100013c0_t3 *)(uintptr_t)(a4), (struct o_100013c0_t3 *)(uintptr_t)(a5), (struct o_102ef28c_0 *)(uintptr_t)(a6), (struct o_102efdea_7 *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

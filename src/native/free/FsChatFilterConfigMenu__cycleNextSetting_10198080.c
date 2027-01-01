@@ -2,24 +2,13 @@
 #define XI_TYPED
 #include "FsChatFilterConfigMenu__cycleNextSetting_10198080.h"
 #include "bitfield_set_bit_value_10193980.h"
+#include "bitset_assign_offset_30_101939d0.h"
+#include "bitset_test_offset_30_101939a0.h"
 #include "config_bit_test_10193960.h"
 
-/* not converted yet: bitset_test_offset_30 */
-#ifdef XI_JUDGE32
-#include "bitset_test_offset_30_101939a0.h"
-#define bitset_test_offset_30(a0, a1, a2, a3) (bitset_test_offset_30)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void bitset_test_offset_30(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: bitset_assign_offset_30 */
-#ifdef XI_JUDGE32
-#include "bitset_assign_offset_30_101939d0.h"
-#define bitset_assign_offset_30(a0, a1, a2, a3, a4) (bitset_assign_offset_30)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void bitset_assign_offset_30(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
 uintptr_t FsChatFilterConfigMenu__cycleNextSetting(struct o_10198080_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     struct o_10067bf0_v13 *ebx;
     uintptr_t ecx;
@@ -36,7 +25,7 @@ uintptr_t FsChatFilterConfigMenu__cycleNextSetting(struct o_10198080_0 *self, ui
     struct o_10067bf0_v13 *t14;
     uint32_t t15;
     uint32_t t16;
-    uint32_t t17;
+    uintptr_t t17;
     uint32_t t18;
     uint32_t t19;
     uint32_t t2;
@@ -60,15 +49,15 @@ uintptr_t FsChatFilterConfigMenu__cycleNextSetting(struct o_10198080_0 *self, ui
     uint32_t t36;
     uintptr_t t37;
     uint32_t t38;
-    uint32_t t39;
+    uintptr_t t39;
     uint32_t t4;
     uint32_t t40;
     uint32_t t41;
     uint32_t t42;
-    uintptr_t t43;
+    uint32_t t43;
     uint32_t t44;
     uint32_t t45;
-    uintptr_t t46;
+    uint32_t t46;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -98,7 +87,7 @@ uintptr_t FsChatFilterConfigMenu__cycleNextSetting(struct o_10198080_0 *self, ui
     return eax;
 L_101980bd:;
     self->a_1c[8] = (uint32_t)(((uint32_t)eax) - 1u);
-    return (uint32_t)(((uint32_t)eax) - 1u);
+    return ((uint32_t)eax) - 1u;
 L_101980c7:;
     if (((uint8_t)((uint32_t)eax)) == 0xbu)
     {
@@ -171,8 +160,11 @@ L_10198137:;
     edx = (in_edx & 0xffffff00u) | t15;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t16 = (bitset_test_offset_30((uint32_t)eax, (uintptr_t)(&self->a_1c[5]), out_eax, out_ecx), (uint32_t)(*out_eax));
-    t17 = (uint32_t)(*out_ecx);
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t16 = (bitset_test_offset_30((uint32_t)eax, (uintptr_t)(&self->a_1c[5]), &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
+    }
+    t17 = (*out_ecx);
     t18 = (uint32_t)(*out_edx);
     if (((uint8_t)t16) == 0u)
     {
@@ -181,7 +173,7 @@ L_10198137:;
     ecx = t17;
     edx = t18;
     t19 = g_10379a28.a_0[(int32_t)edi].f_0;
-    (bitset_assign_offset_30(t19, (uintptr_t)(&self->a_1c[5]), 0u, out_ecx, out_edx), 0u);
+    bitset_assign_offset_30(t19, (uint32_t *)(&self->a_1c[5]), 0u, out_ecx, out_edx);
     t20 = self->a_1c[7];
     t21 = (uint32_t)((int8_t)((struct o_10067bf0_v13 *)arg_0x4)->f_0);
     *out_edx = (uintptr_t)((struct o_10067bf0_v13 *)arg_0x4);
@@ -217,15 +209,18 @@ L_101981d0:;
     t35 = g_10379a28.a_0[(int32_t)edi].f_0;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t36 = (uint32_t)((uint32_t)(bitset_assign_offset_30(t35, (uintptr_t)(&self->a_1c[5]), 1u, out_ecx, out_edx), 0u));
+    t36 = bitset_assign_offset_30(t35, (uint32_t *)(&self->a_1c[5]), 1u, out_ecx, out_edx);
     t37 = (*out_edx);
     *out_edx = t37;
     return t36;
 L_101981eb:;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t38 = (bitset_test_offset_30((uint32_t)eax, (uintptr_t)(&self->a_1c[5]), out_eax, out_ecx), (uint32_t)(*out_eax));
-    t39 = (uint32_t)(*out_ecx);
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t38 = (bitset_test_offset_30((uint32_t)eax, (uintptr_t)(&self->a_1c[5]), &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
+    }
+    t39 = (*out_ecx);
     t40 = (uint32_t)(*out_edx);
     if (((uint8_t)t38) == 0u)
     {
@@ -238,25 +233,22 @@ L_101981eb:;
     t41 = g_10379a28.a_0[(int32_t)edi].f_0;
     *out_eax = (uint32_t)eax;
     *out_edx = t41;
-    t42 = (uint32_t)((uint32_t)(bitset_assign_offset_30(t41, (uintptr_t)(&self->a_1c[5]), 0u, out_ecx, out_edx), 0u));
-    t43 = (*out_edx);
+    t42 = bitset_assign_offset_30(t41, (uint32_t *)(&self->a_1c[5]), 0u, out_ecx, out_edx);
+    t43 = (uint32_t)(*out_edx);
     *out_edx = t43;
     return t42;
 L_10198217:;
     t44 = g_10379a28.a_0[(int32_t)edi].f_0;
     *out_eax = t44;
     *out_edx = (uint32_t)edx;
-    t45 = (uint32_t)((uint32_t)(bitset_assign_offset_30(t44, (uintptr_t)(&self->a_1c[5]), 1u, out_ecx, out_edx), 0u));
-    t46 = (*out_edx);
+    t45 = bitset_assign_offset_30(t44, (uint32_t *)(&self->a_1c[5]), 1u, out_ecx, out_edx);
+    t46 = (uint32_t)(*out_edx);
     eax = t45;
     edx = t46;
 L_1019822c:;
     *out_edx = edx;
     return (uint32_t)eax;
 }
-
-#undef bitset_test_offset_30
-#undef bitset_assign_offset_30
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsChatFilterConfigMenu__cycleNextSetting(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)FsChatFilterConfigMenu__cycleNextSetting((struct o_10198080_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

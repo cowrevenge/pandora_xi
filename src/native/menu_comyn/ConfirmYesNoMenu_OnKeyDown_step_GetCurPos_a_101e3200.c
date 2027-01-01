@@ -10,18 +10,18 @@ void ConfirmYesNoMenu_OnKeyDown_step_GetCurPos_a(void)
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
-    if ((*(&g_10662e98.f_62c)) != 0)
+    if (g_106634c4 != 0)
     {
-        ecx = *(&g_10662e98.f_62c);
+        ecx = g_106634c4;
         t1 = (uint32_t)YkWndList_GetCurPos((struct o_101f7100_0 *)ecx, eax, ecx, edx, &pnx_callee_ecx);
-        if (((struct o_101e3200_v7 *)(*(&g_10662e98.f_62c)))->f_38 == 0)
+        if (((struct o_101e3100_v10 *)g_106634c4)->f_38 == 0)
         {
             goto L_101e323c;
         }
         eax = t1;
-        ecx = *(&g_10662e98.f_62c);
-        edx = ((struct o_101e3200_v7 *)(*(&g_10662e98.f_62c)))->f_38;
-        if (((int32_t)((uint32_t)eax)) >= ((int16_t)((struct o_101e3200_v7 *)ecx)->f_20))
+        ecx = g_106634c4;
+        edx = ((struct o_101e3100_v10 *)g_106634c4)->f_38;
+        if (((int32_t)((uint32_t)eax)) >= ((int16_t)((struct o_101e3100_v10 *)ecx)->f_20))
         {
             goto L_101e323c;
         }
@@ -32,9 +32,9 @@ void ConfirmYesNoMenu_OnKeyDown_step_GetCurPos_a(void)
         eax = (((uint32_t)eax) * 0x54u) + (uint32_t)edx;
         eax = (uintptr_t)((struct o_101e3200_v12 *)eax)->f_48;
     L_101e323e:;
-        if (((struct o_101e3200_v13 *)eax) != 0)
+        if (((struct o_100e3ee0_0 *)eax) != 0)
         {
-            ((struct o_101e3200_v13 *)eax)->f_9 = (uint8_t)(((struct o_101e3200_v13 *)eax)->f_9 | 0x80u);
+            ((struct o_100e3ee0_0 *)eax)->f_9 = (uint8_t)(((struct o_100e3ee0_0 *)eax)->f_9 | 0x80u);
         }
     }
     return;

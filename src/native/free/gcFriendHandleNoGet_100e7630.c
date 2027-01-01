@@ -7,15 +7,15 @@ uint32_t gcFriendHandleNoGet(uintptr_t self, uintptr_t *out_eax, uintptr_t *out_
 {
     uintptr_t pnx_callee_edx = 0u;
     uint32_t ecx = 0u;
-    uintptr_t eax = ((struct o_100e7630_0 *)self)->f_98;
-    uintptr_t edx = ((struct o_100e7630_0 *)self)->f_9c;
+    uintptr_t eax = ((struct o_100e7630_0 *)self)->a_68[12];
+    uintptr_t edx = ((struct o_100e7630_0 *)self)->a_68[13];
     ecx = (uint32_t)((uint32_t)((uint32_t)((uint32_t)(((uint32_t)self & 0xFFFFFF00u) | 0x2Du))));
     *out_eax = eax;
     *out_edx = edx;
     *out_ecx = ecx;
     *out_eax = free_aullshr_103152d0((*out_ecx), eax, edx, &pnx_callee_edx);
-    eax = (uint32_t)(*out_eax);
-    eax = (((uint32_t)eax) & 0xFFFFFF00u) | ((uint8_t)(((uint8_t)((uint32_t)eax)) & 0x3Fu));
+    eax = (*out_eax);
+    eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint8_t)(((uint8_t)eax) & 0x3Fu));
     return (uint32_t)eax;
     return (uint32_t)eax;
 }

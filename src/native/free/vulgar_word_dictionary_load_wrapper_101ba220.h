@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t vulgar_word_dictionary_load_wrapper(uintptr_t in_df, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi);
+uint32_t vulgar_word_dictionary_load_wrapper(uintptr_t in_df, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define vulgar_word_dictionary_load_wrapper(a0, a1, a2, a3, a4) (XI_SP(a4) vulgar_word_dictionary_load_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))
+#define vulgar_word_dictionary_load_wrapper(a0, a1, a2, a3, a4) (XI_SP(a4) vulgar_word_dictionary_load_wrapper((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))
 #endif

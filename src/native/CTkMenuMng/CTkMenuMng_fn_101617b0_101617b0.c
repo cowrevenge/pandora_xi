@@ -4,7 +4,7 @@
 
 uint32_t CTkMenuMng_fn_101617b0(uint32_t arg1, uint32_t in_eax)
 {
-uint32_t ecx;
+    uint32_t ecx;
 
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
     {
@@ -17,5 +17,4 @@ L_101617c0: ;
     return arg1 & 0xffff0000u;
 L_101617d0: ;
     return xi_ld16(XI_PTR(unsigned char *, ecx + (uint16_t)arg1 * 2u + 0x2d638u));
-    return 0u;
 }

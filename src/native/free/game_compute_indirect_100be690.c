@@ -5,7 +5,7 @@
 void game_compute_indirect(struct o_100be690_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uintptr_t)param_1;
-    param_1->f_0 = (uint8_t)0x1e;
+    param_1->a_0[0].f_0_1 = (uint8_t)0x1e;
     param_1->f_1 = (uint8_t)1;
     *out_eax = (uintptr_t)(&param_1->p_2);
     return;

@@ -6,9 +6,9 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(uint32_t pnx
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -49,25 +49,25 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(uint32_t pnx
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             self = machine_esi - 0xe48u;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100f4283;
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             self = machine_esi - 0xe48u;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100f4287;
         case 7:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             self = machine_esi - 0xe48u;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100f4291;
         case 8:
             eax = (*out_eax);
@@ -84,7 +84,6 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(uint32_t pnx
         default:
             break;
     }
-E_100f4250:;
     if ((uint32_t)arg1 > 3u)
     {
         goto L_100f42a9;
@@ -101,7 +100,7 @@ E_100f4259:;
         case 2:
             goto L_100f42a1;
         default:
-            XI_TRAP(0x0f4259u, "switch");
+            XI_TRAP(0u, "switch");
     }
     return 0;
 L_100f4260:;
@@ -159,7 +158,6 @@ L_100f42a9:;
 E_100f42a9:;
     *out_esi = in_esi;
     return 0x15u;
-    return eax;
 }
 
 #undef l_4

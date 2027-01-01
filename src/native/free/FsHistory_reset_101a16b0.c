@@ -1,24 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a16b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a16b0 */
+#define XI_TYPED
 #include "FsHistory_reset_101a16b0.h"
 
-void FsHistory_reset(uint32_t param_1, uint32_t *out_eax)
+void FsHistory_reset(uintptr_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    uint32_t puVar3;
-    xi_st32(XI_PTR(unsigned char *, param_1) + (1560), (uint32_t)(0));
-      puVar1 = param_1;
-      for (iVar2 = 0x25; puVar3 = puVar1 + 4u * (uint32_t)(1), iVar2 != 0; iVar2 = iVar2 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar3) + (0), (uint32_t)(0));
-        puVar1 = puVar3;
-      }
-      xi_st16(XI_PTR(unsigned char *, puVar3) + (0), (uint16_t)(0));
-      xi_st8(XI_PTR(unsigned char *, puVar1) + (6), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (1516), (uint32_t)(0));
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    ((struct o_101a16b0_0 *)param_1)->f_618 = 0u;
+    edi = param_1 + 4u;
+    eax = 0u;
+    ecx = 0x25u;
+    while (ecx)
+    {
+        ((struct o_101a16b0_v3 *)edi)->f_0_4 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    ((struct o_101a16b0_v3 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)eax));
+    ((struct o_101a16b0_v3 *)((uintptr_t)edi + 2u))->f_0_1 = (uint8_t)((uint8_t)((uint8_t)eax));
+    ((struct o_101a16b0_0 *)param_1)->f_5ec = 0u;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsHistory_reset(a0, a1) FsHistory_reset((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

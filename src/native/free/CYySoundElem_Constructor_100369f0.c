@@ -7,33 +7,56 @@
 
 void CYySoundElem_Constructor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
+    uint32_t reg_ebx = 0u;
+    uint32_t in0_eax = (*out_eax);
+    uint32_t in_eax = in0_eax;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in_ebx = 0u;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (CMoElem_Constructor(param_1, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032a930u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (312), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (480), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (448), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (452), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (456), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (460), (uint32_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (444), (uint16_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (408), (uint32_t)(0));
-      *out_eax = YmElem_YmElem_forward_to_YmGenerater_AddRef_v(XI_CAST(struct YmElem *, param_1), 0u, 0u, out_edx);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (412), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (264), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (488), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (489), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (484), (uint32_t)(0x40400000));
-      *out_eax = (YmSoundElem_YmSoundElem_link_into_list(XI_CAST(uint32_t *, param_1)), 0u);
-      xi_st16(XI_PTR(unsigned char *, param_1) + (374), (uint16_t)(0x1ed));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_edx = in_edx;
+    { pnx_callee_eax = in_eax; t1 = (CMoElem_Constructor(param_1, (*out_esi), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax); }
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x1032a930u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x138u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1e0u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1c0u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1c4u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1c8u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1ccu), (uint32_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x1bcu), (uint16_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x198u), (uint32_t)(0u));
+    *out_eax = eax;
+    *out_edx = edx;
+    t3 = YmElem_YmElem_forward_to_YmGenerater_AddRef_v(XI_CAST(struct YmElem *, param_1), (pnx_sp0_src - 0x10u), 0u, out_edx);
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x19cu), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x108u), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x1e8u), (uint8_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1e9u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1e4u), (uint32_t)(0x40400000u));
+    *out_edx = edx;
+    YmSoundElem_YmSoundElem_link_into_list(XI_CAST(uint32_t *, param_1));
+    t5 = (*out_edx);
+    edx = t5;
+    xi_st16(XI_PTR(unsigned char *, param_1 + 0x176u), (uint16_t)(0x1edu));
+    reg_ebx = in_ebx;
+    *out_esi = in_esi;
+    *out_edx = edx;
+    { *out_eax = param_1; return; }
 }

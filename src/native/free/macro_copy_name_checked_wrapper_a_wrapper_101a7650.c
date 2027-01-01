@@ -1,41 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a7650.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a7650 */
+#define XI_TYPED
 #include "macro_copy_name_checked_wrapper_a_wrapper_101a7650.h"
+
+/* not converted yet: macro_copy_name_checked_wrapper_a */
+#ifdef XI_JUDGE32
 #include "macro_copy_name_checked_wrapper_a_101a74a0.h"
-
-uint32_t macro_copy_name_checked_wrapper_a_wrapper(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define macro_copy_name_checked_wrapper_a(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(macro_copy_name_checked_wrapper_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6)))
+#else
+#define macro_copy_name_checked_wrapper_a(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(macro_copy_name_checked_wrapper_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6)))
+#endif
+#else
+extern uintptr_t macro_copy_name_checked_wrapper_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t);
+#define macro_copy_name_checked_wrapper_a(sp, ...) (macro_copy_name_checked_wrapper_a)(__VA_ARGS__)
+#endif
+uintptr_t macro_copy_name_checked_wrapper_a_wrapper(struct o_101a7440_v7 *param1, uint32_t param2, uint32_t eax, void *ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* mov al, byte ptr [esp + 8]; test al, al; je ret */
-    if ((uint8_t)param2 == 0u)
+    XI_ENTER
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uintptr_t v_eax;
+    uint32_t v_edx;
+    uintptr_t t1;
+    uint32_t t2;
+    if (((uint8_t)param2) == 0u)
     {
-        eax = (eax & 0xFFFFFF00u) | (uint8_t)param2;
-        *out_edx = edx;
-        return eax;
+        v_eax = (eax & 0xffffff00u) | ((uint8_t)param2);
+        v_edx = edx;
     }
-
-    /* mov eax, dword ptr [esp + 4]; test eax, eax; je ret */
-    if (param1 == 0u)
+    else
     {
-        eax = param1;
-        *out_edx = edx;
-        return eax;
+        if (param1 == 0)
+        {
+            v_eax = (uintptr_t)param1;
+            v_edx = edx;
+        }
+        else
+        {
+            *out_eax = (uintptr_t)param1;
+            *out_edx = edx;
+            t1 = macro_copy_name_checked_wrapper_a(-8, (uintptr_t)ecx, (uintptr_t)param1, reg_edi, reg_esi, out_ecx, (*out_eax));
+            t2 = (uint32_t)(*out_edx);
+            v_eax = t1;
+            v_edx = t2;
+        }
     }
-
-    /* At the call site the original has eax == param1 and edx unchanged. */
-    *out_eax = param1;
-    *out_edx = edx;
-
-    /* push eax; call 0x101a74a0; pop ecx */
-    *out_eax = (macro_copy_name_checked_wrapper_a(XI_CAST(unsigned char *, (*out_ecx)), param1, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
-
-    /* pop ecx is not compared here, but the original leaves ecx as the return address. */
-    *out_ecx = 0x101a7666u;
-
-    eax = (*out_eax);
-    edx = (*out_edx);
-
-    *out_edx = edx;
-    return eax;
-    return eax;
+    *out_edx = v_edx;
+    return v_eax;
 }
+
+#undef macro_copy_name_checked_wrapper_a
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define macro_copy_name_checked_wrapper_a_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) macro_copy_name_checked_wrapper_a_wrapper((struct o_101a7440_v7 *)(uintptr_t)(a0), (a1), (a2), (void *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

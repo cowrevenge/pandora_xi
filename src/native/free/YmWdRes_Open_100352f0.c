@@ -15,12 +15,12 @@
 extern void Skel_MarkChain(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define Skel_MarkChain(sp, ...) (Skel_MarkChain)(__VA_ARGS__)
 #endif
-void YmWdRes_Open(struct o_100352f0_0 *param_1, uint32_t *in_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YmWdRes_Open(struct o_100352f0_0 *param_1, struct o_100013c0_t3 *in_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     *out_ebx = (uint32_t)(*out_ecx);
-    *out_ecx = g_1047d128;
+    *out_ecx = (uintptr_t)g_1047d128;
     uint16_t uVar1;
     uint32_t uVar2;
     struct o_100352f0_v2 *iVar3;
@@ -31,7 +31,7 @@ void YmWdRes_Open(struct o_100352f0_0 *param_1, uint32_t *in_eax, uintptr_t *out
     {
         if (((int8_t)param_1->f_14[(int32_t)uVar2]) != '\0')
         {
-            (Skel_MarkChain(-16, (uintptr_t)param_1, (uintptr_t)iVar3, (uint32_t)uVar1, uVar2), 0u);
+            (Skel_MarkChain(-32, (uintptr_t)param_1, (uintptr_t)iVar3, (uint32_t)uVar1, uVar2), 0u);
         }
     }
     return;
@@ -40,4 +40,4 @@ void YmWdRes_Open(struct o_100352f0_0 *param_1, uint32_t *in_eax, uintptr_t *out
 #undef Skel_MarkChain
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmWdRes_Open(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YmWdRes_Open((struct o_100352f0_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YmWdRes_Open(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YmWdRes_Open((struct o_100352f0_0 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

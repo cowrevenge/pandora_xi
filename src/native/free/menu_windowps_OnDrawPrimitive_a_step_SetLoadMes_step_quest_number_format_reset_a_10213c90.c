@@ -10,7 +10,7 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
+    uint32_t eax;
     uint32_t ebx;
     uintptr_t ecx;
     uint32_t edi;
@@ -28,22 +28,22 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
     t3 = (*out_edx);
     if (((int32_t)t2) <= 0)
     {
-        eax = t2;
+        eax = (uint32_t)t2;
         edx = t3;
         ebx = (uint32_t)t2;
     }
     else
     {
-        eax = t2;
+        eax = (uint32_t)t2;
         ebx = (uint32_t)t2;
-        edx = (uintptr_t)(&self->a_10[0]);
+        edx = (uintptr_t)(&self->f_10);
         edi = 0x1fu;
     L_10213cb1:;
-        if (((struct o_10213c90_v12 *)edx)->f_0 != 0)
+        if ((*((struct o_10213c90_v15 **)edx)) != 0)
         {
-            ecx = (uintptr_t)((struct o_10213c90_v12 *)edx)->f_0;
-            *out_edx = (uintptr_t)((struct o_10213c90_v12 *)edx);
-            t4 = (quest_number_format_reset((struct o_10212100_0 *)((struct o_10213c90_v15 *)ecx)), (*out_edx));
+            ecx = (uintptr_t)(*((struct o_10213c90_v15 **)edx));
+            *out_edx = (uintptr_t)((struct o_10213c90_v15 **)edx);
+            t4 = (quest_number_format_reset((struct o_10212100_0 *)((struct o_10213c90_v15 *)ecx)), 0u);
             t5 = (*out_edx);
             eax = t4;
             edx = t5;
@@ -66,11 +66,11 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
     if (g_10664530 != 0)
     {
         ecx = (uintptr_t)g_10664530;
-        ((XI_AT(-12) KaHelpMes_ClearHelpMes_wrapper((struct o_102169c0_0 *)((struct o_10211f00_v92 *)ecx), out_eax)), (*out_eax));
+        ((XI_AT(-12) KaHelpMes_ClearHelpMes_wrapper((struct o_102169c0_0 *)((struct o_10211f00_v111 *)ecx), out_eax)), (*out_eax));
     }
     *out_ebx = in_ebx;
     return ebx;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

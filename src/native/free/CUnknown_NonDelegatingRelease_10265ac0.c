@@ -10,7 +10,7 @@ uint32_t CUnknown_NonDelegatingRelease(struct o_10265ac0_0 *arg1, uint32_t in_ed
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    struct o_10009710_1 *t4;
+    struct o_100057d0_v234 *t4;
     uintptr_t t5;
     uint32_t t6;
     *out_edx = in_edx;

@@ -5,32 +5,29 @@
 
 uint32_t CTkPersona_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-    uint32_t ecx = 0u;
-ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
-    const uint8_t b = xi_ld8(XI_PTR(unsigned char *, ecx) + (16));
-    eax = (eax & 0xFFFFFF00u) | (uint32_t)b;
+    uint32_t v_eax;
+    uint32_t v_edx;
+    uint32_t t1;
+    uint32_t t2;
 
-    if (b != 0)
+    if (xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)) == 0u)
     {
-        const uint32_t arg = ecx + 0x14u;
-        const uint32_t callee_self = xi_ld32(XI_PTR(unsigned char *, ecx) + (8));
-
-        *out_eax = arg;
-        *out_ecx = callee_self;
-        *out_edx = edx;
-
-        *out_eax = CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, callee_self), arg, 0u, (pnx_esp - 0x8u), arg, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
-
-        eax = (*out_eax);
-        edx = (*out_edx);
+        v_eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u));
+        v_edx = edx;
     }
-
-    *out_eax = eax;
-    *out_edx = edx;
-    return eax;
-    return eax;
+    else
+    {
+        *out_edx = edx;
+        t1 = CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), reg_edi, reg_esi, (pnx_sp0_src - 0x8u), (uint32_t)(uintptr_t)(self) + 0x14u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx);
+        t2 = (*out_edx);
+        v_eax = t1;
+        v_edx = t2;
+    }
+    *out_edx = v_edx;
+    return v_eax;
 }

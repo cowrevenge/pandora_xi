@@ -4,7 +4,7 @@
 
 void YkWndMapMain_OnRecvRequest_a_reset_member_helper(struct o_101fa410_0 *param_1)
 {
-    param_1->f_10d = (uint8_t)1;
+    param_1->f_10d_1 = (uint8_t)1;
     return;
 }
 

@@ -9,7 +9,7 @@ void MapMarkerListMenu_OnInitialUpdatePrimitive(struct x_KaMenuMagicSel *param_1
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    ((XI_AT(-8) YkWndMapMenu_OnInitialUpdatePrimitive((struct o_1003b4e0_v34 *)param_1, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-8) YkWndMapMenu_OnInitialUpdatePrimitive((struct o_1012e6d0_v172 *)param_1, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     return;
 }
 

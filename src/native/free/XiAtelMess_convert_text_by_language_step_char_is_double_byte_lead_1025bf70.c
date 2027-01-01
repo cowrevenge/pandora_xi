@@ -3,7 +3,7 @@
 #include "XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead_1025bf70.h"
 #include "char_is_double_byte_lead_1011da80.h"
 
-uintptr_t XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead(struct o_1025bf70_0 *arg1, struct o_1025bf70_0 *arg3, uint32_t in_df, uintptr_t in_edx)
+uintptr_t XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead(struct o_1014f080_v35 *arg1, struct o_10078260_15 *arg3, uint32_t in_df, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -51,7 +51,7 @@ L_1025bfa6:;
     ecx = t1 >> 2u;
     while ((uint32_t)ecx)
     {
-        ((struct o_1025bf70_v14 *)edi)->f_0 = ((struct o_1025bf70_v14 *)esi)->f_0;
+        ((struct o_101906a0_v175 *)edi)->f_0 = ((struct o_100e1c30_v228 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -59,7 +59,7 @@ L_1025bfa6:;
     ecx = t1 & 3u;
     while ((uint32_t)ecx)
     {
-        ((struct o_100bdad0_v158 *)edi)->f_0 = (uint8_t)((struct o_100bdad0_v158 *)esi)->f_0;
+        ((struct o_100da5e0_v15 *)edi)->f_0_1 = (uint8_t)((struct o_10104f00_v1251 *)esi)->f_0_1;
         esi = (uint32_t)esi + (in_df ? (-1) : 1u);
         edi = (uint32_t)edi + (in_df ? (-1) : 1u);
         ecx--;
@@ -68,4 +68,4 @@ L_1025bfa6:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a4) XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead((struct o_1025bf70_0 *)(uintptr_t)(a0), (struct o_1025bf70_0 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))))
+#define XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a4) XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead((struct o_1014f080_v35 *)(uintptr_t)(a0), (struct o_10078260_15 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))))

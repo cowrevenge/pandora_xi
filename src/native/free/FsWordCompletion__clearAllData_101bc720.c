@@ -12,7 +12,7 @@ void FsWordCompletion__clearAllData(struct o_101bc720_0 *param_1, uintptr_t *out
     {
         *out_eax = (XI_AT(0) operator_delete((*out_eax), &pnx_callee_eax, &pnx_callee_ecx));
     }
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
     return;
 }
 

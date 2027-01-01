@@ -14,21 +14,21 @@ uint32_t TkCheckExecluseArea(struct o_1015e090_0 *self, uint32_t arg1, uint32_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_1c;
+    struct o_100013c0_t3 l_1c;
     uint32_t l_18;
-    uintptr_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uintptr_t l_4;
+    struct o_10010020_4 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_10010020_4 l_4;
 #endif
     uintptr_t edx;
     uint32_t esi;
@@ -42,14 +42,14 @@ uint32_t TkCheckExecluseArea(struct o_1015e090_0 *self, uint32_t arg1, uint32_t 
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    l_4 = (uintptr_t)self;
-    l_8 = in_ebx;
-    l_c = in_esi;
-    l_10 = in_edi;
+    l_4.f_0 = (uintptr_t)self;
+    l_8.f_0 = in_ebx;
+    l_c.f_0 = in_esi;
+    l_10.f_0 = in_edi;
     *out_edx = in_edx;
-    t1 = (CTkObList_GetHeadPosition((uint32_t *)(&self->p_38), out_eax), (uint32_t)(*out_eax));
+    t1 = (CTkObList_GetHeadPosition((struct o_100013c0_t3 *)(&self->p_38), out_eax), (uint32_t)(*out_eax));
     t2 = (*out_edx);
-    l_4 = t1;
+    l_4.f_0 = t1;
     if (t1 == 0)
     {
         edx = t2;
@@ -65,15 +65,15 @@ uint32_t TkCheckExecluseArea(struct o_1015e090_0 *self, uint32_t arg1, uint32_t 
     loc_c = in_esi;
     loc_10 = in_edi;
 L_1015e0aa:;
-    l_14 = (uintptr_t)(&l_4);
+    l_14.f_0 = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_4);
     t3 = ((uint32_t)CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx));
     t4 = (*out_edx);
-    l_14 = 0x10u;
+    l_14.f_0 = 0x10u;
     l_18 = (uint32_t)(t3 + 4u);
-    l_1c = arg1;
+    l_1c.f_0 = arg1;
     *out_edx = t4;
-    t5 = XI_CALL_AT(-16, (uintptr_t)c_10312980, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)((uint32_t)((uint32_t)(t3 + 4u))), (uintptr_t)0x10u, (uintptr_t)l_10, (uintptr_t)l_c);
+    t5 = XI_CALL_AT(-16, (uintptr_t)c_10312980, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)((uint32_t)((uint32_t)(t3 + 4u))), (uintptr_t)0x10u, (uintptr_t)l_10.f_0, (uintptr_t)l_c.f_0);
     t6 = (*out_edx);
     if (t5 == 0)
     {
@@ -82,18 +82,18 @@ L_1015e0aa:;
         goto L_1015e0dc;
     }
     edx = t6;
-    if (l_4 != 0)
+    if (l_4.f_0 != 0)
     {
-        loc_4 = l_4;
-        loc_8 = l_8;
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_4 = l_4.f_0;
+        loc_8 = l_8.f_0;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         goto L_1015e0aa;
     }
-    loc_4 = l_4;
-    loc_8 = l_8;
-    loc_c = l_c;
-    loc_10 = l_10;
+    loc_4 = l_4.f_0;
+    loc_8 = l_8.f_0;
+    loc_c = l_c.f_0;
+    loc_10 = l_10.f_0;
 L_1015e0d3:;
     *out_ebx = loc_8;
     *out_esi = loc_c;
@@ -101,9 +101,9 @@ L_1015e0d3:;
     *out_edx = edx;
     return 0u;
 L_1015e0dc:;
-    *out_ebx = l_8;
-    *out_esi = l_c;
-    *out_edi = l_10;
+    *out_ebx = l_8.f_0;
+    *out_esi = l_c.f_0;
+    *out_edi = l_10.f_0;
     *out_edx = edx;
     return esi;
     return 0u;

@@ -3,19 +3,19 @@
 #include "nt_thread_close_1026dae6.h"
 #include "perror_fragment_10316dab.h"
 
-void nt_thread_close(void *self, uintptr_t arg1, uint32_t in_ebp, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
+void nt_thread_close(void *self, uintptr_t arg1, uintptr_t in_ebp, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
 #endif
     uint32_t eax;
     uintptr_t ecx;
@@ -32,18 +32,18 @@ void nt_thread_close(void *self, uintptr_t arg1, uint32_t in_ebp, uintptr_t in_e
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    l_4 = in_ebp;
-    l_8 = in_esi;
+    l_4.f_0 = in_ebp;
+    l_8.f_0 = in_esi;
     if (arg1 != 0)
     {
         if (((struct o_1026dae6_1 *)arg1)->f_10 == 0u)
         {
-            l_c = 0u;
+            l_c.f_0 = 0u;
             t1 = ((struct o_1026dae6_1 *)arg1)->f_18;
-            l_10 = t1;
+            l_10.f_0 = t1;
             *out_eax = arg1;
             *out_edx = t1;
-            t2 = XI_CALL_AT(20, (uintptr_t)g_103291c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)t1, (uintptr_t)0u);
+            t2 = XI_CALL_AT(-8, (uintptr_t)g_103291c8, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)0u);
             t3 = (*out_ecx);
             t4 = (*out_edx);
             *out_cf = 0u;
@@ -54,7 +54,7 @@ void nt_thread_close(void *self, uintptr_t arg1, uint32_t in_ebp, uintptr_t in_e
             *out_of = 0u;
             *out_ecx = t3;
             *out_edx = t4;
-            t5 = (perror_fragment(0u), 0u);
+            t5 = (uint32_t)perror_fragment(0u);
             t6 = (*out_ecx);
             t7 = (*out_edx);
             if (t5 != 0u)
@@ -68,10 +68,10 @@ void nt_thread_close(void *self, uintptr_t arg1, uint32_t in_ebp, uintptr_t in_e
                 eax = t5;
                 ecx = t6;
                 edx = t7;
-                l_c = (uintptr_t)(&g_103b0ff8);
+                l_c.f_0 = (uintptr_t)(&g_103b0ff8);
                 *out_eax = eax;
                 *out_edx = edx;
-                t8 = XI_CALL_AT(-8, (uintptr_t)g_103291f0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_103b0ff8));
+                t8 = XI_CALL_AT(-8, (uintptr_t)g_103291f0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)(&g_103b0ff8));
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
                 *out_cf = 0u;
@@ -82,7 +82,7 @@ void nt_thread_close(void *self, uintptr_t arg1, uint32_t in_ebp, uintptr_t in_e
                 *out_of = 0u;
                 *out_ecx = t9;
                 *out_edx = t10;
-                (perror_fragment(0u), 0u);
+                perror_fragment(0u);
                 t11 = (*out_ecx);
                 t12 = (*out_edx);
                 eax = 0u;
@@ -109,7 +109,7 @@ void nt_thread_close(void *self, uintptr_t arg1, uint32_t in_ebp, uintptr_t in_e
     *out_zf = 1u;
     *out_sf = 0u;
     *out_of = 0u;
-    (perror_fragment(0u), 0u);
+    perror_fragment(0u);
     return;
 }
 
@@ -119,4 +119,4 @@ void nt_thread_close(void *self, uintptr_t arg1, uint32_t in_ebp, uintptr_t in_e
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define nt_thread_close(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a5) nt_thread_close((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define nt_thread_close(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a5) nt_thread_close((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

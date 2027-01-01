@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step(uint32_t param1, uint32_t param2);
+uint32_t FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step(uint32_t param1, uint32_t param2);

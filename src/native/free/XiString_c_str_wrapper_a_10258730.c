@@ -22,7 +22,7 @@ uint32_t XiString_c_str_wrapper_a(struct o_10258730_0 *self, uintptr_t arg4, uin
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t t1;
-    t1 = (XiString_c_str((struct o_1018d470_0 *)(&self->f_c), &pnx_callee_eax), pnx_callee_eax);
+    t1 = (XiString_c_str((struct o_1018d470_0 *)(&self->a_0[3]), &pnx_callee_eax), pnx_callee_eax);
     return ((uint32_t)TargetMenuSubB_do_IsTypeOne(-24, arg4, t1, arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx));
 }
 

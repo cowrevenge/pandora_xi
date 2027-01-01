@@ -7,7 +7,7 @@ void file_buffer_release_data(struct o_10257b40_0 *param_1, uintptr_t *out_eax, 
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
+    *out_esi = (*out_ecx);
     if ((param_1->f_0_1 != '\0') && (param_1->f_4 != 0))
     {
         *out_eax = (XI_AT(-12) operator_delete(param_1->f_4, out_eax, &pnx_callee_ecx));

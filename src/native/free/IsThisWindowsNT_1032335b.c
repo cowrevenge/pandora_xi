@@ -5,10 +5,7 @@
 uint32_t IsThisWindowsNT(uint32_t pnx_entry, uint32_t in_ebp, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x9cu;
-uint32_t t1;
-    ;
-;
+    uint32_t t1;
     switch (pnx_entry)
     {
     case 0x1032337fu: in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_1032337f;
@@ -16,21 +13,19 @@ uint32_t t1;
     case 0x1032338du: in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_1032338d;
     default: break;
     }
-E_1032335b:
+
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-152), (uint32_t)(0x94u));
     xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-152))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-152));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x98u);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-152))));   /* kernel32.dll!GetVersionExA */
+    t1 = pnx_gcall_at((pnx_sp0_src - 0x98u), (XI_GLOBAL(uint32_t, 0x103291a8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-152)));
     if (t1 == 0u) goto L_1032338d;
-E_1032337f:
+    E_1032337f: ;
     if (xi_ld32(pnx_sp0 + (-136)) != 2u) goto L_1032338d;
-E_10323388:
+    E_10323388: ;
     xi_st32(pnx_sp0 + (-156), (uint32_t)(1u));
     return 1u;
 L_1032338d: ;
-E_1032338d:
-    return 0u;
+    E_1032338d: ;
     return 0u;
 }

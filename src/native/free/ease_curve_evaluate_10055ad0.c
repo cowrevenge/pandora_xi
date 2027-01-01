@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ease_curve_evaluate_10055ad0.h"
 
-uint32_t ease_curve_evaluate(uint32_t arg2, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t ease_curve_evaluate(uint32_t arg2, uintptr_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -40,7 +40,7 @@ L_10055b06:;
     return 0u;
 L_10055b1b:;
     d4 = (double)arg_0x4;
-    if ((xi_fsw(d4, (double)g_10329a08, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d4, (double)g_10329a08, (*pnx_top), 1u, (uint32_t)in_fswx) & 0x4100u) != 0u)
     {
         x0 = xi_fr(pnx_fcw, ((double)arg_0x4) * ((double)g_10329a08));
         goto L_10055b4f;
@@ -60,4 +60,4 @@ L_10055b78:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ease_curve_evaluate(a0, a1, a2, a3, a4, a5, a6) ease_curve_evaluate((a0), (a1), (a3), (a4), (a5), (a6))
+#define ease_curve_evaluate(a0, a1, a2, a3, a4, a5, a6) ease_curve_evaluate((a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5), (a6))

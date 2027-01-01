@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_png_get_tRNS_102efeee.h"
 
-uint32_t D3DX_png_get_tRNS(uint32_t *arg4, uintptr_t *arg5, uint32_t arg1, struct o_102efeee_3 *arg2, uint32_t *arg3, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t D3DX_png_get_tRNS(struct o_100013c0_t3 *arg4, struct o_10010020_4 *arg5, uint32_t arg1, struct o_102efeee_3 *arg2, struct o_100013c0_t3 *arg3, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t eax;
     uintptr_t edx;
@@ -37,12 +37,12 @@ uint32_t D3DX_png_get_tRNS(uint32_t *arg4, uintptr_t *arg5, uint32_t arg1, struc
                     }
                     else
                     {
-                        *arg5 = (uintptr_t)(&arg2->p_34);
+                        arg5->f_0 = (uintptr_t)(&arg2->p_34);
                         eax = 0x10u;
                     }
                     if (arg3 != 0)
                     {
-                        *arg3 = 0u;
+                        arg3->f_0 = 0u;
                     }
                 }
                 else
@@ -54,12 +54,12 @@ uint32_t D3DX_png_get_tRNS(uint32_t *arg4, uintptr_t *arg5, uint32_t arg1, struc
                     else
                     {
                         t1 = arg2->f_30;
-                        *arg3 = t1;
+                        arg3->f_0 = t1;
                         eax = 0x10u;
                     }
                     if (arg5 != 0)
                     {
-                        *arg5 = (uintptr_t)(&arg2->p_34);
+                        arg5->f_0 = (uintptr_t)(&arg2->p_34);
                     }
                 }
                 if (arg4 == 0)
@@ -69,7 +69,7 @@ uint32_t D3DX_png_get_tRNS(uint32_t *arg4, uintptr_t *arg5, uint32_t arg1, struc
                 else
                 {
                     t2 = arg2->f_16;
-                    *arg4 = t2;
+                    arg4->f_0 = t2;
                     eax = eax | 0x10u;
                     edx = (uintptr_t)arg4;
                 }
@@ -82,4 +82,4 @@ uint32_t D3DX_png_get_tRNS(uint32_t *arg4, uintptr_t *arg5, uint32_t arg1, struc
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_get_tRNS(a0, a1, a2, a3, a4, a5, a6) D3DX_png_get_tRNS((uint32_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (a2), (struct o_102efeee_3 *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a6))
+#define D3DX_png_get_tRNS(a0, a1, a2, a3, a4, a5, a6) D3DX_png_get_tRNS((struct o_100013c0_t3 *)(uintptr_t)(a0), (struct o_10010020_4 *)(uintptr_t)(a1), (a2), (struct o_102efeee_3 *)(uintptr_t)(a3), (struct o_100013c0_t3 *)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a6))

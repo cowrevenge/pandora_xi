@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003b7b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003b7b0 */
+#define XI_TYPED
 #include "CMoAttachments_SetCaster_1003b7b0.h"
 #include "ActorHandle_SetFields_10081530.h"
 #include "XiActorHandle_SetActor_100814f0.h"
@@ -7,34 +7,33 @@
 #include "XiActor_fn_10085500_10085500.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 
-uint32_t CMoAttachments_SetCaster(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_1 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx = in_edx;
-    uint32_t t1;
-    uint32_t t10;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
     uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t *t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (XI_AT(-16) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)self, (*out_edx), out_edx));
     t2 = (*out_edx);
-    if (t1 == arg1)
+    if (t1 == (uintptr_t)arg1)
     {
         eax = t1;
         edx = t2;
@@ -45,10 +44,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t2;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
+        t3 = (XI_AT(-16) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)self, (*out_edx), out_edx));
         t4 = (*out_edx);
-        if (t3 == 0u)
+        if (t3 == 0)
         {
             edx = t4;
         }
@@ -57,22 +55,20 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             eax = t3;
             edx = t4;
             *out_eax = eax;
-            pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
-            *out_edx = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
-            t6 = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (1000))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+            t5 = ((uintptr_t *)(XI_AT(-16) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)self, (*out_edx), out_edx)));
+            *out_edx = *t5;
+            t6 = *t5;
+            XI_CALL_AT(-12, (uintptr_t)((struct o_1003b7b0_v22 *)t6)->f_3e8, 0x12u, (uintptr_t)0u, (uintptr_t)t5, (uintptr_t)0u, 1u, (uintptr_t)self);
             t7 = (*out_edx);
             edx = t7;
         }
-        *out_eax = (XI_GLOBAL(uint32_t, 0x10351d1cu));
+        *out_eax = g_10351d1c;
         *out_edx = edx;
-        t8 = (XI_GLOBAL(uint32_t, 0x10351d1cu));
-        pnx_esp = pnx_sp0_src - 0xcu;
-    t9 = (uint32_t)(uintptr_t)((ActorHandle_SetFields((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), (XI_GLOBAL(uint32_t, 0x10351d18u)), t8), 0u));
+        t8 = g_10351d1c;
+        t9 = (uint32_t)ActorHandle_SetFields((struct o_10081530_0 *)(&self->a_10[1]), g_10351d18, t8);
         t10 = (*out_edx);
-        xi_st32(self + (12), (uint32_t)(arg1));
-        if (arg1 == 0u)
+        self->f_c = (uintptr_t)arg1;
+        if (arg1 == 0)
         {
             eax = t9;
             edx = t10;
@@ -80,19 +76,21 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         else
         {
             edx = t10;
-            if (xi_ld32(XI_PTR(unsigned char *, arg1) + (112)) == 0u)
+            if (arg1->f_70 == 0)
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (112));
+                eax = (uintptr_t)arg1->f_70;
             }
             else
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (112));
+                eax = (uintptr_t)arg1->f_70;
                 *out_eax = eax;
                 *out_edx = edx;
-                pnx_esp = pnx_sp0_src - 0xcu;
-                t11 = (XiActor_fn_10085500(XI_CAST(uint32_t *, arg1), out_eax), (*out_eax));
+                {
+                    pnx_callee_eax = (*out_eax);
+                    t11 = (XiActor_fn_10085500((struct o_10085500_0 *)arg1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+                }
                 t12 = (*out_edx);
-                if ((uint8_t)t11 != 0u)
+                if (((uint8_t)t11) != 0u)
                 {
                     eax = t11;
                     edx = t12;
@@ -100,11 +98,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 else
                 {
                     eax = t11;
-                    t13 = xi_ld32(self + (12));
-                    *out_eax = eax;
+                    t13 = self->f_c;
+                    *out_eax = (uint32_t)eax;
                     *out_edx = t13;
-                    pnx_esp = pnx_sp0_src - 0xcu;
-    t14 = (uint32_t)(uintptr_t)(XiActorHandle_SetActor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), t13, edx, (uint32_t *)(uintptr_t)(out_edx)));
+                    t14 = XiActorHandle_SetActor((struct o_100814f0_0 *)(&self->a_10[1]), (struct o_10014390_v868 *)t13, (*out_edx), out_edx);
                     t15 = (*out_edx);
                     eax = t14;
                     edx = t15;
@@ -112,8 +109,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             }
             *out_eax = eax;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0xcu;
-    t16 = (uint32_t)(uintptr_t)((XiActor_LinkCasterAttachments(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
+            t16 = XiActor_LinkCasterAttachments((struct o_10053a00_2 *)arg1, (struct o_10085d50_1 *)self);
             t17 = (*out_edx);
             eax = t16;
             edx = t17;
@@ -122,3 +118,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoAttachments_SetCaster(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CMoAttachments_SetCaster((struct o_1003b7b0_0 *)(uintptr_t)(a0), (struct o_1003b7b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

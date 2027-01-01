@@ -7,9 +7,8 @@
 uint32_t recv_0x111_roe_activelog(uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -26,10 +25,11 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     eax = 0x104804e0u;
     ecx = arg3 + 4u;
 L_100990ec: ;
-    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
+    xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx))));
     if ((int32_t)(eax + 4u) < (int32_t)0x104805e0u)
     {
         eax = eax + 4u;
@@ -40,7 +40,6 @@ L_100990ec: ;
     t1 = (XI_GLOBAL(uint32_t, 0x104807ecu)) | 2u;
     t2 = (XI_GLOBAL(uint32_t, 0x104807e4u));
     XI_GLOBAL(uint32_t, 0x104807ecu) = (uint32_t)(t1);
-;
     if (t2 == 0u)
     {
         edx = t1;
@@ -50,8 +49,7 @@ L_100990ec: ;
         eax = t2;
         edx = t1;
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
+        pnx_gcall_at((pnx_sp0_src - 0x0u), eax, 0x12u, 0u, ecx, 0u, 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         ecx = t3;
@@ -59,8 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x0u;
-    t5 = (roe_get_timed_record_id(&pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t5 = (roe_get_timed_record_id(&pnx_callee_eax), pnx_callee_eax); }
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if ((uint16_t)t5 == 0u)
@@ -74,8 +71,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t7;
         *out_ecx = ecx;
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t8 = (roe_get_timed_record_id(&pnx_callee_eax), pnx_callee_eax);
+        { pnx_callee_eax = reg_eax; t8 = (roe_get_timed_record_id(&pnx_callee_eax), pnx_callee_eax); }
         t9 = (*out_ecx);
         t10 = (*out_edx);
         if ((uint16_t)t8 == (XI_GLOBAL(uint16_t, 0x10487eecu)))
@@ -90,8 +86,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             edx = t10;
             *out_ecx = ecx;
             *out_edx = edx;
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (recv_0x111_roe_activelog_inner_step(1u), 0u);
+            recv_0x111_roe_activelog_inner_step(1u);
             t11 = (*out_ecx);
             t12 = (*out_edx);
             ecx = t11;
@@ -99,12 +94,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
     }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x0u;
-    t13 = (roe_get_timed_record_id(&pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t13 = (roe_get_timed_record_id(&pnx_callee_eax), pnx_callee_eax); }
     t14 = (*out_edx);
     XI_GLOBAL(uint16_t, 0x10487eecu) = (uint16_t)((uint16_t)t13);
-;
     *out_edx = t14;
     return (t13 & 0xffffff00u) | 1u;
-    return eax;
 }

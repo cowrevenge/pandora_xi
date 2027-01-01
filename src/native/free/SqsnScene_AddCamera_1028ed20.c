@@ -1,46 +1,32 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028ed20 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028ed20.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsnScene_AddCamera_1028ed20.h"
-
-/* not converted yet: sqMemRealloc */
-#ifdef XI_JUDGE32
 #include "sqMemRealloc_10275eb0.h"
-#ifdef XI_STACK
-#define sqMemRealloc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27) ((uintptr_t)(uint32_t)(sqMemRealloc)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27)))
-#else
-#define sqMemRealloc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27) ((uintptr_t)(uint32_t)(sqMemRealloc)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27)))
-#endif
-#else
-extern uintptr_t sqMemRealloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemRealloc(sp, ...) (sqMemRealloc)(__VA_ARGS__)
-#endif
-uint32_t SqsnScene_AddCamera(struct o_1028ed20_0 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax)
+
+uint32_t SqsnScene_AddCamera(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ebp = 0u;
-    uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    uint32_t t1;
-    uintptr_t t2;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t t1;
+    uint32_t t2;
     uint32_t t3;
-    struct o_1028ed20_v28 *t4;
-    t1 = arg1->f_14 + 1u;
-    t2 = (uintptr_t)arg1->f_18;
-    t3 = arg1->f_14;
-    arg1->f_14 = t1;
+    uint32_t t4;
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) + 1u;
+    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
+    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(t1));
     *out_eax = t1 * 0xcu;
-    t4 = ((struct o_1028ed20_v28 *)sqMemRealloc(-28, 0x0u, t2, 0x186u, t1 * 0xcu, (uintptr_t)(&g_103ba694), 0x186u, in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, t2, t1 * 0xcu, (uintptr_t)(&g_103ba694), 0x186u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-    arg1->f_18 = (struct o_n17238 *)t4;
-    t4->a_0[(int32_t)t3].f_0 = arg2;
-    arg1->f_18->a_4[(int32_t)t3].f_0 = arg3;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t4 = sqMemRealloc(0u, XI_CAST(unsigned char *, t2), 0x186u, t1 * 0xcu, 0x103ba694u, 0x186u, in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x1cu), t2, t1 * 0xcu, 0x103ba694u, 0x186u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(t4));
+    xi_st32(XI_PTR(unsigned char *, t3 * 0xcu + t4), (uint32_t)(arg2));
+    xi_st32(XI_PTR(unsigned char *, t3 * 0xcu + xi_ld32(XI_PTR(unsigned char *, arg1) + (24)) + 4u), (uint32_t)(arg3));
     return t3;
     return 0u;
 }
-
-#undef sqMemRealloc
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsnScene_AddCamera(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a9) SqsnScene_AddCamera((struct o_1028ed20_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10)))

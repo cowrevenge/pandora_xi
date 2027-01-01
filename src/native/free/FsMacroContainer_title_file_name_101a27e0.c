@@ -22,36 +22,40 @@ extern uintptr_t TextInputFiles_DatEntryCtor(uintptr_t, uintptr_t, uintptr_t, ui
 extern uintptr_t FsUserData_save(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsUserData_save(sp, ...) (FsUserData_save)(__VA_ARGS__)
 #endif
-void FsMacroContainer_title_file_name(struct o_101a27e0_0 *self, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
+void FsMacroContainer_title_file_name(struct o_101a27e0_0 *self, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_260 (*(uint32_t *)(uintptr_t)(xi_my + (-608)))
-#define l_25c (*(uintptr_t *)(uintptr_t)(xi_my + (-604)))
-#define l_258 (*(uintptr_t *)(uintptr_t)(xi_my + (-600)))
-#define l_254 (*(uint32_t *)(uintptr_t)(xi_my + (-596)))
-#define l_250 (*(uint32_t *)(uintptr_t)(xi_my + (-592)))
-#define l_24c (*(uint32_t *)(uintptr_t)(xi_my + (-588)))
-#define l_248 (*(uint32_t *)(uintptr_t)(xi_my + (-584)))
-#define l_244 (*(uintptr_t *)(uintptr_t)(xi_my + (-580)))
-#define l_240 (*(struct o_n18358 *)(uintptr_t)(xi_my + (-576)))
-#define l_120 (*(struct o_n18358 *)(uintptr_t)(xi_my + (-288)))
+#define l_260 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-608)))
+#define l_25c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-604)))
+#define l_258 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-600)))
+#define l_254 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-596)))
+#define l_250 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-592)))
+#define l_24c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-588)))
+#define l_248 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-584)))
+#define l_244 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-580)))
+#define l_240 (*(struct o_n18374 *)(uintptr_t)(xi_my + (-576)))
+#define l_120 (*(struct o_n18374 *)(uintptr_t)(xi_my + (-288)))
 #else
-    uint32_t l_260;
-    uintptr_t l_25c;
-    uintptr_t l_258;
-    uint32_t l_254;
-    uint32_t l_250;
-    uint32_t l_24c;
-    uint32_t l_248;
-    uintptr_t l_244;
-    struct o_n18358 l_240;
-    struct o_n18358 l_120;
+    struct o_100013c0_t3 l_260;
+    struct o_10010020_4 l_25c;
+    struct o_10010020_4 l_258;
+    struct o_100013c0_t3 l_254;
+    struct o_100013c0_t3 l_250;
+    struct o_100013c0_t3 l_24c;
+    struct o_100013c0_t3 l_248;
+    struct o_10010020_4 l_244;
+    struct o_n18374 l_240;
+    struct o_n18374 l_120;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uint32_t t1;
     uintptr_t t10;
     uintptr_t t2;
@@ -62,38 +66,44 @@ void FsMacroContainer_title_file_name(struct o_101a27e0_0 *self, uint32_t in_af,
     uint32_t t7;
     uintptr_t t8;
     uint32_t t9;
-    l_244 = in_esi;
-    l_248 = 1u;
-    l_24c = 0u;
-    l_250 = 0u;
-    l_254 = 0x140u;
-    l_258 = (uintptr_t)(&self->p_1dc6);
-    l_25c = (uintptr_t)(&g_1037aa38);
-    l_260 = 1u;
+    l_244.f_0 = in_esi;
+    l_248.f_0 = 1u;
+    l_24c.f_0 = 0u;
+    l_250.f_0 = 0u;
+    l_254.f_0 = 0x140u;
+    l_258.f_0 = (uintptr_t)(&self->p_1dc6);
+    l_25c.f_0 = (uintptr_t)(&g_1037aa38);
+    l_260.f_0 = 1u;
     *out_eax = (uintptr_t)(&self->p_1dc6);
     *out_edx = in_edx;
     t1 = ((uint32_t)TextInputFiles_DatEntryCtor((uintptr_t)(&l_120), 0x140u, 0u, 0u, 1u, 1u, (uintptr_t)(&g_1037aa38), (uintptr_t)(&self->p_1dc6), out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = ((uint32_t)FsUserData_save(-584, 0x0u, (uintptr_t)(&l_120), in_af, in_cf, in_df, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    {
+        pnx_callee_eax = (*out_eax);
+        t3 = ((uint32_t)FsUserData_save(-584, 0x0u, (uintptr_t)(&l_120), in_af, in_cf, in_df, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     t4 = (*out_edx);
-    l_248 = 1u;
-    l_24c = 0u;
-    l_250 = 0u;
-    l_254 = 0x140u;
-    l_258 = (uintptr_t)(&self->p_1f06);
-    l_25c = (uintptr_t)(&g_1037aa2c);
-    l_260 = 1u;
+    l_248.f_0 = 1u;
+    l_24c.f_0 = 0u;
+    l_250.f_0 = 0u;
+    l_254.f_0 = 0x140u;
+    l_258.f_0 = (uintptr_t)(&self->p_1f06);
+    l_25c.f_0 = (uintptr_t)(&g_1037aa2c);
+    l_260.f_0 = 1u;
     *out_edx = t4;
     t5 = ((uint32_t)TextInputFiles_DatEntryCtor((uintptr_t)(&l_240), 0x140u, 0u, 0u, 1u, 1u, (uintptr_t)(&g_1037aa2c), (uintptr_t)(&self->p_1f06), out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = ((uint32_t)FsUserData_save(-584, 0x0u, (uintptr_t)(&l_240), in_af, in_cf, in_df, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    {
+        pnx_callee_eax = (*out_eax);
+        t7 = ((uint32_t)FsUserData_save(-584, 0x0u, (uintptr_t)(&l_240), in_af, in_cf, in_df, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = (FsUserData_dtor((uintptr_t *)(&l_240)), 0u);
+    t9 = (uint32_t)FsUserData_dtor((struct o_10002780_0 *)(&l_240));
     t10 = (*out_edx);
-    (FsUserData_dtor((uintptr_t *)(&l_120)), 0u);
+    FsUserData_dtor((struct o_10002780_0 *)(&l_120));
     return;
 }
 
@@ -111,4 +121,4 @@ void FsMacroContainer_title_file_name(struct o_101a27e0_0 *self, uint32_t in_af,
 #undef l_260
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroContainer_title_file_name(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a12) FsMacroContainer_title_file_name((struct o_101a27e0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define FsMacroContainer_title_file_name(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a12) FsMacroContainer_title_file_name((struct o_101a27e0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

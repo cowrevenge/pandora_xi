@@ -8,7 +8,7 @@ void forward_to_atexit_with_DmsgText_CallFreeData_on_static_object_a_stub(uintpt
 {
     XI_ENTER
     *out_eax = (construct_static_rect_clear_stub((uint32_t)(*out_eax), (uint32_t)(*out_edx)), 0u);
-    (XI_AT(0) atexit_with_DmsgText_CallFreeData_on_static_object_a((uint32_t)(*out_ecx), (uint32_t)(*out_eax), out_edx));
+    (XI_AT(0) atexit_with_DmsgText_CallFreeData_on_static_object_a((*out_ecx), (uint32_t)(*out_eax), out_edx));
     return;
     return;
 }

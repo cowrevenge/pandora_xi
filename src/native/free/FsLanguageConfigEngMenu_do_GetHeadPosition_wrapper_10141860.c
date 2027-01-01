@@ -14,7 +14,7 @@
 extern uintptr_t FsLanguageConfigEngMenu_do_GetHeadPosition(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsLanguageConfigEngMenu_do_GetHeadPosition(sp, ...) (FsLanguageConfigEngMenu_do_GetHeadPosition)(__VA_ARGS__)
 #endif
-void FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper(struct o_100030c0_v14 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper(struct o_100030c0_v5 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -26,7 +26,7 @@ void FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper(struct o_100030c0_v14 *p
         *out_eax = 0;
         return;
     }
-    uVar1 = FsLanguageConfigEngMenu_do_GetHeadPosition(-8, (uintptr_t)((struct o_10141860_3 *)(*out_ecx)), 5u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    uVar1 = FsLanguageConfigEngMenu_do_GetHeadPosition(-8, (uintptr_t)((struct o_1012b4b0_v657 *)(*out_ecx)), 5u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     *out_eax = uVar1;
     return;
 }
@@ -34,4 +34,4 @@ void FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper(struct o_100030c0_v14 *p
 #undef FsLanguageConfigEngMenu_do_GetHeadPosition
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper(a0, a1, a2, a3, a4) (XI_SP(a1) FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper((struct o_100030c0_v14 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper(a0, a1, a2, a3, a4) (XI_SP(a1) FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

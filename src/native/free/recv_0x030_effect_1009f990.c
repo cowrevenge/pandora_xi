@@ -1,34 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009f990.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1009f990 */
+#define XI_TYPED
 #include "recv_0x030_effect_1009f990.h"
-#include "RecvEffect_1009f430.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-uint32_t recv_0x030_effect(uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: RecvEffect */
+#ifdef XI_JUDGE32
+#include "RecvEffect_1009f430.h"
+#ifdef XI_STACK
+#define RecvEffect(sp, a0, a1, a2, a3, a4, a6, a7) (RecvEffect)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#else
+#define RecvEffect(sp, a0, a1, a2, a3, a4, a6, a7) (RecvEffect)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#endif
+#else
+extern void RecvEffect(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define RecvEffect(sp, ...) (RecvEffect)(__VA_ARGS__)
+#endif
+uintptr_t recv_0x030_effect(struct o_1009f990_0 *arg3, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    t1 = xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
+    uintptr_t t8;
+    uintptr_t t9;
+    t1 = arg3->f_8;
     *out_ecx = t1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (spell_id_is_valid(t1, &pnx_callee_eax), pnx_callee_eax);
+    {
+        pnx_callee_eax = in_eax;
+        t2 = (spell_id_is_valid(t1, &pnx_callee_eax), pnx_callee_eax);
+    }
     t3 = (*out_ecx);
-    t4 = (*out_edx);
-    if ((uint8_t)t2 != 0u)
+    t4 = (uint32_t)(*out_edx);
+    if (((uint8_t)t2) != 0u)
     {
         eax = t2;
         ecx = t3;
@@ -37,42 +49,48 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t2;
     edx = t4;
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     return eax;
-L_1009f9aa: ;
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + ecx * 4u)) != 0u)
+L_1009f9aa:;
+    if (g_10480af0.a_0[(int32_t)((uint32_t)ecx)] != 0)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + ecx * 4u));
-        if (xi_ld32(XI_PTR(unsigned char *, ecx) + (120)) != xi_ld32(XI_PTR(unsigned char *, arg3) + (4)))
+        ecx = g_10480af0.a_0[(int32_t)((uint32_t)ecx)];
+        if (((struct o_10077cf0_v12 *)ecx)->f_78 != arg3->f_4)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
-            edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (120));
+            eax = arg3->f_4;
+            edx = ((struct o_10077cf0_v12 *)ecx)->f_78;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
-            edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (120));
-            t5 = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (14));
-            t6 = (t5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (12));
-            t7 = (t6 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (10));
-            pnx_esp = pnx_sp0_src - 0x4u;
-            (RecvEffect(XI_CAST(unsigned char *, ecx), t5, eax, t7, t6, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-            t8 = (*out_edx);
-            if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg3) + (8)) * 4u))) + (288)) >> 1u & 1u)
+            eax = arg3->f_4;
+            edx = ((struct o_10077cf0_v12 *)ecx)->f_78;
+            t5 = ((uint32_t)edx & 0xffff0000u) | arg3->f_e;
+            t6 = (t5 & 0xffffff00u) | arg3->f_c;
+            t7 = (t6 & 0xffff0000u) | arg3->f_a;
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg3) + (8)) * 4u));
+                *out_edx = t7;
+                RecvEffect(-24, ecx, t5, eax, t7, t6, out_ecx, out_edx);
+            }
+            t8 = (*out_edx);
+            if (((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[arg3->f_8])->f_120_4 >> 1u) & 1u)
+            {
+                eax = g_10480af0.a_0[arg3->f_8];
                 edx = t8;
             }
             else
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg3) + (8)) * 4u));
-                t9 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (13));
-                xi_st32(XI_PTR(unsigned char *, eax) + (364), (uint32_t)(t9));
+                eax = g_10480af0.a_0[arg3->f_8];
+                t9 = (uint32_t)((int8_t)arg3->f_d);
+                ((struct o_10077cf0_v12 *)eax)->f_16c = t9;
                 edx = t9;
             }
         }
     }
     *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
+
+#undef RecvEffect
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x030_effect(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) recv_0x030_effect((struct o_1009f990_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

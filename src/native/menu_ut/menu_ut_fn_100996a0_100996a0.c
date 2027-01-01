@@ -3,7 +3,7 @@
 #include "menu_ut_fn_100996a0_100996a0.h"
 #include "send_0x116_unity_menu_100fd5e0.h"
 
-uint32_t menu_ut_fn_100996a0(uintptr_t self, uint32_t arg1)
+uintptr_t menu_ut_fn_100996a0(uintptr_t self, uint32_t arg1)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -35,4 +35,4 @@ L_100996db:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_ut_fn_100996a0(a0, a1, a2) menu_ut_fn_100996a0((uintptr_t)(uintptr_t)(a0), (a1))
+#define menu_ut_fn_100996a0(a0, a1, a2) ((uint32_t)(uintptr_t)menu_ut_fn_100996a0((uintptr_t)(uintptr_t)(a0), (a1)))

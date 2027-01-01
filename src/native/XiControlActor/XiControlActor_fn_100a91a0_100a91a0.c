@@ -10,16 +10,16 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
@@ -37,10 +37,10 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
             in_edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100a91ab;
         case 2:
             eax = (*out_eax);
@@ -48,10 +48,10 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100a91b4;
         case 3:
             eax = (*out_eax);
@@ -59,10 +59,10 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100a91bb;
         case 4:
             eax = (*out_eax);
@@ -70,10 +70,10 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100a91bd;
         case 5:
             eax = (*out_eax);
@@ -81,10 +81,10 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100a91c4;
         case 6:
             eax = (*out_eax);
@@ -92,10 +92,10 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100a91cd;
         case 7:
             eax = (*out_eax);
@@ -103,10 +103,10 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100a91d1;
         case 8:
             eax = (*out_eax);
@@ -114,10 +114,10 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100a91d5;
         case 9:
             eax = (*out_eax);
@@ -125,10 +125,10 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100a91df;
         case 10:
             eax = (*out_eax);
@@ -136,10 +136,10 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100a91e6;
         case 11:
             eax = (*out_eax);
@@ -147,15 +147,14 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
             edx = (*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100a91e9;
         default:
             break;
     }
-E_100a91a0:;
     if (self->f_20 == 0)
     {
         eax = in_eax;
@@ -167,7 +166,7 @@ E_100a91a0:;
     E_100a91ab:;
         *out_eax = in_eax;
         *out_edx = in_edx;
-        t1 = (uintptr_t)CXiSchStatus_GetCasterAtelBuf(((struct o_100a8fb0_v270 *)ecx), edx, out_edx);
+        t1 = (uintptr_t)CXiSchStatus_GetCasterAtelBuf(((struct o_100a8fb0_v268 *)ecx), (*out_edx), out_edx);
         t2 = (*out_edx);
         if (t1 == 0)
         {
@@ -179,7 +178,7 @@ E_100a91a0:;
             edx = t2;
         E_100a91b4:;
             *out_edx = edx;
-            (XiAtelBuff_SubLockStatus((struct o_100a4140_0 *)eax, eax), 0u);
+            XiAtelBuff_SubLockStatus((struct o_100a4140_0 *)eax, eax);
             t3 = (*out_edx);
             edx = t3;
         }
@@ -191,13 +190,13 @@ E_100a91a0:;
         {
             ecx = (uintptr_t)self->f_20;
         E_100a91cd:;
-            eax = (uint32_t)((int16_t)((uintptr_t)self->f_24_2));
+            eax = (uint32_t)((int16_t)self->f_24_2);
         }
         else
         {
             ecx = (uintptr_t)self->f_20;
         E_100a91c4:;
-            eax = (uint32_t)((int16_t)((struct o_1018c890_v1 *)((struct o_100a8fb0_v270 *)ecx)->f_c)->f_1e);
+            eax = (uint32_t)((int16_t)((struct o_1018c890_v1 *)((struct o_100a8fb0_v268 *)ecx)->f_c)->f_1e);
         }
     E_100a91d1:;
         if (((int32_t)esi) >= ((int32_t)eax))
@@ -207,7 +206,7 @@ E_100a91a0:;
     E_100a91d5:;
         *out_eax = eax;
         *out_edx = edx;
-        t4 = (uintptr_t)CXiSchStatus_GetTargetAtelBuf(0u, (struct o_1018c8c0_1 *)((struct o_100a8fb0_v420 *)ecx), esi, eax, (uintptr_t)((struct o_100a8fb0_v420 *)ecx), out_edx, &pnx_callee_esi);
+        t4 = (uintptr_t)CXiSchStatus_GetTargetAtelBuf(0u, (struct o_1018c8c0_1 *)((struct o_100a8fb0_v426 *)ecx), esi, (*out_eax), (uintptr_t)((struct o_100a8fb0_v426 *)ecx), out_edx, &pnx_callee_esi);
         t5 = (*out_edx);
         if (t4 == 0)
         {
@@ -219,7 +218,7 @@ E_100a91a0:;
             edx = t5;
         E_100a91df:;
             *out_edx = edx;
-            (XiAtelBuff_SubLockStatus((struct o_100a4140_0 *)eax, eax), 0u);
+            XiAtelBuff_SubLockStatus((struct o_100a4140_0 *)eax, eax);
             t6 = (*out_edx);
             edx = t6;
         }
@@ -231,13 +230,12 @@ L_100a91e9:;
 E_100a91e9:;
     *out_eax = eax;
     *out_edx = edx;
-    t7 = (ActorHandle_Destructor(&self->f_14), 0u);
+    t7 = ActorHandle_Destructor((struct o_10002780_0 *)(&self->a_0[1].f_4));
     t8 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t8;
-    ActorHandle_Destructor(&self->f_8);
-    return;
+    *out_eax = ActorHandle_Destructor((struct o_10002780_0 *)(&self->a_0[0].f_8));
     return;
 }
 

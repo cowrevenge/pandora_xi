@@ -6,15 +6,15 @@
 void YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t *piVar1;
-    if (((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0 == 0)
+    struct o_10004ed0_0 *piVar1;
+    if (g_106643a8 == 0)
     {
-        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
+        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
     YkPartyListBase_GetPartyInfo(&pnx_callee_eax);
-    piVar1 = ((uintptr_t *)pnx_callee_eax);
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)((*piVar1) != 0)) & 0xffu));
+    piVar1 = ((struct o_10004ed0_0 *)pnx_callee_eax);
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(piVar1->f_0 != 0)) & 0xffu));
     return;
 }
 

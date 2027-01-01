@@ -15,7 +15,7 @@ uintptr_t MenuPanels_TestBit_wrapper_inner_step(void)
         return 0u;
     }
     return eax + 0x2CF4Bu;
-    return eax;
+    return (uintptr_t)((struct x_menu_conf1 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

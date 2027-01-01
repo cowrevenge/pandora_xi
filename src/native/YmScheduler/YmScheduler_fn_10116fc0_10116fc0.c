@@ -7,18 +7,18 @@ uintptr_t YmScheduler_fn_10116fc0(struct o_10056270_0 *self, uint32_t eax, uint3
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_4;
+    struct o_10004ed0_0 l_4;
 #endif
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t local = (uintptr_t)(&self->p_30);
-    uintptr_t *ptr = &l_4;
-    l_4 = local;
+    struct o_10004ed0_0 *ptr = &l_4;
+    l_4.f_0 = local;
     *out_eax = (uintptr_t)ptr;
     *out_ecx = (uintptr_t)(&g_10621838);
     *out_eax = ((XI_AT(-12) CTkMenuMng_CTkMenuMng_layout_remove((struct o_1015dfd0_0 *)((struct o_10621838 *)(*out_ecx)), ptr, 0u, out_eax, out_ecx, &pnx_callee_edx)), (*out_eax));
-    *out_ecx = l_4;
+    *out_ecx = l_4.f_0;
     return (*out_eax);
     return 0u;
 }

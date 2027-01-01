@@ -13,11 +13,11 @@ void SqgxContext_StoreVec14(struct o_101cdf30_0 *arg1)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_101d5140_v275 *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_1006bb60_0 *)(uintptr_t)(xi_my + (-12)))
 #else
-    uintptr_t l_10;
-    struct o_101d5140_v275 l_c;
+    struct o_10010020_4 l_10;
+    struct o_1006bb60_0 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t t1;
@@ -26,10 +26,10 @@ void SqgxContext_StoreVec14(struct o_101cdf30_0 *arg1)
     t1 = arg1->f_14;
     l_c.f_0 = t1;
     t2 = arg1->f_18;
-    *((uint32_t *)&l_c.p_4) = t2;
+    ((struct o_100013c0_t3 *)&l_c.p_4)->f_0 = t2;
     t3 = arg1->f_1c;
-    *((uint32_t *)&l_c.p_8) = t3;
-    l_10 = (uintptr_t)(&l_c);
+    ((struct o_100013c0_t3 *)&l_c.p_8)->f_0 = t3;
+    l_10.f_0 = (uintptr_t)(&l_c);
     SqgxContext_StoreEntryVec((uintptr_t)(&l_c), &pnx_callee_eax);
     return;
 }

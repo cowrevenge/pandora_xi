@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e68a0 */
 #define XI_TYPED
 #include "menu_do_GetCurData_101e68a0.h"
+#include "YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet_101e4ca0.h"
 #include "linkshell_slot_list_contains_101e4ce0.h"
 
-/* not converted yet: YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet */
-#ifdef XI_JUDGE32
-#include "YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet_101e4ca0.h"
-#ifdef XI_STACK
-#define YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(sp, a0, a1, a2, a4, ...) ((uintptr_t)(uint32_t)(YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet)((struct YkWndClinkList *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(sp, a0, a1, a2, a4, ...) ((uintptr_t)(uint32_t)(YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet)((struct YkWndClinkList *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, ...);
-#define YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(sp, ...) (YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet)(__VA_ARGS__)
-#endif
 /* not converted yet: YkWndSearchList_GetCurData */
 #ifdef XI_JUDGE32
 #include "YkWndSearchList_GetCurData_1020a420.h"
@@ -32,18 +21,18 @@ uint32_t menu_do_GetCurData(uint32_t pnx_entry, struct x_menu_album *arg1, uintp
     XI_ENTER
 #ifdef XI_STACK
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
 #define l_5 (*(uint8_t *)(uintptr_t)(xi_my + (-5)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_18;
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
     uint8_t l_5;
-    uintptr_t l_4;
+    struct o_10004ed0_0 l_4;
 #endif
     uintptr_t eax = (*out_eax);
     uintptr_t ecx;
@@ -62,8 +51,8 @@ uint32_t menu_do_GetCurData(uint32_t pnx_entry, struct x_menu_album *arg1, uintp
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_c;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            *out_esi = l_c.f_0;
             goto E_101e68b7;
         case 2:
             eax = (*out_eax);
@@ -82,15 +71,15 @@ uint32_t menu_do_GetCurData(uint32_t pnx_entry, struct x_menu_album *arg1, uintp
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             goto E_101e68f8;
         default:
             break;
     }
 E_101e68a0:;
-    l_c = in_esi;
+    l_c.f_0 = in_esi;
     *out_edx = in_edx;
-    t1 = YkWndSearchList_GetCurData(-16, (uintptr_t)(*(&g_10662e98.f_68c)));
+    t1 = YkWndSearchList_GetCurData(-16, (uintptr_t)g_10663524);
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -101,12 +90,12 @@ E_101e68a0:;
     edx = t2;
     esi = t1;
 E_101e68b7:;
-    l_4 = 0u;
+    l_4.f_0 = 0u;
     l_5 = (uint8_t)0u;
-    l_10 = (uintptr_t)(&l_4);
-    l_14 = (uintptr_t)arg1;
+    l_10.f_0 = (uintptr_t)(&l_4);
+    l_14.f_0 = (uintptr_t)arg1;
     *out_eax = (uintptr_t)(&l_4);
-    t3 = YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(-24, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)(&l_4), out_eax, (uintptr_t)arg1, (uintptr_t)(&l_4));
+    t3 = (XI_AT(-24) YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet((struct o_101e4ca0_0 *)arg1, (uintptr_t)arg1, &l_4, out_eax));
     t4 = (*out_ecx);
     if (((uint8_t)t3) == 0u)
     {
@@ -116,21 +105,21 @@ E_101e68b7:;
     }
     ecx = t4;
 E_101e68d5:;
-    l_10 = (uintptr_t)(&l_5);
-    t5 = l_4;
-    l_14 = t5;
+    l_10.f_0 = (uintptr_t)(&l_5);
+    t5 = l_4.f_0;
+    l_14.f_0 = t5;
     l_18 = (uint32_t)((uint32_t)esi + 0x40u);
     *out_eax = t5;
     t6 = linkshell_slot_list_contains((uint32_t)esi + 0x40u, t5, &l_5, eax);
     if (((uint8_t)t6) == 0u)
     {
         eax = t6;
-        loc_c = l_c;
+        loc_c = l_c.f_0;
         goto L_101e68f8;
     }
     eax = t6;
 E_101e68ef:;
-    *out_esi = l_c;
+    *out_esi = l_c.f_0;
     return ((uint32_t)eax & 0xffffff00u) | l_5;
 L_101e68f8:;
 E_101e68f8:;
@@ -139,7 +128,6 @@ E_101e68f8:;
     return (uint32_t)eax;
 }
 
-#undef YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet
 #undef YkWndSearchList_GetCurData
 #undef l_10
 #undef l_14

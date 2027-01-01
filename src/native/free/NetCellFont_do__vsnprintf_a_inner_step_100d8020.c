@@ -22,7 +22,7 @@ uint32_t NetCellFont_do__vsnprintf_a_inner_step(uintptr_t arg1, uintptr_t arg2, 
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     if (g_1048b6b4 != 0)
     {
         esi = g_1048b6b4;
@@ -66,8 +66,8 @@ L_100d802f:;
         eax = ((uint32_t)arg2 & 0xffffff00u) | (*((uint8_t *)arg2));
     }
     ((struct o_100d8020_v14 *)ecx)->f_3 = (uint8_t)((uint8_t)eax);
-    t8 = ((uint32_t)fn_10312090((uintptr_t)(&((struct o_100d8020_v14 *)ecx)->p_4), arg1, 0x40u, eax, (*out_edx), out_edx));
-    return (t8 & 0xffffff00u) | 1u;
+    t8 = fn_10312090((uintptr_t)(&((struct o_100d8020_v14 *)ecx)->p_4), arg1, 0x40u, eax, (*out_edx), out_edx);
+    return ((uint32_t)t8 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
 

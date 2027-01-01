@@ -7,13 +7,13 @@ uintptr_t chat_line_indent_lookup(uintptr_t arg1, uintptr_t in_edx, uintptr_t *o
     uint32_t eax;
     uint32_t ecx;
     uintptr_t edx;
-    if (((uint16_t)g_1036e888.f_0_4) == 0u)
+    if (((uint16_t)g_1036e888.a_0[0].f_0) == 0u)
     {
-        eax = g_1036e888.f_0_4;
+        eax = g_1036e888.a_0[0].f_0;
         edx = in_edx;
         goto L_101278ab;
     }
-    eax = g_1036e888.f_0_4;
+    eax = g_1036e888.a_0[0].f_0;
     ecx = 0u;
 L_10127886:;
     if (((uint32_t)((int16_t)eax)) == ((uint8_t)arg1))
@@ -32,14 +32,14 @@ L_10127886:;
     *out_edx = (uint8_t)arg1;
     return eax & 0xffffff00u;
 L_1012789e:;
-    if (((struct o_1036e88b *)&g_1036e888.a_0_4[0].p_3)->a_0[(int32_t)ecx].f_0 == 1u)
+    if (((struct o_1036e88b *)((unsigned char *)&g_1036e888.a_0[0].f_0 + 3))->a_0[(int32_t)ecx].f_0 == 1u)
     {
         eax = (eax & 0xffffff00u) | 1u;
-        edx = ((struct o_1036e88b *)&g_1036e888.a_0_4[0].p_3)->a_0[(int32_t)ecx].f_0;
+        edx = ((struct o_1036e88b *)((unsigned char *)&g_1036e888.a_0[0].f_0 + 3))->a_0[(int32_t)ecx].f_0;
         goto L_101278ad;
     }
     eax = (eax & 0xffffff00u) | 1u;
-    edx = ((struct o_1036e88b *)&g_1036e888.a_0_4[0].p_3)->a_0[(int32_t)ecx].f_0;
+    edx = ((struct o_1036e88b *)((unsigned char *)&g_1036e888.a_0[0].f_0 + 3))->a_0[(int32_t)ecx].f_0;
 L_101278ab:;
     eax = eax & 0xffffff00u;
 L_101278ad:;

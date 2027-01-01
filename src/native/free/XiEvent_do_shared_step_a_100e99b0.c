@@ -5,9 +5,11 @@
 
 uint32_t XiEvent_do_shared_step_a(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -24,6 +26,7 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t zf;
+
     if (arg1 == 0u)
     {
         eax = arg1;
@@ -64,8 +67,8 @@ uint32_t eax;
             esi = edx;
 L_100e9a33: ;
             xi_st8(XI_PTR(unsigned char *, eax + ecx), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax + ecx - 1u))));
-            t6 = xi_ld32(XI_PTR(unsigned char *, esi) + (-4));
-            xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t6));
+            t6 = xi_ld32(XI_PTR(unsigned char *, esi - 4u));
+            xi_st32(XI_PTR(unsigned char *, esi), (uint32_t)(t6));
             if ((int32_t)(eax - 1u) > (int32_t)edi)
             {
                 eax = eax - 1u;
@@ -87,8 +90,8 @@ L_100e9a33: ;
         esi = edx;
 L_100e9a19: ;
         xi_st8(XI_PTR(unsigned char *, eax + ecx), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax + ecx + 1u))));
-        t5 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
-        xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t5));
+        t5 = xi_ld32(XI_PTR(unsigned char *, esi + 4u));
+        xi_st32(XI_PTR(unsigned char *, esi), (uint32_t)(t5));
         if ((int32_t)(eax + 1u) < (int32_t)edi)
         {
             eax = eax + 1u;
@@ -102,10 +105,8 @@ L_100e9a19: ;
     xi_st8(XI_PTR(unsigned char *, eax + ecx), (uint8_t)((uint8_t)ebx));
     xi_st32(XI_PTR(unsigned char *, eax * 4u + ecx + 0x14u), (uint32_t)(ebp));
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t7 = RecvGroupAttr_shared_step(0u, eax, ebp, ebx, edi, esi, (pnx_sp0_src - 0x14u));
+    t7 = RecvGroupAttr_shared_step(0u, (*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x14u));
     return (t7 & 0xffffff00u) | 1u;
 L_100e9a5a: ;
     return eax & 0xffffff00u;
-    return eax;
 }

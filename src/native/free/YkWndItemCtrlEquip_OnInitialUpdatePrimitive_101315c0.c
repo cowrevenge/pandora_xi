@@ -4,25 +4,26 @@
 
 uint32_t YkWndItemCtrlEquip_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_df, uint32_t *out_edx)
 {
-uint32_t eax = 0u;
+    uint32_t reg_eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t t1;
 
-    xi_st32(self + (34), (uint32_t)(0u));
-    xi_st32(self + (38), (uint32_t)(0u));
-    xi_st32(self + (42), (uint32_t)(0u));
-    xi_st32(self + (46), (uint32_t)(0u));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u);
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x22u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x26u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x2au), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x2eu), (uint32_t)(0u));
+    edi = (uint32_t)(uintptr_t)(self) + 0x34u;
     eax = 0u;
     ecx = 0x10u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st16(self + (24), (uint16_t)((uint16_t)eax));
-    xi_st32(self + (20), (uint32_t)(eax));
-    xi_st16(self + (32), (uint16_t)((uint16_t)eax));
-    t1 = xi_ld32(self + (0));
-    xi_st32(self + (28), (uint32_t)(2u));
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u), (uint16_t)((uint16_t)eax));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t)(eax));
+    xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u), (uint16_t)((uint16_t)eax));
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu), (uint32_t)(2u));
     *out_edx = (uint32_t)(uintptr_t)(self);
-    return (uint32_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (68))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-    return 0u;
+    reg_eax = pnx_gcall(xi_ld32(XI_PTR(unsigned char *, t1 + 0x44u)), 0x17u, t1, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u);
+    return reg_eax;
 }

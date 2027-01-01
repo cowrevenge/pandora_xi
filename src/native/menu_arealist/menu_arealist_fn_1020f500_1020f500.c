@@ -20,10 +20,10 @@ uintptr_t menu_arealist_fn_1020f500(struct o_1020f500_0 *self, uint32_t arg1, ui
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    struct o_1020ee20_7 *ecx;
+    struct o_1020f440_1 *ecx;
     uintptr_t edx;
     uint32_t t1;
-    struct o_1020ee20_7 *t2;
+    struct o_1020f440_1 *t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -44,7 +44,7 @@ uintptr_t menu_arealist_fn_1020f500(struct o_1020f500_0 *self, uint32_t arg1, ui
             eax = self->f_8;
             *out_edx = in_edx;
             t1 = (YkWndSearchMenuZone_CloseWindow((struct o_1020f230_0 *)self, out_eax), (uint32_t)(*out_eax));
-            t2 = ((struct o_1020ee20_7 *)(*out_ecx));
+            t2 = ((struct o_1020f440_1 *)(*out_ecx));
             t3 = (*out_edx);
             if (((uint8_t)t1) != 0u)
             {

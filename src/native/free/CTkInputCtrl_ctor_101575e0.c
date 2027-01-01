@@ -19,7 +19,7 @@ void CTkInputCtrl_ctor(uintptr_t param_1, struct o_101575e0_1 *in_esi, uintptr_t
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (*out_ecx);
     *out_eax = (CKaTarget_ctor(param_1, out_eax, out_edx), (*out_eax));
-    *out_eax = (CKaTarget_ctor((uintptr_t)(&in_esi->f_28), out_eax, out_edx), (*out_eax));
+    *out_eax = (CKaTarget_ctor((uintptr_t)(&in_esi->p_28), out_eax, out_edx), (*out_eax));
     *out_eax = (CTkInputCtrl_Init((uintptr_t)in_esi, (uintptr_t)in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
     *out_eax = (CTkInputCtrl_fn_101579b0((struct o_101579b0_0 *)in_esi), 0u);
     *out_eax = param_1;

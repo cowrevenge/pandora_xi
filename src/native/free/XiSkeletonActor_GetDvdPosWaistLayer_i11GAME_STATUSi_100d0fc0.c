@@ -37,7 +37,7 @@ void XiSkeletonActor_GetDvdPosWaistLayer_i11GAME_STATUSi(struct o_100d0fc0_0 *pa
         {
             return;
         }
-        uVar4 = (param_1->f_70->f_134 >> 0x15) & 0xf;
+        uVar4 = ((uint32_t)param_1->f_70->f_134 >> 0x15) & 0xf;
         if (uVar4 != 2)
         {
             if (uVar4 == 3)

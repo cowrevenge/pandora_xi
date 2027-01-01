@@ -10,11 +10,11 @@ uintptr_t FDtXiRestart(uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi)
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t ecx;
-    if ((*(&g_104e1958.a_0[0].f_214)) == 0)
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_214)) == 0)
     {
         goto L_101151ef;
     }
-    ecx = *(&g_104e1958.a_0[0].f_214);
+    ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_214);
     return (XI_AT(0) FDtXi_FDtXi_wait_and_restart(0u, (struct o_101140e0_1 *)ecx, in_edx, in_esi, (struct o_101140e0_1 *)in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
 L_101151ef:;
     return 0u;

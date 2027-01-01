@@ -4,10 +4,5 @@
 
 void CXiMainToCalc_touch_globals_indirect(uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x10662684u)) + -0x1065cb27); return;
-/* COW_LIFTED END */
+    { *out_eax = (XI_GLOBAL(uint32_t, 0x10662684u)) - 0x1065cb28u + 1u; return; }
 }

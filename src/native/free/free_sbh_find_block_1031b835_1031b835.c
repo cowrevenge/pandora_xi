@@ -4,7 +4,7 @@
 
 uint32_t free_sbh_find_block_1031b835(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
 
@@ -13,18 +13,17 @@ uint32_t eax;
     edx = in_edx;
 L_1031b845: ;
     if (eax >= ecx) goto L_1031b85d;
-    if (arg1 - xi_ld32(XI_PTR(unsigned char *, eax) + (12)) < 0x100000u)
+    if (arg1 - xi_ld32(XI_PTR(unsigned char *, eax + 0xcu)) < 0x100000u)
     {
-        edx = arg1 - xi_ld32(XI_PTR(unsigned char *, eax) + (12));
+        edx = arg1 - xi_ld32(XI_PTR(unsigned char *, eax + 0xcu));
         goto L_1031b85f;
     }
-    edx = arg1 - xi_ld32(XI_PTR(unsigned char *, eax) + (12));
+    edx = arg1 - xi_ld32(XI_PTR(unsigned char *, eax + 0xcu));
     eax = eax + 0x14u;
     goto L_1031b845;
 L_1031b85d: ;
     eax = 0u;
 L_1031b85f: ;
     *out_edx = edx;
-    return eax;
     return eax;
 }

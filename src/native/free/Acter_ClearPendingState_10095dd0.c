@@ -1,38 +1,58 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10095dd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10095dd0 */
+#define XI_TYPED
 #include "Acter_ClearPendingState_10095dd0.h"
 #include "Acter_CanClearPendingState_10095850.h"
-#include "XiAtelBuff_fn_10092900_10092900.h"
 
-void Acter_ClearPendingState(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: XiAtelBuff_fn_10092900 */
+#ifdef XI_JUDGE32
+#include "XiAtelBuff_fn_10092900_10092900.h"
+#ifdef XI_STACK
+#define XiAtelBuff_fn_10092900(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(XiAtelBuff_fn_10092900)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define XiAtelBuff_fn_10092900(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(XiAtelBuff_fn_10092900)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t XiAtelBuff_fn_10092900(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define XiAtelBuff_fn_10092900(sp, ...) (XiAtelBuff_fn_10092900)(__VA_ARGS__)
+#endif
+void Acter_ClearPendingState(struct o_10095dd0_0 *arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t edx;
+    XI_ENTER
+    uintptr_t reg_esi = 0u;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Acter_CanClearPendingState(XI_CAST(unsigned char *, arg1), in_eax, (pnx_sp0_src - 0x8u));
+    t1 = Acter_CanClearPendingState((struct o_10095850_0 *)arg1, in_eax);
     t2 = (*out_edx);
-    if ((uint8_t)t1 != 0u)
+    if (((uint8_t)t1) != 0u)
     {
         edx = t2;
-        if (xi_ld16(XI_PTR(unsigned char *, arg1) + (244)) != 0u) goto L_10095df3;
-        if (!(xi_ld8(XI_PTR(unsigned char *, arg1) + (288)) & 1u)) goto L_10095e22;
-L_10095df3: ;
-        t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (304)) & 0xfffdffffu;
-        xi_st32(XI_PTR(unsigned char *, arg1) + (304), (uint32_t)(t3));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, arg1), edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-        t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (288));
-        xi_st16(XI_PTR(unsigned char *, arg1) + (244), (uint16_t)(0u));
-        t5 = (t4 & 0xffffff00u) | (t4 & 0xfeu);
-        xi_st32(XI_PTR(unsigned char *, arg1) + (288), (uint32_t)(t5));
+        if (arg1->f_f4 != 0u)
+        {
+            goto L_10095df3;
+        }
+        if (!(arg1->f_120_1 & 1u))
+        {
+            goto L_10095e22;
+        }
+    L_10095df3:;
+        t3 = (uint32_t)arg1->f_130 & 0xfffdffffu;
+        arg1->f_130 = t3;
+        ((uint32_t)XiAtelBuff_fn_10092900(-8, (uintptr_t)arg1, edx, reg_esi, out_edx));
+        t4 = arg1->f_120_4;
+        arg1->f_f4 = (uint16_t)0u;
+        t5 = ((uint32_t)t4 & 0xffffff00u) | ((uint32_t)t4 & 0xfeu);
+        arg1->f_120_4 = t5;
     }
-L_10095e22: ;
+L_10095e22:;
     return;
 }
+
+#undef XiAtelBuff_fn_10092900
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Acter_ClearPendingState(a0, a1, a2, a3, a4) (XI_SP(a3) Acter_ClearPendingState((struct o_10095dd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

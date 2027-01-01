@@ -26,87 +26,305 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 extern void SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(sp, ...) (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone)(__VA_ARGS__)
 #endif
-uintptr_t SqshCurves_in_file_sqshCurves(struct o_102add50_0 *arg0, uint32_t arg1, uint32_t arg2, struct o_102add50_3 *arg3, uintptr_t *out_eax)
+uintptr_t SqshCurves_in_file_sqshCurves(struct o_102add50_0 *arg0, uintptr_t arg1, uint32_t arg2, struct o_102add50_3 *arg3, uintptr_t *out_eax, uint32_t in_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-16)))
+#define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #else
-    struct x_YmMcb l_10;
+    struct o_100013c0_t3 l_24;
+    struct o_10010020_4 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ecx = in_ecx;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_edx = 0u;
+    uint32_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    uintptr_t obj = 0u;
-    uintptr_t table = 0u;
-    void *prologue_esp = (void *)(&l_10);
-    obj = (uintptr_t)arg0->f_34;
-    if (((struct o_102add50_v0 *)obj) == 0)
+    uint32_t in_edx = 0u;
+    uint32_t in_ebx = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
+    uint32_t in_ebp = 0u;
+    uintptr_t eax;
+    uint32_t ebx;
+    uintptr_t ecx;
+    uint32_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uint32_t t16;
+    uintptr_t t17;
+    uintptr_t t18;
+    uintptr_t t19;
+    uintptr_t t2;
+    uintptr_t t20;
+    uintptr_t t21;
+    uintptr_t t22;
+    uintptr_t t23;
+    uintptr_t t24;
+    uintptr_t t25;
+    uintptr_t t26;
+    uintptr_t t27;
+    uintptr_t t28;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (arg0->f_34 == 0)
     {
-        *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103b379c));
-        *out_eax = sq_debug_printf(-28, (uintptr_t)(&g_103beaa4), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103beaa4));
-        return (*out_eax);
+        eax = (uintptr_t)arg0->f_34;
+        ecx = in_ecx;
+        goto L_102ade68;
     }
-    uint32_t vtx = ((struct o_102add50_v0 *)obj)->f_14;
-    if (vtx == 0u)
+    eax = (uintptr_t)arg0->f_34;
+    if (((struct o_102add50_v2 *)eax)->f_14 == 0u)
     {
-        *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103b379c));
-        *out_eax = sq_debug_printf(-28, (uintptr_t)(&g_103beaa4), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103beaa4));
-        return (*out_eax);
+        ecx = ((struct o_102add50_v2 *)eax)->f_14;
+        goto L_102ade68;
     }
-    if ((((int32_t)arg1) < 0) || (((int32_t)arg1) >= ((int32_t)arg0->f_44)))
+    ecx = ((struct o_102add50_v2 *)eax)->f_14;
+    if (((int32_t)arg1) < 0)
     {
-        *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103b379c));
-        *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103bf140), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103bf140));
-        return (*out_eax);
+        goto L_102ade3d;
     }
-    if (arg3 == 0)
+    if (((int32_t)arg1) >= ((int32_t)arg0->f_44))
     {
-        *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103b379c));
-        *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103bf1b4), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103bf1b4));
-        return (*out_eax);
+        goto L_102ade3d;
     }
-    uint32_t ctrl = ((struct o_102add50_v0 *)obj)->f_54;
-    if (ctrl == 0u)
+    if (arg3 != 0)
     {
-        *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103b379c));
-        *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103bf050), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103bf050));
-        return (*out_eax);
+        goto L_102addb1;
     }
-    table = (uintptr_t)arg0->f_48;
-    uint32_t count = ((uint32_t *)table)[(int32_t)arg1];
-    if (((int32_t)count) < 4)
+    *out_eax = (uintptr_t)((struct o_102add50_v2 *)eax);
+    reg_ecx = (uint32_t)ecx;
+    reg_edx = in_edx;
     {
-        *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103b379c));
-        *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103bf188), out_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)(&g_103bf188));
-        return (*out_eax);
+        l_18.f_0 = (uintptr_t)(&g_103bef68);
+        l_14.f_0 = 0x464u;
+        t1 = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), &pnx_callee_eax, &reg_ecx, &reg_edx, (uintptr_t)(&g_103b379c));
     }
-    uint32_t sum = 0u;
-    if (((int32_t)arg1) > 0)
+    t2 = reg_ecx;
+    t3 = reg_edx;
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    *out_eax = eax;
+    reg_edx = edx;
     {
-        uintptr_t ptr = (uintptr_t)((uint32_t *)table);
-        uint32_t n = arg1;
-        while (n != 0u)
-        {
-            sum += *((uint32_t *)ptr);
-            ptr = (uint32_t)ptr + (4u);
-            --n;
-        }
+        l_1c.f_0 = (uintptr_t)(&g_103b379c);
+        t4 = sq_debug_printf(-36, (uintptr_t)(&g_103bf1b4), &pnx_callee_eax, &reg_ecx, &reg_edx, (uintptr_t)(&g_103bf1b4));
     }
-    uint32_t storage = ctrl + (sum * 12u);
-    uint32_t idx2 = arg2 + 2u;
-    *out_eax = (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(-36, storage, count, idx2, (uintptr_t)arg3, storage, count, idx2, (uintptr_t)arg3, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (*out_eax));
-    return (*out_eax);
-    return 0u;
+    t5 = reg_edx;
+    eax = t4;
+    edx = t5;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    reg_edx = edx;
+    return eax;
+L_102addb1:;
+    if (((struct o_102add50_v2 *)eax)->f_54 != 0u)
+    {
+        ebx = ((struct o_102add50_v2 *)eax)->f_54;
+        goto L_102addde;
+    }
+    ebx = ((struct o_102add50_v2 *)eax)->f_54;
+    reg_ebx = ebx;
+    *out_eax = (uintptr_t)((struct o_102add50_v2 *)eax);
+    reg_ecx = (uint32_t)ecx;
+    reg_edx = in_edx;
+    {
+        l_18.f_0 = (uintptr_t)(&g_103bef68);
+        l_14.f_0 = 0x468u;
+        t6 = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), &pnx_callee_eax, &reg_ecx, &reg_edx, (uintptr_t)(&g_103b379c));
+    }
+    t7 = reg_ecx;
+    t8 = reg_edx;
+    eax = t6;
+    ecx = t7;
+    edx = t8;
+    reg_ebx = ebx;
+    *out_eax = eax;
+    reg_edx = edx;
+    {
+        l_1c.f_0 = (uintptr_t)(&g_103b379c);
+        t9 = sq_debug_printf(-36, (uintptr_t)(&g_103bf050), &pnx_callee_eax, &reg_ecx, &reg_edx, (uintptr_t)(&g_103bf050));
+    }
+    t10 = reg_edx;
+    eax = t9;
+    edx = t10;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    reg_edx = edx;
+    return eax;
+L_102addde:;
+    if (((int32_t)arg0->f_48[(int32_t)((uint32_t)arg1)]) >= 4)
+    {
+        ecx = (uintptr_t)arg0->f_48;
+        edi = arg0->f_48[(int32_t)((uint32_t)arg1)];
+        goto L_102ade11;
+    }
+    ecx = (uintptr_t)arg0->f_48;
+    edi = arg0->f_48[(int32_t)((uint32_t)arg1)];
+    reg_ebx = ebx;
+    *out_eax = (uintptr_t)((struct o_102add50_v2 *)eax);
+    reg_ecx = ecx;
+    reg_edx = in_edx;
+    {
+        l_18.f_0 = (uintptr_t)(&g_103bef68);
+        l_14.f_0 = 0x46cu;
+        t11 = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), &pnx_callee_eax, &reg_ecx, &reg_edx, (uintptr_t)(&g_103b379c));
+    }
+    t12 = reg_ecx;
+    t13 = reg_edx;
+    eax = t11;
+    ecx = t12;
+    edx = t13;
+    reg_ebx = ebx;
+    *out_eax = eax;
+    reg_edx = edx;
+    {
+        l_24.f_0 = edi;
+        l_20.f_0 = arg1;
+        t14 = sq_debug_printf(-44, (uintptr_t)(&g_103bf188), &pnx_callee_eax, &reg_ecx, &reg_edx, (uintptr_t)(&g_103bf188));
+    }
+    t15 = reg_edx;
+    eax = t14;
+    edx = t15;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    reg_edx = edx;
+    return eax;
+L_102ade11:;
+    if (((int32_t)arg1) <= 0)
+    {
+        eax = 0u;
+        goto L_102ade26;
+    }
+    eax = 0u;
+    esi = arg1;
+L_102ade1e:;
+    if (esi != 1u)
+    {
+        eax = ((uint32_t)eax) + (*((uint32_t *)ecx));
+        ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
+        esi = (uint32_t)esi - 1u;
+        goto L_102ade1e;
+    }
+    eax = ((uint32_t)eax) + (*((uint32_t *)ecx));
+L_102ade26:;
+    t16 = (((uint32_t)eax) * 0xcu) + ebx;
+    *out_eax = (uint32_t)eax;
+    reg_edx = t16;
+    t17 = (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(-36, reg_ebp, reg_ebx, reg_edi, reg_esi, t16, edi, arg2 + 2u, (uintptr_t)arg3, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi), pnx_callee_eax);
+    t18 = reg_edx;
+    eax = t17;
+    edx = t18;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    reg_edx = edx;
+    return eax;
+L_102ade3d:;
+    reg_ebx = in_ebx;
+    reg_ecx = (uint32_t)ecx;
+    reg_edx = in_edx;
+    {
+        l_18.f_0 = (uintptr_t)(&g_103bef68);
+        l_14.f_0 = 0x45du;
+        sq_debug_printf(-32, (uintptr_t)(&g_103b379c), &pnx_callee_eax, &reg_ecx, &reg_edx, (uintptr_t)(&g_103b379c));
+    }
+    t19 = reg_ecx;
+    t20 = reg_edx;
+    ecx = t19;
+    edx = t20;
+    t21 = arg0->f_44;
+    reg_ebx = in_ebx;
+    *out_eax = t21;
+    reg_edx = edx;
+    {
+        l_24.f_0 = (uint32_t)arg1;
+        l_20.f_0 = t21;
+        t22 = sq_debug_printf(-44, (uintptr_t)(&g_103bf140), &pnx_callee_eax, &reg_ecx, &reg_edx, (uintptr_t)(&g_103bf140));
+    }
+    t23 = reg_edx;
+    eax = t22;
+    edx = t23;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    reg_edx = edx;
+    return eax;
+L_102ade68:;
+    reg_ebx = in_ebx;
+    *out_eax = eax;
+    reg_ecx = (uint32_t)ecx;
+    reg_edx = in_edx;
+    {
+        l_18.f_0 = (uintptr_t)(&g_103bef68);
+        l_14.f_0 = 0x45au;
+        t24 = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), &pnx_callee_eax, &reg_ecx, &reg_edx, (uintptr_t)(&g_103b379c));
+    }
+    t25 = reg_ecx;
+    t26 = reg_edx;
+    eax = t24;
+    ecx = t25;
+    edx = t26;
+    reg_ebx = in_ebx;
+    *out_eax = eax;
+    reg_edx = edx;
+    {
+        l_20.f_0 = (uintptr_t)(&g_103bf17c);
+        t27 = sq_debug_printf(-40, (uintptr_t)(&g_103beaa4), &pnx_callee_eax, &reg_ecx, &reg_edx, (uintptr_t)(&g_103beaa4));
+    }
+    t28 = reg_edx;
+    eax = t27;
+    edx = t28;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    reg_edx = edx;
+    return eax;
 }
 
 #undef sq_debug_printf
 #undef SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone
-#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_24
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqshCurves_in_file_sqshCurves(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) SqshCurves_in_file_sqshCurves((struct o_102add50_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_102add50_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))))
+#define SqshCurves_in_file_sqshCurves(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) SqshCurves_in_file_sqshCurves((struct o_102add50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_102add50_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (a6))))

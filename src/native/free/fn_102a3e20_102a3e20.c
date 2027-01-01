@@ -1,34 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a3e20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a3e20 */
+#define XI_TYPED
 #include "fn_102a3e20_102a3e20.h"
 
-void fn_102a3e20(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void fn_102a3e20(struct o_102a3e20_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-*out_edx = param_1;
-*out_ecx = 12u;
-*out_eax = 0u;
-*out_edi = (*out_edx);
-*out_eax = (uint32_t)(0x0u);
-*out_edx = (uint32_t)(param_1);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    puVar2 = param_1;
-      for (iVar1 = 0xc; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x50008));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0x102a3ed0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x102a3ee0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0x102a3f10u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0x102a42d0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0x102a45b0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    edi = (uintptr_t)param_1;
+    eax = 0u;
+    ecx = 0xcu;
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    param_1->f_0 = 0x50008u;
+    param_1->f_8 = (uintptr_t)c_102a3ed0;
+    param_1->f_c = (uintptr_t)c_102a3ee0;
+    param_1->f_10 = (uintptr_t)c_102a3f10;
+    param_1->f_14 = (uintptr_t)c_102a42d0;
+    param_1->f_18 = (uintptr_t)c_102a45b0;
+    param_1->f_1c = (uint32_t)eax;
+    param_1->f_20 = eax;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fn_102a3e20(a0, a1, a2, a3, a4) fn_102a3e20((struct o_102a3e20_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -13,9 +13,9 @@ uint32_t type_info_operator_eq_native(uint32_t pnx_entry, uintptr_t self, uint32
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uint32_t eax;
     uint32_t edi;
@@ -29,7 +29,7 @@ uint32_t type_info_operator_eq_native(uint32_t pnx_entry, uintptr_t self, uint32
             eax = in_eax;
             edx = (uint32_t)(*out_edx);
             edi = in_edi;
-            self = l_4 - 0x9u;
+            self = l_4.f_0 - 0x9u;
             goto E_10315a55;
         default:
             break;

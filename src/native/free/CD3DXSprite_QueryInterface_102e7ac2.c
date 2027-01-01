@@ -2,17 +2,17 @@
 #define XI_TYPED
 #include "CD3DXSprite_QueryInterface_102e7ac2.h"
 
-uint32_t CD3DXSprite_QueryInterface(uint32_t pnx_entry, struct o_1000be50_v51 **arg1, struct o_10001e70_v183 *arg2, uintptr_t *arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CD3DXSprite_QueryInterface(uint32_t pnx_entry, struct o_1000be50_v51 **arg1, struct o_10001e70_v187 *arg2, struct o_10010020_4 *arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uint32_t af;
     uint32_t cf;
@@ -40,12 +40,12 @@ uint32_t CD3DXSprite_QueryInterface(uint32_t pnx_entry, struct o_1000be50_v51 **
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102e7ad8;
         case 2:
             eax = in_eax;
@@ -59,12 +59,12 @@ uint32_t CD3DXSprite_QueryInterface(uint32_t pnx_entry, struct o_1000be50_v51 **
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102e7ae9;
         case 3:
             eax = in_eax;
@@ -78,12 +78,12 @@ uint32_t CD3DXSprite_QueryInterface(uint32_t pnx_entry, struct o_1000be50_v51 **
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102e7afb;
         case 4:
             eax = in_eax;
@@ -97,12 +97,12 @@ uint32_t CD3DXSprite_QueryInterface(uint32_t pnx_entry, struct o_1000be50_v51 **
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102e7b00;
         default:
             break;
@@ -179,7 +179,7 @@ E_102e7ad8:;
     }
 L_102e7ae9:;
 E_102e7ae9:;
-    *arg3 = (uintptr_t)arg1;
+    arg3->f_0 = (uintptr_t)arg1;
     *out_edx = in_edx;
     XI_CALL_AT(-12, (uintptr_t)(*arg1)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1), (uintptr_t)arg1);
     t1 = (uint32_t)(*out_edx);
@@ -205,4 +205,4 @@ E_102e7afb:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXSprite_QueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a18) CD3DXSprite_QueryInterface(((a0) == 0x102e7ad8u ? 1u : (a0) == 0x102e7ae9u ? 2u : (a0) == 0x102e7afbu ? 3u : (a0) == 0x102e7b00u ? 4u : 0u), (struct o_1000be50_v51 **)(uintptr_t)(a1), (struct o_10001e70_v183 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))
+#define CD3DXSprite_QueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a18) CD3DXSprite_QueryInterface(((a0) == 0x102e7ad8u ? 1u : (a0) == 0x102e7ae9u ? 2u : (a0) == 0x102e7afbu ? 3u : (a0) == 0x102e7b00u ? 4u : 0u), (struct o_1000be50_v51 **)(uintptr_t)(a1), (struct o_10001e70_v187 *)(uintptr_t)(a2), (struct o_10010020_4 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))

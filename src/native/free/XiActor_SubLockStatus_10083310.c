@@ -3,17 +3,20 @@
 #include "XiActor_SubLockStatus_10083310.h"
 #include "XiAtelBuff_SubLockStatus_100a4160.h"
 
-uint32_t XiActor_SubLockStatus(struct o_1003b740_v3 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiActor_SubLockStatus(struct o_1003b740_v9 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    if (param_1->a_34[15] == 0)
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t ecx;
+    if (param_1->f_70 == 0)
     {
-        return 0;
+        goto L_1008331c;
     }
-    return (XiAtelBuff_SubLockStatus((struct o_100a4140_0 *)(*out_ecx), in_eax), 0u);
-    return 1;
-    return 0;
-    return 0u;
+    ecx = param_1->f_70;
+    return XiAtelBuff_SubLockStatus((struct o_100a4140_0 *)ecx, in_eax);
+L_1008331c:;
+    return in_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_SubLockStatus(a0, a1, a2, a3) XiActor_SubLockStatus((struct o_1003b740_v3 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define XiActor_SubLockStatus(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiActor_SubLockStatus((struct o_1003b740_v9 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

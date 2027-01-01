@@ -6,11 +6,11 @@
 uintptr_t AtelIdle_wraps_GetMaskedFlagByte_b(uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     Acter_GetMaskedFlagByte(out_eax);
-    uintptr_t ecx = g_10480800;
+    uint32_t ecx = g_10480800;
     uint32_t al = (uint32_t)((uint8_t)((uint32_t)(*out_eax)));
     uint32_t mask = (al != 0u) ? 0xFFFFFFFFu : 0u;
     *out_ecx = ecx;
-    return mask & (uint32_t)ecx;
+    return mask & ecx;
     return 0u;
 }
 

@@ -4,13 +4,17 @@
 
 uint32_t ntTimeNowGet_wrapper_a(uint32_t eax, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    *out_eax = XI_CALL((uintptr_t)c_100dc120, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
-    eax -= g_106627e0;
-    eax = (eax & 0xFFFFFF00u) | ((eax > 0x384u) ? 1u : 0u);
-    *out_eax = eax;
+    uintptr_t v_eax;
+    uint32_t v_edx;
+    uintptr_t t1;
+    uint32_t t2;
     *out_edx = edx;
-    return eax;
-    return eax;
+    t1 = XI_CALL((uintptr_t)c_100dc120, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    t2 = (uint32_t)(*out_edx);
+    v_eax = t1;
+    v_edx = t2;
+    *out_edx = v_edx;
+    return (((uint32_t)v_eax - g_106627e0) & 0xffffff00u) | (((uint32_t)v_eax - g_106627e0) > 0x384u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

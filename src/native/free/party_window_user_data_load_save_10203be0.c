@@ -34,33 +34,38 @@ extern uintptr_t FsUserData_save(uint32_t, uintptr_t, uintptr_t, uintptr_t, uint
 extern uintptr_t FsUserData_load(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsUserData_load(sp, ...) (FsUserData_load)(__VA_ARGS__)
 #endif
-uintptr_t party_window_user_data_load_save(uint32_t arg1, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t party_window_user_data_load_save(uint32_t arg1, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_13c (*(uint32_t *)(uintptr_t)(xi_my + (-316)))
-#define l_138 (*(uintptr_t *)(uintptr_t)(xi_my + (-312)))
+#define l_13c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-316)))
+#define l_138 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-312)))
 #define l_134 (*(uint32_t *)(uintptr_t)(xi_my + (-308)))
-#define l_130 (*(uint32_t *)(uintptr_t)(xi_my + (-304)))
-#define l_12c (*(uintptr_t *)(uintptr_t)(xi_my + (-300)))
+#define l_130 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-304)))
+#define l_12c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-300)))
 #define l_128 (*(uint32_t *)(uintptr_t)(xi_my + (-296)))
-#define l_124 (*(uint32_t *)(uintptr_t)(xi_my + (-292)))
-#define l_120 (*(struct o_n18360 *)(uintptr_t)(xi_my + (-288)))
+#define l_124 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-292)))
+#define l_120 (*(struct o_n18376 *)(uintptr_t)(xi_my + (-288)))
 #else
-    uint32_t l_13c;
-    uintptr_t l_138;
+    struct o_100013c0_t3 l_13c;
+    struct o_10010020_4 l_138;
     uint32_t l_134;
-    uint32_t l_130;
-    uintptr_t l_12c;
+    struct o_100013c0_t3 l_130;
+    struct o_10010020_4 l_12c;
     uint32_t l_128;
-    uint32_t l_124;
-    struct o_n18360 l_120;
+    struct o_100013c0_t3 l_124;
+    struct o_n18376 l_120;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t edx;
     uint32_t t1;
@@ -77,13 +82,13 @@ uintptr_t party_window_user_data_load_save(uint32_t arg1, uint32_t in_af, uint32
         goto L_10203c48;
     }
     eax = g_104dfd98;
-    l_124 = 0u;
+    l_124.f_0 = 0u;
     l_128 = (uint32_t)((uint32_t)eax + 0x9534u);
-    l_12c = (uintptr_t)c_10203c60;
-    l_130 = 0x2bcu;
+    l_12c.f_0 = (uintptr_t)c_10203c60;
+    l_130.f_0 = 0x2bcu;
     l_134 = (uint32_t)((uint32_t)eax + 0x9534u);
-    l_138 = (uintptr_t)(&g_10385420);
-    l_13c = 1u;
+    l_138.f_0 = (uintptr_t)(&g_10385420);
+    l_13c.f_0 = 1u;
     *out_eax = (uint32_t)eax + 0x9534u;
     *out_edx = in_edx;
     t1 = ((uint32_t)TextInputFiles_DatEntryCtor((uintptr_t)(&l_120), 0x2bcu, (uintptr_t)c_10203c60, (uint32_t)eax + 0x9534u, 0u, 1u, (uintptr_t)(&g_10385420), (uint32_t)eax + 0x9534u, out_edx));
@@ -94,17 +99,23 @@ uintptr_t party_window_user_data_load_save(uint32_t arg1, uint32_t in_af, uint32
         goto L_10203c3a;
     }
     edx = t2;
-    l_124 = 0u;
+    l_124.f_0 = 0u;
     *out_edx = edx;
-    t3 = FsUserData_load(-296, 0x0u, (uintptr_t)(&l_120), 0u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t3 = FsUserData_load(-296, 0x0u, (uintptr_t)(&l_120), 0u, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
     t4 = (*out_edx);
-    t5 = (FsUserData_dtor((uintptr_t *)(&l_120)), 0u);
+    t5 = (uint32_t)FsUserData_dtor((struct o_10002780_0 *)(&l_120));
     return t5;
 L_10203c3a:;
     *out_edx = edx;
-    t6 = ((uint32_t)FsUserData_save(-292, 0x0u, (uintptr_t)(&l_120), in_af, in_cf, in_df, in_ebx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t6 = ((uint32_t)FsUserData_save(-292, 0x0u, (uintptr_t)(&l_120), in_af, in_cf, in_df, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     t7 = (*out_edx);
-    t8 = (FsUserData_dtor((uintptr_t *)(&l_120)), 0u);
+    t8 = (uint32_t)FsUserData_dtor((struct o_10002780_0 *)(&l_120));
     eax = t8;
 L_10203c48:;
     return eax;
@@ -123,4 +134,4 @@ L_10203c48:;
 #undef l_13c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define party_window_user_data_load_save(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a13) party_window_user_data_load_save((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define party_window_user_data_load_save(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a13) party_window_user_data_load_save((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

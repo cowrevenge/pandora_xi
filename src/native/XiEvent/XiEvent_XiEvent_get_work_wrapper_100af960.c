@@ -21,7 +21,7 @@ void XiEvent_XiEvent_get_work_wrapper(uint32_t param_1, uintptr_t *out_eax, uint
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     *out_eax = param_1;
-    *out_eax = (uintptr_t)((struct o_n18126 *)XiEvent_get_work(-12, (uintptr_t)((struct o_100af960_3 *)(*out_ecx)), (uint32_t)(*out_eax), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    *out_eax = (uintptr_t)((struct o_100dc0a0_3 *)XiEvent_get_work(-12, (uintptr_t)((struct o_100af960_3 *)(*out_ecx)), (uint32_t)(*out_eax), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     return;
 }
 

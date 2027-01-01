@@ -1,41 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013bf40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013bf40 */
+#define XI_TYPED
 #include "CTkItemInfo_fn_1013bf40_1013bf40.h"
 
-void CTkItemInfo_fn_1013bf40(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkItemInfo_fn_1013bf40(struct o_1013bf40_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_eax = 0u;
-*out_edx = 2155905152u;
-*out_ecx = (uint32_t)(9u);
-*out_edx = (uint32_t)(0x80808080u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    xi_st16(XI_PTR(unsigned char *, param_1) + (36), (uint16_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (38), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (832), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (828), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0x80808080));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (824), (uint32_t)(0x80808080));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (44), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (172), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (440), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (300), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (632), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (840), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (896), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (897), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (898), (uint8_t)(0));
-      puVar2 = (uint32_t)(param_1 + 899);
-      for (iVar1 = 9; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0xffffffff));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      return;
-/* COW_LIFTED END */
+    uint32_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    param_1->f_24 = (uint16_t)0u;
+    param_1->f_26 = (uint8_t)0u;
+    param_1->f_340 = 0u;
+    param_1->f_1c = 0u;
+    param_1->f_33c = (uint8_t)0u;
+    param_1->f_28 = 0x80808080u;
+    param_1->f_338 = 0x80808080u;
+    param_1->f_20 = 0u;
+    param_1->f_2c = (uint8_t)0u;
+    param_1->f_ac = (uint8_t)0u;
+    param_1->f_1b8_1 = (uint8_t)0u;
+    param_1->f_12c_1 = (uint8_t)0u;
+    param_1->f_278 = (uint8_t)0u;
+    param_1->f_348 = 0u;
+    param_1->f_380 = (uint8_t)0u;
+    param_1->f_381 = (uint8_t)0u;
+    param_1->f_382 = (uint8_t)0u;
+    edi = (uintptr_t)(&param_1->p_383);
+    eax = 0xffffffffu;
+    ecx = 9u;
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkItemInfo_fn_1013bf40(a0, a1, a2, a3) CTkItemInfo_fn_1013bf40((struct o_1013bf40_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

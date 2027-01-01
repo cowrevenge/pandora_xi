@@ -21,17 +21,17 @@ extern void XiEvent_do_shared_step_a_wrapper_inner_step(uintptr_t, uintptr_t *);
 extern uintptr_t XiEvent_do_shared_step_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define XiEvent_do_shared_step_a(sp, ...) (XiEvent_do_shared_step_a)(__VA_ARGS__)
 #endif
-uint32_t XiEvent_do_shared_step_a_wrapper(struct o_1000be50_v51 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiEvent_do_shared_step_a_wrapper(struct o_1000be50_v51 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax = 0u;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
@@ -39,12 +39,12 @@ uint32_t XiEvent_do_shared_step_a_wrapper(struct o_1000be50_v51 *arg1, uint32_t 
     uint32_t t9;
     if (g_106643fc == 0)
     {
-        eax = (uint32_t)g_106643fc;
+        eax = g_106643fc;
         edx = in_edx;
     }
     else
     {
-        eax = (uint32_t)g_106643fc;
+        eax = g_106643fc;
         if (arg1->f_4 == 0u)
         {
             edx = in_edx;
@@ -78,4 +78,4 @@ uint32_t XiEvent_do_shared_step_a_wrapper(struct o_1000be50_v51 *arg1, uint32_t 
 #undef XiEvent_do_shared_step_a
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_do_shared_step_a_wrapper(a0, a1, a2, a3, a4) (XI_SP(a2) XiEvent_do_shared_step_a_wrapper((struct o_1000be50_v51 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define XiEvent_do_shared_step_a_wrapper(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) XiEvent_do_shared_step_a_wrapper((struct o_1000be50_v51 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

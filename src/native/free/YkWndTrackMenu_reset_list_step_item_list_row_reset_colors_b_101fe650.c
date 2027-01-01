@@ -2,16 +2,10 @@
 #define XI_TYPED
 #include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b_101fe650.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step_100e6050.h"
 #include "item_list_row_reset_colors_101f4af0.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step */
-#ifdef XI_JUDGE32
-#include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step_100e6050.h"
-#define YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step(a0, a1) (YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step(uintptr_t, uintptr_t *);
-#endif
 /* not converted yet: YkWndTrackMenu_do_Set */
 #ifdef XI_JUDGE32
 #include "YkWndTrackMenu_do_Set_101fe580.h"
@@ -28,18 +22,19 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
+    uintptr_t l_14;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
     uintptr_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ebp;
     uintptr_t ebx;
@@ -70,13 +65,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             ebp = (uintptr_t)machine_ebp;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe66d;
         case 2:
             eax = (*out_eax);
@@ -87,13 +82,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe67d;
         case 3:
             eax = (*out_eax);
@@ -104,13 +99,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe684;
         case 4:
             eax = (*out_eax);
@@ -121,13 +116,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6a5;
         case 5:
             eax = (*out_eax);
@@ -138,13 +133,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6ae;
         case 6:
             eax = (*out_eax);
@@ -155,13 +150,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6b1;
         case 7:
             eax = (*out_eax);
@@ -172,13 +167,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6be;
         case 8:
             eax = (*out_eax);
@@ -189,13 +184,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6c0;
         case 9:
             eax = (*out_eax);
@@ -206,13 +201,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6c2;
         case 10:
             eax = (*out_eax);
@@ -223,13 +218,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6c5;
         case 11:
             eax = (*out_eax);
@@ -239,13 +234,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             ebp = (uintptr_t)machine_ebp;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6d5;
         case 12:
             eax = (*out_eax);
@@ -256,13 +251,13 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6de;
         case 13:
             eax = (*out_eax);
@@ -273,14 +268,14 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
             loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6e0;
         case 14:
             eax = (*out_eax);
@@ -291,14 +286,14 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
             loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6ea;
         case 15:
             eax = (*out_eax);
@@ -309,14 +304,14 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
             loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe6ef;
         case 16:
             eax = (*out_eax);
@@ -327,14 +322,14 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
             loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe708;
         case 17:
             eax = (*out_eax);
@@ -344,14 +339,14 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             ebp = (uintptr_t)machine_ebp;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
             loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe725;
         case 18:
             eax = (*out_eax);
@@ -361,14 +356,14 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             ebp = (uintptr_t)machine_ebp;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
             loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe736;
         case 19:
             eax = (*out_eax);
@@ -379,14 +374,14 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
             loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe741;
         case 20:
             eax = (*out_eax);
@@ -396,19 +391,18 @@ uintptr_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t p
             ebp = (uintptr_t)machine_ebp;
             edi = machine_edi;
             in_edi = l_14;
-            in_esi = l_10;
-            in_ebp = l_c;
-            in_ebx = l_8;
+            in_esi = l_10.f_0;
+            in_ebp = l_c.f_0;
+            in_ebx = l_8.f_0;
             loc_4 = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_8;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_8.f_0;
             *out_edi = l_14;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101fe747;
         default:
             break;
     }
-E_101fe650:;
     t1 = ((struct o_101fe650_1 *)self)->f_c;
     ((struct o_101fe650_1 *)self)->f_8 = 0x241u;
     if (t1 == 0)
@@ -420,7 +414,7 @@ E_101fe650:;
     {
         eax = t1;
     E_101fe66d:;
-        *out_eax = (XI_AT(-28) operator_delete(eax, out_eax, out_ecx));
+        (XI_AT(-28) operator_delete(eax, &pnx_callee_eax, out_ecx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         ((struct o_101fe650_1 *)self)->f_c = 0u;
@@ -438,7 +432,13 @@ E_101fe67d:;
         t4 = (uint32_t)((struct o_101fe650_1 *)self)->f_8 * 0x54u;
         *out_eax = t4;
         t5 = ((struct o_101fe650_1 *)self)->f_8;
-        t6 = (uint32_t)(XI_AT(-28) Allocator_Generic(XI_ROOM(t4), out_eax, out_ecx, out_edx));
+        {
+            l_14 = in_edi;
+            l_10.f_0 = in_esi;
+            pnx_callee_eax = (*out_eax);
+            *out_edx = edx;
+            t6 = (uint32_t)(XI_AT(-28) Allocator_Generic(XI_ROOM(t4), &pnx_callee_eax, out_ecx, out_edx));
+        }
         t7 = (*out_ecx);
         t8 = (*out_edx);
         if (t6 == 0u)
@@ -492,7 +492,10 @@ E_101fe67d:;
     }
 E_101fe6c5:;
     *out_eax = eax;
-    t12 = (YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step(0u, out_eax), ((struct x_menu_conf1 *)(*out_eax)));
+    {
+        pnx_callee_eax = (*out_eax);
+        t12 = (YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step(0, &pnx_callee_eax), ((struct x_menu_conf1 *)pnx_callee_eax));
+    }
     if (t12 != 0)
     {
         ebp = (uintptr_t)t12;
@@ -525,20 +528,20 @@ E_101fe6ef:;
     if ((((uint8_t *)ebp)[(int32_t)((uint32_t)(((int32_t)((uint32_t)edi + (((uint32_t)(((int32_t)edi) >> 0x1fu)) & 7u))) >> 3u))] & ((uint8_t)(1u << ((uint32_t)ecx & 0x1fu)))) != 0u)
     {
     E_101fe708:;
-        if (((struct o_100ae3f0_v562 *)(*(&g_10662e98.f_c14)))->f_30 != ((uint32_t)edi + 0x7040u))
+        if (((struct o_100ae3f0_v562 *)g_10663aac)->f_30 != ((uint32_t)edi + 0x7040u))
         {
             eax = (uint32_t)edi + 0x7040u;
-            edx = ((struct o_100ae3f0_v562 *)(*(&g_10662e98.f_c14)))->f_30;
+            edx = ((struct o_100ae3f0_v562 *)g_10663aac)->f_30;
         E_101fe736:;
-            *out_eax = (YkWndTrackMenu_do_Set(-36, self, eax, 0x80808080u, 0x2a5u, edx, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+            (YkWndTrackMenu_do_Set(-36, self, eax, 0x80808080u, 0x2a5u, edx, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
         }
         else
         {
             eax = (uint32_t)edi + 0x7040u;
-            edx = ((struct o_100ae3f0_v562 *)(*(&g_10662e98.f_c14)))->f_30;
+            edx = ((struct o_100ae3f0_v562 *)g_10663aac)->f_30;
         E_101fe725:;
             *out_eax = eax;
-            t13 = (YkWndTrackMenu_do_Set(-36, self, eax, 0x80509050u, 0x2a5u, edx, out_eax, out_ecx, out_edx), (*out_eax));
+            t13 = (YkWndTrackMenu_do_Set(-36, self, eax, 0x80509050u, 0x2a5u, edx, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
             loc_4 = t13;
         }
     }
@@ -554,10 +557,8 @@ E_101fe747:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     return loc_4;
-    return eax;
 }
 
-#undef YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step
 #undef YkWndTrackMenu_do_Set
 #undef l_10
 #undef l_14

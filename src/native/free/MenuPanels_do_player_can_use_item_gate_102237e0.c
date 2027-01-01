@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102237e0 */
 #define XI_TYPED
 #include "MenuPanels_do_player_can_use_item_gate_102237e0.h"
+#include "MenuPanels_ComputeEntryMode_1022d510.h"
 #include "MenuPanels_DecodeEntryState_1022d290.h"
 #include "menu_abisortw_fn_10224160_10224160.h"
 #include "player_can_use_item_gate_10097d50.h"
@@ -17,55 +18,46 @@
 extern uintptr_t MenuPanels_ComputeEntryFlags(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define MenuPanels_ComputeEntryFlags(sp, ...) (MenuPanels_ComputeEntryFlags)(__VA_ARGS__)
 #endif
-/* not converted yet: MenuPanels_ComputeEntryMode */
-#ifdef XI_JUDGE32
-#include "MenuPanels_ComputeEntryMode_1022d510.h"
-#ifdef XI_STACK
-#define MenuPanels_ComputeEntryMode(sp, a0, a1, a2, a3, a5, a6) (MenuPanels_ComputeEntryMode)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define MenuPanels_ComputeEntryMode(sp, a0, a1, a2, a3, a5, a6) (MenuPanels_ComputeEntryMode)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void MenuPanels_ComputeEntryMode(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define MenuPanels_ComputeEntryMode(sp, ...) (MenuPanels_ComputeEntryMode)(__VA_ARGS__)
-#endif
-uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, uintptr_t *arg6, uint8_t *arg7, uint8_t *arg8, uintptr_t arg1, uint8_t *arg2, uint8_t *arg3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, struct o_100013c0_t3 *arg6, uint8_t *arg7, uint8_t *arg8, uintptr_t arg1, uint8_t *arg2, uintptr_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(uintptr_t *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(uintptr_t *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(uintptr_t *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(uintptr_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(uintptr_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(uintptr_t *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(uintptr_t *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uintptr_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_n18526 *)(uintptr_t)(xi_my + (-40)))
+#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_101f35a0_v77 *)(uintptr_t)(xi_my + (-40)))
 #else
-    uintptr_t l_5c;
-    uintptr_t l_58;
-    uintptr_t l_54;
-    uintptr_t l_50;
-    uintptr_t l_4c;
-    uintptr_t l_48;
-    uintptr_t l_44;
-    uintptr_t l_40;
-    uintptr_t l_3c;
-    uintptr_t l_38;
-    uintptr_t l_34;
-    uintptr_t l_30;
-    uintptr_t l_2c;
-    struct o_n18526 l_28;
+    struct o_10010020_4 l_5c;
+    struct o_10010020_4 l_58;
+    struct o_10010020_4 l_54;
+    struct o_10010020_4 l_50;
+    struct o_10010020_4 l_4c;
+    struct o_10010020_4 l_48;
+    struct o_10010020_4 l_44;
+    struct o_10010020_4 l_40;
+    struct o_10010020_4 l_3c;
+    struct o_10010020_4 l_38;
+    struct o_100013c0_t3 l_34;
+    struct o_100013c0_t3 l_30;
+    struct o_100013c0_t3 l_2c;
+    struct o_101f35a0_v77 l_28;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
@@ -79,12 +71,12 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
     void *t7;
     uint32_t t8;
     uint32_t t9;
-    l_2c = in_ebx;
-    l_30 = in_esi;
-    l_34 = in_edi;
-    *arg6 = 0u;
+    l_2c.f_0 = in_ebx;
+    l_30.f_0 = in_esi;
+    l_34.f_0 = in_edi;
+    arg6->f_0 = 0u;
     *arg2 = (uint8_t)0u;
-    *arg3 = (uint8_t)0u;
+    *((uint8_t *)arg3) = (uint8_t)0u;
     *arg4 = (uint8_t)0u;
     *arg5 = (uint16_t)0u;
     *arg7 = (uint8_t)0u;
@@ -101,10 +93,14 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
     else
     {
         eax = t1;
-        l_38 = arg1;
+        l_38.f_0 = arg1;
         *out_eax = eax;
         *out_edx = arg1;
-        t3 = (menu_abisortw_fn_10224160((struct o_10224160_0 *)g_10667148, arg1, out_eax, out_ecx, out_edx, &pnx_callee_esi), (struct o_102237e0_t3 *)0);
+        {
+            pnx_callee_eax = (*out_eax);
+            pnx_callee_esi = reg_esi;
+            t3 = (menu_abisortw_fn_10224160((struct o_10224160_0 *)g_10667148, arg1, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_102237e0_t3 *)pnx_callee_eax));
+        }
         t4 = (*out_edx);
         if (t3 == 0)
         {
@@ -117,14 +113,14 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
             t5 = ((struct o_102237e0_t3 *)eax)->f_11;
             l_28.f_0 = t5;
             t6 = ((struct o_102237e0_t3 *)eax)->f_12;
-            *(&l_28.f_4) = t6;
-            l_38 = (uintptr_t)(&l_28);
-            *(&l_28.f_8) = 1u;
-            *(&l_28.f_c) = 0x20u;
+            ((struct o_10002780_0 *)&l_28.a_4[0])->f_0 = t6;
+            l_38.f_0 = (uintptr_t)(&l_28);
+            ((struct o_10002780_0 *)&l_28.a_4[1])->f_0 = 1u;
+            ((struct o_10002780_0 *)&l_28.a_4[2])->f_0 = 0x20u;
             t7 = (void *)((void *)(((struct o_102237e0_t3 *)eax)->f_13));
-            *(&l_28.f_10) = (uintptr_t)t7;
-            *((uint32_t *)&l_28.p_14) = 0u;
-            *(&l_28.f_18) = 0u;
+            ((struct o_10002780_0 *)&l_28.a_4[3])->f_0 = (uintptr_t)t7;
+            ((struct o_100013c0_t3 *)&l_28.p_14)->f_0 = 0u;
+            ((struct o_10002780_0 *)&l_28.f_18)->f_0 = 0u;
             *((uint8_t *)&l_28.p_1c) = (uint8_t)0u;
             *((uint8_t *)&l_28.p_1d) = (uint8_t)0u;
             *((uint8_t *)&l_28.p_1e) = (uint8_t)0u;
@@ -138,22 +134,36 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
             *((uint8_t *)&l_28.p_26) = (uint8_t)0u;
             *((uint8_t *)&l_28.p_27) = (uint8_t)0u;
             *out_ebx = 0u;
-            MenuPanels_ComputeEntryFlags(-60, 0x0u, (uintptr_t)t7, (uintptr_t)(&l_28), in_ebx, in_edi, (uintptr_t)(&l_28), in_esi, in_edi, in_esi, (uintptr_t)(&l_28), &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            {
+                l_34.f_0 = l_34.f_0;
+                l_30.f_0 = l_30.f_0;
+                l_2c.f_0 = l_2c.f_0;
+                l_28.f_0 = t5;
+                MenuPanels_ComputeEntryFlags(-60, 0x0u, (uintptr_t)t7, (*out_eax), (*out_ebx), reg_edi, (uintptr_t)(&l_28), reg_esi, reg_edi, reg_esi, (uintptr_t)(&l_28), &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            }
             t8 = (uint32_t)(*out_ecx);
             t9 = (uint32_t)(*out_edx);
-            l_3c = (uintptr_t)(&l_28);
-            (MenuPanels_ComputeEntryMode(-64, (uintptr_t)(&l_28), (uintptr_t)(&l_28), in_edi, in_esi, out_ecx, out_edx), 0u);
-            l_40 = (uintptr_t)arg8;
-            l_44 = (uintptr_t)arg7;
-            l_48 = (uintptr_t)arg6;
-            l_4c = (uintptr_t)arg5;
-            l_50 = (uintptr_t)arg4;
-            l_54 = (uintptr_t)arg3;
-            l_58 = (uintptr_t)arg2;
-            l_5c = (uintptr_t)(&l_28);
+            l_3c.f_0 = (uintptr_t)(&l_28);
+            {
+                l_38.f_0 = (uintptr_t)(&l_28);
+                l_34.f_0 = l_34.f_0;
+                l_30.f_0 = l_30.f_0;
+                l_2c.f_0 = l_2c.f_0;
+                *out_ecx = t8;
+                *out_edx = t9;
+                (XI_AT(-64) MenuPanels_ComputeEntryMode((struct o_1022d510_0 *)(&l_28), (uintptr_t)(&l_28), reg_edi, reg_esi, out_ecx, out_edx));
+            }
+            l_40.f_0 = (uintptr_t)arg8;
+            l_44.f_0 = (uintptr_t)arg7;
+            l_48.f_0 = (uintptr_t)arg6;
+            l_4c.f_0 = (uintptr_t)arg5;
+            l_50.f_0 = (uintptr_t)arg4;
+            l_54.f_0 = arg3;
+            l_58.f_0 = (uintptr_t)arg2;
+            l_5c.f_0 = (uintptr_t)(&l_28);
             *out_eax = (uintptr_t)(&l_28);
-            *out_edx = (uintptr_t)arg3;
-            t10 = MenuPanels_DecodeEntryState(0u, (uintptr_t)arg4, arg4, arg6, arg7, arg8, (uintptr_t)(&l_28), arg2, arg3, (uintptr_t)arg8, in_ebx, (uintptr_t)arg4, edx, in_esi, (uintptr_t)arg5, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+            *out_edx = arg3;
+            t10 = MenuPanels_DecodeEntryState(0u, (uintptr_t)arg4, arg4, arg6, arg7, arg8, (uintptr_t)(&l_28), arg2, (uint8_t *)arg3, (*out_eax), (*out_ebx), (uintptr_t)arg4, (*out_edx), reg_esi, (uintptr_t)arg5, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             t11 = (*out_edx);
             eax = t10;
             edx = t11;
@@ -165,7 +175,6 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
 }
 
 #undef MenuPanels_ComputeEntryFlags
-#undef MenuPanels_ComputeEntryMode
 #undef l_28
 #undef l_2c
 #undef l_30
@@ -182,4 +191,4 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
 #undef l_5c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_do_player_can_use_item_gate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a11) MenuPanels_do_player_can_use_item_gate((uint8_t *)(uintptr_t)(a0), (uint16_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uint8_t *)(uintptr_t)(a3), (uint8_t *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uint8_t *)(uintptr_t)(a6), (uint8_t *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define MenuPanels_do_player_can_use_item_gate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a11) MenuPanels_do_player_can_use_item_gate((uint8_t *)(uintptr_t)(a0), (uint16_t *)(uintptr_t)(a1), (struct o_100013c0_t3 *)(uintptr_t)(a2), (uint8_t *)(uintptr_t)(a3), (uint8_t *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uint8_t *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

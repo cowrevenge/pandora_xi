@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CCritSec_Unlock(uint32_t *self);
+uintptr_t CCritSec_Unlock(struct o_100013c0_t3 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CCritSec_Unlock(a0) CCritSec_Unlock((uint32_t *)(uintptr_t)(a0))
+#define CCritSec_Unlock(a0) ((uint32_t)(uintptr_t)CCritSec_Unlock((struct o_100013c0_t3 *)(uintptr_t)(a0)))
 #endif

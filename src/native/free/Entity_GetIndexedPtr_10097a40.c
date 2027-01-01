@@ -1,17 +1,15 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10097a40 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10097a40.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Entity_GetIndexedPtr_10097a40.h"
 
-struct o_10097a40_r *Entity_GetIndexedPtr(struct o_10097a40_0 *self)
+uint32_t Entity_GetIndexedPtr(unsigned char *self)
 {
-    uint32_t index = (uint32_t)self->f_2a2;
+const uint32_t index = (uint32_t)xi_ld16(self + (674));
     if (index == 0u)
     {
-        return 0;
+        return 0u;
     }
-    return (struct o_10097a40_r *)g_10480af0[(int32_t)index];
-    return 0;
-}
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define Entity_GetIndexedPtr(a0) ((uint32_t)(uintptr_t)Entity_GetIndexedPtr((struct o_10097a40_0 *)(uintptr_t)(a0)))
+    return xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + index * 4u));
+    return 0u;
+}

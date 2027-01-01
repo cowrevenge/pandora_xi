@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d8140 */
 #define XI_TYPED
 #include "YkWndAuctionItem_Open_101d8140.h"
+#include "get_font_by_index_101c8c30.h"
 
 /* not converted yet: TargetMenu_SetText */
 #ifdef XI_JUDGE32
@@ -25,13 +26,6 @@ extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, 
 #else
 extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
-/* not converted yet: get_font_by_index */
-#ifdef XI_JUDGE32
-#include "get_font_by_index_101c8c30.h"
-#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void get_font_by_index(uintptr_t, uintptr_t *);
 #endif
 /* not converted yet: YkWndAuctionItem_MakeListOwn */
 #ifdef XI_JUDGE32
@@ -66,25 +60,26 @@ void YkWndAuctionItem_Open(uint32_t pnx_entry, struct o_101d8140_1 *self, uint32
     uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t10;
-    uintptr_t t11;
+    uint32_t t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t2;
     uintptr_t t3;
-    uintptr_t t4;
-    uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
@@ -166,7 +161,6 @@ void YkWndAuctionItem_Open(uint32_t pnx_entry, struct o_101d8140_1 *self, uint32
         default:
             break;
     }
-E_101d8140:;
     self->f_898 = (uint8_t)((uint8_t)arg1);
     if (((uint32_t)((int8_t)arg1)) == 0u)
     {
@@ -178,13 +172,13 @@ E_101d8159:;
         goto L_101d822f;
     }
 E_101d8160:;
-    if ((*(&g_10662e98.f_568))->f_8 == 0)
+    if (g_10663400->f_8 == 0)
     {
         goto L_101d822f;
     }
-    eax = (uintptr_t)(*(&g_10662e98.f_568))->f_8;
+    eax = (uintptr_t)g_10663400->f_8;
 E_101d8170:;
-    if (((struct o_101d8140_v36 *)eax)->f_6e != 0u)
+    if (((struct o_101d8140_v39 *)eax)->f_6e != 0u)
     {
         goto L_101d822f;
     }
@@ -194,7 +188,7 @@ E_101d817b:;
     *out_eax = eax;
     *out_ecx = 0u;
     *out_edx = in_edx;
-    t1 = (get_font_by_index(4u, out_eax), (*out_eax));
+    t1 = (get_font_by_index(4u, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -207,13 +201,13 @@ E_101d817b:;
     {
         eax = t1;
     E_101d8197:;
-        t4 = ((struct o_101d8140_v58 *)(*((uintptr_t *)eax)))->f_124;
+        t4 = ((struct o_101d8140_v61 *)(*((uintptr_t *)eax)))->f_124;
         self->f_8a8 = t4;
-        t5 = ((struct o_101d8140_v58 *)(*((uintptr_t *)eax)))->f_12c;
+        t5 = ((struct o_101d8140_v61 *)(*((uintptr_t *)eax)))->f_12c;
         self->f_8ac = t5;
-        t6 = ((struct o_101d8140_v58 *)(*((uintptr_t *)eax)))->f_128;
+        t6 = ((struct o_101d8140_v61 *)(*((uintptr_t *)eax)))->f_128;
         self->f_8b0 = t6;
-        t7 = ((struct o_101d8140_v58 *)(*((uintptr_t *)eax)))->f_1a0;
+        t7 = ((struct o_101d8140_v61 *)(*((uintptr_t *)eax)))->f_1a0;
         t8 = *((uintptr_t *)eax);
         self->f_8b4 = t7;
         eax = t7;
@@ -223,13 +217,16 @@ E_101d817b:;
 E_101d81cf:;
     *out_eax = eax;
     *out_edx = edx;
-    t9 = StringPageDestroyAll(-8, 0u, 0x12u, 0u, 0xdu, 0x12u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t9 = StringPageDestroyAll(-20, (uintptr_t)((void *)(*out_ecx)), 0x12u, (*out_edx), 0xdu, 0x12u, &pnx_callee_eax, out_ecx, out_edx);
     t10 = (*out_edx);
     *out_edx = t10;
-    t11 = TargetMenu_SetText(-16, g_1057847c, t9, 2u, eax, edx, 0u, out_edx);
+    t11 = ((uint32_t)TargetMenu_SetText(-16, g_1057847c, t9, 2u, (*out_eax), (*out_edx), (*out_esi), out_edx));
     t12 = (*out_edx);
-    t13 = (YkWndAuctionItem_MakeListOwn(-8, 0x0u, (uintptr_t)self, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
-    XI_CALL_AT(-4, (uintptr_t)self->f_0->f_70, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    {
+        pnx_callee_eax = (*out_eax);
+        t13 = (YkWndAuctionItem_MakeListOwn(-8, 0x0u, (uintptr_t)self, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    }
+    XI_CALL_AT(-4, (uintptr_t)self->f_0->f_70, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     *out_esi = in_esi;
     return;
 L_101d81fb:;
@@ -239,12 +236,12 @@ E_101d81fb:;
         goto L_101d821f;
     }
 E_101d820b:;
-    YkWndSearchList_OpenSearch(-32, 0x0u, (uintptr_t)self, 1u, 0u, 0u, 8u, (uintptr_t)(&self->a_18[501]), 0u, in_df, (uintptr_t)(&self->a_18[501]), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    YkWndSearchList_OpenSearch(-32, 0x0u, (uintptr_t)self, 1u, 0u, 0u, 8u, (uintptr_t)(&self->f_7ec), 0u, in_df, (uintptr_t)(&self->f_7ec), reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     *out_esi = in_esi;
     return;
 L_101d821f:;
 E_101d821f:;
-    YkWndSearchList_OpenSearch(-32, 0x0u, (uintptr_t)self, 1u, 0u, 0u, 5u, (uintptr_t)(&self->a_18[501]), 0u, in_df, (((uint32_t)((int8_t)arg1)) & 0xffffff00u) | ((uint8_t)arg2), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    YkWndSearchList_OpenSearch(-32, 0x0u, (uintptr_t)self, 1u, 0u, 0u, 5u, (uintptr_t)(&self->f_7ec), 0u, in_df, (((uint32_t)((int8_t)arg1)) & 0xffffff00u) | ((uint8_t)arg2), reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
 L_101d822f:;
 E_101d822f:;
     *out_esi = in_esi;
@@ -253,7 +250,6 @@ E_101d822f:;
 
 #undef TargetMenu_SetText
 #undef StringPageDestroyAll
-#undef get_font_by_index
 #undef YkWndAuctionItem_MakeListOwn
 #undef YkWndSearchList_OpenSearch
 #undef l_4

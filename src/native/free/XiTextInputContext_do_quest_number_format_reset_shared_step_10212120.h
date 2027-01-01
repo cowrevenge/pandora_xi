@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiTextInputContext_do_quest_number_format_reset_shared_step(uint32_t param_1, uint32_t param_2);
+uint32_t XiTextInputContext_do_quest_number_format_reset_shared_step(uint32_t param_1, uint32_t param_2);

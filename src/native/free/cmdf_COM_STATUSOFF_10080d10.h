@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void cmdf_COM_STATUSOFF(uint32_t param);
+uint32_t cmdf_COM_STATUSOFF(uint32_t param);

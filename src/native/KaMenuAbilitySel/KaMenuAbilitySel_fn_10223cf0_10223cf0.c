@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "KaMenuAbilitySel_fn_10223cf0_10223cf0.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
-
-/* not converted yet: YmSePlayWindowSelect */
-#ifdef XI_JUDGE32
 #include "YmSePlayWindowSelect_10037e90.h"
-#ifdef XI_STACK
-#define YmSePlayWindowSelect(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmSePlayWindowSelect)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define YmSePlayWindowSelect(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmSePlayWindowSelect)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t YmSePlayWindowSelect(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define YmSePlayWindowSelect(sp, ...) (YmSePlayWindowSelect)(__VA_ARGS__)
-#endif
+
 uintptr_t KaMenuAbilitySel_fn_10223cf0(struct o_10223cf0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -71,17 +60,17 @@ uintptr_t KaMenuAbilitySel_fn_10223cf0(struct o_10223cf0_0 *self, uint32_t arg1,
         goto L_10223def;
     }
 L_10223d06:;
-    if (self->f_14 == 0)
+    if (self->f_14 == 0u)
     {
         eax = self->f_14;
         goto L_10223d4f;
     }
     eax = self->f_14;
-    if (eax == 1u)
+    if (((uint32_t)eax) == 1u)
     {
         goto L_10223d31;
     }
-    eax = (uint32_t)eax - 1u;
+    eax = ((uint32_t)eax) - 1u;
     if (((uint32_t)eax) != 1u)
     {
         eax = ((uint32_t)eax) - 1u;
@@ -96,7 +85,7 @@ L_10223d06:;
     t4 = (*out_ecx);
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = YmSePlayWindowSelect(-4, t4, edx, 0u, pnx_st, pnx_top, 0u, out_ecx, out_edx);
+    t6 = (XI_AT(-4) YmSePlayWindowSelect((void **)t4, edx, 0u, pnx_st, pnx_top, 0u, out_ecx, out_edx));
     t7 = (*out_edx);
     d8 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t7;
@@ -110,7 +99,7 @@ L_10223d31:;
     t12 = (*out_ecx);
     t13 = (*out_edx);
     *out_edx = t13;
-    t14 = YmSePlayWindowSelect(-4, t12, edx, 0u, pnx_st, pnx_top, 0u, out_ecx, out_edx);
+    t14 = (XI_AT(-4) YmSePlayWindowSelect((void **)t12, edx, 0u, pnx_st, pnx_top, 0u, out_ecx, out_edx));
     t15 = (*out_edx);
     d16 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t15;
@@ -128,7 +117,7 @@ L_10223d4f:;
 L_10223d65:;
     *out_eax = eax;
     *out_edx = edx;
-    t21 = YmSePlayWindowSelect(-4, ecx, edx, 0u, pnx_st, pnx_top, 0u, out_ecx, out_edx);
+    t21 = (XI_AT(-4) YmSePlayWindowSelect((void **)ecx, edx, 0u, pnx_st, pnx_top, 0u, out_ecx, out_edx));
     t22 = (*out_edx);
     d23 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t22;
@@ -141,16 +130,16 @@ L_10223d6d:;
         edx = in_edx;
         goto L_10223def;
     }
-    if (self->f_14 == 0)
+    if (self->f_14 == 0u)
     {
         goto L_10223dcd;
     }
     eax = self->f_14;
-    if (eax == 1u)
+    if (((uint32_t)eax) == 1u)
     {
         goto L_10223da8;
     }
-    eax = (uint32_t)eax - 1u;
+    eax = ((uint32_t)eax) - 1u;
     if (((uint32_t)eax) != 1u)
     {
         eax = ((uint32_t)eax) - 1u;
@@ -187,8 +176,6 @@ L_10223def:;
     *out_edx = edx;
     return eax;
 }
-
-#undef YmSePlayWindowSelect
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define KaMenuAbilitySel_fn_10223cf0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a4) KaMenuAbilitySel_fn_10223cf0((struct o_10223cf0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

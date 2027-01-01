@@ -14,25 +14,54 @@
 extern uintptr_t FsKeyboard_is_plain_key_down(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define FsKeyboard_is_plain_key_down(sp, ...) (FsKeyboard_is_plain_key_down)(__VA_ARGS__)
 #endif
-void FsKeyboard_isShiftDown(uint32_t param_1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void FsKeyboard_isShiftDown(uintptr_t param_1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    char cVar1;
-    cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-16, 0x2a, param_1, (*out_edx), out_edx));
-    if (cVar1 == '\0')
+    uint32_t reg_esi = in_esi;
+    uint32_t in0_ecx = (uint32_t)(*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uintptr_t t3;
+    uint32_t t4;
+    *out_ecx = self;
+    *out_edx = in_edx;
+    t1 = ((uint32_t)FsKeyboard_is_plain_key_down(-16, 0x2au, param_1, (*out_edx), out_edx));
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = (uint32_t)t3;
+    if (((uint8_t)eax) != 0u)
     {
-        cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-16, 54u, in_esi, (*out_edx), out_edx));
-        if (cVar1 == '\0')
-        {
-            *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
-            return;
-        }
+        goto L_10123375;
     }
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
-    return;
+    *out_eax = eax;
+    t4 = ((uint32_t)FsKeyboard_is_plain_key_down(-16, 0x36u, param_1, (*out_edx), out_edx));
+    eax = t4;
+    if (((uint8_t)eax) != 0u)
+    {
+        goto L_10123375;
+    }
+    reg_esi = in_esi;
+    {
+        *out_eax = eax;
+        return;
+    }
+L_10123375:;
+    reg_esi = in_esi;
+    {
+        *out_eax = (eax & 0xffffff00u) | 1u;
+        return;
+    }
 }
 
 #undef FsKeyboard_is_plain_key_down
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsKeyboard_isShiftDown(a0, a1, a2, a3, a4, a5) (XI_SP(a2) FsKeyboard_isShiftDown((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define FsKeyboard_isShiftDown(a0, a1, a2, a3, a4, a5) (XI_SP(a2) FsKeyboard_isShiftDown((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

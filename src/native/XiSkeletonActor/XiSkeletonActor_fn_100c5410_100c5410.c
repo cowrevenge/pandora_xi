@@ -19,13 +19,13 @@ uintptr_t XiSkeletonActor_fn_100c5410(uint32_t in_edx, uintptr_t *out_eax, uintp
     XI_ENTER
     uintptr_t eax;
     uintptr_t edx = in_edx;
-    struct o_100c5410_t3 **t1;
+    struct o_100c5410_v6 *t1;
     uintptr_t t2;
-    struct o_100c5410_t3 *t3;
+    struct o_100a7b80_v899 *t3;
     uintptr_t t4;
     uintptr_t t5;
     *out_edx = in_edx;
-    t1 = ((struct o_100c5410_t3 **)XiActorHandle_GetActor(-4, (uintptr_t)(&g_1047d600), edx, 0u, out_eax, out_edx));
+    t1 = ((struct o_100c5410_v6 *)XiActorHandle_GetActor(-4, (uintptr_t)(&g_1047d600), edx, 0u, out_eax, out_edx));
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -35,10 +35,10 @@ uintptr_t XiSkeletonActor_fn_100c5410(uint32_t in_edx, uintptr_t *out_eax, uintp
     else
     {
         eax = (uintptr_t)t1;
-        *out_eax = (uintptr_t)((struct o_100c5410_t3 **)eax);
-        *out_edx = (uintptr_t)(*((struct o_100c5410_t3 **)eax));
-        t3 = *((struct o_100c5410_t3 **)eax);
-        t4 = XI_CALL_AT(0, (uintptr_t)t3->f_334, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100c5410_t3 **)eax), (uintptr_t)1u);
+        *out_eax = (uintptr_t)((struct o_100c5410_v6 *)eax);
+        *out_edx = (uintptr_t)((struct o_100c5410_v6 *)eax)->f_0;
+        t3 = ((struct o_100c5410_v6 *)eax)->f_0;
+        t4 = XI_CALL_AT(0, (uintptr_t)t3->f_334, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100c5410_v6 *)eax), (uintptr_t)1u);
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

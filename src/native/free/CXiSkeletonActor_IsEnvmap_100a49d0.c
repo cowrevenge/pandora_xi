@@ -4,7 +4,7 @@
 
 void CXiSkeletonActor_IsEnvmap(struct o_100a48a0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(param_1->f_734 & 1)));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((uint32_t)param_1->f_734 & 1)));
     return;
 }
 

@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "packet_byte_to_radians_100dd990.h"
 
-uint32_t packet_byte_to_radians(uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t packet_byte_to_radians(uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    uint32_t a_4;
+    uintptr_t a_4;
     a_4 = arg_0x4;
-    uint32_t t1;
+    uintptr_t t1;
     t1 = (uint8_t)arg_0x4;
     arg_0x4 = t1;
     a_4 = t1;
@@ -16,4 +16,4 @@ uint32_t packet_byte_to_radians(uint32_t arg_0x4, double *pnx_st, unsigned *pnx_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define packet_byte_to_radians(a0, a1, a2, a3, a4) packet_byte_to_radians((a1), (a2), (a3), (a4))
+#define packet_byte_to_radians(a0, a1, a2, a3, a4) packet_byte_to_radians((uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4))

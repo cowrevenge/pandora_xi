@@ -23,13 +23,13 @@ void RecvStdChat_wraps_do_iswspace(struct x_menu_conf1 *param_1, struct x_menu_c
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_ecx = (uintptr_t)g_10662dc0;
-    uintptr_t uVar1;
+    uint32_t uVar1;
     if (g_10662dc0 == 0)
     {
         *out_eax = 0xffffffff;
         return;
     }
-    uVar1 = TextInputFiles_do_iswspace(-12, (uintptr_t)((struct o_101a8b50_v110 *)(*out_ecx)), (uintptr_t)param_1, (uintptr_t)param_2, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    uVar1 = ((uint32_t)TextInputFiles_do_iswspace(-12, (uintptr_t)((struct o_101a8b50_v132 *)(*out_ecx)), (uintptr_t)param_1, (uintptr_t)param_2, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     *out_eax = uVar1;
     return;
 }

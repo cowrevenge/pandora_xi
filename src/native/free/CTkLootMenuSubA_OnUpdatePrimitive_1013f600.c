@@ -1,43 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013f600.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013f600 */
+#define XI_TYPED
 #include "CTkLootMenuSubA_OnUpdatePrimitive_1013f600.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 
-uint32_t CTkLootMenuSubA_OnUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t CTkLootMenuSubA_OnUpdatePrimitive(uint32_t pnx_entry, struct o_1013f600_1 *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    ;
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
     switch (pnx_entry)
     {
-    case 0x1013f607u: eax = machine_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_1013f607;
-    case 0x1013f613u: eax = machine_eax; edx = (*out_edx); goto E_1013f613;
-    default: break;
+        case 1:
+            eax = machine_eax;
+            self = ((struct o_1013f600_1 *)(*out_ecx));
+            in_edx = (uint32_t)(*out_edx);
+            goto E_1013f607;
+        case 2:
+            eax = machine_eax;
+            edx = (uint32_t)(*out_edx);
+            goto E_1013f613;
+        default:
+            break;
     }
-E_1013f600:
-    if (xi_ld8(self + (16)) == 0u)
+    if (self->f_10 == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(self + (16));
+        eax = (in_eax & 0xffffff00u) | self->f_10;
         edx = in_edx;
     }
     else
     {
-E_1013f607:
+    E_1013f607:;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-
-    t1 = (uint32_t)(uintptr_t)(CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1au), 0u, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1au), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+        t1 = (XI_AT(-8) CTkMenuCtrlData_GetWindowLocate((struct o_10118f70_0 *)self->f_8, reg_edi, reg_esi, (uintptr_t)(&self->p_1a), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
-E_1013f613:
+E_1013f613:;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkLootMenuSubA_OnUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) CTkLootMenuSubA_OnUpdatePrimitive(((a0) == 0x1013f607u ? 1u : (a0) == 0x1013f613u ? 2u : 0u), (struct o_1013f600_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

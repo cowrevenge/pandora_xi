@@ -30,12 +30,12 @@ uint32_t gcZoneChangeSet(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uin
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t10;
-    uintptr_t t12;
+    uint32_t t12;
     uintptr_t t13;
     uint32_t t14;
     uintptr_t t15;
-    uintptr_t t17;
-    uint32_t t18;
+    uint32_t t17;
+    uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
     uint32_t t20;
@@ -46,11 +46,11 @@ uint32_t gcZoneChangeSet(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uin
     uintptr_t t25;
     uint32_t t26;
     uintptr_t t27;
-    uintptr_t t3;
-    uintptr_t t4;
+    uint32_t t3;
+    uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uintptr_t t8;
+    uint32_t t8;
     uintptr_t t9;
     if (g_104dfd98 == 0)
     {
@@ -74,7 +74,7 @@ L_100fc59e:;
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
 L_100fc5a2:;
-    ((struct o_100fc580_v12 *)esi)->f_18_2 = (uint16_t)2u;
+    ((struct o_100fc580_v12 *)esi)->f_18 = (uint16_t)2u;
     t3 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c338;
     ((struct o_100fc580_v12 *)esi)->f_4 = t3;
     t4 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c33c;
@@ -108,7 +108,7 @@ L_100fc5a2:;
     t20 = enDirCliToNet((void *)(*out_ecx), t18, edx, pnx_st, pnx_top, 0u, out_ecx, out_edx);
     t21 = (*out_ecx);
     t22 = (uint32_t)(*out_edx);
-    ((struct o_100fc580_v12 *)esi)->f_1b_1 = (uint8_t)((uint8_t)t20);
+    ((struct o_100fc580_v12 *)esi)->f_1b = (uint8_t)((uint8_t)t20);
     *out_ecx = t21;
     *out_edx = t22;
     t23 = enQueSet((struct o_100ddd20_0 *)esi, 0x1cu, 0u, out_edx);

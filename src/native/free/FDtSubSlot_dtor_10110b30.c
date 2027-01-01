@@ -8,16 +8,15 @@ void FDtSubSlot_dtor(struct o_10110b30_0 *self, uint32_t in_edx, uintptr_t *out_
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
     uintptr_t t1;
     uint32_t t2;
     self->f_0 = (uintptr_t)c_10332ec4;
     *out_edx = in_edx;
-    t1 = (XI_AT(-8) NetCellFont_Release((struct o_101090a0_0 *)(&self->a_c[0]), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    t1 = (XI_AT(-8) NetCellFont_Release((struct o_101090a0_0 *)(&self->a_c[0]), (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
-    FDtObject_dtor((struct o_100a5730_0 *)self);
-    return;
+    FDtObject_dtor((struct o_10002780_0 *)self);
     return;
 }
 

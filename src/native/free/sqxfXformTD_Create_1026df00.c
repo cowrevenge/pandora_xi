@@ -1,8 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026df00 */
 #define XI_TYPED
 #include "sqxfXformTD_Create_1026df00.h"
-#include "sqxfXformTD_Init_1026df20.h"
 
+/* not converted yet: sqxfXformTD_Init */
+#ifdef XI_JUDGE32
+#include "sqxfXformTD_Init_1026df20.h"
+#ifdef XI_STACK
+#define sqxfXformTD_Init(sp, a0, a1, a2, a4, a5, a6) (sqxfXformTD_Init)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+#define sqxfXformTD_Init(sp, a0, a1, a2, a4, a5, a6) (sqxfXformTD_Init)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#endif
+#else
+extern void sqxfXformTD_Init(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define sqxfXformTD_Init(sp, ...) (sqxfXformTD_Init)(__VA_ARGS__)
+#endif
 /* not converted yet: sqMemPoolAlloc */
 #ifdef XI_JUDGE32
 #include "sqMemPoolAlloc_10275da0.h"
@@ -25,11 +36,12 @@ void sqxfXformTD_Create(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, ui
     uintptr_t pnx_callee_esi = 0u;
     struct o_1026df00_v14 *uVar1;
     uVar1 = ((struct o_1026df00_v14 *)sqMemPoolAlloc(-24, 0x0u, 28u, 1u, 124u, (uintptr_t)(&g_103b1040), 28u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    ((XI_AT(-28) sqxfXformTD_Init(((void *)(*out_ecx)), (struct o_1026df20_1 *)uVar1, (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    (sqxfXformTD_Init(-28, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)uVar1, (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     *out_eax = (uintptr_t)uVar1;
     return;
 }
 
+#undef sqxfXformTD_Init
 #undef sqMemPoolAlloc
 
 /* the judge's shim includes this file and calls it with 32-bit words */

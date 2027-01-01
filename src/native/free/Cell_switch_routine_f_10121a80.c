@@ -29,11 +29,11 @@ uint32_t Cell_switch_routine_f(uint32_t arg1, uint32_t in_edx, uintptr_t *out_ed
         case 5:
             goto L_10121b47;
         default:
-            XI_TRAP(0x121a8du, "switch");
+            XI_TRAP(0u, "switch");
     }
     return 0;
 L_10121a94:;
-    eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_238;
+    eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238;
     edx = in_edx;
 L_10121b53:;
     if ((eax & 0x10000000u) == 0u)
@@ -43,39 +43,39 @@ L_10121b53:;
     *out_edx = edx;
     return 1u;
 L_10121aa4:;
-    eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_228;
+    eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_228;
     edx = in_edx;
     goto L_10121b53;
 L_10121ab5:;
-    if ((((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_238 & 0x10000000u) == 0u)
+    if ((((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238 & 0x10000000u) == 0u)
     {
-        eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_238 & 0x10000000u;
-        ecx = *(&g_104e1958.a_0[0].f_3ec);
+        eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238 & 0x10000000u;
+        ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
         eax = eax & 0xffffff00u;
     }
     else
     {
-        eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_238 & 0x10000000u;
-        ecx = *(&g_104e1958.a_0[0].f_3ec);
+        eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238 & 0x10000000u;
+        ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
         eax = (eax & 0xffffff00u) | 1u;
     }
-    t3 = ((struct o_10121750_v8 *)ecx)->f_228;
-    ((struct o_10121750_v8 *)ecx)->f_22c = 0u;
-    ((struct o_10121750_v8 *)ecx)->f_228 = (uint32_t)(t3 & 0x10000000u);
+    t3 = ((struct o_10121530_v5 *)ecx)->f_228;
+    ((struct o_10121530_v5 *)ecx)->f_22c = 0u;
+    ((struct o_10121530_v5 *)ecx)->f_228 = (uint32_t)(t3 & 0x10000000u);
     *out_edx = t3 & 0x10000000u;
     return eax;
 L_10121aef:;
-    t2 = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_228 & 0x10000000u;
+    t2 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_228 & 0x10000000u;
     if (t2 == 0u)
     {
         eax = t2;
         ecx = t2;
-        edx = *(&g_104e1958.a_0[0].f_3ec);
+        edx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
         goto L_10121b1a;
     }
     eax = t2;
     ecx = t2;
-    edx = *(&g_104e1958.a_0[0].f_3ec);
+    edx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
     ((struct o_10120d70_v1 *)edx)->f_22c = 0u;
     ((struct o_10120d70_v1 *)edx)->f_228 = (uint32_t)ecx;
     *out_edx = edx;
@@ -86,22 +86,21 @@ L_10121b1a:;
     *out_edx = edx;
     return eax & 0xffffff00u;
 L_10121b2a:;
-    if ((((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_220 & 0x10000000u) == 0u)
+    if ((((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_220 & 0x10000000u) == 0u)
     {
         edx = in_edx;
         goto L_10121b64;
     }
     return 1u;
 L_10121b47:;
-    eax = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_230;
-    edx = *(&g_104e1958.a_0[0].f_3ec);
+    eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_230;
+    edx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
     goto L_10121b53;
 L_10121b64:;
     *out_edx = edx;
     return 0u;
 L_10121b67:;
     return arg1 & 0xffffff00u;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

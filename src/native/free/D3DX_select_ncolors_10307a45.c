@@ -6,23 +6,23 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_20;
-    uint32_t l_1c;
-    uint32_t l_18;
+    struct o_100013c0_t3 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
     uint32_t l_14;
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uint32_t eax;
     uint32_t ebx;
@@ -48,14 +48,14 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307a5d;
         case 2:
             eax = in_eax;
@@ -63,14 +63,14 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307a65;
         case 3:
             eax = in_eax;
@@ -78,14 +78,14 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307a68;
         case 4:
             eax = in_eax;
@@ -93,14 +93,14 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307a6e;
         case 5:
             eax = in_eax;
@@ -108,14 +108,14 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307a72;
         case 6:
             eax = in_eax;
@@ -123,15 +123,15 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_c = l_c;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307a7b;
         case 7:
             eax = in_eax;
@@ -139,15 +139,15 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_c = l_c;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307a8e;
         case 8:
             eax = in_eax;
@@ -155,15 +155,15 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_c = l_c;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307a8f;
         case 9:
             eax = in_eax;
@@ -171,15 +171,15 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_c = l_c;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307a9a;
         case 10:
             eax = in_eax;
@@ -187,16 +187,16 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307aa5;
         case 11:
             eax = in_eax;
@@ -204,16 +204,16 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307ab2;
         case 12:
             eax = in_eax;
@@ -221,17 +221,17 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307ab4;
         case 13:
             eax = in_eax;
@@ -239,17 +239,17 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307ab7;
         case 14:
             eax = in_eax;
@@ -257,16 +257,16 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307ac3;
         case 15:
             eax = in_eax;
@@ -274,17 +274,17 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307ac5;
         case 16:
             eax = in_eax;
@@ -292,17 +292,17 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307ac8;
         case 17:
             eax = in_eax;
@@ -310,17 +310,17 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307ad1;
         case 18:
             eax = in_eax;
@@ -328,17 +328,17 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307ad8;
         case 19:
             eax = in_eax;
@@ -346,17 +346,17 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307af1;
         case 20:
             eax = in_eax;
@@ -364,17 +364,17 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307b02;
         case 21:
             eax = in_eax;
@@ -382,22 +382,21 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_20;
-            in_esi = l_1c;
-            in_ebx = l_18;
+            in_edi = l_20.f_0;
+            in_esi = l_1c.f_0;
+            in_ebx = l_18.f_0;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_18;
-            *out_edi = l_20;
-            *out_esi = l_1c;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_1c.f_0;
             goto E_10307b08;
         default:
             break;
     }
-E_10307a45:;
     t1 = arg1->f_54;
     edx = t1;
     ebx = arg1->f_64;
@@ -446,7 +445,7 @@ E_10307a72:;
         t2 = arg1->f_0;
         t2->f_18 = eax;
         *out_edx = edx;
-        XI_CALL_AT(-32, (uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)arg1);
+        XI_CALL_AT(-32, (uintptr_t)arg1->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 1u, (uintptr_t)arg1);
         t3 = (uint32_t)(*out_edx);
         edx = t3;
     E_10307a8e:;
@@ -466,7 +465,7 @@ E_10307a8f:;
         ecx = ebx;
         while ((uint32_t)ecx)
         {
-            *((uint32_t *)edi) = eax;
+            ((struct o_100013c0_t3 *)edi)->f_0 = eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
@@ -520,7 +519,7 @@ E_10307ad8:;
     edi = arg2[(int32_t)eax] + 1u;
     eax = t6 * (arg2[(int32_t)eax] + 1u);
 E_10307af1:;
-    *((uint32_t *)ecx) = (uint32_t)edi;
+    ((struct o_100013c0_t3 *)ecx)->f_0 = (uint32_t)edi;
     if (((int32_t)(loc_c + 1u)) < ((int32_t)ebx))
     {
         loc_c = loc_c + 1u;
@@ -550,7 +549,7 @@ E_10307ab4:;
 L_10307ac5:;
 E_10307ac5:;
     goto L_10307ac8;
-    return eax;
+    return 0u;
 }
 
 #undef l_10

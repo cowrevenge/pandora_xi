@@ -6,45 +6,73 @@
 
 void CTkTrade_recvTradeStartInfo(uint32_t param_1, uint32_t param_2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-*out_eax = param_2;
-*out_ebx = 0u;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t pcVar1;
-    char cVar2;
-    uint32_t pcVar3;
-    if (param_2 != 0) {
-        if (param_2 == (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (120))) {
-          pcVar1 = (uint32_t)(param_1 + 0x9c);
-          xi_st32(XI_PTR(unsigned char *, param_1) + (108), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (116))));
-          xi_st32(XI_PTR(unsigned char *, param_1) + (112), (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (120))));
-          pcVar3 = pcVar1;
-          do {
-            cVar2 = xi_ld8(XI_PTR(unsigned char *, pcVar3) + (0));
-            xi_st8(XI_PTR(unsigned char *, pcVar3 + 1u * (uint32_t)((param_1 + 0x7c) - (int)pcVar1)), (uint8_t)(cVar2));
-            pcVar3 = pcVar3 + 1;
-          } while (cVar2 != '\0');
-          xi_st8(XI_PTR(unsigned char *, pcVar1) + (0), (uint8_t)('\0'));
-          xi_st32(XI_PTR(unsigned char *, param_1) + (116), (uint32_t)(0));
-          xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(0));
-          CTkTrade_RequestEnterTradeMode(0u, (*out_ecx), (*out_ecx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
-          return;
+    if (param_2 == 0u) goto L_10152236;
+    if (param_2 != xi_ld32(XI_PTR(unsigned char *, param_1 + 0x78u))) goto L_1015220b;
+    ecx = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x78u));
+    t1 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x74u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x6cu), (uint32_t)(t1));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x70u), (uint32_t)(ecx));
+    eax = param_1 + 0x9cu;
+L_101521ec: ;
+    t2 = xi_ld8(XI_PTR(unsigned char *, eax));
+    xi_st8(XI_PTR(unsigned char *, eax - 0x20u), (uint8_t)((uint8_t)t2));
+    if ((uint8_t)t2 != 0u)
+    {
+        eax = eax + 1u;
+        ecx = (ecx & 0xffffff00u) | t2;
+        goto L_101521ec;
+    }
+    eax = eax + 1u;
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x9cu), (uint8_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x74u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x78u), (uint32_t)(0u));
+    *out_ebx = 0u;
+    pnx_gcall_at((pnx_sp0_src - 0x8u), 0x10151cb0u, 0x2u, 0u, param_1, 0u, 0u);
+    *out_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    return;
+L_1015220b: ;
+    if (param_2 == xi_ld32(XI_PTR(unsigned char *, param_1 + 0x70u)))
+    {
+        t3 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x24u));
+        xi_st32(XI_PTR(unsigned char *, param_1 + 0x74u), (uint32_t)(0u));
+        xi_st32(XI_PTR(unsigned char *, param_1 + 0x78u), (uint32_t)(0u));
+        xi_st8(XI_PTR(unsigned char *, param_1 + 0x9cu), (uint8_t)(0u));
+        if (t3 == 0u)
+        {
+            eax = t3;
+            edx = in_edx;
         }
-        if (param_2 == (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (112))) {
-          xi_st32(XI_PTR(unsigned char *, param_1) + (116), (uint32_t)(0));
-          xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(0));
-          xi_st8(XI_PTR(unsigned char *, param_1) + (156), (uint8_t)(0));
-          if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) != 0) {
-            (menu_holdtime_fn_10210fc0(0u, (*out_ecx), param_2, (uint32_t)((*out_edx)), in_esi, in_esi, (pnx_sp0_src - 0x10u), 0, out_edx, &pnx_callee_esi), 0u);
-          }
-          CTkTrade_RequestEnterTradeMode(0u, (*out_ecx), (*out_ecx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+        else
+        {
+            eax = t3;
+            *out_eax = eax;
+            t4 = menu_holdtime_fn_10210fc0(0u, XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), (*out_eax), in_edx, reg_esi, reg_esi, (pnx_sp0_src - 0x10u), 0u, out_edx, &pnx_callee_esi);
+            t5 = (*out_edx);
+            eax = t4;
+            edx = t5;
         }
-      }
-      return;
-/* COW_LIFTED END */
+        *out_ebx = 0u;
+        pnx_gcall_at((pnx_sp0_src - 0x8u), 0x10151cb0u, 0x2u, 0u, param_1, 0u, 0u);
+    }
+L_10152236: ;
+    *out_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    return;
 }

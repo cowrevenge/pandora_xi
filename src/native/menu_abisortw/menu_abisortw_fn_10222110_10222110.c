@@ -17,35 +17,63 @@ extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintp
 uintptr_t menu_abisortw_fn_10222110(struct o_10222110_0 *param_1, uintptr_t param_2, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#else
+    struct o_100013c0_t3 l_14;
+#endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (*out_ecx);
-    char cVar1;
-    uintptr_t uVar2;
-    if (((short)param_1->f_60_4) == 1)
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t loc_10;
+    uint32_t t1;
+    uintptr_t t2;
+    if (((uint32_t)((int16_t)param_1->f_60)) == 1u)
     {
-        uVar2 = 1;
-    L_1022212b:;
-        cVar1 = CTkInputCtrl_fn_10123a70(-24, 4, in_eax, 4, (*out_edx), uVar2, 0xffffffff, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
-        if (cVar1 != '\0')
-        {
-            goto L_1022213f;
-        }
+        eax = ((uint32_t)((int16_t)param_1->f_60)) - 1u;
+        goto L_10222125;
     }
-    else
+    eax = ((uint32_t)((int16_t)param_1->f_60)) - 1u;
+    if (((uint32_t)eax) != 1u)
     {
-        if (((short)param_1->f_60_4) == 2)
-        {
-            uVar2 = 0;
-            goto L_1022212b;
-        }
+        edx = in_edx;
+        goto L_10222139;
     }
-    param_1->f_60_2 = (uint16_t)0;
+    eax = ((uint32_t)eax) - 1u;
+    loc_10 = 0u;
+L_1022212b:;
+    *out_edx = in_edx;
+    {
+        l_14.f_0 = 0x3eu;
+        t1 = ((uint32_t)CTkInputCtrl_fn_10123a70(-24, 4u, eax, reg_ebx, (*out_edx), loc_10, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
+    }
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    if (((uint8_t)((uint32_t)eax)) != 0u)
+    {
+        goto L_1022213f;
+    }
+L_10222139:;
+    param_1->f_60 = (uint16_t)0u;
 L_1022213f:;
-    return XI_CALL_AT(0, (uintptr_t)param_1->f_0->f_60, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)param_2);
+    XI_CALL_AT(-4, (uintptr_t)param_1->f_0->f_60, 0x12u, (uintptr_t)0u, (uintptr_t)param_1, (uintptr_t)0u, 1u, (uintptr_t)param_2);
+    *out_esi = in_esi;
+    return reg_eax;
+L_10222125:;
+    loc_10 = 1u;
+    goto L_1022212b;
+    return 0u;
 }
 
 #undef CTkInputCtrl_fn_10123a70
+#undef l_14
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define menu_abisortw_fn_10222110(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) menu_abisortw_fn_10222110((struct o_10222110_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

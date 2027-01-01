@@ -3,7 +3,7 @@
 #include "YmResourceFile_SubTexture_10073e50.h"
 #include "YmResourceFile_YmResourceFile_AddTexture_10073ba0.h"
 
-uintptr_t *YmResourceFile_SubTexture(uint32_t arg4, uintptr_t *arg1, uintptr_t arg2, uintptr_t arg3)
+struct o_10004eb0_0 *YmResourceFile_SubTexture(uint32_t arg4, struct o_10004ed0_0 *arg1, uintptr_t arg2, uintptr_t arg3)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -13,7 +13,7 @@ uintptr_t *YmResourceFile_SubTexture(uint32_t arg4, uintptr_t *arg1, uintptr_t a
         goto L_10073e76;
     }
     (YmResourceFile_YmResourceFile_AddTexture(0u, arg1, arg2, arg3, eax, ecx), 0u);
-    return arg1;
+    return (struct o_10004eb0_0 *)arg1;
 L_10073e76:;
     if (arg2 != 0)
     {
@@ -36,8 +36,8 @@ L_10073e92:;
         goto L_10073e92;
     }
 L_10073ea4:;
-    *arg1 = 0u;
-    return arg1;
+    arg1->f_0 = 0u;
+    return (struct o_10004eb0_0 *)arg1;
 L_10073eb3:;
     if (g_1047cf80[(int32_t)((uint32_t)arg2)] == 0)
     {
@@ -45,8 +45,8 @@ L_10073eb3:;
     }
     else
     {
-        eax = (uintptr_t)g_1047cf80[(int32_t)((uint32_t)arg2)];
-        eax = ((struct o_10053a00_v13 *)eax)->a_0[0].f_0;
+        eax = g_1047cf80[(int32_t)((uint32_t)arg2)];
+        eax = ((struct o_10004ed0_0 *)eax)->f_0;
     }
     if (eax == 0)
     {
@@ -68,25 +68,25 @@ L_10073ec8:;
     else
     {
         eax = (uintptr_t)((struct o_10073e50_v23 *)eax)->f_10;
-        eax = *((uint32_t *)eax);
+        eax = ((struct o_100013c0_t3 *)eax)->f_0;
     }
     if (eax != 0)
     {
         goto L_10073ec8;
     }
-    *arg1 = 0u;
-    return arg1;
+    arg1->f_0 = 0u;
+    return (struct o_10004eb0_0 *)arg1;
 L_10073ef5:;
     t1 = ((struct o_10073e50_v23 *)eax)->f_14;
-    *arg1 = t1;
-    return arg1;
+    arg1->f_0 = t1;
+    return (struct o_10004eb0_0 *)arg1;
 L_10073f03:;
     ecx = ((struct o_10073e50_v23 *)eax)->f_14;
 L_10073f06:;
-    *arg1 = ecx;
-    return arg1;
-    return ((uintptr_t *)eax);
+    arg1->f_0 = ecx;
+    return (struct o_10004eb0_0 *)arg1;
+    return ((struct o_10004eb0_0 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_SubTexture(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YmResourceFile_SubTexture((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))
+#define YmResourceFile_SubTexture(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YmResourceFile_SubTexture((a0), (struct o_10004ed0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))

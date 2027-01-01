@@ -14,16 +14,25 @@
 extern uintptr_t FsPhraseConstructor_FsPhraseConstructor_convertPhrase(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define FsPhraseConstructor_FsPhraseConstructor_convertPhrase(sp, ...) (FsPhraseConstructor_FsPhraseConstructor_convertPhrase)(__VA_ARGS__)
 #endif
-void FsTextInput_convertToString(struct o_101b7260_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_edx)
+uint32_t FsTextInput_convertToString(struct o_101b7260_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t t1;
+    uintptr_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uint32_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
     *out_edx = arg3;
-    ((uint32_t)FsPhraseConstructor_FsPhraseConstructor_convertPhrase(-28, (uintptr_t)(&self->p_7e30), arg2, arg5, arg6, arg3, arg4, arg1, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_ecx, out_edx));
-    t1 = (*out_edx);
-    *out_edx = t1;
-    return;
+    t1 = ((uint32_t)FsPhraseConstructor_FsPhraseConstructor_convertPhrase(-28, (uintptr_t)(&self->p_7e30), arg2, arg5, arg6, arg3, arg4, arg1, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &reg_ecx, out_edx));
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    return eax;
 }
 
 #undef FsPhraseConstructor_FsPhraseConstructor_convertPhrase

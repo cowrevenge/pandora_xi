@@ -44,14 +44,13 @@ L_10099093:;
         edx = t4;
         *out_eax = eax;
         *out_edx = edx;
-        t6 = XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg3);
+        t6 = XI_CALL_AT(0, (uintptr_t)eax, 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 0u);
         t7 = (uint32_t)(*out_edx);
         eax = t6;
         edx = t7;
     }
     *out_edx = edx;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

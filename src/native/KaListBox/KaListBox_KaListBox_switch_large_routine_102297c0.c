@@ -4,230 +4,356 @@
 
 void KaListBox_KaListBox_switch_large_routine(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
 {
-*out_eax = param_2;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t22;
+    uint32_t t23;
+    uint32_t t24;
+    uint32_t t25;
+    uint32_t t26;
+    uint32_t t27;
+    uint32_t t28;
+    uint32_t t29;
+    uint32_t t3;
+    uint32_t t30;
+    uint32_t t31;
+    uint32_t t32;
+    uint32_t t33;
+    uint32_t t34;
+    uint32_t t35;
+    uint32_t t36;
+    uint32_t t37;
+    uint32_t t38;
+    uint32_t t39;
+    uint32_t t4;
+    uint32_t t40;
+    uint32_t t41;
+    uint32_t t42;
+    uint32_t t43;
+    uint32_t t44;
+    uint32_t t45;
+    uint32_t t46;
+    uint32_t t47;
+    uint32_t t48;
+    uint32_t t49;
+    uint32_t t5;
+    uint32_t t50;
+    uint32_t t51;
+    uint32_t t52;
+    uint32_t t53;
+    uint32_t t54;
+    uint32_t t55;
+    uint32_t t56;
+    uint32_t t57;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if (param_2 != (uint32_t)0x0) {
-        iVar1 = xi_ld32(XI_PTR(unsigned char *, 0x103862c8u + param_1 * 8));
-        switch(iVar1) {
-        case 0:
-        case 1:
-        case 2:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3 + 4 + iVar1 * 4))));
-          return;
-        case 3:
-        case 4:
-        case 5:
-        case 6:
-        case 7:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3 + 10 + iVar1 * 2))));
-          return;
-        case 8:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (26))));
-          return;
-        case 9:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (28))));
-          return;
-        case 10:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (30))));
-          return;
-        case 0xb:
-        case 0xc:
-        case 0xd:
-        case 0xe:
-        case 0xf:
-        case 0x10:
-        case 0x11:
-        case 0x12:
-        case 0x13:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3 + -0xc + iVar1 * 4))));
-          return;
-        case 0x14:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (68))));
-          return;
-        case 0x15:
-        case 0x16:
-        case 0x17:
-        case 0x18:
-        case 0x19:
-        case 0x1a:
-        case 0x1b:
-        case 0x1c:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, iVar1 + 0x33 + param_3))));
-          return;
-        case 0x1d:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (80))));
-          return;
-        case 0x1e:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (84))));
-          return;
-        case 0x1f:
-        case 0x20:
-        case 0x21:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3 + 0x1a + iVar1 * 2))));
-          return;
-        case 0x22:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (96))));
-          return;
-        case 0x23:
-        case 0x24:
-        case 0x25:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, iVar1 + 0x41 + param_3))));
-          return;
-        case 0x26:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (104))));
-          return;
-        case 0x27:
-        case 0x28:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3 + 0x1e + iVar1 * 2))));
-          return;
-        case 0x29:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (112))));
-          return;
-        case 0x2a:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (116))));
-          return;
-        case 0x2b:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (120))));
-          return;
-        case 0x2c:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (124))));
-          return;
-        case 0x2d:
-        case 0x2e:
-        case 0x2f:
-        case 0x30:
-        case 0x31:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3 + -0x34 + iVar1 * 4))));
-          return;
-        case 0x32:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (148))));
-          return;
-        case 0x33:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (152))));
-          return;
-        case 0x34:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (156))));
-          return;
-        case 0x35:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (160))));
-          return;
-        case 0x36:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (164))));
-          return;
-        case 0x37:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (172))));
-          return;
-        case 0x38:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (176))));
-          return;
-        case 0x39:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (180))));
-          return;
-        case 0x3a:
-        case 0x3b:
-        case 0x3c:
-        case 0x3d:
-        case 0x3e:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, iVar1 + 0x7e + param_3))));
-          return;
-        case 0x3f:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, param_3) + (189))));
-          return;
-        case 0x40:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, param_3) + (204))));
-          return;
-        case 0x41:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, param_3) + (190))));
-          return;
-        case 0x42:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, param_3) + (191))));
-          return;
-        case 0x43:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (192))));
-          return;
-        case 0x44:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (196))));
-          return;
-        case 0x45:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (200))));
-          return;
-        case 0x46:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (94))));
-          return;
-        case 0x47:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (168))));
-          return;
-        case 0x48:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (216)) & 0x1ff));
-          return;
-        case 0x49:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (216)) >> 9 & 0x1ff));
-          return;
-        case 0x4a:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (216)) >> 0x12 & 0x1ff));
-          return;
-        case 0x4b:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((xi_ld8(XI_PTR(unsigned char *, param_3) + (220)) & 0xf) << 5 | xi_ld32(XI_PTR(unsigned char *, param_3) + (216)) >> 0x1b));
-          return;
-        case 0x4c:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((xi_ld16(XI_PTR(unsigned char *, param_3) + (220)) & 0x1ff0) >> 4));
-          return;
-        case 0x4d:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (228))));
-          return;
-        case 0x4e:
-        case 0x4f:
-        case 0x50:
-        case 0x51:
-        case 0x52:
-        case 0x53:
-        case 0x54:
-        case 0x55:
-        case 0x56:
-        case 0x57:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, iVar1 + 0x80 + param_3))));
-          return;
-        case 0x58:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (224))));
-          return;
-        case 0x59:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (170))));
-          return;
-        case 0x5a:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (232)) & 0xffff));
-          return;
-        case 0x5b:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (234))));
-          return;
-        case 0x5c:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (236)) & 0xffff));
-          return;
-        case 0x5d:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (238))));
-          return;
-        case 0x5e:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (240)) & 0xffff));
-          return;
-        case 0x5f:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (242))));
-          return;
-        case 0x60:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (244)) & 0xffff));
-          return;
-        case 0x61:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (246))));
-          return;
-        case 0x62:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_3) + (248))));
-          return;
-        default:
-          xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(0));
-        }
-      }
-      return;
-/* COW_LIFTED END */
+    if (param_2 == 0u) goto L_10229b56;
+    if (xi_ld32(XI_PTR(unsigned char *, 0x103862c8u + param_1 * 8u)) > 0x62u) goto L_10229b50;
+    ecx = xi_ld32(XI_PTR(unsigned char *, 0x103862c8u + param_1 * 8u));
+    switch (ecx)
+    {
+    case 0: case 1: case 2: goto L_102297f0;
+    case 3: case 4: case 5: case 6: case 7: goto L_102297fc;
+    case 8: goto L_1022980b;
+    case 9: goto L_10229819;
+    case 10: goto L_10229827;
+    case 11: case 12: case 13: case 14: case 15: case 16: case 17: case 18: case 19: goto L_10229835;
+    case 20: goto L_10229841;
+    case 21: case 22: case 23: case 24: case 25: case 26: case 27: case 28: goto L_1022984c;
+    case 29: goto L_1022985a;
+    case 30: goto L_10229865;
+    case 31: case 32: case 33: goto L_10229870;
+    case 34: goto L_1022987f;
+    case 35: case 36: case 37: goto L_1022988a;
+    case 38: goto L_10229898;
+    case 39: case 40: goto L_102298a3;
+    case 41: goto L_102298b2;
+    case 42: goto L_102298bd;
+    case 43: goto L_102298c8;
+    case 44: goto L_102298d3;
+    case 45: case 46: case 47: case 48: case 49: goto L_102298de;
+    case 50: goto L_102298ea;
+    case 51: goto L_102298f8;
+    case 52: goto L_10229906;
+    case 53: goto L_10229914;
+    case 54: goto L_10229922;
+    case 55: goto L_10229930;
+    case 56: goto L_1022993e;
+    case 57: goto L_1022994c;
+    case 58: case 59: case 60: case 61: case 62: goto L_1022995a;
+    case 63: goto L_10229968;
+    case 64: goto L_102299c2;
+    case 65: goto L_10229978;
+    case 66: goto L_10229988;
+    case 67: goto L_10229998;
+    case 68: goto L_102299a6;
+    case 69: goto L_102299b4;
+    case 70: goto L_102299d2;
+    case 71: goto L_102299e0;
+    case 72: goto L_102299f1;
+    case 73: goto L_10229a05;
+    case 74: goto L_10229a1c;
+    case 75: edx = 41u; goto L_10229a33;
+    case 76: goto L_10229a52;
+    case 77: goto L_10229a6a;
+    case 78: case 79: case 80: case 81: case 82: case 83: case 84: case 85: case 86: case 87: goto L_10229a78;
+    case 88: goto L_10229a89;
+    case 89: goto L_10229a9a;
+    case 90: goto L_10229aab;
+    case 91: goto L_10229abf;
+    case 92: goto L_10229ad0;
+    case 93: goto L_10229ae4;
+    case 94: goto L_10229af5;
+    case 95: goto L_10229b09;
+    case 96: goto L_10229b1a;
+    case 97: goto L_10229b2e;
+    case 98: goto L_10229b3f;
+    default: XI_TRAP(0u, "switch");
+    }
+    return;
+L_102297f0: ;
+    t57 = xi_ld32(XI_PTR(unsigned char *, param_3 + ecx * 4u + 4u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t57));
+    return;
+L_102297fc: ;
+    t56 = xi_ld16(XI_PTR(unsigned char *, param_3 + ecx * 2u + 0xau));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t56));
+    return;
+L_1022980b: ;
+    t55 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0x1au));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t55));
+    return;
+L_10229819: ;
+    t54 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0x1cu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t54));
+    return;
+L_10229827: ;
+    t53 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0x1eu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t53));
+    return;
+L_10229835: ;
+    t52 = xi_ld32(XI_PTR(unsigned char *, param_3 + ecx * 4u - 0xcu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t52));
+    return;
+L_10229841: ;
+    t51 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x44u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t51));
+    return;
+L_1022984c: ;
+    t50 = xi_ld8(XI_PTR(unsigned char *, param_3 + ecx + 0x33u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t50));
+    return;
+L_1022985a: ;
+    t49 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x50u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t49));
+    return;
+L_10229865: ;
+    t48 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x54u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t48));
+    return;
+L_10229870: ;
+    t47 = xi_ld16(XI_PTR(unsigned char *, param_3 + ecx * 2u + 0x1au));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t47));
+    return;
+L_1022987f: ;
+    t46 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x60u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t46));
+    return;
+L_1022988a: ;
+    t45 = xi_ld8(XI_PTR(unsigned char *, param_3 + ecx + 0x41u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t45));
+    return;
+L_10229898: ;
+    t44 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x68u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t44));
+    return;
+L_102298a3: ;
+    t43 = xi_ld16(XI_PTR(unsigned char *, param_3 + ecx * 2u + 0x1eu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t43));
+    return;
+L_102298b2: ;
+    t42 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x70u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t42));
+    return;
+L_102298bd: ;
+    t41 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x74u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t41));
+    return;
+L_102298c8: ;
+    t40 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x78u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t40));
+    return;
+L_102298d3: ;
+    t39 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x7cu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t39));
+    return;
+L_102298de: ;
+    t38 = xi_ld32(XI_PTR(unsigned char *, param_3 + ecx * 4u - 0x34u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t38));
+    return;
+L_102298ea: ;
+    t37 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x94u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t37));
+    return;
+L_102298f8: ;
+    t36 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x98u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t36));
+    return;
+L_10229906: ;
+    t35 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0x9cu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t35));
+    return;
+L_10229914: ;
+    t34 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xa0u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t34));
+    return;
+L_10229922: ;
+    t33 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xa4u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t33));
+    return;
+L_10229930: ;
+    t32 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xacu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t32));
+    return;
+L_1022993e: ;
+    t31 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xb0u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t31));
+    return;
+L_1022994c: ;
+    t30 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xb4u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t30));
+    return;
+L_1022995a: ;
+    t29 = xi_ld8(XI_PTR(unsigned char *, param_3 + ecx + 0x7eu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t29));
+    return;
+L_10229968: ;
+    t28 = xi_ld8(XI_PTR(unsigned char *, param_3 + 0xbdu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t28));
+    return;
+L_10229978: ;
+    t27 = xi_ld8(XI_PTR(unsigned char *, param_3 + 0xbeu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t27));
+    return;
+L_10229988: ;
+    t26 = xi_ld8(XI_PTR(unsigned char *, param_3 + 0xbfu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t26));
+    return;
+L_10229998: ;
+    t25 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xc0u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t25));
+    return;
+L_102299a6: ;
+    t24 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xc4u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t24));
+    return;
+L_102299b4: ;
+    t23 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xc8u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t23));
+    return;
+L_102299c2: ;
+    t22 = xi_ld8(XI_PTR(unsigned char *, param_3 + 0xccu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t22));
+    return;
+L_102299d2: ;
+    t21 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0x5eu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t21));
+    return;
+L_102299e0: ;
+    t20 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0xa8u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t20));
+    return;
+L_102299f1: ;
+    t19 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xd8u)) & 0x1ffu;
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t19));
+    return;
+L_10229a05: ;
+    t18 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xd8u)) >> 9u & 0x1ffu;
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t18));
+    return;
+L_10229a1c: ;
+    t17 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xd8u)) >> 0x12u & 0x1ffu;
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t17));
+    return;
+L_10229a33: ;
+    t16 = (xi_ld8(XI_PTR(unsigned char *, param_3 + 0xdcu)) & 0xfu) << 5u | xi_ld32(XI_PTR(unsigned char *, param_3 + 0xd8u)) >> 0x1bu;
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t16));
+    return;
+L_10229a52: ;
+    t15 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0xdcu)) >> 4u & 0x1ffu;
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t15));
+    return;
+L_10229a6a: ;
+    t14 = xi_ld32(XI_PTR(unsigned char *, param_3 + 0xe4u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t14));
+    return;
+L_10229a78: ;
+    t13 = xi_ld8(XI_PTR(unsigned char *, param_3 + ecx + 0x80u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t13));
+    return;
+L_10229a89: ;
+    t12 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0xe0u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t12));
+    return;
+L_10229a9a: ;
+    t11 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0xaau));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t11));
+    return;
+L_10229aab: ;
+    t10 = (uint16_t)xi_ld32(XI_PTR(unsigned char *, param_3 + 0xe8u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t10));
+    return;
+L_10229abf: ;
+    t9 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0xeau));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t9));
+    return;
+L_10229ad0: ;
+    t8 = (uint16_t)xi_ld32(XI_PTR(unsigned char *, param_3 + 0xecu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t8));
+    return;
+L_10229ae4: ;
+    t7 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0xeeu));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t7));
+    return;
+L_10229af5: ;
+    t6 = (uint16_t)xi_ld32(XI_PTR(unsigned char *, param_3 + 0xf0u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t6));
+    return;
+L_10229b09: ;
+    t5 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0xf2u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t5));
+    return;
+L_10229b1a: ;
+    t4 = (uint16_t)xi_ld32(XI_PTR(unsigned char *, param_3 + 0xf4u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t4));
+    return;
+L_10229b2e: ;
+    t3 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0xf6u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t3));
+    return;
+L_10229b3f: ;
+    t2 = xi_ld16(XI_PTR(unsigned char *, param_3 + 0xf8u));
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(t2));
+    return;
+L_10229b50: ;
+    xi_st32(XI_PTR(unsigned char *, param_2), (uint32_t)(0u));
+L_10229b56: ;
+    return;
 }

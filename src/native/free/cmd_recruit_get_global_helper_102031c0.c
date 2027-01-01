@@ -1,13 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102031c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102031c0 */
+#define XI_TYPED
 #include "cmd_recruit_get_global_helper_102031c0.h"
 
-void cmd_recruit_get_global_helper(uint32_t *out_eax)
+void cmd_recruit_get_global_helper(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)((XI_GLOBAL(uint32_t, 0x106643a6u))) & 0xffu)); return;
-/* COW_LIFTED END */
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
+    {
+        *out_eax = ((uint32_t)in_eax & 0xffffff00u) | (*((uint8_t *)&g_10664390.p_16));
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define cmd_recruit_get_global_helper(a0) cmd_recruit_get_global_helper((uintptr_t *)(uintptr_t)(a0))

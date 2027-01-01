@@ -13,7 +13,7 @@ void CKaTarget_IsTargetMonster(struct o_101595d0_0 *param_1, struct o_10083430_v
     }
     if (((param_1->f_8->f_120 >> 0xd) & 1) == 0)
     {
-        cVar1 = Acter_IsBytes1FFBothIn89NotEqual((uintptr_t)((struct o_10083430_v291 *)(*out_ecx)), (struct o_1008e8d0_0 *)param_2, (*out_eax));
+        cVar1 = Acter_IsBytes1FFBothIn89NotEqual((*out_ecx), (struct o_1008e8d0_1 *)param_2, (*out_eax));
         *out_eax = (uint32_t)(cVar1 != '\0');
         return;
     }

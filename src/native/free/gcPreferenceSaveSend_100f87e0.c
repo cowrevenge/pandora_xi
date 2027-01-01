@@ -12,7 +12,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t gcPreferenceSaveSend(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t gcPreferenceSaveSend(void *self, uintptr_t arg1, uint32_t arg2, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_eax = 0u;
@@ -24,7 +24,7 @@ uint32_t gcPreferenceSaveSend(void *self, uintptr_t arg1, uintptr_t arg2, uint32
     uintptr_t t10;
     uintptr_t t2;
     uintptr_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -55,7 +55,7 @@ uint32_t gcPreferenceSaveSend(void *self, uintptr_t arg1, uintptr_t arg2, uint32
     t7 = gcPreferenceSaveSend_inner_step_a(arg1, arg2, (uint32_t)eax);
     t8 = (*out_ecx);
     t9 = (*out_edx);
-    ((struct o_100f87e0_v12 *)esi)->f_3e_1 = (uint8_t)((uint8_t)t7);
+    ((struct o_100f87e0_v12 *)esi)->f_3e = (uint8_t)((uint8_t)t7);
     t10 = enQueSet((struct o_100ddd20_0 *)esi, 0x40u, 0u, &pnx_callee_edx);
     return ((uint32_t)t10 & 0xffffff00u) | 1u;
 L_100f8830:;
@@ -66,4 +66,4 @@ L_100f8830:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcPreferenceSaveSend(a0, a1, a2, a3, a4, a5, a6, a7, a8) gcPreferenceSaveSend((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define gcPreferenceSaveSend(a0, a1, a2, a3, a4, a5, a6, a7, a8) gcPreferenceSaveSend((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

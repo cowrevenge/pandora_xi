@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KaMenuAbility_global_state_small_102254b0.h"
 
-uintptr_t KaMenuAbility_global_state_small(struct o_10101360_v20 *param, uintptr_t *out_edx)
+uintptr_t KaMenuAbility_global_state_small(struct o_102254b0_0 *param, uintptr_t *out_edx)
 {
     g_10667168 = param->f_4;
     uint16_t w = (uint16_t)param->f_8;
@@ -13,4 +13,4 @@ uintptr_t KaMenuAbility_global_state_small(struct o_10101360_v20 *param, uintptr
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuAbility_global_state_small(a0, a1) ((uint32_t)(uintptr_t)KaMenuAbility_global_state_small((struct o_10101360_v20 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))
+#define KaMenuAbility_global_state_small(a0, a1) ((uint32_t)(uintptr_t)KaMenuAbility_global_state_small((struct o_102254b0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

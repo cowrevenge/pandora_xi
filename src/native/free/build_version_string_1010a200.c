@@ -14,18 +14,44 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-void build_version_string(uintptr_t in_ebp, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void build_version_string(uint32_t in_ebp, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), (uintptr_t)(&g_104e0b08), (uintptr_t)(&g_1036bed0), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_104e0b08), (uintptr_t)(&g_1036bed0)));
-    *out_eax = (uintptr_t)(&g_104e0b08);
-    return;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_esi = in_esi;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t edx;
+    uint32_t t1;
+    *out_edx = in_edx;
+    {
+        l_8.f_0 = (uintptr_t)(&g_1036bee0);
+        l_4.f_0 = (uintptr_t)(&g_1036bee8);
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), (uintptr_t)(&g_104e0b08), (uintptr_t)(&g_1036bed0), reg_ebp, (*out_edx), reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_104e0b08), (uintptr_t)(&g_1036bed0)));
+    }
+    t1 = (uint32_t)(*out_edx);
+    edx = t1;
+    *out_edx = edx;
+    {
+        *out_eax = (uintptr_t)(&g_104e0b08);
+        return;
+    }
 }
 
 #undef fn_10312031
+#undef l_4
+#undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define build_version_string(a0, a1, a2, a3, a4, a5) (XI_SP(a2) build_version_string((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define build_version_string(a0, a1, a2, a3, a4, a5) (XI_SP(a2) build_version_string((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

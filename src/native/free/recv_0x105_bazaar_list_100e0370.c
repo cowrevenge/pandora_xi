@@ -19,7 +19,7 @@ uint32_t recv_0x105_bazaar_list(struct o_100e0370_0 *arg1, struct o_100e0370_1 *
     ecx = 0xcu;
     while (ecx)
     {
-        *((uint32_t *)edi) = eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -28,7 +28,7 @@ uint32_t recv_0x105_bazaar_list(struct o_100e0370_0 *arg1, struct o_100e0370_1 *
     ecx = 6u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

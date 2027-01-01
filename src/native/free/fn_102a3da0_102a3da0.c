@@ -24,12 +24,12 @@ uint32_t fn_102a3da0(uintptr_t param1, uintptr_t param2, uintptr_t in_ebx, uintp
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t ecx;
     uintptr_t edx;
-    ecx = ((struct o_10022300_0 *)param1)->f_1c;
-    edx = ((struct o_10022300_0 *)param1)->f_20;
+    ecx = ((struct o_100087d0_v7 *)param1)->f_1c;
+    edx = ((struct o_100087d0_v7 *)param1)->f_20;
     *out_eax = param1;
     *out_ecx = ecx;
     *out_edx = edx;
-    fn_103156f3(-20, 0x0u, (*out_ecx), edx, ecx, 4u, param2, in_edi, in_esi, in_ebx, in_edi, in_esi, edx, ecx, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    fn_103156f3(-20, 0x0u, (*out_ecx), param2, 4u, 4u, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, edx, ecx, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     return (uint32_t)(*out_eax);
     return 0u;
 }

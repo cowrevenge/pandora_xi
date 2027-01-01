@@ -25,7 +25,7 @@ uintptr_t vector_ctor_iterator(uintptr_t arg4, uintptr_t arg1, uint32_t arg2, ui
     L_102d31fd:;
         *out_eax = eax;
         *out_edx = edx;
-        t1 = XI_CALL_AT(0, (uintptr_t)arg4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+        t1 = XI_CALL_AT(-8, (uintptr_t)arg4, 0x12u, (uintptr_t)0u, (uintptr_t)esi, (uintptr_t)0u, 0u);
         t2 = (*out_edx);
         if (edi != 1u)
         {
@@ -39,7 +39,6 @@ uintptr_t vector_ctor_iterator(uintptr_t arg4, uintptr_t arg1, uint32_t arg2, ui
         edx = t2;
     }
     *out_edx = edx;
-    return eax;
     return eax;
 }
 

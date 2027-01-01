@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_chswin_OnKeyDown_inner_step(uint32_t param_1);
+uint32_t menu_chswin_OnKeyDown_inner_step(uint32_t param_1);

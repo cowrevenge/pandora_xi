@@ -56,14 +56,14 @@ uintptr_t std_string_assign_cstr(struct o_10109340_0 *self, uintptr_t arg1, uint
     t1 = (~ecx) - 1u;
     *out_eax = eax;
     *out_edx = arg1;
-    t2 = (XI_AT(-16) GNString_assign_substring(self, (struct o_10001e70_v183 *)arg1, t1, af, cf, in_df, 0u, 0u, (*out_edx), of, pf, sf, zf, out_edx));
+    t2 = (XI_AT(-16) GNString_assign_substring(self, (struct o_10001e70_v187 *)arg1, t1, af, cf, in_df, 0u, 0u, (*out_edx), of, pf, sf, zf, out_edx));
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;
 L_101093d6:;
     *out_eax = in_eax;
     *out_edx = arg1;
-    t4 = (XI_AT(-16) GNString_assign_substring(self, (struct o_10001e70_v183 *)arg1, 0u, af, cf, in_df, 0u, 0u, (*out_edx), of, pf, sf, zf, out_edx));
+    t4 = (XI_AT(-16) GNString_assign_substring(self, (struct o_10001e70_v187 *)arg1, 0u, af, cf, in_df, 0u, 0u, (*out_edx), of, pf, sf, zf, out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

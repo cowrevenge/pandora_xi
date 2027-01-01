@@ -5,7 +5,7 @@
 uintptr_t CDynamicOutputPin_DynamicReconnect(struct o_10264b30_0 *self, uint32_t arg1, uintptr_t *out_eax)
 {
     XI_ENTER
-    struct o_10009710_1 **eax;
+    struct o_100057d0_t3 *eax;
     uint32_t edx;
     uintptr_t t1;
     if (self->f_d4 == 0)
@@ -19,11 +19,10 @@ uintptr_t CDynamicOutputPin_DynamicReconnect(struct o_10264b30_0 *self, uint32_t
     }
     edx = self->f_d0;
     *out_eax = (uintptr_t)eax;
-    t1 = XI_CALL_AT(0, (uintptr_t)(*eax)->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)(&self->p_c), (uintptr_t)eax, (uintptr_t)(&self->p_c), (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, (uintptr_t)edx, (uintptr_t)2u);
+    t1 = XI_CALL_AT(-4, (uintptr_t)eax->f_0->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)(&self->p_c), (uintptr_t)0u, 7u, (uintptr_t)eax, (uintptr_t)(&self->p_c), (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, (uintptr_t)edx, (uintptr_t)2u);
     return t1;
 L_10264b5f:;
     return 0x80004005u;
-    return (uintptr_t)(eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

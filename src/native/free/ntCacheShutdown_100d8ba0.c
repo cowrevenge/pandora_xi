@@ -2,81 +2,80 @@
 #define XI_TYPED
 #include "ntCacheShutdown_100d8ba0.h"
 
-uint32_t ntCacheShutdown(uint32_t pnx_entry, void *self, struct o_100d8ba0_2 *arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t ntCacheShutdown(uint32_t pnx_entry, void *self, struct o_100d8ba0_2 *arg1, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
-    uintptr_t t8;
+    uint32_t t8;
     switch (pnx_entry)
     {
         case 1:
             eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100d8baf;
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100d8bc2;
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100d8bcc;
         case 4:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100d8be8;
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100d8bf5;
         default:
             break;
     }
-E_100d8ba0:;
     if (arg1 == 0)
     {
         edi = 1u;
@@ -100,7 +99,7 @@ E_100d8ba0:;
             ecx = t3;
             edx = t4;
         E_100d8bc2:;
-            if (arg1->f_460 != 0)
+            if (arg1->f_460 != 0u)
             {
                 eax = arg1->f_460;
                 edi = 1u;
@@ -128,11 +127,10 @@ E_100d8bf5:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return edi;
-    return (uint32_t)eax;
 }
 
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ntCacheShutdown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) ntCacheShutdown(((a0) == 0x100d8bafu ? 1u : (a0) == 0x100d8bc2u ? 2u : (a0) == 0x100d8bccu ? 3u : (a0) == 0x100d8be8u ? 4u : (a0) == 0x100d8bf5u ? 5u : 0u), (void *)(uintptr_t)(a1), (struct o_100d8ba0_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define ntCacheShutdown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a7) ntCacheShutdown(((a0) == 0x100d8bafu ? 1u : (a0) == 0x100d8bc2u ? 2u : (a0) == 0x100d8bccu ? 3u : (a0) == 0x100d8be8u ? 4u : (a0) == 0x100d8bf5u ? 5u : 0u), (void *)(uintptr_t)(a1), (struct o_100d8ba0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

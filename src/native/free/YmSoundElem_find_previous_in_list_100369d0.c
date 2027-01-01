@@ -1,30 +1,24 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100369d0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100369d0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSoundElem_find_previous_in_list_100369d0.h"
 
-void YmSoundElem_find_previous_in_list(uintptr_t param_1, uintptr_t *out_eax)
+void YmSoundElem_find_previous_in_list(uint32_t param_1, uint32_t *out_eax)
 {
-    uintptr_t iVar1;
-    uintptr_t iVar2;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    int iVar2;
     iVar1 = 0;
-    iVar2 = (uintptr_t)(*(&g_104638f5.f_3));
-    while (1)
-    {
-        if (((struct o_100369d0_v0 *)iVar2) == 0)
-        {
-            *out_eax = 0;
-            return;
+      iVar2 = (XI_GLOBAL(uint32_t, 0x104638f8u));
+      while( 1 ) {
+        if (iVar2 == 0) {
+          *out_eax = (uint32_t)(0); return;
         }
-        if ((uintptr_t)((struct o_100369d0_v0 *)iVar2) == param_1)
-        {
-            break;
-        }
-        iVar1 = (uintptr_t)((struct o_100369d0_v0 *)iVar2);
-        iVar2 = (uintptr_t)((struct o_100369d0_v0 *)iVar2)->f_194;
-    }
-    *out_eax = (uintptr_t)((struct o_100369d0_v5 *)iVar1);
-    return;
+        if (iVar2 == param_1) break;
+        iVar1 = iVar2;
+        iVar2 = xi_ld32(XI_PTR(unsigned char *, iVar2) + (404));
+      }
+      *out_eax = (uint32_t)(iVar1); return;
+/* COW_LIFTED END */
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSoundElem_find_previous_in_list(a0, a1) YmSoundElem_find_previous_in_list((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

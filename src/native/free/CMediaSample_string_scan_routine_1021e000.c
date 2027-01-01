@@ -4,9 +4,9 @@
 
 uint32_t CMediaSample_string_scan_routine(uint32_t pnx_entry, struct o_1021e000_1 *arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
     uint32_t af;
     uint32_t cf;
     uint32_t eax;
@@ -31,9 +31,9 @@ uint32_t CMediaSample_string_scan_routine(uint32_t pnx_entry, struct o_1021e000_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1021e01f;
         case 2:
             ecx = in_ecx;
@@ -45,9 +45,9 @@ uint32_t CMediaSample_string_scan_routine(uint32_t pnx_entry, struct o_1021e000_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1021e02a;
         case 3:
             ecx = in_ecx;
@@ -59,9 +59,9 @@ uint32_t CMediaSample_string_scan_routine(uint32_t pnx_entry, struct o_1021e000_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1021e03c;
         case 4:
             eax = in_eax;
@@ -74,9 +74,9 @@ uint32_t CMediaSample_string_scan_routine(uint32_t pnx_entry, struct o_1021e000_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1021e04f;
         case 5:
             eax = in_eax;
@@ -90,14 +90,13 @@ uint32_t CMediaSample_string_scan_routine(uint32_t pnx_entry, struct o_1021e000_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1021e051;
         default:
             break;
     }
-E_1021e000:;
     esi = (uintptr_t)(&arg1->p_2c);
     edi = (uintptr_t)(&g_1033f8c8);
     ecx = 4u;
@@ -219,7 +218,6 @@ E_1021e02a:;
     }
 E_1021e051:;
     *out_edx = edx;
-    return eax;
     return eax;
 }
 

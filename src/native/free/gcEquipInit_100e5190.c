@@ -5,9 +5,7 @@
 
 uint32_t gcEquipInit(unsigned char *self, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = (*out_eax);
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -30,9 +28,10 @@ uint32_t eax = (*out_eax);
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = RecvPacketControl(0x50u, 0x100e5a80u, eax);
+    t1 = RecvPacketControl(0x50u, 0x100e5a80u, (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 1u)
@@ -46,8 +45,7 @@ uint32_t eax = (*out_eax);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = RecvPacketControl(0xc9u, 0x100e5af0u, eax);
+    t4 = RecvPacketControl(0xc9u, 0x100e5af0u, (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((uint8_t)t4 != 1u)
@@ -61,8 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t7 = RecvPacketControl(0x4fu, 0x100e5ac0u, eax);
+    t7 = RecvPacketControl(0x4fu, 0x100e5ac0u, (*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((uint8_t)t7 != 1u)
@@ -76,8 +73,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t10 = RecvPacketControl(0x116u, 0x100e5e50u, eax);
+    t10 = RecvPacketControl(0x116u, 0x100e5e50u, (*out_eax));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if ((uint8_t)t10 != 1u)
@@ -91,8 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t13 = RecvPacketControl(0x117u, 0x100e5e80u, eax);
+    t13 = RecvPacketControl(0x117u, 0x100e5e80u, (*out_eax));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if ((uint8_t)t13 != 1u)
@@ -106,8 +101,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t16 = RecvPacketControl(0x11bu, 0x100e5f00u, eax);
+    t16 = RecvPacketControl(0x11bu, 0x100e5f00u, (*out_eax));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     if ((uint8_t)t16 != 1u)
@@ -119,8 +113,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     ecx = t17;
     edx = t18;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t19 = RecvPacketControl(0x11cu, 0x100e5f30u, eax);
+    t19 = RecvPacketControl(0x11cu, 0x100e5f30u, (*out_eax));
     if ((uint8_t)t19 == 1u) goto L_100e522b;
     eax = t19;
 L_100e5228: ;
@@ -129,7 +122,7 @@ L_100e522b: ;
     edi = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x19a54u;
     eax = 0u;
     ecx = 0xe0u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     ecx = 0u;
     edx = 0x10u;
 L_100e524b: ;
@@ -146,5 +139,4 @@ L_100e524b: ;
     }
     eax = eax + 1u;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }

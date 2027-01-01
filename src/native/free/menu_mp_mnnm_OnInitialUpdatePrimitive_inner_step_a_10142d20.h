@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a(uint32_t *param_1);
+uint32_t menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a(uint32_t *param_1);

@@ -5,23 +5,21 @@
 
 void FsShortcutManagerSubA_deleting_dtor_inner_step(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    xi_st32(self + (0), (uint32_t)(0x10337920u));
+
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(0x10337920u));
     eax = 0x20u;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2104u);
+    ecx = (uint32_t)(uintptr_t)(self) + 0x2104u;
     edx = in_edx;
 L_101ae3d1: ;
     *out_eax = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (FsShortcut_dtor_reset_member_helper(XI_CAST(uint32_t *, ecx - 0x108u)), 0u);
+    t1 = FsShortcut_dtor_reset_member_helper(XI_CAST(uint32_t *, ecx - 0x108u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 1u)

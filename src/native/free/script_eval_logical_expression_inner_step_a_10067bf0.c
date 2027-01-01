@@ -3,13 +3,13 @@
 #include "script_eval_logical_expression_inner_step_a_10067bf0.h"
 #include "script_eval_logical_expression_inner_step_a_shared_step_10067990.h"
 
-uintptr_t script_eval_logical_expression_inner_step_a(struct o_10067bf0_0 *self, struct o_10067b70_1 *arg0, struct o_10001e70_v183 *arg1, uint32_t eax, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi)
+uintptr_t script_eval_logical_expression_inner_step_a(struct o_10067bf0_0 *self, struct o_10067b70_1 *arg0, struct o_10001e70_v187 *arg1, uint32_t eax, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_400 (*(struct o_10001e70_v183 *)(uintptr_t)(xi_my + (-1024)))
+#define l_400 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-1024)))
 #else
-    struct o_10001e70_v183 l_400;
+    struct o_10001e70_v187 l_400;
 #endif
     uintptr_t buf = (uintptr_t)(&l_400);
     uintptr_t buf_base = buf;
@@ -61,7 +61,7 @@ uintptr_t script_eval_logical_expression_inner_step_a(struct o_10067bf0_0 *self,
         uint32_t dword_count = n >> 2;
         while (dword_count != 0u)
         {
-            *((uint32_t *)dst) = *((uint32_t *)src);
+            ((struct o_100013c0_t3 *)dst)->f_0 = ((struct o_100013c0_t3 *)src)->f_0;
             dst = (uint32_t)dst + (4u);
             src = (uint32_t)src + (4u);
             --dword_count;
@@ -83,4 +83,4 @@ uintptr_t script_eval_logical_expression_inner_step_a(struct o_10067bf0_0 *self,
 #undef l_400
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_eval_logical_expression_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a9) script_eval_logical_expression_inner_step_a((struct o_10067bf0_0 *)(uintptr_t)(a0), (struct o_10067b70_1 *)(uintptr_t)(a1), (struct o_10001e70_v183 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8))))
+#define script_eval_logical_expression_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a9) script_eval_logical_expression_inner_step_a((struct o_10067bf0_0 *)(uintptr_t)(a0), (struct o_10067b70_1 *)(uintptr_t)(a1), (struct o_10001e70_v187 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8))))

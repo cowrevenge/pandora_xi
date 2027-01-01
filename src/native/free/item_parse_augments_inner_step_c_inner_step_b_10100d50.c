@@ -2,21 +2,21 @@
 #define XI_TYPED
 #include "item_parse_augments_inner_step_c_inner_step_b_10100d50.h"
 
-void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_10100d50_1 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
+void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_10100d50_1 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
     uint32_t cf;
     uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uintptr_t edi;
+    uintptr_t edx;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t zf;
     switch (pnx_entry)
     {
@@ -30,9 +30,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100d6b;
         case 2:
             eax = in_eax;
@@ -44,9 +44,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100d71;
         case 3:
             ebx = in_ebx;
@@ -56,9 +56,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100d84;
         case 4:
             ecx = in_ecx;
@@ -69,9 +69,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100d89;
         case 5:
             ecx = in_ecx;
@@ -82,9 +82,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100d8b;
         case 6:
             ecx = in_ecx;
@@ -95,9 +95,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100d90;
         case 7:
             eax = in_eax;
@@ -109,9 +109,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100d92;
         case 8:
             eax = in_eax;
@@ -123,9 +123,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100d99;
         case 9:
             eax = in_eax;
@@ -137,9 +137,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100da0;
         case 10:
             eax = in_eax;
@@ -151,9 +151,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100da4;
         case 11:
             eax = in_eax;
@@ -166,9 +166,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100db0;
         case 12:
             eax = in_eax;
@@ -181,9 +181,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100dc1;
         case 13:
             eax = in_eax;
@@ -196,9 +196,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100dcc;
         case 14:
             eax = in_eax;
@@ -211,9 +211,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100dd4;
         case 15:
             eax = in_eax;
@@ -226,9 +226,9 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100ddb;
         case 16:
             eax = in_eax;
@@ -241,14 +241,13 @@ void item_parse_augments_inner_step_c_inner_step_b(uint32_t pnx_entry, struct o_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10100de1;
         default:
             break;
     }
-E_10100d50:;
     arg1->f_204 = 1u;
     if (((uint16_t)arg2) < 0xeu)
     {
@@ -303,21 +302,21 @@ E_10100da4:;
     of = (((uint16_t)arg2) * 2u) >> 0x1fu;
 L_10100db0:;
 E_10100db0:;
-    if ((((uint8_t)(1u << (ecx & 0x1fu))) & g_10362838[(int32_t)edi]) == 0u)
+    if ((((uint8_t)(1u << (ecx & 0x1fu))) & g_10362838[(int32_t)((uint32_t)edi)]) == 0u)
     {
         eax = 1u << (ecx & 0x1fu);
-        edx = (edx & 0xffffff00u) | g_10362838[(int32_t)edi];
+        edx = ((uint32_t)edx & 0xffffff00u) | g_10362838[(int32_t)((uint32_t)edi)];
     }
     else
     {
         eax = 1u << (ecx & 0x1fu);
-        edx = (edx & 0xffffff00u) | g_10362838[(int32_t)edi];
+        edx = ((uint32_t)edx & 0xffffff00u) | g_10362838[(int32_t)((uint32_t)edi)];
     E_10100dc1:;
         arg1->a_b8[(int32_t)ecx] = (uint8_t)((uint8_t)(((uint8_t)arg3) + arg1->a_b8[(int32_t)ecx]));
-        edx = (edx & 0xffffff00u) | ((uint8_t)arg3);
+        edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)arg3);
     }
 E_10100dcc:;
-    if ((g_10362839[(int32_t)edi] & ((uint8_t)eax)) != 0u)
+    if ((g_10362839[(int32_t)((uint32_t)edi)] & ((uint8_t)eax)) != 0u)
     {
     E_10100dd4:;
         arg1->a_b8[(int32_t)ecx] = (uint8_t)((uint8_t)(arg1->a_b8[(int32_t)ecx] - ((uint8_t)ebx)));
@@ -339,7 +338,8 @@ L_10100da0:;
 E_10100da0:;
     ebx = arg3;
     goto L_10100da4;
+    return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_parse_augments_inner_step_c_inner_step_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) item_parse_augments_inner_step_c_inner_step_b(((a0) == 0x10100d6bu ? 1u : (a0) == 0x10100d71u ? 2u : (a0) == 0x10100d84u ? 3u : (a0) == 0x10100d89u ? 4u : (a0) == 0x10100d8bu ? 5u : (a0) == 0x10100d90u ? 6u : (a0) == 0x10100d92u ? 7u : (a0) == 0x10100d99u ? 8u : (a0) == 0x10100da0u ? 9u : (a0) == 0x10100da4u ? 10u : (a0) == 0x10100db0u ? 11u : (a0) == 0x10100dc1u ? 12u : (a0) == 0x10100dccu ? 13u : (a0) == 0x10100dd4u ? 14u : (a0) == 0x10100ddbu ? 15u : (a0) == 0x10100de1u ? 16u : 0u), (struct o_10100d50_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))
+#define item_parse_augments_inner_step_c_inner_step_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) item_parse_augments_inner_step_c_inner_step_b(((a0) == 0x10100d6bu ? 1u : (a0) == 0x10100d71u ? 2u : (a0) == 0x10100d84u ? 3u : (a0) == 0x10100d89u ? 4u : (a0) == 0x10100d8bu ? 5u : (a0) == 0x10100d90u ? 6u : (a0) == 0x10100d92u ? 7u : (a0) == 0x10100d99u ? 8u : (a0) == 0x10100da0u ? 9u : (a0) == 0x10100da4u ? 10u : (a0) == 0x10100db0u ? 11u : (a0) == 0x10100dc1u ? 12u : (a0) == 0x10100dccu ? 13u : (a0) == 0x10100dd4u ? 14u : (a0) == 0x10100ddbu ? 15u : (a0) == 0x10100de1u ? 16u : 0u), (struct o_10100d50_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))

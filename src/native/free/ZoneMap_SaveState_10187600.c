@@ -1,62 +1,101 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10187600 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10187600.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneMap_SaveState_10187600.h"
-
-/* not converted yet: ZoneMap_UpdateOrbit */
-#ifdef XI_JUDGE32
 #include "ZoneMap_UpdateOrbit_10187720.h"
-#ifdef XI_STACK
-#define ZoneMap_UpdateOrbit(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (ZoneMap_UpdateOrbit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (a11), (a12), (a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
-#else
-#define ZoneMap_UpdateOrbit(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (ZoneMap_UpdateOrbit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a11), (a12), (a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
-#endif
-#else
-extern void ZoneMap_UpdateOrbit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define ZoneMap_UpdateOrbit(sp, ...) (ZoneMap_UpdateOrbit)(__VA_ARGS__)
-#endif
-uintptr_t ZoneMap_SaveState(struct o_10187600_0 *param_1, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+uint32_t ZoneMap_SaveState(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ebp = 0u;
-    uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_esi = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t reg_eax = in_eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
-    uint32_t pnx_callee_top = 0u;
-    if ((((int32_t)param_1->f_10) == 0) && ((param_1->f_18->f_0 & 1) == 0))
-    {
-        param_1->f_14c = param_1->f_a4;
-        param_1->f_150 = param_1->f_a8;
-        param_1->f_154 = param_1->f_ac;
-        param_1->f_158 = param_1->f_b0;
-        param_1->f_15c = param_1->f_b4;
-        param_1->f_160 = param_1->f_b8;
-        param_1->f_164 = param_1->f_bc;
-        param_1->f_168 = param_1->f_c0;
-        param_1->f_16c = param_1->f_e4;
-        param_1->f_170 = param_1->f_e8;
-        param_1->f_174 = param_1->f_ec;
-        param_1->f_178 = param_1->f_f0;
-        param_1->f_17c = param_1->f_24;
-        param_1->f_180 = param_1->f_28;
-        param_1->f_184 = param_1->f_2c;
-        param_1->f_188 = param_1->f_30;
-        param_1->f_18c = param_1->f_34;
-        param_1->f_190 = param_1->f_38;
-        param_1->f_194 = param_1->f_3c;
-        param_1->f_198 = param_1->f_40;
-        param_1->f_19c = param_1->f_64;
-        param_1->f_1a0 = param_1->f_68;
-        param_1->f_1a4 = param_1->f_6c;
-        param_1->f_1a8 = param_1->f_70;
-        return in_eax;
-    }
-    return (ZoneMap_UpdateOrbit(-8, 0x0u, (uintptr_t)((struct o_10187600_7 *)(*out_ecx)), (uintptr_t)((struct o_10187600_7 *)(*out_ecx)), *(uint32_t *)&g_1065cb18.f_0_4, in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    unsigned pnx_callee_top = 0u;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t22;
+    uint32_t t23;
+    uint32_t t24;
+    uint32_t t25;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+
+    if (xi_ld32(XI_PTR(unsigned char *, param_1 + 0x10u)) != 0u) goto L_10187714;
+    t1 = xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 0x18u))));
+    if (t1 & 1u) goto L_10187714;
+    t2 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xa4u));
+    t3 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xa8u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14cu), (uint32_t)(t2));
+    t4 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xacu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x150u), (uint32_t)(t3));
+    t5 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xb0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x154u), (uint32_t)(t4));
+    t6 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xb4u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x158u), (uint32_t)(t5));
+    t7 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xb8u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x15cu), (uint32_t)(t6));
+    t8 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xbcu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x160u), (uint32_t)(t7));
+    t9 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xc0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x164u), (uint32_t)(t8));
+    t10 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xe4u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x168u), (uint32_t)(t9));
+    t11 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xe8u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x16cu), (uint32_t)(t10));
+    t12 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xecu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x170u), (uint32_t)(t11));
+    t13 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xf0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x174u), (uint32_t)(t12));
+    t14 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x24u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x178u), (uint32_t)(t13));
+    t15 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x28u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x17cu), (uint32_t)(t14));
+    t16 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x2cu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x180u), (uint32_t)(t15));
+    t17 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x30u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x184u), (uint32_t)(t16));
+    t18 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x34u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x188u), (uint32_t)(t17));
+    t19 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x38u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x18cu), (uint32_t)(t18));
+    t20 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x3cu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x190u), (uint32_t)(t19));
+    t21 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x40u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x194u), (uint32_t)(t20));
+    t22 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x64u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x198u), (uint32_t)(t21));
+    t23 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x68u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x19cu), (uint32_t)(t22));
+    t24 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x6cu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1a0u), (uint32_t)(t23));
+    t25 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x70u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1a4u), (uint32_t)(t24));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1a8u), (uint32_t)(t25));
+    return reg_eax;
+L_10187714: ;
+    (ZoneMap_UpdateOrbit(0u, XI_CAST(unsigned char *, param_1), (XI_GLOBAL(uint32_t, 0x1065cb18u)), reg_ebp, reg_ebx, reg_edi, reg_esi, in_fswx, reg_ebx, reg_esi, (pnx_sp0_src - 0x8u), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    return reg_eax;
 }
-
-#undef ZoneMap_UpdateOrbit
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMap_SaveState(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) ZoneMap_SaveState((struct o_10187600_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

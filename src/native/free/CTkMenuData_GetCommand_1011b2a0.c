@@ -4,13 +4,12 @@
 
 uint32_t CTkMenuData_GetCommand(unsigned char *self, uint32_t arg1)
 {
-uint32_t eax;
+    uint32_t eax;
 
-    if ((int16_t)xi_ld16(self + (24)) <= (int32_t)((uint32_t)(int16_t)arg1 - 1u)) goto L_1011b2cf;
-    if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1 * 0x14u + xi_ld32(self + (4)) - 0x14u))) + (18)) != (uint16_t)arg1) goto L_1011b2cf;
-    eax = (uint32_t)(int16_t)arg1 * 0x14u + xi_ld32(self + (4)) - 0x14u;
-    return xi_ld32(XI_PTR(unsigned char *, eax) + (16));
+    if ((int16_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u)) <= (int32_t)((uint32_t)(int16_t)arg1 - 1u)) goto L_1011b2cf;
+    if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(int16_t)arg1 * 0x14u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) - 0x14u)) + 0x12u)) != (uint16_t)arg1) goto L_1011b2cf;
+    eax = (uint32_t)(int16_t)arg1 * 0x14u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) - 0x14u;
+    return xi_ld32(XI_PTR(unsigned char *, eax + 0x10u));
 L_1011b2cf: ;
     return 0u;
-    return eax;
 }

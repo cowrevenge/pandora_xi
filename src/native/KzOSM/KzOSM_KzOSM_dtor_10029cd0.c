@@ -1,55 +1,67 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029cd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10029cd0 */
+#define XI_TYPED
 #include "KzOSM_KzOSM_dtor_10029cd0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "KzKickSourceChannel_10029c00.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-void KzOSM_KzOSM_dtor(struct KzOSM *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void KzOSM_KzOSM_dtor(struct o_10029cd0_0 *self, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-uint32_t eax = (*out_eax);
-    uint32_t ecx;
-    uint32_t edx = in_edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
-    t1 = (self->field_0x8);
-    self->field_0x0 = (void *)(uintptr_t)(0x1032a6e0u);
-;
-    if (t1 == 0u)
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_10010020_4 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t eax;
+    struct x_YmMusicLoadTask *ecx;
+    uintptr_t edx;
+    struct o_10004ed0_0 *t1;
+    uintptr_t t2;
+    struct o_10004ed0_0 *t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    struct o_100013c0_v172 *t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    l_4.f_0 = (uintptr_t)self;
+    l_8.f_0 = in_esi;
+    t1 = self->f_8;
+    self->f_0 = (uintptr_t)c_1032a6e0;
+    if (t1 == 0)
     {
         edx = in_edx;
     }
     else
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-        CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edi, edx, in_esi, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        {
+            pnx_callee_eax = (*out_eax);
+            (XI_AT(-12) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)((struct o_10004ed0_0 *)eax)->f_0, reg_edi, (*out_edx), (*out_esi), (struct o_10071ec0_1 *)(*out_esi), &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        }
         t2 = (*out_edx);
         edx = t2;
     }
-    t3 = (self->field_0x8);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(t3));
-    *out_eax = t3;
+    t3 = self->f_8;
+    l_4.f_0 = (uintptr_t)t3;
+    *out_eax = (uintptr_t)t3;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = YmResource_fn_10071050(eax, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    {
+        reg_ecx = (uintptr_t)(&l_4);
+        t4 = (XI_AT(-12) YmResource_fn_10071050((*out_eax), reg_edi, (*out_esi), &reg_ecx, out_edx));
+    }
     t5 = (*out_edx);
-    if ((self->field_0x4) == 0u)
+    if (self->f_4 == 0)
     {
         eax = t4;
         edx = t5;
@@ -57,21 +69,28 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
     else
     {
         eax = t4;
-        ecx = (self->field_0x4);
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(1u));
+        ecx = self->f_4;
+        l_c.f_0 = 1u;
         *out_eax = eax;
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        t6 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        *out_edx = (uintptr_t)ecx->f_0;
+        t6 = ecx->f_0;
+        t7 = XI_CALL_AT(-8, (uintptr_t)t6->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t8 = (*out_edx);
-        self->field_0x4 = (uint32_t)(0u);
-;
+        self->f_4 = 0;
         eax = t7;
         edx = t8;
     }
-    pnx_esp = pnx_sp0_src - 0x8u;
-    (KzKickSourceChannel((uint32_t)(uintptr_t)(self + 0x10u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    *out_esi = xi_ld32(pnx_sp0 + (-8));
+    {
+        pnx_callee_eax = (*out_eax);
+        (KzKickSourceChannel((struct o_10029c00_0 *)(&self->a_c[1]), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+    }
+    *out_esi = l_8.f_0;
     return;
 }
+
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzOSM_KzOSM_dtor(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) KzOSM_KzOSM_dtor((struct o_10029cd0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

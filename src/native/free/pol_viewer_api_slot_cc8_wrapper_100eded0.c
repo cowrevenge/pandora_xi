@@ -5,6 +5,7 @@
 
 uintptr_t pol_viewer_api_slot_cc8_wrapper(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t *out_ecx)
 {
+    uint32_t reg_edx = 0u;
     uintptr_t eax;
     uintptr_t t1;
     switch (pnx_entry)
@@ -24,8 +25,7 @@ uintptr_t pol_viewer_api_slot_cc8_wrapper(uint32_t pnx_entry, uintptr_t in_eax, 
         default:
             break;
     }
-E_100eded0:;
-    t1 = (sqPolconCheckMessageService(((void *)(*out_ecx)), 0u), 0u);
+    t1 = sqPolconCheckMessageService(((void *)(*out_ecx)), reg_edx);
     eax = t1;
 E_100eded5:;
     if (eax == 0)
@@ -42,7 +42,6 @@ E_100edede:;
 L_100edee2:;
 E_100edee2:;
     return 0u;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

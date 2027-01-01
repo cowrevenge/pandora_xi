@@ -4,7 +4,7 @@
 
 uint32_t YkZip_CalcComp(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
@@ -62,6 +62,5 @@ L_102114e8: ;
             eax = eax + 1u;
         }
     }
-    return eax;
     return eax;
 }

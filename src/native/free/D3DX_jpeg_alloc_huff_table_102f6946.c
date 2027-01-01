@@ -6,7 +6,7 @@ void D3DX_jpeg_alloc_huff_table(struct o_102f6946_0 *arg1, uintptr_t *out_eax)
 {
     struct o_102f6946_v4 *t1;
     *out_eax = (uintptr_t)arg1;
-    t1 = (struct o_102f6946_v4 *)((struct o_102f6946_v4 *)(XI_CALL((uintptr_t)(*arg1->f_4), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg1->f_4, (uintptr_t)arg1, (uintptr_t)0u, (uintptr_t)0x112u)));
+    t1 = (struct o_102f6946_v4 *)((struct o_102f6946_v4 *)(XI_CALL((uintptr_t)arg1->f_4->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg1->f_4, (uintptr_t)arg1, (uintptr_t)0u, (uintptr_t)0x112u)));
     t1->f_111 = (uint8_t)0u;
     return;
 }

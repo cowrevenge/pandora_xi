@@ -2,58 +2,52 @@
 #define XI_TYPED
 #include "CXiAtelActor_ConstructAtelSubObject_10085b50.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CXiAtelActor_ConstructAtelSubObject_step_free_buffer_1018c6b0.h"
+#include "CXiSchStatus_GetTarget_i_1018c790.h"
 #include "CXiSchStatus_ctor_1018c610.h"
 
-/* not converted yet: CXiAtelActor_ConstructAtelSubObject_step_free_buffer */
-#ifdef XI_JUDGE32
-#include "CXiAtelActor_ConstructAtelSubObject_step_free_buffer_1018c6b0.h"
-#ifdef XI_STACK
-#define CXiAtelActor_ConstructAtelSubObject_step_free_buffer(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) (CXiAtelActor_ConstructAtelSubObject_step_free_buffer)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#else
-#define CXiAtelActor_ConstructAtelSubObject_step_free_buffer(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) (CXiAtelActor_ConstructAtelSubObject_step_free_buffer)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#endif
-#else
-extern void CXiAtelActor_ConstructAtelSubObject_step_free_buffer(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CXiAtelActor_ConstructAtelSubObject_step_free_buffer(sp, ...) (CXiAtelActor_ConstructAtelSubObject_step_free_buffer)(__VA_ARGS__)
-#endif
-/* not converted yet: CXiSchStatus_GetTarget_i */
-#ifdef XI_JUDGE32
-#include "CXiSchStatus_GetTarget_i_1018c790.h"
-#ifdef XI_STACK
-#define CXiSchStatus_GetTarget_i(sp, a0, a1) ((uintptr_t)(uint32_t)(CXiSchStatus_GetTarget_i)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define CXiSchStatus_GetTarget_i(sp, a0, a1) ((uintptr_t)(uint32_t)(CXiSchStatus_GetTarget_i)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t CXiSchStatus_GetTarget_i(uintptr_t, uintptr_t);
-#define CXiSchStatus_GetTarget_i(sp, ...) (CXiSchStatus_GetTarget_i)(__VA_ARGS__)
-#endif
-uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_t arg1, struct o_10085b50_v32 **arg2, uint32_t in_df, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
+uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_t arg1, struct o_10085b50_v39 **arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_edx = 0u;
+#ifdef XI_STACK
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#else
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+#endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ebp;
     uint32_t ebx;
     uint32_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
-    uintptr_t esi = in_esi;
+    uint32_t edx;
+    uintptr_t esi;
     uintptr_t loc_4;
     struct o_10085b50_t3 *t1;
-    uintptr_t t2;
+    uint32_t t2;
     struct o_10085b50_t3 *t3;
-    uintptr_t t4;
+    uint32_t t4;
     uint32_t t5;
-    struct o_10085b50_v32 *t6;
+    struct o_10085b50_v39 *t6;
     uint32_t t7;
     uint32_t t8;
     *out_edx = in_edx;
-    t1 = ((struct o_10085b50_t3 *)(XI_AT(0) Allocator_Generic(XI_ROOM(0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)));
-    t2 = (*out_edx);
+    {
+        l_14.f_0 = in_edi;
+        l_10.f_0 = in_esi;
+        pnx_callee_eax = reg_eax;
+        t1 = ((struct o_10085b50_t3 *)(XI_AT(-28) Allocator_Generic(XI_ROOM(0x10u), &pnx_callee_eax, &reg_ecx, out_edx)));
+    }
+    t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
         edx = t2;
@@ -62,8 +56,11 @@ uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_
     eax = (uintptr_t)t1;
     edx = t2;
     *out_edx = edx;
-    t3 = (CXiSchStatus_ctor((struct o_100a8fb0_v420 *)((struct o_10085b50_t3 *)eax), &pnx_callee_eax, out_edx), ((struct o_10085b50_t3 *)pnx_callee_eax));
-    t4 = (*out_edx);
+    {
+        pnx_callee_eax = reg_eax;
+        t3 = (CXiSchStatus_ctor((struct o_100a8fb0_v426 *)((struct o_10085b50_t3 *)eax), &pnx_callee_eax, out_edx), ((struct o_10085b50_t3 *)pnx_callee_eax));
+    }
+    t4 = (uint32_t)(*out_edx);
     if (t3 == 0)
     {
         edx = t4;
@@ -76,7 +73,11 @@ uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_
         edx = t4;
         ebp = (uintptr_t)t3;
         *out_edx = edx;
-        (CXiAtelActor_ConstructAtelSubObject_step_free_buffer(-44, (uintptr_t)((struct o_10085b50_t3 *)ebp), (uintptr_t)self, 0u, 0u, arg1, 0u, esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+        {
+            l_18.f_0 = 0u;
+            pnx_callee_eax = reg_eax;
+            ((XI_AT(-44) CXiAtelActor_ConstructAtelSubObject_step_free_buffer((struct o_1018c6b0_0 *)((struct o_10085b50_t3 *)ebp), (struct o_1018c6b0_1 *)self, 0u, 0u, arg1, reg_edi, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        }
         t5 = (uint32_t)(*out_edx);
         if (((int32_t)arg1) <= 0)
         {
@@ -90,8 +91,8 @@ uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_
             loc_4 = 0u;
         L_10085b8c:;
             t6 = arg2[(int32_t)ebx];
-            *out_edx = (uint32_t)edx;
-            CXiSchStatus_GetTarget_i(-28, (uintptr_t)((struct o_10085b50_t3 *)ebp), (uintptr_t)t6);
+            *out_edx = edx;
+            CXiSchStatus_GetTarget_i((uintptr_t)((struct o_10085b50_t3 *)ebp), t6);
             t7 = (uint32_t)(*out_edx);
             if ((((uint32_t)loc_4) + (uint32_t)((struct o_10085b50_t3 *)ebp)->f_c->f_20) == 0u)
             {
@@ -102,19 +103,19 @@ uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_
                 eax = ((uint32_t)loc_4) + (uint32_t)((struct o_10085b50_t3 *)ebp)->f_c->f_20;
                 edx = t7;
                 esi = (uintptr_t)t6;
-                if (((struct o_10085b50_v32 *)esi)->f_70 != 0)
+                if (((struct o_10085b50_v39 *)esi)->f_70 != 0)
                 {
-                    esi = (uintptr_t)((struct o_10085b50_v32 *)esi)->f_70;
+                    esi = (uintptr_t)((struct o_10085b50_v39 *)esi)->f_70;
                     t8 = ((struct o_10057c20_v82 *)esi)->f_78;
-                    ((struct o_10085b50_v44 *)eax)->f_4 = t8;
+                    ((struct o_10085b50_v51 *)eax)->f_4 = t8;
                     edx = t8;
                 }
                 esi = (uintptr_t)(&g_1032cfac);
-                edi = (uintptr_t)(&((struct o_10085b50_v44 *)eax)->p_8);
+                edi = (uintptr_t)(&((struct o_10085b50_v51 *)eax)->p_8);
                 ecx = 0xbu;
                 while (ecx)
                 {
-                    *((uint32_t *)edi) = *((uint32_t *)esi);
+                    ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
                     esi = (uint32_t)esi + (in_df ? (-4) : 4u);
                     edi = (uint32_t)edi + (in_df ? (-4) : 4u);
                     ecx--;
@@ -134,11 +135,11 @@ uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_
 L_10085be3:;
     *out_edx = edx;
     return 0u;
-    return eax;
 }
 
-#undef CXiAtelActor_ConstructAtelSubObject_step_free_buffer
-#undef CXiSchStatus_GetTarget_i
+#undef l_10
+#undef l_14
+#undef l_18
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiAtelActor_ConstructAtelSubObject(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a7) CXiAtelActor_ConstructAtelSubObject((struct o_10085b50_0 *)(uintptr_t)(a0), (a1), (struct o_10085b50_v32 **)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8))))
+#define CXiAtelActor_ConstructAtelSubObject(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a7) CXiAtelActor_ConstructAtelSubObject((struct o_10085b50_0 *)(uintptr_t)(a0), (a1), (struct o_10085b50_v39 **)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8))))

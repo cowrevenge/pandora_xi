@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmDisgregaterProgElem_OnMove(struct o_1003ef90_0 *self, uint32_t in_edx);
+uintptr_t YmDisgregaterProgElem_OnMove(struct o_n17872 **self, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmDisgregaterProgElem_OnMove(a0, a1) YmDisgregaterProgElem_OnMove((struct o_1003ef90_0 *)(uintptr_t)(a0), (a1))
+#define YmDisgregaterProgElem_OnMove(a0, a1) ((uint32_t)(uintptr_t)YmDisgregaterProgElem_OnMove((struct o_n17872 **)(uintptr_t)(a0), (a1)))
 #endif

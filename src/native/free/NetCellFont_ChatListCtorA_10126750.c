@@ -10,7 +10,7 @@ void NetCellFont_ChatListCtorA(struct o_10126750_0 *param_1, uintptr_t param_2, 
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
     *out_esi = (uint32_t)(*out_ecx);
-    ((XI_AT(-12) CTkEventCtrl_ctor((struct o_10126790_0 *)param_1, param_2, 0, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+    ((XI_AT(-12) CTkEventCtrl_ctor((struct o_10126790_0 *)param_1, param_2, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     *out_eax = (uintptr_t)param_1;
     return;
 }

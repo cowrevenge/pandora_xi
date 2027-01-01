@@ -19,11 +19,11 @@ uintptr_t FFPMsg_Ctrl_StartRecvProc_step_MsgOperation_launch(uint32_t pnx_entry,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -39,36 +39,36 @@ uintptr_t FFPMsg_Ctrl_StartRecvProc_step_MsgOperation_launch(uint32_t pnx_entry,
         case 1:
             eax = (*out_eax);
             edx = (*out_edx);
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f334b;
         case 2:
             eax = (*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f3355;
         case 3:
             eax = (*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f336b;
         case 4:
             eax = (*out_eax);
             edx = (*out_edx);
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f3377;
         default:
             break;
@@ -97,7 +97,7 @@ L_100f3355:;
 E_100f3355:;
     self->f_88 = (uint8_t)0u;
     *out_eax = eax;
-    t3 = (XI_AT(-16) FFMsg_fn_100f32b0(0u, (struct o_100f32b0_1 *)self, (uint32_t *)(&g_103622dc), in_edi, edx, in_esi, (struct o_100f32b0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t3 = (XI_AT(-16) FFMsg_fn_100f32b0(0u, (struct o_100f32b0_1 *)self, (struct o_100013c0_t3 *)(&g_103622dc), in_edi, edx, in_esi, (struct o_100f32b0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t4 = (*out_edx);
     if (t3 != 0)
     {

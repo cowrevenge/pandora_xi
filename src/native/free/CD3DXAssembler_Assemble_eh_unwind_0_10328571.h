@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t CD3DXAssembler_Assemble_eh_unwind_0(struct o_100030c0_v14 *in_ebp, uintptr_t *out_eax);
+uint32_t CD3DXAssembler_Assemble_eh_unwind_0(struct o_100030c0_v5 *in_ebp, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CD3DXAssembler_Assemble_eh_unwind_0(a0, a1, a2) (XI_SP(a1) CD3DXAssembler_Assemble_eh_unwind_0((struct o_100030c0_v14 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))
+#define CD3DXAssembler_Assemble_eh_unwind_0(a0, a1, a2) (XI_SP(a1) CD3DXAssembler_Assemble_eh_unwind_0((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))
 #endif

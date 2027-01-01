@@ -5,19 +5,19 @@
 
 uint32_t menu_choice_list_get_entry(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-uint32_t eax;
+    uint32_t reg_eax = in_eax;
+    uint32_t reg_edx = 0u;
+    uint32_t eax;
     uint32_t edi;
     uint32_t zf;
-;
+
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
-    if ((int32_t)arg_0x4 >= (int32_t)xi_ld32(self + (16))) goto L_101266a3;
+    if ((int32_t)arg_0x4 >= (int32_t)xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u))) goto L_101266a3;
     eax = arg_0x4;
     if ((int32_t)eax < 0) goto L_101266a3;
     zf = eax == 0u;
-    arg_0x4 = (uint32_t)(xi_ld32(self + (0)));
+    arg_0x4 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
     if (zf)
     {
         edi = in_edi;
@@ -28,8 +28,7 @@ uint32_t eax;
         edi = eax;
 L_1012668b: ;
         xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-        CTkObList_GetNext((uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_edx);
+        CTkObList_GetNext((uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &reg_edx);
         if (edi != 1u)
         {
             edi = edi - 1u;
@@ -41,5 +40,4 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
     return arg_0x4;
 L_101266a3: ;
     return 0u;
-    return eax;
 }

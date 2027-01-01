@@ -7,30 +7,25 @@
 void menu_maplist_fn_101fcd60(struct menu_maplist *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    *out_eax = ((uint32_t)(uintptr_t)self->field_0x0);
+
+    *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
     *out_edx = in_edx;
-    t1 = ((uint32_t)(uintptr_t)self->field_0x0);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (116))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
+    t2 = pnx_gcall_at((pnx_sp0_src - 0x4u), xi_ld32(XI_PTR(unsigned char *, t1 + 0x74u)), 0x12u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u);
     t3 = (*out_edx);
-    self->field_0x34 = (uint32_t)(0u);
-;
-    self->field_0x49 = (uint8_t)(1u);
-;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x49u), (uint8_t)(1u));
     *out_esi = (uint32_t)(uintptr_t)(self);
-    t4 = YkWndList_SetItem(XI_PTRP(unsigned char *, self), 0u, 0u, 1u, t3, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = YkWndList_SetItem(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), 0u, 0u, 1u, t3, (*out_esi), (pnx_sp0_src - 0x14u), &pnx_callee_eax, &reg_ecx, out_edx);
     t5 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x4u;
     *out_esi = in_esi;
     *out_edx = t5;
-    menu_maplist_fn_101fc5c0(XI_PTRP(struct menu_maplist *, self), t5, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    *out_eax = menu_maplist_fn_101fc5c0(XI_CAST(struct menu_maplist *, (uint32_t)(uintptr_t)(self)), t5, (pnx_sp0_src - 0x0u), &pnx_callee_eax, &reg_ecx, out_edx);
     return;
 }

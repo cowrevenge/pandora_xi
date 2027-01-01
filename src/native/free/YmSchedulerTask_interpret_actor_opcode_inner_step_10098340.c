@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmSchedulerTask_interpret_actor_opcode_inner_step_10098340.h"
 
-void YmSchedulerTask_interpret_actor_opcode_inner_step(struct o_10098340_0 *param_1, uintptr_t *out_eax)
+void YmSchedulerTask_interpret_actor_opcode_inner_step(struct o_10098180_0 *param_1, uintptr_t *out_eax)
 {
     uint16_t uVar1;
     uint8_t bVar2;
@@ -18,4 +18,4 @@ void YmSchedulerTask_interpret_actor_opcode_inner_step(struct o_10098340_0 *para
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSchedulerTask_interpret_actor_opcode_inner_step(a0, a1) YmSchedulerTask_interpret_actor_opcode_inner_step((struct o_10098340_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define YmSchedulerTask_interpret_actor_opcode_inner_step(a0, a1) YmSchedulerTask_interpret_actor_opcode_inner_step((struct o_10098180_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

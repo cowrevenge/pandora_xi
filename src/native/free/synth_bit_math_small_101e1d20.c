@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "synth_bit_math_small_101e1d20.h"
 
-void synth_bit_math_small(struct o_n17838 **param_1, uintptr_t *out_eax)
+void synth_bit_math_small(struct o_n18486 **param_1, uintptr_t *out_eax)
 {
     uintptr_t iVar1;
     iVar1 = (uintptr_t)(*param_1);
@@ -24,4 +24,4 @@ void synth_bit_math_small(struct o_n17838 **param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define synth_bit_math_small(a0, a1) synth_bit_math_small((struct o_n17838 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define synth_bit_math_small(a0, a1) synth_bit_math_small((struct o_n18486 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

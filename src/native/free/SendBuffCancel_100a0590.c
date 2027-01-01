@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a0590 */
 #define XI_TYPED
 #include "SendBuffCancel_100a0590.h"
+#include "enQueSet_100ddd20.h"
 
 /* not converted yet: gcZoneSendQueSearch */
 #ifdef XI_JUDGE32
@@ -11,7 +12,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 uint32_t SendBuffCancel(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -32,8 +33,8 @@ uint32_t SendBuffCancel(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *o
     eax = t1;
     ecx = t2;
     edx = t3;
-    ((struct o_1005e570_2 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
-    XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)8u, (uintptr_t)0u);
+    ((struct o_10057e10_v161 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
+    enQueSet((struct o_100ddd20_0 *)eax, 8u, 0u, &pnx_callee_edx);
     eax = (uintptr_t)(&g_10485a30);
 L_100a05c1:;
     if ((*((uint16_t *)eax)) == ((uint16_t)arg1))
@@ -55,4 +56,4 @@ L_100a05d9:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SendBuffCancel(a0, a1, a2, a3, a4, a5) (XI_SP(a3) SendBuffCancel((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define SendBuffCancel(a0, a1, a2, a3, a4, a5) SendBuffCancel((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -1,43 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10150e30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10150e30 */
+#define XI_TYPED
 #include "CIwHnCancelSubA_OnInitialUpdatePrimitive_10150e30.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 
-uint32_t CIwHnCancelSubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CIwHnCancelSubA_OnInitialUpdatePrimitive(struct o_10150e30_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
+    uint32_t pnx_callee_top = 0u;
+    uint32_t eax;
+    struct o_1012bf60_v5 *ecx;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    if (xi_ld32(self + (8)) == 0u)
+    if (self->f_8 == 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = xi_ld32(self + (8));
+        ecx = self->f_8;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self + 0x14u), 0u, (pnx_sp0_src - 0x10u), (uint32_t)(uintptr_t)(self + 0x14u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        (XI_AT(-16) CTkMenuCtrlData_GetWindowLocate((struct o_10118f70_0 *)ecx, reg_edi, reg_esi, (uintptr_t)(&self->f_14), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_ecx, out_edx));
         t1 = (*out_edx);
-        t2 = (uint32_t)(int16_t)xi_ld16(self + (20)) + 4u;
-        t3 = xi_ld16(self + (22));
-        xi_st32(self + (28), (uint32_t)(t2));
-        t4 = (uint32_t)(int16_t)t3 + 8u;
-        xi_st32(self + (32), (uint32_t)(t4));
+        t2 = ((uint32_t)((int16_t)self->f_14)) + 4u;
+        t3 = self->f_16;
+        self->f_1c = t2;
+        t4 = ((uint32_t)((int16_t)t3)) + 8u;
+        self->f_20 = t4;
         eax = t2;
         edx = t1;
     }
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwHnCancelSubA_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a3) CIwHnCancelSubA_OnInitialUpdatePrimitive((struct o_10150e30_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

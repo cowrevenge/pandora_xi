@@ -1,19 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102aa2f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102aa2f0 */
+#define XI_TYPED
 #include "SqshTriStrip_Create_102aa2f0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqshTriStrip_Init_102aa310.h"
 
-void SqshTriStrip_Create(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqshTriStrip_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = (SqMem_AllocZeroed(1u, 96u, 272361856u, 40u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      (SqshTriStrip_Init(uVar1, (*out_eax), &pnx_callee_ecx, out_edx), 0u);
-      *out_eax = (uint32_t)(uVar1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in_esi = 0u;
+    struct o_102aa2f0_v14 *eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    struct o_102aa2f0_v14 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    *out_ecx = self;
+    *out_edx = in_edx;
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = ((XI_AT(-24) SqMem_AllocZeroed(1u, 0x60u, (uintptr_t)(&g_103be980), 0x28u, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_102aa2f0_v14 *)pnx_callee_eax));
+    }
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    {
+        pnx_callee_eax = (*out_eax);
+        (SqshTriStrip_Init((struct o_102aa310_0 *)eax, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    }
+    esi = (uintptr_t)eax;
+    reg_esi = in_esi;
+    {
+        *out_eax = esi;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqshTriStrip_Create(a0, a1, a2, a3) (XI_SP(a0) SqshTriStrip_Create((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

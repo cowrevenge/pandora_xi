@@ -7,23 +7,56 @@
 
 void YkWndClinkList_fn_101e5200(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10339728u));
-      if (xi_ld32(XI_PTR(unsigned char *, param_1) + (44)) != 0) {
-        *out_eax = (YkWndClinkName_DisableEdit(XI_CAST(unsigned char *, param_1), 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333360u));
-      *out_eax = (CTkObject_dtor(), 0u);
-      if ((param_2 & 1) != 0) {
-        *out_eax = operator_delete(param_1, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx);
-      }
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    t1 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x2cu));
+    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x10339728u));
+    if (t1 == 0u)
+    {
+        eax = t1;
+        edx = in_edx;
+    }
+    else
+    {
+        eax = t1;
+        *out_eax = eax;
+        *out_edx = in_edx;
+        t2 = (YkWndClinkName_DisableEdit(XI_CAST(unsigned char *, param_1), 0u, (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        t3 = (*out_edx);
+        eax = t2;
+        edx = t3;
+    }
+    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x10333360u));
+    *out_eax = eax;
+    *out_ecx = param_1 + 4u;
+    *out_edx = edx;
+    t4 = CTkObject_dtor();
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
+    eax = t4;
+    ecx = t5;
+    edx = t6;
+    if (param_2 & 1u)
+    {
+        operator_delete(param_1, (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx);
+        t7 = (*out_edx);
+        edx = t7;
+    }
+    *out_esi = in_esi;
+    *out_edx = edx;
+    { *out_eax = param_1; return; }
 }

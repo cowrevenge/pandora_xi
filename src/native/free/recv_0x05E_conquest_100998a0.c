@@ -4,14 +4,33 @@
 
 void recv_0x05E_conquest(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_eax = g_10487e94;
-    if (g_10487e94 != 0)
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uintptr_t eax;
+    uint32_t edx;
+    uintptr_t t1;
+    uint32_t t2;
+    if (g_10487e94 == 0)
     {
-        XI_CALL((uintptr_t)(*out_eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uint32_t)((uint32_t)(param_3 + 4))));
-        g_10487e94 = 0x0;
+        eax = g_10487e94;
+        edx = in_edx;
     }
-    *out_eax = 1;
-    return;
+    else
+    {
+        eax = g_10487e94;
+        *out_eax = eax;
+        *out_edx = in_edx;
+        t1 = XI_CALL((uintptr_t)eax, 0x12u, (uintptr_t)0u, (uintptr_t)(param_3 + 4u), (uintptr_t)0u, 1u, (uintptr_t)(param_3 + 4u));
+        t2 = (uint32_t)(*out_edx);
+        eax = t1;
+        edx = t2;
+        g_10487e94 = 0u;
+    }
+    *out_edx = edx;
+    {
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | 1u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

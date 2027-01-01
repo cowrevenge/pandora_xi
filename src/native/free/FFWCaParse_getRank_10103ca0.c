@@ -4,9 +4,9 @@
 
 uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, uint8_t *arg2, uintptr_t arg3, uintptr_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
     uintptr_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -35,9 +35,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103cb0;
         case 2:
             eax = in_eax;
@@ -46,9 +46,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103cb9;
         case 3:
             eax = in_eax;
@@ -57,9 +57,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103cbe;
         case 4:
             eax = in_eax;
@@ -68,9 +68,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103cc0;
         case 5:
             eax = in_eax;
@@ -79,9 +79,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103cce;
         case 6:
             eax = in_eax;
@@ -90,9 +90,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103cdc;
         case 7:
             eax = in_eax;
@@ -101,9 +101,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103ce0;
         case 8:
             eax = in_eax;
@@ -112,9 +112,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103ce5;
         case 9:
             eax = in_eax;
@@ -123,9 +123,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103cf3;
         case 10:
             eax = in_eax;
@@ -134,9 +134,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d05;
         case 11:
             eax = in_eax;
@@ -145,9 +145,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d0a;
         case 12:
             eax = in_eax;
@@ -156,9 +156,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d0c;
         case 13:
             eax = in_eax;
@@ -167,9 +167,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d1a;
         case 14:
             eax = in_eax;
@@ -178,9 +178,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d28;
         case 15:
             eax = in_eax;
@@ -189,9 +189,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d2c;
         case 16:
             eax = in_eax;
@@ -200,9 +200,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d31;
         case 17:
             eax = in_eax;
@@ -211,9 +211,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d3c;
         case 18:
             eax = in_eax;
@@ -222,9 +222,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d4a;
         case 19:
             eax = in_eax;
@@ -233,9 +233,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d58;
         case 20:
             eax = in_eax;
@@ -244,9 +244,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d5c;
         case 21:
             eax = in_eax;
@@ -255,9 +255,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d61;
         case 22:
             eax = in_eax;
@@ -265,9 +265,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d67;
         case 23:
             eax = in_eax;
@@ -276,9 +276,9 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d72;
         case 24:
             eax = in_eax;
@@ -287,14 +287,13 @@ uint32_t FFWCaParse_getRank(uint32_t pnx_entry, uint32_t arg4, uint16_t *arg1, u
             esi = in_esi;
             edi = in_edi;
             zf = in_zf;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10103d7e;
         default:
             break;
     }
-E_10103ca0:;
     if (arg4 == 0u)
     {
         ecx = arg4;
@@ -436,7 +435,7 @@ E_10103d61:;
     }
 E_10103d7e:;
     *arg2 = (uint8_t)((uint8_t)(edx - 1u));
-    q13 = (uint64_t)cow_mulu(0xc22e4507u, ecx + ((struct o_n18184 *)&g_10364814.a_0[(int32_t)esi])->a_0[(int32_t)edx]);
+    q13 = (uint64_t)cow_mulu(0xc22e4507u, ecx + ((struct o_n18128 *)&g_10364814.a_0[(int32_t)esi])->a_0[(int32_t)edx]);
     *((uint8_t *)arg3) = (uint8_t)((uint8_t)(cow_qhi(q13) >> 0x10u));
     *out_edx = cow_qhi(q13) >> 0x10u;
     return ((uint32_t)arg3 & 0xffffff00u) | 1u;
@@ -452,7 +451,7 @@ L_10103d5c:;
 E_10103d5c:;
     esi = 1u;
     goto L_10103d61;
-    return (uint32_t)eax;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

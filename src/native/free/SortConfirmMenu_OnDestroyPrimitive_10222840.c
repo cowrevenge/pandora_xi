@@ -1,71 +1,50 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10222840 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10222840.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SortConfirmMenu_OnDestroyPrimitive_10222840.h"
-
-/* not converted yet: CTkHelp_SetHelpString */
-#ifdef XI_JUDGE32
 #include "CTkHelp_SetHelpString_1013a320.h"
-#ifdef XI_STACK
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5, ...) (CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5, ...) (CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void CTkHelp_SetHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
-#define CTkHelp_SetHelpString(sp, ...) (CTkHelp_SetHelpString)(__VA_ARGS__)
-#endif
-/* not converted yet: TargetMenu_SetText */
-#ifdef XI_JUDGE32
 #include "TargetMenu_SetText_10150ce0.h"
-#ifdef XI_STACK
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
-#endif
-uintptr_t SortConfirmMenu_OnDestroyPrimitive(struct o_10222840_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+
+uint32_t SortConfirmMenu_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
-    uintptr_t ecx;
-    uintptr_t edx = in_edx;
-    uintptr_t t1;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
     uint32_t t2;
-    uintptr_t t3;
-    if (g_1057847c == 0)
+    uint32_t t3;
+
+    if ((XI_GLOBAL(uint32_t, 0x1057847cu)) == 0u)
     {
         edx = in_edx;
     }
     else
     {
-        ecx = g_1057847c;
-        if (self->a_0[0].f_20 == 0)
+        ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
+        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u)) == 0u)
         {
             edx = in_edx;
         }
         else
         {
-            eax = self->a_0[0].f_20;
+            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u));
             *out_edx = in_edx;
-            TargetMenu_SetText(-12, ecx, 0u, 2u, eax, edx, 0u, out_edx);
+            TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, (*out_eax), (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), out_edx);
             t1 = (*out_edx);
             edx = t1;
         }
     }
-    if (self->a_0[0].f_1c == 0)
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu)) == 0u)
     {
-        eax = self->a_0[0].f_1c;
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu));
     }
     else
     {
-        eax = self->a_0[0].f_1c;
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu));
         *out_eax = eax;
         *out_edx = edx;
-        t2 = (CTkHelp_SetHelpString(-64, g_105781f8, 0u, 1u, &pnx_callee_ecx, out_edx, 0u, 1u), 0u);
+        { reg_ecx = (XI_GLOBAL(uint32_t, 0x105781f8u)); t2 = CTkHelp_SetHelpString((*out_eax), (pnx_sp0_src - 0xcu), 0u, 1u, &reg_ecx, out_edx); }
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
@@ -73,9 +52,3 @@ uintptr_t SortConfirmMenu_OnDestroyPrimitive(struct o_10222840_0 *self, uintptr_
     *out_edx = edx;
     return eax;
 }
-
-#undef CTkHelp_SetHelpString
-#undef TargetMenu_SetText
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define SortConfirmMenu_OnDestroyPrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) SortConfirmMenu_OnDestroyPrimitive((struct o_10222840_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

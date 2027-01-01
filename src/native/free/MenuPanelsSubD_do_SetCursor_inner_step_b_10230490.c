@@ -6,14 +6,14 @@ void MenuPanelsSubD_do_SetCursor_inner_step_b(struct o_10230490_0 *param_1, uint
 {
     if (param_1->f_1b_1 == '\0')
     {
-        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
     param_1->f_4 = 0;
     param_1->f_1b_1 = (uint8_t)((uint32_t)(param_1->f_1b_1 + (-1)));
     param_1->f_8_2 = (uint16_t)0;
     param_1->f_a_2 = (uint16_t)0;
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
     return;
 }
 

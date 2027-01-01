@@ -14,7 +14,7 @@
 extern uintptr_t free_isctype_10315180(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define free_isctype_10315180(sp, ...) (free_isctype_10315180)(__VA_ARGS__)
 #endif
-uintptr_t fn_10312827(void *self, struct x_menu_conf1 *arg1, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t fn_10312827(void *self, struct x_menu_conf1 *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -41,14 +41,14 @@ uintptr_t fn_10312827(void *self, struct x_menu_conf1 *arg1, uint32_t in_edi, ui
 L_1031282f:;
     if (((int32_t)g_103d023c) <= 1)
     {
-        eax = g_103d0030->a_0[*((uint8_t *)edi)].f_0_1 & 8u;
-        ecx = (uintptr_t)g_103d0030;
+        eax = ((struct o_1032435e_v185 *)g_103d0030)->a_0[*((uint8_t *)edi)].f_0_1 & 8u;
+        ecx = g_103d0030;
     }
     else
     {
         *out_edx = edx;
         t1 = *((uint8_t *)edi);
-        t2 = ((uint32_t)free_isctype_10315180(-28, 0x0u, ecx, t1, 8u, (uintptr_t)((uint8_t *)edi), edx, esi, ebp, ebx, (uintptr_t)((uint8_t *)edi), esi, t1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 8u, in_edi));
+        t2 = ((uint32_t)free_isctype_10315180(-28, 0x0u, ecx, t1, ebx, (uintptr_t)((uint8_t *)edi), edx, esi, ebp, ebx, (uintptr_t)((uint8_t *)edi), esi, t1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t1));
         t3 = (uint32_t)(*out_edx);
         eax = t2;
         ecx = 8u;
@@ -82,7 +82,7 @@ L_10312871:;
 L_10312873:;
     if (((int32_t)g_103d023c) <= 1)
     {
-        eax = g_103d0030->a_0[(int32_t)((uint32_t)esi)].f_0_1 & 4u;
+        eax = ((struct o_1032435e_v185 *)g_103d0030)->a_0[(int32_t)((uint32_t)esi)].f_0_1 & 4u;
     }
     else
     {
@@ -119,4 +119,4 @@ L_103128a4:;
 #undef free_isctype_10315180
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_10312827(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) fn_10312827((void *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))))
+#define fn_10312827(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) fn_10312827((void *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))))

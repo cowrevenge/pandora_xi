@@ -13,7 +13,7 @@ void XiEvent_CodeAnd(struct o_100afcf0_0 *param_1, uintptr_t in_eax, uintptr_t *
     uintptr_t uVar2;
     uVar1 = ((XI_AT(-16) XiEvent_getwork(3u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     uVar2 = ((XI_AT(-16) XiEvent_getwork(1u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
-    ((XI_AT(-20) XiEvent_setwork(1, (uint32_t)uVar1 & (uint32_t)uVar2, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-20) XiEvent_setwork(1, (uint32_t)uVar1 & (uint32_t)uVar2, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 5);
     return;
 }

@@ -4,20 +4,20 @@
 
 uint32_t sound_command_query_bgm_state(uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
 
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u))) + (148)) < 0)
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u)) + 0x94u)) < 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u))) + (148));
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u)) + 0x94u));
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u))) + (148));
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106690b8u)) + 0x94u));
         ecx = (XI_GLOBAL(uint32_t, 0x106690b8u));
         if ((int32_t)eax >= 1024)
         {
@@ -25,7 +25,7 @@ uint32_t eax;
         }
         else
         {
-            t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (152));
+            t1 = xi_ld32(XI_PTR(unsigned char *, ecx + 0x98u));
             t2 = (XI_GLOBAL(uint32_t, 0x106690bcu));
             xi_st32(XI_PTR(unsigned char *, eax * 4u + t2), (uint32_t)(t1));
             edx = t2;

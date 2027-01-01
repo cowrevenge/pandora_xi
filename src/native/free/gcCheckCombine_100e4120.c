@@ -4,6 +4,6 @@
 
 uint32_t gcCheckCombine(void)
 {
-    return ((uint32_t)g_104dfd98 & 0xffffff00u) | (((struct o_10014220_v6 *)g_104dfd98)->f_19dd4 == 0);
+    return ((uint32_t)g_104dfd98 & 0xffffff00u) | (((struct o_10014220_v6 *)g_104dfd98)->f_19dd4 == 0u);
     return 0u;
 }

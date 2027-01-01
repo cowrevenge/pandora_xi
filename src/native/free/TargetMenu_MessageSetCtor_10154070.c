@@ -10,8 +10,8 @@ void TargetMenu_MessageSetCtor(struct o_10154070_0 *param_1, uintptr_t *out_eax,
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
     param_1->f_4 = 0;
-    *out_eax = (MenuPanels_Clear((struct o_1022ed00_0 *)(&param_1->a_8[0]), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-    *out_eax = (DmsgText_Clear((struct o_10257b40_0 *)(&param_1->f_64)), 0u);
+    *out_eax = (MenuPanels_Clear((struct o_1016b1d0_4 *)(&param_1->a_8[0]), &pnx_callee_eax, &pnx_callee_ecx), 0u);
+    *out_eax = (DmsgText_Clear((struct o_10257b40_0 *)(&param_1->a_64[0])), 0u);
     param_1->f_78 = 0;
     param_1->f_7c = 0;
     param_1->f_80 = 0;

@@ -5,9 +5,7 @@
 
 uint32_t YkWndSearchMain_fn_10201f00(struct YkWndSearchMain *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -15,20 +13,20 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
+
     eax = in_eax;
     ecx = (uint32_t)(uintptr_t)(self);
     edx = 0x10663ad8u;
     esi = 0u;
     edi = 0u;
 L_10201f0b: ;
-    if (xi_ld8(XI_PTR(unsigned char *, edx) + (122)) == 0u)
+    if (xi_ld8(XI_PTR(unsigned char *, edx + 0x7au)) == 0u)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx) + (122));
+        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx + 0x7au));
     }
     else
     {
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = YkWndSearchMain_fn_10201eb0(edx);
         t2 = (*out_ecx);
         t3 = (*out_edx);
@@ -57,5 +55,4 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return (eax & 0xffffff00u) | 1u;
 L_10201f3e: ;
     return eax & 0xffffff00u;
-    return eax;
 }

@@ -9,7 +9,7 @@ void YkMyroom_fn_100f1080(uintptr_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)((struct o_10014220_v6 *)g_104dfd98)->f_40d82;
+    *out_eax = (uint32_t)((struct o_10014220_v6 *)g_104dfd98)->f_40d82_2;
     return;
 }
 

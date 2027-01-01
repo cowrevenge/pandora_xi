@@ -1,40 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001b1f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001b1f0 */
+#define XI_TYPED
 #include "KzMotionQueList_NotifyAll_1001b1f0.h"
 #include "XiActor_GetMotStop_10084620.h"
 
-void KzMotionQueList_NotifyAll(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void KzMotionQueList_NotifyAll(struct o_1001b1f0_0 *self, struct o_1001a3e0_1 *arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t edx;
-    uint32_t esi;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (XiActor_GetMotStop(arg1, &pnx_callee_eax), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        t1 = (XiActor_GetMotStop(arg1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
     t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
-        if (xi_ld32(self + (4)) != 0u)
+        if (self->f_4 != 0)
         {
-            esi = xi_ld32(self + (4));
-L_1001b20f: ;
+            esi = (uintptr_t)self->f_4;
+        L_1001b20f:;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x8u;
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (52))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2));
+            XI_CALL_AT(-12, (uintptr_t)((struct o_1001b1f0_v9 *)esi)->f_0->f_34, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1001b1f0_v9 *)esi), (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)arg2);
             t3 = (*out_edx);
-            if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
+            if (((struct o_1001b1f0_v9 *)esi)->f_4 != 0)
             {
                 edx = t3;
-                esi = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+                esi = (uintptr_t)((struct o_1001b1f0_v9 *)esi)->f_4;
                 goto L_1001b20f;
             }
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzMotionQueList_NotifyAll(a0, a1, a2, a3, a4, a5) (XI_SP(a4) KzMotionQueList_NotifyAll((struct o_1001b1f0_0 *)(uintptr_t)(a0), (struct o_1001a3e0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

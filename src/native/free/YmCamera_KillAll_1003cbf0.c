@@ -1,53 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003cbf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003cbf0 */
+#define XI_TYPED
 #include "YmCamera_KillAll_1003cbf0.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmAttachments_YmAttachments_GetTarget_1003b700.h"
 
-uint32_t YmCamera_KillAll(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t YmCamera_KillAll(void *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
     edx = in_edx;
-L_1003cc01: ;
-    eax = (XI_GLOBAL(uint32_t, 0x1047d140u));
-    esi = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d140u))) + (3408));
-L_1003cc0c: ;
-    if (esi == 0u) goto L_1003cc51;
+L_1003cc01:;
+    eax = g_1047d140;
+    esi = ((struct o_100108b0_v474 *)g_1047d140)->f_d50;
+L_1003cc0c:;
+    if (((struct o_1003cbf0_v1 *)esi) == 0)
+    {
+        goto L_1003cc51;
+    }
     *out_eax = eax;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-    t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+    *out_edx = ((struct o_1003cbf0_v1 *)esi)->f_0;
+    t1 = ((struct o_1003cbf0_v1 *)esi)->f_0;
+    t2 = XI_CALL_AT(-20, (uintptr_t)((struct o_1003cbb0_v31 *)t1)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1003cbf0_v1 *)esi), (uintptr_t)0u, 0u);
     t3 = (*out_edx);
-    if (t2 != 0x1032ab34u)
+    if (t2 != (uintptr_t)(&g_1032ab34))
     {
         eax = t2;
         edx = t3;
         goto L_1003cc41;
     }
     edx = t3;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (116)) != (uint32_t)(uintptr_t)(self))
+    if (((struct o_1003cbf0_v1 *)esi)->f_74 != (uintptr_t)self)
     {
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        eax = (uintptr_t)self;
         goto L_1003cc41;
     }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t4 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, esi + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (XI_AT(-24) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&((struct o_1003cbf0_v1 *)esi)->a_34[0]), (*out_edx), out_edx));
     t5 = (*out_edx);
     if (t4 != arg1)
     {
@@ -56,10 +56,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         goto L_1003cc41;
     }
     edx = t5;
-    edi = esi + 0x34u;
+    edi = (uintptr_t)(&((struct o_1003cbf0_v1 *)esi)->a_34[0]);
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t6 = YmAttachments_YmAttachments_GetTarget(XI_CAST(struct YmAttachments *, edi), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (uintptr_t)(XI_AT(-24) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)edi, (*out_edx), out_edx));
     t7 = (*out_edx);
     if (t6 == arg2)
     {
@@ -68,18 +67,20 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t6;
     edx = t7;
-L_1003cc41: ;
-    esi = xi_ld32(XI_PTR(unsigned char *, esi) + (12));
+L_1003cc41:;
+    esi = (uintptr_t)((struct o_1003cbf0_v1 *)esi)->f_c;
     goto L_1003cc0c;
-L_1003cc46: ;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-    t8 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-    pnx_esp = pnx_sp0_src - 0x14u;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), 1u);
+L_1003cc46:;
+    *out_edx = ((struct o_1003cbf0_v1 *)esi)->f_0;
+    t8 = ((struct o_1003cbf0_v1 *)esi)->f_0;
+    XI_CALL_AT(-20, (uintptr_t)((struct o_1003cbb0_v31 *)t8)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1003cbf0_v1 *)esi), (uintptr_t)0u, 1u, (uintptr_t)1u);
     t9 = (*out_edx);
     edx = t9;
     goto L_1003cc01;
-L_1003cc51: ;
+L_1003cc51:;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmCamera_KillAll(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) YmCamera_KillAll((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

@@ -14,11 +14,11 @@ void XiZone_FindSubArea(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ec
             *out_eax = g_1065cb04;
             return;
         }
-        if (((struct o_101889c0_v2 *)iVar1)->f_8 == param_1)
+        if (((struct o_101889c0_v2 *)iVar1)->a_0[2] == param_1)
         {
             break;
         }
-        iVar1 = ((struct o_101889c0_v2 *)iVar1)->f_4;
+        iVar1 = ((struct o_101889c0_v2 *)iVar1)->a_0[1];
     }
     *out_eax = (uintptr_t)((struct o_101889c0_v2 *)iVar1);
     return;

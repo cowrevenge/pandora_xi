@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CIwRaceMenu_CIwRaceMenu_OnDrawPrimitive(void);
+uint32_t CIwRaceMenu_CIwRaceMenu_OnDrawPrimitive(uint32_t in_eax);

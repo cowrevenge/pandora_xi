@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "CMediaType_operator_eq_1026a230.h"
 
-uint32_t CMediaType_operator_eq(uint32_t pnx_entry, struct o_1026a230_1 *self, struct o_1026a230_2 *arg1, uintptr_t in_af, uint32_t in_cf, uint32_t in_df, struct o_1026a230_1 *in_eax, uintptr_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
+uint32_t CMediaType_operator_eq(uint32_t pnx_entry, struct o_1026a230_1 *self, struct o_1026a230_2 *arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, struct o_1026a230_1 *in_eax, uintptr_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
-    uintptr_t af;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
+    uint32_t af;
     uint32_t cf;
     uintptr_t ecx;
     uintptr_t edi;
@@ -29,9 +29,9 @@ uint32_t CMediaType_operator_eq(uint32_t pnx_entry, struct o_1026a230_1 *self, s
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1026a248;
         case 2:
             self = in_eax;
@@ -44,9 +44,9 @@ uint32_t CMediaType_operator_eq(uint32_t pnx_entry, struct o_1026a230_1 *self, s
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1026a259;
         case 3:
             self = in_eax;
@@ -59,9 +59,9 @@ uint32_t CMediaType_operator_eq(uint32_t pnx_entry, struct o_1026a230_1 *self, s
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1026a26a;
         case 4:
             self = in_eax;
@@ -74,9 +74,9 @@ uint32_t CMediaType_operator_eq(uint32_t pnx_entry, struct o_1026a230_1 *self, s
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1026a274;
         case 5:
             self = in_eax;
@@ -89,9 +89,9 @@ uint32_t CMediaType_operator_eq(uint32_t pnx_entry, struct o_1026a230_1 *self, s
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1026a278;
         case 6:
             ecx = in_ecx;
@@ -103,9 +103,9 @@ uint32_t CMediaType_operator_eq(uint32_t pnx_entry, struct o_1026a230_1 *self, s
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1026a284;
         case 7:
             ecx = in_ecx;
@@ -117,14 +117,13 @@ uint32_t CMediaType_operator_eq(uint32_t pnx_entry, struct o_1026a230_1 *self, s
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1026a28f;
         default:
             break;
     }
-E_1026a230:;
     esi = (uintptr_t)self;
     edi = (uintptr_t)arg1;
     ecx = 4u;
@@ -280,8 +279,7 @@ E_1026a284:;
 L_1026a28f:;
 E_1026a28f:;
     return 0u;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaType_operator_eq(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) CMediaType_operator_eq(((a0) == 0x1026a248u ? 1u : (a0) == 0x1026a259u ? 2u : (a0) == 0x1026a26au ? 3u : (a0) == 0x1026a274u ? 4u : (a0) == 0x1026a278u ? 5u : (a0) == 0x1026a284u ? 6u : (a0) == 0x1026a28fu ? 7u : 0u), (struct o_1026a230_1 *)(uintptr_t)(a1), (struct o_1026a230_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (struct o_1026a230_1 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))
+#define CMediaType_operator_eq(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) CMediaType_operator_eq(((a0) == 0x1026a248u ? 1u : (a0) == 0x1026a259u ? 2u : (a0) == 0x1026a26au ? 3u : (a0) == 0x1026a274u ? 4u : (a0) == 0x1026a278u ? 5u : (a0) == 0x1026a284u ? 6u : (a0) == 0x1026a28fu ? 7u : 0u), (struct o_1026a230_1 *)(uintptr_t)(a1), (struct o_1026a230_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (struct o_1026a230_1 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))

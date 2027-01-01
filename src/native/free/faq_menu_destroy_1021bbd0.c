@@ -9,7 +9,7 @@ void faq_menu_destroy(uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, ui
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t *t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -22,10 +22,10 @@ void faq_menu_destroy(uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, ui
     else
     {
         ecx = (uintptr_t)g_106646a0;
-        *out_eax = (uintptr_t)((struct o_1021bbd0_v2 *)ecx)->f_0;
+        *out_eax = ((struct o_1021bb60_v9 *)ecx)->f_0;
         *out_edx = in_edx;
-        t1 = ((struct o_1021bbd0_v2 *)ecx)->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1021bbd0_v2 *)ecx), (uintptr_t)1u);
+        t1 = ((struct o_1021bb60_v9 *)ecx)->f_0;
+        t2 = XI_CALL_AT(0, (uintptr_t)((struct o_100013c0_t3 *)t1)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1021bb60_v9 *)ecx), (uintptr_t)1u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         eax = t2;

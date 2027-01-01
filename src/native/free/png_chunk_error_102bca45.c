@@ -30,32 +30,36 @@ void png_chunk_error(uint32_t pnx_entry, void *self, uintptr_t in_df, uintptr_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_6c (*(uintptr_t *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(uintptr_t *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(uintptr_t *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_102c3647_v1 *)(uintptr_t)(xi_my + (-88)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_102c44bf_v20 *)(uintptr_t)(xi_my + (-88)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_6c;
-    uintptr_t l_68;
-    uintptr_t l_64;
-    uintptr_t l_60;
-    uintptr_t l_5c;
-    struct o_102c3647_v1 l_58;
-    uintptr_t l_4;
+    struct o_10010020_4 l_6c;
+    struct o_10010020_4 l_68;
+    struct o_10010020_4 l_64;
+    struct o_10010020_4 l_60;
+    struct o_10010020_4 l_5c;
+    struct o_102c44bf_v20 l_58;
+    struct o_10010020_4 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t ecx = (*out_ecx);
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     struct o_10253850_8 *t5;
     uintptr_t t6;
     switch (pnx_entry)
@@ -63,8 +67,8 @@ void png_chunk_error(uint32_t pnx_entry, void *self, uintptr_t in_df, uintptr_t 
         case 1:
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102bca5a;
         case 2:
             ecx = (*out_ecx);
@@ -73,29 +77,31 @@ void png_chunk_error(uint32_t pnx_entry, void *self, uintptr_t in_df, uintptr_t 
         default:
             break;
     }
-E_102bca45:;
-    l_4 = in_ebp;
+    l_4.f_0 = in_ebp;
     t1 = arg_0x8;
-    l_5c = t1;
-    l_60 = (uintptr_t)(&l_58);
+    l_5c.f_0 = t1;
+    l_60.f_0 = (uintptr_t)(&l_58);
     t2 = (uintptr_t)arg_0x4;
-    l_64 = t2;
+    l_64.f_0 = t2;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    *out_eax = ((uint32_t)png_format_buffer(-104, 0x0u, t2, (uintptr_t)(&l_58), t1, in_df, (*out_eax), in_ebx, ecx, in_edi, in_esi, in_ebx, in_esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    ((uint32_t)png_format_buffer(-104, 0x0u, t2, (uintptr_t)(&l_58), t1, in_df, (*out_eax), reg_ebx, (*out_ecx), reg_edi, reg_esi, reg_ebx, reg_esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_ecx);
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     ecx = t3;
     edx = t4;
 E_102bca5a:;
-    l_68 = (uintptr_t)(&l_58);
+    l_68.f_0 = (uintptr_t)(&l_58);
     t5 = arg_0x4;
-    l_6c = (uintptr_t)t5;
-    *out_eax = (png_error(-112, 0x0u, (uintptr_t)t5, (uintptr_t)(&l_58), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)t5, (uintptr_t)(&l_58), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+    l_6c.f_0 = (uintptr_t)t5;
+    {
+        pnx_callee_eax = (*out_eax);
+        (png_error(-112, 0x0u, in_df, (*out_ebp), reg_ebx, reg_edi, edx, reg_esi, reg_ebx, reg_edi, reg_esi, (uintptr_t)t5, (uintptr_t)(&l_58), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+    }
     t6 = (*out_edx);
     edx = t6;
 E_102bca66:;
-    *out_ebp = l_4;
+    *out_ebp = l_4.f_0;
     *out_edx = edx;
     return;
 }

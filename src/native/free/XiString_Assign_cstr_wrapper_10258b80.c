@@ -6,16 +6,29 @@
 void XiString_Assign_cstr_wrapper(struct o_10258b80_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     *out_eax = arg1;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-12) XiString_Assign_cstr((uintptr_t)(&self->p_4), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        reg_ecx = (uintptr_t)(&self->p_4);
+        t1 = ((XI_AT(-12) XiString_Assign_cstr(arg1, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    }
     t2 = (*out_edx);
     *out_edx = t2;
-    ((XI_AT(-12) XiString_Assign_cstr((uintptr_t)(&self->p_10), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        reg_ecx = (uintptr_t)(&self->p_10);
+        ((XI_AT(-12) XiString_Assign_cstr(arg2, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    }
     t3 = (*out_edx);
     *out_edx = t3;
     return;

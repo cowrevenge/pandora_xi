@@ -5,11 +5,12 @@
 uintptr_t chnBlendBuild_forward_helper(void *self, uintptr_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
-    struct o_10001cc0_1 *t1;
-    t1 = ((struct o_10001cc0_1 *)arg_0x4);
+    uintptr_t reg_eax = 0u;
+    struct o_100013c0_v172 *t1;
+    t1 = ((struct o_100013c0_v172 *)arg_0x4);
     arg_0x4 = (uintptr_t)t1;
-    return XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)self, (uintptr_t)in_edx);
-    return 0u;
+    reg_eax = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x17u, (uintptr_t)t1, (uintptr_t)self, (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
+    return reg_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

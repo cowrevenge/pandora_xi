@@ -6,23 +6,22 @@
 uint32_t task_wait(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-const uint32_t eax = xi_ld32(self + (8));
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edi = 0u;
+    uint32_t reg_edx = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_edx = 0u;
+    uint32_t eax;
 
-    if (eax == 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) == 0u)
     {
-        /* mov al, 1 after eax was zero */
-        return 1u;
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+        goto L_100395a0;
     }
-
-    const uint32_t ecx = xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + eax * 4u + 8u));
-
-    /* Tail jmp to FUN_10039700, which ends in ret 4. */
-    return task_wait_inner_step(0u, XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    return eax;
+    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+    { pnx_callee_eax = eax; return task_wait_inner_step(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)(self) + 8u))), reg_edi, in_edx, reg_esi, reg_edi, reg_esi, (pnx_sp0_src - 0x0u), &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi); }
+L_100395a0: ;
+    return (eax & 0xffffff00u) | 1u;
 }

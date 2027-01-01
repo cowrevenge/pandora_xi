@@ -7,130 +7,129 @@
 #include "camera_manager_set_scheduler_caster_10014ef0.h"
 #include "camera_manager_set_scheduler_target_10014f20.h"
 
-uintptr_t free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750(uint32_t pnx_entry, struct o_10060750_1 *self, uint32_t arg1, uintptr_t in_edx, uint32_t in_esi, struct o_10060750_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750(uint32_t pnx_entry, struct o_10060750_1 *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, struct o_10060750_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uintptr_t t10;
+    uint32_t t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    uintptr_t t5;
-    uintptr_t t6;
-    uintptr_t t7;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
     uintptr_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     switch (pnx_entry)
     {
         case 1:
             eax = (*out_eax);
             self = ((struct o_10060750_1 *)(*out_ecx));
-            in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_edx = (uint32_t)(*out_edx);
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10060761;
         case 2:
             eax = (*out_eax);
             self = ((struct o_10060750_1 *)(*out_ecx));
-            in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_edx = (uint32_t)(*out_edx);
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10060766;
         case 3:
             eax = (*out_eax);
             self = ((struct o_10060750_1 *)(*out_ecx));
-            in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_edx = (uint32_t)(*out_edx);
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1006076b;
         case 4:
             eax = (*out_eax);
             self = ((struct o_10060750_1 *)(*out_ecx));
-            in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_edx = (uint32_t)(*out_edx);
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10060773;
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_10060750_1 *)(*out_ecx));
-            in_edx = (*out_edx);
+            in_edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10060788;
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_10060750_1 *)(*out_ecx));
-            in_edx = (*out_edx);
+            in_edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10060790;
         case 7:
             eax = (*out_eax);
             self = ((struct o_10060750_1 *)(*out_ecx));
-            in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_edx = (uint32_t)(*out_edx);
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100607a5;
         case 8:
             eax = (*out_eax);
             self = ((struct o_10060750_1 *)(*out_ecx));
-            edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            edx = (uint32_t)(*out_edx);
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100607ad;
         case 9:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_10060750_1 *)(*out_ecx));
-            edx = (*out_edx);
+            edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100607c0;
         case 10:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_10060750_1 *)(*out_ecx));
-            edx = (*out_edx);
+            edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100607c3;
         case 11:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_10060750_1 *)(*out_ecx));
-            edx = (*out_edx);
+            edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100607d1;
         case 12:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_10060750_1 *)(*out_ecx));
-            edx = (*out_edx);
+            edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100607da;
         default:
             break;
     }
-E_10060750:;
     t1 = self->f_48;
-    self->f_0 = (struct o_10001cc0_1 *)c_1032b8bc;
+    self->f_0 = (struct o_100013c0_v172 *)c_1032b8bc;
     if (t1 == 0xfu)
     {
         eax = t1;
@@ -158,8 +157,8 @@ E_10060773:;
     t2 = self->f_44;
     *out_eax = t2;
     *out_edx = in_edx;
-    t3 = (OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step(t2), 0u);
-    t4 = (*out_edx);
+    t3 = OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step(t2);
+    t4 = (uint32_t)(*out_edx);
     g_1047bf30 = 0u;
     eax = t3;
     edx = t4;
@@ -167,8 +166,11 @@ L_100607c0:;
 E_100607c0:;
 L_100607c3:;
 E_100607c3:;
-    *out_eax = eax;
-    t11 = (XI_AT(-8) CMoTask_Destructor((uintptr_t)self, eax, out_edx));
+    *out_eax = (uint32_t)eax;
+    {
+        *out_edx = (uint32_t)edx;
+        t11 = (XI_AT(-8) CMoTask_Destructor((uintptr_t)self, (*out_eax), out_edx));
+    }
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (!(arg1 & 1u))
@@ -182,7 +184,7 @@ E_100607c3:;
         edx = t13;
     E_100607d1:;
         *out_edx = edx;
-        Mem_FreeBlockMergeNeighbours(0u, (uintptr_t)self, &pnx_callee_edx);
+        Mem_FreeBlockMergeNeighbours((*out_edx), (uintptr_t)self, out_edx);
         t14 = (*out_edx);
         edx = t14;
     }
@@ -199,10 +201,13 @@ E_10060788:;
     }
 E_10060790:;
     t5 = self->f_44;
-    *out_eax = eax;
+    *out_eax = (uint32_t)eax;
     *out_edx = in_edx;
-    t6 = (camera_manager_set_scheduler_caster(t5, out_eax, out_ecx), (*out_eax));
-    t7 = (*out_edx);
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t6 = (camera_manager_set_scheduler_caster(t5, &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
+    }
+    t7 = (uint32_t)(*out_edx);
     g_1047bf2c = 0u;
     eax = t6;
     edx = t7;
@@ -216,18 +221,18 @@ E_100607a5:;
     }
 E_100607ad:;
     t8 = self->f_44;
-    *out_eax = eax;
+    *out_eax = (uint32_t)eax;
     *out_edx = t8;
-    t9 = (camera_manager_set_scheduler_target(t8), 0u);
-    t10 = (*out_edx);
+    t9 = (uint32_t)camera_manager_set_scheduler_target(t8);
+    t10 = (uint32_t)(*out_edx);
     g_1047bf28 = 0u;
     eax = t9;
     edx = t10;
     goto L_100607c0;
-    return eax;
+    return 0u;
 }
 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750(((a0) == 0x10060761u ? 1u : (a0) == 0x10060766u ? 2u : (a0) == 0x1006076bu ? 3u : (a0) == 0x10060773u ? 4u : (a0) == 0x10060788u ? 5u : (a0) == 0x10060790u ? 6u : (a0) == 0x100607a5u ? 7u : (a0) == 0x100607adu ? 8u : (a0) == 0x100607c0u ? 9u : (a0) == 0x100607c3u ? 10u : (a0) == 0x100607d1u ? 11u : (a0) == 0x100607dau ? 12u : 0u), (struct o_10060750_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (struct o_10060750_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750(((a0) == 0x10060761u ? 1u : (a0) == 0x10060766u ? 2u : (a0) == 0x1006076bu ? 3u : (a0) == 0x10060773u ? 4u : (a0) == 0x10060788u ? 5u : (a0) == 0x10060790u ? 6u : (a0) == 0x100607a5u ? 7u : (a0) == 0x100607adu ? 8u : (a0) == 0x100607c0u ? 9u : (a0) == 0x100607c3u ? 10u : (a0) == 0x100607d1u ? 11u : (a0) == 0x100607dau ? 12u : 0u), (struct o_10060750_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_10060750_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

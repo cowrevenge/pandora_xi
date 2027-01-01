@@ -38,7 +38,7 @@ extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -53,8 +53,8 @@ void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintpt
     uintptr_t esi;
     uint32_t loc_4;
     uint32_t loc_8;
-    struct o_10001e70_v183 *loc_c;
-    struct o_10001e70_v183 *t1;
+    struct o_10001e70_v187 *loc_c;
+    struct o_10001e70_v187 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uint32_t t2;
@@ -72,7 +72,7 @@ void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintpt
     ebx = (uint32_t)arg1->f_24 * (uint32_t)arg1->f_1c;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((struct o_10001e70_v183 *)sqMemPoolAlloc(-44, 0x0u, 0x12du, 1u, ebx, (uintptr_t)(&g_103bbc70), in_df, in_ebp, ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = ((struct o_10001e70_v187 *)sqMemPoolAlloc(-44, 0x0u, 0x12du, 1u, ebx, (uintptr_t)(&g_103bbc70), in_df, in_ebp, ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)
@@ -114,7 +114,7 @@ L_10298991:;
         ecx = (uint32_t)ebx >> 2u;
         while (ecx)
         {
-            *((uint32_t *)edi) = *((uint32_t *)esi);
+            ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -133,7 +133,7 @@ L_10298991:;
         ecx = (uint32_t)ebx >> 2u;
         while (ecx)
         {
-            *((uint32_t *)edi) = *((uint32_t *)esi);
+            ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -152,7 +152,7 @@ L_10298991:;
         ecx = (uint32_t)ebx >> 2u;
         while (ecx)
         {
-            *((uint32_t *)edi) = *((uint32_t *)esi);
+            ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -189,4 +189,4 @@ L_102989b8:;
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqimImage_in_file_sqimImage_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) SqimImage_in_file_sqimImage_b((void *)(uintptr_t)(a0), (struct o_10298930_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define SqimImage_in_file_sqimImage_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) SqimImage_in_file_sqimImage_b((void *)(uintptr_t)(a0), (struct o_10298930_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

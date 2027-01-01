@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void VBPool_FindMatch(uint32_t param_1, uint32_t *param_2, uint32_t *out_eax);
+void VBPool_FindMatch(uint32_t param_1, uint32_t *param_2, uint32_t *out_eax, uint32_t in_ebx, uint32_t in_ecx);

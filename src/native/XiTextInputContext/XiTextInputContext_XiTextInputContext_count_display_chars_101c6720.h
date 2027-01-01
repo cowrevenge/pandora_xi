@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiTextInputContext_XiTextInputContext_count_display_chars(struct XiTextInputContext *self, uint32_t arg1, uint32_t arg2);
+uint32_t XiTextInputContext_XiTextInputContext_count_display_chars(struct XiTextInputContext *self, uint32_t arg1, uint32_t arg2);

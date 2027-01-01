@@ -8,7 +8,7 @@ void mojishadow(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr
     *out_eax = param_5;
     *out_ecx = param_4;
     *out_edx = param_3;
-    XI_CALL_AT(0, (uintptr_t)c_1011c080, 0x7u, (uintptr_t)param_5, (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 8u, (uintptr_t)param_1, (uintptr_t)param_2, (uintptr_t)param_3, (uintptr_t)param_4, (uintptr_t)param_5, (uintptr_t)0x44u, (uintptr_t)0x3f800000u, (uintptr_t)0x3f800000u);
+    *out_eax = XI_CALL_AT(0, (uintptr_t)c_1011c080, 0x7u, (uintptr_t)param_5, (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 8u, (uintptr_t)param_1, (uintptr_t)param_2, (uintptr_t)param_3, (uintptr_t)param_4, (uintptr_t)param_5, (uintptr_t)0x44u, (uintptr_t)0x3f800000u, (uintptr_t)0x3f800000u);
     return;
 }
 

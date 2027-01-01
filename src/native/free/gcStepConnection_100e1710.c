@@ -14,7 +14,7 @@ uint32_t gcStepConnection(uintptr_t self, uintptr_t arg1, uintptr_t arg3, uint32
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    struct o_100e1710_t3 *t3;
+    struct o_100e16e0_v13 *t3;
     uintptr_t t4;
     uint32_t t5;
     if (arg3 == 0)

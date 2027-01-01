@@ -4,17 +4,20 @@
 
 uint32_t KaMenuAbilitySelSubA_OnKeyDown_step_currency_window_get_page_inner_step_inner_step(unsigned char *self, uint32_t value)
 {
-    uint32_t i = 0u;
-const uint16_t needle = (uint16_t)value;
+    uint32_t eax;
+    uint32_t t1;
 
-    for (uint32_t i = 0; i < 0x80u; ++i)
+    eax = 0u;
+L_102260e7: ;
+    t1 = xi_ld16(XI_PTR(unsigned char *, eax * 2u + (uint32_t)(uintptr_t)(self)));
+    if ((uint16_t)t1 == (uint16_t)value) goto L_102260f8;
+    if ((int32_t)(eax + 1u) < 128)
     {
-        if (xi_ld16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + i * 2u)) == needle)
-        {
-            return i;
-        }
+        eax = eax + 1u;
+        goto L_102260e7;
     }
-
-    return 0xFFFFFFFFu;
-    return 0u;
+    eax = eax + 1u;
+    eax = 0xffffffffu;
+L_102260f8: ;
+    return eax;
 }

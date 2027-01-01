@@ -1,85 +1,93 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10143bf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10143bf0 */
+#define XI_TYPED
 #include "menu_mp_OnKeyDown_step_SetCurPos_10143bf0.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
 
-uint32_t menu_mp_OnKeyDown_step_SetCurPos(uint32_t arg1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t menu_mp_OnKeyDown_step_SetCurPos(uintptr_t arg1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = (*out_eax);
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi = in_esi;
-    uint32_t loc_14;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t eax = (uint32_t)(*out_eax);
+    uintptr_t ebx;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi = in_esi;
+    uintptr_t loc_14;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
     *out_eax = arg1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = menu_mp_fn_10141c20(arg1, eax, out_eax);
-    if ((uint16_t)t1 == 0u)
+    if (((uint16_t)t1) == 0u)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x10578280u));
+        ecx = (uintptr_t)g_10578280;
         goto L_10143c73;
     }
     eax = t1;
-    ecx = (XI_GLOBAL(uint32_t, 0x10578280u));
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (56)) == 0u) goto L_10143c6b;
-    esi = (in_esi & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ecx) + (32));
-    edi = xi_ld32(XI_PTR(unsigned char *, ecx) + (56));
-    if ((int16_t)esi <= 0) goto L_10143c39;
-    esi = (uint32_t)(int16_t)esi;
-    edx = 0u;
-    ebx = (uint16_t)eax + 0x7400u;
-    eax = edi + 0x48u;
-L_10143c2d: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == ebx) goto L_10143c66;
-    if ((int32_t)(edx + 1u) < (int32_t)esi)
+    ecx = (uintptr_t)g_10578280;
+    if (((struct o_10142410_v76 *)ecx)->f_38 == 0u)
     {
-        eax = eax + 0x54u;
-        edx = edx + 1u;
+        goto L_10143c6b;
+    }
+    esi = (in_esi & 0xffff0000u) | ((struct o_10142410_v76 *)ecx)->f_20;
+    edi = ((struct o_10142410_v76 *)ecx)->f_38;
+    if (((int16_t)esi) <= 0)
+    {
+        goto L_10143c39;
+    }
+    esi = (uint32_t)((int16_t)esi);
+    edx = 0u;
+    ebx = ((uint16_t)eax) + 0x7400u;
+    eax = (uint32_t)edi + 0x48u;
+L_10143c2d:;
+    if (((struct o_101428f0_v20 *)eax)->f_0 == ebx)
+    {
+        goto L_10143c66;
+    }
+    if (((int32_t)((uint32_t)edx + 1u)) < ((int32_t)esi))
+    {
+        eax = (uintptr_t)((((struct o_101428f0_v20 *)eax) + (1)));
+        edx = (uint32_t)edx + 1u;
         goto L_10143c2d;
     }
-L_10143c39: ;
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578288u))) + (28));
+L_10143c39:;
+    t2 = g_10578288->f_1c;
     *out_edx = t2;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), t2, 0u, 0u, (XI_GLOBAL(uint32_t, 0x10578288u)), 0u, ebx, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    (XI_AT(-24) YkWndList_SetCurPos((uintptr_t)((struct o_10142410_v76 *)ecx), t2, 0u, 0u, (uintptr_t)g_10578288, 0u, ebx, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
     t3 = (*out_edx);
-    t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578280u))) + (8));
-    *out_eax = (XI_GLOBAL(uint32_t, 0x10578280u));
-    t5 = (XI_GLOBAL(uint32_t, 0x10578280u));
-    t6 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t4, 0u, t3, (uint32_t *)(uintptr_t)(out_edx));
-    return (t6 & 0xffffff00u) | 1u;
-L_10143c66: ;
+    t4 = g_10578280->f_8;
+    *out_eax = (uintptr_t)g_10578280;
+    t5 = (uintptr_t)g_10578280;
+    t6 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t4, 0u, t3, out_edx);
+    return ((uint32_t)t6 & 0xffffff00u) | 1u;
+L_10143c66:;
     loc_14 = edx;
-L_10143c7f: ;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t8 = YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), loc_14, 0u, 0u, eax, 0u, ebx, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
-    t9 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578280u))) + (8));
-    t10 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t9, 0u, t9, (uint32_t *)(uintptr_t)(out_edx));
-    return (t10 & 0xffffff00u) | 1u;
-L_10143c6b: ;
-    return eax & 0xffffff00u;
-L_10143c73: ;
-    t7 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578288u))) + (28));
+L_10143c7f:;
+    t8 = (XI_AT(-24) YkWndList_SetCurPos(ecx, loc_14, 0u, 0u, eax, 0u, ebx, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
+    t9 = g_10578280->f_8;
+    t10 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t9, 0u, t9, out_edx);
+    return ((uint32_t)t10 & 0xffffff00u) | 1u;
+L_10143c6b:;
+    return (uint32_t)eax & 0xffffff00u;
+L_10143c73:;
+    t7 = g_10578288->f_1c;
     eax = t7;
-    edx = (XI_GLOBAL(uint32_t, 0x10578288u));
+    edx = (uintptr_t)g_10578288;
     loc_14 = t7;
     goto L_10143c7f;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_mp_OnKeyDown_step_SetCurPos(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) menu_mp_OnKeyDown_step_SetCurPos((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

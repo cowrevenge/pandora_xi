@@ -7,12 +7,14 @@
 
 uint32_t KaMenuEvitem_global_state_routine(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_ecx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edx = in_edx;
+    uint32_t edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
@@ -20,6 +22,7 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
+
     if (arg1 == 0u)
     {
         eax = in_eax;
@@ -37,14 +40,13 @@ uint32_t eax;
             ecx = (XI_GLOBAL(uint32_t, 0x106671d4u));
             *out_eax = in_eax;
             *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = (KaMenuMagicSel_fn_10221900(0u, 0x63u, 0u, 8u, 0u, 0u, esi, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            { pnx_callee_eax = (*out_eax); reg_ecx = ecx; t1 = (KaMenuMagicSel_fn_10221900(0u, 0x63u, 0u, 8u, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax); }
             t2 = (*out_edx);
             *out_edx = t2;
-            KaListBox_SetListCnt(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106671d4u))), 0x63u, 0u, 0u, edx, esi, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+            KaListBox_SetListCnt(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106671d4u))), 0x63u, 0u, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &reg_ecx, out_edx);
             t3 = (*out_edx);
             t4 = (XI_GLOBAL(uint32_t, 0x106671d4u));
-            xi_st32(XI_PTR(unsigned char *, t4) + (28), (uint32_t)(0x10229f80u));
+            xi_st32(XI_PTR(unsigned char *, t4 + 0x1cu), (uint32_t)(0x10229f80u));
             eax = t4;
             ecx = (XI_GLOBAL(uint32_t, 0x106671d4u));
             edx = t3;
@@ -52,21 +54,20 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_10229f44: ;
             if ((int32_t)esi >= 0)
             {
-                if ((int32_t)esi < (int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (68)))
+                if ((int32_t)esi < (int32_t)xi_ld32(XI_PTR(unsigned char *, ecx + 0x44u)))
                 {
-                    if (esi * 8u + xi_ld32(XI_PTR(unsigned char *, ecx) + (32)) == 0u)
+                    if (esi * 8u + xi_ld32(XI_PTR(unsigned char *, ecx + 0x20u)) == 0u)
                     {
-                        eax = esi * 8u + xi_ld32(XI_PTR(unsigned char *, ecx) + (32));
-                        edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (32));
+                        eax = esi * 8u + xi_ld32(XI_PTR(unsigned char *, ecx + 0x20u));
+                        edx = xi_ld32(XI_PTR(unsigned char *, ecx + 0x20u));
                     }
                     else
                     {
-                        eax = esi * 8u + xi_ld32(XI_PTR(unsigned char *, ecx) + (32));
-                        edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (32));
+                        eax = esi * 8u + xi_ld32(XI_PTR(unsigned char *, ecx + 0x20u));
+                        edx = xi_ld32(XI_PTR(unsigned char *, ecx + 0x20u));
                         *out_eax = eax;
                         *out_edx = edx;
-                        pnx_esp = pnx_sp0_src - 0x8u;
-                        t5 = (KaListBox_KaListBox_switch_large_routine(esi, eax, arg1, out_eax), (*out_eax));
+                        t5 = (KaListBox_KaListBox_switch_large_routine(esi, eax, arg1, &pnx_callee_eax), pnx_callee_eax);
                         t6 = (*out_edx);
                         eax = t5;
                         ecx = (XI_GLOBAL(uint32_t, 0x106671d4u));
@@ -79,7 +80,7 @@ L_10229f44: ;
                 esi = esi + 1u;
                 goto L_10229f44;
             }
-            xi_st8(XI_PTR(unsigned char *, ecx) + (138), (uint8_t)(1u));
+            xi_st8(XI_PTR(unsigned char *, ecx + 0x8au), (uint8_t)(1u));
         }
     }
     *out_edx = edx;

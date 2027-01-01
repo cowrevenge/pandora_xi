@@ -3,48 +3,38 @@
 #include "CCmdQueue_Remove_10269410.h"
 #include "CBaseList_GetI_10269bb0.h"
 #include "CBaseList_GetNextI_10269b90.h"
+#include "CBaseList_RemoveI_10269c30.h"
 #include "CCmdQueue_SetTimeAdvise_10269570.h"
 
-/* not converted yet: CBaseList_RemoveI */
-#ifdef XI_JUDGE32
-#include "CBaseList_RemoveI_10269c30.h"
-#ifdef XI_STACK
-#define CBaseList_RemoveI(sp, a0, a1) ((uintptr_t)(uint32_t)(CBaseList_RemoveI)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define CBaseList_RemoveI(sp, a0, a1) ((uintptr_t)(uint32_t)(CBaseList_RemoveI)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t CBaseList_RemoveI(uintptr_t, uintptr_t);
-#define CBaseList_RemoveI(sp, ...) (CBaseList_RemoveI)(__VA_ARGS__)
-#endif
-uint32_t CCmdQueue_Remove(struct o_10269410_0 *self, struct o_10269410_1 *arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CCmdQueue_Remove(struct o_10269410_0 *self, struct o_10269410_1 *arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10269410_v53 **)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10269410_v55 **)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_2c;
-    uint32_t l_28;
-    uint32_t l_24;
-    uint32_t l_20;
-    uint32_t l_1c;
-    struct o_10269410_v53 *l_18;
-    uint32_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_2c;
+    struct o_100013c0_t3 l_28;
+    struct o_100013c0_t3 l_24;
+    struct o_100013c0_t3 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_10269410_v55 *l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -73,22 +63,22 @@ uint32_t CCmdQueue_Remove(struct o_10269410_0 *self, struct o_10269410_1 *arg1, 
     uint32_t t7;
     uint32_t t8;
     uintptr_t t9;
-    l_4 = 0xffffffffu;
-    l_8 = (uintptr_t)c_10328018;
-    l_c = *in_fs_base;
-    t1 = *in_fs_base;
-    *in_fs_base = (uintptr_t)(&l_c);
-    l_1c = in_ebx;
-    l_20 = in_ebp;
-    l_24 = in_esi;
-    l_28 = in_edi;
-    l_2c = (uintptr_t)(&self->p_8);
-    l_10 = (uintptr_t)(&self->p_8);
+    l_4.f_0 = 0xffffffffu;
+    l_8.f_0 = (uintptr_t)c_10328018;
+    l_c.f_0 = in_fs_base->f_0;
+    t1 = in_fs_base->f_0;
+    in_fs_base->f_0 = (uintptr_t)(&l_c);
+    l_1c.f_0 = in_ebx;
+    l_20.f_0 = in_ebp;
+    l_24.f_0 = in_esi;
+    l_28.f_0 = in_edi;
+    l_2c.f_0 = (uintptr_t)(&self->p_8);
+    l_10.f_0 = (uintptr_t)(&self->p_8);
     *out_edx = in_edx;
-    XI_CALL_AT(48, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&self->p_8));
+    XI_CALL_AT(-40, (uintptr_t)g_1032918c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_8));
     t2 = (uint32_t)(*out_edx);
-    l_4 = 0u;
-    l_14 = 0u;
+    l_4.f_0 = 0u;
+    l_14.f_0 = 0u;
     if (arg1->f_30 != 0u)
     {
         edx = t2;
@@ -109,10 +99,13 @@ uint32_t CCmdQueue_Remove(struct o_10269410_0 *self, struct o_10269410_1 *arg1, 
     eax = (uintptr_t)((struct o_10269410_v12 *)esi)->f_0;
     loc_18 = (uintptr_t)((struct o_10269410_v12 *)esi)->f_0;
 L_10269461:;
-    l_2c = (uintptr_t)((struct o_10269320_v161 *)eax);
+    l_2c.f_0 = (uintptr_t)((struct o_10269320_v161 *)eax);
     *out_ecx = (uintptr_t)((struct o_10269410_v12 *)esi);
     *out_edx = (uint32_t)edx;
-    t3 = (CBaseList_GetI((struct o_10269bb0_0 *)((struct o_10269320_v161 *)eax), out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t3 = (CBaseList_GetI((struct o_10269bb0_0 *)((struct o_10269320_v161 *)eax), &pnx_callee_eax), pnx_callee_eax);
+    }
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     if (t3 == (uintptr_t)arg1)
@@ -122,10 +115,13 @@ L_10269461:;
         goto L_10269488;
     }
     edx = t5;
-    l_2c = (uintptr_t)(&l_18);
+    l_2c.f_0 = (uintptr_t)(&l_18);
     *out_ecx = (uintptr_t)((struct o_10269410_v12 *)esi);
     *out_edx = (uint32_t)edx;
-    (CBaseList_GetNextI((struct o_10269b20_v4 **)(&l_18), out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        (CBaseList_GetNextI((struct o_10269b20_v4 **)(&l_18), &pnx_callee_eax), pnx_callee_eax);
+    }
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     if (l_18 != 0)
@@ -139,16 +135,16 @@ L_10269461:;
     edx = t7;
     esi = 0x80040216u;
 L_102694b4:;
-    l_2c = (uintptr_t)(&self->p_8);
+    l_2c.f_0 = (uintptr_t)(&self->p_8);
     *out_edx = edx;
-    XI_CALL_AT(-40, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&self->p_8));
+    XI_CALL_AT(-40, (uintptr_t)g_10329188, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_8));
     t14 = (*out_edx);
-    t15 = l_c;
-    t16 = l_1c;
-    t17 = l_20;
-    t18 = l_24;
-    t19 = l_28;
-    *in_fs_base = t15;
+    t15 = l_c.f_0;
+    t16 = l_1c.f_0;
+    t17 = l_20.f_0;
+    t18 = l_24.f_0;
+    t19 = l_28.f_0;
+    in_fs_base->f_0 = t15;
     *out_ebx = t16;
     *out_esi = t18;
     *out_edi = t19;
@@ -170,14 +166,14 @@ L_10269490:;
     loc_28 = in_edi;
     goto L_102694b4;
 L_10269497:;
-    l_2c = (uintptr_t)((struct o_10269410_v53 *)eax);
+    l_2c.f_0 = (uintptr_t)((struct o_10269410_v55 *)eax);
     *out_edx = (uint32_t)edx;
-    CBaseList_RemoveI(-48, (uintptr_t)((struct o_10269410_v12 *)esi), (uintptr_t)((struct o_10269410_v53 *)eax));
+    (XI_AT(-48) CBaseList_RemoveI((struct o_10269c30_0 *)((struct o_10269410_v12 *)esi), (struct o_10269c30_1 *)((struct o_10269410_v55 *)eax)));
     t8 = (uint32_t)(*out_edx);
-    l_2c = (uintptr_t)(&arg1->f_c);
+    l_2c.f_0 = (uintptr_t)(&arg1->f_c);
     *out_eax = (uintptr_t)(&arg1->f_c);
     *out_edx = t8;
-    t9 = XI_CALL_AT(-40, (uintptr_t)arg1->f_c->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_c, (uintptr_t)(&arg1->f_c));
+    t9 = XI_CALL_AT(-40, (uintptr_t)arg1->f_c->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)arg1->f_c, (uintptr_t)0u, 1u, (uintptr_t)(&arg1->f_c));
     t10 = (*out_edx);
     t11 = (XI_AT(-44) CCmdQueue_SetTimeAdvise((struct o_10269570_0 *)self, t10, out_ecx, out_edx));
     t12 = (*out_ecx);
@@ -185,12 +181,11 @@ L_10269497:;
     eax = t11;
     ecx = t12;
     edx = t13;
-    esi = l_14;
+    esi = l_14.f_0;
     goto L_102694b4;
-    return (uint32_t)eax;
+    return 0u;
 }
 
-#undef CBaseList_RemoveI
 #undef l_10
 #undef l_14
 #undef l_18
@@ -204,4 +199,4 @@ L_10269497:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CCmdQueue_Remove(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a8) CCmdQueue_Remove((struct o_10269410_0 *)(uintptr_t)(a0), (struct o_10269410_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define CCmdQueue_Remove(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a8) CCmdQueue_Remove((struct o_10269410_0 *)(uintptr_t)(a0), (struct o_10269410_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (struct o_10010020_4 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

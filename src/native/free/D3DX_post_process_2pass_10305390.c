@@ -13,7 +13,7 @@ uint32_t D3DX_post_process_2pass(void *self, uint32_t arg5, uint32_t *arg6, uint
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    struct o_100446a0_v307 *t4;
+    struct o_100446a0_v319 *t4;
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
@@ -31,7 +31,7 @@ uint32_t D3DX_post_process_2pass(void *self, uint32_t arg5, uint32_t *arg6, uint
         t3 = ((struct o_10305390_v3 *)esi)->f_8;
         *out_eax = (uintptr_t)arg1->f_4;
         t4 = arg1->f_4;
-        t5 = XI_CALL_AT(0, (uintptr_t)t4->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)0u);
+        t5 = XI_CALL_AT(-16, (uintptr_t)t4->f_1c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)0u);
         ((struct o_10305390_v3 *)esi)->f_c = t5;
     }
     if ((((struct o_10305390_v14 *)esi)->f_10 - ((struct o_10305390_v14 *)esi)->f_18) <= (arg7 - (*arg6)))
@@ -54,7 +54,7 @@ uint32_t D3DX_post_process_2pass(void *self, uint32_t arg5, uint32_t *arg6, uint
     t7 = (uint32_t)((struct o_10305390_v14 *)esi)->f_c + (((struct o_10305390_v14 *)esi)->f_18 * 4u);
     *out_edx = ((struct o_10305390_v14 *)esi)->f_c;
     t8 = (uint32_t)((struct o_10305390_v14 *)esi)->f_c;
-    XI_CALL_AT(-16, (uintptr_t)arg1->f_1a4->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)t7, (uintptr_t)arg1, (uintptr_t)t7, (uintptr_t)t6, (uintptr_t)edi);
+    XI_CALL_AT(-16, (uintptr_t)arg1->f_1a4->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)t7, (uintptr_t)0u, 4u, (uintptr_t)arg1, (uintptr_t)t7, (uintptr_t)t6, (uintptr_t)edi);
     t9 = (uint32_t)(*out_edx);
     *arg6 = (uint32_t)(edi + (*arg6));
     ((struct o_10305390_v14 *)esi)->f_18 = (uint32_t)(edi + ((struct o_10305390_v14 *)esi)->f_18);

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_tskill2_fn_101e0700(struct o_101e0700_0 *param_1);
+uintptr_t menu_tskill2_fn_101e0700(struct o_101e0700_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define menu_tskill2_fn_101e0700(a0) menu_tskill2_fn_101e0700((struct o_101e0700_0 *)(uintptr_t)(a0))
+#define menu_tskill2_fn_101e0700(a0) ((uint32_t)(uintptr_t)menu_tskill2_fn_101e0700((struct o_101e0700_0 *)(uintptr_t)(a0)))
 #endif

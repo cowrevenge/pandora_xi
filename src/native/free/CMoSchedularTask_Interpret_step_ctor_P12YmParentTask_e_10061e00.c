@@ -1,62 +1,118 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10061e00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10061e00 */
+#define XI_TYPED
 #include "CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_e_10061e00.h"
-#include "CMoAttachments_Construct_1003b540.h"
 #include "CMoAttachments_SetCaster_1003b7b0.h"
 #include "CMoAttachments_SetTarget_1003b830.h"
-#include "YmTask_ctor_P12YmParentTask_10074790.h"
 
-uint32_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_e(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: CMoAttachments_Construct */
+#ifdef XI_JUDGE32
+#include "CMoAttachments_Construct_1003b540.h"
+#define CMoAttachments_Construct(a0, a1, a2, a3, a4, a5) (CMoAttachments_Construct)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+extern void CMoAttachments_Construct(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: YmTask_ctor_P12YmParentTask */
+#ifdef XI_JUDGE32
+#include "YmTask_ctor_P12YmParentTask_10074790.h"
+#ifdef XI_STACK
+#define YmTask_ctor_P12YmParentTask(sp, a0, a1, a2, a4, a5, a6, a7) (YmTask_ctor_P12YmParentTask)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#else
+#define YmTask_ctor_P12YmParentTask(sp, a0, a1, a2, a4, a5, a6, a7) (YmTask_ctor_P12YmParentTask)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#endif
+#else
+extern void YmTask_ctor_P12YmParentTask(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YmTask_ctor_P12YmParentTask(sp, ...) (YmTask_ctor_P12YmParentTask)(__VA_ARGS__)
+#endif
+uintptr_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_e(uint32_t pnx_entry, struct o_10061e00_1 *self, uint32_t arg4, uint32_t arg5, struct o_100439c0_3 *arg1, struct o_10061e00_5 *arg2, uintptr_t arg3, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_10061e00_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    ;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     switch (pnx_entry)
     {
-    case 0x10061e4du: eax = (*out_eax); self = XI_CAST(unsigned char *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10061e4d;
-    case 0x10061e4fu: eax = (*out_eax); self = XI_CAST(unsigned char *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10061e4f;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            self = machine_esi;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
+            goto E_10061e4d;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            self = machine_esi;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
+            goto E_10061e4f;
+        default:
+            break;
     }
-E_10061e00:
-    *out_eax = arg1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = (uint32_t)(uintptr_t)((YmTask_ctor_P12YmParentTask((uint32_t)(uintptr_t)(self), arg1, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    *out_eax = (uintptr_t)arg1;
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_edx = in_edx;
+        t1 = (YmTask_ctor_P12YmParentTask(-20, (uintptr_t)self, (uintptr_t)arg1, (*out_esi), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    }
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)((CMoAttachments_Construct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    {
+        pnx_callee_eax = (*out_eax);
+        t3 = (CMoAttachments_Construct((uintptr_t)(&self->f_34), (*out_esi), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    }
     t4 = (*out_edx);
-    xi_st32(self + (0), (uint32_t)(0x1032bee0u));
-    xi_stf32(self + (116), (float)((float)(double)(int32_t)arg5));
-    xi_st32(self + (52), (uint32_t)(0x1032bec4u));
+    self->f_0 = (uintptr_t)c_1032bee0;
+    self->f_74 = (float)((float)((double)((int32_t)arg5)));
+    self->f_34 = (uintptr_t)c_1032bec4;
     *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)(CMoAttachments_SetCaster((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), arg2, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
+    t5 = (XI_AT(-20) CMoAttachments_SetCaster((struct o_1003b7b0_0 *)(&self->f_34), (struct o_1003b7b0_1 *)arg2, (*out_edx), &pnx_callee_eax, out_edx));
     t6 = (*out_edx);
-    CMoAttachments_SetTarget((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x34u), arg3, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
-    if ((int32_t)arg4 < 2)
+    (XI_AT(-20) CMoAttachments_SetTarget((uintptr_t)(&self->f_34), (struct o_1003b7b0_1 *)arg3, (*out_edx), &pnx_callee_eax, out_edx));
+    if (((int32_t)arg4) < 2)
     {
         eax = arg4;
     }
     else
     {
-E_10061e4d:
+    E_10061e4d:;
         eax = 0u;
     }
-E_10061e4f:
-    xi_st32(self + (120), (uint32_t)(eax));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) + (804))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2), 1u, (uint32_t)(uintptr_t)(eax));
+E_10061e4f:;
+    self->f_78 = eax;
+    XI_CALL_AT(-12, (uintptr_t)arg2->f_0->f_324, 0x12u, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0u, 2u, (uintptr_t)1u, (uintptr_t)eax);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return (uint32_t)(uintptr_t)(self);
-    return eax;
+    return (uintptr_t)self;
 }
+
+#undef CMoAttachments_Construct
+#undef YmTask_ctor_P12YmParentTask
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_e(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a12) CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_e(((a0) == 0x10061e4du ? 1u : (a0) == 0x10061e4fu ? 2u : 0u), (struct o_10061e00_1 *)(uintptr_t)(a1), (a2), (a3), (struct o_100439c0_3 *)(uintptr_t)(a4), (struct o_10061e00_5 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (struct o_10061e00_1 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

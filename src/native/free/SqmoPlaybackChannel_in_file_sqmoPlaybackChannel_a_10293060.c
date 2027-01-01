@@ -27,7 +27,7 @@ extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t
 extern void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(sp, ...) (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d)(__VA_ARGS__)
 #endif
-void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_a(struct o_10293060_0 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, float arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_a(struct o_1027d4a0_v43 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, float arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -75,10 +75,10 @@ L_1029308a:;
 L_10293099:;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_10001e70_v183 *)edi), (uintptr_t)((struct o_10001e70_v183 *)edi), in_ebp, in_ebx, (uintptr_t)((struct o_10001e70_v183 *)edi), edx, in_esi, in_fswx, in_ebp, in_ebx, (uintptr_t)((struct o_10001e70_v183 *)edi), in_esi, (uintptr_t)arg1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_10001e70_v187 *)edi), (uintptr_t)((struct o_10001e70_v187 *)edi), in_ebp, in_ebx, (uintptr_t)((struct o_10001e70_v187 *)edi), edx, in_esi, in_fswx, in_ebp, in_ebx, (uintptr_t)((struct o_10001e70_v187 *)edi), in_esi, (uintptr_t)arg1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    ((uint32_t)sqMemFree(-32, (uintptr_t)((struct o_10001e70_v183 *)edi), (uintptr_t)(&g_103bb254), 0x470u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+    ((uint32_t)sqMemFree(-32, (uintptr_t)((struct o_10001e70_v187 *)edi), (uintptr_t)(&g_103bb254), 0x470u, 0u, &pnx_callee_eax, out_ecx, out_edx));
     return;
 }
 
@@ -86,4 +86,4 @@ L_10293099:;
 #undef SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_a((struct o_10293060_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_a((struct o_1027d4a0_v43 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

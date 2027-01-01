@@ -6,7 +6,7 @@
 void forward_to_XiFileBase_dtor_stub_a(struct o_10018410_0 *self)
 {
     self->f_0 = (uintptr_t)c_10329f90;
-    (XiFileBase_dtor(&self->f_4), 0u);
+    (XiFileBase_dtor((struct o_10002780_0 *)(&self->f_4)), 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

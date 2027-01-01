@@ -7,10 +7,10 @@
 
 uint32_t YmScheduler_fn_1001dbd0(struct YmScheduler *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -18,17 +18,16 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-;
+
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x31u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    Util_Copy16Bytes(XI_CAST(unsigned char *, in_edx), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(uintptr_t)(self + 0x31u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)(self) + 0x31u));
+    Util_Copy16Bytes(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(uintptr_t)(self) + 0x31u, in_edx, &reg_ecx, out_edx);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)(self));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)(self)));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = t1;
-    t2 = (TexMgr_FindByName((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(uintptr_t)(self), 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    { pnx_callee_eax = (*out_eax); reg_ecx = (XI_GLOBAL(uint32_t, 0x1047b970u)); t2 = (TexMgr_FindByName((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax); }
     t3 = (*out_edx);
     if (t2 == 0u)
     {
@@ -39,17 +38,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     {
         eax = t2;
         edx = t3;
-        if (xi_ld32(XI_PTR(unsigned char *, eax) + (4)) != 0u)
+        if (xi_ld32(XI_PTR(unsigned char *, eax + 4u)) != 0u)
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
-            xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(ecx - 1u));
+            ecx = xi_ld32(XI_PTR(unsigned char *, eax + 4u));
+            xi_st32(XI_PTR(unsigned char *, eax + 4u), (uint32_t)(ecx - 1u));
         }
-        if (xi_ld32(XI_PTR(unsigned char *, eax) + (4)) == 0u)
+        if (xi_ld32(XI_PTR(unsigned char *, eax + 4u)) == 0u)
         {
             *out_eax = eax;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x14u;
-            t4 = TexObj_Release(XI_CAST(unsigned char *, eax), (pnx_sp0_src - 0x14u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+            t4 = TexObj_Release(XI_CAST(unsigned char *, eax), (pnx_sp0_src - 0x14u), &reg_ecx, out_edx);
             t5 = (*out_edx);
             eax = t4;
             edx = t5;

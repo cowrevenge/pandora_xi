@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sqPlayOnlineMessageSend(void *self, uint32_t in_edx);
+uintptr_t sqPlayOnlineMessageSend(void *self, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sqPlayOnlineMessageSend(a0, a1) sqPlayOnlineMessageSend((void *)(uintptr_t)(a0), (a1))
+#define sqPlayOnlineMessageSend(a0, a1) ((uint32_t)(uintptr_t)sqPlayOnlineMessageSend((void *)(uintptr_t)(a0), (a1)))
 #endif

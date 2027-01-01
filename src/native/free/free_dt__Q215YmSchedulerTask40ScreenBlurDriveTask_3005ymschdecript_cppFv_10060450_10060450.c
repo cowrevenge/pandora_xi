@@ -8,13 +8,12 @@ uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cpp
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t pnx_callee_edx = 0u;
     double d3;
-    uintptr_t eax = (*out_eax);
+    uintptr_t eax;
     uint32_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -26,42 +25,41 @@ uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cpp
     switch (pnx_entry)
     {
         case 1:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (*out_edx);
+            edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10060462;
         case 2:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (*out_edx);
+            edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1006046c;
         case 3:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (*out_edx);
+            edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10060498;
         case 4:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (*out_edx);
+            edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100604a1;
         default:
             break;
     }
-E_10060450:;
-    self->f_0 = (struct o_10001cc0_1 *)c_1032b8e8;
+    self->f_0 = (struct o_100013c0_v172 *)c_1032b8e8;
     if (g_1047bf20 == (uintptr_t)self)
     {
     E_10060462:;
@@ -74,7 +72,10 @@ E_1006046c:;
     d3 = (double)self->f_4c;
     ((struct o_10014cf0_v5 *)t2)->f_330 = (float)((float)d3);
     *out_eax = t1;
-    t4 = (XI_AT(-8) CMoTask_Destructor((uintptr_t)self, eax, out_edx));
+    {
+        *out_edx = t2;
+        t4 = (XI_AT(-8) CMoTask_Destructor((uintptr_t)self, (*out_eax), out_edx));
+    }
     t5 = (uint32_t)(*out_ecx);
     t6 = (*out_edx);
     if (!(arg1 & 1u))
@@ -88,7 +89,7 @@ E_1006046c:;
         edx = t6;
     E_10060498:;
         *out_edx = edx;
-        Mem_FreeBlockMergeNeighbours(0u, (uintptr_t)self, &pnx_callee_edx);
+        Mem_FreeBlockMergeNeighbours((*out_edx), (uintptr_t)self, out_edx);
         t7 = (*out_edx);
         edx = t7;
     }
@@ -96,7 +97,6 @@ E_100604a1:;
     *out_esi = in_esi;
     *out_edx = edx;
     return (uintptr_t)self;
-    return eax;
 }
 
 #undef l_4

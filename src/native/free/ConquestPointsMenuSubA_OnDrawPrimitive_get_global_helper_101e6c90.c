@@ -4,7 +4,7 @@
 
 void ConquestPointsMenuSubA_OnDrawPrimitive_get_global_helper(uintptr_t *out_eax)
 {
-    *out_eax = *(&g_10662e98.f_6c8);
+    *out_eax = g_10663560;
     return;
 }
 

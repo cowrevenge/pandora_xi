@@ -53,7 +53,7 @@ L_1019cf6a:;
     eax = t2;
     edx = t4;
     *out_edx = edx;
-    FsKeyboardConfigMenu_do_getKeyboardShiftH(-8, (uintptr_t)g_10662770, eax, edx, &pnx_callee_eax, out_ecx, out_edx);
+    FsKeyboardConfigMenu_do_getKeyboardShiftH(-8, g_10662770, eax, edx, &pnx_callee_eax, out_ecx, out_edx);
     return;
     return;
 }

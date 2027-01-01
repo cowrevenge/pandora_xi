@@ -13,20 +13,18 @@ uint32_t script_do_script_value_to_int_b(uint32_t pnx_entry, uint32_t in_cf, uin
         default:
             break;
     }
-E_10069500:;
     if (!in_cf && !in_zf)
     {
         goto L_10010069496;
     }
 E_10069502:;
-    XI_TRAP(0x069502u, "unimplemented: push es");
-    XI_TRAP(0x069502u, "no way on");
+    XI_TRAP(0u, "switch");
+    XI_TRAP(0u, "switch");
     return 0;
 L_10010069496:;
 E_10010069496:;
-    XI_TRAP(0x069496u, "jump to an address with no translation");
+    XI_TRAP(0u, "switch");
     return 0;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

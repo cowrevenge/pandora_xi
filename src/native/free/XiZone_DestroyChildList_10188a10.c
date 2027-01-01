@@ -15,13 +15,15 @@
 extern void YmCombineWeather_Release(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YmCombineWeather_Release(sp, ...) (YmCombineWeather_Release)(__VA_ARGS__)
 #endif
-uintptr_t XiZone_DestroyChildList(struct o_10188a10_0 *self, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiZone_DestroyChildList(uintptr_t self, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -34,32 +36,32 @@ uintptr_t XiZone_DestroyChildList(struct o_10188a10_0 *self, uintptr_t in_eax, u
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    if (self->f_4 == 0u)
+    if (((struct o_10188a10_0 *)self)->f_4 == 0u)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = self->f_4;
-        t1 = (XI_AT(-12) XiZone_DestroyChildList((struct o_10188a10_0 *)ecx, in_eax, 0u, in_edi, in_edx, out_eax, &pnx_callee_ebx, out_ecx, out_edx));
+        ecx = ((struct o_10188a10_0 *)self)->f_4;
+        t1 = (XI_AT(-12) XiZone_DestroyChildList(ecx, in_eax, (uint32_t)(*out_ebx), (uint32_t)reg_edi, in_edx, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
-    if (self->f_10 != 0u)
+    if (((struct o_10188a10_0 *)self)->f_10 != 0u)
     {
-        esi = self->f_10;
+        esi = ((struct o_10188a10_0 *)self)->f_10;
     L_10188a28:;
-        *out_ebx = (uintptr_t)self;
+        *out_ebx = self;
         *out_eax = eax;
         *out_edx = edx;
-        t3 = ((struct o_10188a10_v15 *)esi)->f_8;
-        t4 = (YmCombineWeather_Release(-16, 0x0u, (uintptr_t)((struct o_10188a10_v15 *)esi), in_ebx, in_edi, edx, (uintptr_t)((struct o_10188a10_v15 *)esi), in_ebx, (uintptr_t)((struct o_10188a10_v15 *)esi), out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        t3 = ((struct o_10188a10_v17 *)esi)->f_8;
+        t4 = (YmCombineWeather_Release(-16, 0x0u, (uintptr_t)((struct o_10188a10_v17 *)esi), (*out_ebx), reg_edi, (*out_edx), reg_esi, (*out_ebx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         *out_edx = t6;
-        t7 = Mem_FreeBlockMergeNeighbours(0u, (uintptr_t)((struct o_10188a10_v15 *)esi), &pnx_callee_edx);
+        t7 = Mem_FreeBlockMergeNeighbours((*out_edx), (uintptr_t)((struct o_10188a10_v17 *)esi), out_edx);
         t8 = (*out_edx);
         if (t3 != 0)
         {
@@ -70,7 +72,7 @@ uintptr_t XiZone_DestroyChildList(struct o_10188a10_0 *self, uintptr_t in_eax, u
         }
         eax = t7;
     }
-    self->f_10 = 0u;
+    ((struct o_10188a10_0 *)self)->f_10 = 0u;
     *out_ebx = in_ebx;
     return eax;
 }
@@ -78,4 +80,4 @@ uintptr_t XiZone_DestroyChildList(struct o_10188a10_0 *self, uintptr_t in_eax, u
 #undef YmCombineWeather_Release
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiZone_DestroyChildList(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a5) XiZone_DestroyChildList((struct o_10188a10_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))
+#define XiZone_DestroyChildList(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a5) XiZone_DestroyChildList((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

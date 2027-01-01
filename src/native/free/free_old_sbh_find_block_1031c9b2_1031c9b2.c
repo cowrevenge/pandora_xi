@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_old_sbh_find_block_1031c9b2_1031c9b2.h"
 
-uintptr_t free_old_sbh_find_block_1031c9b2(uintptr_t arg1, uintptr_t *arg2, uint32_t *arg3, uintptr_t *out_edx)
+uintptr_t free_old_sbh_find_block_1031c9b2(uintptr_t arg1, struct o_10010020_4 *arg2, struct o_100013c0_t3 *arg3, uintptr_t *out_edx)
 {
     uintptr_t ecx;
     uintptr_t edx;
@@ -36,9 +36,9 @@ L_1031c9d0:;
         edx = 0x100u;
         goto L_1031ca05;
     }
-    *arg2 = (uintptr_t)((struct o_1031c9b2_v1 *)ecx);
+    arg2->f_0 = (uintptr_t)((struct o_1031c9b2_v1 *)ecx);
     t1 = ((uint32_t)arg1 & 0xffff0000u) | ((uint32_t)arg1 & 0xf000u);
-    *arg3 = t1;
+    arg3->f_0 = t1;
     *out_edx = 0x100u;
     return (t1 + ((uint32_t)(((int32_t)(((uint32_t)arg1 - (((uint32_t)arg1 & 0xffff0000u) | ((uint32_t)arg1 & 0xf000u))) - 0x100u)) >> 4u))) + 8u;
 L_1031ca05:;
@@ -48,4 +48,4 @@ L_1031ca05:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_old_sbh_find_block_1031c9b2(a0, a1, a2, a3) ((uint32_t)(uintptr_t)free_old_sbh_find_block_1031c9b2((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define free_old_sbh_find_block_1031c9b2(a0, a1, a2, a3) ((uint32_t)(uintptr_t)free_old_sbh_find_block_1031c9b2((uintptr_t)(uintptr_t)(a0), (struct o_10010020_4 *)(uintptr_t)(a1), (struct o_100013c0_t3 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

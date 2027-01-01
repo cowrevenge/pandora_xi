@@ -18,14 +18,15 @@ uint32_t CTkInspect_CTkInspect_MakeListWorld(struct o_10135120_0 *self, struct o
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
     uintptr_t eax;
     uint32_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uintptr_t t5;
+    uint32_t t5;
     uintptr_t t6;
     if (((struct o_10135120_2 *)arg2)->f_14d0 == 0)
     {
@@ -45,15 +46,15 @@ uint32_t CTkInspect_CTkInspect_MakeListWorld(struct o_10135120_0 *self, struct o
     {
         goto L_1013518a;
     }
-    if (self->f_4_1 == 0u)
+    if (self->f_4 == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_4_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_4;
         goto L_10135163;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | self->f_4_1;
-    if (self->f_5_1 != arg1->f_2)
+    eax = ((uint32_t)eax & 0xffffff00u) | self->f_4;
+    if (self->f_5 != arg1->f_2)
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | self->f_5_1;
+        eax = (((uint32_t)eax) & 0xffffff00u) | self->f_5;
         goto L_10135163;
     }
     edx = ((uint32_t)arg2 & 0xffffff00u) | arg1->f_2;
@@ -61,20 +62,19 @@ uint32_t CTkInspect_CTkInspect_MakeListWorld(struct o_10135120_0 *self, struct o
     return 0x80804020u;
 L_10135163:;
     *out_eax = (uint32_t)eax;
-    *out_edx = self->a_0_32[0].f_0;
-    t1 = self->a_0_32[0].f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)((struct o_1012e1a0_v135 *)t1)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    *out_edx = self->f_0;
+    t1 = self->f_0;
+    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t1)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t3 = (*out_edx);
     t4 = ((uint32_t)t2 & 0xffffff00u) | arg1->f_2;
     *out_eax = t4;
-    t5 = CTkEquip_IsEquipment(-12, g_105781a8, t4, t2, 0u, t3, &pnx_callee_ebx, &pnx_callee_ecx, out_edx);
+    t5 = ((uint32_t)CTkEquip_IsEquipment(-16, g_105781a8, t4, t2, reg_ebx, t3, &pnx_callee_ebx, &reg_ecx, out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
     return ((-(((uint8_t)t5) != 0u)) & 0xffd00fd0u) - 0x7f7f7f80u;
 L_1013518a:;
     *out_edx = arg2;
     return 0u;
-    return (uint32_t)eax;
 }
 
 #undef CTkEquip_IsEquipment

@@ -1,27 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000cf90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1000cf90 */
+#define XI_TYPED
 #include "KO_MapLocation_fn_1000cf90_1000cf90.h"
 
-void KO_MapLocation_fn_1000cf90(uint32_t pnx_entry, struct KO_MapLocation *self, uint32_t *out_edx)
+void KO_MapLocation_fn_1000cf90(uint32_t pnx_entry, struct o_1000cf90_1 *self, uintptr_t *out_edx)
 {
-uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    ;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     switch (pnx_entry)
     {
-    case 0x1000cfa5u: edx = (*out_edx); goto E_1000cfa5;
-    default: break;
+        case 1:
+            edx = (*out_edx);
+            goto E_1000cfa5;
+        default:
+            break;
     }
-E_1000cf90:
-    t1 = ((uint32_t)(uintptr_t)self->field_0xc);
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)self->field_0xc));
-    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)self->field_0xc));
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (148))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x9bcu)), (uint32_t)(uintptr_t)(t1), 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x9bcu)));
+    t1 = (uintptr_t)self->f_c;
+    *out_edx = *self->f_c;
+    t2 = *self->f_c;
+    XI_CALL((uintptr_t)((struct o_1000cf90_t3 *)t2)->f_94, 0x12u, (uintptr_t)0u, (uintptr_t)(&self->p_9bc), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)3u, (uintptr_t)(&self->p_9bc));
     t3 = (*out_edx);
     edx = t3;
-E_1000cfa5:
+E_1000cfa5:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KO_MapLocation_fn_1000cf90(a0, a1, a2) KO_MapLocation_fn_1000cf90(((a0) == 0x1000cfa5u ? 1u : 0u), (struct o_1000cf90_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -6,7 +6,7 @@ uint32_t CopyMediaType(struct o_1026a6a0_0 *arg1, uintptr_t arg2, uint32_t in_df
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_n17763 **ebx;
+    struct o_n18695 **ebx;
     uint32_t ecx;
     uintptr_t edi;
     uint32_t edx;
@@ -14,13 +14,13 @@ uint32_t CopyMediaType(struct o_1026a6a0_0 *arg1, uintptr_t arg2, uint32_t in_df
     uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
-    struct o_10001e70_v183 *t4;
+    struct o_10001e70_v187 *t4;
     esi = arg2;
     edi = (uintptr_t)arg1;
     ecx = 0x12u;
     while (ecx)
     {
-        *((uintptr_t *)edi) = *((uintptr_t *)esi);
+        ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10004ed0_0 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -34,7 +34,7 @@ uint32_t CopyMediaType(struct o_1026a6a0_0 *arg1, uintptr_t arg2, uint32_t in_df
     eax = ((struct o_1026a6a0_1 *)arg2)->f_40;
     *out_eax = (uint32_t)eax;
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(0, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uint32_t)eax));
+    t1 = XI_CALL_AT(-16, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uint32_t)eax));
     t2 = (uint32_t)(*out_edx);
     arg1->f_44 = t1;
     if (t1 != 0)
@@ -54,7 +54,7 @@ L_1026a6db:;
     ecx = (uint32_t)t3 >> 2u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -72,10 +72,9 @@ L_1026a6f1:;
     if (arg1->f_3c != 0)
     {
         ebx = arg1->f_3c;
-        XI_CALL_AT(-16, (uintptr_t)(*ebx)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*ebx), (uintptr_t)ebx);
+        XI_CALL_AT(-16, (uintptr_t)(*ebx)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)(*ebx), (uintptr_t)0u, 1u, (uintptr_t)ebx);
     }
     return 0u;
-    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

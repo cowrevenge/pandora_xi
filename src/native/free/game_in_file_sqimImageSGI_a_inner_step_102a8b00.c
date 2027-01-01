@@ -2,26 +2,34 @@
 #define XI_TYPED
 #include "game_in_file_sqimImageSGI_a_inner_step_102a8b00.h"
 
-void game_in_file_sqimImageSGI_a_inner_step(uintptr_t param_1, uint32_t param_2)
+void game_in_file_sqimImageSGI_a_inner_step(struct o_10001e70_v187 *param_1, uint32_t param_2)
 {
-    uint8_t *puVar1;
-    uint8_t uVar2;
-    uint8_t *puVar3;
-    uint8_t *puVar4;
-    uintptr_t puVar5;
-    puVar5 = (uintptr_t)((struct o_10001e70_v183 *)param_1);
-    for (; param_2 != 0; param_2 = param_2 + (-1))
+    uint32_t ebx;
+    uintptr_t ecx;
+    uintptr_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    if (param_2 != 0u)
     {
-        uVar2 = ((struct o_102a8b00_v3 *)param_1)->f_0;
-        puVar1 = (uint8_t *)(&((struct o_102a8b00_v3 *)param_1)->p_1);
-        puVar3 = (uint8_t *)(&((struct o_102a8b00_v3 *)param_1)->p_2);
-        puVar4 = (uint8_t *)(&((struct o_102a8b00_v3 *)param_1)->p_3);
-        param_1 = (uintptr_t)((((struct o_102a8b00_v3 *)param_1) + (1)));
-        *((uint32_t *)puVar5) = (uint32_t)(((((uint32_t)(((((uint32_t)(((((uint32_t)uVar2) & 0xffu) << 8) | (((uint32_t)(*puVar1)) & 0xffu))) & 0xffffu) << 8) | (((uint32_t)(*puVar3)) & 0xffu))) & 0xffffffu) << 8) | (((uint32_t)(*puVar4)) & 0xffu));
-        puVar5 = (uintptr_t)(((uint32_t *)puVar5) + (1));
+        ecx = (uintptr_t)param_1;
+        ebx = param_2;
+        esi = (uintptr_t)param_1;
+    L_102a8b12:;
+        t1 = ((struct o_102a8b00_v4 *)ecx)->f_1;
+        t2 = ((struct o_102a8b00_v4 *)ecx)->f_2;
+        t3 = (((((((uint32_t)((struct o_102a8b00_v4 *)ecx)->f_0) << 8u) | t1) << 8u) | t2) << 8u) | ((struct o_102a8b00_v4 *)ecx)->f_3;
+        *((uint32_t *)esi) = t3;
+        if (ebx != 1u)
+        {
+            ecx = (uintptr_t)((((struct o_102a8b00_v4 *)ecx) + (1)));
+            ebx = ebx - 1u;
+            esi = (uintptr_t)(((uint32_t *)esi) + (1));
+            goto L_102a8b12;
+        }
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_in_file_sqimImageSGI_a_inner_step(a0, a1) game_in_file_sqimImageSGI_a_inner_step((uintptr_t)(uintptr_t)(a0), (a1))
+#define game_in_file_sqimImageSGI_a_inner_step(a0, a1) game_in_file_sqimImageSGI_a_inner_step((struct o_10001e70_v187 *)(uintptr_t)(a0), (a1))

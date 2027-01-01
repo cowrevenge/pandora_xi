@@ -38,8 +38,8 @@ uint32_t send_0x0CF(void *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, u
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
 L_100f0b38:;
-    ((struct o_100f0b20_v11 *)eax)->f_4_2 = (uint16_t)((uint16_t)arg1);
-    ((struct o_100f0b20_v11 *)eax)->f_8_1 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100f0b20_v11 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
+    ((struct o_100f0b20_v11 *)eax)->f_8 = (uint8_t)((uint8_t)arg2);
     *out_eax = eax;
     *out_edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)arg2);
     t4 = enQueSet((struct o_100ddd20_0 *)eax, 0xau, 0u, &pnx_callee_edx);

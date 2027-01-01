@@ -1,67 +1,79 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015cdb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015cdb0 */
+#define XI_TYPED
 #include "CTkItemData_do_do_GetEntryPtr_1015cdb0.h"
 #include "CTkItemData_do_GetEntryPtr_1015c050.h"
 
-void CTkItemData_do_do_GetEntryPtr(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax)
+void CTkItemData_do_do_GetEntryPtr(struct o_1015cdb0_0 *param_1, uintptr_t *out_eax)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (5304), (uint32_t)(param_1 + 0xb0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5308), (uint32_t)(param_1 + 0xb4));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5300), (uint32_t)(param_1 + 0xd8));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5364), (uint32_t)(param_1 + 0xdc));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5432), (uint32_t)(param_1 + 0xb8));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5436), (uint32_t)(param_1 + 0xda));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5440), (uint32_t)(param_1 + 0xde));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5312), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5316), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5328), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5332), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5336), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5340), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5344), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5348), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5384), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5392), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5396), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5428), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5420), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5452), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5508), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5456), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5460), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5464), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5468), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5472), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5476), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5480), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5484), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5488), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5492), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5496), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5500), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5512), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5516), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5520), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5524), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5528), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5532), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5536), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5540), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5448), (uint32_t)(param_1 + 0xe4));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5356), (uint32_t)(param_1 + 0x330));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5352), (uint32_t)(param_1 + 0x334));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5444), (uint32_t)(param_1 + 0xe0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (5360), (uint32_t)(param_1 + 0x14af));
-      (CTkItemData_do_GetEntryPtr(param_1, param_1 + 0x124, (pnx_sp0_src - 0x10u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      return;
-/* COW_LIFTED END */
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edx = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    param_1->f_14b8 = (uintptr_t)(&param_1->p_b0);
+    param_1->f_14bc = (uintptr_t)(&param_1->p_b4);
+    param_1->f_14b4 = (uintptr_t)(&param_1->p_d8);
+    param_1->f_14f4 = (uintptr_t)(&param_1->p_dc);
+    param_1->f_1538 = (uintptr_t)(&param_1->p_b8);
+    param_1->f_153c = (uintptr_t)(&param_1->p_da);
+    param_1->f_1540 = (uintptr_t)(&param_1->p_de);
+    param_1->f_14c0 = 0u;
+    param_1->f_14c4 = 0u;
+    param_1->f_14d0 = 0u;
+    param_1->f_14d4 = 0u;
+    param_1->f_14d8 = 0u;
+    param_1->f_14dc = 0u;
+    param_1->f_14e0 = 0u;
+    param_1->f_14e4 = 0u;
+    param_1->f_1508 = 0u;
+    param_1->f_1510 = 0u;
+    param_1->f_1514 = 0u;
+    param_1->f_1534 = 0u;
+    param_1->f_152c = 0u;
+    param_1->f_154c = 0u;
+    param_1->f_1584 = 0u;
+    param_1->f_1550 = 0u;
+    param_1->f_1554 = 0u;
+    param_1->f_1558 = 0u;
+    param_1->f_155c = 0u;
+    param_1->f_1560 = 0u;
+    param_1->f_1564 = 0u;
+    param_1->f_1568 = 0u;
+    param_1->f_156c = 0u;
+    param_1->f_1570 = 0u;
+    param_1->f_1574 = 0u;
+    param_1->f_1578 = 0u;
+    param_1->f_157c = 0u;
+    param_1->f_1588 = 0u;
+    param_1->f_158c = 0u;
+    param_1->f_1590 = 0u;
+    param_1->f_1594 = 0u;
+    param_1->f_1598 = 0u;
+    param_1->f_159c = 0u;
+    param_1->f_15a0 = 0u;
+    param_1->f_15a4 = 0u;
+    param_1->f_1548 = (uintptr_t)(&param_1->p_e4);
+    param_1->f_14ec = (uintptr_t)(&param_1->p_330);
+    param_1->f_14e8 = (uintptr_t)(&param_1->p_334);
+    param_1->f_1544 = (uintptr_t)(&param_1->p_e0);
+    param_1->f_14f0 = (uintptr_t)(&param_1->p_14af);
+    *out_eax = (uintptr_t)param_1;
+    reg_edx = (uintptr_t)(&param_1->p_14af);
+    CTkItemData_do_GetEntryPtr((struct o_1015c050_0 *)param_1, (struct o_10082460_1 *)(&param_1->a_124[0]), &reg_ecx, &reg_edx);
+    t1 = 0u;
+    t2 = reg_edx;
+    eax = t1;
+    edx = t2;
+    reg_esi = in_esi;
+    reg_edx = edx;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkItemData_do_do_GetEntryPtr(a0, a1, a2) CTkItemData_do_do_GetEntryPtr((struct o_1015cdb0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))

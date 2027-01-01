@@ -23,8 +23,8 @@ void SceneRecord_in_file_chasm_a(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t i
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10273920_v13 *uVar1;
-    uVar1 = ((struct o_10273920_v13 *)sqMemPoolAlloc(-24, 0x0u, 103u, 1u, 4u, (uintptr_t)(&g_103b24f4), 103u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    struct o_102504f0_v46 *uVar1;
+    uVar1 = ((struct o_102504f0_v46 *)sqMemPoolAlloc(-24, 0x0u, 103u, 1u, 4u, (uintptr_t)(&g_103b24f4), 103u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     (SceneRecord_InitRecord((struct o_102738f0_0 *)uVar1), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;

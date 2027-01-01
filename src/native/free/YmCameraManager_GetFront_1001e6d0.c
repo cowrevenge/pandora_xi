@@ -6,10 +6,9 @@
 
 void YmCameraManager_GetFront(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
-double d1;
+    uint32_t pnx_callee_eax = 0u;
+    double d1;
     double d10;
     double d11;
     double d12;
@@ -21,22 +20,21 @@ double d1;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-;
+
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
-    d1 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(self + (80)) - (double)xi_ldf32(self + (68)));
+    d1 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x50u)) - (double)xi_ldf32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x44u)));
     xi_stf32(pnx_sp0 + (-12), (float)((float)d1));
-    d2 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(self + (84)) - (double)xi_ldf32(self + (72)));
+    d2 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x54u)) - (double)xi_ldf32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x48u)));
     xi_stf32(pnx_sp0 + (-8), (float)((float)d2));
-    d3 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(self + (88)) - (double)xi_ldf32(self + (76)));
+    d3 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x58u)) - (double)xi_ldf32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x4cu)));
     xi_stf32(pnx_sp0 + (-4), (float)((float)d3));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    t4 = YmCameraManager_fn_100274b0((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, pnx_st, pnx_top, 0u);
+    t4 = YmCameraManager_fn_100274b0((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, pnx_st, pnx_top, pnx_fcw);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)(self) + 0x44u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
     d7 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) * (double)arg_0x8);
     xi_stf32(pnx_sp0 + (-12), (float)((float)d7));
@@ -44,13 +42,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
     xi_stf32(pnx_sp0 + (-8), (float)((float)d8));
     d9 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) * (double)arg_0x8);
     xi_stf32(pnx_sp0 + (-4), (float)((float)d9));
-    pnx_esp = pnx_sp0_src - 0x10u;
-    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), (uint32_t)(uintptr_t)(self + 0x44u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
-    d10 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d10));
-    d11 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-8)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d11));
-    d12 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d12));
+    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), (uint32_t)(uintptr_t)(self) + 0x44u, &pnx_callee_eax, out_edx);
+    d10 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1)));
+    xi_stf32(XI_PTR(unsigned char *, arg1), (float)((float)d10));
+    d11 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-8)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1 + 4u)));
+    xi_stf32(XI_PTR(unsigned char *, arg1 + 4u), (float)((float)d11));
+    d12 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1 + 8u)));
+    xi_stf32(XI_PTR(unsigned char *, arg1 + 8u), (float)((float)d12));
     return;
 }

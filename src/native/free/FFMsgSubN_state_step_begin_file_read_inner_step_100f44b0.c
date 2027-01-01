@@ -2,15 +2,15 @@
 #define XI_TYPED
 #include "FFMsgSubN_state_step_begin_file_read_inner_step_100f44b0.h"
 
-uint32_t FFMsgSubN_state_step_begin_file_read_inner_step(uint32_t pnx_entry, struct o_100f4250_1 *self, uintptr_t arg1, uintptr_t *arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t FFMsgSubN_state_step_begin_file_read_inner_step(uint32_t pnx_entry, struct o_100f4250_1 *self, uintptr_t arg1, struct o_10004ed0_0 *arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -30,8 +30,8 @@ uint32_t FFMsgSubN_state_step_begin_file_read_inner_step(uint32_t pnx_entry, str
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f44be;
         case 2:
             eax = (*out_eax);
@@ -39,8 +39,8 @@ uint32_t FFMsgSubN_state_step_begin_file_read_inner_step(uint32_t pnx_entry, str
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f44c5;
         case 3:
             eax = (*out_eax);
@@ -48,16 +48,16 @@ uint32_t FFMsgSubN_state_step_begin_file_read_inner_step(uint32_t pnx_entry, str
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f44cb;
         case 4:
             self = ((struct o_100f4250_1 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f44d4;
         case 5:
             eax = (*out_eax);
@@ -65,16 +65,16 @@ uint32_t FFMsgSubN_state_step_begin_file_read_inner_step(uint32_t pnx_entry, str
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f44fa;
         case 6:
             ecx = (uintptr_t)((struct o_100f4250_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f4502;
         case 7:
             eax = (*out_eax);
@@ -82,8 +82,8 @@ uint32_t FFMsgSubN_state_step_begin_file_read_inner_step(uint32_t pnx_entry, str
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f4508;
         case 8:
             eax = (*out_eax);
@@ -91,28 +91,28 @@ uint32_t FFMsgSubN_state_step_begin_file_read_inner_step(uint32_t pnx_entry, str
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f4511;
         case 9:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f4250_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f451a;
         case 10:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_100f4250_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f4525;
         case 11:
             eax = (*out_eax);
@@ -120,8 +120,8 @@ uint32_t FFMsgSubN_state_step_begin_file_read_inner_step(uint32_t pnx_entry, str
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f4536;
         case 12:
             eax = (*out_eax);
@@ -129,13 +129,12 @@ uint32_t FFMsgSubN_state_step_begin_file_read_inner_step(uint32_t pnx_entry, str
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f453f;
         default:
             break;
     }
-E_100f44b0:;
     if ((uint32_t)arg1 > 3u)
     {
         goto L_100f453f;
@@ -152,7 +151,7 @@ E_100f44be:;
         case 2:
             goto L_100f4536;
         default:
-            XI_TRAP(0x0f44beu, "switch");
+            XI_TRAP(0u, "switch");
     }
     return 0;
 L_100f44c5:;
@@ -185,7 +184,7 @@ E_100f44fa:;
     if (arg2 != 0)
     {
     E_100f4502:;
-        *arg2 = 0u;
+        arg2->f_0 = 0u;
     }
 E_100f4508:;
     *out_esi = in_esi;
@@ -202,7 +201,7 @@ E_100f4511:;
         t5 = XI_CALL_AT(-8, (uintptr_t)g_103291e8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)esi, (uintptr_t)0u);
         t6 = (*out_ecx);
         t7 = (uint32_t)(*out_edx);
-        *arg2 = t5;
+        arg2->f_0 = t5;
         eax = t5;
         ecx = t6;
         edx = t7;
@@ -222,11 +221,10 @@ E_100f453f:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return 0x15u;
-    return (uint32_t)eax;
 }
 
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFMsgSubN_state_step_begin_file_read_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) FFMsgSubN_state_step_begin_file_read_inner_step(((a0) == 0x100f44beu ? 1u : (a0) == 0x100f44c5u ? 2u : (a0) == 0x100f44cbu ? 3u : (a0) == 0x100f44d4u ? 4u : (a0) == 0x100f44fau ? 5u : (a0) == 0x100f4502u ? 6u : (a0) == 0x100f4508u ? 7u : (a0) == 0x100f4511u ? 8u : (a0) == 0x100f451au ? 9u : (a0) == 0x100f4525u ? 10u : (a0) == 0x100f4536u ? 11u : (a0) == 0x100f453fu ? 12u : 0u), (struct o_100f4250_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define FFMsgSubN_state_step_begin_file_read_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a9) FFMsgSubN_state_step_begin_file_read_inner_step(((a0) == 0x100f44beu ? 1u : (a0) == 0x100f44c5u ? 2u : (a0) == 0x100f44cbu ? 3u : (a0) == 0x100f44d4u ? 4u : (a0) == 0x100f44fau ? 5u : (a0) == 0x100f4502u ? 6u : (a0) == 0x100f4508u ? 7u : (a0) == 0x100f4511u ? 8u : (a0) == 0x100f451au ? 9u : (a0) == 0x100f4525u ? 10u : (a0) == 0x100f4536u ? 11u : (a0) == 0x100f453fu ? 12u : 0u), (struct o_100f4250_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10004ed0_0 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

@@ -15,15 +15,19 @@
 extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
 #endif
-uintptr_t FsShortcutManager_onKeyDown(uint32_t pnx_entry, struct o_101adf20_1 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t in_esi, struct o_101adf20_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t FsShortcutManager_onKeyDown(uint32_t pnx_entry, struct o_101adf20_1 *self, uint32_t arg1, uintptr_t in_edx, uint32_t in_esi, struct o_101adf20_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -49,78 +53,80 @@ uintptr_t FsShortcutManager_onKeyDown(uint32_t pnx_entry, struct o_101adf20_1 *s
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101adf39;
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101adf4c;
         case 3:
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101adf54;
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101adf5f;
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101adf64;
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101adf7e;
         case 7:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101adf82;
         case 8:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101adf89;
         case 9:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101adfa7;
         default:
             break;
     }
-E_101adf20:;
     t1 = self->f_4;
     *out_edx = in_edx;
-    t2 = CTkInputCtrl_fn_10123a70(-24, 1u, t1, 1u, (*out_edx), t1, 0xffffffffu, out_eax, out_ecx, out_edx);
+    {
+        l_14.f_0 = 0x3fu;
+        t2 = CTkInputCtrl_fn_10123a70(-24, 1u, t1, reg_ebx, (*out_edx), t1, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+    }
     t3 = (*out_edx);
     if (((uint8_t)t2) == 0u)
     {
@@ -130,10 +136,13 @@ E_101adf20:;
     edx = t3;
 E_101adf39:;
     t4 = self->f_100;
-    *out_eax = (uintptr_t)((struct o_10123a70_v386 *)eax);
+    *out_eax = (uintptr_t)((struct o_101adf20_7 *)eax);
     *out_ecx = t4;
     *out_edx = edx;
-    t5 = (XI_AT(-12) FsShortcut_CanUseShortcut(0u, t4, edx, in_esi, (struct o_101ae010_4 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi));
+    {
+        pnx_callee_eax = (uintptr_t)((struct o_101adf20_7 *)(*out_eax));
+        t5 = (XI_AT(-12) FsShortcut_CanUseShortcut(0u, t4, (*out_edx), (*out_esi), (struct o_101ae010_4 *)(*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+    }
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (((uint8_t)t5) == 0u)
@@ -148,7 +157,7 @@ E_101adf4c:;
     E_101adf54:;
         *out_eax = arg1;
         *out_edx = edx;
-        t8 = XI_CALL_AT(-4, (uintptr_t)arg1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+        t8 = XI_CALL_AT(-4, (uintptr_t)arg1, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)self);
         t9 = (*out_ecx);
         t10 = (*out_edx);
         if (t8 == 0xffffffffu)
@@ -186,18 +195,18 @@ E_101adf89:;
     t13 = (uintptr_t)(&self->a_c[(int32_t)((uint32_t)((int8_t)self->f_104))]);
     *out_eax = (uintptr_t)(&self->a_0[(int32_t)((uint32_t)((int8_t)self->f_104))]);
     t14 = self->f_104;
-    t15 = XI_CALL_AT(-4, (uintptr_t)self->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t13);
+    t15 = XI_CALL_AT(-4, (uintptr_t)self->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)0u, 1u, (uintptr_t)t13);
     *out_esi = in_esi;
     return t15;
 L_101adfa7:;
 E_101adfa7:;
     *out_esi = in_esi;
     return 0u;
-    return eax;
 }
 
 #undef CTkInputCtrl_fn_10123a70
+#undef l_14
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsShortcutManager_onKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) FsShortcutManager_onKeyDown(((a0) == 0x101adf39u ? 1u : (a0) == 0x101adf4cu ? 2u : (a0) == 0x101adf54u ? 3u : (a0) == 0x101adf5fu ? 4u : (a0) == 0x101adf64u ? 5u : (a0) == 0x101adf7eu ? 6u : (a0) == 0x101adf82u ? 7u : (a0) == 0x101adf89u ? 8u : (a0) == 0x101adfa7u ? 9u : 0u), (struct o_101adf20_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_101adf20_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define FsShortcutManager_onKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) FsShortcutManager_onKeyDown(((a0) == 0x101adf39u ? 1u : (a0) == 0x101adf4cu ? 2u : (a0) == 0x101adf54u ? 3u : (a0) == 0x101adf5fu ? 4u : (a0) == 0x101adf64u ? 5u : (a0) == 0x101adf7eu ? 6u : (a0) == 0x101adf82u ? 7u : (a0) == 0x101adf89u ? 8u : (a0) == 0x101adfa7u ? 9u : 0u), (struct o_101adf20_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (struct o_101adf20_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

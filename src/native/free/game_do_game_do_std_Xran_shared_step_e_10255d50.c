@@ -4,13 +4,13 @@
 
 void game_do_game_do_std_Xran_shared_step_e(uintptr_t src, uintptr_t end, uintptr_t dst, uint32_t esi, uint32_t saved_esi, uintptr_t *out_esi)
 {
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
     if (src == end)
     {
         return;
     }
-    uint32_t *slot = &l_4;
-    l_4 = saved_esi;
+    struct o_100013c0_t3 *slot = &l_4;
+    l_4.f_0 = saved_esi;
     do
     {
         if (((uint32_t *)dst) != 0)
@@ -21,7 +21,7 @@ void game_do_game_do_std_Xran_shared_step_e(uintptr_t src, uintptr_t end, uintpt
         dst = (uintptr_t)(((uint32_t *)dst) + (1));
     }
     while (src != end);
-    *out_esi = l_4;
+    *out_esi = l_4.f_0;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -8,18 +8,18 @@ uintptr_t KzCloth_PossibleCollisionSphere(struct o_1001e6d0_1 *arg1, struct o_10
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-16)))
 #else
-    uintptr_t l_24;
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
+    struct o_10010020_4 l_24;
+    struct o_10010020_4 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
     struct o_1001e6d0_1 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -27,14 +27,14 @@ uintptr_t KzCloth_PossibleCollisionSphere(struct o_1001e6d0_1 *arg1, struct o_10
     double d3;
     uint32_t t1;
     uintptr_t t2;
-    l_14 = (uintptr_t)arg2;
-    l_18 = (uintptr_t)arg1;
-    l_1c = (uintptr_t)(&l_10);
+    l_14.f_0 = (uintptr_t)arg2;
+    l_18.f_0 = (uintptr_t)arg1;
+    l_1c.f_0 = (uintptr_t)(&l_10);
     *out_edx = (uintptr_t)(&l_10);
     (vec3_sub(&l_10, arg1, arg2, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
     t1 = (uint32_t)(*out_edx);
-    l_20 = (uintptr_t)(&l_10);
-    l_24 = (uintptr_t)(&l_10);
+    l_20.f_0 = (uintptr_t)(&l_10);
+    l_24.f_0 = (uintptr_t)(&l_10);
     t2 = sceVu0InnerProduct(&l_10, &l_10, pnx_st, pnx_top, 0u);
     d3 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, sqrt(d3)));

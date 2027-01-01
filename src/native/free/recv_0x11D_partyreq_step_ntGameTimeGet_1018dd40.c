@@ -6,113 +6,181 @@
 
 void recv_0x11D_partyreq_step_ntGameTimeGet(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_ebx = (*out_ecx);
-*out_ebp = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_ebx = (*out_ebx);
+    uint32_t in_ebx = in0_ebx;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
+    uint32_t in0_ebp = (*out_ebp);
+    uint32_t in_ebp = in0_ebp;
+    uint32_t cf;
+    uint32_t eax;
+    uint32_t ebp;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint8_t bVar1;
-    uint32_t pbVar2;
-    int iVar3;
-    int iVar4;
-    uint32_t uVar5;
-    uint32_t uVar6;
-    uint32_t uVar7;
-    int iVar8;
-    uint32_t pbVar9;
-    uint32_t puVar10;
-    uint32_t pbVar11;
-    uint32_t puVar12;
-    uint32_t puVar13;
-    _Bool bVar14;
-      
-      iVar8 = 0;
-      iVar4 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (4));
-      if (0 < iVar4) {
-        pbVar11 = (uint32_t)(param_1 + 8);
-        do {
-          pbVar2 = pbVar11;
-          pbVar9 = param_2;
-          do {
-            bVar1 = xi_ld8(XI_PTR(unsigned char *, pbVar2) + (0));
-            bVar14 = bVar1 < xi_ld8(XI_PTR(unsigned char *, pbVar9) + (0));
-            if (bVar1 != xi_ld8(XI_PTR(unsigned char *, pbVar9) + (0))) {
-    L_1018dd83:
-              iVar3 = (1 - (uint32_t)bVar14) - (uint32_t)(bVar14 != 0);
-              goto L_1018dd88;
-            }
-            if (bVar1 == 0) break;
-            bVar1 = xi_ld8(XI_PTR(unsigned char *, pbVar2) + (1));
-            bVar14 = bVar1 < xi_ld8(XI_PTR(unsigned char *, pbVar9) + (1));
-            if (bVar1 != xi_ld8(XI_PTR(unsigned char *, pbVar9) + (1))) goto L_1018dd83;
-            pbVar2 = pbVar2 + 2;
-            pbVar9 = pbVar9 + 2;
-          } while (bVar1 != 0);
-          iVar3 = 0;
-    L_1018dd88:
-          if (iVar3 == 0) {
-            uVar5 = 0;
-            uVar6 = (FsReadingPages_wraps_ntGameTimeGet(xi_ld32(XI_PTR(unsigned char *, param_1 + 0x18 + iVar8 * 0x14)), (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-            if (0xb3 < uVar6) {
-              uVar5 = 2;
-            }
-            if (0 < iVar8) {
-              puVar12 = (uint32_t)(param_1 + iVar8 * 0x14 + 8);
-              do {
-                iVar8 = iVar8 + -1;
-                puVar10 = puVar12 + 4u * (uint32_t)(-5);
-                puVar13 = puVar12;
-                for (iVar4 = 5; iVar4 != 0; iVar4 = iVar4 + -1) {
-                  xi_st32(XI_PTR(unsigned char *, puVar13) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar10) + (0))));
-                  puVar10 = puVar10 + 4u * (uint32_t)(1);
-                  puVar13 = puVar13 + 4u * (uint32_t)(1);
-                }
-                puVar12 = puVar12 + 4u * (uint32_t)(-5);
-              } while (iVar8 != 0);
-            }
-            iVar4 = (param_1 + 8) - (int)param_2;
-            do {
-              bVar1 = xi_ld8(XI_PTR(unsigned char *, param_2) + (0));
-              xi_st8(XI_PTR(unsigned char *, param_2 + 1u * (uint32_t)(iVar4)), (uint8_t)(bVar1));
-              param_2 = param_2 + 1;
-            } while (bVar1 != 0);
-            uVar7 = (ntGameTimeGet((pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-            xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(uVar7));
-            *out_eax = (uint32_t)(uVar5); return;
-          }
-          iVar8 = iVar8 + 1;
-          pbVar11 = pbVar11 + 0x14;
-        } while (iVar8 < iVar4);
-      }
-      if (iVar4 < 0x40) {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(iVar4 + 1));
-      }
-      iVar4 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (4)) + -1;
-      if (0 < iVar4) {
-        puVar12 = (uint32_t)(param_1 + 8 + iVar4 * 0x14);
-        do {
-          iVar4 = iVar4 + -1;
-          puVar10 = puVar12 + 4u * (uint32_t)(-5);
-          puVar13 = puVar12;
-          for (iVar8 = 5; iVar8 != 0; iVar8 = iVar8 + -1) {
-            xi_st32(XI_PTR(unsigned char *, puVar13) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar10) + (0))));
-            puVar10 = puVar10 + 4u * (uint32_t)(1);
-            puVar13 = puVar13 + 4u * (uint32_t)(1);
-          }
-          puVar12 = puVar12 + 4u * (uint32_t)(-5);
-        } while (iVar4 != 0);
-      }
-      iVar4 = (param_1 + 8) - (int)param_2;
-      do {
-        bVar1 = xi_ld8(XI_PTR(unsigned char *, param_2) + (0));
-        xi_st8(XI_PTR(unsigned char *, param_2 + 1u * (uint32_t)(iVar4)), (uint8_t)(bVar1));
-        param_2 = param_2 + 1;
-      } while (bVar1 != 0);
-      uVar5 = (ntGameTimeGet((pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(uVar5));
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 4u)) <= 0)
+    {
+        ecx = param_1;
+        edx = xi_ld32(XI_PTR(unsigned char *, param_1 + 4u));
+        goto L_1018dd98;
+    }
+    edx = xi_ld32(XI_PTR(unsigned char *, param_1 + 4u));
+    ecx = param_1;
+    ebx = param_1;
+    ebp = 0u;
+    edi = param_1 + 8u;
+L_1018dd59: ;
+    eax = edi;
+    esi = param_2;
+L_1018dd5f: ;
+    if (xi_ld8(XI_PTR(unsigned char *, eax)) != xi_ld8(XI_PTR(unsigned char *, esi)))
+    {
+        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax));
+        ebx = (ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax));
+        cf = xi_ld8(XI_PTR(unsigned char *, eax)) < xi_ld8(XI_PTR(unsigned char *, esi));
+        goto L_1018dd83;
+    }
+    ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax));
+    ebx = (ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax));
+    if ((uint8_t)ecx == 0u) goto L_1018dd7f;
+    if (xi_ld8(XI_PTR(unsigned char *, eax + 1u)) != xi_ld8(XI_PTR(unsigned char *, esi + 1u)))
+    {
+        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax + 1u));
+        ebx = (ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax + 1u));
+        cf = xi_ld8(XI_PTR(unsigned char *, eax + 1u)) < xi_ld8(XI_PTR(unsigned char *, esi + 1u));
+        goto L_1018dd83;
+    }
+    ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax + 1u));
+    ebx = (ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax + 1u));
+    if ((uint8_t)ecx != 0u)
+    {
+        eax = eax + 2u;
+        esi = esi + 2u;
+        goto L_1018dd5f;
+    }
+L_1018dd7f: ;
+    eax = 0u;
+L_1018dd88: ;
+    if (eax == 0u) goto L_1018ddeb;
+    if ((int32_t)(ebp + 1u) < (int32_t)edx)
+    {
+        ebp = ebp + 1u;
+        edi = edi + 0x14u;
+        goto L_1018dd59;
+    }
+L_1018dd98: ;
+    if ((int32_t)edx < 64)
+    {
+        xi_st32(XI_PTR(unsigned char *, param_1 + 4u), (uint32_t)(edx + 1u));
+    }
+    if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, param_1 + 4u)) - 1u) > 0)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 4u)) - 1u;
+        edx = eax;
+        edi = eax * 0x14u + param_1 + 8u;
+L_1018ddb2: ;
+        t7 = edi;
+        esi = t7 - 0x14u;
+        ecx = 5u;
+        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (0u ? (uint32_t)-4 : 4u); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+        if (edx != 1u)
+        {
+            edx = edx - 1u;
+            edi = t7 - 0x14u;
+            goto L_1018ddb2;
+        }
+    }
+    eax = param_2;
+L_1018ddcc: ;
+    t8 = xi_ld8(XI_PTR(unsigned char *, eax));
+    xi_st8(XI_PTR(unsigned char *, eax + param_1 - param_2 + 8u), (uint8_t)((uint8_t)t8));
+    if ((uint8_t)t8 != 0u)
+    {
+        eax = eax + 1u;
+        ecx = (ecx & 0xffffff00u) | t8;
+        goto L_1018ddcc;
+    }
+    eax = eax + 1u;
+    ecx = (ecx & 0xffffff00u) | t8;
+    *out_eax = eax;
+    { pnx_callee_eax = (*out_eax); t9 = (ntGameTimeGet((pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    eax = t9;
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x18u), (uint32_t)(eax));
+    *out_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    *out_ebp = in_ebp;
+    { *out_eax = 1u; return; }
+L_1018dd83: ;
+    eax = -cf + 1u - cf;
+    goto L_1018dd88;
+L_1018ddeb: ;
+    t1 = xi_ld32(XI_PTR(unsigned char *, ebp * 0x14u + param_1 + 0x18u));
+    *out_eax = ebp * 5u;
+    *out_ecx = t1;
+    { pnx_callee_eax = (*out_eax); t2 = (FsReadingPages_wraps_ntGameTimeGet(t1, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    t3 = (*out_ecx);
+    eax = t2;
+    ecx = t3;
+    esi = ebp * 0x14u + param_1;
+    if (eax < 0xb4u)
+    {
+        ebx = 0u;
+    }
+    else
+    {
+        ebx = 2u;
+    }
+    if ((int32_t)ebp > 0)
+    {
+        edx = ebp;
+        edi = esi + 8u;
+L_1018de1a: ;
+        t4 = edi;
+        esi = t4 - 0x14u;
+        ecx = 5u;
+        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (0u ? (uint32_t)-4 : 4u); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+        if (edx != 1u)
+        {
+            edx = edx - 1u;
+            edi = t4 - 0x14u;
+            goto L_1018de1a;
+        }
+    }
+    eax = param_2;
+L_1018de38: ;
+    t5 = xi_ld8(XI_PTR(unsigned char *, eax));
+    xi_st8(XI_PTR(unsigned char *, eax + param_1 - param_2 + 8u), (uint8_t)((uint8_t)t5));
+    if ((uint8_t)t5 != 0u)
+    {
+        eax = eax + 1u;
+        ecx = (ecx & 0xffffff00u) | t5;
+        goto L_1018de38;
+    }
+    eax = eax + 1u;
+    ecx = (ecx & 0xffffff00u) | t5;
+    *out_eax = eax;
+    { pnx_callee_eax = (*out_eax); t6 = (ntGameTimeGet((pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    eax = t6;
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x18u), (uint32_t)(eax));
+    *out_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    *out_ebp = in_ebp;
+    { *out_eax = ebx; return; }
 }

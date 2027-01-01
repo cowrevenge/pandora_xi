@@ -7,18 +7,41 @@
 void YkWndItemCtrlPlntSubC_deleting_dtor_inner_step(struct o_10208570_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
-    param_1->f_0 = (uintptr_t)c_1033b28c;
-    *out_eax = ((XI_AT(-8) YkWndItemCtrlPlntSubC_build_plant_title_shared_step((struct o_10208d50_0 *)param_1, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
-    param_1->f_0 = (uintptr_t)c_10334178;
-    if (param_1->f_c != 0)
+    uint32_t reg_ebx = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in0_esi = (uint32_t)(*out_esi);
+    uint32_t in_esi = in0_esi;
+    uintptr_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uintptr_t t3;
+    param_1->f_0 = (struct o_100446a0_v233 *)c_1033b28c;
     {
-        *out_eax = (XI_AT(-12) operator_delete((uintptr_t)param_1->f_c, out_eax, &pnx_callee_ecx));
-        param_1->f_c = 0;
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        pnx_callee_ebx = reg_ebx;
+        *out_edx = in_edx;
+        pnx_callee_esi = (uint32_t)(*out_esi);
+        ((XI_AT(-8) YkWndItemCtrlPlntSubC_build_plant_title_shared_step((struct o_10208d50_0 *)param_1, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
     }
+    t1 = (uint32_t)(*out_ecx);
+    t2 = (uint32_t)(*out_edx);
+    ecx = t1;
+    edx = t2;
+    t3 = param_1->f_c;
+    param_1->f_0 = (struct o_100446a0_v233 *)c_10334178;
+    if (t3 != 0)
+    {
+        eax = t3;
+        (XI_AT(-12) operator_delete(eax, &pnx_callee_eax, out_ecx));
+        param_1->f_c = 0u;
+    }
+    *out_esi = in_esi;
     return;
 }
 

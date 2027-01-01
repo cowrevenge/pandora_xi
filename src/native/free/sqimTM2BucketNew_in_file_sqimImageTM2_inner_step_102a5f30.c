@@ -10,7 +10,7 @@ void sqimTM2BucketNew_in_file_sqimImageTM2_inner_step(struct o_102a5f30_0 *param
     puVar2 = (uintptr_t)param_1;
     for (iVar1 = 0x40; (puVar2 = (uint32_t)puVar2 + (4u * 1), iVar1 != 0); iVar1 = iVar1 + (-1))
     {
-        *((uint32_t *)puVar2) = 0;
+        ((struct o_100013c0_t3 *)puVar2)->f_0 = 0;
     }
     param_1->f_104 = 0;
     return;

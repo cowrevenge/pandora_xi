@@ -28,12 +28,12 @@ uint32_t CMoTask_do__allshl(struct o_10064440_0 *arg1, uint32_t in_eax, uintptr_
 L_10076704:;
     t1 = (uint32_t)free_allshl_10312a60(edi * 8u, (uint32_t)((int8_t)eax), (uint32_t)(((int32_t)((uint32_t)((int8_t)eax))) >> 0x1fu), out_edx);
     t2 = (*out_edx);
-    if (((struct o_10004f10_v366 *)esi)[1].f_0 != 0u)
+    if (((struct o_10004f10_v370 *)esi)[1].f_0 != 0u)
     {
-        eax = (t1 & 0xffffff00u) | ((struct o_10004f10_v366 *)esi)[1].f_0;
+        eax = (t1 & 0xffffff00u) | ((struct o_10004f10_v370 *)esi)[1].f_0;
         ebx = ebx | t1;
         ebp = ebp | (uint32_t)t2;
-        esi = (uintptr_t)((((struct o_10004f10_v366 *)esi) + (1)));
+        esi = (uintptr_t)((((struct o_10004f10_v370 *)esi) + (1)));
         edi = edi + 1u;
         goto L_10076704;
     }

@@ -4,8 +4,9 @@
 
 uintptr_t sqPlayOnlineLoadCharacterListCheck(void *self, uintptr_t in_edx)
 {
-    return XI_CALL((uintptr_t)g_10456a2c->f_2c0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_10456a2c, (uintptr_t)self, (uintptr_t)in_edx);
-    return 0u;
+    uintptr_t reg_eax = 0u;
+    reg_eax = XI_CALL((uintptr_t)g_10456a2c->f_2c0, 0x17u, (uintptr_t)g_10456a2c, (uintptr_t)self, (uintptr_t)in_edx, 0u);
+    return reg_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

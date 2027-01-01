@@ -4,7 +4,7 @@
 
 void numeric_grouping_fix(uint32_t pnx_entry, struct o_10064440_0 *arg1, uint32_t in_eax, struct o_10004f10_18 *in_ecx, uint32_t in_edx, uintptr_t machine_eax, uint32_t machine_edx, uintptr_t *out_esi)
 {
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
@@ -20,37 +20,37 @@ void numeric_grouping_fix(uint32_t pnx_entry, struct o_10064440_0 *arg1, uint32_
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
             edx = machine_edx;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_103226c3;
         case 3:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
             edx = machine_edx;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_103226c7;
         case 4:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
             edx = machine_edx;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_103226cb;
         case 5:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
             edx = machine_edx;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_103226cf;
         case 6:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
             edx = machine_edx;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_103226d0;
         case 7:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
             edx = machine_edx;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_103226d6;
         case 8:
             eax = machine_eax;
@@ -61,25 +61,25 @@ void numeric_grouping_fix(uint32_t pnx_entry, struct o_10064440_0 *arg1, uint32_
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
             edx = machine_edx;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_103226d8;
         case 10:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
             edx = machine_edx;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_103226dc;
         case 11:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
             edx = machine_edx;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_103226de;
         case 12:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
             edx = machine_edx;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_103226ed;
         default:
             break;
@@ -129,16 +129,16 @@ E_103226dc:;
     eax = (uintptr_t)((struct o_10064440_0 *)ecx);
 L_103226de:;
 E_103226de:;
-    t1 = ((struct o_10004f10_v366 *)eax)[1].f_0;
-    ((struct o_10004f10_v366 *)eax)->f_0 = (uint8_t)((uint8_t)t1);
-    t2 = ((struct o_10004f10_v366 *)eax)[1].f_0;
+    t1 = ((struct o_10004f10_v370 *)eax)[1].f_0;
+    ((struct o_10004f10_v370 *)eax)->f_0 = (uint8_t)((uint8_t)t1);
+    t2 = ((struct o_10004f10_v370 *)eax)[1].f_0;
     if (((uint8_t)t2) != 0u)
     {
-        eax = (uintptr_t)((((struct o_10004f10_v366 *)eax) + (1)));
+        eax = (uintptr_t)((((struct o_10004f10_v370 *)eax) + (1)));
         edx = (edx & 0xffffff00u) | t1;
         goto L_103226de;
     }
-    eax = (uintptr_t)((((struct o_10004f10_v366 *)eax) + (1)));
+    eax = (uintptr_t)((((struct o_10004f10_v370 *)eax) + (1)));
     edx = (edx & 0xffffff00u) | t1;
 E_103226ed:;
     goto L_103226d0;

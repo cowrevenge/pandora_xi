@@ -1,13 +1,8 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10310e67 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10310e67.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "pol_viewer_api_slot_e40_10310e67.h"
 
-void pol_viewer_api_slot_e40(void *self, uint32_t in_edx)
+uint32_t pol_viewer_api_slot_e40(unsigned char *self, uint32_t in_edx)
 {
-    XI_CALL((uintptr_t)g_10456a2c->f_e40, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_10456a2c, (uintptr_t)self, (uintptr_t)in_edx);
-    return;
-    return;
+    return pnx_gcall(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a2cu)) + 0xe40u)), 0x17u, (XI_GLOBAL(uint32_t, 0x10456a2cu)), (uint32_t)(uintptr_t)(self), in_edx, 0u);
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define pol_viewer_api_slot_e40(a0, a1) pol_viewer_api_slot_e40((void *)(uintptr_t)(a0), (a1))

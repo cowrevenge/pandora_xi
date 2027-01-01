@@ -7,16 +7,16 @@ uint32_t CYyModel_virtual_call_small(uint32_t pnx_entry, struct o_1002b640_1 *se
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uint32_t edx;
     uintptr_t t1;
     uint32_t t2;
     struct o_10029f10_t3 *t3;
-    struct o_10001cc0_1 *t4;
+    struct o_100013c0_v172 *t4;
     uintptr_t t5;
     uintptr_t t6;
     switch (pnx_entry)
@@ -24,14 +24,14 @@ uint32_t CYyModel_virtual_call_small(uint32_t pnx_entry, struct o_1002b640_1 *se
         case 1:
             eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1002b64f;
         case 2:
             eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1002b655;
         default:
             break;

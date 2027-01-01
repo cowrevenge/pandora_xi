@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsSjisToAscii_101b4450.h"
 
-uintptr_t FsSjisToAscii(uint32_t in_eax, uint32_t arg_0x4, uintptr_t arg_0x8)
+uintptr_t FsSjisToAscii(uintptr_t in_eax, uint32_t arg_0x4, uintptr_t arg_0x8)
 {
     uint32_t eax;
     uint32_t ebx;
@@ -25,7 +25,7 @@ uintptr_t FsSjisToAscii(uint32_t in_eax, uint32_t arg_0x4, uintptr_t arg_0x8)
         ebx = t1;
         goto L_101b4471;
     }
-    return in_eax & 0xffffff00u;
+    return (uint32_t)in_eax & 0xffffff00u;
 L_101b4471:;
     if (((uint8_t)ebx) != 0x85u)
     {
@@ -60,9 +60,9 @@ L_101b449b:;
     edx = (uintptr_t)(&g_1037c4a0);
 L_101b44a2:;
     arg_0x4 = (uint32_t)ecx;
-    if ((((struct o_100024f0_v25 *)edx)->f_0 + (((struct o_100024f0_v25 *)edx)->f_1 * 0x100u)) == ebx)
+    if ((((struct o_100024f0_v27 *)edx)->f_0 + (((struct o_100024f0_v27 *)edx)->f_1 * 0x100u)) == ebx)
     {
-        eax = ((struct o_100024f0_v25 *)edx)->f_0 + (((struct o_100024f0_v25 *)edx)->f_1 * 0x100u);
+        eax = ((struct o_100024f0_v27 *)edx)->f_0 + (((struct o_100024f0_v27 *)edx)->f_1 * 0x100u);
         ecx = arg_0x4;
         goto L_101b44cc;
     }
@@ -70,7 +70,7 @@ L_101b44a2:;
     if (((int32_t)(((uint32_t)ecx) + 1u)) < 224)
     {
         ecx = ((uint32_t)ecx) + 1u;
-        edx = (uintptr_t)((((struct o_100024f0_v25 *)edx) + (1)));
+        edx = (uintptr_t)((((struct o_100024f0_v27 *)edx) + (1)));
         goto L_101b44a2;
     }
 L_101b44d7:;
@@ -78,18 +78,18 @@ L_101b44d7:;
     edx = (uintptr_t)(&g_1037c668);
 L_101b44e1:;
     arg_0x4 = (uint32_t)ecx;
-    if ((((struct o_100024f0_v25 *)edx)->f_0 + (((struct o_100024f0_v25 *)edx)->f_1 * 0x100u)) == ebx)
+    if ((((struct o_100024f0_v27 *)edx)->f_0 + (((struct o_100024f0_v27 *)edx)->f_1 * 0x100u)) == ebx)
     {
-        eax = ((struct o_100024f0_v25 *)edx)->f_0 + (((struct o_100024f0_v25 *)edx)->f_1 * 0x100u);
+        eax = ((struct o_100024f0_v27 *)edx)->f_0 + (((struct o_100024f0_v27 *)edx)->f_1 * 0x100u);
         ecx = arg_0x4;
         goto L_101b4510;
     }
-    eax = ((struct o_100024f0_v25 *)edx)->f_0 + (((struct o_100024f0_v25 *)edx)->f_1 * 0x100u);
+    eax = ((struct o_100024f0_v27 *)edx)->f_0 + (((struct o_100024f0_v27 *)edx)->f_1 * 0x100u);
     ecx = arg_0x4;
     if (((int32_t)(((uint32_t)ecx) + 1u)) < 224)
     {
         ecx = ((uint32_t)ecx) + 1u;
-        edx = (uintptr_t)((((struct o_100024f0_v25 *)edx) + (1)));
+        edx = (uintptr_t)((((struct o_100024f0_v27 *)edx) + (1)));
         goto L_101b44e1;
     }
     return (eax & 0xffffff00u) | ((uint32_t)arg_0x8);
@@ -109,4 +109,4 @@ L_101b4515:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsSjisToAscii(a0, a1, a2, a3) ((uint32_t)(uintptr_t)FsSjisToAscii((a0), (a2), (uintptr_t)(uintptr_t)(a3)))
+#define FsSjisToAscii(a0, a1, a2, a3) ((uint32_t)(uintptr_t)FsSjisToAscii((uintptr_t)(uintptr_t)(a0), (a2), (uintptr_t)(uintptr_t)(a3)))

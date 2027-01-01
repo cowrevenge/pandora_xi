@@ -4,7 +4,7 @@
 
 void XiControlActor_XiControlActor_SetStatus(struct o_100a45a0_0 *param_1, uintptr_t param_2)
 {
-    param_1->a_34[79] = param_2;
+    param_1->f_170 = param_2;
     return;
 }
 

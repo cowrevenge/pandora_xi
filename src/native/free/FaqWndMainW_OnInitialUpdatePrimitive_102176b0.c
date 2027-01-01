@@ -1,20 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102176b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102176b0 */
+#define XI_TYPED
 #include "FaqWndMainW_OnInitialUpdatePrimitive_102176b0.h"
 #include "NetCellFont_PlaceCursorObject_10118530.h"
 
-uint32_t FaqWndMainW_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t FaqWndMainW_OnInitialUpdatePrimitive(struct o_102176b0_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-uint32_t t1;
-    uint32_t t2;
-
-    xi_st8(self + (704), (uint8_t)(1u));
-    t1 = NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x64u, 0xffffffffu, in_edx, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t t1;
+    uintptr_t t2;
+    self->f_2c0 = (uint8_t)1u;
+    t1 = (XI_AT(-12) NetCellFont_PlaceCursorObject((struct o_10118530_0 *)self->a_0[0].f_8, 0x64u, 0xffffffffu, in_edx, &pnx_callee_eax, &reg_ecx, out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
-    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FaqWndMainW_OnInitialUpdatePrimitive(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) FaqWndMainW_OnInitialUpdatePrimitive((struct o_102176b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

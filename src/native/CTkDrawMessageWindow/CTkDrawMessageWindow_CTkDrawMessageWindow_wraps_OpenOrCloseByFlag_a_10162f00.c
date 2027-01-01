@@ -5,17 +5,17 @@
 
 void CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
+
     *out_eax = (XI_GLOBAL(uint32_t, 0x1062193cu));
     t1 = (XI_GLOBAL(uint32_t, 0x1062193cu));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = CTkDrawMessageWindow_fn_10162f30(0u, t1, arg1, in_ebx, in_edx, in_ebx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    { pnx_callee_eax = (*out_eax); t2 = CTkDrawMessageWindow_fn_10162f30(0u, t1, arg1, reg_ebx, in_edx, reg_ebx, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx); }
     t3 = (*out_edx);
-    CTkDrawMessageWindow_fn_10162f30(0u, (XI_GLOBAL(uint32_t, 0x10621940u)), arg1, in_ebx, t3, in_ebx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    { pnx_callee_eax = (*out_eax); CTkDrawMessageWindow_fn_10162f30(0u, (XI_GLOBAL(uint32_t, 0x10621940u)), arg1, reg_ebx, t3, reg_ebx, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx); }
     return;
 }

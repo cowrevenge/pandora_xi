@@ -6,9 +6,8 @@ uintptr_t cpu_do_malloc_wrapper_inner_step_b(uint32_t arg4, uint16_t *arg1, uint
 {
     XI_ENTER
     *arg1 = (uint16_t)0u;
-    XI_CALL_AT(0, (uintptr_t)g_10329144, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)arg2, (uintptr_t)arg4, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0xffffffffu, (uintptr_t)arg1, (uintptr_t)arg3);
+    XI_CALL_AT(-4, (uintptr_t)g_10329144, 0x12u, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0u, 6u, (uintptr_t)arg4, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0xffffffffu, (uintptr_t)arg1, (uintptr_t)arg3);
     return (uintptr_t)arg1;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

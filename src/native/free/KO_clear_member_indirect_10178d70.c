@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "KO_clear_member_indirect_10178d70.h"
 
-void KO_clear_member_indirect(struct o_10178d70_0 *param_1)
+void KO_clear_member_indirect(struct o_100ae3f0_v379 *param_1)
 {
     param_1->f_150 = 0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KO_clear_member_indirect(a0) KO_clear_member_indirect((struct o_10178d70_0 *)(uintptr_t)(a0))
+#define KO_clear_member_indirect(a0) KO_clear_member_indirect((struct o_100ae3f0_v379 *)(uintptr_t)(a0))

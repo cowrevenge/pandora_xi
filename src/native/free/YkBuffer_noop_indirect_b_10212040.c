@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkBuffer_noop_indirect_b_10212040.h"
 
-void YkBuffer_noop_indirect_b(void)
+uint32_t YkBuffer_noop_indirect_b(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

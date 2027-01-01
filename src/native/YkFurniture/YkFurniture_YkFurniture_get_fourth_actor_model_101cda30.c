@@ -1,16 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cda30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cda30 */
+#define XI_TYPED
 #include "YkFurniture_YkFurniture_get_fourth_actor_model_101cda30.h"
 
-void YkFurniture_YkFurniture_get_fourth_actor_model(uint32_t param_1, uint32_t *out_eax)
+void YkFurniture_YkFurniture_get_fourth_actor_model(struct o_1014f2b0_v46 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((xi_ld16(XI_PTR(unsigned char *, param_1) + (90)) == 0) || (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (90))))) == 0)) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (90)))))) + (160))); return;
-/* COW_LIFTED END */
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
+    uintptr_t eax;
+    if (param_1->f_5a == 0u)
+    {
+        goto L_101cda50;
+    }
+    eax = ((uint32_t)in_eax & 0xffff0000u) | param_1->f_5a;
+    if (g_10480af0.a_0[(uint16_t)((uint32_t)eax)] == 0)
+    {
+        goto L_101cda50;
+    }
+    eax = g_10480af0.a_0[(uint16_t)((uint32_t)eax)];
+    {
+        *out_eax = ((struct o_10077cf0_v12 *)eax)->f_a0;
+        return;
+    }
+L_101cda50:;
+    {
+        *out_eax = 0u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkFurniture_YkFurniture_get_fourth_actor_model(a0, a1) YkFurniture_YkFurniture_get_fourth_actor_model((struct o_1014f2b0_v46 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

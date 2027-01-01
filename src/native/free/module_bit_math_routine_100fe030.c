@@ -11,11 +11,11 @@ uint32_t module_bit_math_routine(uint32_t arg3, uint32_t in_eax, uint32_t in_ebx
     uintptr_t edi;
     uint32_t edx;
     uint32_t esi;
-    struct x_menu_conf1 *t1;
+    uintptr_t t1;
     struct x_menu_conf1 *t2;
-    t1 = ((struct x_menu_conf1 *)arg_0x4);
+    t1 = arg_0x4;
     t2 = ((struct x_menu_conf1 *)arg_0x8);
-    arg_0x4 = 0u;
+    arg_0x4 = ((uint32_t)arg_0x4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)0u)) << 0);
     if (((uint16_t)arg3) == 0u)
     {
         eax = in_eax & 0xffffff00u;
@@ -26,7 +26,7 @@ uint32_t module_bit_math_routine(uint32_t arg3, uint32_t in_eax, uint32_t in_ebx
     }
     else
     {
-        ebp = (uintptr_t)t1;
+        ebp = t1;
         edi = (uintptr_t)t2;
         eax = in_eax & 0xffffff00u;
         ecx = 0u;
@@ -50,7 +50,7 @@ uint32_t module_bit_math_routine(uint32_t arg3, uint32_t in_eax, uint32_t in_ebx
         }
         eax = (eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) - 0x2fu));
     L_100fe08d:;
-        arg_0x4 = (uint32_t)((uint8_t)eax);
+        arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 0))) | (((uint32_t)((uint8_t)((uint8_t)eax))) << 0);
         if (((uint8_t)eax) == 0u)
         {
             goto L_100fe0d7;
@@ -71,7 +71,7 @@ uint32_t module_bit_math_routine(uint32_t arg3, uint32_t in_eax, uint32_t in_ebx
         }
         ecx = 6u;
     L_100fe0ac:;
-        arg_0x8 = (uint32_t)(ecx + 0xffffu);
+        arg_0x8 = ecx + 0xffffu;
         if (((uint8_t)(((uint8_t)ebx) + 1u)) < 8u)
         {
             edx = (edx & 0xffffff00u) | ((uint8_t)((((uint8_t)edx) * 2u) | ((uint32_t)((((ecx + 0xffffu) & 0x1fu) != 0u) ? ((uint8_t)eax) >> ((ecx + 0xffffu) & 0x1fu) : (uint8_t)eax) & 1u)));
@@ -106,7 +106,7 @@ L_100fe0e1:;
     {
         goto L_100fe117;
     }
-    arg_0x8 = (uint32_t)(ecx + 0xffffu);
+    arg_0x8 = ecx + 0xffffu;
     if (((uint8_t)(((uint8_t)ebx) + 1u)) < 8u)
     {
         eax = (eax & 0xffffff00u) | (((((ecx + 0xffffu) & 0x1fu) != 0u) ? (0u >> ((ecx + 0xffffu) & 0x1fu)) : 0u) & 1u);
@@ -156,7 +156,7 @@ L_100fe117:;
     *out_edx = edx;
     return (-(0u < ((uint8_t)ebx))) + 1u;
 L_100fe057:;
-    eax = (eax & 0xffffff00u) | ((uint32_t)arg_0x4);
+    eax = (eax & 0xffffff00u) | ((uint8_t)((uint32_t)arg_0x4));
     ecx = (uint32_t)arg_0x8;
     goto L_100fe05f;
 L_100fe073:;
@@ -184,7 +184,7 @@ L_100fe07f:;
 L_100fe08b:;
     eax = eax & 0xffffff00u;
     goto L_100fe08d;
-    return eax;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

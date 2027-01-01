@@ -1,20 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001ac30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001ac30 */
+#define XI_TYPED
 #include "KzMotionQueList_dtor_1001ac30.h"
 #include "KzMotionQueList_DeleteAll_1001b140.h"
 
-void KzMotionQueList_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t KzMotionQueList_dtor(struct o_1001ac30_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032a210u);
-;
-    pnx_tail_1001b140_1001ac30((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
-    return;
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_edi = 0u;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    param_1->f_0 = (uintptr_t)c_1032a210;
+    {
+        pnx_callee_edi = reg_edi;
+        *out_edx = in_edx;
+        return (XI_AT(0) KzMotionQueList_DeleteAll((struct o_1001b140_0 *)param_1, (struct o_100141c0_0 *)in_eax, reg_esi, out_ecx, &pnx_callee_edi, out_edx));
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzMotionQueList_dtor(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) KzMotionQueList_dtor((struct o_1001ac30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

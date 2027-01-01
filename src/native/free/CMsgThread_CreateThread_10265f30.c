@@ -6,9 +6,9 @@ uintptr_t CMsgThread_CreateThread(uint32_t pnx_entry, struct o_10265f30_1 *self,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -24,21 +24,20 @@ uintptr_t CMsgThread_CreateThread(uint32_t pnx_entry, struct o_10265f30_1 *self,
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10265f4b;
         case 2:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10265f4d;
         default:
             break;
     }
-E_10265f30:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = XI_CALL_AT(-4, (uintptr_t)g_103291d0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0x7fffffffu, (uintptr_t)0u);
@@ -67,7 +66,6 @@ E_10265f4d:;
     *out_esi = in_esi;
     *out_edx = t5;
     return t4 != 0;
-    return eax;
 }
 
 #undef l_4

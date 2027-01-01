@@ -14,17 +14,17 @@
 extern void FsKeyboardConfigMenuInterface__getIcon(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsKeyboardConfigMenuInterface__getIcon(sp, ...) (FsKeyboardConfigMenuInterface__getIcon)(__VA_ARGS__)
 #endif
-uint32_t FsConfig_do__getIcon(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t FsConfig_do__getIcon(uint32_t arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     if ((arg1 - 0x1bu) > 0xb1u)
     {
@@ -397,7 +397,7 @@ uint32_t FsConfig_do__getIcon(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uin
     }
     return 0;
 L_101965ee:;
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     (FsKeyboardConfigMenuInterface__getIcon(-20, (uintptr_t)(&g_10379b50), 0xeu, arg1, arg2, (uintptr_t)(&g_10379b50), 0xeu, arg1, arg2, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
@@ -405,11 +405,11 @@ L_101965ee:;
 L_10196609:;
     *out_edx = arg2;
     (FsKeyboardConfigMenuInterface__getIcon(-20, (uintptr_t)(&g_10379c30), 0xeu, arg1, arg2, (uintptr_t)(&g_10379c30), 0xeu, arg1, arg2, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     *out_edx = t4;
     return 1u;
 L_10196624:;
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     (FsKeyboardConfigMenuInterface__getIcon(-20, (uintptr_t)(&g_10379d10), 0xeu, arg1, arg2, (uintptr_t)(&g_10379d10), 0xeu, arg1, arg2, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
@@ -417,7 +417,7 @@ L_10196624:;
 L_1019663f:;
     *out_edx = arg2;
     (FsKeyboardConfigMenuInterface__getIcon(-20, (uintptr_t)(&g_10379df0), 0xeu, arg1, arg2, (uintptr_t)(&g_10379df0), 0xeu, arg1, arg2, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     edx = t2;
 L_10196654:;
     *out_edx = edx;
@@ -428,4 +428,4 @@ L_10196654:;
 #undef FsKeyboardConfigMenuInterface__getIcon
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsConfig_do__getIcon(a0, a1, a2, a3, a4) (XI_SP(a3) FsConfig_do__getIcon((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define FsConfig_do__getIcon(a0, a1, a2, a3, a4) (XI_SP(a3) FsConfig_do__getIcon((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1022e710 */
 #define XI_TYPED
 #include "MenuPanelsSubC_OnKeyDown_step_OnKeyDown_1022e710.h"
+#include "CTkMouse_fn_10037b30_10037b30.h"
 #include "KaListBox_SetCursor_10221b90.h"
 #include "MenuPanelsSubC_OnDrawPrimitive_shared_step_1022df70.h"
 
-/* not converted yet: CTkMouse_fn_10037b30 */
-#ifdef XI_JUDGE32
-#include "CTkMouse_fn_10037b30_10037b30.h"
-#ifdef XI_STACK
-#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t CTkMouse_fn_10037b30(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define CTkMouse_fn_10037b30(sp, ...) (CTkMouse_fn_10037b30)(__VA_ARGS__)
-#endif
 /* not converted yet: KaListBox_OnKeyDown */
 #ifdef XI_JUDGE32
 #include "KaListBox_OnKeyDown_10222150.h"
@@ -32,18 +21,19 @@ void MenuPanelsSubC_OnKeyDown_step_OnKeyDown(uint32_t pnx_entry, struct o_1022e7
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx = (*out_edx);
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t2;
@@ -62,10 +52,10 @@ void MenuPanelsSubC_OnKeyDown_step_OnKeyDown(uint32_t pnx_entry, struct o_1022e7
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1022e73c;
         case 2:
             eax = (*out_eax);
@@ -73,10 +63,10 @@ void MenuPanelsSubC_OnKeyDown_step_OnKeyDown(uint32_t pnx_entry, struct o_1022e7
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1022e740;
         case 3:
             eax = (*out_eax);
@@ -84,10 +74,10 @@ void MenuPanelsSubC_OnKeyDown_step_OnKeyDown(uint32_t pnx_entry, struct o_1022e7
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1022e749;
         case 4:
             eax = (*out_eax);
@@ -95,10 +85,10 @@ void MenuPanelsSubC_OnKeyDown_step_OnKeyDown(uint32_t pnx_entry, struct o_1022e7
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1022e74e;
         case 5:
             eax = (*out_eax);
@@ -106,22 +96,24 @@ void MenuPanelsSubC_OnKeyDown_step_OnKeyDown(uint32_t pnx_entry, struct o_1022e7
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1022e753;
         default:
             break;
     }
-E_1022e710:;
-    t1 = self->a_10_80[0].f_20;
-    self->f_5c_1 = (uint8_t)(self->f_5c_1 | 8u);
+    t1 = self->f_30;
+    self->f_5c = (uint8_t)(self->f_5c | 8u);
     *out_eax = arg2;
-    t2 = (KaListBox_OnKeyDown(-20, (uintptr_t)self, arg1, arg2, edx, out_eax, out_ecx, out_edx), (*out_eax));
-    t3 = self->a_10_80[0].f_20;
+    t2 = (KaListBox_OnKeyDown(-20, (uintptr_t)self, arg1, arg2, (*out_edx), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t3 = self->f_30;
     *out_edx = t3;
-    t4 = (MenuPanelsSubC_OnDrawPrimitive_shared_step((struct o_1022a7d0_0 *)self, t3, out_eax), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t4 = (MenuPanelsSubC_OnDrawPrimitive_shared_step((struct o_1022a7d0_0 *)self, t3, &pnx_callee_eax), pnx_callee_eax);
+    }
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (((int32_t)t4) < (-2))
@@ -143,7 +135,7 @@ E_1022e710:;
         E_1022e740:;
             *out_eax = eax;
             *out_edx = (uint32_t)edx + 1u;
-            t7 = (XI_AT(-16) KaListBox_SetCursor((struct o_10221b90_0 *)self, (uint32_t)edx + 1u, eax, edx, out_eax, out_edx));
+            t7 = (XI_AT(-16) KaListBox_SetCursor((struct o_10221b90_0 *)self, (uint32_t)edx + 1u, (*out_eax), (*out_edx), &pnx_callee_eax, out_edx));
             t8 = (*out_ecx);
             t9 = (*out_edx);
             eax = t7;
@@ -152,23 +144,22 @@ E_1022e710:;
         }
     }
 E_1022e749:;
-    if (edi != self->a_10_80[0].f_20)
+    if (edi != self->f_30)
     {
     E_1022e74e:;
         *out_edx = edx;
-        (CTkMouse_fn_10037b30(-12, ecx, edx, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx), 0u);
+        (XI_AT(-12) CTkMouse_fn_10037b30((void *)ecx, (*out_edx), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx));
         t10 = (*out_edx);
         edx = t10;
     }
 E_1022e753:;
-    self->f_5c_1 = (uint8_t)(self->f_5c_1 & 0xf7u);
+    self->f_5c = (uint8_t)(self->f_5c & 0xf7u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
     return;
 }
 
-#undef CTkMouse_fn_10037b30
 #undef KaListBox_OnKeyDown
 #undef l_4
 #undef l_8

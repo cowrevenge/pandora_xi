@@ -1,54 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10220de0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10220de0 */
+#define XI_TYPED
 #include "KaHelpMes_fn_10220de0_10220de0.h"
 
-uint32_t KaHelpMes_fn_10220de0(struct KaHelpMes *self, uint32_t arg1, uint32_t arg2)
+uint32_t KaHelpMes_fn_10220de0(struct o_10220de0_0 *self, uintptr_t **arg1, struct o_10220de0_2 *arg2)
 {
-uint32_t eax = 0u;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
-
-    self->field_0x4 = (uint32_t)(arg2);
-;
-    self->field_0x0 = (uint32_t)(arg1);
-;
-    self->field_0x14 = (uint32_t)(0x80808080u);
-;
-    self->field_0x8 = (uint32_t)(0xffffffffu);
-;
-    self->field_0xc = (uint32_t)(1u);
-;
-    self->field_0x10 = (uint16_t)(0u);
-;
-    self->field_0x12 = (uint16_t)(0u);
-;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) >= 0)
+    self->f_4 = (uintptr_t)arg2;
+    self->f_0 = (uintptr_t)arg1;
+    self->f_14 = 0x80808080u;
+    self->f_8 = 0xffffffffu;
+    self->f_c = 1u;
+    self->f_10 = (uint16_t)0u;
+    self->f_12 = (uint16_t)0u;
+    if (((int32_t)arg2->f_0) >= 0)
     {
-        eax = arg2;
-        esi = arg2;
-L_10220e19: ;
-        if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) + xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 4u)) != 0u)
+        eax = (uintptr_t)arg2;
+        esi = (uintptr_t)arg2;
+    L_10220e19:;
+        if ((*arg1)[(int32_t)(*((uint32_t *)eax))] != 0)
         {
-            edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) + xi_ld32(XI_PTR(unsigned char *, eax) + (0)) * 4u));
-            eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-            if ((int16_t)(uintptr_t)(self->field_0x10) < (int32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, edx) + (34)) - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, edx) + (32))))
+            edx = (*arg1)[(int32_t)(*((uint32_t *)eax))];
+            eax = *((uint32_t *)eax);
+            if (((int16_t)self->f_10) < ((int32_t)(((uint32_t)((int16_t)((struct o_10220de0_v10 *)edx)->f_22)) - ((uint32_t)((int16_t)((struct o_10220de0_v10 *)edx)->f_20)))))
             {
-                eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edx) + (34));
-                edx = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edx) + (32));
-                self->field_0x10 = (uint16_t)((uint16_t)(eax - edx));
-;
+                eax = (((uint32_t)eax) & 0xffff0000u) | ((struct o_10220de0_v10 *)edx)->f_22;
+                edx = ((uint32_t)edx & 0xffff0000u) | ((struct o_10220de0_v10 *)edx)->f_20;
+                self->f_10 = (uint16_t)((uint16_t)(((uint32_t)eax) - ((uint32_t)edx)));
             }
         }
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (8)) >= 0)
+        if (((int32_t)((struct o_10220de0_v18 *)esi)[1].f_0) >= 0)
         {
-            eax = esi + 8u;
-            esi = esi + 8u;
+            eax = (uintptr_t)((((struct o_10220de0_v18 *)esi) + (1)));
+            esi = (uintptr_t)((((struct o_10220de0_v18 *)esi) + (1)));
             goto L_10220e19;
         }
     }
-    t1 = (self->field_0x10);
-    self->field_0x10 = (uint16_t)((uint16_t)(uint32_t)((int32_t)((uint32_t)(int16_t)t1 - (uint32_t)((int32_t)(uint32_t)(int16_t)t1 >> 0x1fu)) >> 1u));
-;
-    return (uint32_t)((uint32_t)((int32_t)((uint32_t)(int16_t)t1 - (uint32_t)((int32_t)(uint32_t)(int16_t)t1 >> 0x1fu)) >> 1u));
+    t1 = self->f_10;
+    self->f_10 = (uint16_t)((uint16_t)((uint32_t)(((int32_t)(((uint32_t)((int16_t)t1)) - ((uint32_t)(((int32_t)((uint32_t)((int16_t)t1))) >> 0x1fu)))) >> 1u)));
+    return (uint32_t)(((int32_t)(((uint32_t)((int16_t)t1)) - ((uint32_t)(((int32_t)((uint32_t)((int16_t)t1))) >> 0x1fu)))) >> 1u);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaHelpMes_fn_10220de0(a0, a1, a2) KaHelpMes_fn_10220de0((struct o_10220de0_0 *)(uintptr_t)(a0), (uintptr_t **)(uintptr_t)(a1), (struct o_10220de0_2 *)(uintptr_t)(a2))

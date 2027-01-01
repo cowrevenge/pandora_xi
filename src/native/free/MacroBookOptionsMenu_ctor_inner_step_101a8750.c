@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "MacroBookOptionsMenu_ctor_inner_step_101a8750.h"
 
-void MacroBookOptionsMenu_ctor_inner_step(struct o_1001b4e0_0 *param_1, uintptr_t param_2)
+uintptr_t MacroBookOptionsMenu_ctor_inner_step(struct o_1001b4e0_0 *param_1, uintptr_t param_2)
 {
     param_1->f_4 = param_2;
     param_1->f_0 = (uintptr_t)c_10337580;
-    return;
+    return (uintptr_t)param_1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MacroBookOptionsMenu_ctor_inner_step(a0, a1) MacroBookOptionsMenu_ctor_inner_step((struct o_1001b4e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define MacroBookOptionsMenu_ctor_inner_step(a0, a1) ((uint32_t)(uintptr_t)MacroBookOptionsMenu_ctor_inner_step((struct o_1001b4e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

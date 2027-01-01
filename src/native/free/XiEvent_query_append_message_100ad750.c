@@ -18,7 +18,7 @@
 extern uintptr_t XiEvent_Init(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiEvent_Init(sp, ...) (XiEvent_Init)(__VA_ARGS__)
 #endif
-uintptr_t XiEvent_query_append_message(void *self, struct o_10018a50_v5 *arg1, uintptr_t *arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t machine_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiEvent_query_append_message(void *self, struct o_10001e70_v187 *arg1, struct o_100ad5e0_1 *arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t machine_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -26,12 +26,12 @@ uintptr_t XiEvent_query_append_message(void *self, struct o_10018a50_v5 *arg1, u
     uintptr_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10093720_v41 *t1;
+    struct o_10093720_v43 *t1;
     uint32_t t10;
-    struct o_100ad5e0_v28 *t11;
+    struct o_100ad5e0_v15 *t11;
     uint32_t t12;
     struct o_100ad5e0_v32 *t13;
-    uint32_t t14;
+    uintptr_t t14;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
@@ -40,7 +40,7 @@ uintptr_t XiEvent_query_append_message(void *self, struct o_10018a50_v5 *arg1, u
     uintptr_t t7;
     uintptr_t t8;
     uint32_t t9;
-    t1 = ((XI_AT(-4) XiAtelMess_XiAtelMess_list_singleton(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_10093720_v41 *)pnx_callee_eax));
+    t1 = ((XI_AT(-4) XiAtelMess_XiAtelMess_list_singleton(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_10093720_v43 *)pnx_callee_eax));
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (XiAtelMess_list_has_tail((struct o_100c3200_0 *)t1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
@@ -65,14 +65,14 @@ uintptr_t XiEvent_query_append_message(void *self, struct o_10018a50_v5 *arg1, u
             edx = t8;
             t9 = ((uint32_t)ecx & 0xffff0000u) | g_104855aa;
             t10 = ((uint32_t)edx & 0xffff0000u) | g_10482f40.f_0_2;
-            t11 = ((struct o_100ad5e0_v28 *)XiEvent_Init(-32, (uintptr_t)((struct o_100ad5e0_v15 *)eax), t9, 0u, 0u, 0u, (uintptr_t)arg1, 0u, t10, 0u, out_ecx, out_edx));
+            t11 = ((struct o_100ad5e0_v15 *)XiEvent_Init(-32, (uintptr_t)((struct o_100ad5e0_v15 *)eax), t9, 0u, 0u, 0u, (uintptr_t)arg1, 0u, t10, 0u, out_ecx, out_edx));
             t12 = (uint32_t)(*out_ecx);
             eax = (uintptr_t)t11;
             ecx = t12;
         }
         t13 = ((XI_AT(-28) XiAtelMess_XiAtelMess_list_singleton(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_100ad5e0_v32 *)pnx_callee_eax));
-        t14 = (uint32_t)(*out_edx);
-        (XI_AT(-28) XiAtelMess_fn_100c3300((struct o_100c3300_0 *)t13, 1u, 0u, 0u, (struct o_100783c0_15 *)(&g_103d3c84), arg2, 0u, 0u, edx, 0u, (uintptr_t)((struct o_100ad5e0_v28 *)eax), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+        t14 = (*out_edx);
+        (XI_AT(-28) XiAtelMess_fn_100c3300((struct o_100c3300_0 *)t13, 1u, 0u, 0u, (struct o_10078260_15 *)(&g_103d3c84), arg2, 0u, 0u, edx, 0u, (uintptr_t)((struct o_100ad5e0_v41 *)eax), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
     }
     return eax;
 }
@@ -80,4 +80,4 @@ uintptr_t XiEvent_query_append_message(void *self, struct o_10018a50_v5 *arg1, u
 #undef XiEvent_Init
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_query_append_message(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) XiEvent_query_append_message((void *)(uintptr_t)(a0), (struct o_10018a50_v5 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define XiEvent_query_append_message(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) XiEvent_query_append_message((void *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (struct o_100ad5e0_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

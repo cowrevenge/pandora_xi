@@ -1,14 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e72c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e72c0 */
+#define XI_TYPED
 #include "friend_global_state_small_a_100e72c0.h"
 
-uint32_t friend_global_state_small_a(uint32_t arg1)
+uintptr_t friend_global_state_small_a(uint32_t arg1)
 {
-uint32_t t1;
-
-    xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (672), (uint16_t)((uint16_t)arg1));
-    t1 = (XI_GLOBAL(uint32_t, 0x104df770u));
-    xi_st8(XI_PTR(unsigned char *, t1) + (452), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t1) + (452)) | 2u));
+    uintptr_t t1;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_2a0 = (uint16_t)((uint16_t)arg1);
+    t1 = g_104df770;
+    ((struct o_100e19a0_v0 *)t1)->f_1c4 = (uint8_t)(((struct o_100e19a0_v0 *)t1)->f_1c4 | 2u);
     return t1;
-    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define friend_global_state_small_a(a0) ((uint32_t)(uintptr_t)friend_global_state_small_a((a0)))

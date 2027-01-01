@@ -9,11 +9,11 @@ void CBaseList_AddHead(uint32_t pnx_entry, struct o_10269e30_0 *self, struct o_1
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax = (uintptr_t)((struct o_10269320_v237 *)(*out_eax));
@@ -30,75 +30,75 @@ void CBaseList_AddHead(uint32_t pnx_entry, struct o_10269e30_0 *self, struct o_1
             eax = (uintptr_t)((struct o_10269320_v237 *)(*out_eax));
             self = ((struct o_10269e30_0 *)(*out_ecx));
             in_edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10269f1c;
         case 2:
             self = ((struct o_10269e30_0 *)(*out_ecx));
             in_edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10269f2b;
         case 3:
             ecx = (uintptr_t)((struct o_10269e30_0 *)(*out_ecx));
             in_edx = (*out_edx);
             self = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10269f2f;
         case 4:
             eax = (uintptr_t)((struct o_10269320_v237 *)(*out_eax));
             self = ((struct o_10269e30_0 *)(*out_ecx));
             in_edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10269f40;
         case 5:
             eax = (uintptr_t)((struct o_10269320_v237 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10269e30_0 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10269f47;
         case 6:
             eax = (uintptr_t)((struct o_10269320_v237 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10269e30_0 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10269f58;
         case 7:
             eax = (uintptr_t)((struct o_10269320_v237 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10269e30_0 *)(*out_ecx));
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10269f66;
         case 8:
             eax = (uintptr_t)((struct o_10269320_v237 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10269e30_0 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10269f6b;
         default:
             break;
@@ -109,7 +109,7 @@ E_10269f10:;
         goto L_10269f2b;
     }
 E_10269f1c:;
-    *out_eax = (uintptr_t)((XI_AT(-16) CBaseList_AddTailI(0u, (struct o_10269cb0_1 *)self, (uintptr_t)arg2, edx, in_esi, (struct o_10269cb0_1 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), ((struct o_10269b20_v4 *)(*out_eax)));
+    *out_eax = (uintptr_t)((XI_AT(-16) CBaseList_AddTailI(0u, (struct o_10269cb0_1 *)self, (uintptr_t)arg2, edx, in_esi, (struct o_10269cb0_1 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), ((struct o_10269320_v237 *)(*out_eax)));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;
@@ -120,7 +120,7 @@ E_10269f2b:;
         goto L_10269f40;
     }
 E_10269f2f:;
-    *out_eax = (uintptr_t)((struct o_10269b20_v4 *)(XI_AT(-16) CBaseList_AddHeadI((struct o_10269d20_0 *)self, arg2, (struct o_10269d20_2 *)eax, edx)));
+    *out_eax = (uintptr_t)(XI_AT(-16) CBaseList_AddHeadI((struct o_10269d20_0 *)self, arg2, (struct o_10269320_v237 *)eax, edx));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;

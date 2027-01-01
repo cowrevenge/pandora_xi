@@ -7,9 +7,7 @@
 uint32_t YmSchedulerTask_IsCasterKindOf(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -20,9 +18,9 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
+
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, (uint32_t)(uintptr_t)(self) + 0x34u), (*out_edx), (pnx_sp0_src - 0xcu), out_edx);
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -31,15 +29,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     edx = t2;
     esi = t1;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = CYyObject_IsKindOf(XI_CAST(unsigned char *, esi), 0x1032f910u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = CYyObject_IsKindOf(XI_CAST(unsigned char *, esi), 0x1032f910u, edx, &pnx_callee_eax, out_edx);
     t4 = (*out_edx);
     if ((uint8_t)t3 == 0u) goto L_100627b3;
     edx = t4;
 L_10062792: ;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, esi + 0xc4u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, esi + 0xc4u), (*out_edx), (pnx_sp0_src - 0xcu), out_edx);
     t6 = (*out_edx);
     if (t5 == 0u)
     {
@@ -49,8 +45,7 @@ L_10062792: ;
     }
     edx = t6;
     esi = t5;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = CYyObject_IsKindOf(XI_CAST(unsigned char *, esi), 0x1032f910u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = CYyObject_IsKindOf(XI_CAST(unsigned char *, esi), 0x1032f910u, edx, &pnx_callee_eax, out_edx);
     t8 = (*out_edx);
     if ((uint8_t)t7 != 0u)
     {
@@ -60,8 +55,6 @@ L_10062792: ;
 L_100627b3: ;
     return esi;
 L_100627b8: ;
-    pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = edx;
-    return (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
-    return eax;
+    return YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0x0u), out_edx);
 }

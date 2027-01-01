@@ -1,26 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e7360.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e7360 */
+#define XI_TYPED
 #include "friend_global_state_small_d_100e7360.h"
 
-uint32_t friend_global_state_small_d(uint32_t param_1, uint32_t *out_ecx)
+uintptr_t friend_global_state_small_d(uint32_t param_1, uintptr_t *out_ecx)
 {
-uint32_t eax = (XI_GLOBAL(uint32_t, 0x104DF770u));
-
-    /* mov cl, byte ptr [esp + 4] */
-    *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | (uint8_t)param_1;
-
-    /* mov byte ptr [eax + 0x295], cl */
-    xi_st8(XI_PTR(unsigned char *, eax) + (661), (uint8_t)((uint8_t)param_1));
-
-    /* mov eax, dword ptr [0x104df770] */
-    eax = (XI_GLOBAL(uint32_t, 0x104DF770u));
-
-    /* or byte ptr [eax + 0x1c4], 0x20 */
-    {
-        const uint32_t addr = eax + 0x1C4u;
-        xi_st8(XI_PTR(unsigned char *, addr) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, addr) + (0)) | 0x20u)));
-    }
-
-    return eax;
-    return eax;
+    uint32_t t1;
+    uintptr_t t2;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_295 = (uint8_t)((uint8_t)param_1);
+    t1 = ((struct o_100e19a0_v0 *)g_104df770)->f_1c4;
+    t2 = g_104df770;
+    ((struct o_100e19a0_v0 *)t2)->f_1c4 = (uint8_t)((uint8_t)(t1 | 0x20u));
+    return t2;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define friend_global_state_small_d(a0, a1) ((uint32_t)(uintptr_t)friend_global_state_small_d((a0), (uintptr_t *)(uintptr_t)(a1)))

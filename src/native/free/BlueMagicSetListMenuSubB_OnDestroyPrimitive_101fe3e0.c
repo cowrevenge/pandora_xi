@@ -17,7 +17,7 @@ extern uintptr_t NetCellFont_AddEntry(uintptr_t, uintptr_t, uintptr_t, uintptr_t
 void BlueMagicSetListMenuSubB_OnDestroyPrimitive(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    (NetCellFont_AddEntry(-8, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_edx), 0u);
+    (((uint32_t)NetCellFont_AddEntry(-8, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_edx)), 0u);
     return;
 }
 

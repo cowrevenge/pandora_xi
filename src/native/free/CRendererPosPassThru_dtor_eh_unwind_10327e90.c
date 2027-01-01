@@ -19,8 +19,7 @@ uint32_t CRendererPosPassThru_dtor_eh_unwind(uintptr_t *in_ebp, uint32_t in_edx,
         t1 = in_ebp[-4];
         in_ebp[-1] = t1;
     }
-    return ((XI_AT(0) CBaseObject_dtor_from_outer_ptr(in_ebp[-1])), (uint32_t)(*out_eax));
-    return eax;
+    return (XI_AT(0) CBaseObject_dtor_from_outer_ptr((struct o_101a2660_0 *)in_ebp[-1], in_edx));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

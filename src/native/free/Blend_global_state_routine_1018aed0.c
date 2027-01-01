@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "Blend_global_state_routine_1018aed0.h"
 
-void Blend_global_state_routine(void)
+uint32_t Blend_global_state_routine(void)
 {
     uint32_t t1;
     uint32_t t2;
     t1 = g_1065ca58.f_0;
-    *((uint32_t *)&g_1065ca58.p_1c) = 0x3f800000u;
+    *(&g_1065ca58.a_1c[0]) = 0x3f800000u;
     *((uint32_t *)&g_1065ca58.p_3c) = 0x3f800000u;
     t2 = (t1 & 0xffffff00u) | (t1 & 0xf8u);
     g_1065ca58.f_0 = t2;
@@ -29,8 +29,8 @@ void Blend_global_state_routine(void)
     *((uint8_t *)&g_1065ca58.p_19) = (uint8_t)0u;
     *((uint8_t *)&g_1065ca58.p_1a) = (uint8_t)0u;
     *((uint8_t *)&g_1065ca58.p_1b) = (uint8_t)0u;
-    *((uint32_t *)&g_1065ca58.p_20) = 0u;
-    *((uint32_t *)&g_1065ca58.p_24) = 0u;
+    *(&g_1065ca58.a_1c[1]) = 0u;
+    *(&g_1065ca58.a_1c[2]) = 0u;
     *((uint8_t *)&g_1065ca58.p_2c) = (uint8_t)0u;
     *((uint8_t *)&g_1065ca58.p_2d) = (uint8_t)0u;
     *((uint8_t *)&g_1065ca58.p_2e) = (uint8_t)0u;
@@ -65,5 +65,5 @@ void Blend_global_state_routine(void)
     g_1065cabb = (uint8_t)0u;
     g_1065cabc = 0u;
     g_1065cac0 = 0u;
-    return;
+    return 0u;
 }

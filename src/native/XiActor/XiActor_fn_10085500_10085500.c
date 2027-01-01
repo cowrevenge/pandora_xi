@@ -4,7 +4,7 @@
 
 void XiActor_fn_10085500(struct o_10085500_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)param_1->a_34[21] >> 3) & 1)));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)param_1->f_88 >> 3) & 1)));
     return;
 }
 

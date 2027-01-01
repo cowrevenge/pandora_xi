@@ -4,7 +4,7 @@
 
 uint32_t FsCandidate_ctor(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax = 0u;
+    uint32_t eax;
     uint32_t edx;
 
     if ((int32_t)(arg2 - 1u) < 0)
@@ -23,9 +23,9 @@ L_101b7e6f: ;
         eax = eax - 1u;
         goto L_101b7e5f;
     }
-    xi_st8(XI_PTR(unsigned char *, arg1) + (0), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, arg1), (uint8_t)(0u));
     *out_edx = (in_edx & 0xffffff00u) | 0x7fu;
-    return (uint32_t)(eax);
+    return 0u;
 L_101b7e7a: ;
     if ((int32_t)(eax + 1u) >= 0)
     {
@@ -39,5 +39,5 @@ L_101b7e7f: ;
 L_101b7e81: ;
     xi_st8(XI_PTR(unsigned char *, arg1 + eax), (uint8_t)(0u));
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }

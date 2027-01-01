@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "VBPool_Insert_1006b120.h"
 
-uint32_t VBPool_Insert(uintptr_t self, uintptr_t *arg1, uint32_t in_df)
+uint32_t VBPool_Insert(uintptr_t self, struct o_10002760_0 *arg1, uint32_t in_df)
 {
     XI_ENTER
     uint32_t eax;
@@ -11,7 +11,7 @@ uint32_t VBPool_Insert(uintptr_t self, uintptr_t *arg1, uint32_t in_df)
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_100030c0_v14 **t1;
+    struct o_100030c0_v5 **t1;
     uint32_t t2;
     uint32_t t3;
     eax = 0u;
@@ -56,7 +56,7 @@ L_1006b144:;
     ecx = 8u;
     while ((uint32_t)ecx)
     {
-        ((struct o_1006b120_v22 *)edi)->f_0 = *((uintptr_t *)esi);
+        ((struct o_1006b120_v22 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -71,7 +71,7 @@ L_1006b191:;
     ecx = 8u;
     while ((uint32_t)ecx)
     {
-        ((struct o_1006b120_v22 *)edi)->f_0 = *((uintptr_t *)esi);
+        ((struct o_1006b120_v22 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -87,4 +87,4 @@ L_1006b1c1:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VBPool_Insert(a0, a1, a2, a3) (XI_SP(a3) VBPool_Insert((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (a2)))
+#define VBPool_Insert(a0, a1, a2, a3) (XI_SP(a3) VBPool_Insert((uintptr_t)(uintptr_t)(a0), (struct o_10002760_0 *)(uintptr_t)(a1), (a2)))

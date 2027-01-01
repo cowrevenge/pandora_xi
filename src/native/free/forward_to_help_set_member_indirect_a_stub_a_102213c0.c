@@ -7,7 +7,7 @@ uint32_t forward_to_help_set_member_indirect_a_stub_a(struct o_102213c0_0 *self,
 {
     uintptr_t new_self = 0u;
     new_self = (uintptr_t)(&self->p_18);
-    return (help_set_member_indirect_a((struct o_100fe5c0_2 *)((struct o_10017d90_16 *)new_self), arg0), 0u);
+    return (help_set_member_indirect_a((struct o_100fe5c0_2 *)((struct o_10040220_v620 *)new_self), arg0), 0u);
     return 0u;
 }
 

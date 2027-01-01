@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsKeyboardConfigMenuInterfaceSubA_OnDestroy_1019c800.h"
 
-uint32_t FsKeyboardConfigMenuInterfaceSubA_OnDestroy(struct o_10049570_v163 *self, uint32_t field8, uint32_t stack_byte, uintptr_t *out_edx)
+uint32_t FsKeyboardConfigMenuInterfaceSubA_OnDestroy(struct o_10049570_v162 *self, uint32_t field8, uint32_t stack_byte, uintptr_t *out_edx)
 {
     if (field8 == 0u)
     {
@@ -18,4 +18,4 @@ uint32_t FsKeyboardConfigMenuInterfaceSubA_OnDestroy(struct o_10049570_v163 *sel
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsKeyboardConfigMenuInterfaceSubA_OnDestroy(a0, a1, a2, a3) FsKeyboardConfigMenuInterfaceSubA_OnDestroy((struct o_10049570_v163 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define FsKeyboardConfigMenuInterfaceSubA_OnDestroy(a0, a1, a2, a3) FsKeyboardConfigMenuInterfaceSubA_OnDestroy((struct o_10049570_v162 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))

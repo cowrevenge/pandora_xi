@@ -4,7 +4,7 @@
 #include "XiActor_GetHead_10085240.h"
 #include "XiActor_GetNext_10085270.h"
 
-uint32_t Actor_CountAll(uint32_t in_edx, uintptr_t *out_edx)
+uint32_t Actor_CountAll(uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t pnx_callee_eax = 0u;
@@ -48,4 +48,4 @@ L_10082c08:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Actor_CountAll(a0, a1, a2) Actor_CountAll((a0), (uintptr_t *)(uintptr_t)(a2))
+#define Actor_CountAll(a0, a1, a2) Actor_CountAll((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))

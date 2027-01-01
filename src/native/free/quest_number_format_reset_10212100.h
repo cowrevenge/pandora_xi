@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void quest_number_format_reset(struct o_10212100_0 *param_1);
+uint32_t quest_number_format_reset(struct o_10212100_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define quest_number_format_reset(a0) quest_number_format_reset((struct o_10212100_0 *)(uintptr_t)(a0))
 #endif

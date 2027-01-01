@@ -12,7 +12,7 @@ uintptr_t init_D3DXPlaneFromPoints(uint32_t edx, uint32_t arg_0x4, uint32_t arg_
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     (XI_AT(-8) D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
-    uintptr_t target = *(&g_103cc410.f_34);
+    uintptr_t target = *(&g_103cc410.a_4[12]);
     uint32_t a0 = arg_0x4;
     uint32_t a1 = arg_0x8;
     uint32_t a2 = arg_0xc;

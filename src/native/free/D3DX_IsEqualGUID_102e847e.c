@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_IsEqualGUID_102e847e.h"
 
-uint32_t D3DX_IsEqualGUID(struct o_10001e70_v183 *src, struct o_10001e70_v183 *dst, uint32_t eax, uint32_t edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t D3DX_IsEqualGUID(struct o_10001e70_v187 *src, struct o_10001e70_v187 *dst, uint32_t eax, uint32_t edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t esi = (uintptr_t)src;
     uintptr_t edi = (uintptr_t)dst;
@@ -29,4 +29,4 @@ uint32_t D3DX_IsEqualGUID(struct o_10001e70_v183 *src, struct o_10001e70_v183 *d
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_IsEqualGUID(a0, a1, a2, a3, a4, a5) D3DX_IsEqualGUID((struct o_10001e70_v183 *)(uintptr_t)(a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define D3DX_IsEqualGUID(a0, a1, a2, a3, a4, a5) D3DX_IsEqualGUID((struct o_10001e70_v187 *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

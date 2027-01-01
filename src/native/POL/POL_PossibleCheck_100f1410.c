@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f1410 */
 #define XI_TYPED
 #include "POL_PossibleCheck_100f1410.h"
-
-/* not converted yet: PolComBusyCheck */
-#ifdef XI_JUDGE32
 #include "PolComBusyCheck_100f13b0.h"
-#define PolComBusyCheck(a0, a1) (PolComBusyCheck)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void PolComBusyCheck(uintptr_t, uintptr_t *);
-#endif
+
 uint32_t POL_PossibleCheck(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
@@ -119,8 +113,6 @@ L_100f14d6:;
     return ((uint32_t)arg1 & 0xffffff00u) | ((uint8_t)arg1);
     return (uint32_t)eax;
 }
-
-#undef PolComBusyCheck
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define POL_PossibleCheck(a0, a1, a2, a3, a4, a5) POL_PossibleCheck((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

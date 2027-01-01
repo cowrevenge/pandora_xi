@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWindows_GetMapResourceId_101f85f0.h"
 
-uintptr_t YkWindows_GetMapResourceId(uintptr_t arg1)
+uint32_t YkWindows_GetMapResourceId(uintptr_t arg1)
 {
     uint32_t ecx;
     if ((((struct o_103821f4 *)&g_103821f0.p_4)->a_0[(int32_t)((uint32_t)arg1)].f_0 & 0xfu) == 0u)
@@ -30,4 +30,4 @@ L_101f8634:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWindows_GetMapResourceId(a0) ((uint32_t)(uintptr_t)YkWindows_GetMapResourceId((uintptr_t)(uintptr_t)(a0)))
+#define YkWindows_GetMapResourceId(a0) YkWindows_GetMapResourceId((uintptr_t)(uintptr_t)(a0))

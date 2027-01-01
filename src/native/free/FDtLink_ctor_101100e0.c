@@ -10,7 +10,7 @@ void FDtLink_ctor(struct o_101100e0_0 *param_1, uintptr_t param_2, uintptr_t *ou
     *out_eax = param_2;
     *out_esi = (uint32_t)(*out_ecx);
     (FDtObject_ctor((struct o_10112550_0 *)param_1, param_2, &pnx_callee_eax, &pnx_callee_ecx), 0u);
-    param_1->a_0[0].a_0[0].f_0 = (uintptr_t)c_10332ea0;
+    param_1->f_0 = (uintptr_t)c_10332ea0;
     param_1->f_c = 0;
     param_1->f_10 = 0;
     param_1->f_14 = 0;

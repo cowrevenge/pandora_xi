@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void Acter_ClearCurrentName(void);
+uint32_t Acter_ClearCurrentName(void);

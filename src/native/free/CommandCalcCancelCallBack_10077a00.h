@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CommandCalcCancelCallBack(uint32_t ecx, uintptr_t *out_eax);
+void CommandCalcCancelCallBack(uintptr_t ecx, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CommandCalcCancelCallBack(a0, a1) CommandCalcCancelCallBack((a0), (uintptr_t *)(uintptr_t)(a1))
+#define CommandCalcCancelCallBack(a0, a1) CommandCalcCancelCallBack((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

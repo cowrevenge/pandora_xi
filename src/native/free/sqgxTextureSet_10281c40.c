@@ -1,17 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10281c40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10281c40 */
+#define XI_TYPED
 #include "sqgxTextureSet_10281c40.h"
 
-void sqgxTextureSet(uint32_t arg1)
+uintptr_t sqgxTextureSet(uintptr_t arg1)
 {
-uint32_t eax;
-
-    if (arg1 != xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2840)) * 4u + 0x8b0u)))
+    uintptr_t eax;
+    if (arg1 == ((struct o_1024d2e0_v104 *)g_1099d200)->a_8b0[(int32_t)(((struct o_1024d2e0_v104 *)g_1099d200)->f_b18)])
     {
-        eax = (XI_GLOBAL(uint32_t, 0x1099d200u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2840)) * 4u + 0x8b0u;
-        xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(arg1));
-        XI_GLOBAL(uint32_t, 0x109a2618u) = (uint32_t)(1u);
-;
+        eax = (uintptr_t)(&((struct o_1024d2e0_v104 *)g_1099d200)->a_8b0[(int32_t)(((struct o_1024d2e0_v104 *)g_1099d200)->f_b18)]);
     }
-    return;
+    else
+    {
+        eax = (uintptr_t)(&((struct o_1024d2e0_v104 *)g_1099d200)->a_8b0[(int32_t)(((struct o_1024d2e0_v104 *)g_1099d200)->f_b18)]);
+        *((uintptr_t *)eax) = arg1;
+        g_109a2618 = 1u;
+    }
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqgxTextureSet(a0) ((uint32_t)(uintptr_t)sqgxTextureSet((uintptr_t)(uintptr_t)(a0)))

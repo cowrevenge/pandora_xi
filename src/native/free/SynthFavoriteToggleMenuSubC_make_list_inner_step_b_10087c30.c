@@ -30,7 +30,7 @@ void SynthFavoriteToggleMenuSubC_make_list_inner_step_b(uintptr_t *out_eax, uint
         while (iVar4 < 0x20);
         puVar5 = (uintptr_t)(((uint32_t *)puVar5) + (1));
     }
-    while (puVar5 < (uintptr_t)(&g_10482fec));
+    while (puVar5 < (uintptr_t)(g_10482fec));
     puVar5 = (uintptr_t)(&g_104830ec);
     do
     {

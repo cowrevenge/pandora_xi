@@ -55,7 +55,7 @@ uint32_t MainFlow_MainFlow_pol_message_update(struct o_10014a30_0 *self, uintptr
     }
     return 0;
 L_10014a43:;
-    t8 = ((XI_AT(-8) WinMain_ShutdownActorsAndTables((uintptr_t)self, 0u, in_ebx, in_edi, in_esi, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    t8 = ((XI_AT(-8) WinMain_ShutdownActorsAndTables((uintptr_t)self, 0u, in_ebx, (uint32_t)in_edi, in_esi, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     if (((uint8_t)t8) == 0u)
     {
         eax = t8;

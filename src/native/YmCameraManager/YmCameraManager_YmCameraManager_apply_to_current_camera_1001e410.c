@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "YmCameraManager_YmCameraManager_apply_to_current_camera_1001e410.h"
 #include "Camera_SetPosition_1001e760.h"
-
-/* not converted yet: camera_manager_get_current_camera */
-#ifdef XI_JUDGE32
 #include "camera_manager_get_current_camera_10015250.h"
-#define camera_manager_get_current_camera(a0) (camera_manager_get_current_camera)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void camera_manager_get_current_camera(uintptr_t *);
-#endif
+
 /* not converted yet: Camera_SetTargetIfMoved */
 #ifdef XI_JUDGE32
 #include "Camera_SetTargetIfMoved_1001e780.h"
@@ -26,17 +20,17 @@ uintptr_t YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     double pnx_callee_st[8] = {0.0};
@@ -48,7 +42,7 @@ uintptr_t YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4,
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    l_10 = in_esi;
+    l_10.f_0 = in_esi;
     *out_edx = in_edx;
     t1 = (camera_manager_get_current_camera(out_eax), ((struct o_1001e410_v3 *)(*out_eax)));
     t2 = (uint32_t)(*out_edx);
@@ -60,15 +54,15 @@ uintptr_t YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4,
     else
     {
         esi = t1;
-        l_c = arg1;
-        l_8 = arg2;
-        l_14 = (uintptr_t)(&l_c);
-        l_4 = arg3;
+        l_c.f_0 = arg1;
+        l_8.f_0 = arg2;
+        l_14.f_0 = (uintptr_t)(&l_c);
+        l_4.f_0 = arg3;
         (Camera_SetPosition((uintptr_t)esi, (uintptr_t)(&l_c), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        l_c = arg4;
-        l_8 = arg5;
-        l_14 = (uintptr_t)(&l_c);
-        l_4 = arg6;
+        l_c.f_0 = arg4;
+        l_8.f_0 = arg5;
+        l_14.f_0 = (uintptr_t)(&l_c);
+        l_4.f_0 = arg6;
         *out_eax = arg6;
         *out_edx = arg5;
         t3 = Camera_SetTargetIfMoved(-24, (uintptr_t)esi, (uintptr_t)(&l_c), 0u, (uintptr_t)esi, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx);
@@ -80,7 +74,6 @@ uintptr_t YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4,
     return eax;
 }
 
-#undef camera_manager_get_current_camera
 #undef Camera_SetTargetIfMoved
 #undef l_10
 #undef l_14

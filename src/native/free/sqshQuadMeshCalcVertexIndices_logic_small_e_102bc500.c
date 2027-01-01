@@ -2,14 +2,11 @@
 #define XI_TYPED
 #include "sqshQuadMeshCalcVertexIndices_logic_small_e_102bc500.h"
 
-void sqshQuadMeshCalcVertexIndices_logic_small_e(struct o_101e0580_0 *p)
+uintptr_t sqshQuadMeshCalcVertexIndices_logic_small_e(struct o_101d9640_0 *p)
 {
-    uint32_t ecx = 0u;
-    ecx = (uint32_t)((uint32_t)((uint32_t)((uint32_t)((uint32_t)((int32_t)((int8_t)p->f_4))))));
-    struct o_1008ab90_v1 *src = &g_103c7b80.a_0[(int32_t)ecx];
-    uint8_t dl = src->f_0_1;
-    p->f_4 = (uint8_t)dl;
+    p->f_4 = (uint8_t)g_103c7b80.a_0[(int32_t)((uint32_t)((int8_t)p->f_4))].f_0_1;
+    return (uintptr_t)p;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshQuadMeshCalcVertexIndices_logic_small_e(a0) sqshQuadMeshCalcVertexIndices_logic_small_e((struct o_101e0580_0 *)(uintptr_t)(a0))
+#define sqshQuadMeshCalcVertexIndices_logic_small_e(a0) ((uint32_t)(uintptr_t)sqshQuadMeshCalcVertexIndices_logic_small_e((struct o_101d9640_0 *)(uintptr_t)(a0)))

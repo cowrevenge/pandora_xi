@@ -5,22 +5,23 @@
 
 void Chasm_ApplyAtCurrentIndex(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
+    uint32_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-*out_ecx = param_1;
+    uint32_t eax;
+    uint32_t t1;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t uVar2;
-    iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (20));
-      if ((iVar1 < 0) || (((int32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (24))) <= (int32_t)(iVar1)))) {
-        *out_eax = (uint32_t)(0xffffffff); return;
-      }
-      uVar2 = SqVec_GetInterpolated(param_3, param_1, param_2, (uint32_t)((*out_eax)), 0u, (pnx_esp - 0x14u), iVar1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
-      *out_eax = (uint32_t)(uVar2); return;
-/* COW_LIFTED END */
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0x14u)) < 0)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x14u));
+        goto L_10273da5;
+    }
+    eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x14u));
+    if ((int32_t)eax >= (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0x18u))) goto L_10273da5;
+    *out_eax = eax;
+    t1 = SqVec_GetInterpolated(param_3, param_1, param_2, (*out_eax), reg_esi, (pnx_sp0_src - 0x14u), eax, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+    eax = t1;
+    { *out_eax = eax; return; }
+L_10273da5: ;
+    { *out_eax = 0xffffffffu; return; }
 }

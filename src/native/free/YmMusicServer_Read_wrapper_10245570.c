@@ -17,14 +17,26 @@ extern uintptr_t YmMusicServer_Read(uintptr_t, uintptr_t, uintptr_t, uintptr_t, 
 void YmMusicServer_Read_wrapper(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = param_1;
-    *out_ecx = 0u;
-    *out_eax = YmMusicServer_Read(-40, (uintptr_t)((void *)(*out_ecx)), 127u, 0u, 0u, 0u, (*out_edx), (uintptr_t)((void *)(*out_ecx)), 108u, 127u, 0u, out_eax, &pnx_callee_ecx, out_edx);
+#ifdef XI_STACK
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#else
+    struct o_100013c0_t3 l_20;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_ebx = 0u;
+    void *t1;
+    uint32_t t2;
+    t1 = (void *)((void *)(((struct o_1033cc4c *)&g_1033cc48.a_0[0].p_4)->a_0[(int32_t)((uint32_t)param_1)].f_0));
+    t2 = g_1033cc48.a_0[(int32_t)((uint32_t)param_1)].f_0;
+    {
+        l_20.f_0 = 0u;
+        YmMusicServer_Read(-40, (uintptr_t)t1, 0x7fu, 0u, 0u, 0u, t2, (uintptr_t)t1, 0x6cu, 0x7fu, reg_ebx, &pnx_callee_eax, out_ecx, out_edx);
+    }
     return;
 }
 
 #undef YmMusicServer_Read
+#undef l_20
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YmMusicServer_Read_wrapper(a0, a1, a2, a3, a4) (XI_SP(a1) YmMusicServer_Read_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

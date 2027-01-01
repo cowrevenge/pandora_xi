@@ -2,33 +2,48 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndConquestMain_menu_campsan_inner_step_101e6f10.h"
 
-void YkWndConquestMain_menu_campsan_inner_step(uint32_t param_1, uint32_t param_2)
+uint32_t YkWndConquestMain_menu_campsan_inner_step(uint32_t param_1, uint32_t param_2)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t pbVar1;
-    int iVar2;
-    int iVar3;
-    int iVar4;
-    iVar4 = (int)(int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (358));
-      if (((int16_t)(iVar4) < (int16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (360))))) {
-        iVar3 = iVar4 << 5;
-        do {
-          pbVar1 = (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (348)) + iVar3);
-          iVar2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (348)) + 0x1c + iVar3));
-          if ((int16_t)xi_ld16(XI_PTR(unsigned char *, iVar2) + (4)) != -1) {
-            if ((int16_t)xi_ld16(XI_PTR(unsigned char *, iVar2) + (2)) == param_2) {
-              xi_st8(XI_PTR(unsigned char *, pbVar1) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, pbVar1) + (0)) | 1));
+    uint32_t eax;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+
+    if ((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x166u)) >= (int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x168u)))
+    {
+        eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x168u));
+    }
+    else
+    {
+        edi = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x166u));
+        esi = edi << 5u;
+L_101e6f2e: ;
+        t1 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, param_1 + 0x15cu)) + 0x1cu)) + 4u));
+        if ((uint16_t)t1 != 0xffffu)
+        {
+            eax = esi + xi_ld32(XI_PTR(unsigned char *, param_1 + 0x15cu));
+            edx = xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, param_1 + 0x15cu)) + 0x1cu));
+            if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, edx + 2u)) != param_2)
+            {
+                t3 = xi_ld8(XI_PTR(unsigned char *, eax));
+                xi_st8(XI_PTR(unsigned char *, eax), (uint8_t)(t3 & 0xfeu));
             }
-            else {
-              xi_st8(XI_PTR(unsigned char *, pbVar1) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, pbVar1) + (0)) & 0xfe));
+            else
+            {
+                t2 = xi_ld8(XI_PTR(unsigned char *, eax));
+                xi_st8(XI_PTR(unsigned char *, eax), (uint8_t)((uint8_t)(t2 | 1u)));
             }
-          }
-          iVar4 = iVar4 + 1;
-          iVar3 = iVar3 + 0x20;
-        } while (((int16_t)(iVar4) < (int16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (360)))));
-      }
-      return;
-/* COW_LIFTED END */
+        }
+        if ((int32_t)(edi + 1u) < (int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x168u)))
+        {
+            esi = esi + 0x20u;
+            edi = edi + 1u;
+            goto L_101e6f2e;
+        }
+        eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x168u));
+    }
+    return eax;
 }

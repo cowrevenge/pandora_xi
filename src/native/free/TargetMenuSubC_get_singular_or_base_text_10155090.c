@@ -5,10 +5,10 @@
 void TargetMenuSubC_get_singular_or_base_text(struct o_10155090_0 *param_1, uintptr_t *out_eax)
 {
     uintptr_t iVar1;
-    iVar1 = param_1->a_0[4];
+    iVar1 = param_1->f_10;
     if (iVar1 == 0)
     {
-        iVar1 = param_1->a_0[2];
+        iVar1 = param_1->f_8;
     }
     *out_eax = iVar1;
     return;

@@ -21,14 +21,10 @@
 
 void sqshSuQuadMeshPrepareControlPoints_step_sq_vec3_copy_a(uint32_t pnx_entry, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-
-    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x5cu;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -139,8 +135,6 @@ uint32_t eax;
     uint32_t t97;
     uint32_t t98;
     uint32_t t99;
-    ;
-;
     switch (pnx_entry)
     {
     case 0x102b8b80u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_102b8b80;
@@ -239,677 +233,595 @@ uint32_t eax;
     case 0x102b9112u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_102b9112;
     default: break;
     }
-E_102b8b70:
+
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
-    if (xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (52)) != 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x34u)) != 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (52));
+        eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x34u));
         ecx = arg_0x4;
-E_102b8b84:
-        esi = xi_ld32(XI_PTR(unsigned char *, eax) + (84));
+    E_102b8b84: ;
+        esi = xi_ld32(XI_PTR(unsigned char *, eax + 0x54u));
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (52));
+        eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x34u));
         ecx = arg_0x4;
-E_102b8b80:
+    E_102b8b80: ;
         esi = 0u;
     }
-E_102b8b87:
+    E_102b8b87: ;
     if (eax != 0u)
     {
-E_102b8b8f:
-        ecx = xi_ld32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx) + (68)) * 4u + 0x54u));
+    E_102b8b8f: ;
+        ecx = xi_ld32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, ecx + 0x44u)) * 4u + 0x54u));
     }
     else
     {
-E_102b8b8b:
+    E_102b8b8b: ;
         ecx = 0u;
     }
-E_102b8b96:
+    E_102b8b96: ;
     t1 = arg_0x8;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
     eax = 0u;
     edx = t1;
 L_102b8ba0: ;
-E_102b8ba0:
+    E_102b8ba0: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, eax * 4u + edx)) * 4u));
     if (t2 == 4u) goto L_102b8bb5;
-E_102b8ba9:
+    E_102b8ba9: ;
     if ((int32_t)(eax + 1u) < 4)
     {
         eax = eax + 1u;
         goto L_102b8ba0;
     }
-E_102b8baf:
+    E_102b8baf: ;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;
 L_102b8bb5: ;
-E_102b8bb5:
+    E_102b8bb5: ;
     t3 = xi_ld32(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, edx + xi_ld32(XI_PTR(unsigned char *, 0x103c7b60u + eax * 4u)) * 4u)) * 4u));
     if (t3 != 3u) goto L_102b8e73;
-E_102b8bc9:
+    E_102b8bc9: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     t4 = xi_ld8(XI_PTR(unsigned char *, 0x103c7b80u + eax * 4u));
     xi_st8(pnx_sp0 + (-4), (uint8_t)((uint8_t)t4));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_j((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_esi), 0u);
+    { xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi)); sqshQuadMeshCalcVertexIndices_logic_small_j((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), (pnx_sp0_src - 0x24u), &pnx_callee_esi); }
     t5 = (*out_ecx);
     t6 = (*out_edx);
     ecx = t5;
     edx = t6;
-E_102b8be3:
+    E_102b8be3: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t7 = (sqshQuadMeshCalcVertexIndices_logic_small_k((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, &pnx_callee_esi), 0u);
+    t7 = sqshQuadMeshCalcVertexIndices_logic_small_k((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), &pnx_callee_esi);
     eax = t7;
-E_102b8bed:
+    E_102b8bed: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x24u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
     t8 = (*out_edx);
     edx = t8;
-E_102b8bfc:
+    E_102b8bfc: ;
     t9 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t9));
     t10 = arg_0xc;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t10));
     *out_ecx = t9;
-    pnx_esp = pnx_sp0_src - 0x2cu;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, t10), XI_CAST(uint32_t *, t9)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, t10), XI_CAST(uint32_t *, t9));
     t11 = (*out_ecx);
     ecx = t11;
     edi = t10;
-E_102b8c11:
+    E_102b8c11: ;
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x34u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8c20:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8c20: ;
     t12 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t12));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(edi + 0xcu));
     *out_eax = edi + 0xcu;
     *out_edx = t12;
-    pnx_esp = pnx_sp0_src - 0x3cu;
-    t13 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0xcu), XI_CAST(uint32_t *, t12)), 0u);
+    t13 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0xcu), XI_CAST(uint32_t *, t12));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
-E_102b8c34:
+    E_102b8c34: ;
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x3cu;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_s((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-68)), esi, &pnx_callee_esi), 0u);
+    sqshQuadMeshCalcVertexIndices_logic_small_s((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), &pnx_callee_esi);
     t15 = (*out_ecx);
     ecx = t15;
-E_102b8c3e:
+    E_102b8c3e: ;
     xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x48u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b8c4d:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b8c4d: ;
     t16 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-84), (uint32_t)(t16));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(edi + 0x18u));
     *out_eax = edi + 0x18u;
-    pnx_esp = pnx_sp0_src - 0x50u;
-    t17 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x18u), XI_CAST(uint32_t *, t16)), 0u);
+    t17 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x18u), XI_CAST(uint32_t *, t16));
     eax = t17;
-E_102b8c61:
+    E_102b8c61: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8c73:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8c73: ;
     t18 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t18));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(edi + 0x24u));
     *out_edx = edi + 0x24u;
-    pnx_esp = pnx_sp0_src - 0x20u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x24u), XI_CAST(uint32_t *, t18)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x24u), XI_CAST(uint32_t *, t18));
     t19 = (*out_edx);
     edx = t19;
-E_102b8c87:
+    E_102b8c87: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
-    pnx_esp = pnx_sp0_src - 0x20u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_h(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    { xi_st32(pnx_sp0 + (-40), (uint32_t)(xi_ld32(pnx_sp0 + (-40)))); xi_st32(pnx_sp0 + (-36), (uint32_t)(xi_ld32(pnx_sp0 + (-36)))); pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_h(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_edx), (*out_esi), (pnx_sp0_src - 0x34u), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax); }
     t20 = (*out_ecx);
     ecx = t20;
-E_102b8c96:
+    E_102b8c96: ;
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b8ca5:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b8ca5: ;
     t21 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t21));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(edi + 0x30u));
     *out_eax = edi + 0x30u;
-    pnx_esp = pnx_sp0_src - 0x38u;
-    t22 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x30u), XI_CAST(uint32_t *, t21)), 0u);
+    t22 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x30u), XI_CAST(uint32_t *, t21));
     eax = t22;
-E_102b8cb9:
+    E_102b8cb9: ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x40u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8cc8:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8cc8: ;
     t23 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(t23));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(edi + 0x3cu));
     *out_edx = edi + 0x3cu;
-    pnx_esp = pnx_sp0_src - 0x48u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x3cu), XI_CAST(uint32_t *, t23)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x3cu), XI_CAST(uint32_t *, t23));
     t24 = (*out_edx);
     edx = t24;
-E_102b8cdc:
+    E_102b8cdc: ;
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
-    pnx_esp = pnx_sp0_src - 0x48u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_r((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-80)), xi_ld32(pnx_sp0 + (-76)), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), (*out_eax));
+    (sqshQuadMeshCalcVertexIndices_logic_small_r((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_eax), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_esi), pnx_callee_eax);
     t25 = (*out_ecx);
     ecx = t25;
-E_102b8ceb:
+    E_102b8ceb: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b8cfd:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b8cfd: ;
     t26 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t26));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(edi + 0x48u));
     *out_eax = edi + 0x48u;
-    pnx_esp = pnx_sp0_src - 0x20u;
-    t27 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x48u), XI_CAST(uint32_t *, t26)), 0u);
+    t27 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x48u), XI_CAST(uint32_t *, t26));
     eax = t27;
-E_102b8d11:
+    E_102b8d11: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x28u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8d20:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8d20: ;
     t28 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t28));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(edi + 0x54u));
     *out_ecx = t28;
     *out_edx = edi + 0x54u;
-    pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x54u), XI_CAST(uint32_t *, t28)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x54u), XI_CAST(uint32_t *, t28));
     t29 = (*out_ecx);
     t30 = (*out_edx);
     ecx = t29;
     edx = t30;
-E_102b8d34:
+    E_102b8d34: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x30u;
-    t31 = (sqshQuadMeshCalcVertexIndices_logic_small_k((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-56)), esi, &pnx_callee_esi), 0u);
+    t31 = sqshQuadMeshCalcVertexIndices_logic_small_k((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), &pnx_callee_esi);
     t32 = (*out_edx);
     eax = t31;
     edx = t32;
-E_102b8d3e:
+    E_102b8d3e: ;
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x34u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_i((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), esi, &pnx_callee_esi), 0u);
+    sqshQuadMeshCalcVertexIndices_logic_small_i((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), &pnx_callee_esi);
     t33 = (*out_ecx);
     ecx = t33;
-E_102b8d48:
+    E_102b8d48: ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x40u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b8d57:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b8d57: ;
     t34 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(t34));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(edi + 0x60u));
     *out_eax = edi + 0x60u;
-    pnx_esp = pnx_sp0_src - 0x48u;
-    t35 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x60u), XI_CAST(uint32_t *, t34)), 0u);
+    t35 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x60u), XI_CAST(uint32_t *, t34));
     eax = t35;
-E_102b8d6b:
+    E_102b8d6b: ;
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x50u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8d7a:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8d7a: ;
     t36 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t36));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(edi + 0x6cu));
     *out_ecx = t36;
     *out_edx = edi + 0x6cu;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x6cu), XI_CAST(uint32_t *, t36)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x6cu), XI_CAST(uint32_t *, t36));
     t37 = (*out_ecx);
     t38 = (*out_edx);
     ecx = t37;
     edx = t38;
-E_102b8d91:
+    E_102b8d91: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t39 = (sqshQuadMeshCalcVertexIndices_logic_small_g((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-32)), esi, &pnx_callee_esi), 0u);
+    t39 = sqshQuadMeshCalcVertexIndices_logic_small_g((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), &pnx_callee_esi);
     t40 = (*out_edx);
     eax = t39;
     edx = t40;
-E_102b8d9b:
+    E_102b8d9b: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x24u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_e(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))), 0u);
+    sqshQuadMeshCalcVertexIndices_logic_small_e(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     t41 = (*out_ecx);
     ecx = t41;
-E_102b8da5:
+    E_102b8da5: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x28u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8db4:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8db4: ;
     t42 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t42));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(edi + 0x78u));
     *out_eax = edi + 0x78u;
-    pnx_esp = pnx_sp0_src - 0x30u;
-    t43 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x78u), XI_CAST(uint32_t *, t42)), 0u);
+    t43 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x78u), XI_CAST(uint32_t *, t42));
     eax = t43;
-E_102b8dc8:
+    E_102b8dc8: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
-    pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_f(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    { xi_st32(pnx_sp0 + (-56), (uint32_t)(xi_ld32(pnx_sp0 + (-56)))); xi_st32(pnx_sp0 + (-52), (uint32_t)(xi_ld32(pnx_sp0 + (-52)))); (sqshQuadMeshCalcVertexIndices_logic_small_f(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_edx), (pnx_sp0_src - 0x44u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t44 = (*out_ecx);
     t45 = (*out_edx);
     ecx = t44;
     edx = t45;
-E_102b8dd7:
+    E_102b8dd7: ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x38u;
-    t46 = (sqshQuadMeshCalcVertexIndices_logic_small_s((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, &pnx_callee_esi), 0u);
+    t46 = sqshQuadMeshCalcVertexIndices_logic_small_s((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), &pnx_callee_esi);
     eax = t46;
-E_102b8de1:
+    E_102b8de1: ;
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x44u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8df0:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8df0: ;
     t47 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-80), (uint32_t)(t47));
     xi_st32(pnx_sp0 + (-84), (uint32_t)(edi + 0x84u));
     *out_edx = edi + 0x84u;
-    pnx_esp = pnx_sp0_src - 0x4cu;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x84u), XI_CAST(uint32_t *, t47)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x84u), XI_CAST(uint32_t *, t47));
     t48 = (*out_edx);
     edx = t48;
-E_102b8e07:
+    E_102b8e07: ;
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x54u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b8e16:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b8e16: ;
     t49 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t49));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(edi + 0x90u));
     *out_eax = t49;
     *out_ecx = edi + 0x90u;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t50 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x90u), XI_CAST(uint32_t *, t49)), 0u);
+    t50 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x90u), XI_CAST(uint32_t *, t49));
     t51 = (*out_ecx);
     eax = t50;
     ecx = t51;
-E_102b8e30:
+    E_102b8e30: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_ecx = ecx;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_m((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0u);
+    sqshQuadMeshCalcVertexIndices_logic_small_m((uint32_t)(pnx_sp0_src + (uint32_t)(-16)));
     t52 = (*out_ecx);
     t53 = (*out_edx);
     ecx = t52;
     edx = t53;
-E_102b8e3a:
+    E_102b8e3a: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x24u;
-    t54 = (sqshQuadMeshCalcVertexIndices_logic_small_c(XI_CAST(unsigned char *, (*out_ecx))), 0u);
+    sqshQuadMeshCalcVertexIndices_logic_small_c(XI_CAST(unsigned char *, (*out_ecx))); t54 = 0u;
     eax = t54;
-E_102b8e44:
+    E_102b8e44: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x28u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
     t55 = (*out_edx);
     edx = t55;
-E_102b8e53:
+    E_102b8e53: ;
     t56 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t56));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(edi + 0x9cu));
-    pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x9cu), XI_CAST(uint32_t *, t56)), 0u);
-E_102b8e6a:
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x9cu), XI_CAST(uint32_t *, t56));
+    E_102b8e6a: ;
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
     return;
 L_102b8e73: ;
-E_102b8e73:
+    E_102b8e73: ;
     xi_st8(pnx_sp0 + (-4), (uint8_t)((uint8_t)eax));
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t57 = (sqshQuadMeshCalcVertexIndices_logic_small_h(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    { xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi)); pnx_callee_eax = (*out_eax); t57 = (sqshQuadMeshCalcVertexIndices_logic_small_h(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_edx), (*out_esi), (pnx_sp0_src - 0x24u), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax); }
     t58 = (*out_edx);
     eax = t57;
     edx = t58;
-E_102b8e86:
+    E_102b8e86: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_i((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, &pnx_callee_esi), 0u);
+    sqshQuadMeshCalcVertexIndices_logic_small_i((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), &pnx_callee_esi);
     t59 = (*out_ecx);
     ecx = t59;
-E_102b8e90:
+    E_102b8e90: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x24u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8e9f:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8e9f: ;
     t60 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t60));
     t61 = arg_0xc;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t61));
     *out_edx = t60;
-    pnx_esp = pnx_sp0_src - 0x2cu;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, t61), XI_CAST(uint32_t *, t60)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, t61), XI_CAST(uint32_t *, t60));
     t62 = (*out_edx);
     edx = t62;
     edi = t61;
-E_102b8eb4:
+    E_102b8eb4: ;
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x34u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b8ec3:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b8ec3: ;
     t63 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t63));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(edi + 0xcu));
     *out_eax = t63;
     *out_ecx = edi + 0xcu;
-    pnx_esp = pnx_sp0_src - 0x3cu;
-    t64 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0xcu), XI_CAST(uint32_t *, t63)), 0u);
+    t64 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0xcu), XI_CAST(uint32_t *, t63));
     t65 = (*out_ecx);
     eax = t64;
     ecx = t65;
-E_102b8ed7:
+    E_102b8ed7: ;
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x3cu;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_s((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-68)), esi, &pnx_callee_esi), 0u);
+    sqshQuadMeshCalcVertexIndices_logic_small_s((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), &pnx_callee_esi);
     t66 = (*out_edx);
     edx = t66;
-E_102b8ee1:
+    E_102b8ee1: ;
     xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x48u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8ef0:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8ef0: ;
     t67 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-84), (uint32_t)(t67));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(edi + 0x18u));
     *out_ecx = edi + 0x18u;
-    pnx_esp = pnx_sp0_src - 0x50u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x18u), XI_CAST(uint32_t *, t67)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x18u), XI_CAST(uint32_t *, t67));
     t68 = (*out_ecx);
     ecx = t68;
-E_102b8f04:
+    E_102b8f04: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b8f16:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b8f16: ;
     t69 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t69));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(edi + 0x24u));
     *out_eax = edi + 0x24u;
-    pnx_esp = pnx_sp0_src - 0x20u;
-    t70 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x24u), XI_CAST(uint32_t *, t69)), 0u);
+    t70 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x24u), XI_CAST(uint32_t *, t69));
     eax = t70;
-E_102b8f2a:
+    E_102b8f2a: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
-    pnx_esp = pnx_sp0_src - 0x20u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_j((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), (pnx_esp - 0x14u), &pnx_callee_esi), 0u);
+    { xi_st32(pnx_sp0 + (-40), (uint32_t)(xi_ld32(pnx_sp0 + (-40)))); xi_st32(pnx_sp0 + (-36), (uint32_t)(xi_ld32(pnx_sp0 + (-36)))); sqshQuadMeshCalcVertexIndices_logic_small_j((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), (pnx_sp0_src - 0x34u), &pnx_callee_esi); }
     t71 = (*out_edx);
     edx = t71;
-E_102b8f39:
+    E_102b8f39: ;
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8f48:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8f48: ;
     t72 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t72));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(edi + 0x30u));
     *out_ecx = edi + 0x30u;
-    pnx_esp = pnx_sp0_src - 0x38u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x30u), XI_CAST(uint32_t *, t72)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x30u), XI_CAST(uint32_t *, t72));
     t73 = (*out_ecx);
     ecx = t73;
-E_102b8f5c:
+    E_102b8f5c: ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x40u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b8f6b:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b8f6b: ;
     t74 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(t74));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(edi + 0x3cu));
     *out_eax = edi + 0x3cu;
-    pnx_esp = pnx_sp0_src - 0x48u;
-    t75 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x3cu), XI_CAST(uint32_t *, t74)), 0u);
+    t75 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x3cu), XI_CAST(uint32_t *, t74));
     eax = t75;
-E_102b8f7f:
+    E_102b8f7f: ;
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
-    pnx_esp = pnx_sp0_src - 0x48u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_r((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-80)), xi_ld32(pnx_sp0 + (-76)), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), (*out_eax));
+    (sqshQuadMeshCalcVertexIndices_logic_small_r((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_eax), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_esi), pnx_callee_eax);
     t76 = (*out_edx);
     edx = t76;
-E_102b8f8e:
+    E_102b8f8e: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8fa0:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8fa0: ;
     t77 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t77));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(edi + 0x48u));
     *out_ecx = edi + 0x48u;
-    pnx_esp = pnx_sp0_src - 0x20u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x48u), XI_CAST(uint32_t *, t77)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x48u), XI_CAST(uint32_t *, t77));
     t78 = (*out_ecx);
     ecx = t78;
-E_102b8fb4:
+    E_102b8fb4: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x28u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b8fc3:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b8fc3: ;
     t79 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t79));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(edi + 0x54u));
     *out_eax = edi + 0x54u;
     *out_edx = t79;
-    pnx_esp = pnx_sp0_src - 0x30u;
-    t80 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x54u), XI_CAST(uint32_t *, t79)), 0u);
+    t80 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x54u), XI_CAST(uint32_t *, t79));
     t81 = (*out_edx);
     eax = t80;
     edx = t81;
-E_102b8fd7:
+    E_102b8fd7: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_eax = eax;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x30u;
-    t82 = (sqshQuadMeshCalcVertexIndices_logic_small_i((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-56)), esi, &pnx_callee_esi), 0u);
+    t82 = sqshQuadMeshCalcVertexIndices_logic_small_i((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), &pnx_callee_esi);
     t83 = (*out_ecx);
     eax = t82;
     ecx = t83;
-E_102b8fe1:
+    E_102b8fe1: ;
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x34u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_k((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), esi, &pnx_callee_esi), 0u);
+    sqshQuadMeshCalcVertexIndices_logic_small_k((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), &pnx_callee_esi);
     t84 = (*out_edx);
     edx = t84;
-E_102b8feb:
+    E_102b8feb: ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x40u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b8ffa:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b8ffa: ;
     t85 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(t85));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(edi + 0x60u));
     *out_ecx = edi + 0x60u;
-    pnx_esp = pnx_sp0_src - 0x48u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x60u), XI_CAST(uint32_t *, t85)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x60u), XI_CAST(uint32_t *, t85));
     t86 = (*out_ecx);
     ecx = t86;
-E_102b900e:
+    E_102b900e: ;
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x50u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b901d:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b901d: ;
     t87 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t87));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(edi + 0x6cu));
     *out_eax = edi + 0x6cu;
     *out_edx = t87;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t88 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x6cu), XI_CAST(uint32_t *, t87)), 0u);
+    t88 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x6cu), XI_CAST(uint32_t *, t87));
     t89 = (*out_edx);
     eax = t88;
     edx = t89;
-E_102b9034:
+    E_102b9034: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_eax = eax;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t90 = (sqshQuadMeshCalcVertexIndices_logic_small_m((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0u);
+    t90 = sqshQuadMeshCalcVertexIndices_logic_small_m((uint32_t)(pnx_sp0_src + (uint32_t)(-16)));
     t91 = (*out_ecx);
     eax = t90;
     ecx = t91;
-E_102b903e:
+    E_102b903e: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x24u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_c(XI_CAST(unsigned char *, (*out_ecx))), 0u);
+    sqshQuadMeshCalcVertexIndices_logic_small_c(XI_CAST(unsigned char *, (*out_ecx)));
     t92 = (*out_edx);
     edx = t92;
-E_102b9048:
+    E_102b9048: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x28u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b9057:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b9057: ;
     t93 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t93));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(edi + 0x78u));
     *out_ecx = edi + 0x78u;
-    pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x78u), XI_CAST(uint32_t *, t93)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x78u), XI_CAST(uint32_t *, t93));
     t94 = (*out_ecx);
     ecx = t94;
-E_102b906b:
+    E_102b906b: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x38u;
-    t95 = (sqshQuadMeshCalcVertexIndices_logic_small_b((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))), 0u);
+    t95 = sqshQuadMeshCalcVertexIndices_logic_small_b((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     t96 = (*out_edx);
     eax = t95;
     edx = t96;
-E_102b907a:
+    E_102b907a: ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x38u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_y((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (pnx_esp - 0x10u), &pnx_callee_esi), 0u);
+    { xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8)))); xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16)))); sqshQuadMeshCalcVertexIndices_logic_small_y((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), (*out_esi), (pnx_sp0_src - 0x48u), &pnx_callee_esi); }
     t97 = (*out_ecx);
     ecx = t97;
-E_102b9084:
+    E_102b9084: ;
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x44u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
-E_102b9093:
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    E_102b9093: ;
     t98 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-80), (uint32_t)(t98));
     xi_st32(pnx_sp0 + (-84), (uint32_t)(edi + 0x84u));
     *out_eax = edi + 0x84u;
-    pnx_esp = pnx_sp0_src - 0x4cu;
-    t99 = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x84u), XI_CAST(uint32_t *, t98)), 0u);
+    t99 = sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x84u), XI_CAST(uint32_t *, t98));
     eax = t99;
-E_102b90aa:
+    E_102b90aa: ;
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x54u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-E_102b90b9:
+    { pnx_callee_eax = (*out_eax); (sqshQuadMeshCalcVertexIndices_logic_small_z((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    E_102b90b9: ;
     t100 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t100));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(edi + 0x90u));
     *out_edx = edi + 0x90u;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x90u), XI_CAST(uint32_t *, t100)), 0u);
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x90u), XI_CAST(uint32_t *, t100));
     t101 = (*out_edx);
     edx = t101;
-E_102b90d3:
+    E_102b90d3: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t102 = (sqshQuadMeshCalcVertexIndices_logic_small_p((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    { pnx_callee_eax = (*out_eax); t102 = (sqshQuadMeshCalcVertexIndices_logic_small_p((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (*out_esi), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t103 = (*out_ecx);
     eax = t102;
     ecx = t103;
-E_102b90e2:
+    E_102b90e2: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    pnx_esp = pnx_sp0_src - 0x28u;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_c(XI_CAST(unsigned char *, (*out_ecx))), 0u);
+    sqshQuadMeshCalcVertexIndices_logic_small_c(XI_CAST(unsigned char *, (*out_ecx)));
     t104 = (*out_edx);
     edx = t104;
-E_102b90ec:
+    E_102b90ec: ;
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_esp = pnx_sp0_src - 0x2cu;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (sqshQuadMeshCalcVertexIndices_logic_small_aa((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, out_edx), pnx_callee_eax);
     t105 = (*out_ecx);
     ecx = t105;
-E_102b90fb:
+    E_102b90fb: ;
     t106 = esi + arg_0x4 * 0xcu;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t106));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(edi + 0x9cu));
-    pnx_esp = pnx_sp0_src - 0x34u;
-    *out_eax = (sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x9cu), XI_CAST(uint32_t *, t106)), 0u);
-E_102b9112:
+    sq_vec3_copy(XI_CAST(uint32_t *, edi + 0x9cu), XI_CAST(uint32_t *, t106));
+    E_102b9112: ;
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
     return;

@@ -4,7 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "TextInputFiles_ReturnThis_101ab810.h"
 
-uint32_t TextInputFiles_CreateEmptyObject(void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t TextInputFiles_CreateEmptyObject(void *self, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -32,4 +32,4 @@ L_101ab09b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_CreateEmptyObject(a0, a1, a2, a3, a4) (XI_SP(a3) TextInputFiles_CreateEmptyObject((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define TextInputFiles_CreateEmptyObject(a0, a1, a2, a3, a4) (XI_SP(a3) TextInputFiles_CreateEmptyObject((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

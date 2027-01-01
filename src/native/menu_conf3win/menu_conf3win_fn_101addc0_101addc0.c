@@ -19,48 +19,48 @@ uintptr_t menu_conf3win_fn_101addc0(uintptr_t arg1, uint32_t arg2, uintptr_t in_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
+#define a_4 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (4)))
 #else
-    uintptr_t l_c;
-    uint32_t l_8;
+    struct o_10010020_4 l_c;
+    struct o_100013c0_t3 l_8;
     uintptr_t l_4;
-    uintptr_t a_4;
-    a_4 = arg1;
+    struct o_10004eb0_0 a_4;
+    a_4.f_0 = (uint32_t)arg1;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax = (*out_eax);
+    uintptr_t eax = (uintptr_t)((struct o_100108b0_v278 *)(*out_eax));
     uintptr_t edx;
-    uint32_t **t1;
+    struct o_100108b0_v278 *t1;
     uintptr_t t2;
-    struct o_10018d00_v85 ***t3;
+    uintptr_t **t3;
     l_4 = arg1;
-    l_8 = 0x31u;
-    l_c = (uintptr_t)(&a_4);
+    l_8.f_0 = 0x31u;
+    l_c.f_0 = (uintptr_t)(&a_4);
     *out_eax = arg1;
     *out_edx = in_edx;
-    t1 = YmResourceFile_YmResourceFile_AddTexture(0u, &a_4, 0x31u, arg1, eax, in_ecx);
+    t1 = ((struct o_100108b0_v278 *)YmResourceFile_YmResourceFile_AddTexture(0u, (struct o_10004ed0_0 *)(&a_4), 0x31u, arg1, (uintptr_t)((struct o_100108b0_v278 *)eax), in_ecx));
     t2 = (*out_edx);
-    if ((*t1) == 0)
+    if (t1->f_0 == 0)
     {
         goto L_101addfb;
     }
-    eax = (uintptr_t)(*t1);
+    eax = (uintptr_t)t1->f_0;
     edx = t2;
-    if ((*((uint32_t *)eax)) == 0u)
+    if (((struct o_100013c0_t3 *)eax)->f_0 == 0u)
     {
         goto L_101addfb;
     }
-    eax = *((uint32_t *)eax);
+    eax = ((struct o_100013c0_t3 *)eax)->f_0;
     l_4 = (uint32_t)((uint32_t)eax + 0x30u);
-    t3 = ((struct o_10018d00_v85 ***)ShapeMng_FindShape(-8, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].f_2a0)), (uint32_t)eax + 0x30u, eax, 0u, 0u, 0u, edx, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    return (uintptr_t)(*t3)[(int32_t)arg2];
+    t3 = ((uintptr_t **)ShapeMng_FindShape(-8, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), (uint32_t)eax + 0x30u, eax, 0u, 0u, 0u, edx, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    return (*t3)[(int32_t)arg2];
 L_101addfb:;
     return 0u;
     return eax;

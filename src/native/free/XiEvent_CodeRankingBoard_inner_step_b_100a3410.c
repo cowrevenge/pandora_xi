@@ -1,29 +1,23 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a3410 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a3410.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeRankingBoard_inner_step_b_100a3410.h"
 
-void XiEvent_CodeRankingBoard_inner_step_b(uintptr_t *out_eax)
+void XiEvent_CodeRankingBoard_inner_step_b(uint32_t *out_eax)
 {
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
     uint8_t uVar1;
     uVar1 = 0;
-    switch (((struct o_10480aab *)&g_10480aa8.p_3)->f_0_4)
-    {
-        case 1:
-            ;
-        case 2:
-            ;
-        case 3:
-            ;
-        case 4:
-            ;
-        case 6:
-            ;
-        case 7:
-            uVar1 = g_10480ad4;
-    }
-    *out_eax = (uint32_t)uVar1;
-    return;
+      switch((XI_GLOBAL(uint32_t, 0x10480aabu))) {
+      case 1:
+      case 2:
+      case 3:
+      case 4:
+      case 6:
+      case 7:
+        uVar1 = (XI_GLOBAL(uint32_t, 0x10480ad4u));
+      }
+      *out_eax = (uint32_t)(uVar1); return;
+/* COW_LIFTED END */
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeRankingBoard_inner_step_b(a0) XiEvent_CodeRankingBoard_inner_step_b((uintptr_t *)(uintptr_t)(a0))

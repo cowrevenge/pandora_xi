@@ -9,13 +9,11 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void text_input_get_char_width(struct o_1019ed10_0 *self, uint32_t in_eax, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t text_input_get_char_width(struct o_1019ed10_0 *self, uint32_t in_eax, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t reg_edx = in_edx;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, ((double)self->f_4c) * ((double)g_1032dfb8)));
-    ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx));
-    return;
-    return;
+    return ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &reg_edx));
 }
 
 #undef free_ftol_10311c6c

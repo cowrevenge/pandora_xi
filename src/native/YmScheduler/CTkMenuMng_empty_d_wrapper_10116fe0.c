@@ -7,16 +7,16 @@ uintptr_t CTkMenuMng_empty_d_wrapper(struct o_10056270_0 *self, uint32_t eax, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_4;
+    struct o_10010020_4 l_4;
 #endif
-    uintptr_t *buf = &l_4;
-    l_4 = (uintptr_t)(&self->p_30);
+    struct o_10010020_4 *buf = &l_4;
+    l_4.f_0 = (uintptr_t)(&self->p_30);
     *out_eax = (uintptr_t)buf;
     *out_eax = (uintptr_t)buf;
     CTkMenuMng_CTkMenuMng_empty_d();
-    *out_ecx = l_4;
+    *out_ecx = l_4.f_0;
     return (*out_eax);
     return 0u;
 }

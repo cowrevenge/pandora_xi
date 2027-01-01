@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkMenuData_GetLastCursol_1011b330.h"
 
-uintptr_t CTkMenuData_GetLastCursol(struct o_10117520_v538 *self, struct o_100af180_3 *arg1, uintptr_t arg2)
+uintptr_t CTkMenuData_GetLastCursol(struct o_10117520_v541 *self, struct o_100af180_3 *arg1, uintptr_t arg2)
 {
     uint32_t t1;
     if (arg2 == 0)
@@ -19,4 +19,4 @@ L_1011b34d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuData_GetLastCursol(a0, a1, a2) ((uint32_t)(uintptr_t)CTkMenuData_GetLastCursol((struct o_10117520_v538 *)(uintptr_t)(a0), (struct o_100af180_3 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))
+#define CTkMenuData_GetLastCursol(a0, a1, a2) ((uint32_t)(uintptr_t)CTkMenuData_GetLastCursol((struct o_10117520_v541 *)(uintptr_t)(a0), (struct o_100af180_3 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

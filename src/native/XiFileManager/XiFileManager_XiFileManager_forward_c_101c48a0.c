@@ -1,31 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c48a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c48a0 */
+#define XI_TYPED
 #include "XiFileManager_XiFileManager_forward_c_101c48a0.h"
 #include "XiFileImpl_XiFileImpl_request_path_write_101bfe30.h"
 
-uint32_t XiFileManager_XiFileManager_forward_c(struct XiFileManager *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t XiFileManager_XiFileManager_forward_c(struct o_101c4840_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg4, uint32_t arg5, uintptr_t arg6, uint32_t edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t ecx = 0u;
-uint32_t eax = arg6;
-
-    if (eax == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uintptr_t eax;
+    struct o_101bedd0_0 *t1;
+    if (((uint32_t)arg6) != 0u)
     {
-        eax = 0x101c4d50u;
+        eax = (uint32_t)arg6;
     }
-
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(uintptr_t)(self->m_fileImpl))));
-    /* The original stores the possibly-defaulted sixth argument back into
-       [esp + 0x18] before tail-jumping.  The callee will read it from the
-       stack, so pass the modified value to the tail call. */
-    uint32_t result = XiFileImpl_XiFileImpl_request_path_write(XI_CAST(struct XiFileImpl *, ecx), arg4, arg5, eax, arg1, arg2, arg3, 0u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-
-    /* Preserve whatever edx the tail-called function leaves behind. */
-    *out_edx = (*out_edx);
-
-    return result;
-    return eax;
+    else
+    {
+        eax = (uintptr_t)c_101c4d50;
+    }
+    t1 = self->f_4;
+    arg6 = eax;
+    {
+        *out_edx = edx;
+        return (XI_AT(0) XiFileImpl_XiFileImpl_request_path_write(t1, arg4, arg5, arg6, arg1, arg2, arg3, 0u, eax, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_ebp, &pnx_callee_ebx, out_edx, &pnx_callee_esi));
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiFileManager_XiFileManager_forward_c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) XiFileManager_XiFileManager_forward_c((struct o_101c4840_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9)))

@@ -5,6 +5,7 @@
 uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_forward_a(struct o_101188c0_0 *self, uint32_t arg_0x4, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t reg_eax = 0u;
     struct o_1000fe50_1 **ecx;
     uint32_t t1;
     struct o_1000fe50_1 *t2;
@@ -17,10 +18,10 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_forward_a(struct o_101188c0_0 *self, u
     t2 = *ecx;
     arg_0x4 = t1;
     *out_edx = t1;
-    return XI_CALL_AT(0, (uintptr_t)t2->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)ecx, (uintptr_t)t1);
-    return 0u;
+    reg_eax = XI_CALL_AT(0, (uintptr_t)t2->f_20, 0x17u, (uintptr_t)t2, (uintptr_t)ecx, (uintptr_t)t1, 1u, (uintptr_t)arg_0x4);
+    return reg_eax;
 L_101188d4:;
-    return 0u;
+    return (uint32_t)reg_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

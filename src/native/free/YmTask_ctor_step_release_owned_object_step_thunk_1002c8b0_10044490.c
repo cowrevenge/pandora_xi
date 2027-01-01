@@ -9,83 +9,83 @@ void YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0(uintptr_t in_eax,
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uintptr_t t10;
+    struct o_100013c0_t3 *t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    uintptr_t t16;
+    struct o_100013c0_v172 *t16;
     uint32_t t17;
     uintptr_t t18;
     uintptr_t t2;
     uintptr_t t3;
-    uintptr_t t4;
+    struct o_100013c0_t3 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    if ((*((struct o_10044010_t3 **)&g_1047bb90.f_10)) == 0)
+    if (g_1047bba0 == 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = (uintptr_t)(*((struct o_10044010_t3 **)&g_1047bb90.f_10));
-        *out_eax = ((struct o_10044010_t3 *)ecx)->f_0;
+        ecx = (uintptr_t)g_1047bba0;
+        *out_eax = ((struct o_10044270_v203 *)ecx)->f_0;
         *out_edx = in_edx;
-        t1 = ((struct o_10044010_t3 *)ecx)->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)(*((uint32_t *)t1)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044010_t3 *)ecx), (uintptr_t)1u);
+        t1 = ((struct o_10044270_v203 *)ecx)->f_0;
+        t2 = XI_CALL_AT(0, (uintptr_t)((struct o_100013c0_t3 *)t1)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044270_v203 *)ecx), (uintptr_t)1u);
         t3 = (*out_edx);
-        *((struct o_10044010_t3 **)&g_1047bb90.f_10) = 0;
+        g_1047bba0 = 0;
         eax = t2;
         edx = t3;
     }
-    if ((*((struct o_1003e6b0_v108 **)&g_1047bb90.f_14)) != 0)
+    if (g_1047bba4 != 0)
     {
-        ecx = (uintptr_t)(*((struct o_1003e6b0_v108 **)&g_1047bb90.f_14));
+        ecx = (uintptr_t)g_1047bba4;
         *out_eax = eax;
-        *out_edx = ((struct o_1003e6b0_v108 *)ecx)->f_0;
-        t4 = ((struct o_1003e6b0_v108 *)ecx)->f_0;
-        t5 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t4)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1003e6b0_v108 *)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_10044270_v222 *)ecx)->f_0;
+        t4 = ((struct o_10044270_v222 *)ecx)->f_0;
+        t5 = XI_CALL_AT(-4, (uintptr_t)t4->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044270_v222 *)ecx), (uintptr_t)1u);
         t6 = (*out_edx);
-        *((struct o_1003e6b0_v108 **)&g_1047bb90.f_14) = 0;
+        g_1047bba4 = 0;
         eax = t5;
         edx = t6;
     }
-    if ((*(&g_1047bb90.f_18)) != 0)
+    if (g_1047bba8 != 0)
     {
-        ecx = (uintptr_t)(*(&g_1047bb90.f_18));
-        *out_eax = ((struct o_10044010_t3 *)ecx)->f_0;
+        ecx = (uintptr_t)g_1047bba8;
+        *out_eax = ((struct o_10044270_v203 *)ecx)->f_0;
         *out_edx = edx;
-        t7 = ((struct o_10044010_t3 *)ecx)->f_0;
-        t8 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t7)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044010_t3 *)ecx), (uintptr_t)1u);
+        t7 = ((struct o_10044270_v203 *)ecx)->f_0;
+        t8 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t7)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044270_v203 *)ecx), (uintptr_t)1u);
         t9 = (*out_edx);
-        *(&g_1047bb90.f_18) = 0;
+        g_1047bba8 = 0;
         eax = t8;
         edx = t9;
     }
-    if ((*((struct o_1003e6b0_v108 **)&g_1047bb90.f_1c)) != 0)
+    if (g_1047bbac != 0)
     {
-        ecx = (uintptr_t)(*((struct o_1003e6b0_v108 **)&g_1047bb90.f_1c));
+        ecx = (uintptr_t)g_1047bbac;
         *out_eax = eax;
-        *out_edx = ((struct o_1003e6b0_v108 *)ecx)->f_0;
-        t10 = ((struct o_1003e6b0_v108 *)ecx)->f_0;
-        t11 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t10)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1003e6b0_v108 *)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_10044270_v222 *)ecx)->f_0;
+        t10 = ((struct o_10044270_v222 *)ecx)->f_0;
+        t11 = XI_CALL_AT(-4, (uintptr_t)t10->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044270_v222 *)ecx), (uintptr_t)1u);
         t12 = (*out_edx);
-        *((struct o_1003e6b0_v108 **)&g_1047bb90.f_1c) = 0;
+        g_1047bbac = 0;
         eax = t11;
         edx = t12;
     }
     if (g_1047bbb0 != 0)
     {
         ecx = (uintptr_t)g_1047bbb0;
-        *out_eax = ((struct o_1003f440_v314 *)ecx)->f_0;
+        *out_eax = ((struct o_1003f440_v312 *)ecx)->f_0;
         *out_edx = edx;
-        t13 = ((struct o_1003f440_v314 *)ecx)->f_0;
-        t14 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t13)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1003f440_v314 *)ecx), (uintptr_t)1u);
+        t13 = ((struct o_1003f440_v312 *)ecx)->f_0;
+        t14 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t13)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1003f440_v312 *)ecx), (uintptr_t)1u);
         t15 = (*out_edx);
         g_1047bbb0 = 0;
         eax = t14;
@@ -98,9 +98,9 @@ void YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0(uintptr_t in_eax,
     else
     {
         ecx = (uintptr_t)g_1047bb88;
-        *out_edx = ((struct o_10044270_v171 *)ecx)->f_0;
-        t16 = ((struct o_10044270_v171 *)ecx)->f_0;
-        XI_CALL_AT(-4, (uintptr_t)((struct o_10001cc0_1 *)t16)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044270_v171 *)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_10044270_v174 *)ecx)->f_0;
+        t16 = ((struct o_10044270_v174 *)ecx)->f_0;
+        XI_CALL_AT(-4, (uintptr_t)t16->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044270_v174 *)ecx), (uintptr_t)1u);
         t17 = (uint32_t)(*out_ecx);
         t18 = (*out_edx);
         g_1047bb88 = 0;
@@ -109,9 +109,9 @@ void YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0(uintptr_t in_eax,
     }
     if (g_1047bbb4 != 0)
     {
-        eax = g_1047bbb4;
+        eax = (uintptr_t)g_1047bbb4;
         XI_CALL_AT(-4, (uintptr_t)c_1002c8b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
-        g_1047bbb4 = 0u;
+        g_1047bbb4 = 0;
     }
     return;
 }

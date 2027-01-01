@@ -4,18 +4,24 @@
 
 void CMoSpline_ReleaseRef(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (*out_ecx);
-    uint32_t iVar1;
-    iVar1 = ((struct o_10063b20_0 *)param_1)->f_8 + (-1);
-    ((struct o_10063b20_0 *)param_1)->f_8 = iVar1;
-    if (iVar1 == 0)
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    struct o_100013c0_v172 **ecx;
+    uint32_t t1;
+    uint32_t t2;
+    t1 = ((struct o_10063b20_0 *)param_1)->f_8 - 1u;
+    t2 = ((struct o_10063b20_0 *)param_1)->f_8;
+    ((struct o_10063b20_0 *)param_1)->f_8 = t1;
+    if (t2 == 1u)
     {
         if (((struct o_10063b20_0 *)param_1)->f_4 != 0)
         {
-            XI_CALL((uintptr_t)(*((struct o_10063b20_0 *)param_1)->f_4)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
+            ecx = ((struct o_10063b20_0 *)param_1)->f_4;
+            XI_CALL((uintptr_t)(*ecx)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         }
         ((struct o_10063b20_0 *)param_1)->f_4 = 0;
     }
+    *out_esi = in_esi;
     return;
 }
 

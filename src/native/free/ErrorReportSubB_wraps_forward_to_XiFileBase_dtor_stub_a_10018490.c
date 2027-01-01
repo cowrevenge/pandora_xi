@@ -6,24 +6,22 @@
 
 void ErrorReportSubB_wraps_forward_to_XiFileBase_dtor_stub_a(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
-    xi_st32(self + (0), (uint32_t)(0x10329f8cu));
+
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(0x10329f8cu));
     eax = in_eax;
     edx = in_edx;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x19cu);
+    esi = (uint32_t)(uintptr_t)(self) + 0x19cu;
     edi = 2u;
 L_100184a7: ;
     *out_eax = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (forward_to_XiFileBase_dtor_stub_a(XI_CAST(unsigned char *, esi - 0xcu)), 0u);
+    forward_to_XiFileBase_dtor_stub_a(XI_CAST(unsigned char *, esi - 0xcu)); t1 = 0u;
     t2 = (*out_edx);
     if (edi != 1u)
     {
@@ -35,8 +33,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t1;
     edx = t2;
-    pnx_esp = pnx_sp0_src - 0xcu;
     *out_edx = edx;
-    forward_to_XiFileBase_dtor_stub((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x18u)); return;
+    forward_to_XiFileBase_dtor_stub(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u));
     return;
 }

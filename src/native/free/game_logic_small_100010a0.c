@@ -25,7 +25,7 @@ uintptr_t game_logic_small(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t
     L_100010c1:;
         *out_eax = eax;
         *out_edx = edx;
-        t1 = XI_CALL_AT(0, (uintptr_t)arg4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+        t1 = XI_CALL_AT(-16, (uintptr_t)arg4, 0x12u, (uintptr_t)0u, (uintptr_t)(esi - arg2), (uintptr_t)0u, 0u);
         t2 = (uint32_t)(*out_edx);
         if (edi != 1u)
         {

@@ -1,22 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015d860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015d860 */
+#define XI_TYPED
 #include "TkZoneIn_1015d860.h"
 #include "CTkMenuMng_OnZoneChange_1015eea0.h"
 #include "CTkMenuMng_ZoneInit_1015d9a0.h"
 
-void TkZoneIn(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void TkZoneIn(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-*out_ecx = 0x10621838u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (CTkMenuMng_ZoneInit(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax), 0u);
-      *out_eax = (CTkMenuMng_OnZoneChange(XI_CAST(unsigned char *, 274864184u), 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    *out_edx = in_edx;
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = (uint32_t)(CTkMenuMng_ZoneInit((struct o_1015d9a0_0 *)(&g_10621838), &pnx_callee_eax), pnx_callee_eax);
+    }
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    t3 = ((XI_AT(-8) CTkMenuMng_OnZoneChange((struct o_1015eea0_0 *)(&g_10621838), 0u, edx, &pnx_callee_eax, out_edx)), pnx_callee_eax);
+    eax = t3;
+    {
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TkZoneIn(a0, a1, a2, a3) (XI_SP(a0) TkZoneIn((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

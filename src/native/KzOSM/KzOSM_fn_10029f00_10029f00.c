@@ -6,9 +6,9 @@
 void KzOSM_fn_10029f00(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t *puVar1;
-    puVar1 = (KzOSM_fn_10029eb0((struct o_10029eb0_0 *)((struct o_10029f00_2 *)(*out_ecx)), &pnx_callee_eax), ((uintptr_t *)pnx_callee_eax));
-    *puVar1 = param_1;
+    struct o_10002780_0 *puVar1;
+    puVar1 = (KzOSM_fn_10029eb0((struct o_10029eb0_0 *)((struct o_10029f00_2 *)(*out_ecx)), &pnx_callee_eax), ((struct o_10002780_0 *)pnx_callee_eax));
+    puVar1->f_0 = param_1;
     return;
 }
 

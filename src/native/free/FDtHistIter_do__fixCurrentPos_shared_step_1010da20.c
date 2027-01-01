@@ -14,29 +14,29 @@
 extern uintptr_t FDtHistIter__fixCurrentPos_shared_step(uintptr_t, uintptr_t, uintptr_t);
 #define FDtHistIter__fixCurrentPos_shared_step(sp, ...) (FDtHistIter__fixCurrentPos_shared_step)(__VA_ARGS__)
 #endif
-uint32_t FDtHistIter_do__fixCurrentPos_shared_step(struct o_1010a420_v4 *self, struct o_1010da20_1 *arg1, struct o_1010da20_1 *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t FDtHistIter_do__fixCurrentPos_shared_step(struct o_1010a420_v4 *self, struct o_1010da20_1 *arg1, struct o_1010da20_1 *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_34 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10001e70_v183 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct o_10001e70_v183 *)(uintptr_t)(xi_my + (-12)))
+#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-12)))
 #else
     struct x_YmMcb l_34;
-    uintptr_t l_30;
-    uintptr_t l_2c;
-    uint32_t l_28;
-    uint32_t l_24;
-    uint32_t l_20;
-    uint32_t l_1c;
-    struct o_10001e70_v183 l_18;
-    struct o_10001e70_v183 l_c;
+    struct o_10010020_4 l_30;
+    struct o_10010020_4 l_2c;
+    struct o_100013c0_t3 l_28;
+    struct o_100013c0_t3 l_24;
+    struct o_100013c0_t3 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_10001e70_v187 l_18;
+    struct o_10001e70_v187 l_c;
 #endif
     uintptr_t eax;
     uint32_t ebp;
@@ -44,12 +44,12 @@ uint32_t FDtHistIter_do__fixCurrentPos_shared_step(struct o_1010a420_v4 *self, s
     uintptr_t edi;
     uint32_t edx;
     uintptr_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
-    l_1c = in_ebx;
-    l_20 = in_ebp;
-    l_24 = in_esi;
-    l_28 = in_edi;
+    l_1c.f_0 = in_ebx;
+    l_20.f_0 = in_ebp;
+    l_24.f_0 = in_esi;
+    l_28.f_0 = in_edi;
     if (arg2->f_4 == 0)
     {
         eax = arg2->f_4;
@@ -162,11 +162,11 @@ L_1010daa3:;
         edi = (uintptr_t)(((uint32_t *)edi) + (1));
         goto L_1010daa3;
     }
-    l_2c = (uintptr_t)(&l_18);
-    l_30 = (uintptr_t)(&l_c);
+    l_2c.f_0 = (uintptr_t)(&l_18);
+    l_30.f_0 = (uintptr_t)(&l_c);
     *out_eax = (uintptr_t)(&l_18);
     *out_edx = (uintptr_t)(&l_c);
-    t1 = ((uint32_t)FDtHistIter__fixCurrentPos_shared_step(-116, (uintptr_t)self, (uintptr_t)(&l_c), (uintptr_t)(&l_34)));
+    t1 = FDtHistIter__fixCurrentPos_shared_step(-116, (uintptr_t)self, (uintptr_t)(&l_c), (uintptr_t)(&l_34));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
@@ -184,4 +184,4 @@ L_1010daa3:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHistIter_do__fixCurrentPos_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) FDtHistIter_do__fixCurrentPos_shared_step((struct o_1010a420_v4 *)(uintptr_t)(a0), (struct o_1010da20_1 *)(uintptr_t)(a1), (struct o_1010da20_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define FDtHistIter_do__fixCurrentPos_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) FDtHistIter_do__fixCurrentPos_shared_step((struct o_1010a420_v4 *)(uintptr_t)(a0), (struct o_1010da20_1 *)(uintptr_t)(a1), (struct o_1010da20_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

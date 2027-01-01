@@ -5,71 +5,83 @@
 
 void CTkPost_PhaseSelectWay(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-*out_esi = (*out_ecx);
-*out_edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-*out_edi = (XI_GLOBAL(uint32_t, 0x10578458u));
-*out_eax = 0u;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t in0_edi = (*out_edi);
+    uint32_t in_edi = in0_edi;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t piVar1;
-    int iVar2;
-    iVar2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 8u)));
-      piVar1 = (uint32_t)((XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c9dc + (int16_t)xi_ld16(XI_PTR(unsigned char *, iVar2) + (76)) * 0x48);
-      switch(xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578458u))) + (92))) {
-      case 1:
-        if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == 7) {
-          xi_st8(XI_PTR(unsigned char *, iVar2) + (93), (uint8_t)(1));
-          *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(8);
-;
-          return;
-        }
-        if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == 0xb) {
-          xi_st8(XI_PTR(unsigned char *, iVar2) + (93), (uint8_t)(1));
-          *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(10);
-;
-          return;
-        }
-        *out_eax = YmSePlayBeep(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_sp0_src - 0xcu), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
-        *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(5);
-;
-        return;
-      case 2:
-        if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == 7) {
-          xi_st8(XI_PTR(unsigned char *, iVar2) + (93), (uint8_t)(1));
-          *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0xe);
-;
-          return;
-        }
-        if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == 0xb) {
-          xi_st8(XI_PTR(unsigned char *, iVar2) + (93), (uint8_t)(1));
-          *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0x10);
-;
-          return;
-        }
-        break;
-      case 3:
-        if ((xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == 7) || (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == 0xb)) {
-          xi_st8(XI_PTR(unsigned char *, iVar2) + (93), (uint8_t)(1));
-          *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0xc);
-;
-          return;
-        }
-        break;
-      case 4:
-        goto switchD_1014d431_caseD_4;
-      default:
-        return;
-      }
-      *out_eax = YmSePlayBeep(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_sp0_src - 0xcu), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
-    switchD_1014d431_caseD_4:
-      *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(5);
-;
-      return;
-/* COW_LIFTED END */
+    if (xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578458u)) + 0x5cu)) - 1u > 3u) goto L_1014d4bd;
+    eax = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578458u)) + 0x5cu)) - 1u;
+    ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 8u));
+    edx = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 8u)) + 0x4cu)) * 0x48u + 0x2c9dcu;
+    switch (eax)
+    {
+    case 0: goto L_1014d438;
+    case 1: goto L_1014d46f;
+    case 3: goto L_1014d480;
+    case 2: goto L_1014d4a6;
+    default: XI_TRAP(0u, "switch");
+    }
+    return;
+L_1014d438: ;
+    if (xi_ld32(XI_PTR(unsigned char *, edx)) == 7u) goto L_1014d461;
+    edx = xi_ld32(XI_PTR(unsigned char *, edx));
+    if (edx == 0xbu) goto L_1014d453;
+    YmSePlayBeep(XI_CAST(unsigned char *, ecx), (*out_edx), (*out_esi), (pnx_sp0_src - 0xcu), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x14u), (uint32_t)(5u));
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_1014d453: ;
+    xi_st8(XI_PTR(unsigned char *, ecx + 0x5du), (uint8_t)(1u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x14u), (uint32_t)(0xau));
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_1014d461: ;
+    xi_st8(XI_PTR(unsigned char *, ecx + 0x5du), (uint8_t)(1u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x14u), (uint32_t)(8u));
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_1014d46f: ;
+    if (xi_ld32(XI_PTR(unsigned char *, edx)) == 7u) goto L_1014d498;
+    edx = xi_ld32(XI_PTR(unsigned char *, edx));
+    if (edx == 0xbu) goto L_1014d48a;
+L_1014d47b: ;
+    YmSePlayBeep(XI_CAST(unsigned char *, ecx), (*out_edx), (*out_esi), (pnx_sp0_src - 0xcu), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+L_1014d480: ;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x14u), (uint32_t)(5u));
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_1014d48a: ;
+    xi_st8(XI_PTR(unsigned char *, ecx + 0x5du), (uint8_t)(1u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x14u), (uint32_t)(0x10u));
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_1014d498: ;
+    xi_st8(XI_PTR(unsigned char *, ecx + 0x5du), (uint8_t)(1u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x14u), (uint32_t)(0xeu));
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_1014d4a6: ;
+    if (xi_ld32(XI_PTR(unsigned char *, edx)) == 7u) goto L_1014d4b2;
+    edx = xi_ld32(XI_PTR(unsigned char *, edx));
+    if (edx != 0xbu) goto L_1014d47b;
+L_1014d4b2: ;
+    xi_st8(XI_PTR(unsigned char *, ecx + 0x5du), (uint8_t)(1u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x14u), (uint32_t)(0xcu));
+L_1014d4bd: ;
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
 }

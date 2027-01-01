@@ -14,7 +14,7 @@
 extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemPoolAlloc(sp, ...) (sqMemPoolAlloc)(__VA_ARGS__)
 #endif
-void SqmdSort_AllocLists(uint32_t *arg1, uint32_t **arg2, struct o_1029b330_2 *arg3, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqmdSort_AllocLists(struct o_100013c0_t3 *arg1, uint32_t **arg2, struct o_1029b330_2 *arg3, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -28,7 +28,7 @@ void SqmdSort_AllocLists(uint32_t *arg1, uint32_t **arg2, struct o_1029b330_2 *a
     uintptr_t esi;
     uint32_t t1;
     uintptr_t t2;
-    struct o_10001e70_v183 *t3;
+    struct o_10001e70_v187 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
@@ -37,11 +37,11 @@ void SqmdSort_AllocLists(uint32_t *arg1, uint32_t **arg2, struct o_1029b330_2 *a
     uint32_t *t9;
     t1 = *arg3->f_48;
     t2 = (uintptr_t)arg3->f_48;
-    *arg1 = t1;
+    arg1->f_0 = t1;
     *out_eax = (uintptr_t)arg3;
     *out_ecx = (uintptr_t)arg1;
     *out_edx = t1 * 4u;
-    t3 = ((struct o_10001e70_v183 *)sqMemPoolAlloc(-32, 0x0u, 0xb3u, 1u, t1 * 4u, (uintptr_t)(&g_103bc66c), in_df, in_ebp, in_ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t3 = ((struct o_10001e70_v187 *)sqMemPoolAlloc(-32, 0x0u, 0xb3u, 1u, t1 * 4u, (uintptr_t)(&g_103bc66c), in_df, in_ebp, in_ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     *arg2 = (uint32_t *)t3;
@@ -88,4 +88,4 @@ void SqmdSort_AllocLists(uint32_t *arg1, uint32_t **arg2, struct o_1029b330_2 *a
 #undef sqMemPoolAlloc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqmdSort_AllocLists(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) SqmdSort_AllocLists((uint32_t *)(uintptr_t)(a0), (uint32_t **)(uintptr_t)(a1), (struct o_1029b330_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define SqmdSort_AllocLists(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) SqmdSort_AllocLists((struct o_100013c0_t3 *)(uintptr_t)(a0), (uint32_t **)(uintptr_t)(a1), (struct o_1029b330_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

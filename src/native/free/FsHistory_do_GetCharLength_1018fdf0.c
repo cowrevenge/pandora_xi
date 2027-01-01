@@ -5,10 +5,8 @@
 
 uint32_t FsHistory_do_GetCharLength(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_edx = in_edx;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edi;
@@ -17,13 +15,14 @@ uint32_t eax;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t2;
+
     if ((int32_t)arg3 <= 0)
     {
         ebp = 0u;
         loc_4 = 0u;
         goto L_1018fe65;
     }
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    ecx = (uint32_t)(uintptr_t)(self);
     edx = in_edx;
     ebp = 0u;
     edi = 0u;
@@ -31,8 +30,7 @@ uint32_t eax;
 L_1018fe09: ;
     t1 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + edi));
     *out_eax = arg1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = FsPhraseConstructor_fn_1018fa80(t1, 0u, edx, (pnx_sp0_src - 0x20u), &pnx_callee_edx);
+    t2 = FsPhraseConstructor_fn_1018fa80(t1, 0u, reg_edx, (pnx_sp0_src - 0x20u), &reg_edx);
     if (t2 == 0u) goto L_1018fe61;
     eax = t2;
     esi = arg1 + edi;
@@ -47,9 +45,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = eax + edi;
         edi = arg2 + edi;
         ecx = eax >> 2u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
         ecx = eax & 3u;
-        while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
+        while (ecx) { xi_st8(XI_PTR(unsigned char *, edi), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
         ebp = eax + loc_4;
         loc_4 = eax + loc_4;
     }
@@ -63,5 +61,4 @@ L_1018fe61: ;
     xi_st8(XI_PTR(unsigned char *, arg2 + edi), (uint8_t)(0u));
 L_1018fe65: ;
     return ebp;
-    return eax;
 }

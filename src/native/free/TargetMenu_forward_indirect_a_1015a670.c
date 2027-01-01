@@ -1,17 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015a670.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015a670 */
+#define XI_TYPED
 #include "TargetMenu_forward_indirect_a_1015a670.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_shared_step_1015af60.h"
 
-void TargetMenu_forward_indirect_a(uint32_t in_eax, uint32_t *out_edx)
+uint32_t TargetMenu_forward_indirect_a(uint32_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    CTkItemData_LoadItemDataNow_NOICON_shared_step(XI_CAST(unsigned char *, XI_CAST(unsigned char *, 0x10578788u)), in_eax, 0u, 0u, in_eax, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
-    return;
-      return;
-/* COW_LIFTED END */
+    uintptr_t reg_ecx = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    return CTkItemData_LoadItemDataNow_NOICON_shared_step((struct o_1015af60_0 *)(&g_10578788), in_eax, (uintptr_t)(&g_10578788), reg_esi, in_eax, in_edx, &reg_ecx, out_edx);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_forward_indirect_a(a0, a1) TargetMenu_forward_indirect_a((a0), (uintptr_t *)(uintptr_t)(a1))

@@ -2,33 +2,64 @@
 #define XI_TYPED
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_inner_step_10215f90.h"
 
-void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_inner_step(struct o_10215f90_0 *param_1)
+uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_inner_step(struct o_10215f90_0 *param_1, uint32_t in_eax, uint32_t in_esi)
 {
-    short sVar1;
-    short sVar2;
-    struct o_10213bd0_v5 *iVar3;
-    if (param_1->f_158 != '\0')
+    uintptr_t eax;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    if (param_1->f_158 == 0u)
     {
-        iVar3 = param_1->a_10[(int32_t)(param_1->f_154)];
-        if (param_1->f_154 == 0)
-        {
-            param_1->f_17a = (uint16_t)0;
-            return;
-        }
-        sVar1 = iVar3->f_1a;
-        sVar2 = iVar3->f_12;
-        if (((int)((short)(param_1->f_186 + param_1->f_17e))) <= ((int)(((int)((short)(sVar2 + sVar1))) + ((uint32_t)param_1->f_16c))))
-        {
-            param_1->f_17a = (uint16_t)(param_1->f_17a + ((((param_1->f_186 + param_1->f_17e) - param_1->f_16c) - sVar2) - sVar1));
-            return;
-        }
-        if (((int)sVar2) < ((int)(((uint32_t)param_1->f_15a) + ((int)param_1->f_17e))))
-        {
-            param_1->f_17a = (uint16_t)((param_1->f_17a + (param_1->f_15a - sVar2)) + param_1->f_17e);
-        }
+        eax = (in_eax & 0xffffff00u) | param_1->f_158;
+        goto L_1021603f;
     }
-    return;
+    if (param_1->a_10[81] != 0u)
+    {
+        eax = param_1->a_10[(int32_t)(param_1->a_10[81])] + 0x10u;
+        edx = param_1->a_10[81];
+        goto L_10215fbd;
+    }
+    eax = param_1->a_10[(int32_t)(param_1->a_10[81])] + 0x10u;
+    edx = param_1->a_10[81];
+    param_1->f_17a = (uint16_t)((uint16_t)edx);
+    return (uint32_t)eax;
+L_10215fbd:;
+    t1 = ((uint32_t)eax & 0xffff0000u) | param_1->f_16c;
+    if (((int32_t)(((uint16_t)t1) + ((uint32_t)((int16_t)(((edx & 0xffff0000u) | ((struct o_10214470_v13 *)eax)->f_2) + ((in_esi & 0xffff0000u) | ((struct o_10214470_v13 *)eax)->f_a)))))) < ((int16_t)(param_1->f_17e + param_1->f_186)))
+    {
+        edx = (edx & 0xffff0000u) | ((struct o_10214470_v13 *)eax)->f_2;
+        esi = (in_esi & 0xffff0000u) | ((struct o_10214470_v13 *)eax)->f_a;
+        eax = t1;
+        goto L_10216012;
+    }
+    edx = (edx & 0xffff0000u) | ((struct o_10214470_v13 *)eax)->f_2;
+    esi = (in_esi & 0xffff0000u) | ((struct o_10214470_v13 *)eax)->f_a;
+    eax = t1;
+    edi = (uint32_t)((int16_t)(param_1->f_17e + param_1->f_186));
+    t2 = param_1->f_17a;
+    param_1->f_17a = (uint16_t)((uint16_t)(t2 + ((uint16_t)(((((edi & 0xffff0000u) | ((uint16_t)(param_1->f_17e + param_1->f_186))) - ((uint32_t)eax)) - edx) - esi))));
+    return (uint32_t)eax;
+L_10216012:;
+    t3 = (((uint32_t)eax) & 0xffff0000u) | param_1->f_15a;
+    if (((int16_t)edx) >= ((int32_t)(((uint16_t)t3) + ((uint32_t)((int16_t)param_1->f_17e)))))
+    {
+        eax = t3;
+    }
+    else
+    {
+        eax = t3;
+        esi = (esi & 0xffff0000u) | param_1->f_17e;
+        t4 = param_1->f_17a;
+        param_1->f_17a = (uint16_t)((uint16_t)(t4 + ((uint16_t)((((uint32_t)eax) + esi) - edx))));
+        eax = (((uint32_t)eax) + esi) - edx;
+    }
+L_1021603f:;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_inner_step(a0) menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_inner_step((struct o_10215f90_0 *)(uintptr_t)(a0))
+#define menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_inner_step(a0, a1, a2) menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_inner_step((struct o_10215f90_0 *)(uintptr_t)(a0), (a1), (a2))

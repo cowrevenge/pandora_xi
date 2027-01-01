@@ -4,12 +4,12 @@
 #include "KzObject_KzObject_set_parts_flag_on_1002b3f0.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-uintptr_t KzObject_fn_1002c710(uintptr_t ecx_in, uintptr_t eax, uintptr_t edx, uintptr_t arg_0x4, uintptr_t *out_edx)
+uintptr_t KzObject_fn_1002c710(uintptr_t ecx_in, uintptr_t eax, uintptr_t edx, uint32_t arg_0x4, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     void **p;
     void *ecx;
-    uintptr_t arg0;
+    uint32_t arg0;
     uintptr_t result;
     p = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(ecx_in, &pnx_callee_eax), ((void **)pnx_callee_eax));
     ecx = *p;
@@ -24,4 +24,4 @@ uintptr_t KzObject_fn_1002c710(uintptr_t ecx_in, uintptr_t eax, uintptr_t edx, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzObject_fn_1002c710(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)KzObject_fn_1002c710((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define KzObject_fn_1002c710(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)KzObject_fn_1002c710((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -1,45 +1,66 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102513e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102513e0 */
+#define XI_TYPED
 #include "StAvatar_GetValue2A_102513e0.h"
 #include "Mdl_GetEntryTable_1026f510.h"
 
-uint32_t StAvatar_GetValue2A(uint32_t arg0, uint32_t arg1, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t StAvatar_GetValue2A(struct o_10251390_0 *arg0, struct o_102513e0_1 *arg1, uint32_t saved_ebp, uintptr_t saved_ebx, uintptr_t saved_edi, uintptr_t saved_esi, uintptr_t arg_0x8, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-const uint32_t esi = arg0;
-    const uint32_t edi = arg1;
-
-    xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0u));
-
-    if (esi == 0u)
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define a_8 (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (8)))
+#else
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
+    struct o_10002760_0 a_8;
+    a_8.f_0 = (uint32_t)arg_0x8;
+#endif
+    struct o_102513e0_1 *edi;
+    struct o_10251390_0 *esi;
+    struct o_10251390_0 *t1;
+    struct o_102513e0_1 *t2;
+    uint32_t t3;
+    uint32_t t4;
+    l_4.f_0 = saved_esi;
+    l_8.f_0 = saved_edi;
+    t1 = arg0;
+    t2 = arg1;
+    t2->f_0 = 0u;
+    if (t1 == 0)
     {
-        return 0xFFFFFFFFu;
+        goto L_10251423;
     }
-
-    if ((xi_ld8(XI_PTR(unsigned char *, esi) + (0)) & 0x10u) == 0u)
+    esi = t1;
+    edi = t2;
+    t3 = esi->f_0_1;
+    if ((t3 & 0x10u) == 0u)
     {
-        return 0xFFFFFFFFu;
+        goto L_10251423;
     }
-    const unsigned char *arg1_addr = pnx_sp0 + (8);
-    {
-
-        Mdl_GetEntryTable((uint32_t)(uintptr_t)(arg1_addr), 0u);
-
-        *out_ebx = saved_ebx;
-        *out_esi = saved_esi;
-        *out_edi = saved_edi;
-        *out_ebp = saved_ebp;
-    }
-
-    const uint32_t eax = xi_ld32(XI_PTR(unsigned char *, esi) + (12));
-    const uint32_t edx = arg_0x8;
-
-    uint32_t ecx = eax + eax * 2u;
-    ecx = (uint32_t)(ecx << 6);
-
-    const uint32_t value = xi_ld32(XI_PTR(unsigned char *, ecx + edx + 0xA8u));
-    xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(value));
-
+    l_c.f_0 = 0u;
+    l_10.f_0 = (uintptr_t)(&a_8);
+    Mdl_GetEntryTable((struct o_10002780_0 *)(&a_8), 0);
+    t4 = arg1->a_a8[(int32_t)((uint32_t)esi->f_c)].f_0;
+    edi->f_0 = t4;
+    *out_esi = l_4.f_0;
+    *out_edi = l_8.f_0;
     return 0u;
-    return eax;
+L_10251423:;
+    *out_esi = l_4.f_0;
+    *out_edi = l_8.f_0;
+    return 0xffffffffu;
 }
+
+#undef a_8
+#undef l_10
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StAvatar_GetValue2A(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) StAvatar_GetValue2A((struct o_10251390_0 *)(uintptr_t)(a0), (struct o_102513e0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

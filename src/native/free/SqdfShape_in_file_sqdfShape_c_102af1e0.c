@@ -19,42 +19,110 @@ extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t
 void SqdfShape_in_file_sqdfShape_c(struct o_102af1e0_0 *param_1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_edi = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_esi = in_esi;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in0_edi = (uint32_t)(*out_edi);
+    uint32_t in_edi = in0_edi;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
     if (param_1 != 0)
     {
-        if (param_1->f_38 != 0)
+        if (param_1->f_38 == 0)
         {
-            *out_eax = (XI_AT(-16) SqdfShape_in_file_sqdfShape_d(((void *)(*out_ecx)), in_esi + 56u, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx));
+            ecx = (uintptr_t)param_1->f_38;
+            edx = in_edx;
         }
-        if (param_1->f_14 != 0)
+        else
         {
-            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_14, (uintptr_t)(&g_103bf324), 0x118, 0u, out_eax, &pnx_callee_ecx, out_edx));
-            param_1->f_14 = 0;
+            ecx = (uintptr_t)param_1->f_38;
+            *out_ecx = (uintptr_t)((struct o_10205310_v5 *)ecx);
+            *out_edx = in_edx;
+            (XI_AT(-16) SqdfShape_in_file_sqdfShape_d((void *)((struct o_10205310_v5 *)(*out_ecx)), &param_1->f_38, (*out_edx), out_ecx, out_edx));
+            t1 = (uint32_t)(*out_ecx);
+            t2 = (uint32_t)(*out_edx);
+            ecx = t1;
+            edx = t2;
         }
-        if (param_1->f_18 != 0)
+        if (param_1->f_14 != 0u)
         {
-            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_18, (uintptr_t)(&g_103bf324), 0x119, 0u, out_eax, &pnx_callee_ecx, out_edx));
-            param_1->f_18 = 0;
+            eax = param_1->f_14;
+            *out_ecx = ecx;
+            *out_edx = edx;
+            ((uint32_t)sqMemFree(-24, eax, (uintptr_t)(&g_103bf324), 0x118u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            t3 = (uint32_t)(*out_ecx);
+            t4 = (uint32_t)(*out_edx);
+            ecx = t3;
+            edx = t4;
+            param_1->f_14 = 0u;
         }
-        if (param_1->f_1c != 0)
+        if (param_1->f_18 != 0u)
         {
-            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_1c, (uintptr_t)(&g_103bf324), 0x11a, 0u, out_eax, &pnx_callee_ecx, out_edx));
-            param_1->f_1c = 0;
+            eax = param_1->f_18;
+            *out_ecx = ecx;
+            *out_edx = edx;
+            ((uint32_t)sqMemFree(-24, eax, (uintptr_t)(&g_103bf324), 0x119u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            t5 = (uint32_t)(*out_ecx);
+            t6 = (uint32_t)(*out_edx);
+            ecx = t5;
+            edx = t6;
+            param_1->f_18 = 0u;
         }
-        if (param_1->f_20 != 0)
+        if (param_1->f_1c != 0u)
         {
-            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_20, (uintptr_t)(&g_103bf324), 0x11b, 0u, out_eax, &pnx_callee_ecx, out_edx));
-            param_1->f_20 = 0;
+            eax = param_1->f_1c;
+            *out_ecx = ecx;
+            *out_edx = edx;
+            ((uint32_t)sqMemFree(-24, eax, (uintptr_t)(&g_103bf324), 0x11au, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            t7 = (uint32_t)(*out_ecx);
+            t8 = (uint32_t)(*out_edx);
+            ecx = t7;
+            edx = t8;
+            param_1->f_1c = 0u;
         }
-        if (param_1->f_24 != 0)
+        if (param_1->f_20 != 0u)
         {
-            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_24, (uintptr_t)(&g_103bf324), 0x11c, 0u, out_eax, &pnx_callee_ecx, out_edx));
-            param_1->f_24 = 0;
+            eax = param_1->f_20;
+            *out_ecx = ecx;
+            *out_edx = edx;
+            ((uint32_t)sqMemFree(-24, eax, (uintptr_t)(&g_103bf324), 0x11bu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            t9 = (uint32_t)(*out_ecx);
+            t10 = (uint32_t)(*out_edx);
+            ecx = t9;
+            edx = t10;
+            param_1->f_20 = 0u;
         }
-        *out_eax = (SqVec_ZeroDwords((struct o_1000d950_0 *)(&param_1->p_28)), 0u);
-        param_1->f_34 = 0;
+        if (param_1->f_24 != 0u)
+        {
+            eax = param_1->f_24;
+            *out_ecx = ecx;
+            *out_edx = edx;
+            ((uint32_t)sqMemFree(-24, eax, (uintptr_t)(&g_103bf324), 0x11cu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            t11 = (uint32_t)(*out_ecx);
+            t12 = (uint32_t)(*out_edx);
+            ecx = t11;
+            edx = t12;
+            param_1->f_24 = 0u;
+        }
+        SqVec_ZeroDwords((struct o_1000d950_0 *)(&param_1->p_28));
+        param_1->f_34 = 0u;
     }
+    reg_esi = in_esi;
+    *out_edi = in_edi;
     return;
 }
 

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoProcessor_fn_10070c20_10070c20.h"
 
-uintptr_t CMoProcessor_fn_10070c20(struct o_1006fb80_0 *self, struct o_10001e70_v183 *arg1, uint32_t in_df, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t CMoProcessor_fn_10070c20(struct o_1006fb80_0 *self, struct o_10001e70_v187 *arg1, uint32_t in_df, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -15,12 +15,12 @@ uintptr_t CMoProcessor_fn_10070c20(struct o_1006fb80_0 *self, struct o_10001e70_
     d2 = xi_fr(pnx_fcw, cos((double)arg_0x8));
     self->f_878 = (float)((float)d2);
     self->f_864 = (float)((float)d2);
-    esi = (uintptr_t)(&self->a_10[58].f_18);
+    esi = (uintptr_t)(&self->p_850);
     edi = (uintptr_t)arg1;
     ecx = 0x10u;
     while (ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)(*((uintptr_t *)esi));
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -29,4 +29,4 @@ uintptr_t CMoProcessor_fn_10070c20(struct o_1006fb80_0 *self, struct o_10001e70_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_fn_10070c20(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)CMoProcessor_fn_10070c20((struct o_1006fb80_0 *)(uintptr_t)(a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7)))
+#define CMoProcessor_fn_10070c20(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)CMoProcessor_fn_10070c20((struct o_1006fb80_0 *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7)))

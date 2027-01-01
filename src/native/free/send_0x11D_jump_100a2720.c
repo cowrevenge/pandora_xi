@@ -24,7 +24,7 @@ uintptr_t send_0x11D_jump(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintp
     uintptr_t t3;
     struct o_10088270_v18 *t4;
     uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uint32_t t7;
     uintptr_t t8;
     *out_ecx = (uintptr_t)self;
@@ -45,9 +45,9 @@ uintptr_t send_0x11D_jump(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintp
     t4 = ((struct o_10088270_v18 *)menu_fulllog_fn_101cc4f0());
     t5 = (*out_edx);
     t6 = t4->f_78;
-    ((struct o_100a2720_v11 *)esi)->f_4 = t6;
+    ((struct o_10099ae0_v251 *)esi)->f_4 = t6;
     t7 = t4->f_74;
-    ((struct o_100a2720_v11 *)esi)->f_8_2 = (uint16_t)((uint16_t)t7);
+    ((struct o_10099ae0_v251 *)esi)->f_8 = (uint16_t)((uint16_t)t7);
     t8 = enQueSet((struct o_100ddd20_0 *)esi, 0xcu, 0u, &pnx_callee_edx);
     return ((uint32_t)t8 & 0xffffff00u) | 1u;
 L_100a275c:;

@@ -5,19 +5,27 @@
 
 void XiAtelBuff_XiAtelBuff_can_dig(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    uint8_t bVar2;
-    cVar1 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, param_1), 255u);
-      if (cVar1 != '\0') {
-        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-      }
-      bVar2 = xi_ld8(XI_PTR(unsigned char *, (*out_ecx)) + (291)) & 7;
-      if (((bVar2 == 2) || (bVar2 == 3)) || (bVar2 == 4)) {
-        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
-      }
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-/* COW_LIFTED END */
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t t1;
+    uint32_t t2;
+
+    t1 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, param_1), 0xffu);
+    t2 = (*out_ecx);
+    eax = t1;
+    ecx = t2;
+    if ((uint8_t)eax == 0u) goto L_1009ab01;
+    { *out_eax = eax & 0xffffff00u; return; }
+L_1009ab01: ;
+    if ((xi_ld8(XI_PTR(unsigned char *, ecx + 0x123u)) & 7u) == 2u)
+    {
+        eax = (eax & 0xffffff00u) | (xi_ld8(XI_PTR(unsigned char *, ecx + 0x123u)) & 7u);
+        goto L_1009ab18;
+    }
+    eax = (eax & 0xffffff00u) | (xi_ld8(XI_PTR(unsigned char *, ecx + 0x123u)) & 7u);
+    if ((uint8_t)eax == 3u) goto L_1009ab18;
+    if ((uint8_t)eax == 4u) goto L_1009ab18;
+    { *out_eax = eax & 0xffffff00u; return; }
+L_1009ab18: ;
+    { *out_eax = (eax & 0xffffff00u) | 1u; return; }
 }

@@ -6,16 +6,30 @@
 
 void YkWndNetStat_YkWndNetStat_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
 
-    xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      *out_eax = gcPolMessageRestart((*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x4u));
-    gcUserMessageReady(0u, (*out_edx), pnx_esp, out_eax, &pnx_callee_ecx, out_edx);
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x18u), (uint32_t)(0u));
+    *out_ecx = param_1;
+    *out_edx = in_edx;
+    t1 = gcPolMessageRestart((*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x4u));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    *out_edx = edx;
+    { *out_ecx = ecx; { *out_eax = gcUserMessageReady(0u, edx, (pnx_sp0_src - 0x0u), &pnx_callee_eax, out_ecx, out_edx); return; } }
     return;
-      return;
-/* COW_LIFTED END */
 }

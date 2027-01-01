@@ -1,57 +1,59 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010b150.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010b150 */
+#define XI_TYPED
 #include "FDtDataSet_ctor_1010b150.h"
 #include "FDtObject_ctor_10112550.h"
 
-void FDtDataSet_ctor(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void FDtDataSet_ctor(struct o_1010b150_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-
-*out_eax = param_2;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (FDtObject_ctor(XI_CAST(uint32_t *, param_1), param_2, &pnx_callee_eax, &pnx_callee_ecx), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(param_1 + 4u * (uint32_t)(4)));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(param_1 + 4u * (uint32_t)(7)));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0x10332e50u));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(1));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (72), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (68), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (68), (uint32_t)(param_1 + 4u * (uint32_t)(0xd)));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(param_1 + 4u * (uint32_t)(0x10)));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0x10332e54u));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (48), (uint8_t)(1));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (50), (uint16_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (108), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (104), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (80), (uint32_t)(0x10332e58u));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (84), (uint8_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(param_1 + 4u * (uint32_t)(0x19)));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (104), (uint32_t)(param_1 + 4u * (uint32_t)(0x16)));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (86), (uint16_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (76), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332e5cu));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t in0_esi = (uint32_t)(*out_esi);
+    uint32_t in_esi = in0_esi;
+    {
+        pnx_callee_eax = (*out_eax);
+        (FDtObject_ctor((struct o_10112550_0 *)param_1, param_2, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+    }
+    param_1->f_10 = 0;
+    param_1->f_18 = 0;
+    param_1->f_14 = 0u;
+    param_1->f_1c = 0;
+    param_1->f_24 = 0;
+    param_1->f_20 = 0;
+    param_1->f_20 = (struct o_1010afc0_v1 *)(&param_1->f_10);
+    param_1->f_18 = (struct o_n18139 *)(&param_1->f_1c);
+    param_1->f_8 = (uintptr_t)c_10332e50;
+    param_1->f_c_1 = (uint8_t)1u;
+    param_1->f_e_2 = (uint16_t)0u;
+    param_1->f_34 = 0;
+    param_1->f_3c = 0;
+    param_1->f_38 = 0u;
+    param_1->f_40 = 0;
+    param_1->f_48 = 0;
+    param_1->f_44 = 0;
+    param_1->f_44 = (struct o_1010afc0_v1 *)(&param_1->f_34);
+    param_1->f_3c = (struct o_1010afc0_v59 *)(&param_1->f_40);
+    param_1->f_2c = (uintptr_t)c_10332e54;
+    param_1->f_30 = (uint8_t)1u;
+    param_1->f_32 = (uint16_t)0u;
+    param_1->f_58 = 0;
+    param_1->f_60 = 0;
+    param_1->f_5c = 0u;
+    param_1->f_64 = 0;
+    param_1->f_6c = 0;
+    param_1->f_68 = 0;
+    param_1->f_50 = (uintptr_t)c_10332e58;
+    param_1->f_54 = (uint8_t)1u;
+    param_1->f_60 = (struct o_1010afc0_v11 *)(&param_1->f_64);
+    param_1->f_68 = (struct o_1010afc0_v1 *)(&param_1->f_58);
+    param_1->f_56 = (uint16_t)0u;
+    param_1->f_28 = 0u;
+    param_1->f_4c = 0u;
+    param_1->f_0 = (uintptr_t)c_10332e5c;
+    *out_esi = in_esi;
+    {
+        *out_eax = (uintptr_t)param_1;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtDataSet_ctor(a0, a1, a2, a3, a4, a5) FDtDataSet_ctor((struct o_1010b150_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

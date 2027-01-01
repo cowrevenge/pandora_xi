@@ -3,13 +3,13 @@
 #include "CTkMsgWinData_CTkMsgWinData_line_passes_filter_10129b40.h"
 #include "CTkMsgWinData_fn_10129bb0_10129bb0.h"
 
-uint32_t CTkMsgWinData_CTkMsgWinData_line_passes_filter(uint32_t arg1, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CTkMsgWinData_CTkMsgWinData_line_passes_filter(uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     if (((struct o_10129b40_v3 *)g_10621940)->f_4d != 0u)
     {
@@ -31,9 +31,9 @@ L_10129b5e:;
     t1 = (XI_AT(-20) CTkMsgWinData_fn_10129bb0(0xbau, (uint8_t)arg1, 1u, 0xb9u, in_eax, edx, 0u, out_ecx, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     *out_edx = t2;
-    return (t1 & 0xffffff00u) | (((uint8_t)t1) != 0u);
-    return (uint32_t)eax;
+    return ((uint32_t)t1 & 0xffffff00u) | (((uint8_t)t1) != 0u);
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMsgWinData_CTkMsgWinData_line_passes_filter(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CTkMsgWinData_CTkMsgWinData_line_passes_filter((a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CTkMsgWinData_CTkMsgWinData_line_passes_filter(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CTkMsgWinData_CTkMsgWinData_line_passes_filter((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

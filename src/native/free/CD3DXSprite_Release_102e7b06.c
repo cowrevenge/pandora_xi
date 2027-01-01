@@ -6,21 +6,34 @@
 void CD3DXSprite_Release(struct o_102e7b06_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_ecx = (uintptr_t)param_1;
-    uintptr_t piVar1;
-    uint32_t uVar2;
-    piVar1 = (uintptr_t)(&param_1->f_4);
-    *((uint32_t *)piVar1) = (uint32_t)((*((uint32_t *)piVar1)) + (-1));
-    uVar2 = param_1->f_4;
-    if ((*((uint32_t *)piVar1)) == 0)
+    uintptr_t reg_esi = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    t1 = param_1->f_4;
+    param_1->f_4 = (uint32_t)(t1 - 1u);
+    if (t1 != 1u)
     {
-        (XI_AT(-8) CD3DXSprite_scalar_deleting_dtor((struct o_102da767_0 *)((struct o_102e7b06_0 *)(*out_ecx)), 1u, (*out_eax), (uintptr_t)((struct o_102e7b06_0 *)(*out_ecx)), 0u, 0u, &pnx_callee_ecx, &pnx_callee_esi));
-        uVar2 = 0;
+        eax = param_1->f_4;
+        edx = in_edx;
     }
-    *out_eax = uVar2;
-    return;
+    else
+    {
+        eax = param_1->f_4;
+        (XI_AT(-8) CD3DXSprite_scalar_deleting_dtor((struct o_102da767_0 *)param_1, 1u, (*out_eax), (uintptr_t)param_1, reg_esi, reg_esi, out_ecx, &pnx_callee_esi));
+        t2 = (uint32_t)(*out_edx);
+        edx = t2;
+        eax = 0u;
+    }
+    *out_edx = edx;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

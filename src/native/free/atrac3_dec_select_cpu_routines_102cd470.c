@@ -5,16 +5,20 @@
 void atrac3_dec_select_cpu_routines(struct o_102cd470_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t uVar1;
-    uVar1 = XI_CALL_AT(0, (uintptr_t)c_102cd4b0, 0x7u, (uintptr_t)in_eax, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 0u);
-    if (((uint32_t)uVar1 & 0x400) == 0)
+    uintptr_t eax;
+    uintptr_t t1;
+    t1 = XI_CALL_AT(0, (uintptr_t)c_102cd4b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    eax = t1;
+    if ((((uint32_t)eax >> 8u) & 4u) == 0u)
     {
-        param_1->f_36d0 = (uintptr_t)c_102cea40;
-        param_1->f_36d4 = (uintptr_t)c_102cdc30;
-        return;
+        goto L_102cd493;
     }
     param_1->f_36d0 = (uintptr_t)c_102ce090;
     param_1->f_36d4 = (uintptr_t)c_102cd670;
+    return;
+L_102cd493:;
+    param_1->f_36d0 = (uintptr_t)c_102cea40;
+    param_1->f_36d4 = (uintptr_t)c_102cdc30;
     return;
 }
 

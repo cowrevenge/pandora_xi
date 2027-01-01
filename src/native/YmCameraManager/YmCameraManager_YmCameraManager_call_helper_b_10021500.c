@@ -29,19 +29,35 @@ extern uintptr_t YmCameraManager_CloseUp(uintptr_t, uintptr_t, uintptr_t, uintpt
 uintptr_t YmCameraManager_YmCameraManager_call_helper_b(struct x_YmCameraManager *self, uintptr_t arg0, uint32_t arg1, uint32_t entry_esi, uint32_t esi, uintptr_t *out_eax, uintptr_t *out_esi)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    uint32_t esp = 0u;
-    *out_esi = (uintptr_t)self;
+    uint32_t in_edx = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     *out_eax = arg0;
-    *out_eax = Camera_SetTargetIfMoved(-12, (uintptr_t)self, arg0, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    *out_esi = (uintptr_t)self;
-    *out_eax = YmCameraManager_CloseUp(-12, (uintptr_t)self, arg1, 0u, 0u, 0u, arg1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    reg_edx = in_edx;
+    t1 = Camera_SetTargetIfMoved(-12, (uintptr_t)self, arg0, reg_edi, (*out_esi), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_ecx, &reg_edx);
+    t2 = reg_edx;
+    eax = t1;
+    edx = t2;
+    *out_eax = eax;
+    reg_edx = edx;
+    t3 = YmCameraManager_CloseUp(-12, (uintptr_t)self, reg_ebx, reg_edi, reg_edx, (*out_esi), xi_as_f32(arg1), pnx_callee_st, &pnx_callee_top, 0x27fu, &reg_ecx, &reg_edx);
+    t4 = reg_edx;
+    eax = t3;
+    edx = t4;
     *out_esi = entry_esi;
-    return (*out_eax);
-    return 0u;
+    reg_edx = edx;
+    return eax;
 }
 
 #undef Camera_SetTargetIfMoved

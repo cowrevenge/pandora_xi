@@ -8,26 +8,27 @@
 
 void KaMenuBuff_do_file_request_list_cancel_and_free(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), in_edx, (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+
+    t1 = (file_request_list_cancel_and_free(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u), in_edx, (pnx_sp0_src - 0x8u), &pnx_callee_eax, out_edx), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
-    *out_eax = (uint32_t)(uintptr_t)(TextInputFiles_AllocEntries(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0x4au, in_edi, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    { pnx_callee_eax = (*out_eax); TextInputFiles_AllocEntries(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u), 0x4au, reg_edi, (*out_edx), reg_esi, reg_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_eax = arg1;
-    t5 = Scene_GetTableValue(arg1, t4, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = Scene_GetTableValue(arg1, t4, (pnx_sp0_src - 0xcu), out_edx);
     t6 = (*out_edx);
-    *out_eax = (uint32_t)(uintptr_t)((TextInputFiles_EntriesSetCount((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), t5), 0u));
+    TextInputFiles_EntriesSetCount(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), t5);
     return;
 }

@@ -6,9 +6,8 @@
 uint32_t DmsgText_CountChars(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -16,6 +15,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
+
     if (arg2 == 0u)
     {
         edx = in_edx;
@@ -23,7 +23,7 @@ uint32_t eax;
     }
     else
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uint32_t)(uintptr_t)(self);
         edx = in_edx;
         esi = 0u;
         edi = 0u;
@@ -34,8 +34,7 @@ L_1025b6b4: ;
             ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + esi));
             *out_ecx = ecx;
             *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = (char_is_double_byte_lead(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+            { pnx_callee_eax = reg_eax; t1 = (char_is_double_byte_lead(eax, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
             t2 = (*out_ecx);
             t3 = (*out_edx);
             ecx = t2;
@@ -52,5 +51,4 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_edx = edx;
     return edi;
-    return eax;
 }

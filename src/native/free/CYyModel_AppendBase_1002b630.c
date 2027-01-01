@@ -6,9 +6,9 @@
 void CYyModel_AppendBase(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t *puVar1;
-    puVar1 = (KzElemRef_fn_1002b5e0((struct o_1002b5e0_0 *)((struct o_1002b630_2 *)(*out_ecx)), &pnx_callee_eax), ((uintptr_t *)pnx_callee_eax));
-    *puVar1 = param_1;
+    struct o_10002780_0 *puVar1;
+    puVar1 = (KzElemRef_fn_1002b5e0((struct o_1002b5e0_0 *)((struct o_1002b630_2 *)(*out_ecx)), &pnx_callee_eax), ((struct o_10002780_0 *)pnx_callee_eax));
+    puVar1->f_0 = param_1;
     return;
 }
 

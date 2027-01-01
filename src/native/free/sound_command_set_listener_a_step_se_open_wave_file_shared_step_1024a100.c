@@ -7,9 +7,7 @@
 
 void sound_command_set_listener_a_step_se_open_wave_file_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -26,9 +24,9 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x106690ccu);
+    pnx_gcall_at((pnx_sp0_src - 0x4u), (XI_GLOBAL(uint32_t, 0x1032918cu)), 0x12u, 0u, (uint32_t)(uintptr_t)(self), 0u, 1u, 0x106690ccu);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if (arg1 != 0u)
@@ -40,8 +38,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = (XI_GLOBAL(uint32_t, 0x106690c8u));
     ecx = (XI_GLOBAL(uint32_t, 0x106690c8u));
 L_1024a120: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (4)) == 0u) goto L_1024a12f;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (196)) == arg2)
+    if (xi_ld32(XI_PTR(unsigned char *, eax + 4u)) == 0u) goto L_1024a12f;
+    if (xi_ld32(XI_PTR(unsigned char *, eax + 0xc4u)) == arg2)
     {
         edx = arg2;
         goto L_1024a197;
@@ -53,8 +51,7 @@ L_1024a12f: ;
         goto L_1024a120;
     }
     *out_ecx = ecx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = sound_command_set_listener_a_step_se_open_wave_file_shared_step_a(arg2, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = sound_command_set_listener_a_step_se_open_wave_file_shared_step_a(arg2, out_edx);
     t4 = (*out_ecx);
     if (t3 == 0u)
     {
@@ -65,27 +62,25 @@ L_1024a12f: ;
     }
     ecx = t4;
     edx = t3;
-    if (xi_ld32(XI_PTR(unsigned char *, edx) + (8)) != 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, edx + 8u)) != 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, edx) + (8));
+        eax = xi_ld32(XI_PTR(unsigned char *, edx + 8u));
         goto L_1024a197;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, edx) + (8));
+    eax = xi_ld32(XI_PTR(unsigned char *, edx + 8u));
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (se_open_wave_file_shared_step(), 0u);
+    t5 = se_open_wave_file_shared_step();
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, t7) + (8), (uint32_t)(1u));
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t6), 0x106690ccu);
+    xi_st32(XI_PTR(unsigned char *, t7 + 8u), (uint32_t)(1u));
+    pnx_gcall_at((pnx_sp0_src - 0x4u), (XI_GLOBAL(uint32_t, 0x10329188u)), 0x12u, 0u, t6, 0u, 1u, 0x106690ccu);
     return;
 L_1024a16d: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t8 = sound_command_set_listener_a_step_se_open_wave_file_shared_step_a(arg2, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = sound_command_set_listener_a_step_se_open_wave_file_shared_step_a(arg2, out_edx);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 == 0u)
@@ -99,28 +94,26 @@ L_1024a16d: ;
         ecx = t9;
         edx = t10;
         esi = t8;
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (8)) <= 0)
+        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi + 8u)) <= 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
+            eax = xi_ld32(XI_PTR(unsigned char *, esi + 8u));
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
+            eax = xi_ld32(XI_PTR(unsigned char *, esi + 8u));
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x4u;
-            t11 = (sound_cache_evict_shared_step_shared_step(eax), 0u);
+            t11 = sound_cache_evict_shared_step_shared_step(eax, (*out_eax));
             t12 = (*out_ecx);
             t13 = (*out_edx);
-            xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
+            xi_st32(XI_PTR(unsigned char *, esi + 8u), (uint32_t)(0u));
             eax = t11;
             ecx = t12;
             edx = t13;
         }
     }
 L_1024a197: ;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 0x106690ccu);
+    pnx_gcall_at((pnx_sp0_src - 0x4u), (XI_GLOBAL(uint32_t, 0x10329188u)), 0x12u, 0u, ecx, 0u, 1u, 0x106690ccu);
     return;
 }

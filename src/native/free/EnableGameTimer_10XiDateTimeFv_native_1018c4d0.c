@@ -7,16 +7,32 @@ void EnableGameTimer_10XiDateTimeFv_native(void)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    double pnx_callee_st[8] = {0.0};
-    uint32_t pnx_callee_top = 0u;
-    g_10377c6c.f_0_1 = (uint8_t)((uint8_t)1u);
-    XI_CALL_AT(0, (uintptr_t)c_1018c2b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
-    uintptr_t ecx = g_1065cb04;
-    if (ecx != 0)
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_edx = 0u;
+    uint32_t in_eax = 0u;
+    uint32_t self = 0u;
+    uint32_t in_edx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uint32_t t2;
+    g_10377c6c = (uint8_t)1u;
+    reg_edx = in_edx;
+    t1 = XI_CALL_AT(0, (uintptr_t)c_1018c2b0, 0x7u, (uintptr_t)in_eax, (uintptr_t)self, (uintptr_t)((uint32_t)reg_edx), 0u);
+    t2 = (uint32_t)reg_edx;
+    eax = t1;
+    edx = t2;
+    if (g_1065cb04 == 0)
     {
-        ((XI_AT(-4) XiZone_UpdateTree((struct o_101889e0_0 *)ecx, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx)), pnx_callee_eax);
+        goto L_1018c4eb;
     }
+    ecx = g_1065cb04;
+    reg_edx = edx;
+    reg_eax = ((XI_AT(0) XiZone_UpdateTree((struct o_101889e0_0 *)ecx, eax, edx, &pnx_callee_eax, &reg_edx)), pnx_callee_eax);
+    return;
+L_1018c4eb:;
+    return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

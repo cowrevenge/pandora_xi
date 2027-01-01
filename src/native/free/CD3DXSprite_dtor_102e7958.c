@@ -30,7 +30,7 @@ void CD3DXSprite_dtor(struct o_102e7958_0 *self, uint32_t in_edx, uintptr_t *out
             ecx = self->f_14;
             *out_edx = (uintptr_t)(*eax);
             t2 = *eax;
-            XI_CALL_AT(0, (uintptr_t)t2->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)eax, (uintptr_t)ecx);
+            XI_CALL_AT(-4, (uintptr_t)t2->f_e0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)ecx);
             t3 = (*out_edx);
             edx = t3;
         }
@@ -44,14 +44,14 @@ void CD3DXSprite_dtor(struct o_102e7958_0 *self, uint32_t in_edx, uintptr_t *out
             t4 = (uintptr_t)self->f_8;
             *out_edx = (uintptr_t)(*self->f_8);
             t5 = *self->f_8;
-            XI_CALL_AT(-4, (uintptr_t)t5->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t4, (uintptr_t)ecx);
+            XI_CALL_AT(-4, (uintptr_t)t5->f_e0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)ecx);
             t6 = (uint32_t)(*out_ecx);
             t7 = (*out_edx);
             ecx = t6;
             edx = t7;
         }
         t8 = (uintptr_t)self->f_8;
-        XI_CALL_AT(-4, (uintptr_t)(*self->f_8)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)t8);
+        XI_CALL_AT(-4, (uintptr_t)(*self->f_8)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)t8);
     }
     return;
 }

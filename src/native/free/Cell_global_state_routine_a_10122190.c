@@ -13,8 +13,8 @@ uint32_t Cell_global_state_routine_a(uint32_t arg1, uintptr_t *out_edx)
     }
     return (arg1 - 1u) & 0xffffff00u;
 L_101221a0:;
-    t1 = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_22c;
-    t2 = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_228;
+    t1 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c;
+    t2 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_228;
     if ((t2 & 0x8000u) != 0u)
     {
         goto L_10122241;

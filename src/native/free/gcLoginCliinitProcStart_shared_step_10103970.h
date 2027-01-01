@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t gcLoginCliinitProcStart_shared_step(uintptr_t in_eax);
+uintptr_t gcLoginCliinitProcStart_shared_step(uint32_t in_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define gcLoginCliinitProcStart_shared_step(a0) ((uint32_t)(uintptr_t)gcLoginCliinitProcStart_shared_step((uintptr_t)(uintptr_t)(a0)))
+#define gcLoginCliinitProcStart_shared_step(a0) ((uint32_t)(uintptr_t)gcLoginCliinitProcStart_shared_step((a0)))
 #endif

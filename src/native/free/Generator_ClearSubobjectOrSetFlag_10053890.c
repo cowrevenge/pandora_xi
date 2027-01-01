@@ -26,13 +26,13 @@ uintptr_t Generator_ClearSubobjectOrSetFlag(struct o_10053890_0 *self, uint32_t 
     *out_eax = ecx->f_0;
     *out_edx = in_edx;
     t2 = ecx->f_0;
-    t3 = XI_CALL_AT(0, (uintptr_t)((struct o_10001cc0_1 *)t2)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+    t3 = XI_CALL_AT(0, (uintptr_t)((struct o_100013c0_v172 *)t2)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
     t4 = (*out_edx);
     self->f_a8 = 0;
     *out_edx = t4;
-    return (*out_eax);
+    return t3;
 L_100538c9:;
-    self->f_dc = (uint16_t)(self->f_dc | 1u);
+    self->f_dc_2 = (uint16_t)(self->f_dc_2 | 1u);
     ecx->f_14 = 1u;
     eax = 1u;
 L_100538d8:;

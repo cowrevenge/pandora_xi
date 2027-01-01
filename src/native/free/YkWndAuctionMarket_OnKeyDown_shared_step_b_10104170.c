@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndAuctionMarket_OnKeyDown_shared_step_b_10104170.h"
 
-uint32_t YkWndAuctionMarket_OnKeyDown_shared_step_b(uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_esi)
+uintptr_t YkWndAuctionMarket_OnKeyDown_shared_step_b(uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_esi)
 {
     uint32_t ecx;
     uint32_t esi;
@@ -42,4 +42,4 @@ L_101041ce:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndAuctionMarket_OnKeyDown_shared_step_b(a0, a1, a2, a3) YkWndAuctionMarket_OnKeyDown_shared_step_b((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3))
+#define YkWndAuctionMarket_OnKeyDown_shared_step_b(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YkWndAuctionMarket_OnKeyDown_shared_step_b((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3)))

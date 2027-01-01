@@ -11,7 +11,7 @@ void recv_0x0AC_command_data(uintptr_t param_1, uint32_t param_2, uintptr_t para
     puVar2 = param_1 + 0x2cde8;
     for (iVar1 = 0x38; (param_3 = (uint32_t)param_3 + (4u * 1), iVar1 != 0); iVar1 = iVar1 + (-1))
     {
-        *((uint32_t *)puVar2) = *((uint32_t *)param_3);
+        *((uint32_t *)puVar2) = ((struct o_100013c0_t3 *)param_3)->f_0;
         puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
     }
     ((struct o_100e6120_0 *)param_1)->f_2cf49 = (uint8_t)1;

@@ -9,7 +9,7 @@ void FFPMsg_global_state_small_a(uintptr_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)g_104df908 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_100f7020_v1 *)g_104df908)->f_12) & 0xffffu));
+    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)g_104df908 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_100f6ef0_v0 *)g_104df908)->f_12) & 0xffffu));
     return;
 }
 

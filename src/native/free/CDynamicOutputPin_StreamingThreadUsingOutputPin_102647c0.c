@@ -11,15 +11,14 @@ uint32_t CDynamicOutputPin_StreamingThreadUsingOutputPin(struct o_102647c0_0 *se
     uintptr_t t4;
     uint32_t t5;
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&self->p_a4));
+    t1 = XI_CALL_AT(-12, (uintptr_t)g_1032918c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_a4));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     t3 = self->f_cc;
-    t4 = XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t3, (uintptr_t)(&self->p_a4));
+    t4 = XI_CALL_AT(-12, (uintptr_t)g_10329188, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_a4));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     return ((uint32_t)t4 & 0xffffff00u) | (t3 != 0u);
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -1,19 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b7490.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b7490 */
+#define XI_TYPED
 #include "XiEvent_CodeSetOwnRenderFlags1_100b7490.h"
 
-void XiEvent_CodeSetOwnRenderFlags1(uint32_t param_1)
+void XiEvent_CodeSetOwnRenderFlags1(struct o_100b5a40_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))));
-      if (iVar1 != 0) {
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (292), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, iVar1) + (292)) & 0x7fffffff ^
-             (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 1 + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (32)))) << 0x1f));
-      }
-      xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 2));
-      return;
-/* COW_LIFTED END */
+    uintptr_t edx;
+    uintptr_t t1;
+    uint32_t t2;
+    if (g_10480af0.a_0[param_1->f_2_2] != 0)
+    {
+        edx = g_10480af0.a_0[param_1->f_2_2];
+        t1 = ((uint32_t)((struct o_10077cf0_v12 *)edx)->f_124 & 0x7fffffffu) ^ (((uint32_t)((int8_t)param_1->f_20->a_1[param_1->f_256])) << 0x1fu);
+        ((struct o_10077cf0_v12 *)edx)->f_124 = t1;
+    }
+    t2 = param_1->f_256;
+    param_1->f_256 = (uint16_t)((uint16_t)(t2 + 2u));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeSetOwnRenderFlags1(a0) XiEvent_CodeSetOwnRenderFlags1((struct o_100b5a40_0 *)(uintptr_t)(a0))

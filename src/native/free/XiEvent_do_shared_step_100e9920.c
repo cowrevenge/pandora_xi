@@ -5,9 +5,11 @@
 
 uint32_t XiEvent_do_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -22,6 +24,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     if (arg1 == 0u)
     {
         eax = arg1;
@@ -61,13 +64,11 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, eax * 0x64u + edi * 4u + t5 + 0x9548u), (uint32_t)(t7));
     *out_eax = eax * 0x64u + t5 + 0x9534u;
     *out_edx = (t5 & 0xffffff00u) | t6;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t9 = RecvGroupAttr_shared_step(0u, eax, 0u, 0u, edi, esi, (pnx_sp0_src - 0x14u));
+    t9 = RecvGroupAttr_shared_step(0u, (*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x14u));
     t10 = (*out_edx);
     *out_edx = t10;
     return (t9 & 0xffffff00u) | 1u;
 L_100e99a4: ;
     *out_edx = edx;
     return eax & 0xffffff00u;
-    return eax;
 }

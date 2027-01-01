@@ -1,33 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f2720.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f2720 */
+#define XI_TYPED
 #include "FFPMsg_Ctrl_ScanSendMessage_BG_100f2720.h"
 #include "FFMsg_MsgOperation_InitMessageScanSendMsgOperation_100f3c90.h"
 #include "FFPMsg_Ctrl_allocRecvOperation_100f1b20.h"
 
-uint32_t FFPMsg_Ctrl_ScanSendMessage_BG(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
+uintptr_t FFPMsg_Ctrl_ScanSendMessage_BG(struct o_100f2690_0 *self, uintptr_t arg4, struct o_100f25f0_2 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_edx, uintptr_t in_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    struct o_100f1b20_6 *reg_eax = 0;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_edx = in_edx;
+    uintptr_t reg_esi = in_esi;
+    struct x_FFMsg *eax;
+    struct x_FFMsg *t1;
     uint32_t t2;
-    uint32_t t3;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(FFPMsg_Ctrl_allocRecvOperation(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_esi, in_esi, (pnx_sp0_src - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
-    if (t1 != 0u)
+    uintptr_t t3;
+    {
+        pnx_callee_eax = (uintptr_t)reg_eax;
+        t1 = (XI_AT(-8) FFPMsg_Ctrl_allocRecvOperation(0u, (struct o_100f1b20_1 *)self, in_edx, reg_esi, (struct o_100f1b20_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx, &pnx_callee_esi));
+    }
+    if (t1 != 0)
     {
         eax = t1;
         goto L_100f2735;
     }
     return 0x10u;
-L_100f2735: ;
-    t2 = (arg2 & 0xffff0000u) | xi_ld16(self + (8));
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (uint32_t)(uintptr_t)(FFMsg_MsgOperation_InitMessageScanSendMsgOperation(XI_CAST(unsigned char *, eax), arg2, arg3, arg4, (uint32_t)(uintptr_t)(self), t2, arg1, 0u, 0u, (pnx_esp - 0x1cu)));
+L_100f2735:;
+    t2 = (arg2 & 0xffff0000u) | self->f_8;
+    t3 = (XI_AT(-32) FFMsg_MsgOperation_InitMessageScanSendMsgOperation((struct o_100f3bb0_0 *)eax, arg2, arg3, arg4, (uintptr_t)self, t2, (struct o_100f3bb0_6 *)arg1, reg_edi, reg_esi));
     return t3;
-    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFPMsg_Ctrl_ScanSendMessage_BG(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a7) FFPMsg_Ctrl_ScanSendMessage_BG((struct o_100f2690_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100f25f0_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6))))

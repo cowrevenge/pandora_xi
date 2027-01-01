@@ -18,7 +18,7 @@ uintptr_t YmParentTask_Resume_wrapper(struct o_10074a80_0 *self, uintptr_t in_ea
     eax = in_eax;
     edx = (uintptr_t)self;
 L_10074a89:;
-    t1 = YmParentTask_Resume((struct o_10074a50_0 *)((struct o_100574a0_v136 *)edx), eax, (uintptr_t)((struct o_100574a0_v136 *)edx), out_edx);
+    t1 = YmParentTask_Resume((struct o_10074a50_0 *)((struct o_100574a0_v134 *)edx), eax, (uintptr_t)((struct o_100574a0_v134 *)edx), out_edx);
     t2 = ((struct o_10074a80_0 *)(*out_edx));
     if (t2->f_22 != 0u)
     {

@@ -1,23 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e4610.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e4610 */
+#define XI_TYPED
 #include "send_0x0DB_config_language_wrapper_b_100e4610.h"
+
+/* not converted yet: send_0x0DB_config_language */
+#ifdef XI_JUDGE32
 #include "send_0x0DB_config_language_100e4630.h"
-
-void send_0x0DB_config_language_wrapper_b(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define send_0x0DB_config_language(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(send_0x0DB_config_language)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define send_0x0DB_config_language(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(send_0x0DB_config_language)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t send_0x0DB_config_language(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define send_0x0DB_config_language(sp, ...) (send_0x0DB_config_language)(__VA_ARGS__)
+#endif
+void send_0x0DB_config_language_wrapper_b(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      uVar1 = send_0x0DB_config_language(0, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (184312)), (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx);
-      *out_eax = (uint32_t)(uVar1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    uint32_t t2;
+    if (g_104dfd98 == 0)
+    {
+        eax = g_104dfd98;
+        goto L_100e462b;
+    }
+    eax = g_104dfd98;
+    t1 = ((struct o_10014220_v6 *)eax)->a_2cfe4[5];
+    *out_eax = t1;
+    t2 = ((uint32_t)send_0x0DB_config_language(-12, 0u, t1, &pnx_callee_eax, out_ecx));
+    eax = t2;
+    {
+        *out_eax = (uint32_t)eax;
+        return;
+    }
+L_100e462b:;
+    {
+        *out_eax = (uint32_t)eax & 0xffffff00u;
+        return;
+    }
 }
+
+#undef send_0x0DB_config_language
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define send_0x0DB_config_language_wrapper_b(a0, a1, a2, a3) (XI_SP(a0) send_0x0DB_config_language_wrapper_b((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

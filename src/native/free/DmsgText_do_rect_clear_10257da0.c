@@ -16,23 +16,37 @@
 extern uintptr_t DmsgText_Bind(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define DmsgText_Bind(sp, ...) (DmsgText_Bind)(__VA_ARGS__)
 #endif
-uintptr_t DmsgText_do_rect_clear(void *self, struct o_10072fd0_11 *arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t DmsgText_do_rect_clear(void *self, struct o_10153ef0_v30 *arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_100013c0_t3 l_8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_101f41d0_11 *eax;
+    uint32_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_101f41d0_11 *t1;
+    uintptr_t t1;
     uintptr_t t2;
-    struct o_10257da0_t3 *t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    t1 = ((struct o_101f41d0_11 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x10u), out_eax, &pnx_callee_ecx, out_edx)));
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_edx = in_edx;
+        t1 = (XI_AT(-12) Allocator_Generic(XI_ROOM(0x10u), &pnx_callee_eax, &reg_ecx, out_edx));
+    }
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -43,21 +57,25 @@ uintptr_t DmsgText_do_rect_clear(void *self, struct o_10072fd0_11 *arg1, uint32_
     {
         eax = t1;
         edx = t2;
-        *out_eax = (uintptr_t)eax;
+        *out_eax = eax;
         *out_edx = edx;
-        t3 = (rect_clear((struct o_10257880_0 *)eax), (struct o_10257da0_t3 *)0);
+        t3 = rect_clear((struct o_10257880_0 *)eax);
         t4 = (*out_edx);
         edx = t4;
-        esi = (uintptr_t)t3;
+        esi = t3;
     }
-    DmsgText_Bind(-16, 0x0u, (uintptr_t)((struct o_10257da0_v10 *)esi), (uintptr_t)arg1, 0u, 0u, 0u, 0u, edx, (uintptr_t)((struct o_10257da0_v10 *)esi), 0u, 0u, (uintptr_t)((struct o_10257da0_v10 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    {
+        l_8.f_0 = arg2;
+        pnx_callee_eax = (*out_eax);
+        DmsgText_Bind(-16, 0x0u, (uintptr_t)((struct o_10257da0_t3 *)esi), (uintptr_t)arg1, 0u, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
     t5 = (*out_edx);
     *out_edx = t5;
-    return (uintptr_t)((struct o_10257da0_v10 *)esi);
-    return (uintptr_t)(eax);
+    return (uintptr_t)((struct o_10257da0_t3 *)esi);
 }
 
 #undef DmsgText_Bind
+#undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_do_rect_clear(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) DmsgText_do_rect_clear((void *)(uintptr_t)(a0), (struct o_10072fd0_11 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define DmsgText_do_rect_clear(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) DmsgText_do_rect_clear((void *)(uintptr_t)(a0), (struct o_10153ef0_v30 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

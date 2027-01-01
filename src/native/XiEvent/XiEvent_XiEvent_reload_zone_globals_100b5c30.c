@@ -33,7 +33,7 @@ void XiEvent_XiEvent_reload_zone_globals(uintptr_t *out_eax, uintptr_t *out_ecx,
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_ecx = g_104568fc;
-    *out_eax = (CAtelIdleTask_class_name(-4, (*out_edx), out_eax, out_edx), (*out_eax));
+    *out_eax = (CAtelIdleTask_class_name(-4, (*out_edx), out_eax, out_edx), (uint32_t)(*out_eax));
     *out_eax = (XiZone_GetInstance(-4, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     *out_eax = ((XI_AT(-4) CYyCamMng2_CreateGlobal((*out_edx), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     (Actor_ResetDrawLists(out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));

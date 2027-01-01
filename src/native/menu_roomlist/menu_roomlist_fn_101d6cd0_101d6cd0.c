@@ -1,27 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d6cd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d6cd0 */
+#define XI_TYPED
 #include "menu_roomlist_fn_101d6cd0_101d6cd0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "menu_roomlist_fn_100f97a0_100f97a0.h"
 
-uint32_t menu_roomlist_fn_101d6cd0(struct menu_roomlist *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t menu_roomlist_fn_101d6cd0(struct o_1012e6d0_v172 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     *out_edx = in_edx;
-    t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (menu_roomlist_fn_100f97a0(t1, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t1 = g_104dfd98;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t2 = (uint32_t)(menu_roomlist_fn_100f97a0(t1, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+    }
     t3 = (*out_edx);
     if (t2 != 0u)
     {
@@ -32,10 +36,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         eax = t2;
         edx = t3;
-        *out_eax = eax;
+        *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), 5u, 2u, 0u, edx, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t4 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 2u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;
@@ -43,3 +46,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_roomlist_fn_101d6cd0(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) menu_roomlist_fn_101d6cd0((struct o_1012e6d0_v172 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

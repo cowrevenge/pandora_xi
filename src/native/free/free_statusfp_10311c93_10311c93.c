@@ -7,11 +7,11 @@ uint32_t free_statusfp_10311c93(uint32_t in_fswx, double *pnx_st, unsigned *pnx_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(struct o_1012c980_buf *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10015cb0_v964 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_1012c980_buf l_4;
+    struct o_10015cb0_v964 l_4;
 #endif
-    struct o_1012c980_buf *buf = &l_4;
+    struct o_10015cb0_v964 *buf = &l_4;
     uint16_t sw = xi_fsw(0.0, 0.0, (*pnx_top), 0u, in_fswx);
     l_4.f_0_2 = (uint16_t)sw;
     uintptr_t arg = l_4.f_0_4;

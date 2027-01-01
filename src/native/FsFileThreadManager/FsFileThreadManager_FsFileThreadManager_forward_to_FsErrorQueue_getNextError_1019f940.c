@@ -23,7 +23,7 @@ void FsFileThreadManager_FsFileThreadManager_forward_to_FsErrorQueue_getNextErro
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    (FsErrorQueue_getNextError(0, 0x0u, (uintptr_t)((struct o_1019f940_6 *)(*out_ecx)), (uintptr_t)((struct o_1019f940_6 *)(*out_ecx)), (*out_edx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    (FsErrorQueue_getNextError(0, 0x0u, (uintptr_t)((struct o_1019f940_6 *)(*out_ecx)), (uintptr_t)((struct o_1019f940_6 *)(*out_ecx)), (*out_edx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
     return;
     return;
 }

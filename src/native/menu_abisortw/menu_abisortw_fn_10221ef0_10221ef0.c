@@ -7,9 +7,9 @@ uintptr_t menu_abisortw_fn_10221ef0(uint32_t pnx_entry, struct o_10221ef0_1 *sel
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax = in_eax;
@@ -22,15 +22,15 @@ uintptr_t menu_abisortw_fn_10221ef0(uint32_t pnx_entry, struct o_10221ef0_1 *sel
             ecx = (*out_ecx);
             in_edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10221efa;
         case 2:
             eax = machine_eax;
             ecx = (*out_ecx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10221f0d;
         default:
             break;
@@ -52,7 +52,7 @@ E_10221ef0:;
 E_10221f0d:;
     *out_esi = in_esi;
     *out_edx = self->f_0;
-    return XI_CALL_AT(0, (uintptr_t)((struct o_n17377 *)self->f_0)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)self->f_0);
+    return XI_CALL_AT(0, (uintptr_t)((struct o_101dc880_v19 *)self->f_0)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)self->f_0);
     return 0u;
 }
 

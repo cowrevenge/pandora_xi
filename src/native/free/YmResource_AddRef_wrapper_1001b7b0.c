@@ -6,10 +6,10 @@
 uintptr_t YmResource_AddRef_wrapper(struct o_1001b7b0_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     self->f_20 = (uint8_t)1u;
-    uint32_t *p = self->f_1c;
+    struct o_100013c0_t3 *p = self->f_1c;
     if (p != 0)
     {
-        uintptr_t q = *p;
+        uintptr_t q = p->f_0;
         *out_eax = (YmResource_AddRef(q, (*out_eax), q, (*out_edx), out_eax, out_edx), (*out_eax));
     }
     *out_edx = (*out_edx);

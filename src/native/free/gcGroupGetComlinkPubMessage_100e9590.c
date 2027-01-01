@@ -10,7 +10,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t gcGroupGetComlinkPubMessage(void *self, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx)
+uint32_t gcGroupGetComlinkPubMessage(void *self, uint32_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
@@ -36,9 +36,9 @@ uint32_t gcGroupGetComlinkPubMessage(void *self, uint32_t arg1, uintptr_t arg2, 
 L_100e95ae:;
     return (uint32_t)eax & 0xffffff00u;
 L_100e95b1:;
-    ((struct o_100e8fd0_v12 *)eax)->f_a_1 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100e8fd0_v12 *)eax)->f_4 = arg2;
-    ((struct o_100e8fd0_v12 *)eax)->f_8_2 = (uint16_t)((uint16_t)arg3);
+    ((struct o_10099ae0_v284 *)eax)->f_a = (uint8_t)((uint8_t)arg1);
+    ((struct o_10099ae0_v284 *)eax)->f_4 = arg2;
+    ((struct o_10099ae0_v284 *)eax)->f_8 = (uint16_t)((uint16_t)arg3);
     *out_eax = eax;
     t3 = enQueSet((struct o_100ddd20_0 *)eax, 0xcu, 0u, &pnx_callee_edx);
     return ((uint32_t)t3 & 0xffffff00u) | 1u;
@@ -48,4 +48,4 @@ L_100e95b1:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcGroupGetComlinkPubMessage(a0, a1, a2, a3, a4, a5, a6) gcGroupGetComlinkPubMessage((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define gcGroupGetComlinkPubMessage(a0, a1, a2, a3, a4, a5, a6) gcGroupGetComlinkPubMessage((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

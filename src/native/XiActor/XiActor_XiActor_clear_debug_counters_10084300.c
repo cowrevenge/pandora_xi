@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "XiActor_XiActor_clear_debug_counters_10084300.h"
 
-void XiActor_XiActor_clear_debug_counters(void)
+uint32_t XiActor_XiActor_clear_debug_counters(void)
 {
-    g_1047d614 = 0;
-    g_1047d618 = 0;
-    g_1047d61c.f_0_4 = 0;
-    g_1047d620 = 0;
-    g_1047d624 = 0;
-    g_1047d628 = 0;
-    g_1047d62c = 0;
-    return;
+    g_1047d614 = 0u;
+    g_1047d618 = 0u;
+    g_1047d61c.f_0_4 = 0u;
+    g_1047d620 = 0u;
+    g_1047d624 = 0u;
+    g_1047d628 = 0u;
+    g_1047d62c = 0u;
+    return 0u;
 }

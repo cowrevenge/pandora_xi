@@ -6,21 +6,51 @@
 
 void CYyOsmTask_ctor_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_edi = (*out_ecx);
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in_ebx = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t in0_edi = (*out_edi);
+    uint32_t in_edi = in0_edi;
+    uint32_t eax;
+    uint32_t ebx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    *out_eax = (CYyOsmTask_CYyOsmTask_ctor(XI_CAST(uint32_t *, param_1), out_eax, &pnx_callee_ecx), (*out_eax));
-      iVar1 = 0x101;
-      do {
-        *out_eax = (MathVector_ReturnThis((*out_ecx), out_eax), (*out_eax));
-        iVar1 = iVar1 + -1;
-      } while (iVar1 != 0);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032a81cu));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)((int)param_1 + 0x27U & 0xfffffff0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_edx = in_edx;
+    { pnx_callee_eax = (*out_eax); t1 = (CYyOsmTask_CYyOsmTask_ctor(XI_CAST(uint32_t *, param_1), &pnx_callee_eax, out_ecx), pnx_callee_eax); }
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    ebx = 0x101u;
+    esi = param_1 + 0x18u;
+L_10031022: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    { pnx_callee_eax = (*out_eax); t3 = (MathVector_ReturnThis(esi, &pnx_callee_eax), pnx_callee_eax); }
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    if (ebx != 1u)
+    {
+        ebx = ebx - 1u;
+        esi = esi + 0x40u;
+        goto L_10031022;
+    }
+    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x1032a81cu));
+    t5 = (param_1 + 0x27u & 0xffffff00u) | (param_1 + 0x27u & 0xf0u);
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14u), (uint32_t)(t5));
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    *out_edi = in_edi;
+    *out_edx = edx;
+    { *out_eax = param_1; return; }
 }

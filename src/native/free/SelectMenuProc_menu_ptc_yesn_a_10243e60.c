@@ -8,46 +8,74 @@
 
 void SelectMenuProc_menu_ptc_yesn_a(uint32_t param_1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x10669004u));
-*out_ecx = param_1;
-*out_ebx = 0u;
-*out_ecx = (uint32_t)((XI_GLOBAL(uint32_t, 0x10669004u)));
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    int iVar2;
-    uint32_t pcVar3;
-    uint32_t pcVar4;
-    iVar2 = (XI_GLOBAL(uint32_t, 0x10669004u));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u))) + (48), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, iVar2) + (42465), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, iVar2) + (24), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, iVar2) + (32), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, iVar2) + (42464), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, iVar2) + (20), (uint32_t)(1));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u))) + (24), (uint32_t)(param_1));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u))) + (20), (uint32_t)(1));
-      pcVar3 = (uint32_t)((XI_GLOBAL(uint32_t, 0x1066908cu)) * 0xb0 + 0x44 + (XI_GLOBAL(uint32_t, 0x10669080u)));
-      pcVar4 = (uint32_t)((XI_GLOBAL(uint32_t, 0x10669004u)) + 0x20);
-      do {
-        cVar1 = xi_ld8(XI_PTR(unsigned char *, pcVar3) + (0));
-        pcVar3 = pcVar3 + 1;
-        xi_st8(XI_PTR(unsigned char *, pcVar4) + (0), (uint8_t)(cVar1));
-        pcVar4 = pcVar4 + 1;
-      } while (cVar1 != '\0');
-      (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, (*out_ecx)), (*out_edx), in_esi, (pnx_sp0_src - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
-      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 0x103883c8u, 1, 0, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x14u), 0x103883c8u, 1, 0, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-      LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x30, (*out_edx), (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx);
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272139208u, 0u, (pnx_sp0_src - 0xcu), out_edx), 0u);
-      *out_eax = (uint32_t)((0x0u & 0xffffff00u) | ((uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u))) + (20)) == 0) & 0xffu)); return;
-/* COW_LIFTED END */
+    t1 = (XI_GLOBAL(uint32_t, 0x10669004u));
+    xi_st32(XI_PTR(unsigned char *, t1 + 0x30u), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, t1 + 0xa5e1u), (uint8_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, t1 + 0x18u), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, t1 + 0x20u), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, t1 + 0xa5e0u), (uint8_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, t1 + 0x14u), (uint32_t)(1u));
+    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x18u), (uint32_t)(param_1));
+    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x14u), (uint32_t)(1u));
+    eax = (XI_GLOBAL(uint32_t, 0x10669080u));
+    ecx = (XI_GLOBAL(uint32_t, 0x10669080u)) + (XI_GLOBAL(uint32_t, 0x1066908cu)) * 0xb0u + 0x44u;
+    edx = (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x20u;
+L_10243ebd: ;
+    t2 = xi_ld8(XI_PTR(unsigned char *, ecx));
+    xi_st8(XI_PTR(unsigned char *, edx), (uint8_t)((uint8_t)t2));
+    if ((uint8_t)t2 != 0u)
+    {
+        eax = (eax & 0xffffff00u) | t2;
+        ecx = ecx + 1u;
+        edx = edx + 1u;
+        goto L_10243ebd;
+    }
+    eax = (eax & 0xffffff00u) | t2;
+    ecx = ecx + 1u;
+    edx = edx + 1u;
+    *out_eax = eax;
+    *out_edx = edx;
+    t3 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), (*out_edx), reg_esi, (pnx_sp0_src - 0x8u), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    *out_ebx = 0u;
+    *out_edx = edx;
+    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, (*out_ebx), reg_edi, reg_esi, in_zf, (*out_ebx), reg_edi, reg_esi, (pnx_sp0_src - 0x14u), 0x103883c8u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
+    ecx = t5;
+    edx = t6;
+    t7 = (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x30u;
+    *out_eax = t7;
+    *out_edx = edx;
+    t8 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), t7, (*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, out_edx);
+    t9 = (*out_edx);
+    eax = t8;
+    edx = t9;
+    CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103883c8u, reg_esi, (pnx_sp0_src - 0xcu), out_edx);
+    *out_ebx = in_ebx;
+    { *out_eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669004u)) + 0x14u)) == 0u; return; }
 }

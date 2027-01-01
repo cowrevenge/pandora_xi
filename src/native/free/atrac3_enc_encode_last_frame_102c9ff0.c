@@ -14,13 +14,13 @@
 extern uintptr_t atrac3_enc_encode_frame_impl(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define atrac3_enc_encode_frame_impl(sp, ...) (atrac3_enc_encode_frame_impl)(__VA_ARGS__)
 #endif
-uint32_t atrac3_enc_encode_last_frame(uint32_t pnx_entry, void *self, uint32_t *arg4, struct o_102c9ff0_3 *arg1, uint32_t arg2, uint32_t *arg3, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t atrac3_enc_encode_last_frame(uint32_t pnx_entry, void *self, struct o_100013c0_t3 *arg4, struct o_102c9ff0_3 *arg1, uint32_t arg2, struct o_100013c0_t3 *arg3, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -37,34 +37,34 @@ uint32_t atrac3_enc_encode_last_frame(uint32_t pnx_entry, void *self, uint32_t *
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
             zf = in_zf;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102ca009;
         case 2:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
             zf = in_zf;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102ca010;
         case 3:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
             zf = in_zf;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102ca017;
         case 4:
             eax = (uint32_t)(*out_eax);
             zf = in_zf;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102ca01d;
         case 5:
             eax = (uint32_t)(*out_eax);
             zf = in_zf;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102ca031;
         default:
             break;
@@ -95,16 +95,16 @@ E_102ca017:;
         goto L_102ca031;
     }
 E_102ca01d:;
-    *arg4 = 1u;
-    *arg3 = 0u;
+    arg4->f_0 = 1u;
+    arg3->f_0 = 0u;
     *out_esi = in_esi;
     *out_edx = (uintptr_t)arg3;
     return 0u;
 L_102ca031:;
 E_102ca031:;
-    *arg4 = 0u;
+    arg4->f_0 = 0u;
     t3 = arg1->f_2c;
-    *arg3 = t3;
+    arg3->f_0 = t3;
     *out_esi = in_esi;
     *out_edx = (uintptr_t)arg3;
     return 0u;
@@ -115,4 +115,4 @@ E_102ca031:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define atrac3_enc_encode_last_frame(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) atrac3_enc_encode_last_frame(((a0) == 0x102ca009u ? 1u : (a0) == 0x102ca010u ? 2u : (a0) == 0x102ca017u ? 3u : (a0) == 0x102ca01du ? 4u : (a0) == 0x102ca031u ? 5u : 0u), (void *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (struct o_102c9ff0_3 *)(uintptr_t)(a3), (a4), (uint32_t *)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define atrac3_enc_encode_last_frame(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) atrac3_enc_encode_last_frame(((a0) == 0x102ca009u ? 1u : (a0) == 0x102ca010u ? 2u : (a0) == 0x102ca017u ? 3u : (a0) == 0x102ca01du ? 4u : (a0) == 0x102ca031u ? 5u : 0u), (void *)(uintptr_t)(a1), (struct o_100013c0_t3 *)(uintptr_t)(a2), (struct o_102c9ff0_3 *)(uintptr_t)(a3), (a4), (struct o_100013c0_t3 *)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

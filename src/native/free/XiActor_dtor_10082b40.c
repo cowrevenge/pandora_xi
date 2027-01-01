@@ -1,57 +1,68 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10082b40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10082b40 */
+#define XI_TYPED
 #include "XiActor_dtor_10082b40.h"
 #include "ActorHandle_Destructor_100814e0.h"
 #include "ActorHandle_ResolveObject_10081600.h"
 #include "CMoTask_Destructor_100747c0.h"
 #include "CTkInputCtrl_ReleaseActor_10157b10.h"
-#include "XiActorHandle_GetActor_10081550.h"
 #include "XiActorHandle_SetActor_100814f0.h"
 #include "XiActor_DeleteAttachments_10082b10.h"
 #include "XiActor_Unlink_10081b60.h"
 #include "XiControlActor_OnDeleteActor_100aa870.h"
 
-void XiActor_dtor(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: XiActorHandle_GetActor */
+#ifdef XI_JUDGE32
+#include "XiActorHandle_GetActor_10081550.h"
+#ifdef XI_STACK
+#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#endif
+#else
+extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
+#endif
+void XiActor_dtor(struct o_10082b40_0 *self, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = (*out_eax);
-    uint32_t ecx;
-    uint32_t edx = in_edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
     uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
-    uint32_t t20;
-    uint32_t t21;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    xi_st32(self + (0), (uint32_t)(0x1032cfe0u));
+    uintptr_t t17;
+    uintptr_t t18;
+    uintptr_t t19;
+    uintptr_t t2;
+    uintptr_t t20;
+    uintptr_t t21;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    self->f_0 = (struct o_n17971 *)c_1032cfe0;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(XiControlActor_OnDeleteActor((uint32_t)(uintptr_t)(self), edx, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (XI_AT(-16) XiControlActor_OnDeleteActor((uintptr_t)self, (*out_edx), out_edx));
     t2 = (*out_edx);
-    (XiActor_DeleteAttachments(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, t2, in_esi, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    ((XI_AT(-12) XiActor_DeleteAttachments(0u, (struct o_10082b10_1 *)self, (*out_eax), t2, reg_esi, (struct o_10082b10_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x10487f74u), edx, 0u, (pnx_sp0_src - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = XiActorHandle_GetActor(-12, (uintptr_t)(&g_10487f74), (*out_edx), reg_esi, &pnx_callee_eax, out_edx);
     t5 = (*out_edx);
-    if (t4 != (uint32_t)(uintptr_t)(self))
+    if (t4 != (uintptr_t)self)
     {
         edx = t5;
     }
@@ -60,16 +71,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = t4;
         edx = t5;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        (XiActorHandle_SetActor(XI_CAST(unsigned char *, 0x10487f74u), 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        XiActorHandle_SetActor((struct o_100814f0_0 *)(&g_10487f74), 0, (*out_edx), out_edx);
         t6 = (*out_edx);
         edx = t6;
     }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = XiActorHandle_GetActor(-12, (uintptr_t)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx);
     t8 = (*out_edx);
-    if (t7 != (uint32_t)(uintptr_t)(self))
+    if (t7 != (uintptr_t)self)
     {
         edx = t8;
     }
@@ -78,16 +87,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = t7;
         edx = t8;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        (XiActorHandle_SetActor(XI_CAST(unsigned char *, 0x1047d600u), 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        XiActorHandle_SetActor((struct o_100814f0_0 *)(&g_1047d600), 0, (*out_edx), out_edx);
         t9 = (*out_edx);
         edx = t9;
     }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t10 = ActorHandle_ResolveObject(XI_CAST(unsigned char *, 0x10487f58u), 0u, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (uintptr_t)(XI_AT(-12) ActorHandle_ResolveObject((struct o_10081600_0 *)(&g_10487f58), reg_esi, &pnx_callee_eax, out_edx));
     t11 = (*out_edx);
-    if (t10 != (uint32_t)(uintptr_t)(self))
+    if (t10 != (uintptr_t)self)
     {
         eax = t10;
         edx = t11;
@@ -98,37 +105,42 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t11;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t12 = XiActorHandle_SetActor(XI_CAST(unsigned char *, 0x10487f58u), 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t12 = XiActorHandle_SetActor((struct o_100814f0_0 *)(&g_10487f58), 0, (*out_edx), out_edx);
         t13 = (*out_edx);
         eax = t12;
         edx = t13;
     }
-    if ((XI_GLOBAL(uint32_t, 0x1057876cu)) != 0u)
+    if (g_1057876c != 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1057876cu));
+        ecx = g_1057876c;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-    t14 = (uint32_t)(uintptr_t)((CTkInputCtrl_ReleaseActor(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t14 = (XI_AT(-16) CTkInputCtrl_ReleaseActor((struct o_10157b10_0 *)ecx, (uintptr_t)self, eax, (*out_edx), out_edx));
         t15 = (*out_edx);
         eax = t14;
         edx = t15;
     }
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t16 = (uint32_t)(uintptr_t)((XiActor_Unlink((uint32_t)(uintptr_t)(self)), 0u));
+    XiActor_Unlink((struct o_10081b60_0 *)self);
+    t16 = 0u;
     t17 = (*out_edx);
     *out_edx = t17;
-    t18 = (uint32_t)(uintptr_t)(XiActorHandle_SetActor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu), 0u, edx, (uint32_t *)(uintptr_t)(out_edx)));
+    t18 = XiActorHandle_SetActor((struct o_100814f0_0 *)(&self->a_44[1].f_8), 0, (*out_edx), out_edx);
     t19 = (*out_edx);
-    xi_st32(self + (112), (uint32_t)(0u));
-    xi_st32(self + (180), (uint32_t)(0u));
+    self->f_70 = 0;
+    self->f_b4 = 0u;
     *out_edx = t19;
-    t20 = (uint32_t)(uintptr_t)((ActorHandle_Destructor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu)), 0u));
+    t20 = ActorHandle_Destructor((struct o_10002780_0 *)(&self->a_44[1].f_8));
     t21 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = t21;
-    CMoTask_Destructor((uint32_t)(uintptr_t)(self), t20, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
+    {
+        *out_edx = t21;
+        *out_eax = (XI_AT(0) CMoTask_Destructor((uintptr_t)self, t20, out_edx));
+    }
     return;
 }
+
+#undef XiActorHandle_GetActor
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_dtor(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiActor_dtor((struct o_10082b40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

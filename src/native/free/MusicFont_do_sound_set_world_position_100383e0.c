@@ -7,21 +7,21 @@ uint32_t MusicFont_do_sound_set_world_position(uintptr_t arg1, uint32_t arg3, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #else
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uint32_t l_14;
-    float l_10;
-    uint32_t l_c;
-    uint32_t l_8;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_10014390_v713 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
 #endif
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t reg_ecx = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     double d1;
@@ -48,16 +48,16 @@ uint32_t MusicFont_do_sound_set_world_position(uintptr_t arg1, uint32_t arg3, ui
         {
             arg_0x8 = 0u;
         }
-        l_14 = arg3;
-        l_18 = (uintptr_t)(&l_10);
-        l_1c = arg1;
-        l_c = 0u;
+        l_14.f_0 = arg3;
+        l_18.f_0 = (uintptr_t)(&l_10);
+        l_1c.f_0 = arg1;
+        l_c.f_0 = 0u;
         d1 = (double)((float)((double)((int32_t)arg_0x8)));
-        l_10 = (float)((float)d1);
-        l_8 = 0u;
+        l_10.f_0 = (float)((float)d1);
+        l_8.f_0 = 0u;
         *out_eax = arg3;
         *out_edx = (uintptr_t)(&l_10);
-        t2 = ((XI_AT(-32) sound_set_world_position((struct o_10035fb0_v13 *)arg1, &l_10, arg3, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx)), 0u);
+        t2 = sound_set_world_position((struct o_10035fb0_v13 *)arg1, &l_10, arg3, pnx_callee_st, &pnx_callee_top, 0x27fu, &reg_ecx, out_edx, (uint32_t)(*out_eax));
         t3 = (*out_edx);
         eax = t2;
         edx = t3;

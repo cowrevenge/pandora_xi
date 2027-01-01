@@ -6,7 +6,7 @@
 void XiPng_ctor(struct o_10253930_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     *out_esi = (uint32_t)(*out_ecx);
-    param_1->f_0 = (void *)c_1033ce54;
+    param_1->f_0 = (uintptr_t)c_1033ce54;
     (XiPng_XiPng_clear((struct o_102539e0_0 *)param_1), 0u);
     *out_eax = (uintptr_t)param_1;
     return;

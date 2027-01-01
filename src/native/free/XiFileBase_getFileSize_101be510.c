@@ -18,13 +18,13 @@ uint32_t XiFileBase_getFileSize(uintptr_t arg1, uint32_t in_edx, uintptr_t *out_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-36)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #else
-    uintptr_t l_2c;
-    uintptr_t l_28;
+    struct o_10010020_4 l_2c;
+    struct o_10010020_4 l_28;
     struct x_YmMcb l_24;
     uint32_t l_10;
 #endif
@@ -37,8 +37,8 @@ uint32_t XiFileBase_getFileSize(uintptr_t arg1, uint32_t in_edx, uintptr_t *out_
     uintptr_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
-    l_28 = (uintptr_t)(&l_24);
-    l_2c = arg1;
+    l_28.f_0 = (uintptr_t)(&l_24);
+    l_2c.f_0 = arg1;
     *out_edx = in_edx;
     t1 = ((uint32_t)free_stat_103124c7(-48, 0x0u, (*out_ecx), arg1, (uintptr_t)(&l_24), 0u, 0u, 0u, edx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_edx);

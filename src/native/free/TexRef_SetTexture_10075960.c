@@ -1,33 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10075960.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10075960 */
+#define XI_TYPED
 #include "TexRef_SetTexture_10075960.h"
 
-void TexRef_SetTexture(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src)
+void TexRef_SetTexture(struct o_10025860_0 **self, uint32_t arg1)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t t1;
-    uint32_t t2;
-    if (xi_ld32(self + (0)) == 0u) goto L_10075992;
-    eax = xi_ld32(self + (0));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (64)) == 0u)
+    uintptr_t t1;
+    uintptr_t t2;
+    if ((*self) == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (68));
+        goto L_10075992;
+    }
+    eax = (uintptr_t)(*self);
+    if (((struct o_10025860_0 *)eax)->f_40 == 0u)
+    {
+        eax = ((struct o_10025860_0 *)eax)->f_44;
     }
     else
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (64));
+        ecx = ((struct o_10025860_0 *)eax)->f_40;
         eax = ecx;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(eax));
+    t1 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    XI_CALL_AT(0, (uintptr_t)((struct o_1003e9a0_v67 *)(*((uintptr_t *)t1)))->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)arg1, (uintptr_t)((uint32_t)eax));
     return;
-L_10075992: ;
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg1), 0u);
+L_10075992:;
+    t2 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    XI_CALL_AT(0, (uintptr_t)((struct o_1003e9a0_v67 *)(*((uintptr_t *)t2)))->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)0u);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TexRef_SetTexture(a0, a1, a2) (XI_SP(a2) TexRef_SetTexture((struct o_10025860_0 **)(uintptr_t)(a0), (a1)))

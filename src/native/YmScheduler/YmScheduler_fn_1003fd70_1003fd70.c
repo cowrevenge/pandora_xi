@@ -9,13 +9,13 @@ void YmScheduler_fn_1003fd70(struct o_1003fd70_0 *param_1, uintptr_t *out_eax, u
     *out_esi = (*out_ecx);
     uint8_t bVar1;
     uintptr_t iVar2;
-    bVar1 = param_1->f_30 & 0xf;
+    bVar1 = param_1->f_30_1 & 0xf;
     if ((bVar1 < 5) || (7 < bVar1))
     {
-        *out_eax = (uintptr_t)(&param_1->f_80);
+        *out_eax = (uintptr_t)(&param_1->a_48[14]);
         return;
     }
-    iVar2 = (YmElem_GetRgbInt((uintptr_t)param_1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    iVar2 = (YmElem_GetRgbInt((struct o_1003fcf0_0 *)param_1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     *out_eax = (uint32_t)((uint32_t)iVar2 + (((uint32_t)param_1->f_34) * 0x10));
     return;
 }

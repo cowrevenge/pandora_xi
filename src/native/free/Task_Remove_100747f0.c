@@ -1,110 +1,64 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100747f0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100747f0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Task_Remove_100747f0.h"
 
-uintptr_t Task_Remove(uint32_t pnx_entry, struct o_100747f0_1 *self, struct o_100747f0_2 *arg1, uintptr_t in_eax, struct o_100747f0_1 *in_ecx, struct o_100747d0_1 *in_edx, uintptr_t *out_esi)
+uint32_t Task_Remove(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_esi)
 {
-    uint32_t l_4;
-    uintptr_t eax = in_eax;
-    uintptr_t edx;
-    uintptr_t t1;
-    struct o_100747f0_v36 *t2;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
     switch (pnx_entry)
     {
-        case 1:
-            eax = in_eax;
-            self = in_ecx;
-            *out_esi = l_4;
-            goto E_100747fa;
-        case 2:
-            eax = in_eax;
-            self = in_ecx;
-            edx = (uintptr_t)in_edx;
-            *out_esi = l_4;
-            goto E_100747fe;
-        case 3:
-            eax = in_eax;
-            self = in_ecx;
-            edx = (uintptr_t)in_edx;
-            *out_esi = l_4;
-            goto E_10074802;
-        case 4:
-            eax = in_eax;
-            edx = (uintptr_t)in_edx;
-            *out_esi = l_4;
-            goto E_1007480b;
-        case 5:
-            eax = in_eax;
-            self = in_ecx;
-            edx = (uintptr_t)in_edx;
-            *out_esi = l_4;
-            goto E_1007480f;
-        case 6:
-            eax = in_eax;
-            edx = (uintptr_t)in_edx;
-            *out_esi = l_4;
-            goto E_10074813;
-        case 7:
-            eax = in_eax;
-            self = in_ecx;
-            edx = (uintptr_t)in_edx;
-            *out_esi = l_4;
-            goto E_1007482b;
-        case 8:
-            eax = in_eax;
-            edx = (uintptr_t)in_edx;
-            *out_esi = l_4;
-            goto E_1007483f;
-        default:
-            break;
+    case 0x100747fau: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100747fa;
+    case 0x100747feu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100747fe;
+    case 0x10074802u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074802;
+    case 0x1007480bu: eax = in_eax; edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007480b;
+    case 0x1007480fu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007480f;
+    case 0x10074813u: eax = in_eax; edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074813;
+    case 0x1007482bu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007482b;
+    case 0x1007483fu: eax = in_eax; edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007483f;
+    default: break;
     }
-E_100747f0:;
-    if (self->f_24 == 0)
+
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u)) == 0u)
     {
-        eax = self->f_24;
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u));
         goto L_1007483f;
     }
-    eax = self->f_24;
-E_100747fa:;
+    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u));
+    E_100747fa: ;
     edx = 0u;
-L_100747fe:;
-E_100747fe:;
-    if (eax == (uintptr_t)arg1)
+L_100747fe: ;
+    E_100747fe: ;
+    if (eax == arg1) goto L_1007480f;
+    E_10074802: ;
+    if (xi_ld32(XI_PTR(unsigned char *, eax + 0x28u)) != 0u)
     {
-        goto L_1007480f;
-    }
-E_10074802:;
-    if (((struct o_100747f0_3 *)eax)->f_28 != 0)
-    {
-        edx = (uintptr_t)((struct o_100747f0_3 *)eax);
-        eax = ((struct o_100747f0_3 *)eax)->f_28;
+        edx = eax;
+        eax = xi_ld32(XI_PTR(unsigned char *, eax + 0x28u));
         goto L_100747fe;
     }
-    eax = ((struct o_100747f0_3 *)eax)->f_28;
-E_1007480b:;
+    eax = xi_ld32(XI_PTR(unsigned char *, eax + 0x28u));
+    E_1007480b: ;
     return eax;
-L_1007480f:;
-E_1007480f:;
-    if (edx == 0)
-    {
-        goto L_1007482b;
-    }
-E_10074813:;
-    t1 = ((struct o_100747f0_v29 *)eax)->f_28;
-    ((struct o_100747f0_v29 *)edx)->f_28 = t1;
-    arg1->f_28 = 0u;
-    arg1->f_10 = 0u;
-    return (uintptr_t)((struct o_100747f0_v29 *)eax);
-L_1007482b:;
-E_1007482b:;
-    t2 = ((struct o_100747f0_v35 *)eax)->f_28;
-    self->f_24 = (uintptr_t)t2;
-    arg1->f_28 = 0u;
-    arg1->f_10 = 0u;
-L_1007483f:;
-E_1007483f:;
+L_1007480f: ;
+    E_1007480f: ;
+    if (edx == 0u) goto L_1007482b;
+    E_10074813: ;
+    t1 = xi_ld32(XI_PTR(unsigned char *, eax + 0x28u));
+    xi_st32(XI_PTR(unsigned char *, edx + 0x28u), (uint32_t)(t1));
+    xi_st32(XI_PTR(unsigned char *, arg1 + 0x28u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1 + 0x10u), (uint32_t)(0u));
+    return t1;
+L_1007482b: ;
+    E_1007482b: ;
+    t2 = xi_ld32(XI_PTR(unsigned char *, eax + 0x28u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u), (uint32_t)(t2));
+    xi_st32(XI_PTR(unsigned char *, arg1 + 0x28u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1 + 0x10u), (uint32_t)(0u));
+L_1007483f: ;
+    E_1007483f: ;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define Task_Remove(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)Task_Remove(((a0) == 0x100747fau ? 1u : (a0) == 0x100747feu ? 2u : (a0) == 0x10074802u ? 3u : (a0) == 0x1007480bu ? 4u : (a0) == 0x1007480fu ? 5u : (a0) == 0x10074813u ? 6u : (a0) == 0x1007482bu ? 7u : (a0) == 0x1007483fu ? 8u : 0u), (struct o_100747f0_1 *)(uintptr_t)(a1), (struct o_100747f0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_100747f0_1 *)(uintptr_t)(a4), (struct o_100747d0_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7)))

@@ -1,19 +1,25 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012a900 */
 #define XI_TYPED
 #include "tkstrncmp_wrapper_step_strncmp_1012a900.h"
-#include "fn_10312980_10312980.h"
 
+/* not converted yet: fn_10312980 */
+#ifdef XI_JUDGE32
+#include "fn_10312980_10312980.h"
+#define fn_10312980(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10312980)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
+#else
+extern uintptr_t fn_10312980(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#endif
 uint32_t tkstrncmp_wrapper_step_strncmp(uint32_t pnx_entry, void *self, uintptr_t arg1, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uint32_t af;
     uint32_t cf;
@@ -43,12 +49,12 @@ uint32_t tkstrncmp_wrapper_step_strncmp(uint32_t pnx_entry, void *self, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1012a90e;
         case 2:
             eax = (*out_eax);
@@ -62,12 +68,12 @@ uint32_t tkstrncmp_wrapper_step_strncmp(uint32_t pnx_entry, void *self, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1012a929;
         case 3:
             eax = (*out_eax);
@@ -81,12 +87,12 @@ uint32_t tkstrncmp_wrapper_step_strncmp(uint32_t pnx_entry, void *self, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1012a93e;
         case 4:
             eax = (*out_eax);
@@ -100,17 +106,16 @@ uint32_t tkstrncmp_wrapper_step_strncmp(uint32_t pnx_entry, void *self, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1012a948;
         default:
             break;
     }
-E_1012a900:;
     ecx = (uintptr_t)self;
     edx = (uintptr_t)(&g_1036f1b0);
     esi = 0u;
@@ -148,7 +153,7 @@ E_1012a90e:;
     t1 = (~((uint32_t)ecx)) - 1u;
     *out_eax = (uint32_t)eax;
     *out_ecx = t1;
-    t2 = fn_10312980((struct x_menu_conf1 *)arg1, (void *)((struct x_menu_conf1 *)edx), t1, in_df);
+    t2 = fn_10312980(arg1, (uintptr_t)((struct x_menu_conf1 *)edx), t1, in_df);
     t3 = (*out_ecx);
     if (t2 == 0)
     {
@@ -175,9 +180,9 @@ E_1012a948:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return ((uint32_t)eax & 0xffff0000u) | ((uint16_t)esi);
-    return (uint32_t)eax;
 }
 
+#undef fn_10312980
 #undef l_4
 #undef l_8
 #undef l_c

@@ -18,18 +18,27 @@ uint32_t sqshCurvesGetNumSmoothPoints(uint32_t pnx_entry, void *self, struct o_1
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -41,96 +50,95 @@ uint32_t sqshCurvesGetNumSmoothPoints(uint32_t pnx_entry, void *self, struct o_1
             eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102adccd;
         case 2:
             eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102adcd4;
         case 3:
             eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102adcdc;
         case 4:
             eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102adce1;
         case 5:
             eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102adcf7;
         case 6:
             eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102add0b;
         case 7:
             eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102add1a;
         case 8:
             eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102add22;
         case 9:
             eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102add36;
         case 10:
             eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_102add45;
         default:
             break;
     }
-E_102adcc0:;
     if (arg1->f_34 == 0)
     {
         eax = (uintptr_t)arg1->f_34;
@@ -139,12 +147,12 @@ E_102adcc0:;
     }
     eax = (uintptr_t)arg1->f_34;
 E_102adccd:;
-    if (((struct o_10028cd0_v254 *)eax)->f_14 == 0u)
+    if (((struct o_10028cd0_v255 *)eax)->f_14 == 0u)
     {
-        ecx = ((struct o_10028cd0_v254 *)eax)->f_14;
+        ecx = ((struct o_10028cd0_v255 *)eax)->f_14;
         goto L_102add22;
     }
-    ecx = ((struct o_10028cd0_v254 *)eax)->f_14;
+    ecx = ((struct o_10028cd0_v255 *)eax)->f_14;
 E_102adcd4:;
     if (((int32_t)arg2) < 0)
     {
@@ -163,14 +171,22 @@ L_102adcf7:;
 E_102adcf7:;
     *out_eax = eax;
     *out_ecx = (uint32_t)ecx;
-    t1 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_10.f_0 = (uintptr_t)(&g_103bef68);
+        l_c.f_0 = 0x44du;
+        t1 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t2 = (*out_ecx);
     eax = t1;
     ecx = t2;
 E_102add0b:;
     t3 = arg1->f_44;
     *out_edx = t3;
-    sq_debug_printf(-36, (uintptr_t)(&g_103bf140), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf140));
+    {
+        l_1c.f_0 = arg2;
+        l_18.f_0 = t3;
+        sq_debug_printf(-36, (uintptr_t)(&g_103bf140), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf140));
+    }
     t4 = (*out_edx);
     edx = t4;
 E_102add1a:;
@@ -183,7 +199,11 @@ E_102add22:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t5 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_10.f_0 = (uintptr_t)(&g_103bef68);
+        l_c.f_0 = 0x44au;
+        t5 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;
@@ -191,7 +211,10 @@ E_102add22:;
     edx = t7;
 E_102add36:;
     *out_edx = edx;
-    sq_debug_printf(-32, (uintptr_t)(&g_103beaa4), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103beaa4));
+    {
+        l_18.f_0 = (uintptr_t)(&g_103bf160);
+        sq_debug_printf(-32, (uintptr_t)(&g_103beaa4), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103beaa4));
+    }
     t8 = (*out_edx);
     edx = t8;
 E_102add45:;
@@ -199,12 +222,15 @@ E_102add45:;
     *out_edi = in_edi;
     *out_edx = edx;
     return 0u;
-    return (uint32_t)eax;
 }
 
 #undef sq_debug_printf
+#undef l_10
+#undef l_18
+#undef l_1c
 #undef l_4
 #undef l_8
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqshCurvesGetNumSmoothPoints(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) sqshCurvesGetNumSmoothPoints(((a0) == 0x102adccdu ? 1u : (a0) == 0x102adcd4u ? 2u : (a0) == 0x102adcdcu ? 3u : (a0) == 0x102adce1u ? 4u : (a0) == 0x102adcf7u ? 5u : (a0) == 0x102add0bu ? 6u : (a0) == 0x102add1au ? 7u : (a0) == 0x102add22u ? 8u : (a0) == 0x102add36u ? 9u : (a0) == 0x102add45u ? 10u : 0u), (void *)(uintptr_t)(a1), (struct o_102adcc0_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

@@ -6,28 +6,27 @@
 
 uint32_t text_do_vsprintf(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x80cu;
-uint32_t t1;
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_esi = in_esi;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-;
+
     xi_st32(pnx_sp0 + (-2052), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
     xi_st32(pnx_sp0 + (-2056), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-2060), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-2048))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-2048));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x810u);
-    fn_10314982(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-2048)), arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), in_ebp, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0x810u), out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    { xi_st32(pnx_sp0 + (-2048), (uint32_t)(xi_ld32(pnx_sp0 + (-2048)))); xi_st32(pnx_sp0 + (-2044), (uint32_t)(xi_ld32(pnx_sp0 + (-2044)))); pnx_callee_eax = (*out_eax); fn_10314982(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-2048)), arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), reg_ebp, (*out_edx), reg_esi, reg_esi, (pnx_sp0_src - 0x810u), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi); }
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-2052), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-2048))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-2048));
     *out_edx = t1;
-    pnx_esp = pnx_sp0_src - 0x7f8u;
-    t2 = std_string_assign_cstr(XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-2048)), 0u, 0u, (pnx_sp0_src - 0x808u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = std_string_assign_cstr(XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-2048)), 0u, (*out_eax), (pnx_sp0_src - 0x808u), &pnx_callee_eax, out_edx);
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;
-    return 0u;
 }

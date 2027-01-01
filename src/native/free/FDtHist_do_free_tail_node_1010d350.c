@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FDtHist_do_free_tail_node_1010d350.h"
 
-void FDtHist_do_free_tail_node(struct o_1010d350_0 *self, struct o_1010d350_1 *arg1, uint32_t in_ebp, uint32_t in_ebx, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void FDtHist_do_free_tail_node(struct o_1010d350_0 *self, struct o_1010d350_1 *arg1, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -77,7 +77,7 @@ L_1010d3bf:;
     if (((struct o_1010d350_v1 *)edi)->f_8 != 0)
     {
         eax = (uintptr_t)((struct o_1010d350_v1 *)edi)->f_8;
-        edi = (uintptr_t)((struct o_1006b090_v0 *)eax);
+        edi = (uintptr_t)((struct o_100295a0_0 *)eax);
     }
     goto L_1010d35f;
 L_1010d3ca:;
@@ -87,4 +87,4 @@ L_1010d3ca:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHist_do_free_tail_node(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) FDtHist_do_free_tail_node((struct o_1010d350_0 *)(uintptr_t)(a0), (struct o_1010d350_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define FDtHist_do_free_tail_node(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) FDtHist_do_free_tail_node((struct o_1010d350_0 *)(uintptr_t)(a0), (struct o_1010d350_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

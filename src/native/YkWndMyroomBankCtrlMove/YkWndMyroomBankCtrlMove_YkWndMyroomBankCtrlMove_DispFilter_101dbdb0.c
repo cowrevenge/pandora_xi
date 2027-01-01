@@ -46,7 +46,7 @@ uint32_t YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_DispFilter(struct o_101
     uint32_t t13;
     uintptr_t t14;
     uintptr_t t2;
-    uintptr_t t3;
+    uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -113,7 +113,7 @@ L_101dbdd3:;
     return 0;
 L_101dbdea:;
     t2 = ((uint32_t)in_edx & 0xffffff00u) | arg1->f_2;
-    t3 = CTkEquip_IsEquipment(-20, g_105781a8, t2, eax, in_ebx, t2, &pnx_callee_ebx, out_ecx, out_edx);
+    t3 = ((uint32_t)CTkEquip_IsEquipment(-20, g_105781a8, t2, eax, in_ebx, t2, &pnx_callee_ebx, out_ecx, out_edx));
     t4 = (*out_edx);
     if (((uint8_t)t3) == 0u)
     {

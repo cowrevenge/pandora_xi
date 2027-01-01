@@ -15,21 +15,30 @@
 extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
 #endif
-uint32_t FsMacroController__checkAndRunMacro(struct o_101a3500_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t FsMacroController__checkAndRunMacro(uintptr_t self, uintptr_t arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#else
+    struct o_100013c0_t3 l_14;
+#endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = self;
+    uint32_t eax;
     uintptr_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     *out_edx = in_edx;
-    t1 = CTkInputCtrl_fn_10123a70(-24, 1u, arg1, 1u, (*out_edx), arg1, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+    {
+        l_14.f_0 = 0x3eu;
+        t1 = ((uint32_t)CTkInputCtrl_fn_10123a70(-24, 1u, arg1, reg_ebx, (*out_edx), arg1, 0xffffffffu, &pnx_callee_eax, &reg_ecx, out_edx));
+    }
     t2 = (*out_edx);
     if (((uint8_t)t1) == 0u)
     {
@@ -38,24 +47,24 @@ uint32_t FsMacroController__checkAndRunMacro(struct o_101a3500_0 *self, uintptr_
     }
     eax = t1;
     edx = t2;
-    if (self->f_c != 0u)
+    if (((struct o_101a3500_0 *)self)->f_c != 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_c;
+        eax = (eax & 0xffffff00u) | ((struct o_101a3500_0 *)self)->f_c;
         goto L_101a3537;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | self->f_c;
-    t3 = ((uint32_t)edx & 0xffffff00u) | self->f_d;
-    t4 = (uint32_t)((uint32_t)(FsMacroContainer_runMacro((struct o_101a3300_0 *)self, t3, arg2, 0u, &pnx_callee_ebx), 0u));
+    eax = (eax & 0xffffff00u) | ((struct o_101a3500_0 *)self)->f_c;
+    t3 = ((uint32_t)edx & 0xffffff00u) | ((struct o_101a3500_0 *)self)->f_d;
+    t4 = FsMacroContainer_runMacro((struct o_101a3300_0 *)self, t3, arg2, reg_ebx, &pnx_callee_ebx, eax);
     return (t4 & 0xffffff00u) | 1u;
 L_101a3537:;
-    t5 = (uint32_t)((uint32_t)(FsMacroContainer_runMacro((struct o_101a3300_0 *)self, (uint32_t)eax, arg2, 0u, &pnx_callee_ebx), 0u));
+    t5 = FsMacroContainer_runMacro((struct o_101a3300_0 *)self, eax, arg2, reg_ebx, &pnx_callee_ebx, eax);
     return (t5 & 0xffffff00u) | 1u;
 L_101a3543:;
-    return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax & 0xffffff00u;
 }
 
 #undef CTkInputCtrl_fn_10123a70
+#undef l_14
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroController__checkAndRunMacro(a0, a1, a2, a3, a4, a5) (XI_SP(a4) FsMacroController__checkAndRunMacro((struct o_101a3500_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))
+#define FsMacroController__checkAndRunMacro(a0, a1, a2, a3, a4, a5) (XI_SP(a4) FsMacroController__checkAndRunMacro((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

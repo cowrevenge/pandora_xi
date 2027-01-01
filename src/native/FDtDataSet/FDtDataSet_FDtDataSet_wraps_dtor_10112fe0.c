@@ -22,7 +22,7 @@ void FDtDataSet_FDtDataSet_wraps_dtor(struct o_10112fe0_0 *self)
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    self->f_0 = (void *)c_10332f70;
+    self->f_0 = (struct x_KzFQuat *)c_10332f70;
     ((XI_AT(-8) XiFileManager_dtor((struct o_101c4570_0 *)(&self->f_8e8))), 0u);
     (FDtFileParser_dtor(-4, (uintptr_t)self, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
 }

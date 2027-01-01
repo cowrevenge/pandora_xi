@@ -7,25 +7,26 @@ void CTkMenuResource_load(uint32_t pnx_entry, struct o_101c7d40_1 *self, uintptr
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_10001e70_v183 *t10;
+    struct o_10001e70_v187 *t10;
     uintptr_t t11;
-    struct o_10001e70_v183 *t12;
+    struct o_10001e70_v187 *t12;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct o_10001e70_v183 *t8;
+    struct o_10001e70_v187 *t8;
     uint32_t t9;
     switch (pnx_entry)
     {
@@ -35,8 +36,8 @@ void CTkMenuResource_load(uint32_t pnx_entry, struct o_101c7d40_1 *self, uintptr
             edx = (*out_edx);
             self = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c7d5c;
         case 2:
             eax = (*out_eax);
@@ -44,8 +45,8 @@ void CTkMenuResource_load(uint32_t pnx_entry, struct o_101c7d40_1 *self, uintptr
             edx = (*out_edx);
             self = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c7d6e;
         case 3:
             eax = (*out_eax);
@@ -53,8 +54,8 @@ void CTkMenuResource_load(uint32_t pnx_entry, struct o_101c7d40_1 *self, uintptr
             edx = (*out_edx);
             self = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c7d91;
         case 4:
             eax = (*out_eax);
@@ -62,8 +63,8 @@ void CTkMenuResource_load(uint32_t pnx_entry, struct o_101c7d40_1 *self, uintptr
             edx = (*out_edx);
             self = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c7da3;
         case 5:
             eax = (*out_eax);
@@ -71,8 +72,8 @@ void CTkMenuResource_load(uint32_t pnx_entry, struct o_101c7d40_1 *self, uintptr
             edx = (*out_edx);
             self = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c7dac;
         case 6:
             eax = (*out_eax);
@@ -80,20 +81,19 @@ void CTkMenuResource_load(uint32_t pnx_entry, struct o_101c7d40_1 *self, uintptr
             edx = (*out_edx);
             self = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c7dbf;
         default:
             break;
     }
-E_101c7d40:;
     *out_eax = self->f_0;
     t1 = self->f_0;
-    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_101c7d40_t3 *)t1)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_100a2dd0_v187 *)t1)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t3 = self->f_0;
     self->f_4 = t2;
     *out_edx = t3;
-    t4 = XI_CALL_AT(-4, (uintptr_t)((struct o_101c7d40_t3 *)t3)->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t4 = XI_CALL_AT(-4, (uintptr_t)((struct o_100a2dd0_v187 *)t3)->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t5 = (*out_edx);
     t6 = (uintptr_t)self->f_c;
     self->f_8 = t4;
@@ -104,7 +104,11 @@ E_101c7d40:;
     E_101c7d5c:;
         t7 = (uint32_t)self->f_4 * (uint32_t)eax;
         *out_eax = eax;
-        t8 = ((struct o_10001e70_v183 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t7), out_eax, out_ecx, out_edx)));
+        {
+            pnx_callee_eax = (*out_eax);
+            *out_edx = edx;
+            t8 = ((struct o_10001e70_v187 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t7), &pnx_callee_eax, out_ecx, out_edx)));
+        }
         self->f_c = t8;
     }
 E_101c7d6e:;
@@ -115,7 +119,7 @@ E_101c7d6e:;
     ecx = t9 >> 2u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -132,7 +136,11 @@ E_101c7d6e:;
     E_101c7d91:;
         t11 = (uint32_t)self->f_8 << 2u;
         *out_eax = t11;
-        t12 = ((struct o_10001e70_v183 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t11), out_eax, out_ecx, out_edx)));
+        {
+            pnx_callee_eax = (*out_eax);
+            *out_edx = edx;
+            t12 = ((struct o_10001e70_v187 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t11), &pnx_callee_eax, out_ecx, out_edx)));
+        }
         self->f_10 = (uint32_t *)t12;
     }
 E_101c7da3:;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_png_set_PLTE_102f1ebd.h"
 
-void D3DX_png_set_PLTE(uint32_t param_1, struct o_102f1ebd_1 *param_2, uint32_t param_3, uint32_t param_4)
+void D3DX_png_set_PLTE(uint32_t param_1, struct o_102c379b_v515 *param_2, uint32_t param_3, uint32_t param_4)
 {
     if ((param_1 != 0) && (param_2 != 0))
     {
@@ -14,4 +14,4 @@ void D3DX_png_set_PLTE(uint32_t param_1, struct o_102f1ebd_1 *param_2, uint32_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_set_PLTE(a0, a1, a2, a3) D3DX_png_set_PLTE((a0), (struct o_102f1ebd_1 *)(uintptr_t)(a1), (a2), (a3))
+#define D3DX_png_set_PLTE(a0, a1, a2, a3) D3DX_png_set_PLTE((a0), (struct o_102c379b_v515 *)(uintptr_t)(a1), (a2), (a3))

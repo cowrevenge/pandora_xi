@@ -2,11 +2,8 @@
 #define XI_TYPED
 #include "cmdf_COM_COMBINE_10081460.h"
 
-void cmdf_COM_COMBINE(uint32_t param)
+uint32_t cmdf_COM_COMBINE(uint32_t param, uint32_t in_eax)
 {
-    uint8_t *addr = &g_1047d499;
-    uint32_t shift = param & 31u;
-    uint8_t al = (shift >= 8u) ? 0u : ((uint8_t)(1u << shift));
-    uint8_t dat = *addr;
-    *addr = (uint8_t)((uint8_t)(dat & ((uint8_t)(~al))));
+    g_1047d499 = (uint8_t)(g_1047d499 & ((uint8_t)(~((uint8_t)(((param & 0x1fu) != 0u) ? ((uint8_t)(1u << (param & 0x1fu))) : 1u)))));
+    return (in_eax & 0xffffff00u) | ((uint8_t)(~((uint8_t)(((param & 0x1fu) != 0u) ? ((uint8_t)(1u << (param & 0x1fu))) : 1u))));
 }

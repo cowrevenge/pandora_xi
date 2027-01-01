@@ -5,7 +5,7 @@
 
 void ntSysGetLastTeller(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_ecx = (uintptr_t)g_1066268c;
+    *out_ecx = g_1066268c;
     uintptr_t uVar1;
     if (g_1066268c == 0)
     {

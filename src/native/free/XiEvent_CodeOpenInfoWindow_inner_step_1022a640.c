@@ -10,7 +10,7 @@ void XiEvent_CodeOpenInfoWindow_inner_step(struct o_1022a640_0 *param_1, uintptr
     *out_eax = param_3;
     *out_edx = param_2;
     param_1->f_89 = (uint8_t)1;
-    ((XI_AT(0) OnKeyDown_menu_evitem((struct o_1022a660_0 *)((struct o_1022a640_5 *)(*out_ecx)), (*out_edx), param_3, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    ((XI_AT(0) OnKeyDown_menu_evitem((struct o_1022a660_0 *)((struct o_1022a640_5 *)(*out_ecx)), (*out_edx), param_3, 0u, 0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     return;
     return;
 }

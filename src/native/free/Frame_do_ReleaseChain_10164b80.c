@@ -4,12 +4,15 @@
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+void Frame_do_ReleaseChain(uintptr_t in_eax, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -44,7 +47,7 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     uintptr_t t124;
     uintptr_t t125;
     uintptr_t t126;
-    uintptr_t *t127;
+    uintptr_t t127;
     uintptr_t t128;
     uintptr_t t129;
     uintptr_t t13;
@@ -150,10 +153,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     else
     {
         ecx = (uintptr_t)g_1066909c;
-        *out_eax = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
+        *out_eax = *((uintptr_t *)ecx);
         *out_edx = in_edx;
-        t1 = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)(*((uint32_t *)t1)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v2 *)ecx), (uintptr_t)1u);
+        t1 = *((uintptr_t *)ecx);
+        t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t1)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t3 = (*out_edx);
         g_1066909c = 0;
         eax = t2;
@@ -161,23 +164,23 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     }
     if (g_106690a0 != 0)
     {
-        ecx = (uintptr_t)g_106690a0;
+        ecx = g_106690a0;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v10 *)ecx)->f_0;
-        t4 = ((struct o_10164b80_v10 *)ecx)->f_0;
-        t5 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t4)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v10 *)ecx), (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v12 *)ecx)->f_0;
+        t4 = ((struct o_10164b80_v12 *)ecx)->f_0;
+        t5 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t4)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t6 = (*out_edx);
-        g_106690a0 = 0;
+        g_106690a0 = 0u;
         eax = t5;
         edx = t6;
     }
     if (g_10669050 != 0)
     {
         ecx = g_10669050;
-        *out_eax = ((struct o_10164b80_v17 *)ecx)->f_0;
+        *out_eax = ((struct o_10164b80_v19 *)ecx)->f_0;
         *out_edx = edx;
-        t7 = ((struct o_10164b80_v17 *)ecx)->f_0;
-        t8 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t7)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t7 = ((struct o_10164b80_v19 *)ecx)->f_0;
+        t8 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t7)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t9 = (*out_edx);
         g_10669050 = 0u;
         eax = t8;
@@ -185,23 +188,23 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     }
     if (g_10668fac != 0)
     {
-        ecx = (uintptr_t)g_10668fac;
+        ecx = g_10668fac;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v26 *)ecx)->a_0[0].f_0;
-        t10 = ((struct o_10164b80_v26 *)ecx)->a_0[0].f_0;
-        t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_10114e30_v25 *)t10)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v26 *)ecx), (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v28 *)ecx)->f_0;
+        t10 = ((struct o_10164b80_v28 *)ecx)->f_0;
+        t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t10)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t12 = (*out_edx);
-        g_10668fac = 0;
+        g_10668fac = 0u;
         eax = t11;
         edx = t12;
     }
     if (g_10668fb0 != 0)
     {
         ecx = (uintptr_t)g_10668fb0;
-        *out_eax = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
+        *out_eax = *((uintptr_t *)ecx);
         *out_edx = edx;
-        t13 = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
-        t14 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t13)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v2 *)ecx), (uintptr_t)1u);
+        t13 = *((uintptr_t *)ecx);
+        t14 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t13)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t15 = (*out_edx);
         g_10668fb0 = 0;
         eax = t14;
@@ -211,9 +214,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = (uintptr_t)g_10668fb4;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v42 *)ecx)->a_0[0].f_0;
-        t16 = ((struct o_10164b80_v42 *)ecx)->a_0[0].f_0;
-        t17 = XI_CALL_AT(-4, (uintptr_t)((struct o_10114e30_v25 *)t16)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v42 *)ecx), (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v44 *)ecx)->f_0;
+        t16 = ((struct o_10164b80_v44 *)ecx)->f_0;
+        t17 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t16)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10164b80_v44 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t18 = (*out_edx);
         g_10668fb4 = 0;
         eax = t17;
@@ -222,10 +225,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10668fb8 != 0)
     {
         ecx = (uintptr_t)g_10668fb8;
-        *out_eax = ((struct o_10164b80_v49 *)ecx)->a_0[0].f_0;
+        *out_eax = ((struct o_10164b80_v51 *)ecx)->f_0;
         *out_edx = edx;
-        t19 = ((struct o_10164b80_v49 *)ecx)->a_0[0].f_0;
-        t20 = XI_CALL_AT(-4, (uintptr_t)((struct o_10114e30_v25 *)t19)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v49 *)ecx), (uintptr_t)1u);
+        t19 = ((struct o_10164b80_v51 *)ecx)->f_0;
+        t20 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t19)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10164b80_v51 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t21 = (*out_edx);
         g_10668fb8 = 0;
         eax = t20;
@@ -235,9 +238,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = (uintptr_t)g_10668fbc;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v58 *)ecx)->a_0[0].f_0;
-        t22 = ((struct o_10164b80_v58 *)ecx)->a_0[0].f_0;
-        t23 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t22)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v58 *)ecx), (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v60 *)ecx)->f_0;
+        t22 = ((struct o_10164b80_v60 *)ecx)->f_0;
+        t23 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t22)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10164b80_v60 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t24 = (*out_edx);
         g_10668fbc = 0;
         eax = t23;
@@ -246,10 +249,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10668fc0 != 0)
     {
         ecx = g_10668fc0;
-        *out_eax = ((struct o_10164b80_v65 *)ecx)->a_0[0].f_0;
+        *out_eax = ((struct o_10164b80_v67 *)ecx)->f_0;
         *out_edx = edx;
-        t25 = ((struct o_10164b80_v65 *)ecx)->a_0[0].f_0;
-        t26 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t25)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t25 = ((struct o_10164b80_v67 *)ecx)->f_0;
+        t26 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t25)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t27 = (*out_edx);
         g_10668fc0 = 0u;
         eax = t26;
@@ -259,9 +262,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = g_10668fc4;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v74 *)ecx)->a_0[0].f_0;
-        t28 = ((struct o_10164b80_v74 *)ecx)->a_0[0].f_0;
-        t29 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t28)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v76 *)ecx)->f_0;
+        t28 = ((struct o_10164b80_v76 *)ecx)->f_0;
+        t29 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t28)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t30 = (*out_edx);
         g_10668fc4 = 0u;
         eax = t29;
@@ -270,10 +273,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10668fc8 != 0)
     {
         ecx = (uintptr_t)g_10668fc8;
-        *out_eax = ((struct o_10164b80_v81 *)ecx)->a_0[0].f_0;
+        *out_eax = ((struct o_10164b80_v83 *)ecx)->f_0;
         *out_edx = edx;
-        t31 = ((struct o_10164b80_v81 *)ecx)->a_0[0].f_0;
-        t32 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t31)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v81 *)ecx), (uintptr_t)1u);
+        t31 = ((struct o_10164b80_v83 *)ecx)->f_0;
+        t32 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t31)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10164b80_v83 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t33 = (*out_edx);
         g_10668fc8 = 0;
         eax = t32;
@@ -283,9 +286,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = g_10669080;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v89 *)ecx)->f_0;
-        t34 = ((struct o_10164b80_v89 *)ecx)->f_0;
-        t35 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t34)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v91 *)ecx)->f_0;
+        t34 = ((struct o_10164b80_v91 *)ecx)->f_0;
+        t35 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t34)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t36 = (*out_edx);
         g_10669080 = 0u;
         eax = t35;
@@ -294,10 +297,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10669084 != 0)
     {
         ecx = (uintptr_t)g_10669084;
-        *out_eax = ((struct o_10164b80_v96 *)ecx)->a_0[0].f_0;
+        *out_eax = ((struct o_10164b80_v98 *)ecx)->f_0;
         *out_edx = edx;
-        t37 = ((struct o_10164b80_v96 *)ecx)->a_0[0].f_0;
-        t38 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t37)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v96 *)ecx), (uintptr_t)1u);
+        t37 = ((struct o_10164b80_v98 *)ecx)->f_0;
+        t38 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t37)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10164b80_v98 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t39 = (*out_edx);
         g_10669084 = 0;
         eax = t38;
@@ -307,9 +310,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = (uintptr_t)g_10669088;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v105 *)ecx)->a_0[0].f_0;
-        t40 = ((struct o_10164b80_v105 *)ecx)->a_0[0].f_0;
-        t41 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t40)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v105 *)ecx), (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v107 *)ecx)->f_0;
+        t40 = ((struct o_10164b80_v107 *)ecx)->f_0;
+        t41 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t40)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10164b80_v107 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t42 = (*out_edx);
         g_10669088 = 0;
         eax = t41;
@@ -318,10 +321,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10668ff0 != 0)
     {
         ecx = (uintptr_t)g_10668ff0;
-        *out_eax = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
+        *out_eax = *((uintptr_t *)ecx);
         *out_edx = edx;
-        t43 = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
-        t44 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t43)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v2 *)ecx), (uintptr_t)1u);
+        t43 = *((uintptr_t *)ecx);
+        t44 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t43)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t45 = (*out_edx);
         g_10668ff0 = 0;
         eax = t44;
@@ -331,9 +334,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = g_10668fcc;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v121 *)ecx)->f_0;
-        t46 = ((struct o_10164b80_v121 *)ecx)->f_0;
-        t47 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t46)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v123 *)ecx)->f_0;
+        t46 = ((struct o_10164b80_v123 *)ecx)->f_0;
+        t47 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t46)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t48 = (*out_edx);
         g_10668fcc = 0u;
         eax = t47;
@@ -342,10 +345,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10669058 != 0)
     {
         ecx = g_10669058;
-        *out_eax = ((struct o_10164b80_v128 *)ecx)->f_0;
+        *out_eax = ((struct o_10164b80_v130 *)ecx)->f_0;
         *out_edx = edx;
-        t49 = ((struct o_10164b80_v128 *)ecx)->f_0;
-        t50 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t49)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t49 = ((struct o_10164b80_v130 *)ecx)->f_0;
+        t50 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t49)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t51 = (*out_edx);
         g_10669058 = 0u;
         eax = t50;
@@ -353,23 +356,23 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     }
     if (g_1066905c != 0)
     {
-        ecx = (uintptr_t)g_1066905c;
+        ecx = g_1066905c;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v137 *)ecx)->f_0;
-        t52 = ((struct o_10164b80_v137 *)ecx)->f_0;
-        t53 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t52)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v137 *)ecx), (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v139 *)ecx)->f_0;
+        t52 = ((struct o_10164b80_v139 *)ecx)->f_0;
+        t53 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t52)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t54 = (*out_edx);
-        g_1066905c = 0;
+        g_1066905c = 0u;
         eax = t53;
         edx = t54;
     }
     if (g_10669068 != 0)
     {
         ecx = (uintptr_t)g_10669068;
-        *out_eax = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
+        *out_eax = *((uintptr_t *)ecx);
         *out_edx = edx;
-        t55 = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
-        t56 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t55)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v2 *)ecx), (uintptr_t)1u);
+        t55 = *((uintptr_t *)ecx);
+        t56 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t55)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t57 = (*out_edx);
         g_10669068 = 0;
         eax = t56;
@@ -379,9 +382,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = (uintptr_t)g_1066907c;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        t58 = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        t59 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t58)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v153 *)ecx), (uintptr_t)1u);
+        *out_edx = *((uintptr_t *)ecx);
+        t58 = *((uintptr_t *)ecx);
+        t59 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t58)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t60 = (*out_edx);
         g_1066907c = 0;
         eax = t59;
@@ -390,10 +393,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_1066906c != 0)
     {
         ecx = (uintptr_t)g_1066906c;
-        *out_eax = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
+        *out_eax = *((uintptr_t *)ecx);
         *out_edx = edx;
-        t61 = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
-        t62 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t61)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v2 *)ecx), (uintptr_t)1u);
+        t61 = *((uintptr_t *)ecx);
+        t62 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t61)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t63 = (*out_edx);
         g_1066906c = 0;
         eax = t62;
@@ -405,7 +408,7 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
         *out_eax = eax;
         *out_edx = *((uintptr_t *)ecx);
         t64 = *((uintptr_t *)ecx);
-        t65 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t64)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)1u);
+        t65 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t64)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t66 = (*out_edx);
         g_10669070 = 0;
         eax = t65;
@@ -417,7 +420,7 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
         *out_eax = *((uintptr_t *)ecx);
         *out_edx = edx;
         t67 = *((uintptr_t *)ecx);
-        t68 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t67)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)1u);
+        t68 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t67)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t69 = (*out_edx);
         g_10669074 = 0;
         eax = t68;
@@ -427,9 +430,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = g_10669078;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v185 *)ecx)->a_0[0].f_0;
-        t70 = ((struct o_10164b80_v185 *)ecx)->a_0[0].f_0;
-        t71 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t70)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v187 *)ecx)->f_0;
+        t70 = ((struct o_10164b80_v187 *)ecx)->f_0;
+        t71 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t70)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t72 = (*out_edx);
         g_10669078 = 0u;
         eax = t71;
@@ -441,7 +444,7 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
         *out_eax = *((uintptr_t *)ecx);
         *out_edx = edx;
         t73 = *((uintptr_t *)ecx);
-        t74 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t73)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)1u);
+        t74 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t73)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t75 = (*out_edx);
         g_10668ffc = 0;
         eax = t74;
@@ -451,9 +454,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = (uintptr_t)g_10669000;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v201 *)ecx)->a_0[0].f_0;
-        t76 = ((struct o_10164b80_v201 *)ecx)->a_0[0].f_0;
-        t77 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t76)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v201 *)ecx), (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v203 *)ecx)->f_0;
+        t76 = ((struct o_10164b80_v203 *)ecx)->f_0;
+        t77 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t76)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10164b80_v203 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t78 = (*out_edx);
         g_10669000 = 0;
         eax = t77;
@@ -462,10 +465,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10669004 != 0)
     {
         ecx = g_10669004;
-        *out_eax = ((struct o_10164b80_v208 *)ecx)->f_0;
+        *out_eax = ((struct o_10164b80_v210 *)ecx)->f_0;
         *out_edx = edx;
-        t79 = ((struct o_10164b80_v208 *)ecx)->f_0;
-        t80 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t79)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t79 = ((struct o_10164b80_v210 *)ecx)->f_0;
+        t80 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t79)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t81 = (*out_edx);
         g_10669004 = 0u;
         eax = t80;
@@ -475,9 +478,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = (uintptr_t)g_1066900c;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v217 *)ecx)->a_0[0].f_0;
-        t82 = ((struct o_10164b80_v217 *)ecx)->a_0[0].f_0;
-        t83 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t82)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v217 *)ecx), (uintptr_t)1u);
+        *out_edx = ((struct o_10164b80_v219 *)ecx)->f_0;
+        t82 = ((struct o_10164b80_v219 *)ecx)->f_0;
+        t83 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t82)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10164b80_v219 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t84 = (*out_edx);
         g_1066900c = 0;
         eax = t83;
@@ -486,10 +489,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_1066901c != 0)
     {
         ecx = (uintptr_t)g_1066901c;
-        *out_eax = ((struct o_10164b80_v224 *)ecx)->f_0;
+        *out_eax = ((struct o_10164b80_v226 *)ecx)->f_0;
         *out_edx = edx;
-        t85 = ((struct o_10164b80_v224 *)ecx)->f_0;
-        t86 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t85)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v224 *)ecx), (uintptr_t)1u);
+        t85 = ((struct o_10164b80_v226 *)ecx)->f_0;
+        t86 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t85)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10164b80_v226 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t87 = (*out_edx);
         g_1066901c = 0;
         eax = t86;
@@ -499,9 +502,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = (uintptr_t)g_10669024.f_0;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        t88 = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        t89 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t88)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v153 *)ecx), (uintptr_t)1u);
+        *out_edx = *((uintptr_t *)ecx);
+        t88 = *((uintptr_t *)ecx);
+        t89 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t88)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t90 = (*out_edx);
         g_10669024.f_0 = 0;
         eax = t89;
@@ -510,10 +513,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10669028 != 0)
     {
         ecx = (uintptr_t)g_10669028;
-        *out_eax = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
+        *out_eax = *((uintptr_t *)ecx);
         *out_edx = edx;
-        t91 = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
-        t92 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t91)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v2 *)ecx), (uintptr_t)1u);
+        t91 = *((uintptr_t *)ecx);
+        t92 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t91)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t93 = (*out_edx);
         g_10669028 = 0;
         eax = t92;
@@ -523,9 +526,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = (uintptr_t)g_1066902c;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        t94 = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        t95 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t94)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v153 *)ecx), (uintptr_t)1u);
+        *out_edx = *((uintptr_t *)ecx);
+        t94 = *((uintptr_t *)ecx);
+        t95 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t94)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t96 = (*out_edx);
         g_1066902c = 0;
         eax = t95;
@@ -534,10 +537,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10669030.f_0 != 0)
     {
         ecx = (uintptr_t)g_10669030.f_0;
-        *out_eax = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
+        *out_eax = *((uintptr_t *)ecx);
         *out_edx = edx;
-        t97 = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
-        t98 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t97)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v2 *)ecx), (uintptr_t)1u);
+        t97 = *((uintptr_t *)ecx);
+        t98 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t97)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t99 = (*out_edx);
         g_10669030.f_0 = 0;
         eax = t98;
@@ -547,9 +550,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = (uintptr_t)g_10669034;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        t100 = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        t101 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t100)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v153 *)ecx), (uintptr_t)1u);
+        *out_edx = *((uintptr_t *)ecx);
+        t100 = *((uintptr_t *)ecx);
+        t101 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t100)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t102 = (*out_edx);
         g_10669034 = 0;
         eax = t101;
@@ -558,10 +561,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10669038 != 0)
     {
         ecx = (uintptr_t)g_10669038;
-        *out_eax = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
+        *out_eax = *((uintptr_t *)ecx);
         *out_edx = edx;
-        t103 = ((struct o_10164b80_v2 *)ecx)->a_0[0].f_0;
-        t104 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t103)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v2 *)ecx), (uintptr_t)1u);
+        t103 = *((uintptr_t *)ecx);
+        t104 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t103)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t105 = (*out_edx);
         g_10669038 = 0;
         eax = t104;
@@ -571,9 +574,9 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     {
         ecx = (uintptr_t)g_10669040;
         *out_eax = eax;
-        *out_edx = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        t106 = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        t107 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t106)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v153 *)ecx), (uintptr_t)1u);
+        *out_edx = *((uintptr_t *)ecx);
+        t106 = *((uintptr_t *)ecx);
+        t107 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t106)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t108 = (*out_edx);
         g_10669040 = 0;
         eax = t107;
@@ -582,10 +585,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_1066903c != 0)
     {
         ecx = (uintptr_t)g_1066903c;
-        *out_eax = ((struct o_10164b80_v288 *)ecx)->a_0[0].f_0;
+        *out_eax = ((struct o_10164b80_v290 *)ecx)->f_0;
         *out_edx = edx;
-        t109 = ((struct o_10164b80_v288 *)ecx)->a_0[0].f_0;
-        t110 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t109)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v288 *)ecx), (uintptr_t)1u);
+        t109 = ((struct o_10164b80_v290 *)ecx)->f_0;
+        t110 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t109)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10164b80_v290 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t111 = (*out_edx);
         g_1066903c = 0;
         eax = t110;
@@ -597,7 +600,7 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
         *out_eax = eax;
         *out_edx = *((uintptr_t *)ecx);
         t112 = *((uintptr_t *)ecx);
-        t113 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t112)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)1u);
+        t113 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t112)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t114 = (*out_edx);
         g_10669048 = 0;
         eax = t113;
@@ -609,7 +612,7 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
         *out_eax = *((uintptr_t *)ecx);
         *out_edx = edx;
         t115 = *((uintptr_t *)ecx);
-        t116 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t115)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)1u);
+        t116 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t115)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t117 = (*out_edx);
         g_1066904c = 0;
         eax = t116;
@@ -621,7 +624,7 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
         *out_eax = eax;
         *out_edx = *((uintptr_t *)ecx);
         t118 = *((uintptr_t *)ecx);
-        t119 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t118)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)1u);
+        t119 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t118)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t120 = (*out_edx);
         g_10669044 = 0;
         eax = t119;
@@ -630,10 +633,10 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10668fd0 != 0)
     {
         ecx = g_10668fd0;
-        *out_eax = ((struct o_10164b80_v320 *)ecx)->a_0[0].f_0;
+        *out_eax = ((struct o_10164b80_v322 *)ecx)->f_0;
         *out_edx = edx;
-        t121 = ((struct o_10164b80_v320 *)ecx)->a_0[0].f_0;
-        t122 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t121)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t121 = ((struct o_10164b80_v322 *)ecx)->f_0;
+        t122 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t121)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t123 = (*out_edx);
         g_10668fd0 = 0u;
         eax = t122;
@@ -642,26 +645,26 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     if (g_10668fd4 != 0)
     {
         ecx = (uintptr_t)g_10668fd4;
-        *out_edx = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        t124 = ((struct o_10164b80_v153 *)ecx)->a_0[0].f_0;
-        XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t124)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v153 *)ecx), (uintptr_t)1u);
+        *out_edx = *((uintptr_t *)ecx);
+        t124 = *((uintptr_t *)ecx);
+        XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t124)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t125 = (*out_edx);
         g_10668fd4 = 0;
         edx = t125;
     }
     if (g_10669008 != 0)
     {
-        ecx = (uintptr_t)g_10669008;
+        ecx = g_10669008;
         *out_edx = edx;
-        XI_CALL_AT(-4, (uintptr_t)(*((struct o_10164b80_v335 *)ecx)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v335 *)ecx), (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)((struct o_10164b80_v337 *)ecx)->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t126 = (*out_edx);
         edx = t126;
     }
     t127 = g_1062194c;
     g_1066909c = 0;
-    g_106690a0 = 0;
+    g_106690a0 = 0u;
     g_10669050 = 0u;
-    g_10668fac = 0;
+    g_10668fac = 0u;
     g_10668fb0 = 0;
     g_10668fb4 = 0;
     g_10668fb8 = 0;
@@ -675,7 +678,7 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     g_10668ff0 = 0;
     g_10668fcc = 0u;
     g_10669058 = 0u;
-    g_1066905c = 0;
+    g_1066905c = 0u;
     g_10669068 = 0;
     g_1066906c = 0;
     g_10669070 = 0;
@@ -699,19 +702,25 @@ void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx,
     g_10669044 = 0;
     g_10668fd0 = 0u;
     g_10668fd4 = 0;
-    g_10669008 = 0;
+    g_10669008 = 0u;
     if (t127 != 0)
     {
-        eax = (uintptr_t)t127;
-        *out_eax = (uintptr_t)((uintptr_t *)eax);
+        eax = t127;
+        *out_eax = eax;
         *out_edx = edx;
-        t128 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*((uintptr_t *)eax)), in_edi, edx, in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        {
+            pnx_callee_eax = (*out_eax);
+            t128 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)((struct o_10010020_4 *)eax)->f_0, reg_edi, (*out_edx), reg_esi, (struct o_10071ec0_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        }
         t129 = (*out_edx);
-        ((XI_AT(-8) YmResource_fn_10071050((uintptr_t)((uintptr_t *)eax), 0u, 0u, &pnx_callee_ecx, out_edx)), 0u);
-        g_1062194c = 0;
+        {
+            reg_ecx = (uintptr_t)(&g_1062194c);
+            (XI_AT(-8) YmResource_fn_10071050((*out_eax), reg_edi, reg_esi, &reg_ecx, out_edx));
+        }
+        g_1062194c = 0u;
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Frame_do_ReleaseChain(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) Frame_do_ReleaseChain((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define Frame_do_ReleaseChain(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) Frame_do_ReleaseChain((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

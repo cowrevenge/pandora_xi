@@ -40,7 +40,7 @@ extern uintptr_t DmsgText_GetEntryPtr(uint32_t, uintptr_t, uintptr_t, uintptr_t,
 #else
 extern uintptr_t DmsgText_GetDwordEntry(uintptr_t, uintptr_t, uintptr_t *);
 #endif
-uint32_t DmsgText_do_GetDwordEntry(void *self, struct o_1015be00_v477 *arg1, struct o_10154570_16 *arg2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t DmsgText_do_GetDwordEntry(void *self, struct o_1015be00_v497 *arg1, struct o_10082460_1 *arg2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -53,7 +53,7 @@ uint32_t DmsgText_do_GetDwordEntry(void *self, struct o_1015be00_v477 *arg1, str
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    struct o_10078260_15 *t13;
+    struct x_menu_conf1 *t13;
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
@@ -72,7 +72,7 @@ uint32_t DmsgText_do_GetDwordEntry(void *self, struct o_1015be00_v477 *arg1, str
     uintptr_t t28;
     uintptr_t t29;
     uintptr_t t3;
-    struct o_10078260_15 *t30;
+    struct x_menu_conf1 *t30;
     uintptr_t t31;
     uintptr_t t32;
     uintptr_t t33;
@@ -104,7 +104,7 @@ uint32_t DmsgText_do_GetDwordEntry(void *self, struct o_1015be00_v477 *arg1, str
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = DmsgText_GetEntryPtr(0x0u, (uintptr_t)arg2, 7u, eax, out_edx);
+    t4 = ((uint32_t)DmsgText_GetEntryPtr(0x0u, (uintptr_t)arg2, 7u, eax, out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_ecx = t5;
@@ -119,7 +119,7 @@ uint32_t DmsgText_do_GetDwordEntry(void *self, struct o_1015be00_v477 *arg1, str
     t12 = (*out_edx);
     *out_ecx = t11;
     *out_edx = t12;
-    t13 = ((struct o_10078260_15 *)DmsgText_GetEntryPtr(0x0u, (uintptr_t)arg2, 4u, eax, out_edx));
+    t13 = ((struct x_menu_conf1 *)DmsgText_GetEntryPtr(0x0u, (uintptr_t)arg2, 4u, eax, out_edx));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     *out_ecx = t14;
@@ -130,7 +130,7 @@ uint32_t DmsgText_do_GetDwordEntry(void *self, struct o_1015be00_v477 *arg1, str
     *out_edx = t18;
     t19 = DmsgText_GetDwordEntry((uintptr_t)arg2, 2u, out_edx);
     t20 = (*out_edx);
-    (TargetMenu_InitTextRecord(-32, 0x0u, (uintptr_t)arg1, t10, t7, t4, t19, t16, (uintptr_t)t13, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    (TargetMenu_InitTextRecord(-32, 0x0u, (uintptr_t)arg1, t10, t7, t4, t19, t16, (uintptr_t)t13, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     return 1u;
 L_1015d69c:;
     *out_eax = eax;
@@ -151,7 +151,7 @@ L_1015d69c:;
     t29 = (*out_edx);
     *out_ecx = t28;
     *out_edx = t29;
-    t30 = ((struct o_10078260_15 *)DmsgText_GetEntryPtr(0x0u, (uintptr_t)arg2, 4u, eax, out_edx));
+    t30 = ((struct x_menu_conf1 *)DmsgText_GetEntryPtr(0x0u, (uintptr_t)arg2, 4u, eax, out_edx));
     t31 = (*out_ecx);
     t32 = (*out_edx);
     *out_ecx = t31;
@@ -173,4 +173,4 @@ L_1015d69c:;
 #undef DmsgText_GetDwordEntry
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_do_GetDwordEntry(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) DmsgText_do_GetDwordEntry((void *)(uintptr_t)(a0), (struct o_1015be00_v477 *)(uintptr_t)(a1), (struct o_10154570_16 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define DmsgText_do_GetDwordEntry(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) DmsgText_do_GetDwordEntry((void *)(uintptr_t)(a0), (struct o_1015be00_v497 *)(uintptr_t)(a1), (struct o_10082460_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

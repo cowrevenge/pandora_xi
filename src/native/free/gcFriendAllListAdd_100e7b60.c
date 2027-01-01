@@ -9,9 +9,9 @@ uintptr_t gcFriendAllListAdd(uint32_t pnx_entry, uintptr_t arg4, uint32_t arg5, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx = (*out_ecx);
@@ -30,48 +30,48 @@ uintptr_t gcFriendAllListAdd(uint32_t pnx_entry, uintptr_t arg4, uint32_t arg5, 
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100e7b69;
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100e7b90;
         case 3:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100e7bb9;
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100e7bbf;
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100e7bc3;
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100e7bcc;
         default:
             break;
@@ -85,7 +85,7 @@ E_100e7b69:;
     *out_eax = arg3;
     *out_ecx = arg2;
     *out_edx = arg4;
-    t1 = ((XI_AT(-32) POL_FRIEND_AddNormal(0xffffffffu, arg2, arg3, arg4, arg5, arg6, (void *)ecx, out_eax, out_ecx, out_edx)), (*out_eax));
+    t1 = (POL_FRIEND_AddNormal(0xffffffffu, arg2, arg3, arg4, arg5, arg6, ecx, out_eax, out_ecx, out_edx), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -110,7 +110,7 @@ E_100e7b90:;
     *out_eax = arg2;
     *out_ecx = arg4;
     *out_edx = arg3;
-    t4 = ((XI_AT(-32) POL_FRIEND_AddBlack(0xffffffffu, arg2, arg3, arg4, arg5, arg6, (void *)ecx, out_eax, out_ecx, out_edx)), (*out_eax));
+    t4 = (POL_FRIEND_AddBlack(0xffffffffu, arg2, arg3, arg4, arg5, arg6, ecx, out_eax, out_ecx, out_edx), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (((int32_t)t4) < 0)

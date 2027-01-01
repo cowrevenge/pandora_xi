@@ -4,7 +4,7 @@
 
 void mouse_wheel_mode_is_camera(uintptr_t *out_eax)
 {
-    if ((g_1066276c == 0) || (g_1066276c->f_44 != 2))
+    if ((g_1066276c == 0) || (((struct o_101a8d60_v1088 *)g_1066276c)->f_44 != 2))
     {
         *out_eax = 0;
         return;

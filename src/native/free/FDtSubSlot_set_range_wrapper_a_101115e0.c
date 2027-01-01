@@ -7,21 +7,43 @@
 void FDtSubSlot_set_range_wrapper_a(struct o_101115e0_0 *param_1, struct o_10018370_0 *param_2, struct o_101115e0_2 *param_3, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t iVar1;
-    if (((int32_t)param_3->f_c) == ((int32_t)param_1->f_4))
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    struct o_101115e0_v12 *t1;
+    uintptr_t t2;
+    if (param_3->f_c != param_1->f_4)
     {
-        if (((int32_t)param_3->f_10) == 0)
-        {
-            param_1->f_68 = (uintptr_t)param_3;
-            param_1->f_64 = (uintptr_t)param_2;
-            return;
-        }
-        iVar1 = (FDtHist_wraps_LinkedText_shared_step((struct o_101115b0_0 *)((struct o_101115e0_4 *)(*out_ecx)), (int32_t)param_3->f_10, &pnx_callee_eax), pnx_callee_eax);
-        if (iVar1 != 0)
-        {
-            (FDtSubSlot_FDtSubSlot_set_range((struct o_10110a70_0 *)((struct o_101115e0_4 *)(*out_ecx)), (struct o_1010b4a0_v220 *)param_2, (struct o_10110a70_2 *)param_3), 0u);
-        }
+        goto L_1011161b;
     }
+    edx = param_1->f_4;
+    if (param_3->f_10 != 0u)
+    {
+        eax = param_3->f_10;
+        goto L_10111604;
+    }
+    param_1->f_68 = (uintptr_t)param_3;
+    param_1->f_64 = (uintptr_t)param_2;
+    reg_esi = in_esi;
+    return;
+L_10111604:;
+    reg_eax = (uint32_t)eax;
+    *out_edx = edx;
+    {
+        pnx_callee_eax = (uint32_t)reg_eax;
+        t1 = (FDtHist_wraps_LinkedText_shared_step((struct o_101115b0_0 *)param_1, (uint32_t)eax, &pnx_callee_eax), ((struct o_101115e0_v12 *)pnx_callee_eax));
+    }
+    t2 = (*out_edx);
+    eax = (uintptr_t)t1;
+    edx = t2;
+    if (((struct o_101115e0_v12 *)eax) != 0)
+    {
+        FDtSubSlot_FDtSubSlot_set_range((struct o_10110a70_0 *)((struct o_101115e0_v12 *)eax), (struct o_1010b4a0_v234 *)param_2, (struct o_10110a70_2 *)param_3);
+    }
+L_1011161b:;
+    reg_esi = in_esi;
     return;
 }
 

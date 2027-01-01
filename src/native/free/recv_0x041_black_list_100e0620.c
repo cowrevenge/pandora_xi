@@ -10,14 +10,15 @@
 #else
 extern void gcInitBlack_do_game_do_FindByNormalizedName_shared_step(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #endif
-uint32_t recv_0x041_black_list(void *self, struct o_100e0620_1 *arg3, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t recv_0x041_black_list(void *self, struct o_100e0620_1 *arg3, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
     uint32_t edx;
     uint32_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uintptr_t t4;
@@ -32,7 +33,7 @@ uint32_t recv_0x041_black_list(void *self, struct o_100e0620_1 *arg3, uint32_t i
     {
         *out_eax = in_eax;
         *out_edx = in_edx;
-        t1 = (gcInitBlack_shared_step(), 0u);
+        t1 = gcInitBlack_shared_step();
         t2 = (uint32_t)(*out_ecx);
         t3 = (uint32_t)(*out_edx);
         eax = t1;
@@ -41,7 +42,7 @@ uint32_t recv_0x041_black_list(void *self, struct o_100e0620_1 *arg3, uint32_t i
     }
     if (((int8_t)arg3->f_f5) <= 0)
     {
-        eax = (eax & 0xffffff00u) | arg3->f_f5;
+        eax = ((uint32_t)eax & 0xffffff00u) | arg3->f_f5;
     }
     else
     {
@@ -50,7 +51,10 @@ uint32_t recv_0x041_black_list(void *self, struct o_100e0620_1 *arg3, uint32_t i
     L_100e0644:;
         *out_ecx = ecx;
         *out_edx = edx;
-        (gcInitBlack_do_game_do_FindByNormalizedName_shared_step((uintptr_t)((struct o_100e0620_v15 *)edi), out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+        {
+            pnx_callee_eax = (*out_eax);
+            (gcInitBlack_do_game_do_FindByNormalizedName_shared_step((uintptr_t)((struct o_100e0620_v16 *)edi), &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        }
         t4 = (*out_ecx);
         t5 = (uint32_t)(*out_edx);
         if (((int32_t)(esi + 1u)) < ((int8_t)arg3->f_f5))
@@ -58,7 +62,7 @@ uint32_t recv_0x041_black_list(void *self, struct o_100e0620_1 *arg3, uint32_t i
             ecx = t4;
             edx = t5;
             esi = esi + 1u;
-            edi = (uintptr_t)((((struct o_100e0620_v15 *)edi) + (1)));
+            edi = (uintptr_t)((((struct o_100e0620_v16 *)edi) + (1)));
             goto L_100e0644;
         }
         eax = (uint32_t)((int8_t)arg3->f_f5);
@@ -66,18 +70,18 @@ uint32_t recv_0x041_black_list(void *self, struct o_100e0620_1 *arg3, uint32_t i
     }
     if ((arg3->f_f4 & 2u) == 0u)
     {
-        eax = (eax & 0xffffff00u) | 1u;
+        eax = (((uint32_t)eax) & 0xffffff00u) | 1u;
     }
     else
     {
-        eax = (eax & 0xffffff00u) | 1u;
-        ((struct o_10014220_v6 *)g_104dfd98)->f_1a698_1 = (uint8_t)((uint8_t)eax);
+        eax = (((uint32_t)eax) & 0xffffff00u) | 1u;
+        ((struct o_10014220_v6 *)g_104dfd98)->f_1a698 = (uint8_t)((uint8_t)((uint32_t)eax));
     }
     *out_edx = edx;
-    return eax;
+    return (uint32_t)eax;
 }
 
 #undef gcInitBlack_do_game_do_FindByNormalizedName_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x041_black_list(a0, a1, a2, a3, a4, a5, a6, a7) recv_0x041_black_list((void *)(uintptr_t)(a0), (struct o_100e0620_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define recv_0x041_black_list(a0, a1, a2, a3, a4, a5, a6, a7) recv_0x041_black_list((void *)(uintptr_t)(a0), (struct o_100e0620_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

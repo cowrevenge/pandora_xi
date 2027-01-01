@@ -1162,89 +1162,82 @@ def cutkey(tg):
     e=whose(tg)
     return ('w',k,e) if e and k!='table' else None
 def conflicts():
-    """fields that are a pointer as one user sees the object and part of a smaller number as another does. Each has a way
-    by which the two views were joined; what most of these ways go through is a function that serves unrelated objects"""
-    import collections
+    """places that are a pointer as one user sees the object and part of a smaller number as another does. What is known
+    travels from view to view and stops where the next view contradicts it; the way it came by, that last step included,
+    names the functions that serve unrelated objects"""
+    import collections,gc
     from collections import deque
-    R=[]; O={}; W={}; adj={}
+    CAP=(1<<(1<<15))-1; R=[]; O={}; M={}; N={}; F={}; PV={}; FV={}; adj={}; seen=set(); E={}
+    def put(o):
+        k=id(o)
+        if k in O: return
+        m=no=0
+        for (x,w),t in o.cells.items():
+            if x<0 or x>=1<<15: continue
+            t=f(t)
+            if w==4 and t.obj is not None and (k,x) not in SHR: m|=1<<x
+            elif w==4 and t.flt and not t.num and t.obj is None: no|=1<<x
+            elif w==8: no|=(1<<x)|(1<<x+4)
+            if w<4: no|=1<<(x&~3) if x&3 or w<4 else 0
+        for (x,st),y in o.idx.items():
+            if 0<=x<1<<15 and st<4: no|=1<<(x&~3)
+        O[k]=o; M[k]=m&~no; N[k]=no; E[k]=ext0(o)
+        F[k]={x for x in o.idx if 0<=x[0]<1<<15 and haswide(o.idx[x])}
     for a,d,b,tg in REL:
         a,b=fo(a),fo(b)
-        if a is b or a.bad or b.bad or d&3 or a.step or b.step: continue
-        for o in(a,b):
-            if id(o) not in O:
-                m=0
-                for (x,w),t in o.cells.items():
-                    if w==4 and x>=0 and not x&3 and f(t).obj is not None and (id(o),x) not in SHR: m|=1<<x
-                O[id(o)]=o; W[id(o)]=[m,[(m,None)]]
-        i=len(R); R.append((a,d,b,tg)); adj.setdefault(id(a),[]).append(i); adj.setdefault(id(b),[]).append(i)
-    q=deque(range(len(R))); inq=[True]*len(R)
+        if a is b or a.bad or b.bad or d&3 or d<0 or a.step or b.step or (id(a),d,id(b),cutkey(tg)) in seen: continue
+        seen.add((id(a),d,id(b),cutkey(tg))); put(a); put(b); i=len(R); R.append((id(a),d,id(b),tg)); adj.setdefault(id(a),[]).append(i); adj.setdefault(id(b),[]).append(i)
+    del seen; stop={}; q=deque(range(len(R))); inq=bytearray(b'\1'*len(R))
+    def clash(z,own):
+        for x,st in z:
+            for x2,s2 in own:
+                lo,hi=((x,st),(x2,s2)) if x<=x2 else ((x2,s2),(x,st))
+                if (x,st)!=(x2,s2) and hi[0]<lo[0]+lo[1] and not(lo[1]%hi[1]==0 and hi[0]-lo[0]+hi[1]<=lo[1] or hi[1]%lo[1]==0 and lo[0]==hi[0]): return (x,st)
     while q:
-        i=q.popleft(); inq[i]=False; a,d,b,tg=R[i]; e=ext0(b)
-        wa,wb=W[id(a)],W[id(b)]; one=(1<<e)-1
-        x=(wa[0]>>d&one)&~wb[0]; y=((wb[0]&one)<<d)&~wa[0]
-        if x: wb[0]|=x; wb[1].append((x,(a,i,d)))
-        if y: wa[0]|=y; wa[1].append((y,(b,i,-d)))
-        for c,o in((x,b),(y,a)):
-            if c:
-                for k in adj[id(o)]:
-                    if not inq[k]: inq[k]=True; q.append(k)
+        i=q.popleft(); inq[i]=0
+        if i in stop: continue
+        a,d,b,tg=R[i]; one=(1<<E[b])-1 if E[b]<1<<15 else CAP
+        x=(M[a]>>d&one)&~M[b]; y=((M[b]&one)<<d)&~M[a]&CAP
+        if x&N[b]: z=x&N[b]; stop[i]=(a,('p',(z&-z).bit_length()-1+d)); continue
+        if y&N[a]: z=y&N[a]; stop[i]=(b,('p',(z&-z).bit_length()-1-d)); continue
+        fx=[(p-d,s) for p,s in F[a] if d<=p<d+E[b] and (p-d,s) not in F[b]]; fy=[(p+d,s) for p,s in F[b] if (p+d,s) not in F[a]]
+        c=clash(fx,F[b])
+        if c: stop[i]=(a,('f',(c[0]+d,c[1]))); continue
+        c=clash(fy,F[a])
+        if c: stop[i]=(b,('f',(c[0]-d,c[1]))); continue
+        if len(F[b])>24: fx=[]
+        if len(F[a])>24: fy=[]
+        for v,fv,o,src,dd in((x,fx,b,a,d),(y,fy,a,b,-d)):
+            if v: M[o]|=v; PV.setdefault(o,[]).append((v,src,i,dd))
+            if fv: F[o].update(fv); FV.setdefault(o,{}).update((k,(src,i,dd)) for k in fv)
+            if v or fv:
+                for k in adj[o]:
+                    if not inq[k]: inq[k]=1; q.append(k)
     ways=[]
-    for k,o in O.items():
-        nar=[(x,w) for (x,w),t in o.cells.items() if x>=0 and (w!=4 or f(t).flt and not f(t).num and f(t).obj is None)]+[(x,st) for (x,st),y in o.idx.items() if x>=0 and st<4]
-        if not nar or not W[k][0]: continue
-        for x,w in nar:
-            hit=False
-            for z in range(x&~3,x+w,4):
-                if W[k][0]>>z&1:
-                    way=set(); cur=o; bit=z
-                    for _i in range(400):
-                        h=next(p for m,p in W[id(cur)][1] if m>>bit&1)
-                        if h is None: break
-                        c=cutkey(R[h[1]][3])
-                        if c: way.add(c)
-                        cur=h[0]; bit+=h[2]
-                    ways.append(way); hit=True; break
-            if hit: break
-    # arrays: two of different strides over the same bytes, or one that starts where an object has its table of functions
-    F={k:{x:None for x in (o.oi or ()) if x in o.idx and x[0]>=0 and haswide(o.idx[x])} for k,o in O.items()}
-    q=deque(i for i,(a,d,b,tg) in enumerate(R) if F[id(a)] or F[id(b)]); inq=set(q)
-    while q:
-        i=q.popleft(); inq.discard(i); a,d,b,tg=R[i]; e=ext0(b); fa,fb=F[id(a)],F[id(b)]
-        ca=[((x+d,st),(b,i,(x,st))) for x,st in fb if (x+d,st) not in fa]; cb=[((x-d,st),(a,i,(x,st))) for x,st in fa if d<=x<d+e and (x-d,st) not in fb]
-        for new_,o in((ca,a),(cb,b)):
-            z=F[id(o)]
-            if new_ and len(z)<48:
-                z.update(new_)
-                for k in adj[id(o)]:
-                    if k not in inq: inq.add(k); q.append(k)
-    def way_(o,x):
-        w=set(); cur=o
+    for i,(o,(kind_,z)) in stop.items():
+        way=set(); c=cutkey(R[i][3])
+        if c: way.add(c)
         for _i in range(400):
-            h=F[id(cur)][x]
+            if kind_=='p': h=next((p for p in PV.get(o,()) if p[0]>>z&1),None); h=h and h[1:]
+            else: h=FV.get(o,{}).get(z)
             if h is None: break
             c=cutkey(R[h[1]][3])
-            if c: w.add(c)
-            cur,x=h[0],h[2]
-        return w
-    heads=set(id(fo(k)) for k in KV.values())|set(id(fo(k)) for k in CLSO.values()); na=0
-    for k,o in O.items():
-        z=sorted(F[k])
-        if not z: continue
-        w=None
-        if k in heads and z[0][0]==0: w=way_(o,z[0])
-        else:
-            for i,(x,st) in enumerate(z):
-                for x2,s2 in z[i+1:]:
-                    if x2>=x+st: break
-                    if st!=s2 and not(st%s2==0 and x2-x+s2<=st or s2%st==0 and x==x2): w=way_(o,(x,st))|way_(o,(x2,s2)); break
-                if w is not None: break
-        if w is not None: ways.append(w); na+=1
-    if VERB: print('    %d of the objects in conflict have arrays that do not fit'%na,flush=True)
-    new=[]; left=[w for w in ways if w]
-    while left:
-        c,n=collections.Counter(x for w in left for x in w).most_common(1)[0]
-        new.append((n,c)); left=[w for w in left if c not in w]
-    return len(ways),sum(1 for w in ways if not w),new
+            if c: way.add(c)
+            o=h[0]; z=z+h[2] if kind_=='p' else (z[0]+h[2],z[1])
+        ways.append(way)
+    if VERB: print('    %d of %d relations stop at a contradiction (%d of them at arrays)'%(len(stop),len(R),sum(k=='f' for _o,(k,_z) in stop.values())),flush=True)
+    new=[]; left=[w for w in ways if w]; none=len(ways)-len(left)
+    where={}
+    for n,w in enumerate(left):
+        for c in w: where.setdefault(c,set()).add(n)
+    while where:                                                    # the one most of what is left goes through
+        c=max(where,key=lambda k:(len(where[k]),str(k))); g=where[c]
+        if not g: break
+        new.append((len(g),c)); g=set(g)
+        for n in g:
+            for k in left[n]: where[k].discard(n)
+    del M,N,F,PV,FV,adj; gc.collect()
+    return len(ways),none,new
 def selfp(u):
     for n,ty in u.params:
         if n in('self','this','param_1','in_ecx'): return ptv(u,n)

@@ -1,25 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102839e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102839e0 */
+#define XI_TYPED
 #include "SqgxContext_global_state_routine_102839e0.h"
 
-uint32_t SqgxContext_global_state_routine(uint32_t arg1, uint32_t *out_edx)
+uintptr_t SqgxContext_global_state_routine(struct o_1011b3b0_v237 *arg1, uintptr_t *out_edx)
 {
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2492), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2496), (uint32_t)(t1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
-    t3 = (XI_GLOBAL(uint32_t, 0x1099d200u));
-    xi_st32(XI_PTR(unsigned char *, t3) + (2500), (uint32_t)(t2));
-    t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2504), (uint32_t)(t4));
-    XI_GLOBAL(uint32_t, 0x109a2730u) = (uint32_t)(1u);
-;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    ((struct o_1024d2e0_v104 *)g_1099d200)->f_9bc = arg1->f_0;
+    t1 = arg1->f_4;
+    ((struct o_1024d2e0_v104 *)g_1099d200)->f_9c0 = t1;
+    t2 = arg1->f_8;
+    t3 = g_1099d200;
+    ((struct o_1024d2e0_v104 *)t3)->f_9c4 = t2;
+    t4 = arg1->f_c;
+    ((struct o_1024d2e0_v104 *)g_1099d200)->f_9c8 = t4;
+    g_109a2730.a_0[0].f_0_4 = 1u;
     *out_edx = t3;
     return t4;
-    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqgxContext_global_state_routine(a0, a1) ((uint32_t)(uintptr_t)SqgxContext_global_state_routine((struct o_1011b3b0_v237 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

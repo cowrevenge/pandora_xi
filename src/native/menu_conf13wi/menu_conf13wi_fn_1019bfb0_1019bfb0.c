@@ -1,32 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019bfb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019bfb0 */
+#define XI_TYPED
 #include "menu_conf13wi_fn_1019bfb0_1019bfb0.h"
+#include "cow_net_clock_seconds_100dc080.h"
 
-uint32_t menu_conf13wi_fn_1019bfb0(struct menu_conf13wi *self)
+uint32_t menu_conf13wi_fn_1019bfb0(struct o_1019bfb0_0 *self)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
-uint32_t eax;
-    uint32_t t1;
-    if ((self->field_0x28) == 0u)
+    uintptr_t eax;
+    uintptr_t t1;
+    if (self->f_28 == 0)
     {
-        eax = (self->field_0x28);
+        eax = self->f_28;
         goto L_1019bfd2;
     }
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = pnx_gcall(0x100dc080u, 0x0u, 0u, 0u, 0u, 0u);
-    if (t1 - (self->field_0x28) >= 3u)
+    t1 = cow_net_clock_seconds();
+    if (((uint32_t)t1 - (uint32_t)self->f_28) >= 3u)
     {
-        eax = t1 - (self->field_0x28);
+        eax = (uint32_t)t1 - (uint32_t)self->f_28;
         goto L_1019bfcb;
     }
-    eax = t1 - (self->field_0x28);
-    return (eax & 0xffffff00u) | 1u;
-L_1019bfcb: ;
-    self->field_0x28 = (uint32_t)(0u);
-;
-L_1019bfd2: ;
-    return eax & 0xffffff00u;
-    return eax;
+    eax = (uint32_t)t1 - (uint32_t)self->f_28;
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
+L_1019bfcb:;
+    self->f_28 = 0u;
+L_1019bfd2:;
+    return (uint32_t)eax & 0xffffff00u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_conf13wi_fn_1019bfb0(a0) menu_conf13wi_fn_1019bfb0((struct o_1019bfb0_0 *)(uintptr_t)(a0))

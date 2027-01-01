@@ -6,7 +6,8 @@
 void sqsdBRDFNew_inner_step(uintptr_t in_edx, uintptr_t arg_0x4)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ecx = 0u;
     struct o_102b2c50_2 *t1;
     t1 = ((struct o_102b2c50_2 *)arg_0x4);
     t1->f_0 = 0xf0006u;
@@ -17,8 +18,11 @@ void sqsdBRDFNew_inner_step(uintptr_t in_edx, uintptr_t arg_0x4)
     t1->f_4c = 1u;
     t1->f_54 = 0u;
     arg_0x4 = (uintptr_t)(&t1->p_14);
-    SqrdMaterial_Init(0, &pnx_callee_eax, &pnx_callee_ecx);
-    return;
+    {
+        pnx_callee_eax = (uintptr_t)(&t1->p_14);
+        reg_ecx = 0u;
+        reg_eax = (SqrdMaterial_Init((struct o_102a33b0_0 *)((struct o_10290930_v48 *)arg_0x4), &pnx_callee_eax, &reg_ecx), pnx_callee_eax);
+    }
     return;
 }
 

@@ -48,7 +48,7 @@ uintptr_t App_Constructor(struct o_10010700_0 *self, uint32_t in_edx, uintptr_t 
     *out_edx = t9;
     (MathVector_ReturnThis((uintptr_t)(&self->p_294), &pnx_callee_eax), 0u);
     t10 = (uint32_t)(*out_edx);
-    self->f_0 = (void *)c_10329c14;
+    self->f_0 = (uintptr_t)c_10329c14;
     self->f_b = (uint8_t)1u;
     self->f_4 = (uint16_t)0u;
     self->f_6 = (uint16_t)0u;
@@ -72,9 +72,9 @@ uintptr_t App_Constructor(struct o_10010700_0 *self, uint32_t in_edx, uintptr_t 
     g_1047b974 = 0;
     g_1045b774 = 0;
     g_1047d140 = 0u;
-    g_1047d128 = 0u;
+    g_1047d128 = 0;
     g_1047bffc = 0u;
-    *((struct o_1019cff0_v83 ***)&g_104e1958.a_0[0].f_29c) = 0;
+    *((struct o_10073ba0_v61 ***)&g_104e1958.a_0[0].p_29c) = 0;
     g_10578158 = 0;
     g_1057815c = 0;
     g_10578160 = 0;
@@ -82,7 +82,7 @@ uintptr_t App_Constructor(struct o_10010700_0 *self, uint32_t in_edx, uintptr_t 
     g_1047d688 = 0;
     g_1047d68c = 0;
     g_10456c0c = 0;
-    *(&g_10456d17.f_1) = 0;
+    g_10456d18 = 0;
     self->f_b = (uint8_t)((uint8_t)t11);
     self->f_50 = 0u;
     g_10456920 = 0u;
@@ -99,7 +99,7 @@ uintptr_t App_Constructor(struct o_10010700_0 *self, uint32_t in_edx, uintptr_t 
     g_1045693c = 0;
     g_10456940.f_0 = 0;
     g_10456944 = 0;
-    ((struct o_10350174 *)&g_1034f7e0.f_994)->f_0_1 = (uint8_t)0x80u;
+    g_10350174.f_0_1 = (uint8_t)0x80u;
     self->f_2e4 = 0x3f800000u;
     self->f_2e8 = 0x3f4a7efau;
     self->f_2ec = 0x3f800000u;

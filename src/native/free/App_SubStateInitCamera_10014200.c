@@ -7,18 +7,44 @@
 void App_SubStateInitCamera(struct o_10014200_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (uintptr_t)((struct x_menu_album *)(*out_ecx));
-    char cVar1;
-    cVar1 = (XI_AT(-12) App_InitCamera((struct o_10014220_0 *)param_1, (uint32_t)(*out_eax), (*out_edx), out_eax, &pnx_callee_ecx, out_edx));
-    if (cVar1 == '\0')
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t in0_eax = (uint32_t)(*out_eax);
+    uint32_t in_eax = in0_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uint32_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uintptr_t t3;
+    uint32_t t4;
+    t1 = (in_eax & 0xffff0000u) | g_104568f8;
+    *out_eax = t1;
+    *out_edx = in_edx;
+    t2 = (XI_AT(-12) App_InitCamera((struct o_10014220_0 *)param_1, t1, (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
+    t3 = (*out_edx);
+    eax = t2;
+    edx = t3;
+    if (((uint8_t)eax) != 0u)
     {
-        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | (0 & 0xffffu));
+        goto L_10014215;
+    }
+    *out_esi = in_esi;
+    {
+        *out_eax = eax;
         return;
     }
-    *out_eax = (App_AdvanceSeqStep((struct o_10010d00_0 *)((struct x_menu_album *)(*out_ecx))), 0u);
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
-    return;
+L_10014215:;
+    *out_eax = eax;
+    t4 = (uint32_t)App_AdvanceSeqStep((struct o_10010d00_0 *)param_1);
+    eax = t4;
+    *out_esi = in_esi;
+    {
+        *out_eax = (eax & 0xffffff00u) | 1u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -6,15 +6,26 @@
 void FsFileThreadManager_doGetFileSize(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    if (param_2 == 4) {
-        uVar1 = XiFileBase_getFileSize(((uint32_t)(pnx_sp0_src + (uint32_t)(12))), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), out_edx);
-        *out_eax = (uint32_t)(uVar1); return;
-      }
-      *out_eax = (uint32_t)(0xffffffff); return;
-/* COW_LIFTED END */
+    uint32_t reg_ecx = 0u;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+
+    t1 = param_2;
+    if (t1 == 4u) goto L_101a071b;
+    { *out_eax = 0xffffffffu; return; }
+L_101a071b: ;
+    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(12));
+    *out_edx = in_edx;
+    t2 = XiFileBase_getFileSize((uint32_t)(pnx_sp0_src + (uint32_t)(12)), (*out_edx), (pnx_sp0_src - 0x8u), &reg_ecx, out_edx);
+    t3 = (*out_edx);
+    eax = t2;
+    edx = t3;
+    *out_edx = edx;
+    { *out_eax = eax; return; }
 }

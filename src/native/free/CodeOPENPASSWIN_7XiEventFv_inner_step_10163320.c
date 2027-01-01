@@ -9,7 +9,7 @@ void CodeOPENPASSWIN_7XiEventFv_inner_step(uintptr_t param_1, uint32_t param_2, 
     uintptr_t pnx_callee_edx = 0u;
     *out_eax = param_2;
     *out_edx = param_1;
-    (CodeOPENPASSWIN_7XiEventFv_inner_step_shared_step((struct o_10005130_v361 *)((struct o_10005130_9 *)(*out_ecx)), (*out_edx), (uint32_t)(*out_eax), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (CodeOPENPASSWIN_7XiEventFv_inner_step_shared_step((struct o_10005130_v363 *)((struct o_10005130_9 *)(*out_ecx)), (*out_edx), (uint32_t)(*out_eax), &pnx_callee_eax, &pnx_callee_edx), 0u);
     return;
 }
 

@@ -16,7 +16,7 @@
 extern uintptr_t FDtHist_MoveTo(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define FDtHist_MoveTo(sp, ...) (FDtHist_MoveTo)(__VA_ARGS__)
 #endif
-uintptr_t FDtBrowser_MoveTo(struct o_1010a420_0 *self, uintptr_t arg1, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
+uintptr_t FDtBrowser_MoveTo(struct o_1010a420_0 *self, uintptr_t arg1, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -27,7 +27,7 @@ uintptr_t FDtBrowser_MoveTo(struct o_1010a420_0 *self, uintptr_t arg1, uint32_t 
     struct o_1010a420_v4 *ecx;
     uintptr_t edx;
     struct o_1000be50_v51 *t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -43,8 +43,8 @@ uintptr_t FDtBrowser_MoveTo(struct o_1010a420_0 *self, uintptr_t arg1, uint32_t 
         goto L_1010a464;
     }
     *out_edx = in_edx;
-    t1 = ((struct o_1000be50_v51 *)(XI_AT(-12) FDtHist_DispSlot(0u, ecx, (uint32_t)arg1 - 1u, (uint32_t)eax, in_edi, (uint32_t)edx, in_esi, in_edi, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
-    t2 = (uint32_t)(*out_edx);
+    t1 = ((struct o_1000be50_v51 *)(XI_AT(-12) FDtHist_DispSlot(0u, ecx, (uint32_t)arg1 - 1u, eax, in_edi, edx, in_esi, in_edi, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
+    t2 = (*out_edx);
     if (t1 == 0)
     {
         edx = t2;
@@ -70,4 +70,4 @@ L_1010a464:;
 #undef FDtHist_MoveTo
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtBrowser_MoveTo(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) FDtBrowser_MoveTo((struct o_1010a420_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))))
+#define FDtBrowser_MoveTo(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) FDtBrowser_MoveTo((struct o_1010a420_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))))

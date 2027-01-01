@@ -26,52 +26,56 @@ extern uintptr_t SjisFontTextSizeGetStrHSpace(uintptr_t, uintptr_t, uintptr_t, u
 extern uintptr_t CTkMenuMng_GetResourceMenu(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuMng_GetResourceMenu(sp, ...) (CTkMenuMng_GetResourceMenu)(__VA_ARGS__)
 #endif
-uint32_t IwOkMenuConstCheck(struct x_menu_conf1 *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t IwOkMenuConstCheck(struct x_menu_conf1 *arg1, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_1002d9a0_2 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
+    struct o_10010020_4 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
     struct o_1002d9a0_2 l_c;
-    struct o_10001e70_v187 l_8;
-    struct o_10001e70_v187 l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uint32_t eax;
-    uintptr_t edx = in_edx;
-    struct o_1023e1b0_v15 *t1;
+    uint32_t edx;
+    struct o_1023e1b0_v17 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    l_10 = (uint32_t)in_esi;
-    l_14 = (uint32_t)in_edi;
-    l_18 = (uintptr_t)(((struct o_10350334 *)&g_1034f7e0.f_b54));
+    l_10.f_0 = in_esi;
+    l_14.f_0 = in_edi;
+    l_18.f_0 = (uintptr_t)(&g_10350334);
     *out_edx = in_edx;
-    t1 = ((struct o_1023e1b0_v15 *)CTkMenuMng_GetResourceMenu(-28, (uintptr_t)(&g_10621838), (uintptr_t)(((struct o_10350334 *)&g_1034f7e0.f_b54)), 0u, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = ((struct o_1023e1b0_v17 *)CTkMenuMng_GetResourceMenu(-28, (uintptr_t)(&g_10621838), (uintptr_t)(&g_10350334), reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
-    l_18 = 0u;
-    l_1c = (uintptr_t)(&l_c);
-    l_20 = (uintptr_t)arg1;
+    l_18.f_0 = 0u;
+    l_1c.f_0 = (uintptr_t)(&l_c);
+    l_20.f_0 = (uintptr_t)arg1;
     t3 = t1->f_10;
     l_8.f_0 = t3;
     t4 = t1->f_14;
     l_4.f_0 = t4;
-    ((uint32_t)SjisFontTextSizeGetStrHSpace(-36, (uintptr_t)arg1, 0u, 0u, (uintptr_t)(&l_c), 0u, 0u, in_edi, (*out_edx), in_esi, (uintptr_t)(&l_c), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx));
+    ((uint32_t)SjisFontTextSizeGetStrHSpace(-36, (uintptr_t)arg1, 0u, 0u, (uintptr_t)(&l_c), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, (uintptr_t)(&l_c), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx));
     if (((int32_t)(((uint32_t)((int16_t)t4)) - ((uint32_t)((int16_t)t3)))) < ((int16_t)l_c.f_0))
     {
         eax = ((uint32_t)((int16_t)t4)) - ((uint32_t)((int16_t)t3));
@@ -85,12 +89,11 @@ uint32_t IwOkMenuConstCheck(struct x_menu_conf1 *arg1, uintptr_t in_edi, uintptr
         goto L_1023e217;
     }
     edx = (uint32_t)((int16_t)(*((uint16_t *)((unsigned char *)&l_8.f_0 + 2))));
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     return 1u;
 L_1023e217:;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     return 0xffffffffu;
-    return eax;
 }
 
 #undef SjisFontTextSizeGetStrHSpace
@@ -105,4 +108,4 @@ L_1023e217:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define IwOkMenuConstCheck(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) IwOkMenuConstCheck((struct x_menu_conf1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define IwOkMenuConstCheck(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) IwOkMenuConstCheck((struct x_menu_conf1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -8,10 +8,10 @@ void CTkLoot_GetCurLootSlotNo(struct o_1013f000_0 *param_1, uintptr_t *out_eax)
     uVar1 = param_1->f_15e;
     if ((uVar1 < param_1->f_15c) && (uVar1 != 0xffff))
     {
-        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (((uint32_t)(*(uint16_t *)&param_1->a_0[(int32_t)((uVar1 * 0x20) + 0x22)])) & 0xffffu));
+        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | (((uint32_t)(*(uint16_t *)&param_1->a_0[(int32_t)((uVar1 * 0x20) + 0x22)])) & 0xffffu));
         return;
     }
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (0xffff & 0xffffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | (0xffff & 0xffffu));
     return;
 }
 

@@ -1,43 +1,52 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019b5e0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019b5e0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KeyLayoutMenu_do_draw_buttons_1019b5e0.h"
 #include "menu_keylayou_fn_1019b6d0_1019b6d0.h"
 
-void KeyLayoutMenu_do_draw_buttons(struct o_1019b5e0_0 *param_1, uintptr_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void KeyLayoutMenu_do_draw_buttons(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    *out_eax = param_2;
-    switch ((uint32_t)param_2)
-    {
-        case 0x3e:
-            param_1->f_30 = param_3;
-            return;
-        case 0x3f:
-            param_1->f_34 = param_3;
-            return;
-        case 0x40:
-            param_1->f_28 = param_3;
-            return;
-        case 0x42:
-            param_1->f_44 = param_3;
-            return;
-        case 0x43:
-            param_1->f_2c = param_3;
-            return;
-        case 0x9d:
-            param_1->f_38 = param_3;
-            *out_eax = ((XI_AT(-4) menu_keylayou_fn_1019b6d0((uintptr_t)((struct o_1019b5e0_5 *)(*out_ecx)), (*out_eax), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
-            return;
-        case 0x9e:
-            param_1->f_3c = param_3;
-            *out_eax = ((XI_AT(-4) menu_keylayou_fn_1019b6d0((uintptr_t)((struct o_1019b5e0_5 *)(*out_ecx)), (*out_eax), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
-    }
-    return;
-}
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+*out_eax = param_2;
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define KeyLayoutMenu_do_draw_buttons(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) KeyLayoutMenu_do_draw_buttons((struct o_1019b5e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    switch(param_2) {
+      case 0x3e:
+        *(uint32_t *)((char *)(param_1) + 48u) = (uint32_t)(param_3);
+;
+        return;
+      case 0x3f:
+        *(uint32_t *)((char *)(param_1) + 52u) = (uint32_t)(param_3);
+;
+        return;
+      case 0x40:
+        *(uint32_t *)((char *)(param_1) + 40u) = (uint32_t)(param_3);
+;
+        return;
+      case 0x42:
+        *(uint32_t *)((char *)(param_1) + 68u) = (uint32_t)(param_3);
+;
+        return;
+      case 0x43:
+        *(uint32_t *)((char *)(param_1) + 44u) = (uint32_t)(param_3);
+;
+        return;
+      case 0x9d:
+        *(uint32_t *)((char *)(param_1) + 56u) = (uint32_t)(param_3);
+;
+        *out_eax = (menu_keylayou_fn_1019b6d0(XI_CAST(struct menu_keylayou *, (*out_ecx)), (*out_eax), 0u, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        return;
+      case 0x9e:
+        *(uint32_t *)((char *)(param_1) + 60u) = (uint32_t)(param_3);
+;
+        *out_eax = (menu_keylayou_fn_1019b6d0(XI_CAST(struct menu_keylayou *, (*out_ecx)), (*out_eax), 0u, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      }
+      return;
+/* COW_LIFTED END */
+}

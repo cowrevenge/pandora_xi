@@ -7,7 +7,7 @@ void script_define_set_int(struct o_100642b0_1 *param_1, uintptr_t param_2, uint
 {
     XI_ENTER
     *out_eax = param_2;
-    *out_esi = (uint32_t)(*out_ecx);
+    *out_esi = (*out_ecx);
     ((XI_AT(-12) script_define_set_name((struct o_10064360_0 *)param_1, param_2, 0u, 0u, 0u)), 0u);
     param_1->f_10 = 1;
     param_1->f_18 = param_3;

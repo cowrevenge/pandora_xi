@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqgxVertexShaderSelect_noop_indirect_10284f00.h"
 
-void sqgxVertexShaderSelect_noop_indirect(void)
+uint32_t sqgxVertexShaderSelect_noop_indirect(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

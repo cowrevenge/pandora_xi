@@ -4,7 +4,7 @@
 
 uintptr_t GNString_Compare_RC8GNString(uint32_t pnx_entry, struct o_101088c0_1 *self, uintptr_t in_eax, struct o_101088c0_1 *in_ecx, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uintptr_t eax = in_eax;
+    uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
     struct o_101088c0_2 *t2;
@@ -108,7 +108,6 @@ uintptr_t GNString_Compare_RC8GNString(uint32_t pnx_entry, struct o_101088c0_1 *
         default:
             break;
     }
-E_101088c0:;
     if (self->f_8 == 0u)
     {
         eax = self->f_4;
@@ -124,12 +123,12 @@ E_101088ce:;
     edx = in_edx;
 L_101088d2:;
 E_101088d2:;
-    if (((struct o_101088c0_v56 *)eax)->f_8 == 0u)
+    if (((struct o_101088c0_v55 *)eax)->f_8 == 0u)
     {
-        edx = ((uint32_t)edx & 0xffff0000u) | ((struct o_101088c0_v56 *)eax)->f_8;
+        edx = ((uint32_t)edx & 0xffff0000u) | ((struct o_101088c0_v55 *)eax)->f_8;
         goto L_1010890d;
     }
-    edx = ((uint32_t)edx & 0xffff0000u) | ((struct o_101088c0_v56 *)eax)->f_8;
+    edx = ((uint32_t)edx & 0xffff0000u) | ((struct o_101088c0_v55 *)eax)->f_8;
 E_101088db:;
     if (self->f_8 <= ((uint16_t)edx))
     {
@@ -152,7 +151,7 @@ E_101088e1:;
     eax = self->f_4;
     edx = t3;
 E_10108904:;
-    *((uintptr_t *)eax) = (uintptr_t)self;
+    ((struct o_10004ed0_0 *)eax)->f_0 = (uintptr_t)self;
     if (self->f_4 != 0)
     {
         eax = self->f_4;
@@ -168,16 +167,16 @@ E_1010890d:;
     eax = self->f_0;
 L_10108913:;
 E_10108913:;
-    if ((*((uintptr_t *)eax)) == 0)
+    if (((struct o_10004ed0_0 *)eax)->f_0 == 0)
     {
         goto L_10108989;
     }
 E_10108918:;
-    if (((struct o_101088c0_v56 *)eax)->f_8 == 0u)
+    if (((struct o_101088c0_v55 *)eax)->f_8 == 0u)
     {
         goto L_10108927;
     }
-    edx = ((uint32_t)edx & 0xffff0000u) | ((struct o_101088c0_v56 *)eax)->f_8;
+    edx = ((uint32_t)edx & 0xffff0000u) | ((struct o_101088c0_v55 *)eax)->f_8;
 E_10108921:;
     if (self->f_8 >= ((uint16_t)edx))
     {
@@ -186,12 +185,12 @@ E_10108921:;
 L_10108927:;
 E_10108927:;
     t4 = self->f_4;
-    ((struct o_1001b0f0_v30 *)eax)->f_4 = t4;
+    ((struct o_1001b0f0_v31 *)eax)->f_4 = t4;
     if (self->f_4 != 0)
     {
         eax = self->f_4;
     E_10108934:;
-        *((uintptr_t *)eax) = self->f_0;
+        ((struct o_10004ed0_0 *)eax)->f_0 = self->f_0;
     }
 E_10108938:;
     t5 = self->f_0;
@@ -221,7 +220,7 @@ E_10108952:;
     edx = in_edx;
 L_10108956:;
 E_10108956:;
-    if (((struct o_101088c0_v56 *)eax)->f_8 == 0u)
+    if (((struct o_101088c0_v55 *)eax)->f_8 == 0u)
     {
         goto L_10108989;
     }
@@ -243,7 +242,7 @@ E_1010895d:;
     eax = self->f_4;
     edx = t9;
 E_10108980:;
-    *((uintptr_t *)eax) = (uintptr_t)self;
+    ((struct o_10004ed0_0 *)eax)->f_0 = (uintptr_t)self;
     if (self->f_4 != 0)
     {
         eax = self->f_4;

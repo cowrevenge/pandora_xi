@@ -11,7 +11,7 @@ uintptr_t CYyOsmTask_logic_small(void)
     {
         eax = (uint32_t)eax - (0x14u);
         ecx -= 1u;
-        *((uintptr_t *)eax) = value;
+        ((struct o_10004ed0_0 *)eax)->f_0 = value;
     }
     while (ecx != 0u);
     return eax;

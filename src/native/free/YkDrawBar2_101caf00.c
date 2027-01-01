@@ -10,7 +10,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uint32_t YkDrawBar2(uintptr_t arg4, uintptr_t arg5, uintptr_t arg7, uintptr_t arg8, uintptr_t arg9, uintptr_t arg10, uintptr_t arg1, uintptr_t arg2, struct o_1003f440_13 *arg3, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+uint32_t YkDrawBar2(uintptr_t arg4, uintptr_t arg5, uint32_t arg7, uintptr_t arg8, uintptr_t arg9, uintptr_t arg10, uintptr_t arg1, uintptr_t arg2, struct o_1003f440_13 *arg3, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -26,14 +26,14 @@ uint32_t YkDrawBar2(uintptr_t arg4, uintptr_t arg5, uintptr_t arg7, uintptr_t ar
     uint32_t eax;
     uint32_t ebx;
     uint8_t *edi;
-    uint32_t edx;
+    uintptr_t edx;
     double loc_4_f;
     uint32_t t1;
     uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
     uint32_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uint32_t t3;
     uint32_t t5;
     uintptr_t t8;
@@ -78,7 +78,7 @@ uint32_t YkDrawBar2(uintptr_t arg4, uintptr_t arg5, uintptr_t arg7, uintptr_t ar
     *out_edi = (uintptr_t)edi;
     *out_eax = arg1;
     *out_edx = arg2;
-    t9 = (XI_AT(-60) YkCommon_DrawFractionRange(arg4, arg8, arg9, arg10, arg1, (struct o_10137b80_v35 *)arg3, arg7, arg8, arg9, arg10, 0u, 0u, arg2, cow_f2bits(loc_4_f), t8, arg7, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t9 = (XI_AT(-60) YkCommon_DrawFractionRange(arg4, arg8, arg9, arg10, arg1, (struct o_10018d00_v90 *)arg3, arg7, arg8, arg9, arg10, 0u, 0u, arg2, cow_f2bits(loc_4_f), t8, arg7, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t10 = (*out_edx);
     t11 = (in_ebx & 0xffffff00u) | (*edi);
     t12 = ((uint8_t)arg5) - ((uint8_t)t11);
@@ -87,7 +87,7 @@ uint32_t YkDrawBar2(uintptr_t arg4, uintptr_t arg5, uintptr_t arg7, uintptr_t ar
     d13 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x18))) * ((double)g_1032ae5c));
     xi_fpush(pnx_st, pnx_top, d13);
     t14 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
-    t15 = (uint32_t)(*out_edx);
+    t15 = (*out_edx);
     if (t14 == 0u)
     {
         eax = t14;
@@ -108,4 +108,4 @@ L_101caff4:;
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkDrawBar2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a12) YkDrawBar2((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_1003f440_13 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (uintptr_t)(uintptr_t)(a13), (a14), (a15), (a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define YkDrawBar2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a12) YkDrawBar2((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_1003f440_13 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (uintptr_t)(uintptr_t)(a13), (a14), (a15), (a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

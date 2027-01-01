@@ -1,18 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e6790.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e6790 */
+#define XI_TYPED
 #include "gcFriendChrUpdateTimingCheck_100e6790.h"
 #include "cow_net_clock_seconds_100dc080.h"
 
-void gcFriendChrUpdateTimingCheck(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void gcFriendChrUpdateTimingCheck(uintptr_t in_eax, uintptr_t in_ecx, uintptr_t in_edx, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = cow_net_clock_seconds();
-      if (uVar1 < (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (316)) + (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (312)))) {
-        *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-      }
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
-/* COW_LIFTED END */
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_ebx = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    t1 = cow_net_clock_seconds();
+    eax = t1;
+    if ((uint32_t)eax >= (((struct o_100e19a0_v0 *)g_104df770)->f_138 + ((struct o_100e19a0_v0 *)g_104df770)->f_13c))
+    {
+        goto L_100e67b6;
+    }
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    {
+        *out_eax = (uint32_t)eax & 0xffffff00u;
+        return;
+    }
+L_100e67b6:;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    {
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcFriendChrUpdateTimingCheck(a0, a1, a2, a3) gcFriendChrUpdateTimingCheck((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

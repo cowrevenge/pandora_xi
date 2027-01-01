@@ -9,7 +9,7 @@ uintptr_t Matrix_Copy(struct o_100279f0_0 *self, struct o_100279f0_1 *arg1, uint
     uint32_t t11;
     uint32_t t12;
     uint32_t t13;
-    uint32_t t14;
+    uintptr_t t14;
     uintptr_t t15;
     uint32_t t2;
     uint32_t t3;
@@ -19,7 +19,7 @@ uintptr_t Matrix_Copy(struct o_100279f0_0 *self, struct o_100279f0_1 *arg1, uint
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    self = arg1->f_0;
+    self->f_0 = arg1->f_0;
     t1 = arg1->f_4;
     self->f_4 = t1;
     t2 = arg1->f_8;
@@ -47,12 +47,11 @@ uintptr_t Matrix_Copy(struct o_100279f0_0 *self, struct o_100279f0_1 *arg1, uint
     t13 = arg1->f_34;
     self->f_34 = t13;
     t14 = arg1->f_38;
-    self->f_38 = t14;
+    self->f_38 = (uint32_t)t14;
     t15 = arg1->f_3c;
     self->f_3c = t15;
     *out_edx = t14;
     return t15;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

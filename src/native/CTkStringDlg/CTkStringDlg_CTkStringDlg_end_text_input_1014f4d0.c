@@ -16,7 +16,7 @@ void CTkStringDlg_CTkStringDlg_end_text_input(struct o_1014f4d0_0 *self, uint32_
     ((XI_AT(-8) TextInputFiles_CloseTextInput((struct o_101c68a0_0 *)g_10662da0, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t1 = (*out_edx);
     t2 = self->f_160;
-    ((XI_AT(-12) XiTextInputManager_textInputManagerOn((uintptr_t)g_10662da0, (struct o_101c6870_1 *)t2, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    ((XI_AT(-12) XiTextInputManager_textInputManagerOn((struct o_101c6870_0 *)g_10662da0, (struct o_101c6870_1 *)t2, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     return;
 }
 

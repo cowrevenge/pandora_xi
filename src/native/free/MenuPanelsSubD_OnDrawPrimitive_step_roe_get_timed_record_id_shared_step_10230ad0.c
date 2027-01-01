@@ -4,7 +4,7 @@
 
 uint32_t MenuPanelsSubD_OnDrawPrimitive_step_roe_get_timed_record_id_shared_step()
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
 
     if (((XI_GLOBAL(uint8_t, 0x104807ecu)) & 2u) != 0u) goto L_10230adc;
@@ -13,7 +13,7 @@ L_10230adc: ;
     eax = 0u;
     ecx = 0x104804e0u;
 L_10230ae3: ;
-    if ((xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) & 0xfffu) != 0u)
+    if ((xi_ld32(XI_PTR(unsigned char *, ecx)) & 0xfffu) != 0u)
     {
         eax = eax + 1u;
     }
@@ -22,6 +22,5 @@ L_10230ae3: ;
         ecx = ecx + 4u;
         goto L_10230ae3;
     }
-    return eax;
     return eax;
 }

@@ -42,7 +42,7 @@ void KaListBox_free_buffers(struct o_10221a30_0 *self, uintptr_t in_edx, uintptr
     }
     self->f_44 = 0u;
     *out_edx = edx;
-    *out_eax = ((XI_AT(-24) KaMenuMagicSel_fn_10221900(0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    *out_eax = ((XI_AT(-24) KaMenuMagicSel_fn_10221900(0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t7 = (*out_edx);
     *out_edx = t7;
     return;

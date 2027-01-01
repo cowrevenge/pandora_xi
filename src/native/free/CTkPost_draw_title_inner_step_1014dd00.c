@@ -15,7 +15,7 @@ void CTkPost_draw_title_inner_step(struct o_1014dd00_0 *self, uintptr_t arg1, ui
     {
         goto L_1014dd1a;
     }
-    ((uint32_t)fn_10312090((uintptr_t)(&self->f_44), arg1, 0xfu, arg1, (*out_edx), out_edx));
+    fn_10312090((uintptr_t)(&self->f_44), arg1, 0xfu, arg1, (*out_edx), out_edx);
     return;
 L_1014dd1a:;
     self->f_44 = (uint8_t)0u;

@@ -64,7 +64,6 @@ void RecvProc_P7GC_ZONE_shared_step(uint32_t pnx_entry, uintptr_t self, uint32_t
         default:
             break;
     }
-E_100fa950:;
     if ((*(&g_104df924.a_0_1[3])) == 0u)
     {
         eax = (in_eax & 0xffffff00u) | (*(&g_104df924.a_0_1[3]));
@@ -81,7 +80,7 @@ E_100fa950:;
         *(&g_104df924.a_0_1[1]) = (uint8_t)((uint8_t)t2);
         *(&g_104df924.a_0_1[2]) = (uint8_t)((uint8_t)eax);
         *(&g_104df924.a_0_1[3]) = (uint8_t)0u;
-        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | t1));
+        ecx = ((uint32_t)self & 0xffffff00u) | t1;
         edx = (in_edx & 0xffffff00u) | t2;
     }
 E_100fa97d:;

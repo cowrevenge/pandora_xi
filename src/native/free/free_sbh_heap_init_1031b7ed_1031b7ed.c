@@ -17,7 +17,6 @@ uintptr_t free_sbh_heap_init_1031b7ed(uint32_t pnx_entry, uintptr_t arg1, uintpt
         default:
             break;
     }
-E_1031b7ed:;
     t1 = XI_CALL((uintptr_t)g_1032928c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_109f8404, (uintptr_t)0u, (uintptr_t)0x140u);
     g_109f83fc = t1;
     if (t1 != 0)
@@ -36,7 +35,6 @@ E_1031b80a:;
     g_109f8400 = arg1;
     g_109f83e4 = 0x10u;
     return 1u;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

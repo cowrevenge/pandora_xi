@@ -2,21 +2,20 @@
 #define XI_TYPED
 #include "FsPhraseConstructor_fn_101acf70_101acf70.h"
 
-void FsPhraseConstructor_fn_101acf70(struct o_1003df90_0 *self, struct o_1003df90_0 *src)
+uint32_t FsPhraseConstructor_fn_101acf70(struct o_101acf70_0 *self, uintptr_t src)
 {
-    uint32_t v0 = 0u;
-    uint32_t v1 = 0u;
-    uint32_t v2 = 0u;
-    uint32_t v3 = 0u;
-    v0 = (uint32_t)((uint32_t)((uint32_t)((uintptr_t)src->f_0)));
-    self->f_0 = (uint8_t)v0;
-    v1 = (uint32_t)((uint32_t)((uint32_t)((uintptr_t)src->f_1)));
-    self->f_1 = (uint8_t)v1;
-    v2 = (uint32_t)((uint32_t)((uint32_t)((uintptr_t)src->f_2)));
-    self->f_2 = (uint8_t)v2;
-    v3 = (uint32_t)((uint32_t)((uint32_t)((uintptr_t)src->f_3)));
-    self->f_3 = (uint8_t)v3;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    t1 = ((struct o_1003df90_0 *)src)->f_0;
+    self->f_0_1 = (uint8_t)((uint8_t)t1);
+    t2 = ((struct o_1003df90_0 *)src)->f_1;
+    self->f_1_1 = (uint8_t)((uint8_t)t2);
+    self->f_2_1 = (uint8_t)((struct o_1003df90_0 *)src)->f_2;
+    t3 = ((struct o_1003df90_0 *)src)->f_3;
+    self->f_3_1 = (uint8_t)((uint8_t)t3);
+    return ((uint32_t)src & 0xffffff00u) | t3;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsPhraseConstructor_fn_101acf70(a0, a1) FsPhraseConstructor_fn_101acf70((struct o_1003df90_0 *)(uintptr_t)(a0), (struct o_1003df90_0 *)(uintptr_t)(a1))
+#define FsPhraseConstructor_fn_101acf70(a0, a1) FsPhraseConstructor_fn_101acf70((struct o_101acf70_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

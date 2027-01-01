@@ -37,9 +37,9 @@ uintptr_t YkWndPartySolo1_fn_10204940(struct o_10204940_0 *self, struct o_101d89
     uintptr_t t7;
     uint32_t t8;
     uintptr_t t9;
-    if (((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0 != 0)
+    if (g_106643a8 != 0)
     {
-        esi = ((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0;
+        esi = g_106643a8;
         goto L_10204957;
     }
     return in_eax & 0xffffff00u;
@@ -77,30 +77,30 @@ L_10204974:;
         eax = (uint32_t)eax + 2u;
         esi = (uintptr_t)(&arg2->p_8);
     L_1020498a:;
-        if (((struct o_100024f0_v25 *)eax)->f_0 != ((struct o_100024f0_v25 *)esi)->f_0)
+        if (((struct o_100024f0_v27 *)eax)->f_0 != ((struct o_100024f0_v27 *)esi)->f_0)
         {
-            edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
-            cf = ((struct o_100024f0_v25 *)eax)->f_0 < ((struct o_100024f0_v25 *)esi)->f_0;
+            edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v27 *)eax)->f_0;
+            cf = ((struct o_100024f0_v27 *)eax)->f_0 < ((struct o_100024f0_v27 *)esi)->f_0;
             goto L_102049ae;
         }
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_100024f0_v27 *)eax)->f_0;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v27 *)eax)->f_0;
         if (((uint8_t)((uint32_t)ecx)) == 0u)
         {
             goto L_102049aa;
         }
-        if (((struct o_100024f0_v25 *)eax)->f_1 != ((struct o_100024f0_v25 *)esi)->f_1)
+        if (((struct o_100024f0_v27 *)eax)->f_1 != ((struct o_100024f0_v27 *)esi)->f_1)
         {
-            edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
-            cf = ((struct o_100024f0_v25 *)eax)->f_1 < ((struct o_100024f0_v25 *)esi)->f_1;
+            edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v27 *)eax)->f_1;
+            cf = ((struct o_100024f0_v27 *)eax)->f_1 < ((struct o_100024f0_v27 *)esi)->f_1;
             goto L_102049ae;
         }
-        ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
+        ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_100024f0_v27 *)eax)->f_1;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v27 *)eax)->f_1;
         if (((uint8_t)ecx) != 0u)
         {
-            eax = (uintptr_t)((((struct o_100024f0_v25 *)eax) + (1)));
-            esi = (uintptr_t)((((struct o_100024f0_v25 *)esi) + (1)));
+            eax = (uintptr_t)((((struct o_100024f0_v27 *)eax) + (1)));
+            esi = (uintptr_t)((((struct o_100024f0_v27 *)esi) + (1)));
             goto L_1020498a;
         }
     L_102049aa:;
@@ -151,9 +151,9 @@ L_102049f0:;
             eax = arg2->f_2c;
             edx = ((struct o_10014220_v6 *)ecx)->f_3c350_4;
             *out_ebx = (uintptr_t)self;
-            *out_eax = (uintptr_t)((struct o_10078150_5 *)eax);
+            *out_eax = eax;
             *out_edx = edx;
-            t13 = (XI_AT(-32) chat_get_channel_label_string((struct o_100a36c0_3 *)(*out_ecx), (uintptr_t)((struct o_10078150_5 *)eax), 0u, edx, (uintptr_t)((struct o_10078150_5 *)eax), 0u, out_eax, out_ecx, out_edx));
+            t13 = (XI_AT(-32) chat_get_channel_label_string((void *)(*out_ecx), eax, 0u, edx, eax, 0u, out_eax, out_ecx, out_edx));
             t14 = (*out_edx);
             t15 = (uint32_t)YkWndListItem_Set((struct o_101f4b20_0 *)arg1, 0x80808080u, 3u, 0x23u, t13, t14, out_edx);
             t16 = (*out_edx);

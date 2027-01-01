@@ -1,39 +1,18 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10082b10 */
 #define XI_TYPED
 #include "XiActor_DeleteAttachments_10082b10.h"
-
-/* not converted yet: YmAttachments_fn_1003b5e0 */
-#ifdef XI_JUDGE32
 #include "YmAttachments_fn_1003b5e0_1003b5e0.h"
-#ifdef XI_STACK
-#define YmAttachments_fn_1003b5e0(sp, a0, a1, a3, a4) (YmAttachments_fn_1003b5e0)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-#define YmAttachments_fn_1003b5e0(sp, a0, a1, a3, a4) (YmAttachments_fn_1003b5e0)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#endif
-#else
-extern void YmAttachments_fn_1003b5e0(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define YmAttachments_fn_1003b5e0(sp, ...) (YmAttachments_fn_1003b5e0)(__VA_ARGS__)
-#endif
-/* not converted yet: YmAttachments_fn_1003b610 */
-#ifdef XI_JUDGE32
 #include "YmAttachments_fn_1003b610_1003b610.h"
-#ifdef XI_STACK
-#define YmAttachments_fn_1003b610(sp, a0, a1, a3, a4) (YmAttachments_fn_1003b610)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-#define YmAttachments_fn_1003b610(sp, a0, a1, a3, a4) (YmAttachments_fn_1003b610)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#endif
-#else
-extern void YmAttachments_fn_1003b610(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define YmAttachments_fn_1003b610(sp, ...) (YmAttachments_fn_1003b610)(__VA_ARGS__)
-#endif
+
 void XiActor_DeleteAttachments(uint32_t pnx_entry, struct o_10082b10_1 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_10082b10_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -48,36 +27,35 @@ void XiActor_DeleteAttachments(uint32_t pnx_entry, struct o_10082b10_1 *self, ui
             ecx = (uintptr_t)((struct o_1003b5e0_0 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10082b1a;
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1003b5e0_0 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10082b26;
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1003b5e0_0 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10082b2d;
         case 4:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1003b5e0_0 *)(*out_ecx));
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10082b39;
         default:
             break;
     }
-E_10082b10:;
     if (self->f_68 == 0)
     {
         eax = in_eax;
@@ -90,7 +68,7 @@ E_10082b10:;
 L_10082b1a:;
 E_10082b1a:;
     *out_eax = eax;
-    t1 = (YmAttachments_fn_1003b5e0(-8, (uintptr_t)((struct o_1003b5e0_0 *)ecx), edx, out_eax, out_edx), (*out_eax));
+    t1 = ((XI_AT(-8) YmAttachments_fn_1003b5e0(((struct o_1003b5e0_0 *)ecx), edx, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     if (self->f_68 != 0)
     {
@@ -111,7 +89,7 @@ E_10082b26:;
 L_10082b2d:;
 E_10082b2d:;
     *out_eax = eax;
-    t3 = (YmAttachments_fn_1003b610(-8, (uintptr_t)((struct o_1003b5e0_0 *)ecx), edx, out_eax, out_edx), (*out_eax));
+    t3 = ((XI_AT(-8) YmAttachments_fn_1003b610(((struct o_1003b5e0_0 *)ecx), edx, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t4 = (*out_edx);
     if (self->f_6c != 0)
     {
@@ -126,8 +104,6 @@ E_10082b39:;
     return;
 }
 
-#undef YmAttachments_fn_1003b5e0
-#undef YmAttachments_fn_1003b610
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

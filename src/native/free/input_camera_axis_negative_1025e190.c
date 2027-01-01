@@ -15,7 +15,7 @@
 extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
 #endif
-uintptr_t input_camera_axis_negative(uint32_t pnx_entry, uintptr_t self, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t input_camera_axis_negative(uint32_t pnx_entry, uintptr_t self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     double d11;
@@ -25,7 +25,7 @@ uintptr_t input_camera_axis_negative(uint32_t pnx_entry, uintptr_t self, uintptr
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t10;
-    uintptr_t t12;
+    uint32_t t12;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -91,10 +91,10 @@ E_1025e199:;
     d7 = xi_fpop(pnx_st, pnx_top);
     if (d7 != ((double)g_103295d8))
     {
-        eax = ((uint32_t)t4 & 0xffff0000u) | ((uint16_t)xi_fsw(d7, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)t4 & 0xffff0000u) | ((uint16_t)xi_fsw(d7, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
         goto L_1025e1f0;
     }
-    eax = ((uint32_t)t4 & 0xffff0000u) | ((uint16_t)xi_fsw(d7, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+    eax = ((uint32_t)t4 & 0xffff0000u) | ((uint16_t)xi_fsw(d7, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
     ecx = t5;
     edx = t6;
 E_1025e1b2:;
@@ -106,14 +106,14 @@ E_1025e1b2:;
     d11 = xi_fpop(pnx_st, pnx_top);
     if (d11 != ((double)g_103295d8))
     {
-        eax = ((uint32_t)t8 & 0xffff0000u) | ((uint16_t)xi_fsw(d11, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)t8 & 0xffff0000u) | ((uint16_t)xi_fsw(d11, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
         goto L_1025e1f0;
     }
-    eax = ((uint32_t)t8 & 0xffff0000u) | ((uint16_t)xi_fsw(d11, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+    eax = ((uint32_t)t8 & 0xffff0000u) | ((uint16_t)xi_fsw(d11, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
     ecx = t9;
     edx = t10;
 E_1025e1cb:;
-    t12 = CTkInputCtrl_fn_10123a70(-20, 4u, eax, 4u, (*out_edx), 0xaau, 0xffffffffu, out_eax, out_ecx, out_edx);
+    t12 = ((uint32_t)CTkInputCtrl_fn_10123a70(-20, 4u, eax, 4u, (*out_edx), 0xaau, 0xffffffffu, out_eax, out_ecx, out_edx));
     if (((uint8_t)t12) == 0u)
     {
         eax = t12;
@@ -137,4 +137,4 @@ E_1025e1f0:;
 #undef CTkInputCtrl_fn_10123a70
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define input_camera_axis_negative(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a5) input_camera_axis_negative(((a0) == 0x1025e199u ? 1u : (a0) == 0x1025e1b2u ? 2u : (a0) == 0x1025e1cbu ? 3u : (a0) == 0x1025e1e2u ? 4u : (a0) == 0x1025e1e9u ? 5u : (a0) == 0x1025e1f0u ? 6u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define input_camera_axis_negative(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a5) input_camera_axis_negative(((a0) == 0x1025e199u ? 1u : (a0) == 0x1025e1b2u ? 2u : (a0) == 0x1025e1cbu ? 3u : (a0) == 0x1025e1e2u ? 4u : (a0) == 0x1025e1e9u ? 5u : (a0) == 0x1025e1f0u ? 6u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

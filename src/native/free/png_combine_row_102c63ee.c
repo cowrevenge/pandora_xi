@@ -18,26 +18,25 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_1c;
-    uint32_t l_18;
-    uint32_t l_14;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
     uintptr_t l_10;
-    uint32_t l_c;
+    struct o_100013c0_t3 l_c;
     uintptr_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_df = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ebx;
@@ -98,13 +97,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c640a;
         case 2:
             eax = (*out_eax);
@@ -116,13 +115,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6428;
         case 3:
             eax = (*out_eax);
@@ -134,13 +133,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6430;
         case 4:
             eax = (*out_eax);
@@ -152,13 +151,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6442;
         case 5:
             eax = (*out_eax);
@@ -170,13 +169,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6449;
         case 6:
             eax = (*out_eax);
@@ -188,13 +187,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c644e;
         case 7:
             eax = (*out_eax);
@@ -206,13 +205,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6465;
         case 8:
             eax = (*out_eax);
@@ -224,13 +223,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6468;
         case 9:
             eax = (*out_eax);
@@ -242,13 +241,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6470;
         case 10:
             eax = (*out_eax);
@@ -260,13 +259,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6478;
         case 11:
             eax = (*out_eax);
@@ -278,13 +277,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c647b;
         case 12:
             eax = (*out_eax);
@@ -296,13 +295,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6485;
         case 13:
             eax = (*out_eax);
@@ -314,13 +313,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c648b;
         case 14:
             eax = (*out_eax);
@@ -332,13 +331,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c648e;
         case 15:
             eax = (*out_eax);
@@ -350,13 +349,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6493;
         case 16:
             eax = (*out_eax);
@@ -368,13 +367,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6498;
         case 17:
             eax = (*out_eax);
@@ -385,13 +384,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c64ae;
         case 18:
             eax = (*out_eax);
@@ -402,13 +401,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c64ba;
         case 19:
             eax = (*out_eax);
@@ -419,15 +418,15 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            loc_c = l_c;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c64c8;
         case 20:
             eax = (*out_eax);
@@ -438,15 +437,15 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            loc_c = l_c;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c64d3;
         case 21:
             eax = (*out_eax);
@@ -457,16 +456,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c64d6;
         case 22:
             eax = (*out_eax);
@@ -477,16 +476,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c64de;
         case 23:
             eax = (*out_eax);
@@ -497,16 +496,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6500;
         case 24:
             eax = (*out_eax);
@@ -517,16 +516,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6505;
         case 25:
             eax = (*out_eax);
@@ -537,16 +536,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c650c;
         case 26:
             eax = (*out_eax);
@@ -557,16 +556,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c650f;
         case 27:
             eax = (*out_eax);
@@ -577,16 +576,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6515;
         case 28:
             eax = (*out_eax);
@@ -597,16 +596,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c651e;
         case 29:
             eax = (*out_eax);
@@ -617,16 +616,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6521;
         case 30:
             eax = (*out_eax);
@@ -638,16 +637,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6526;
         case 31:
             eax = (*out_eax);
@@ -659,13 +658,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c652b;
         case 32:
             eax = (*out_eax);
@@ -677,13 +676,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c653f;
         case 33:
             eax = (*out_eax);
@@ -695,13 +694,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6553;
         case 34:
             eax = (*out_eax);
@@ -713,15 +712,15 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            loc_c = l_c.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6565;
         case 35:
             eax = (*out_eax);
@@ -733,15 +732,15 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            loc_c = l_c.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6570;
         case 36:
             eax = (*out_eax);
@@ -753,16 +752,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6573;
         case 37:
             eax = (*out_eax);
@@ -774,16 +773,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c657b;
         case 38:
             eax = (*out_eax);
@@ -795,16 +794,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c659b;
         case 39:
             eax = (*out_eax);
@@ -816,16 +815,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c65a0;
         case 40:
             eax = (*out_eax);
@@ -837,16 +836,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c65a7;
         case 41:
             eax = (*out_eax);
@@ -858,16 +857,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c65aa;
         case 42:
             eax = (*out_eax);
@@ -879,16 +878,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c65b0;
         case 43:
             eax = (*out_eax);
@@ -900,16 +899,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c65b9;
         case 44:
             eax = (*out_eax);
@@ -921,16 +920,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c65bc;
         case 45:
             eax = (*out_eax);
@@ -942,16 +941,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c65c1;
         case 46:
             eax = (*out_eax);
@@ -963,13 +962,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c65c6;
         case 47:
             eax = (*out_eax);
@@ -981,13 +980,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c65da;
         case 48:
             eax = (*out_eax);
@@ -999,13 +998,13 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c65ee;
         case 49:
             eax = (*out_eax);
@@ -1017,15 +1016,15 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            loc_c = l_c.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c65fd;
         case 50:
             eax = (*out_eax);
@@ -1037,15 +1036,15 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            loc_c = l_c.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6604;
         case 51:
             eax = (*out_eax);
@@ -1057,16 +1056,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6607;
         case 52:
             eax = (*out_eax);
@@ -1078,16 +1077,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c660f;
         case 53:
             eax = (*out_eax);
@@ -1099,16 +1098,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c662f;
         case 54:
             eax = (*out_eax);
@@ -1120,16 +1119,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6634;
         case 55:
             eax = (*out_eax);
@@ -1141,16 +1140,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c663b;
         case 56:
             eax = (*out_eax);
@@ -1162,16 +1161,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c663e;
         case 57:
             eax = (*out_eax);
@@ -1183,16 +1182,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6644;
         case 58:
             eax = (*out_eax);
@@ -1204,16 +1203,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c664d;
         case 59:
             eax = (*out_eax);
@@ -1225,16 +1224,16 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6650;
         case 60:
             eax = (*out_eax);
@@ -1246,21 +1245,20 @@ void png_combine_row(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
             loc_10 = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            *out_ebp = l_4;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_102c6655;
         default:
             break;
     }
-E_102c63ee:;
     if (arg3 != 0xffu)
     {
         eax = (uintptr_t)((struct o_102c63ee_12 *)arg_0x4);
@@ -1280,7 +1278,7 @@ E_102c63ee:;
                 esi = (uint32_t)esi + 1u;
             E_102c65ee:;
                 t31 = l_10;
-                t32 = l_c;
+                t32 = l_c.f_0;
                 arg_0x4 = 7u;
                 loc_10 = 0u;
                 loc_c = 0xffffffffu;
@@ -1333,7 +1331,7 @@ E_102c63ee:;
                 {
                 E_102c664d:;
                     t36 = arg_0x8;
-                    arg_0x8 = (uint32_t)((uint32_t)(((int32_t)t36) >> 1u));
+                    arg_0x8 = (uint32_t)(((int32_t)t36) >> 1u);
                 }
                 else
                 {
@@ -1418,7 +1416,7 @@ E_102c63ee:;
                     {
                     E_102c65b9:;
                         t27 = arg_0x8;
-                        arg_0x8 = (uint32_t)((uint32_t)(((int32_t)t27) >> 1u));
+                        arg_0x8 = (uint32_t)(((int32_t)t27) >> 1u);
                     }
                     else
                     {
@@ -1501,7 +1499,7 @@ E_102c63ee:;
                         {
                         E_102c651e:;
                             t19 = arg_0x8;
-                            arg_0x8 = (uint32_t)((uint32_t)(((int32_t)t19) >> 1u));
+                            arg_0x8 = (uint32_t)(((int32_t)t19) >> 1u);
                         }
                         else
                         {
@@ -1523,7 +1521,7 @@ E_102c63ee:;
                     esi = (uint32_t)esi + 1u;
                 E_102c644e:;
                     t4 = ((struct o_102c63ee_v674 *)eax)->f_c8;
-                    arg_0xb = 0x80u;
+                    arg_0x8 = ((uint32_t)arg_0x8 & (~(0xffu << 24))) | (((uint32_t)((uint8_t)0x80u)) << 24);
                     if (t4 != 0)
                     {
                         eax = t4;
@@ -1533,7 +1531,7 @@ E_102c63ee:;
                         arg_0x4 = eax;
                     L_102c6468:;
                     E_102c6468:;
-                        t5 = arg_0xb;
+                        t5 = (uint8_t)((uint32_t)arg_0x8 >> 24);
                         if ((t5 & ((uint8_t)arg3)) == 0u)
                         {
                             eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)arg3);
@@ -1545,7 +1543,11 @@ E_102c63ee:;
                             *out_eax = eax;
                             *out_ecx = ecx;
                             *out_edx = edx;
-                            t6 = fn_103169e0(-20, 0x0u, edi, esi, ebx, 0u, 0u, 0u, (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                            {
+                                l_1c.f_0 = in_edi;
+                                l_18.f_0 = in_esi;
+                                t6 = fn_103169e0(-44, 0x0u, edi, esi, ebx, 0u, (*out_eax), (*out_ecx), (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                            }
                             t7 = (*out_ecx);
                             t8 = (*out_edx);
                             eax = t6;
@@ -1554,25 +1556,25 @@ E_102c63ee:;
                         E_102c6478:;
                         }
                     E_102c647b:;
-                        t9 = arg_0xb;
+                        t9 = (uint8_t)((uint32_t)arg_0x8 >> 24);
                         if (((uint8_t)t9) != 1u)
                         {
                             esi = (uint32_t)ebx + (uint32_t)esi;
                             edi = (uint32_t)ebx + (uint32_t)edi;
                         E_102c648b:;
-                            t10 = arg_0xb;
-                            arg_0xb = (uint32_t)(((uint8_t)t10) >> 1u);
+                            t10 = (uint8_t)((uint32_t)arg_0x8 >> 24);
+                            arg_0x8 = ((uint32_t)arg_0x8 & (~(0xffu << 24))) | (((uint32_t)((uint8_t)(((uint8_t)t10) >> 1u))) << 24);
                         }
                         else
                         {
                             esi = (uint32_t)ebx + (uint32_t)esi;
                             edi = (uint32_t)ebx + (uint32_t)edi;
                         E_102c6485:;
-                            arg_0xb = 0x80u;
+                            arg_0x8 = ((uint32_t)arg_0x8 & (~(0xffu << 24))) | (((uint32_t)((uint8_t)0x80u)) << 24);
                         }
                     E_102c648e:;
                         t11 = arg_0x4;
-                        arg_0x4 = (uint32_t)((uint32_t)t11 - 1u);
+                        arg_0x4 = (uint32_t)t11 - 1u;
                         if (t11 != 1u)
                         {
                             goto L_102c6468;
@@ -1588,10 +1590,14 @@ E_102c63ee:;
         eax = (uintptr_t)((struct o_102c63ee_12 *)arg_0x4);
         ecx = ((struct o_102c63ee_12 *)arg_0x4)->f_10b;
     E_102c640a:;
-        t1 = (((uint32_t)ecx * (uint32_t)((struct o_102c63ee_v723 *)eax)->f_c8) + 7u) >> 3u;
-        t2 = ((struct o_102c63ee_v723 *)eax)->f_ec + 1u;
+        t1 = (((uint32_t)ecx * (uint32_t)((struct o_102c63ee_v730 *)eax)->f_c8) + 7u) >> 3u;
+        t2 = ((struct o_102c63ee_v730 *)eax)->f_ec + 1u;
         t3 = arg_0x8;
-        ((uint32_t)fn_103169e0(-20, 0x0u, t3, t2, t1, 0u, 0u, 0u, (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+        {
+            l_1c.f_0 = in_edi;
+            l_18.f_0 = in_esi;
+            ((uint32_t)fn_103169e0(-44, 0x0u, t3, t2, t1, 0u, (*out_eax), (*out_ecx), (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        }
     E_102c6428:;
     }
 E_102c6655:;

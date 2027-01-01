@@ -17,19 +17,28 @@ extern void menu_windowps_fn_1019a760(uint32_t, uintptr_t, uintptr_t, uintptr_t,
 void FsKeyboardConfigMenu_OnDrawCalc(struct o_1019a690_0 *param_1, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = (*out_edx);
-    uint32_t iVar1;
-    iVar1 = (uint32_t)((uint32_t)(param_1->f_34 + 1));
-    param_1->f_34 = iVar1;
-    if (1 < iVar1)
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t t1;
+    uint32_t t2;
+    uintptr_t t3;
+    t1 = param_1->f_34 + 1u;
+    param_1->f_34 = t1;
+    if (((int32_t)t1) >= 2)
     {
-        param_1->f_34 = 0;
+        param_1->f_34 = 0u;
     }
-    (menu_windowps_fn_1019a760(-12, 0x0u, (uintptr_t)((struct o_1019a690_6 *)(*out_ecx)), param_1->f_d0, param_1->f_e0, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    t2 = param_1->f_38;
+    t3 = param_1->f_34;
+    {
+        pnx_callee_eax = (*out_eax);
+        (menu_windowps_fn_1019a760(-12, 0x0u, (uintptr_t)param_1, t3, t2, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    }
     return;
 }
 

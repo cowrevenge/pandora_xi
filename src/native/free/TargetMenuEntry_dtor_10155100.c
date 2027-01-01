@@ -5,25 +5,38 @@
 #include "Entry_ReleaseField4Zero_10155140.h"
 #include "forward_to_DmsgTextSubD_reset_member_indirect_stub_10154f30.h"
 
-void TargetMenuEntry_dtor(struct o_10155100_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t TargetMenuEntry_dtor(struct o_10155100_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t eax;
+    uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
     self->f_0 = (uintptr_t)c_1033515c;
-    *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-8) Entry_ReleaseField4Zero((struct o_10154dc0_0 *)self, 0u, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u));
+    {
+        *out_edx = in_edx;
+        pnx_callee_esi = reg_esi;
+        t1 = (XI_AT(-8) Entry_ReleaseField4Zero((struct o_1003b210_v268 *)self, reg_eax, &reg_ecx, out_edx, &pnx_callee_esi));
+    }
     t2 = (*out_edx);
-    *out_edx = t2;
-    t3 = (uint32_t)((uint32_t)(forward_to_DmsgTextSubD_reset_member_indirect_stub((struct o_10154f30_0 *)(&self->a_14[0]), 0u, &pnx_callee_ecx, out_edx), 0u));
+    eax = t1;
+    edx = t2;
+    reg_eax = eax;
+    *out_edx = edx;
+    t3 = forward_to_DmsgTextSubD_reset_member_indirect_stub((struct o_10154f30_0 *)(&self->a_4[4]), reg_eax, &reg_ecx, out_edx);
     t4 = (*out_edx);
-    *out_edx = t4;
-    CTkMenuPrimitive_set_base_vtable((struct o_100108b0_v497 *)self);
-    return;
+    eax = t3;
+    edx = t4;
+    reg_esi = in_esi;
+    *out_edx = edx;
+    return CTkMenuPrimitive_set_base_vtable((struct o_10002780_0 *)self);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

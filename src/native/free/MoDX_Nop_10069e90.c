@@ -1,13 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10069e90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10069e90 */
+#define XI_TYPED
 #include "MoDX_Nop_10069e90.h"
 
-void MoDX_Nop()
+uint32_t MoDX_Nop(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    return;
-/* COW_LIFTED END */
+    uint32_t in_eax = 0u;
+    return in_eax;
 }

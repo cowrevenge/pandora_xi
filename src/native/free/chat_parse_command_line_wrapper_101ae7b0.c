@@ -5,9 +5,19 @@
 void chat_parse_command_line_wrapper(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0x7u, (uintptr_t)param_1, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 2u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)0u);
-    *out_eax = 1;
-    return;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t edx;
+    uint32_t t1;
+    *out_edx = in_edx;
+    XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)param_1, (uintptr_t)0u);
+    t1 = (uint32_t)(*out_edx);
+    edx = t1;
+    *out_edx = edx;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

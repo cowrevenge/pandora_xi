@@ -1,67 +1,81 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10160fb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10160fb0 */
+#define XI_TYPED
 #include "CTkMenuResource_do_RecvEquipList_10160fb0.h"
 #include "merit_get_count_100e4be0.h"
 #include "merit_get_record_100e4c00.h"
 
-uint32_t CTkMenuResource_do_RecvEquipList(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t CTkMenuResource_do_RecvEquipList(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t esi;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    if ((int32_t)arg1 >= 3072) goto L_10161004;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u) goto L_10161004;
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uint16_t *t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    if (((int32_t)arg1) >= 3072)
+    {
+        goto L_10161004;
+    }
+    if (g_104dfd98 == 0)
+    {
+        goto L_10161004;
+    }
+    eax = g_104dfd98;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (merit_get_count(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    {
+        pnx_callee_eax = reg_eax;
+        t1 = (merit_get_count((struct o_100e4be0_0 *)eax, &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if ((int32_t)(uint16_t)t1 <= 0) goto L_10161004;
+    if (((int32_t)((uint16_t)t1)) <= 0)
+    {
+        goto L_10161004;
+    }
     ecx = t2;
     edx = t3;
     esi = 0u;
     edi = (uint16_t)t1;
-L_10160fe1: ;
+L_10160fe1:;
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = merit_get_record(t4, esi);
+    t4 = g_104dfd98;
+    t5 = ((uint16_t *)merit_get_record((struct o_100e4c00_0 *)t4, esi));
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    if (t5 == 0u)
+    if (t5 == 0)
     {
         ecx = t6;
         edx = t7;
         goto L_10160fff;
     }
-    eax = t5;
+    eax = (uintptr_t)t5;
     edx = t7;
-    if (xi_ld16(XI_PTR(unsigned char *, eax) + (0)) >> 1u == arg1) goto L_10161006;
-    ecx = xi_ld16(XI_PTR(unsigned char *, eax) + (0)) >> 1u;
-L_10160fff: ;
-    if ((int32_t)(esi + 1u) < (int32_t)edi)
+    if ((*((uint16_t *)eax)) >> 1u == arg1)
+    {
+        goto L_10161006;
+    }
+    ecx = (*((uint16_t *)eax)) >> 1u;
+L_10160fff:;
+    if (((int32_t)(esi + 1u)) < ((int32_t)edi))
     {
         esi = esi + 1u;
         goto L_10160fe1;
     }
-L_10161004: ;
+L_10161004:;
     eax = 0u;
-L_10161006: ;
-    return eax;
+L_10161006:;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuResource_do_RecvEquipList(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CTkMenuResource_do_RecvEquipList((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

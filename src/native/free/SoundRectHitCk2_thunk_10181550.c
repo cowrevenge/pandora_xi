@@ -3,15 +3,18 @@
 #include "SoundRectHitCk2_thunk_10181550.h"
 #include "SoundRectHitCk2_10176390.h"
 
-uint32_t SoundRectHitCk2_thunk(struct o_10181530_0 *self, uint32_t in_eax, uint32_t in_edx, struct o_10003640_1 *arg_0x4, struct o_10003640_1 *arg_0x8)
+uint32_t SoundRectHitCk2_thunk(struct o_10181530_0 *self, uint32_t in_eax, uint32_t in_edx, struct x_menu_lnowin *arg_0x4, struct x_menu_lnowin *arg_0x8)
 {
     XI_ENTER
-    uintptr_t pnx_callee_edx = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_edx = in_edx;
+    uint32_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    return (XI_AT(0) SoundRectHitCk2((void *)(&self->p_34330), (struct o_1016cc50_5 *)arg_0x4, (struct o_1016cc50_5 *)arg_0x8, 0u, 0u, 0u, in_edx, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx));
-    return 0u;
+    return (XI_AT(0) SoundRectHitCk2((void *)(&self->p_34330), (struct o_100c4c20_v7 *)arg_0x4, (struct o_100c4c20_v7 *)arg_0x8, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &reg_edx));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SoundRectHitCk2_thunk(a0, a1, a2, a3, a4, a5) (XI_SP(a3) SoundRectHitCk2_thunk((struct o_10181530_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_10003640_1 *)(uintptr_t)(a4), (struct o_10003640_1 *)(uintptr_t)(a5)))
+#define SoundRectHitCk2_thunk(a0, a1, a2, a3, a4, a5) (XI_SP(a3) SoundRectHitCk2_thunk((struct o_10181530_0 *)(uintptr_t)(a0), (a1), (a2), (struct x_menu_lnowin *)(uintptr_t)(a4), (struct x_menu_lnowin *)(uintptr_t)(a5)))

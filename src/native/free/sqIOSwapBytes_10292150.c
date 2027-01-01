@@ -6,8 +6,8 @@
 uint32_t sqIOSwapBytes(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -22,6 +22,7 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
+
     if (arg2 <= 1u)
     {
         eax = in_eax;
@@ -33,12 +34,10 @@ uint32_t eax;
             *out_eax = in_eax;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = sq_debug_printf(0x103b27fcu, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            { xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103bb100u)); t1 = sq_debug_printf(0x103b27fcu, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, out_ecx, out_edx); }
             t2 = (*out_ecx);
             t3 = (*out_edx);
-            pnx_esp = pnx_sp0_src - 0x10u;
-            sq_debug_printf(0x103bb0ccu, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            { xi_st32(pnx_sp0 + (-24), (uint32_t)(0x103b27fcu)); sq_debug_printf(0x103bb0ccu, (pnx_sp0_src - 0x20u), &pnx_callee_eax, out_ecx, out_edx); }
         }
         if (arg_0xc == 0u)
         {
@@ -48,8 +47,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         {
             edx = arg_0xc;
             t4 = arg_0x4;
-            arg_0xc = (uint32_t)(t4);
-            arg_0x4 = (uint32_t)(edx);
+            arg_0xc = t4;
+            arg_0x4 = edx;
             ecx = t4;
             ebp = arg2 - t4;
             edi = t4;
@@ -61,9 +60,9 @@ L_102921ad: ;
                 ebp = ebp + ecx;
                 esi = 0u;
 L_102921b5: ;
-                t5 = xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
+                t5 = xi_ld8(XI_PTR(unsigned char *, ecx));
                 t6 = xi_ld8(XI_PTR(unsigned char *, ebp + edi - esi - 1u));
-                xi_st8(XI_PTR(unsigned char *, ecx) + (0), (uint8_t)((uint8_t)t6));
+                xi_st8(XI_PTR(unsigned char *, ecx), (uint8_t)((uint8_t)t6));
                 xi_st8(XI_PTR(unsigned char *, ebp + edi - esi - 1u), (uint8_t)((uint8_t)t5));
                 if (esi + 1u < arg2 >> 1u)
                 {
@@ -77,8 +76,8 @@ L_102921b5: ;
                 ebp = loc_4;
             }
             t7 = arg_0x4;
-            arg_0xc = (uint32_t)(arg2 + ecx);
-            arg_0x4 = (uint32_t)(t7 - 1u);
+            arg_0xc = arg2 + ecx;
+            arg_0x4 = t7 - 1u;
             if (t7 != 1u)
             {
                 ecx = arg2 + ecx;

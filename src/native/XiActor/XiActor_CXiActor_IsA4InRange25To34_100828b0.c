@@ -4,7 +4,7 @@
 
 void XiActor_CXiActor_IsA4InRange25To34(struct o_100827a0_0 *param_1, uintptr_t *out_eax)
 {
-    if ((((int32_t)param_1->a_34[28]) < ((int32_t)0x25)) || (((int32_t)0x34) < ((int32_t)param_1->a_34[28])))
+    if ((((int32_t)param_1->f_a4) < ((int32_t)0x25)) || (((int32_t)0x34) < ((int32_t)param_1->f_a4)))
     {
         *out_eax = 0;
         return;

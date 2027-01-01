@@ -7,7 +7,7 @@ uint32_t CMoSchedularTask_virtual_call_small_a(uintptr_t self, uintptr_t in_eax,
     XI_ENTER
     uintptr_t eax;
     uint32_t edx;
-    struct o_10001cc0_1 *t1;
+    struct o_100013c0_v172 *t1;
     uintptr_t t2;
     uint32_t t3;
     if (self == 0x34u)
@@ -17,17 +17,16 @@ uint32_t CMoSchedularTask_virtual_call_small_a(uintptr_t self, uintptr_t in_eax,
     }
     else
     {
-        *out_eax = (uintptr_t)((struct o_10001cc0_1 **)self)[-13];
+        *out_eax = (uintptr_t)((struct o_100013c0_v172 **)self)[-13];
         *out_edx = in_edx;
-        t1 = ((struct o_10001cc0_1 **)self)[-13];
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(self - 0x34u), (uintptr_t)1u);
+        t1 = ((struct o_100013c0_v172 **)self)[-13];
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         eax = t2;
         edx = t3;
     }
     *out_edx = edx;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

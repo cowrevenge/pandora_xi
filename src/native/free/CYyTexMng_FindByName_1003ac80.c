@@ -6,27 +6,26 @@
 uint32_t CYyTexMng_FindByName(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_eax = 0u;
+    uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((TexMgr_GetField8((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax));
-    if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
+
+    { pnx_callee_eax = reg_eax; t1 = (TexMgr_GetField8((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax); }
+    if (xi_ld32(XI_PTR(unsigned char *, t1)) == 0u)
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
+        edx = xi_ld32(XI_PTR(unsigned char *, t1));
         goto L_1003acc0;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
+    edx = xi_ld32(XI_PTR(unsigned char *, t1));
     esi = t1;
     ebx = in_ebx;
 L_1003ac94: ;
-    if (xi_ld32(XI_PTR(unsigned char *, edx) + (44)) >> 3u & 1u) goto L_1003acb6;
-    eax = xi_ld32(XI_PTR(unsigned char *, edx) + (44)) >> 3u;
+    if (xi_ld32(XI_PTR(unsigned char *, edx + 0x2cu)) >> 3u & 1u) goto L_1003acb6;
+    eax = xi_ld32(XI_PTR(unsigned char *, edx + 0x2cu)) >> 3u;
     ecx = 0u;
 L_1003aca0: ;
     if (xi_ld8(XI_PTR(unsigned char *, ecx + edx + 0xcu)) != xi_ld8(XI_PTR(unsigned char *, arg1 + ecx)))
@@ -45,18 +44,17 @@ L_1003aca0: ;
 L_1003acb1: ;
     if (ecx == 0x10u) goto L_1003acc8;
 L_1003acb6: ;
-    if (xi_ld32(XI_PTR(unsigned char *, edx) + (56)) != 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, edx + 0x38u)) != 0u)
     {
         esi = edx + 0x38u;
-        edx = xi_ld32(XI_PTR(unsigned char *, edx) + (56));
+        edx = xi_ld32(XI_PTR(unsigned char *, edx + 0x38u));
         goto L_1003ac94;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, edx) + (56));
+    edx = xi_ld32(XI_PTR(unsigned char *, edx + 0x38u));
 L_1003acc0: ;
     *out_edx = edx;
     return 0u;
 L_1003acc8: ;
     *out_edx = edx;
-    return xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-    return eax;
+    return xi_ld32(XI_PTR(unsigned char *, esi));
 }

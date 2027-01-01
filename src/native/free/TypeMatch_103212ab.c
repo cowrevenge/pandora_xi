@@ -5,36 +5,34 @@
 
 uint32_t TypeMatch(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) == 0u) goto L_10321302;
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (8)) == 0u) goto L_10321302;
+
+    if (xi_ld32(XI_PTR(unsigned char *, arg1 + 4u)) == 0u) goto L_10321302;
+    eax = xi_ld32(XI_PTR(unsigned char *, arg1 + 4u));
+    if (xi_ld8(XI_PTR(unsigned char *, eax + 8u)) == 0u) goto L_10321302;
     edx = eax + 8u;
-    if (eax == xi_ld32(XI_PTR(unsigned char *, arg2) + (4))) goto L_103212dc;
-    ecx = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
+    if (eax == xi_ld32(XI_PTR(unsigned char *, arg2 + 4u))) goto L_103212dc;
+    ecx = xi_ld32(XI_PTR(unsigned char *, arg2 + 4u));
     *out_edi = arg1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = fn_10320960(0u, edx, ecx + 8u, in_cf, eax, (*out_ecx), eax, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = fn_10320960(0u, edx, ecx + 8u, in_cf, eax, (*out_ecx), eax, out_edx);
     if (t1 != 0u) goto L_103212fe;
 L_103212dc: ;
-    if ((xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) & 2u) == 0u) goto L_103212e6;
-    if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) & 8u) == 0u) goto L_103212fe;
+    if ((xi_ld8(XI_PTR(unsigned char *, arg2)) & 2u) == 0u) goto L_103212e6;
+    if ((xi_ld8(XI_PTR(unsigned char *, arg1)) & 8u) == 0u) goto L_103212fe;
 L_103212e6: ;
-    if (!(xi_ld32(XI_PTR(unsigned char *, arg3) + (0)) & 1u))
+    if (!(xi_ld32(XI_PTR(unsigned char *, arg3)) & 1u))
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
+        eax = xi_ld32(XI_PTR(unsigned char *, arg3));
         goto L_103212f5;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-    if (!(xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) & 1u)) goto L_103212fe;
+    eax = xi_ld32(XI_PTR(unsigned char *, arg3));
+    if (!(xi_ld8(XI_PTR(unsigned char *, arg1)) & 1u)) goto L_103212fe;
 L_103212f5: ;
     if ((eax & 2u) == 0u) goto L_10321302;
-    if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) & 2u) != 0u) goto L_10321302;
+    if ((xi_ld8(XI_PTR(unsigned char *, arg1)) & 2u) != 0u) goto L_10321302;
 L_103212fe: ;
     eax = 0u;
 L_10321305: ;
@@ -43,5 +41,5 @@ L_10321305: ;
 L_10321302: ;
     eax = 1u;
     goto L_10321305;
-    return eax;
+    return 0u;
 }

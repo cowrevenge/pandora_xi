@@ -6,7 +6,7 @@ void YmVtxRes_release_buffer(struct o_10063b00_0 *param_1, uint32_t in_eax, uint
 {
     if (param_1->f_4 != 0)
     {
-        XI_CALL((uintptr_t)param_1->f_4->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL((uintptr_t)(*param_1->f_4)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
         param_1->f_4 = 0;
     }
     return;

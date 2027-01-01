@@ -2,16 +2,16 @@
 #define XI_TYPED
 #include "CBasePin_QueryInternalConnections_1025f920.h"
 
-void CBasePin_QueryInternalConnections(uintptr_t in_edx, uintptr_t arg_0x4)
+void CBasePin_QueryInternalConnections(uint32_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
-    uint32_t **t1;
-    t1 = ((uint32_t ***)arg_0x4)[-2];
+    uintptr_t reg_eax = 0u;
+    struct o_100013c0_v109 *t1;
+    t1 = ((struct o_100013c0_v109 **)arg_0x4)[-2];
     arg_0x4 = (uintptr_t)t1;
-    XI_CALL_AT(0, (uintptr_t)(*(*t1)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)(*t1), (uintptr_t)in_edx);
-    return;
+    reg_eax = XI_CALL_AT(0, (uintptr_t)t1->f_0->f_0, 0x17u, (uintptr_t)t1, (uintptr_t)t1->f_0, (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_QueryInternalConnections(a0, a1, a2) (XI_SP(a1) CBasePin_QueryInternalConnections((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2)))
+#define CBasePin_QueryInternalConnections(a0, a1, a2) (XI_SP(a1) CBasePin_QueryInternalConnections((a0), (uintptr_t)(uintptr_t)(a2)))

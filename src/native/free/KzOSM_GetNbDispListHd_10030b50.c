@@ -9,7 +9,7 @@ void KzOSM_GetNbDispListHd(struct o_10025180_0 *param_1, uintptr_t *out_eax, uin
     uintptr_t iVar1;
     if (((int32_t)param_1->f_8) != 0)
     {
-        YmResourceFile_fn_10072fb0(((uint32_t *)(*out_eax)), &pnx_callee_eax);
+        YmResourceFile_fn_10072fb0(((struct o_100013c0_t3 *)(*out_eax)), &pnx_callee_eax);
         iVar1 = pnx_callee_eax;
         *out_eax = pnx_callee_eax;
         if (iVar1 != 0)

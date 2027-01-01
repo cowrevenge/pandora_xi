@@ -6,11 +6,12 @@ uintptr_t DmsgCodeNode_forward_indirect_shared_step(uint32_t pnx_entry, struct o
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t eax = in_eax;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t eax;
     uintptr_t ecx;
     struct o_10259ea0_v14 *t1;
     switch (pnx_entry)
@@ -19,34 +20,33 @@ uintptr_t DmsgCodeNode_forward_indirect_shared_step(uint32_t pnx_entry, struct o
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10259ea0_6 *)(*out_ecx));
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10259eaa;
         case 2:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10259ea0_6 *)(*out_ecx));
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10259eb4;
         case 3:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10259ea0_6 *)(*out_ecx));
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10259eba;
         case 4:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10259ea0_6 *)(*out_ecx));
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10259ec1;
         default:
             break;
     }
-E_10259ea0:;
     if (self->f_4 == 0)
     {
         goto L_10259ec1;
@@ -60,7 +60,7 @@ E_10259eaa:;
     {
         eax = (uintptr_t)t1;
     E_10259eb4:;
-        XI_CALL_AT(-4, (uintptr_t)(*(*((uint32_t **)ecx))), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v278 *)ecx)->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100108b0_v278 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
     }
 E_10259eba:;
     if (self->f_4 != 0)
@@ -73,7 +73,7 @@ E_10259ec1:;
     self->f_8 = 0u;
     self->f_0 = 0u;
     *out_esi = in_esi;
-    return eax;
+    return reg_eax;
 }
 
 #undef l_4

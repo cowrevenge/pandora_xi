@@ -1,31 +1,35 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1002c8c0 */
 #define XI_TYPED
 #include "YmGetMem_FUi8MEM_MODEPc_wrapper_1002c8c0.h"
-
-/* not converted yet: Mem_AllocFromArea */
-#ifdef XI_JUDGE32
 #include "Mem_AllocFromArea_10028fd0.h"
-#ifdef XI_STACK
-#define Mem_AllocFromArea(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(Mem_AllocFromArea)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define Mem_AllocFromArea(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(Mem_AllocFromArea)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t Mem_AllocFromArea(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define Mem_AllocFromArea(sp, ...) (Mem_AllocFromArea)(__VA_ARGS__)
-#endif
-void YmGetMem_FUi8MEM_MODEPc_wrapper(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void YmGetMem_FUi8MEM_MODEPc_wrapper(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+#ifdef XI_STACK
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uint32_t *eax;
+    uint32_t *t1;
+    uint32_t t2;
     *out_eax = param_1;
-    uint32_t *iVar1;
-    iVar1 = ((uint32_t *)Mem_AllocFromArea(-16, (*out_ecx), (*out_eax), 4u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx));
-    iVar1[-2] = (uint32_t)(iVar1[-2] | 2);
+    {
+        l_4.f_0 = 0u;
+        t1 = ((uint32_t *)(XI_AT(-16) Mem_AllocFromArea(((void *)(*out_ecx)), param_1, 4u, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)));
+    }
+    eax = t1;
+    t2 = eax[-2] | 2u;
+    eax[-2] = t2;
     return;
 }
 
-#undef Mem_AllocFromArea
+#undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmGetMem_FUi8MEM_MODEPc_wrapper(a0, a1, a2, a3, a4) (XI_SP(a1) YmGetMem_FUi8MEM_MODEPc_wrapper((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define YmGetMem_FUi8MEM_MODEPc_wrapper(a0, a1, a2, a3, a4) (XI_SP(a1) YmGetMem_FUi8MEM_MODEPc_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

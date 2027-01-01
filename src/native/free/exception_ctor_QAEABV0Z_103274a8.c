@@ -22,13 +22,20 @@ extern uintptr_t fn_10317480(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 extern uintptr_t fn_10317500(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define fn_10317500(sp, ...) (fn_10317500)(__VA_ARGS__)
 #endif
-uintptr_t exception_ctor_QAEABV0Z(struct o_10265a10_0 *self, struct o_100536c0_v188 *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t exception_ctor_QAEABV0Z(struct o_100c31f0_0 *self, struct o_100536c0_v195 *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+#endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_edi = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_edi = in_edi;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -61,7 +68,12 @@ uintptr_t exception_ctor_QAEABV0Z(struct o_10265a10_0 *self, struct o_100536c0_v
         t5 = (*out_ecx);
         t6 = (*out_edx);
         *out_edx = t6;
-        t7 = (XI_AT(-8) Allocator_Generic(XI_ROOM(t4 + 1u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+        {
+            l_c.f_0 = t3;
+            l_8.f_0 = in_edi;
+            pnx_callee_eax = reg_eax;
+            t7 = (XI_AT(-20) Allocator_Generic(XI_ROOM(t4 + 1u), &pnx_callee_eax, out_ecx, out_edx));
+        }
         t8 = (*out_edx);
         self->f_4 = t7;
         if (t7 != 0)
@@ -70,15 +82,20 @@ uintptr_t exception_ctor_QAEABV0Z(struct o_10265a10_0 *self, struct o_100536c0_v
             ecx = t3;
             edx = t8;
             t9 = arg1->f_4;
-            ((uint32_t)fn_10317500(-20, (*out_ecx), eax, eax, in_edi, edx, &pnx_callee_edi));
+            {
+                l_c.f_0 = t9;
+                l_8.f_0 = in_edi;
+                ((uint32_t)fn_10317500(-20, (*out_ecx), eax, reg_eax, reg_edi, (*out_edx), &pnx_callee_edi));
+            }
         }
     }
     return (uintptr_t)self;
-    return eax;
 }
 
 #undef fn_10317480
 #undef fn_10317500
+#undef l_8
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define exception_ctor_QAEABV0Z(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) exception_ctor_QAEABV0Z((struct o_10265a10_0 *)(uintptr_t)(a0), (struct o_100536c0_v188 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define exception_ctor_QAEABV0Z(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) exception_ctor_QAEABV0Z((struct o_100c31f0_0 *)(uintptr_t)(a0), (struct o_100536c0_v195 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

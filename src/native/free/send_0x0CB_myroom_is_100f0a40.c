@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f0a40 */
 #define XI_TYPED
 #include "send_0x0CB_myroom_is_100f0a40.h"
+#include "enQueSet_100ddd20.h"
 
 /* not converted yet: gcZoneSendQueSearch */
 #ifdef XI_JUDGE32
@@ -9,19 +10,21 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t send_0x0CB_myroom_is(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t send_0x0CB_myroom_is(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_edi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xcbu, 1u, 1u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xcbu, out_eax, out_ecx, out_edx, 0xcbu, 0xcbu, 1u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 1u, 1u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0xcbu, &pnx_callee_eax, out_ecx, out_edx, 0xcbu, 1u, 1u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)
@@ -34,16 +37,15 @@ uint32_t send_0x0CB_myroom_is(void *self, uint32_t arg1, uint32_t arg2, uint32_t
     eax = t1;
     return (uint32_t)eax & 0xffffff00u;
 L_100f0a58:;
-    ((struct o_100f0a40_v11 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100f0a40_v11 *)eax)->f_5 = (uint8_t)((uint8_t)arg2);
-    ((struct o_100f0a40_v11 *)eax)->f_6 = (uint16_t)((uint16_t)arg3);
+    ((struct o_100f0a40_v12 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100f0a40_v12 *)eax)->f_5 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100f0a40_v12 *)eax)->f_6 = (uint16_t)((uint16_t)arg3);
     *out_eax = eax;
-    t4 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)8u, (uintptr_t)0u);
+    t4 = enQueSet((struct o_100ddd20_0 *)eax, 8u, 0u, out_edx);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
 }
 
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x0CB_myroom_is(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) send_0x0CB_myroom_is((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define send_0x0CB_myroom_is(a0, a1, a2, a3, a4, a5, a6, a7, a8) send_0x0CB_myroom_is((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

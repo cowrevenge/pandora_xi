@@ -14,7 +14,7 @@
 extern void sqsnSceneDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqsnSceneDraw(sp, ...) (sqsnSceneDraw)(__VA_ARGS__)
 #endif
-void StAvatar_DrawScene(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_edx)
+void StAvatar_DrawScene(uintptr_t param_1, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -33,4 +33,4 @@ void StAvatar_DrawScene(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint
 #undef sqsnSceneDraw
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StAvatar_DrawScene(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a7) StAvatar_DrawScene((a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8)))
+#define StAvatar_DrawScene(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a7) StAvatar_DrawScene((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8)))

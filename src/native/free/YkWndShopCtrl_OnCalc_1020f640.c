@@ -1,77 +1,79 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020f640.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020f640 */
+#define XI_TYPED
 #include "YkWndShopCtrl_OnCalc_1020f640.h"
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "CTkItemInfo_OpenInfo_1013e410.h"
 
-uint32_t YkWndShopCtrl_OnCalc(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_edx)
+uintptr_t YkWndShopCtrl_OnCalc(struct o_1020f640_0 *self, uint32_t in_edi, uint32_t in_edx, uintptr_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    struct o_1020f640_v4 *esi;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    if ((XI_GLOBAL(uint32_t, 0x10578204u)) == 0u)
+    uintptr_t t4;
+    if (g_10578204 == 0)
     {
         eax = 0u;
         edx = in_edx;
         goto L_1020f6ae;
     }
-    ecx = (XI_GLOBAL(uint32_t, 0x10578204u));
-    if (xi_ld32(self + (8)) == 0u)
+    ecx = g_10578204;
+    if (self->f_8 == 0)
     {
         eax = 0u;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        edi = (uintptr_t)self;
     }
     else
     {
-        esi = xi_ld32(self + (8));
-        if ((int32_t)(uint8_t)arg_0x8 >= (int16_t)xi_ld16(self + (4)))
+        esi = self->f_8;
+        if (((int32_t)((uint8_t)arg_0x8)) >= ((int16_t)self->f_4))
         {
             eax = 0u;
-            edi = (uint32_t)(int16_t)xi_ld16(self + (4));
+            edi = (uint32_t)((int16_t)self->f_4);
         }
         else
         {
             edx = (uint8_t)arg_0x8;
-            edi = (uint32_t)(int16_t)xi_ld16(self + (4));
-            eax = xi_ld32(XI_PTR(unsigned char *, edx * 0x54u + esi + 0x48u));
+            edi = (uint32_t)((int16_t)self->f_4);
+            eax = (uintptr_t)esi->a_48[(int32_t)((uint32_t)edx)].f_0;
         }
     }
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (8)) == 0u)
+    if (((struct o_100ae3f0_v552 *)ecx)->f_8 == 0)
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (8));
+        edx = ((struct o_100ae3f0_v552 *)ecx)->f_8;
         goto L_1020f693;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (8));
-    arg_0x8 = (uint32_t)(0u);
-    arg_0x4 = (uint32_t)(eax);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    edx = ((struct o_100ae3f0_v552 *)ecx)->f_8;
+    arg_0x8 = 0u;
+    arg_0x4 = eax;
     *out_edx = edx;
-    return CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), arg_0x4, arg_0x8, eax, edx, pnx_esp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));        
-L_1020f693: ;
-    if (eax != 0u)
+    return CTkItemInfo_CTkItemInfo_show_for_item(ecx, (struct o_1013e2f0_1 *)arg_0x4, arg_0x8, eax, edx, &reg_ecx, out_edx);
+L_1020f693:;
+    if (eax != 0)
     {
-        t1 = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (2));
-        t2 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0));
+        t1 = ((uint32_t)edx & 0xffffff00u) | ((struct o_10135190_8 *)eax)->f_2;
+        t2 = ((uint32_t)eax & 0xffff0000u) | ((struct o_10135190_8 *)eax)->f_0;
         *out_edi = edi;
         *out_edx = t1;
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, 0u, 1u, t2, t1, 0u, edi, esi, 0u, (pnx_sp0_src - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+        t3 = ((XI_AT(-36) CTkItemInfo_OpenInfo((struct o_1013e410_0 *)ecx, 0u, 0u, 0u, 0u, 1u, t2, t1, reg_ebx, (*out_edi), reg_esi, 0u, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }
-L_1020f6ae: ;
+L_1020f6ae:;
     *out_edi = in_edi;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndShopCtrl_OnCalc(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndShopCtrl_OnCalc((struct o_1020f640_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

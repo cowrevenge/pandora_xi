@@ -1,22 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1009ade0 */
 #define XI_TYPED
 #include "Target_InvokeFieldCallback_step_ReleaseSlotCC_1009ade0.h"
+#include "Acter_GetPartnerIfKind_100983a0.h"
+#include "RecvWeather_10086fe0.h"
 #include "XiAtelBuff_fn_10092710_10092710.h"
 
-/* not converted yet: RecvWeather */
-#ifdef XI_JUDGE32
-#include "RecvWeather_10086fe0.h"
-#define RecvWeather(a0, a1) (RecvWeather)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void RecvWeather(uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: Acter_GetPartnerIfKind */
-#ifdef XI_JUDGE32
-#include "Acter_GetPartnerIfKind_100983a0.h"
-#define Acter_GetPartnerIfKind(a0, a1, a2) (Acter_GetPartnerIfKind)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void Acter_GetPartnerIfKind(uintptr_t, uintptr_t *, uintptr_t *);
-#endif
 void Target_InvokeFieldCallback_step_ReleaseSlotCC(struct o_1009ade0_0 *self, uint32_t arg4, uint32_t arg5, uintptr_t arg6, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -33,7 +21,7 @@ void Target_InvokeFieldCallback_step_ReleaseSlotCC(struct o_1009ade0_0 *self, ui
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     if (arg1 != 0)
     {
         t1 = self->f_134;
@@ -46,7 +34,7 @@ void Target_InvokeFieldCallback_step_ReleaseSlotCC(struct o_1009ade0_0 *self, ui
                 if (arg3 != ((uint8_t)self->f_138_4))
                 {
                     edx = (uint8_t)self->f_138_4;
-                    (XI_AT(-20) XiAtelBuff_fn_10092710(0u, (struct o_10092710_1 *)self, (uint32_t)eax, in_esi, (struct o_10092710_1 *)in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi));
+                    (XI_AT(-20) XiAtelBuff_fn_10092710(0u, (struct o_10092710_1 *)self, eax, in_esi, (struct o_10092710_1 *)in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi));
                 }
             }
         }
@@ -63,16 +51,13 @@ void Target_InvokeFieldCallback_step_ReleaseSlotCC(struct o_1009ade0_0 *self, ui
     t7 = (RecvWeather(arg6, &pnx_callee_eax), pnx_callee_eax);
     t8 = (*out_edx);
     self->f_2a6 = (uint16_t)((uint16_t)t7);
-    t9 = (Acter_GetPartnerIfKind((uintptr_t)self, &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
-    if (t9 == 0u)
+    t9 = (Acter_GetPartnerIfKind((struct o_100983a0_0 *)self, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    if (t9 == 0)
     {
         self->f_134 = (uint32_t)((uint32_t)self->f_134 & 0xffefffffu);
     }
     return;
 }
-
-#undef RecvWeather
-#undef Acter_GetPartnerIfKind
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define Target_InvokeFieldCallback_step_ReleaseSlotCC(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) Target_InvokeFieldCallback_step_ReleaseSlotCC((struct o_1009ade0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9)))

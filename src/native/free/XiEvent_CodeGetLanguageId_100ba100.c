@@ -46,19 +46,19 @@ L_100ba122:;
     {
         goto L_100ba143;
     }
-    ((XI_AT(-16) XiEvent_setwork(1u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
+    ((XI_AT(-16) XiEvent_setwork(1u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 3u));
     return;
 L_100ba143:;
-    ((XI_AT(-16) XiEvent_setwork(1u, 4u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
+    ((XI_AT(-16) XiEvent_setwork(1u, 4u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 3u));
     return;
 L_100ba15c:;
-    ((XI_AT(-16) XiEvent_setwork(1u, 3u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
+    ((XI_AT(-16) XiEvent_setwork(1u, 3u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 3u));
     return;
 L_100ba175:;
-    ((XI_AT(-16) XiEvent_setwork(1u, 2u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
+    ((XI_AT(-16) XiEvent_setwork(1u, 2u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 3u));
     return;
 }

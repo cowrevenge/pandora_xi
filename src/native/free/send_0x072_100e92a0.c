@@ -34,7 +34,7 @@ uint32_t send_0x072(void *self, uint32_t arg1, struct x_menu_conf1 *arg2, uint32
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
@@ -60,7 +60,7 @@ uint32_t send_0x072(void *self, uint32_t arg1, struct x_menu_conf1 *arg2, uint32
     eax = t1;
     ecx = t2;
     esi = t1;
-    ((struct o_100e92a0_v13 *)esi)->f_a_1 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e92a0_v13 *)esi)->f_a = (uint8_t)((uint8_t)arg1);
     edi = (uintptr_t)arg2;
     eax = 0u;
     ecx = 0xffffffffu;
@@ -101,7 +101,7 @@ L_100e92df:;
 L_100e92e3:;
     *out_ecx = esi + 0xcu;
     *out_edx = (uintptr_t)arg2;
-    t4 = ((uint32_t)fn_10312090(esi + 0xcu, (uintptr_t)arg2, 0xfu, eax, (*out_edx), out_edx));
+    t4 = fn_10312090(esi + 0xcu, (uintptr_t)arg2, 0xfu, eax, (*out_edx), out_edx);
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     *out_edx = t6;

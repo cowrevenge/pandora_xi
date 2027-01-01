@@ -3,25 +3,45 @@
 #include "MenuPanels_wraps_dtor_102288e0.h"
 #include "KaListBox_dtor_102270b0.h"
 
-void MenuPanels_wraps_dtor(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
+uint32_t MenuPanels_wraps_dtor(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
+    uint32_t reg_eax = in_eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ecx = param_1;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
+    uint32_t in_ebp = 0u;
+    uint32_t eax;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
 
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t this;
-    iVar1 = 0;
-      this = (uint32_t)(param_1 + 8);
-      do {
-        xi_st8(XI_PTR(unsigned char *, iVar1 + 0x208 + param_1), (uint8_t)(0));
-        (KaListBox_dtor(this, in_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        iVar1 = iVar1 + 1;
-        this = (uint32_t)((int)this + 0x10);
-      } while (iVar1 < 0x20);
-      return;
-/* COW_LIFTED END */
+    eax = in_eax;
+    edx = in_edx;
+    esi = 0u;
+    edi = param_1 + 8u;
+L_102288ea: ;
+    xi_st8(XI_PTR(unsigned char *, esi + param_1 + 0x208u), (uint8_t)(0u));
+    reg_eax = eax;
+    { pnx_callee_esi = reg_esi; t1 = KaListBox_dtor(edi, reg_eax, &reg_ecx, out_edx, &pnx_callee_esi); }
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    if ((int32_t)(esi + 1u) < 32)
+    {
+        esi = esi + 1u;
+        edi = edi + 0x10u;
+        goto L_102288ea;
+    }
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    return eax;
 }

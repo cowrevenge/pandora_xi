@@ -46,7 +46,6 @@ uint32_t remove_file(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t i
         default:
             break;
     }
-E_10327412:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = XI_CALL_AT(0, (uintptr_t)g_10329208, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)0u);
@@ -82,12 +81,15 @@ E_1032742c:;
     }
 E_10327430:;
     *out_eax = eax;
-    t7 = ((XI_AT(-8) free_dosmaperr_10319c16(eax, (*out_eax), out_ecx, out_edx)), 0u);
+    {
+        *out_ecx = ecx;
+        *out_edx = edx;
+        t7 = (uint32_t)(XI_AT(-8) free_dosmaperr_10319c16(eax, (*out_eax), out_ecx, out_edx));
+    }
     return 0xffffffffu;
 L_1032743b:;
 E_1032743b:;
     return 0u;
-    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -11,11 +11,11 @@
 void XiEvent_forward_indirect_step_file_buffer_free(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uint32_t reg_eax = in_eax;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_esi = in_esi;
+    uint32_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
@@ -31,31 +31,30 @@ uint32_t t1;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((file_buffer_free((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8c0u), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
+    t1 = (file_buffer_free(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x8c0u), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)((file_buffer_free((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x858u), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
+    t3 = (file_buffer_free(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x858u), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)((file_buffer_free((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7f0u), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
+    t5 = (file_buffer_free(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x7f0u), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = (uint32_t)(uintptr_t)((file_buffer_free((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x788u), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
+    t7 = (file_buffer_free(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x788u), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
     t8 = (*out_edx);
-    t9 = (uint32_t)(uintptr_t)((TargetMenuSubD_wraps_FreeBuffer((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x754u), t8, (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = TargetMenuSubD_wraps_FreeBuffer(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x754u), t8, (pnx_sp0_src - 0x8u), out_edx);
     t10 = (*out_edx);
-    t11 = (uint32_t)(uintptr_t)((TargetMenuEntry_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x72cu), t10, (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t11 = TargetMenuEntry_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x72cu), t10, (pnx_sp0_src - 0x8u), out_edx);
     t12 = (*out_edx);
     *out_edx = t12;
-    t13 = (uint32_t)(uintptr_t)(DmsgText_DeleteNodesB(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x720u), in_eax, (*out_edx), in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t13 = DmsgText_DeleteNodesB(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x720u), reg_eax, (*out_edx), reg_esi, reg_esi, (pnx_sp0_src - 0x8u), &reg_ecx, out_edx, &pnx_callee_esi);
     t14 = (*out_edx);
     *out_edx = t14;
-    t15 = (uint32_t)(uintptr_t)(DmsgText_DeleteNodesA(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x714u), in_eax, (*out_edx), in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t15 = DmsgText_DeleteNodesA(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x714u), reg_eax, (*out_edx), reg_esi, reg_esi, (pnx_sp0_src - 0x8u), &reg_ecx, out_edx, &pnx_callee_esi);
     t16 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = t16;
-    DmsgCodeNode_forward_indirect_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 0x708u), t15, in_esi, in_esi, pnx_esp, &pnx_callee_ecx, &pnx_callee_esi); return;
+    reg_eax = DmsgCodeNode_forward_indirect_shared_step(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x708u), t15, reg_esi, reg_esi, (pnx_sp0_src - 0x0u), &reg_ecx, &pnx_callee_esi);
     return;
 }

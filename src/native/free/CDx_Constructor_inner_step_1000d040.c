@@ -4,7 +4,7 @@
 
 void CDx_Constructor_inner_step(struct o_1000d040_0 *param_1)
 {
-    param_1->f_0 = (void *)c_10329a58;
+    param_1->f_0 = (uintptr_t)c_10329a58;
     param_1->f_4 = 0;
     param_1->f_14 = 0;
     param_1->f_c = 0;

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step(uintptr_t arg1, uint8_t *arg2, uintptr_t eax, uintptr_t *out_ecx);
+uintptr_t item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step(uintptr_t arg1, uint8_t *arg2, uint32_t eax, uintptr_t *out_ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step((uintptr_t)(uintptr_t)(a0), (uint8_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step((uintptr_t)(uintptr_t)(a0), (uint8_t *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3)))
 #endif

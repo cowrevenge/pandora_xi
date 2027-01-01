@@ -47,7 +47,7 @@ void FsConfig_setGroupToDefault(uintptr_t param_1, uintptr_t *out_eax, uintptr_t
     *out_eax = param_1;
     if (param_1 == 1)
     {
-        (FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(-4, (uintptr_t)((struct o_10195410_3 *)(*out_ecx)), 0u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+        (FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(-4, (uintptr_t)((struct o_10195410_3 *)(*out_ecx)), 0u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
         *out_eax = 1;
         return;
     }

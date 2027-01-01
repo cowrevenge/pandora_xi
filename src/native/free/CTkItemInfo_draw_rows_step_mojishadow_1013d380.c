@@ -19,31 +19,32 @@ void CTkItemInfo_draw_rows_step_mojishadow(struct o_1013d380_0 *self, uint32_t a
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10001e70_v183 *)(uintptr_t)(xi_my + (4)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
 #else
-    uintptr_t l_24;
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
-    struct o_10001e70_v183 a_4;
-    *(uint32_t *)((unsigned char *)&a_4 + 0) = arg_0x4;
+    struct o_10010020_4 l_24;
+    struct o_10010020_4 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
+    struct o_10001e70_v187 a_4;
+    a_4.f_0_4 = arg_0x4;
 #endif
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edx = 0u;
     uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
@@ -54,10 +55,10 @@ void CTkItemInfo_draw_rows_step_mojishadow(struct o_1013d380_0 *self, uint32_t a
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    l_4 = in_ebx;
-    l_8 = in_ebp;
-    l_c = in_esi;
-    l_10 = in_edi;
+    l_4.f_0 = in_ebx;
+    l_8.f_0 = in_ebp;
+    l_c.f_0 = in_esi;
+    l_10.f_0 = in_edi;
     if (self->f_12c != 0u)
     {
         if (((int8_t)((struct o_10001240_v326 *)g_10456a28)->f_18_1) >= 0)
@@ -94,27 +95,30 @@ void CTkItemInfo_draw_rows_step_mojishadow(struct o_1013d380_0 *self, uint32_t a
     L_1013d3cb:;
         edi = ((uint32_t)eax) + 0x33u;
     L_1013d3ce:;
-        l_14 = (uintptr_t)(&a_4);
-        l_18 = (uintptr_t)(((struct o_1036fe74 *)&g_1036fdc4.f_b0));
-        l_1c = (uintptr_t)(&self->f_12c);
+        l_14.f_0 = (uintptr_t)(&a_4);
+        l_18.f_0 = (uintptr_t)(&g_1036fe74);
+        l_1c.f_0 = (uintptr_t)(&self->f_12c);
         t1 = ((uint32_t)ecx & 0xffff0000u) | self->f_34c;
-        l_20 = t1;
+        l_20.f_0 = t1;
         t2 = ((uint8_t)arg2) - 0x32u;
-        l_24 = t2;
+        l_24.f_0 = t2;
         arg_0x4 = 0u;
         *out_eax = (uintptr_t)(&a_4);
-        t3 = CTkItemInfo_do_decode_text_line(-40, (uintptr_t)(((struct o_1036fe74 *)&g_1036fdc4.f_b0)), (uintptr_t)(&a_4), t2, t1, (uintptr_t)(((struct o_1036fe74 *)&g_1036fdc4.f_b0)), (uintptr_t)(&self->f_12c), out_eax);
+        t3 = CTkItemInfo_do_decode_text_line(-40, (uintptr_t)(&g_1036fe74), (uintptr_t)(&a_4), t2, t1, 0u, (uintptr_t)(&self->f_12c), &pnx_callee_eax);
         if (t3 != 0)
         {
             eax = t3;
-            l_14 = 0x80808080u;
+            l_14.f_0 = 0x80808080u;
             t4 = arg_0x4;
-            l_18 = t4;
-            l_1c = eax;
+            l_18.f_0 = t4;
+            l_1c.f_0 = eax;
             t5 = ((((uint8_t)ebx) * 0x10u) + ((uint32_t)((int16_t)self->f_350))) + 4u;
-            l_20 = t5;
-            l_24 = edi;
-            ((XI_AT(-40) mojishadow(edi, t5, eax, t4, 0x80808080u, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)(*out_eax));
+            l_20.f_0 = t5;
+            l_24.f_0 = edi;
+            {
+                pnx_callee_eax = (*out_eax);
+                ((XI_AT(-40) mojishadow(edi, t5, eax, t4, 0x80808080u, &pnx_callee_eax, &reg_ecx, &reg_edx)), (uint32_t)pnx_callee_eax);
+            }
         }
     }
     return;

@@ -1,27 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10286720.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10286720 */
+#define XI_TYPED
 #include "sqmdDMBUpdaterEncode_inner_step_b_10286720.h"
 
-void sqmdDMBUpdaterEncode_inner_step_b(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void sqmdDMBUpdaterEncode_inner_step_b(struct o_10286720_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t piVar2;
-    if ((param_1 != 0) && (param_2 != 0)) {
-        iVar1 = 0;
-        if (((int32_t)(0) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (88))))) {
-          piVar2 = xi_ld32(XI_PTR(unsigned char *, param_1) + (76));
-          do {
-            if (xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) == param_2) {
-              *out_eax = (uint32_t)(iVar1); return;
-            }
-            iVar1 = iVar1 + 1;
-            piVar2 = piVar2 + 4u * (uint32_t)(1);
-          } while (((int32_t)(iVar1) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (88)))));
-        }
-      }
-      *out_eax = (uint32_t)(-0x10412246); return;
-/* COW_LIFTED END */
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uint32_t t1;
+    if (param_1 == 0)
+    {
+        goto L_10286749;
+    }
+    if (param_2 == 0u)
+    {
+        goto L_10286749;
+    }
+    if (((int32_t)param_1->f_58) <= 0)
+    {
+        goto L_10286749;
+    }
+    edx = param_1->f_58;
+    eax = 0u;
+    ecx = (uintptr_t)param_1->f_4c;
+L_1028673d:;
+    t1 = *((uint32_t *)ecx);
+    if (t1 == param_2)
+    {
+        goto L_1028674e;
+    }
+    if (((int32_t)(eax + 1u)) < ((int32_t)edx))
+    {
+        eax = eax + 1u;
+        ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
+        goto L_1028673d;
+    }
+L_10286749:;
+    eax = 0xefbeddbau;
+L_1028674e:;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmdDMBUpdaterEncode_inner_step_b(a0, a1, a2) sqmdDMBUpdaterEncode_inner_step_b((struct o_10286720_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

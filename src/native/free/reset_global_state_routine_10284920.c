@@ -37,7 +37,7 @@ L_1028493d:;
         g_109a2734[(int32_t)((uint32_t)ecx)] = 0u;
         if (((int32_t)eax) > 0)
         {
-            ecx = (uintptr_t)(&g_109a2730.a_0_4[(int32_t)eax]);
+            ecx = (uintptr_t)(&g_109a2730.a_0[(int32_t)eax]);
         L_10284957:;
             if ((*((uint32_t *)ecx)) != 0u)
             {

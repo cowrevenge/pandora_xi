@@ -15,31 +15,31 @@
 extern uintptr_t FaqWndMainW_do_char_equals_nonzero_shared_step(uintptr_t, uintptr_t, uintptr_t);
 #define FaqWndMainW_do_char_equals_nonzero_shared_step(sp, ...) (FaqWndMainW_do_char_equals_nonzero_shared_step)(__VA_ARGS__)
 #endif
-struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, struct o_1010dda0_0 *self, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, struct o_1010dda0_0 *self, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, struct o_10004eb0_0 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_38 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uintptr_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
+#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_1010dda0_0 **)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_18 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (-12)))
 #else
     struct x_YmMcb l_38;
-    uintptr_t l_34;
-    uintptr_t l_30;
-    uintptr_t l_2c;
-    uintptr_t l_28;
-    uintptr_t l_24;
+    struct o_10010020_4 l_34;
+    struct o_10010020_4 l_30;
+    struct o_10010020_4 l_2c;
+    struct o_10010020_4 l_28;
+    struct o_10010020_4 l_24;
     uint32_t l_20;
     struct o_1010dda0_0 *l_1c;
-    uintptr_t l_18;
-    uintptr_t l_c;
+    struct o_10004eb0_0 l_18;
+    struct o_10004eb0_0 l_c;
 #endif
     uintptr_t eax = in_eax;
     uintptr_t ebx;
@@ -73,13 +73,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010dea5;
         case 2:
             eax = in_eax;
@@ -88,13 +88,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010deaa;
         case 3:
             eax = in_eax;
@@ -103,13 +103,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010deac;
         case 4:
             eax = in_eax;
@@ -118,13 +118,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010deb0;
         case 5:
             eax = in_eax;
@@ -133,13 +133,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010deb5;
         case 6:
             eax = in_eax;
@@ -148,13 +148,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010deb7;
         case 7:
             eax = in_eax;
@@ -163,13 +163,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010debc;
         case 8:
             eax = in_eax;
@@ -178,13 +178,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010dec2;
         case 9:
             eax = in_eax;
@@ -193,13 +193,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010dec6;
         case 10:
             eax = in_eax;
@@ -208,13 +208,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010dece;
         case 11:
             eax = in_eax;
@@ -223,13 +223,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010ded0;
         case 12:
             eax = in_eax;
@@ -238,13 +238,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010ded5;
         case 13:
             eax = in_eax;
@@ -253,13 +253,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010ded6;
         case 14:
             eax = in_eax;
@@ -268,13 +268,13 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_2c;
-            in_esi = l_28;
-            in_ebx = l_24;
+            in_edi = l_2c.f_0;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
             self = l_1c;
-            *out_ebx = l_24;
-            *out_edi = l_2c;
-            *out_esi = l_28;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_2c.f_0;
+            *out_esi = l_28.f_0;
             goto E_1010dedd;
         case 15:
             eax = in_eax;
@@ -283,9 +283,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010dee9;
@@ -296,9 +296,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010def3;
@@ -309,9 +309,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010def9;
@@ -322,9 +322,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010defd;
@@ -335,9 +335,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df02;
@@ -348,9 +348,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df0f;
@@ -393,9 +393,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df41;
@@ -406,9 +406,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df44;
@@ -419,9 +419,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df52;
@@ -432,9 +432,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df5d;
@@ -445,9 +445,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df62;
@@ -458,9 +458,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df64;
@@ -471,9 +471,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df68;
@@ -484,9 +484,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df6d;
@@ -497,9 +497,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df6f;
@@ -510,9 +510,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df73;
@@ -523,9 +523,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df79;
@@ -536,9 +536,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df7d;
@@ -549,9 +549,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df85;
@@ -562,9 +562,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df87;
@@ -575,9 +575,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df8c;
@@ -588,9 +588,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df8d;
@@ -601,9 +601,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010df94;
@@ -614,9 +614,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010dfa0;
@@ -627,9 +627,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010dfaa;
@@ -640,9 +640,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010dfb0;
@@ -717,9 +717,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010e007;
@@ -730,9 +730,9 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_2c = l_2c;
-            loc_28 = l_28;
-            loc_24 = l_24;
+            loc_2c = l_2c.f_0;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
             loc_20 = l_20;
             loc_1c = (uintptr_t)l_1c;
             goto E_1010e015;
@@ -740,19 +740,19 @@ struct o_1010de90_v453 *FaqWndMainW_do_char_equals_nonzero(uint32_t pnx_entry, s
             break;
     }
 E_1010de90:;
-    l_24 = in_ebx;
-    l_28 = in_esi;
-    l_2c = in_edi;
+    l_24.f_0 = in_ebx;
+    l_28.f_0 = in_esi;
+    l_2c.f_0 = in_edi;
     l_1c = self;
-    if (((struct o_1010de90_11 *)arg_0x4)->a_0[1].f_0 == 0)
+    if (((struct o_1010de90_11 *)arg_0x4)->f_4 == 0)
     {
-        eax = ((struct o_1010de90_11 *)arg_0x4)->a_0[1].f_0;
+        eax = ((struct o_1010de90_11 *)arg_0x4)->f_4;
     E_1010deaa:;
         esi = 0u;
     }
     else
     {
-        eax = ((struct o_1010de90_11 *)arg_0x4)->a_0[1].f_0;
+        eax = ((struct o_1010de90_11 *)arg_0x4)->f_4;
     E_1010dea5:;
         esi = (uintptr_t)((struct o_1010de90_v331 *)eax)->f_4;
     }
@@ -784,14 +784,14 @@ E_1010deac:;
                 goto L_1010ded0;
             }
         E_1010dec6:;
-            if (((struct o_10004f10_v366 *)esi)[1].f_0 != 0u)
+            if (((struct o_10004f10_v370 *)esi)[1].f_0 != 0u)
             {
-                eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v366 *)esi)[1].f_0;
-                esi = (uintptr_t)((((struct o_10004f10_v366 *)esi) + (1)));
+                eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v370 *)esi)[1].f_0;
+                esi = (uintptr_t)((((struct o_10004f10_v370 *)esi) + (1)));
                 goto L_1010dec2;
             }
-            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v366 *)esi)[1].f_0;
-            esi = (uintptr_t)((((struct o_10004f10_v366 *)esi) + (1)));
+            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v370 *)esi)[1].f_0;
+            esi = (uintptr_t)((((struct o_10004f10_v370 *)esi) + (1)));
         E_1010dece:;
         L_1010ded6:;
         E_1010ded6:;
@@ -816,7 +816,7 @@ E_1010dedd:;
     loc_20 = 3u;
 L_1010dee9:;
 E_1010dee9:;
-    *((uintptr_t *)edi) = 0u;
+    ((struct o_10004ed0_0 *)edi)->f_0 = 0u;
     if (((uint8_t *)esi) != 0)
     {
     E_1010def3:;
@@ -842,8 +842,8 @@ E_1010dee9:;
                     eax = ((uint32_t)eax & 0xffffff00u) | (*((uint8_t *)esi));
                     edx = t1;
                 E_1010df0f:;
-                    l_30 = 0x2eu;
-                    l_34 = eax;
+                    l_30.f_0 = 0x2eu;
+                    l_34.f_0 = eax;
                     *out_edx = edx;
                     t2 = char_equals_nonzero(eax, (uint32_t)((uint8_t)0x2eu));
                     t3 = (*out_edx);
@@ -851,9 +851,9 @@ E_1010dee9:;
                     {
                         eax = t2;
                         edx = t3;
-                        loc_24 = l_24;
-                        loc_28 = l_28;
-                        loc_2c = l_2c;
+                        loc_24 = l_24.f_0;
+                        loc_28 = l_28.f_0;
+                        loc_2c = l_2c.f_0;
                         loc_1c = (uintptr_t)l_1c;
                         loc_20 = l_20;
                     }
@@ -879,9 +879,9 @@ E_1010dee9:;
                         *((uintptr_t *)edi) = t4;
                         eax = (uint32_t)eax & 0x3fu;
                         esi = (uint32_t)esi + 1u;
-                        loc_24 = l_24;
-                        loc_28 = l_28;
-                        loc_2c = l_2c;
+                        loc_24 = l_24.f_0;
+                        loc_28 = l_28.f_0;
+                        loc_2c = l_2c.f_0;
                         loc_1c = (uintptr_t)l_1c;
                         loc_20 = l_20;
                     }
@@ -905,15 +905,15 @@ E_1010df44:;
         goto L_1010dee9;
     }
 E_1010df52:;
-    if (((struct o_1010de90_11 *)arg_0x4)->a_0[1].f_0 == 0)
+    if (((struct o_1010de90_11 *)arg_0x4)->f_4 == 0)
     {
-        eax = ((struct o_1010de90_11 *)arg_0x4)->a_0[1].f_0;
+        eax = ((struct o_1010de90_11 *)arg_0x4)->f_4;
     E_1010df62:;
         esi = 0u;
     }
     else
     {
-        eax = ((struct o_1010de90_11 *)arg_0x4)->a_0[1].f_0;
+        eax = ((struct o_1010de90_11 *)arg_0x4)->f_4;
     E_1010df5d:;
         esi = (uintptr_t)((struct o_1010de90_v331 *)eax)->f_4;
     }
@@ -945,14 +945,14 @@ E_1010df64:;
                 goto L_1010df87;
             }
         E_1010df7d:;
-            if (((struct o_10004f10_v366 *)esi)[1].f_0 != 0u)
+            if (((struct o_10004f10_v370 *)esi)[1].f_0 != 0u)
             {
-                eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v366 *)esi)[1].f_0;
-                esi = (uintptr_t)((((struct o_10004f10_v366 *)esi) + (1)));
+                eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v370 *)esi)[1].f_0;
+                esi = (uintptr_t)((((struct o_10004f10_v370 *)esi) + (1)));
                 goto L_1010df79;
             }
-            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v366 *)esi)[1].f_0;
-            esi = (uintptr_t)((((struct o_10004f10_v366 *)esi) + (1)));
+            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v370 *)esi)[1].f_0;
+            esi = (uintptr_t)((((struct o_10004f10_v370 *)esi) + (1)));
         E_1010df85:;
         L_1010df8d:;
         E_1010df8d:;
@@ -971,7 +971,7 @@ E_1010df94:;
     edi = (uintptr_t)(&l_18);
 L_1010dfa0:;
 E_1010dfa0:;
-    *((uintptr_t *)edi) = 0u;
+    ((struct o_10004ed0_0 *)edi)->f_0 = 0u;
     if (((uint8_t *)esi) != 0)
     {
     E_1010dfaa:;
@@ -979,17 +979,17 @@ E_1010dfa0:;
         {
             eax = ((uint32_t)eax & 0xffffff00u) | (*((uint8_t *)esi));
         E_1010dfb0:;
-            l_30 = 0x2eu;
-            l_34 = eax;
+            l_30.f_0 = 0x2eu;
+            l_34.f_0 = eax;
             *out_edx = edx;
             t5 = char_equals_nonzero(eax, (uint32_t)((uint8_t)0x2eu));
             t6 = (*out_edx);
             if (((uint8_t)t5) != 0u)
             {
                 edx = t6;
-                loc_24 = l_24;
-                loc_28 = l_28;
-                loc_2c = l_2c;
+                loc_24 = l_24.f_0;
+                loc_28 = l_28.f_0;
+                loc_2c = l_2c.f_0;
                 loc_1c = (uintptr_t)l_1c;
             }
             else
@@ -1011,8 +1011,8 @@ E_1010dfa0:;
                     eax = ((uint32_t)eax & 0xffffff00u) | (*((uint8_t *)esi));
                     edx = t7;
                 E_1010dfd2:;
-                    l_30 = 0x2eu;
-                    l_34 = eax;
+                    l_30.f_0 = 0x2eu;
+                    l_34.f_0 = eax;
                     *out_edx = edx;
                     t8 = char_equals_nonzero(eax, (uint32_t)((uint8_t)0x2eu));
                     t9 = (*out_edx);
@@ -1051,9 +1051,9 @@ E_1010dfa0:;
                     ebx = (uint32_t)ebx - 1u;
                     goto L_1010dfc5;
                 }
-                loc_24 = l_24;
-                loc_28 = l_28;
-                loc_2c = l_2c;
+                loc_24 = l_24.f_0;
+                loc_28 = l_28.f_0;
+                loc_2c = l_2c.f_0;
                 loc_1c = (uintptr_t)l_1c;
             }
         }
@@ -1069,12 +1069,12 @@ E_1010e007:;
         goto L_1010dfa0;
     }
 E_1010e015:;
-    l_30 = (uintptr_t)(&l_c);
-    l_34 = (uintptr_t)(&l_18);
+    l_30.f_0 = (uintptr_t)(&l_c);
+    l_34.f_0 = (uintptr_t)(&l_18);
     ((uint32_t)FaqWndMainW_do_char_equals_nonzero_shared_step(-120, (uintptr_t)((struct o_1010dda0_0 *)loc_1c), (uintptr_t)(&l_18), (uintptr_t)(&l_38)));
-    *out_ebx = l_24;
-    *out_esi = l_28;
-    *out_edi = l_2c;
+    *out_ebx = l_24.f_0;
+    *out_esi = l_28.f_0;
+    *out_edi = l_2c.f_0;
     return ((struct o_1010de90_v453 *)eax);
 L_1010ded0:;
 E_1010ded0:;
@@ -1107,4 +1107,4 @@ E_1010df87:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FaqWndMainW_do_char_equals_nonzero(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a10) FaqWndMainW_do_char_equals_nonzero(((a0) == 0x1010dea5u ? 1u : (a0) == 0x1010deaau ? 2u : (a0) == 0x1010deacu ? 3u : (a0) == 0x1010deb0u ? 4u : (a0) == 0x1010deb5u ? 5u : (a0) == 0x1010deb7u ? 6u : (a0) == 0x1010debcu ? 7u : (a0) == 0x1010dec2u ? 8u : (a0) == 0x1010dec6u ? 9u : (a0) == 0x1010deceu ? 10u : (a0) == 0x1010ded0u ? 11u : (a0) == 0x1010ded5u ? 12u : (a0) == 0x1010ded6u ? 13u : (a0) == 0x1010deddu ? 14u : (a0) == 0x1010dee9u ? 15u : (a0) == 0x1010def3u ? 16u : (a0) == 0x1010def9u ? 17u : (a0) == 0x1010defdu ? 18u : (a0) == 0x1010df02u ? 19u : (a0) == 0x1010df0fu ? 20u : (a0) == 0x1010df1fu ? 21u : (a0) == 0x1010df25u ? 22u : (a0) == 0x1010df2fu ? 23u : (a0) == 0x1010df37u ? 24u : (a0) == 0x1010df41u ? 25u : (a0) == 0x1010df44u ? 26u : (a0) == 0x1010df52u ? 27u : (a0) == 0x1010df5du ? 28u : (a0) == 0x1010df62u ? 29u : (a0) == 0x1010df64u ? 30u : (a0) == 0x1010df68u ? 31u : (a0) == 0x1010df6du ? 32u : (a0) == 0x1010df6fu ? 33u : (a0) == 0x1010df73u ? 34u : (a0) == 0x1010df79u ? 35u : (a0) == 0x1010df7du ? 36u : (a0) == 0x1010df85u ? 37u : (a0) == 0x1010df87u ? 38u : (a0) == 0x1010df8cu ? 39u : (a0) == 0x1010df8du ? 40u : (a0) == 0x1010df94u ? 41u : (a0) == 0x1010dfa0u ? 42u : (a0) == 0x1010dfaau ? 43u : (a0) == 0x1010dfb0u ? 44u : (a0) == 0x1010dfc0u ? 45u : (a0) == 0x1010dfc5u ? 46u : (a0) == 0x1010dfd2u ? 47u : (a0) == 0x1010dfe2u ? 48u : (a0) == 0x1010dfe8u ? 49u : (a0) == 0x1010dff2u ? 50u : (a0) == 0x1010dffau ? 51u : (a0) == 0x1010e004u ? 52u : (a0) == 0x1010e007u ? 53u : (a0) == 0x1010e015u ? 54u : 0u), (struct o_1010dda0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (struct o_10004f10_18 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))
+#define FaqWndMainW_do_char_equals_nonzero(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a10) FaqWndMainW_do_char_equals_nonzero(((a0) == 0x1010dea5u ? 1u : (a0) == 0x1010deaau ? 2u : (a0) == 0x1010deacu ? 3u : (a0) == 0x1010deb0u ? 4u : (a0) == 0x1010deb5u ? 5u : (a0) == 0x1010deb7u ? 6u : (a0) == 0x1010debcu ? 7u : (a0) == 0x1010dec2u ? 8u : (a0) == 0x1010dec6u ? 9u : (a0) == 0x1010deceu ? 10u : (a0) == 0x1010ded0u ? 11u : (a0) == 0x1010ded5u ? 12u : (a0) == 0x1010ded6u ? 13u : (a0) == 0x1010deddu ? 14u : (a0) == 0x1010dee9u ? 15u : (a0) == 0x1010def3u ? 16u : (a0) == 0x1010def9u ? 17u : (a0) == 0x1010defdu ? 18u : (a0) == 0x1010df02u ? 19u : (a0) == 0x1010df0fu ? 20u : (a0) == 0x1010df1fu ? 21u : (a0) == 0x1010df25u ? 22u : (a0) == 0x1010df2fu ? 23u : (a0) == 0x1010df37u ? 24u : (a0) == 0x1010df41u ? 25u : (a0) == 0x1010df44u ? 26u : (a0) == 0x1010df52u ? 27u : (a0) == 0x1010df5du ? 28u : (a0) == 0x1010df62u ? 29u : (a0) == 0x1010df64u ? 30u : (a0) == 0x1010df68u ? 31u : (a0) == 0x1010df6du ? 32u : (a0) == 0x1010df6fu ? 33u : (a0) == 0x1010df73u ? 34u : (a0) == 0x1010df79u ? 35u : (a0) == 0x1010df7du ? 36u : (a0) == 0x1010df85u ? 37u : (a0) == 0x1010df87u ? 38u : (a0) == 0x1010df8cu ? 39u : (a0) == 0x1010df8du ? 40u : (a0) == 0x1010df94u ? 41u : (a0) == 0x1010dfa0u ? 42u : (a0) == 0x1010dfaau ? 43u : (a0) == 0x1010dfb0u ? 44u : (a0) == 0x1010dfc0u ? 45u : (a0) == 0x1010dfc5u ? 46u : (a0) == 0x1010dfd2u ? 47u : (a0) == 0x1010dfe2u ? 48u : (a0) == 0x1010dfe8u ? 49u : (a0) == 0x1010dff2u ? 50u : (a0) == 0x1010dffau ? 51u : (a0) == 0x1010e004u ? 52u : (a0) == 0x1010e007u ? 53u : (a0) == 0x1010e015u ? 54u : 0u), (struct o_1010dda0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_10004eb0_0 *)(uintptr_t)(a8), (struct o_10004f10_18 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))

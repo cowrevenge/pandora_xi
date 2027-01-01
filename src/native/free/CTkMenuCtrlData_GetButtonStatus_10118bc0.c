@@ -14,16 +14,17 @@ uintptr_t CTkMenuCtrlData_GetButtonStatus(struct o_101181d0_0 *self, uintptr_t a
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_10;
-    uintptr_t l_c;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
     uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10010020_4 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     struct o_10118bc0_t3 *eax;
     uintptr_t edx;
     uint32_t loc_4;
@@ -31,14 +32,16 @@ uintptr_t CTkMenuCtrlData_GetButtonStatus(struct o_101181d0_0 *self, uintptr_t a
     uintptr_t t2;
     struct o_10118bc0_t3 *t3;
     uintptr_t t4;
-    l_4 = (uintptr_t)self;
+    l_4.f_0 = (uintptr_t)self;
     l_8 = in_esi;
-    l_c = in_edi;
+    l_c.f_0 = in_edi;
     *out_edx = in_edx;
-    CTkObList_GetHeadPosition((uint32_t *)(&self->p_14), out_eax);
-    t1 = (uint32_t)(*out_eax);
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = (CTkObList_GetHeadPosition((struct o_100013c0_t3 *)(&self->p_14), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
     t2 = (*out_edx);
-    l_4 = t1;
+    l_4.f_0 = t1;
     if (t1 == 0)
     {
         loc_4 = (uint32_t)t1;
@@ -47,7 +50,7 @@ uintptr_t CTkMenuCtrlData_GetButtonStatus(struct o_101181d0_0 *self, uintptr_t a
     edx = t2;
     loc_4 = (uint32_t)t1;
 L_10118bd9:;
-    l_10 = (uintptr_t)(&l_4);
+    l_10.f_0 = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_4);
     t3 = ((struct o_10118bc0_t3 *)CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx));
     t4 = (*out_edx);
@@ -63,7 +66,7 @@ L_10118bd9:;
         goto L_10118c03;
     }
 L_10118bf3:;
-    if (l_4 != 0)
+    if (l_4.f_0 != 0)
     {
         goto L_10118bd9;
     }
@@ -71,9 +74,8 @@ L_10118bfb:;
     return 0u;
 L_10118c03:;
     *out_esi = l_8;
-    *out_edi = l_c;
+    *out_edi = l_c.f_0;
     return eax->f_10;
-    return (uintptr_t)(eax);
 }
 
 #undef CTkObList_GetNext

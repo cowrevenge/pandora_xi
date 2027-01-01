@@ -76,7 +76,7 @@ L_1019cfce:;
         goto L_1019cfac;
     }
     *out_edx = edx;
-    FsKeyboardConfigMenu_keyboardStoreToAssin(-16, (uintptr_t)g_10662770, eax, edx, out_eax, out_ecx, out_edx);
+    FsKeyboardConfigMenu_keyboardStoreToAssin(-16, g_10662770, eax, edx, out_eax, out_ecx, out_edx);
     return;
     return;
 }

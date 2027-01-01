@@ -4,7 +4,7 @@
 
 void XiSkeletonActor_EnableEffect(struct o_100a48a0_0 *param_1, uint32_t param_2)
 {
-    param_1->f_734 = (uint32_t)((uint32_t)(param_1->f_734 | param_2));
+    param_1->f_734 = (uint32_t)((uint32_t)((uint32_t)param_1->f_734 | param_2));
     return;
 }
 

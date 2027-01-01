@@ -8,7 +8,7 @@ uint32_t KaMenuBuff_CursorUpdate(struct o_10227ea0_0 *param_1, uint32_t in_eax, 
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    if (param_1->a_10[0].f_30 == 0)
+    if (param_1->f_40 == 0)
     {
         return 0;
     }

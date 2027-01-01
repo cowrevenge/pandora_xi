@@ -11,8 +11,8 @@ uintptr_t YkBufferSubA_deleting_dtor(struct o_102124c0_0 *self, uint32_t arg1, u
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    struct o_10009710_1 **t1;
-    struct o_10009710_1 *t2;
+    struct o_100057d0_t3 *t1;
+    struct o_100057d0_v234 *t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -29,10 +29,10 @@ uintptr_t YkBufferSubA_deleting_dtor(struct o_102124c0_0 *self, uint32_t arg1, u
     else
     {
         ecx = (uintptr_t)t1;
-        *out_eax = (uintptr_t)(*((struct o_10009710_1 **)ecx));
+        *out_eax = (uintptr_t)((struct o_100057d0_t3 *)ecx)->f_0;
         *out_edx = in_edx;
-        t2 = *((struct o_10009710_1 **)ecx);
-        t3 = XI_CALL_AT(0, (uintptr_t)t2->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10009710_1 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t2 = ((struct o_100057d0_t3 *)ecx)->f_0;
+        t3 = XI_CALL_AT(0, (uintptr_t)t2->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100057d0_t3 *)ecx), (uintptr_t)1u);
         t4 = (uint32_t)(*out_edx);
         self->f_24 = 0;
         eax = t3;

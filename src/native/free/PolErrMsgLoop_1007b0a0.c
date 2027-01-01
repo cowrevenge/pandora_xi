@@ -11,9 +11,9 @@ uint32_t PolErrMsgLoop(uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
-    if (((struct o_10078260_v91 *)g_103551e0)->f_4 != 0)
+    if (((struct o_10078260_v92 *)g_103551e0)->f_4 != 0)
     {
-        ecx = ((struct o_10078260_v91 *)g_103551e0)->f_4;
+        ecx = ((struct o_10078260_v92 *)g_103551e0)->f_4;
         goto L_1007b0b3;
     }
     return -arg3;

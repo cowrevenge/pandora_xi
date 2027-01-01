@@ -5,17 +5,22 @@
 #include "DmsgText_AppendNode_1025a880.h"
 #include "DmsgText_HasNoHead_1025aab0.h"
 
-void DmsgText_AppendNode_wrapper(struct o_1025a400_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void DmsgText_AppendNode_wrapper(struct o_102591a0_1 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uint32_t edx;
-    struct o_1025b2e0_v1 *t1;
+    struct o_10259340_v13 *t1;
     uint32_t t2;
-    uint32_t t3;
-    uintptr_t *t4;
+    uintptr_t t3;
+    struct o_1018a760_0 *t4;
     uintptr_t t5;
-    t1 = ((struct o_1025b2e0_v1 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x10u), out_eax, out_ecx, out_edx)));
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_edx = in_edx;
+        t1 = ((struct o_10259340_v13 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x10u), &pnx_callee_eax, out_ecx, out_edx)));
+    }
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -26,22 +31,24 @@ void DmsgText_AppendNode_wrapper(struct o_1025a400_0 *self, uint32_t in_edx, uin
     {
         eax = (uintptr_t)t1;
         edx = t2;
-        ((struct o_1025b2e0_v1 *)eax)->f_4 = 0u;
-        ((struct o_1025b2e0_v1 *)eax)->f_8 = 5u;
-        ((struct o_1025b2e0_v1 *)eax)->f_c = 0u;
-        ((struct o_1025b2e0_v1 *)eax)->f_0 = (uintptr_t)c_1033cef0;
+        ((struct o_10259340_v13 *)eax)->f_4 = 0u;
+        ((struct o_10259340_v13 *)eax)->f_8 = 5u;
+        ((struct o_10259340_v13 *)eax)->f_c = 0u;
+        ((struct o_10259340_v13 *)eax)->f_0 = (uintptr_t)c_1033cef0;
     }
-    *out_eax = (uintptr_t)((struct o_10018310_3 *)eax);
+    *out_eax = (uintptr_t)((struct o_100141c0_0 *)eax);
     *out_edx = edx;
-    t3 = (uint32_t)((uint32_t)(DmsgText_AppendNode((struct o_10259ee0_0 *)self, ((struct o_10018310_3 *)eax), out_edx), 0u));
-    t4 = ((uintptr_t *)(*out_ecx));
+    t3 = DmsgText_AppendNode((struct o_10259120_0 *)self, ((struct o_100141c0_0 *)eax), out_edx);
+    t4 = ((struct o_1018a760_0 *)(*out_ecx));
     t5 = (*out_edx);
     self->f_0 = 1u;
     *out_edx = t5;
-    DmsgText_HasNoHead(t4, out_eax);
-    return;
+    {
+        pnx_callee_eax = t3;
+        *out_eax = (DmsgText_HasNoHead((uint32_t *)t4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_AppendNode_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a2) DmsgText_AppendNode_wrapper((struct o_1025a400_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define DmsgText_AppendNode_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a2) DmsgText_AppendNode_wrapper((struct o_102591a0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

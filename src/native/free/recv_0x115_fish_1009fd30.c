@@ -14,8 +14,8 @@ uint32_t recv_0x115_fish(void *self, struct o_1009fd30_1 *arg3, uint32_t in_edx,
     struct o_1009fd30_v4 *t1;
     uintptr_t t10;
     uintptr_t t11;
-    uintptr_t t12;
-    uintptr_t t13;
+    uint32_t t12;
+    uint32_t t13;
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
@@ -25,7 +25,7 @@ uint32_t recv_0x115_fish(void *self, struct o_1009fd30_1 *arg3, uint32_t in_edx,
     uint32_t t2;
     uintptr_t t20;
     uintptr_t t21;
-    struct o_1009fd30_v59 *t22;
+    struct o_1009d9d0_v406 *t22;
     uintptr_t t23;
     uintptr_t t24;
     uint32_t t25;
@@ -34,7 +34,7 @@ uint32_t recv_0x115_fish(void *self, struct o_1009fd30_1 *arg3, uint32_t in_edx,
     uintptr_t t28;
     uint32_t t29;
     uint32_t t3;
-    struct o_1009fd30_v6 *t4;
+    struct o_10089850_21 *t4;
     uint32_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -53,7 +53,7 @@ uint32_t recv_0x115_fish(void *self, struct o_1009fd30_1 *arg3, uint32_t in_edx,
     t3 = (uint32_t)(*out_edx);
     g_10487ee4 = (uintptr_t)t1;
     *out_edx = t3;
-    t4 = ((struct o_1009fd30_v6 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x38u), out_eax, out_ecx, out_edx)));
+    t4 = ((struct o_10089850_21 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x38u), out_eax, out_ecx, out_edx)));
     t5 = (uint32_t)(*out_edx);
     t6 = g_10487ee4;
     g_10487ee8 = (uintptr_t)t4;
@@ -74,12 +74,12 @@ uint32_t recv_0x115_fish(void *self, struct o_1009fd30_1 *arg3, uint32_t in_edx,
     t7 = arg3->f_14;
     ((struct o_1009fd30_v7 *)ecx)->f_0 = t7;
     t8 = arg3->f_4;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->f_8 = t8;
-    t9 = ((struct o_1009fd30_v21 *)g_10487ee8)->f_8;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->f_4 = t9;
-    t10 = ((struct o_1009fd30_v21 *)g_10487ee8)->f_4;
+    ((struct o_10089850_v1094 *)g_10487ee8)->f_8 = t8;
+    t9 = ((struct o_10089850_v1094 *)g_10487ee8)->f_8;
+    ((struct o_10089850_v1094 *)g_10487ee8)->f_4 = t9;
+    t10 = ((struct o_10089850_v1094 *)g_10487ee8)->f_4;
     t11 = g_10487ee8;
-    ((struct o_1009fd30_v21 *)t11)->f_0 = t10;
+    ((struct o_10089850_v1094 *)t11)->f_0 = t10;
     if (arg3->f_6 == 0u)
     {
         ecx = 1u;
@@ -89,34 +89,34 @@ uint32_t recv_0x115_fish(void *self, struct o_1009fd30_1 *arg3, uint32_t in_edx,
         ecx = ((uint32_t)t11 & 0xffff0000u) | arg3->f_6;
         ecx = (uint16_t)((uint32_t)ecx);
     }
-    ((struct o_1009fd30_v21 *)g_10487ee8)->f_c = ecx;
+    ((struct o_10089850_v1094 *)g_10487ee8)->f_c = (uint32_t)ecx;
     t12 = arg3->f_8 - 0x80u;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->f_10 = t12;
+    ((struct o_10089850_v1094 *)g_10487ee8)->f_10 = t12;
     if (arg3->f_a == 0u)
     {
         arg3->f_a = (uint16_t)1u;
     }
     t13 = arg3->f_a * 0x14u;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->f_14 = t13;
+    ((struct o_10089850_v1094 *)g_10487ee8)->f_14 = t13;
     t14 = arg3->f_c;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->f_18 = t14;
+    ((struct o_10089850_v1094 *)g_10487ee8)->f_18 = t14;
     t15 = arg3->f_e;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->f_1c = t15;
+    ((struct o_10089850_v1094 *)g_10487ee8)->f_1c = t15;
     t16 = arg3->f_10 * 0x3cu;
     t17 = g_10487ee8;
-    ((struct o_1009fd30_v21 *)t17)->a_20[0].f_0 = t16;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->a_20[0].f_4 = 0u;
+    ((struct o_10089850_v1094 *)t17)->f_20 = t16;
+    ((struct o_10089850_v1094 *)g_10487ee8)->f_24 = 0u;
     t18 = arg3->f_12 & 1u;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->a_20[1].f_0 = t18;
+    ((struct o_10089850_v1094 *)g_10487ee8)->f_28 = t18;
     t19 = (arg3->f_12 >> 1u) & 1u;
-    ((struct o_1009fd30_v21 *)g_10487ee8)->a_20[1].f_4 = t19;
-    if (((struct o_1009fd30_v21 *)g_10487ee8)->a_20[1].f_4 == 0)
+    ((struct o_10089850_v1094 *)g_10487ee8)->f_2c = t19;
+    if (((struct o_10089850_v1094 *)g_10487ee8)->f_2c == 0)
     {
-        eax = ((struct o_1009fd30_v21 *)g_10487ee8)->a_20[1].f_4;
+        eax = ((struct o_10089850_v1094 *)g_10487ee8)->f_2c;
         edx = t19;
         goto L_1009febe;
     }
-    eax = ((struct o_1009fd30_v21 *)g_10487ee8)->a_20[1].f_4;
+    eax = ((struct o_10089850_v1094 *)g_10487ee8)->f_2c;
     ecx = g_10487ee8;
     edx = t19;
     *out_edx = edx;
@@ -136,9 +136,9 @@ uint32_t recv_0x115_fish(void *self, struct o_1009fd30_1 *arg3, uint32_t in_edx,
     }
     ecx = (uintptr_t)((struct o_1009fd30_v49 *)eax)->f_a0;
     *out_eax = eax;
-    *out_edx = (uintptr_t)(*((struct o_1009fd30_v59 **)ecx));
-    t22 = *((struct o_1009fd30_v59 **)ecx);
-    t23 = XI_CALL_AT(0, (uintptr_t)t22->f_2c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)((struct o_1009fd30_v59 **)ecx), (uintptr_t)0x389u, (uintptr_t)((struct o_1009fd30_v59 **)ecx), (uintptr_t)0x6e69616du, (uintptr_t)0u, (uintptr_t)0u);
+    *out_edx = (uintptr_t)(*((struct o_1009d9d0_v406 **)ecx));
+    t22 = *((struct o_1009d9d0_v406 **)ecx);
+    t23 = XI_CALL_AT(0, (uintptr_t)t22->f_2c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)((struct o_1009d9d0_v406 **)ecx), (uintptr_t)0x389u, (uintptr_t)((struct o_1009d9d0_v406 **)ecx), (uintptr_t)0x6e69616du, (uintptr_t)0u, (uintptr_t)0u);
     t24 = (*out_edx);
     *out_edx = t24;
     return ((uint32_t)t23 & 0xffffff00u) | 1u;

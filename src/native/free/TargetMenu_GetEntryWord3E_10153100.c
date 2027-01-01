@@ -1,18 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10153100.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10153100 */
+#define XI_TYPED
 #include "TargetMenu_GetEntryWord3E_10153100.h"
 
-void TargetMenu_GetEntryWord3E(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void TargetMenu_GetEntryWord3E(struct o_10153100_0 *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
-*out_eax = param_2;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((param_2 < 0) || (((int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36))) <= (int32_t)(param_2)))) {
-        *out_eax = (uint32_t)(-1); return;
-      }
-      *out_eax = (uint32_t)((int)(int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x3e + param_2 * 0xc))); return;
-/* COW_LIFTED END */
+    if (((int32_t)param_2) < 0)
+    {
+        goto L_1015311a;
+    }
+    if (((int32_t)param_2) >= ((int32_t)param_1->f_24))
+    {
+        goto L_1015311a;
+    }
+    {
+        *out_eax = (uint32_t)((int16_t)param_1->a_3e[(int32_t)((uint32_t)param_2)].f_0);
+        return;
+    }
+L_1015311a:;
+    {
+        *out_eax = 0xffffffffu;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_GetEntryWord3E(a0, a1, a2) TargetMenu_GetEntryWord3E((struct o_10153100_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

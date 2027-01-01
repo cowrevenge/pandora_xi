@@ -8,8 +8,8 @@ void YkWndBazarMessage_ctor(struct o_101dd000_0 *param_1, void *in_esi, uintptr_
 {
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uintptr_t)((struct o_10023290_v51 *)(*out_ecx));
-    *out_eax = (NetCellFont_ClearWords(((struct o_10023290_v51 *)(*out_ecx))), 0u);
+    *out_esi = (uintptr_t)((struct o_10023290_v50 *)(*out_ecx));
+    *out_eax = (NetCellFont_ClearWords(((struct o_10023290_v50 *)(*out_ecx))), 0u);
     param_1->f_e_2 = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c_1 = (uint8_t)1;

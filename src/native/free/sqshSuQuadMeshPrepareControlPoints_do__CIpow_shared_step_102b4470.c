@@ -7,7 +7,7 @@ uintptr_t sqshSuQuadMeshPrepareControlPoints_do__CIpow_shared_step(uintptr_t in_
     double d1;
     double d2;
     uint32_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     double x0;
     d1 = (double)arg_0x4;
     if (!(d1 < ((double)g_10329a08)))
@@ -24,15 +24,14 @@ L_102b4483:;
     if (d2 < ((double)g_10329a08))
     {
         eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_10329a08, (*pnx_top), 1u, in_fswx));
-        ecx = ecx + 1u;
+        ecx = ((uint32_t)ecx) + 1u;
         x0 = d2;
         goto L_102b4483;
     }
-    ecx = ecx + 1u;
+    ecx = ((uint32_t)ecx) + 1u;
     x0 = d2;
 L_102b4495:;
     return ecx;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

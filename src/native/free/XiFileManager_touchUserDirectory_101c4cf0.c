@@ -1,19 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c4cf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c4cf0 */
+#define XI_TYPED
 #include "XiFileManager_touchUserDirectory_101c4cf0.h"
 #include "XiFileImpl_touchUserDirectory_101c2d90.h"
 
-void XiFileManager_touchUserDirectory(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void XiFileManager_touchUserDirectory(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_101c2d90_101c4cf0((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_esi = 0u;
+    struct o_1000be50_v51 *in0_ecx = ((struct o_1000be50_v51 *)(*out_ecx));
+    struct o_1000be50_v51 *self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    {
+        pnx_callee_eax = in_eax;
+        *out_ecx = self->f_4;
+        *out_edx = in_edx;
+        reg_eax = ((XI_AT(0) XiFileImpl_touchUserDirectory(reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    }
     return;
-      return;
-/* COW_LIFTED END */
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiFileManager_touchUserDirectory(a0, a1, a2, a3) (XI_SP(a1) XiFileManager_touchUserDirectory((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

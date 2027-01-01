@@ -2,11 +2,12 @@
 #define XI_TYPED
 #include "Input_SetFlagToggle_10005600.h"
 
-void Input_SetFlagToggle(struct o_10005600_0 *self, uint32_t arg1, uint32_t in_eax)
+uint32_t Input_SetFlagToggle(struct o_10005600_0 *self, uint32_t arg1, uint32_t in_eax)
 {
     uint32_t eax;
     uint32_t t1;
     uint32_t t2;
+    uint32_t t3;
     if (((uint8_t)arg1) == 0u)
     {
         eax = (in_eax & 0xffffff00u) | g_10455c42;
@@ -23,7 +24,8 @@ void Input_SetFlagToggle(struct o_10005600_0 *self, uint32_t arg1, uint32_t in_e
     g_10455c42 = (uint8_t)1u;
     eax = (eax & 0xffffff00u) | t1;
 L_10005640:;
-    if (self->f_90 != 0u)
+    t3 = self->f_90;
+    if (t3 != 0u)
     {
         if (((uint8_t)eax) == 1u)
         {
@@ -31,7 +33,7 @@ L_10005640:;
         }
     }
 L_10005651:;
-    return;
+    return eax;
 L_1000562c:;
     if (((uint8_t)eax) == 0u)
     {
@@ -42,6 +44,7 @@ L_1000562c:;
     g_10455c37 = (uint8_t)((uint8_t)t2);
     eax = (eax & 0xffffff00u) | t2;
     goto L_10005640;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

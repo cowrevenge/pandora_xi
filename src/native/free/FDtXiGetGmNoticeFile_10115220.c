@@ -23,7 +23,6 @@ struct x_menu_conf1 *FDtXiGetGmNoticeFile(void)
     return (struct x_menu_conf1 *)(&g_1036c168);
 L_1011524c:;
     return 0;
-    return 0;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

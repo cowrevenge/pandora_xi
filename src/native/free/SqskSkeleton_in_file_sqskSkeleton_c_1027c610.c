@@ -1,79 +1,69 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027c610 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027c610.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqskSkeleton_in_file_sqskSkeleton_c_1027c610.h"
 #include "SqMem_AllocZeroed_10275d60.h"
-
-/* not converted yet: sqMemPoolAlloc_wrapper */
-#ifdef XI_JUDGE32
 #include "sqMemPoolAlloc_wrapper_10291330.h"
-#ifdef XI_STACK
-#define sqMemPoolAlloc_wrapper(sp, a0, a1, a2, a3, a4, a5, a6, a8) ((uintptr_t)(uint32_t)(sqMemPoolAlloc_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define sqMemPoolAlloc_wrapper(sp, a0, a1, a2, a3, a4, a5, a6, a8) ((uintptr_t)(uint32_t)(sqMemPoolAlloc_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t sqMemPoolAlloc_wrapper(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define sqMemPoolAlloc_wrapper(sp, ...) (sqMemPoolAlloc_wrapper)(__VA_ARGS__)
-#endif
-uintptr_t SqskSkeleton_in_file_sqskSkeleton_c(void *self, uintptr_t arg1, uint32_t in_eax, uintptr_t in_edi, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+uint32_t SqskSkeleton_in_file_sqskSkeleton_c(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax = in_eax;
-    uintptr_t ecx;
-    uintptr_t edx;
-    uintptr_t esi;
-    uintptr_t *t1;
-    uintptr_t t2;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = in_eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
     uint32_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uint32_t t5;
-    uintptr_t *t6;
-    if (arg1 == 0)
+    uint32_t t6;
+
+    if (arg1 == 0u)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        g_1099d20c = 0;
-        *out_ecx = (uintptr_t)self;
+        XI_GLOBAL(uint32_t, 0x1099d20cu) = (uint32_t)(0u);
+        *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
-        t1 = ((XI_AT(-28) SqMem_AllocZeroed(arg1, 4u, (uintptr_t)(&g_103b40ec), 0x290u, 0u, 0u, in_edi, esi, &pnx_callee_eax, out_ecx, out_edx)), ((uintptr_t *)pnx_callee_eax));
+        { xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi)); pnx_callee_eax = reg_eax; t1 = (SqMem_AllocZeroed(arg1, 4u, 0x103b40ecu, 0x290u, reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
         t2 = (*out_ecx);
-        t3 = (uint32_t)(*out_edx);
-        g_1099d20c = t1;
-        if (((int32_t)arg1) <= 0)
+        t3 = (*out_edx);
+        XI_GLOBAL(uint32_t, 0x1099d20cu) = (uint32_t)(t1);
+        if ((int32_t)arg1 <= 0)
         {
-            eax = (uintptr_t)t1;
+            eax = t1;
             edx = t3;
             goto L_1027c665;
         }
         ecx = t2;
         edx = t3;
         esi = 0u;
-    L_1027c640:;
+L_1027c640: ;
         *out_edx = edx;
-        t4 = sqMemPoolAlloc_wrapper(-24, (uintptr_t)(&g_103b4494), (uintptr_t)(&g_103b40ec), 0x292u, 0u, 0u, 0u, edx, out_edx);
-        t5 = (uint32_t)(*out_edx);
-        t6 = g_1099d20c;
-        t6[(int32_t)((uint32_t)esi)] = t4;
-        if (((int32_t)(((uint32_t)esi) + 1u)) < ((int32_t)arg1))
+        t4 = sqMemPoolAlloc_wrapper(0x103b4494u, 0x103b40ecu, 0x292u, 0u, reg_ebp, reg_ebx, (*out_edx), (pnx_sp0_src - 0x18u), out_edx);
+        t5 = (*out_edx);
+        t6 = (XI_GLOBAL(uint32_t, 0x1099d20cu));
+        xi_st32(XI_PTR(unsigned char *, esi * 4u + t6), (uint32_t)(t4));
+        if ((int32_t)(esi + 1u) < (int32_t)arg1)
         {
-            ecx = (uintptr_t)t6;
+            ecx = t6;
             edx = t5;
-            esi = ((uint32_t)esi) + 1u;
+            esi = esi + 1u;
             goto L_1027c640;
         }
         eax = t4;
         edx = t5;
     }
-L_1027c665:;
-    *out_edx = (uint32_t)edx;
+L_1027c665: ;
+    *out_edx = edx;
     return eax;
 }
-
-#undef sqMemPoolAlloc_wrapper
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define SqskSkeleton_in_file_sqskSkeleton_c(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) SqskSkeleton_in_file_sqskSkeleton_c((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

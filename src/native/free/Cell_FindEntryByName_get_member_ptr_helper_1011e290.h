@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void Cell_FindEntryByName_get_member_ptr_helper(uint32_t param_1, uintptr_t *out_eax);
+void Cell_FindEntryByName_get_member_ptr_helper(uintptr_t param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Cell_FindEntryByName_get_member_ptr_helper(a0, a1) Cell_FindEntryByName_get_member_ptr_helper((a0), (uintptr_t *)(uintptr_t)(a1))
+#define Cell_FindEntryByName_get_member_ptr_helper(a0, a1) Cell_FindEntryByName_get_member_ptr_helper((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

@@ -3,6 +3,7 @@
 #include "sqErrorOpenLogFile_102858f0.h"
 #include "fn_10311f70_10311f70.h"
 #include "fn_1031201e_1031201e.h"
+#include "fn_10316fca_10316fca.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -16,22 +17,21 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: fn_10316fca */
-#ifdef XI_JUDGE32
-#include "fn_10316fca_10316fca.h"
-#ifdef XI_STACK
-#define fn_10316fca(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(fn_10316fca)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#else
-#define fn_10316fca(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(fn_10316fca)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#endif
-#else
-extern uintptr_t fn_10316fca(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define fn_10316fca(sp, ...) (fn_10316fca)(__VA_ARGS__)
-#endif
 uintptr_t sqErrorOpenLogFile(void *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_c;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -62,12 +62,12 @@ uintptr_t sqErrorOpenLogFile(void *self, uintptr_t arg1, uint32_t in_edx, uintpt
         eax = g_109a2748;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        *out_eax = sq_debug_printf(-8, (uintptr_t)(&g_103b7d48), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b7d48));
+        sq_debug_printf(-8, (uintptr_t)(&g_103b7d48), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b7d48));
         t1 = (*out_ecx);
         t2 = (*out_edx);
         *out_ecx = t1;
         t3 = g_109a2748;
-        t4 = (uint32_t)(XI_AT(-12) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)t3, 0u, t2, out_eax, out_ecx, &pnx_callee_edi, out_edx));
+        t4 = (uint32_t)(XI_AT(-12) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)t3, reg_edi, t2, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx));
         t5 = (uint32_t)(*out_ecx);
         t6 = (uint32_t)(*out_edx);
         g_109a2748 = 0u;
@@ -82,7 +82,10 @@ uintptr_t sqErrorOpenLogFile(void *self, uintptr_t arg1, uint32_t in_edx, uintpt
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t7 = ((XI_AT(-16) fn_1031201e(arg1, (uintptr_t)(((struct o_1034f7fc *)&g_1034f7e0.f_1c)), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t7 = ((XI_AT(-16) fn_1031201e(arg1, (uintptr_t)(&g_1034f7fc), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t8 = (uint32_t)(*out_ecx);
     t9 = (uint32_t)(*out_edx);
     g_109a2748 = t7;
@@ -99,16 +102,22 @@ uintptr_t sqErrorOpenLogFile(void *self, uintptr_t arg1, uint32_t in_edx, uintpt
     *out_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = (uint32_t)edx;
-    t10 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_c.f_0 = (uintptr_t)(&g_103b7d1c);
+        t10 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t11 = (*out_ecx);
     t12 = (*out_edx);
     *out_edx = t12;
-    t13 = sq_debug_printf(-28, (uintptr_t)(&g_103b7d04), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b7d04));
+    {
+        l_14.f_0 = arg1;
+        t13 = sq_debug_printf(-28, (uintptr_t)(&g_103b7d04), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b7d04));
+    }
     t14 = (*out_edx);
     *out_edx = t14;
     return t13;
 L_1028595c:;
-    t15 = ((uint32_t)fn_10316fca(-24, ecx, 0u, eax, 0u, 0x40u, eax, 0u, 0u, edx, 0u, out_eax, out_ecx, out_edx));
+    t15 = (XI_AT(-24) fn_10316fca((void *)ecx, 0u, (struct o_10316fca_2 *)eax, 0u, 0x40u, eax, reg_ebx, reg_edi, edx, reg_esi, &pnx_callee_eax, out_ecx, out_edx));
     t16 = (uint32_t)(*out_edx);
     eax = t15;
     edx = t16;
@@ -118,7 +127,8 @@ L_1028596b:;
 }
 
 #undef sq_debug_printf
-#undef fn_10316fca
+#undef l_14
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqErrorOpenLogFile(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) sqErrorOpenLogFile((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

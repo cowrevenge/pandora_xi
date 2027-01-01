@@ -8,13 +8,13 @@ void sound_command_play_effect_shared_step(uintptr_t param_1, uintptr_t param_2,
     *out_edx = param_1;
     *out_esi = 0u;
     uintptr_t uVar1;
-    ((struct o_1024a7c0_t3 *)g_106690b8)->f_434 = 0;
+    ((struct o_10246710_v3 *)g_106690b8)->f_434 = 0;
     uVar1 = g_106690c8;
     if (param_1 == 0)
     {
         do
         {
-            if ((((int32_t)((struct o_10246180_v4 *)uVar1)->f_c0) != 0) && (((int32_t)param_2 < 0) || ((int32_t)((struct o_10246180_v4 *)uVar1)->f_c4 == param_2)))
+            if ((((int32_t)((struct o_10246180_v4 *)uVar1)->f_c0) != 0) && (((uint32_t)param_2 < 0) || ((int32_t)((struct o_10246180_v4 *)uVar1)->f_c4 == param_2)))
             {
                 ((struct o_10246180_v4 *)uVar1)->f_48 = 0;
             }
@@ -25,7 +25,7 @@ void sound_command_play_effect_shared_step(uintptr_t param_1, uintptr_t param_2,
     }
     do
     {
-        if ((((int32_t)((struct o_10246180_v4 *)uVar1)->f_c0) != 0) && (((int32_t)param_1 < 0) || ((int32_t)((struct o_10246180_v4 *)uVar1)->f_c0 == param_1)))
+        if ((((int32_t)((struct o_10246180_v4 *)uVar1)->f_c0) != 0) && (((uint32_t)param_1 < 0) || ((int32_t)((struct o_10246180_v4 *)uVar1)->f_c0 == param_1)))
         {
             ((struct o_10246180_v4 *)uVar1)->f_48 = 0;
         }

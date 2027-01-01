@@ -1,154 +1,202 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102bfa9f.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102bfa9f */
+#define XI_TYPED
 #include "png_do_unpack_102bfa9f.h"
 
-void png_do_unpack(unsigned char *self, uint32_t param2, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
+void png_do_unpack(uintptr_t self, uint32_t param2, uint32_t edi, uint32_t edx, uint32_t esi, uintptr_t arg_0x4, uint32_t arg_0x8)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-const unsigned char *arg1_addr = pnx_sp0 + (4);
-    const unsigned char *arg2_addr = pnx_sp0 + (8);
-    uint32_t cl = xi_ld8(self + (9));
-    if (cl >= 8u)
-        return;
-
-    uint32_t eax = xi_ld32(self + (0));
-
-    if (cl == 1u)
+    uint32_t cf;
+    uint32_t eax;
+    uintptr_t ebx;
+    uint32_t ecx;
+    uintptr_t v_edi;
+    uint32_t v_edx;
+    uintptr_t v_esi;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t zf;
+    if (((struct o_102bfa9f_6 *)arg_0x4)->f_9 < 8u)
     {
-        uint32_t edx = arg_0x8;
-        uint32_t ecx = eax - 1u;
-        uint32_t esi = ecx >> 3;
-        ecx &= 7u;
-        esi += edx;
-        uint32_t edi = eax + edx - 1u;
-        edx = 7u - ecx;
-
-        if (eax != 0u)
+        ecx = ((uint32_t)self & 0xffffff00u) | ((struct o_102bfa9f_6 *)arg_0x4)->f_9;
+        if (((uint8_t)ecx) == 1u)
         {
-            arg_0x8 = (uint32_t)(eax);
-            for (;;)
-            {
-                uint32_t bl = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
-                bl >>= (edx & 0x1fu);
-                bl &= 1u;
-
-                uint32_t old_edx = edx;
-                xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)bl));
-
-                if (old_edx == 7u)
-                {
-                    edx = 0u;
-                    --esi;
-                }
-                else
-                {
-                    ++edx;
-                }
-
-                --edi;
-
-                uint32_t cnt = arg_0x8 - 1u;
-                arg_0x8 = (uint32_t)(cnt);
-                if (cnt == 0u)
-                    break;
-            }
+            eax = ((struct o_102bfa9f_6 *)arg_0x4)->f_0;
+            goto L_102bfb52;
         }
+        eax = ((struct o_102bfa9f_6 *)arg_0x4)->f_0;
+        ecx = ((uint8_t)ecx) - 1u;
+        if (ecx == 1u)
+        {
+            goto L_102bfb11;
+        }
+        ecx = ecx - 1u;
+        if (ecx != 2u)
+        {
+            ecx = ecx - 2u;
+            v_edx = edx;
+            goto L_102bfb91;
+        }
+        if (eax == 0u)
+        {
+            ecx = ((eax - 1u) & 1u) << 2u;
+            v_edx = 4u - (((eax - 1u) & 1u) << 2u);
+            goto L_102bfb91;
+        }
+        ecx = ((eax - 1u) & 1u) << 2u;
+        v_edx = 4u - (((eax - 1u) & 1u) << 2u);
+        v_esi = param2 + ((eax - 1u) >> 1u);
+        v_edi = (eax + param2) - 1u;
+        pf = PARITY((uint8_t)eax);
+        zf = eax == 0u;
+        sf = ((int32_t)eax) < 0;
+        param2 = eax;
+        ebx = arg_0x4;
+        cf = 0u;
+        of = 0u;
+    L_102bfaf1:;
+        t1 = *((uint8_t *)v_esi);
+        *((uint8_t *)v_edi) = (uint8_t)((((v_edx & 0x1fu) != 0u) ? (t1 >> (v_edx & 0x1fu)) : t1) & 0xfu);
+        if (v_edx != 4u)
+        {
+            ecx = (ecx & 0xffffff00u) | ((uint8_t)v_edx);
+            ebx = ((uint32_t)ebx & 0xffffff00u) | ((((v_edx & 0x1fu) != 0u) ? (t1 >> (v_edx & 0x1fu)) : t1) & 0xfu);
+            cf = v_edx < 4u;
+            v_edx = 4u;
+        }
+        else
+        {
+            ecx = (ecx & 0xffffff00u) | ((uint8_t)v_edx);
+            ebx = ((uint32_t)ebx & 0xffffff00u) | ((((v_edx & 0x1fu) != 0u) ? (t1 >> (v_edx & 0x1fu)) : t1) & 0xfu);
+            v_edx = 0u;
+            v_esi = (uintptr_t)(((struct x_menu_conf1 *)((unsigned char *)((uint8_t *)v_esi) - 1)));
+            cf = 0u;
+        }
+        t2 = param2;
+        param2 = t2 - 1u;
+        if (t2 != 1u)
+        {
+            v_edi = (uintptr_t)(((struct x_menu_conf1 *)((unsigned char *)((uint8_t *)v_edi) - 1)));
+            pf = PARITY((uint8_t)(t2 - 1u));
+            zf = t2 == 1u;
+            sf = ((int32_t)(t2 - 1u)) < 0;
+            of = t2 == 0x80000000u;
+            goto L_102bfaf1;
+        }
+    L_102bfb8e:;
+    L_102bfb91:;
+        t7 = ((struct o_102bfa9f_6 *)arg_0x4)->f_a;
+        ((struct o_102bfa9f_6 *)arg_0x4)->f_9 = (uint8_t)8u;
+        ((struct o_102bfa9f_6 *)arg_0x4)->f_b = (uint8_t)((uint8_t)(t7 << 3u));
+        t8 = ((uint8_t)t7) * eax;
+        ((struct o_102bfa9f_6 *)arg_0x4)->f_4 = t8;
     }
-    else if (cl == 2u)
+    return;
+L_102bfb11:;
+    if (eax == 0u)
     {
-        uint32_t edx = arg_0x8;
-        uint32_t ecx = eax - 1u;
-        uint32_t esi = ecx >> 2;
-        ecx &= 3u;
-        esi += edx;
-        uint32_t edi = eax + edx - 1u;
-        ecx <<= 1;
-        edx = 6u - ecx;
-
-        if (eax != 0u)
-        {
-            arg_0x8 = (uint32_t)(eax);
-            for (;;)
-            {
-                uint32_t bl = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
-                bl >>= (edx & 0x1fu);
-                bl &= 3u;
-
-                uint32_t old_edx = edx;
-                xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)bl));
-
-                if (old_edx == 6u)
-                {
-                    edx = 0u;
-                    --esi;
-                }
-                else
-                {
-                    edx += 2u;
-                }
-
-                --edi;
-
-                uint32_t cnt = arg_0x8 - 1u;
-                arg_0x8 = (uint32_t)(cnt);
-                if (cnt == 0u)
-                    break;
-            }
-        }
+        ecx = ((eax - 1u) & 3u) * 2u;
+        v_edx = 6u - (((eax - 1u) & 3u) * 2u);
+        goto L_102bfb91;
     }
-    else if (cl == 4u)
+    ecx = ((eax - 1u) & 3u) * 2u;
+    v_edx = 6u - (((eax - 1u) & 3u) * 2u);
+    v_esi = param2 + ((eax - 1u) >> 2u);
+    v_edi = (eax + param2) - 1u;
+    pf = PARITY((uint8_t)eax);
+    zf = eax == 0u;
+    sf = ((int32_t)eax) < 0;
+    param2 = eax;
+    ebx = arg_0x4;
+    cf = 0u;
+    of = 0u;
+L_102bfb33:;
+    t3 = *((uint8_t *)v_esi);
+    *((uint8_t *)v_edi) = (uint8_t)((((v_edx & 0x1fu) != 0u) ? (t3 >> (v_edx & 0x1fu)) : t3) & 3u);
+    if (v_edx != 6u)
     {
-        uint32_t edx = arg_0x8;
-        uint32_t ecx = eax - 1u;
-        uint32_t esi = ecx >> 1;
-        ecx &= 1u;
-        esi += edx;
-        uint32_t edi = eax + edx - 1u;
-        ecx <<= 2;
-        edx = 4u - ecx;
-
-        if (eax != 0u)
-        {
-            arg_0x8 = (uint32_t)(eax);
-            for (;;)
-            {
-                uint32_t bl = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
-                bl >>= (edx & 0x1fu);
-                bl &= 0xFu;
-
-                uint32_t old_edx = edx;
-                xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)bl));
-
-                if (old_edx == 4u)
-                {
-                    edx = 0u;
-                    --esi;
-                }
-                else
-                {
-                    edx = 4u;
-                }
-
-                --edi;
-
-                uint32_t cnt = arg_0x8 - 1u;
-                arg_0x8 = (uint32_t)(cnt);
-                if (cnt == 0u)
-                    break;
-            }
-        }
+        ecx = (ecx & 0xffffff00u) | ((uint8_t)v_edx);
+        ebx = ((uint32_t)ebx & 0xffffff00u) | ((((v_edx & 0x1fu) != 0u) ? (t3 >> (v_edx & 0x1fu)) : t3) & 3u);
+        cf = v_edx < 6u;
+        v_edx = v_edx + 2u;
     }
-
-    self = (unsigned char *)(uintptr_t)(arg_0x4);
-    cl = xi_ld8(self + (10));
-    uint32_t dl = cl;
-
-    xi_st8(self + (9), (uint8_t)(8u));
-
-    uint32_t ecx = cl;
-    dl = (dl << 3) & 0xFFu;
-    ecx *= eax;
-
-    xi_st8(self + (11), (uint8_t)((uint8_t)dl));
-    xi_st32(self + (4), (uint32_t)(ecx));
+    else
+    {
+        ecx = (ecx & 0xffffff00u) | ((uint8_t)v_edx);
+        ebx = ((uint32_t)ebx & 0xffffff00u) | ((((v_edx & 0x1fu) != 0u) ? (t3 >> (v_edx & 0x1fu)) : t3) & 3u);
+        v_edx = 0u;
+        v_esi = (uintptr_t)(((struct x_menu_conf1 *)((unsigned char *)((uint8_t *)v_esi) - 1)));
+        cf = 0u;
+    }
+    t4 = param2;
+    param2 = t4 - 1u;
+    if (t4 != 1u)
+    {
+        v_edi = (uintptr_t)(((struct x_menu_conf1 *)((unsigned char *)((uint8_t *)v_edi) - 1)));
+        pf = PARITY((uint8_t)(t4 - 1u));
+        zf = t4 == 1u;
+        sf = ((int32_t)(t4 - 1u)) < 0;
+        of = t4 == 0x80000000u;
+        goto L_102bfb33;
+    }
+    goto L_102bfb8e;
+L_102bfb52:;
+    if (eax == 0u)
+    {
+        ecx = (eax - 1u) & 7u;
+        v_edx = 7u - ((eax - 1u) & 7u);
+        goto L_102bfb91;
+    }
+    ecx = (eax - 1u) & 7u;
+    v_edx = 7u - ((eax - 1u) & 7u);
+    v_esi = param2 + ((eax - 1u) >> 3u);
+    v_edi = (eax + param2) - 1u;
+    pf = PARITY((uint8_t)eax);
+    zf = eax == 0u;
+    sf = ((int32_t)eax) < 0;
+    param2 = eax;
+    ebx = arg_0x4;
+    cf = 0u;
+    of = 0u;
+L_102bfb72:;
+    t5 = *((uint8_t *)v_esi);
+    *((uint8_t *)v_edi) = (uint8_t)((((v_edx & 0x1fu) != 0u) ? (t5 >> (v_edx & 0x1fu)) : t5) & 1u);
+    if (v_edx != 7u)
+    {
+        ecx = (ecx & 0xffffff00u) | ((uint8_t)v_edx);
+        ebx = ((uint32_t)ebx & 0xffffff00u) | ((((v_edx & 0x1fu) != 0u) ? (t5 >> (v_edx & 0x1fu)) : t5) & 1u);
+        cf = v_edx < 7u;
+        v_edx = v_edx + 1u;
+    }
+    else
+    {
+        ecx = (ecx & 0xffffff00u) | ((uint8_t)v_edx);
+        ebx = ((uint32_t)ebx & 0xffffff00u) | ((((v_edx & 0x1fu) != 0u) ? (t5 >> (v_edx & 0x1fu)) : t5) & 1u);
+        v_edx = 0u;
+        v_esi = (uintptr_t)(((struct x_menu_conf1 *)((unsigned char *)((uint8_t *)v_esi) - 1)));
+        cf = 0u;
+    }
+    t6 = param2;
+    param2 = t6 - 1u;
+    if (t6 != 1u)
+    {
+        v_edi = (uintptr_t)(((struct x_menu_conf1 *)((unsigned char *)((uint8_t *)v_edi) - 1)));
+        pf = PARITY((uint8_t)(t6 - 1u));
+        zf = t6 == 1u;
+        sf = ((int32_t)(t6 - 1u)) < 0;
+        of = t6 == 0x80000000u;
+        goto L_102bfb72;
+    }
+    goto L_102bfb8e;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_do_unpack(a0, a1, a2, a3, a4, a5, a6, a7) png_do_unpack((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a6), (a7))

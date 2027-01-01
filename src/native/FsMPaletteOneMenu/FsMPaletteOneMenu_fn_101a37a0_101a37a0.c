@@ -10,7 +10,7 @@ uintptr_t FsMPaletteOneMenu_fn_101a37a0(struct o_101a37a0_0 *self, uint32_t arg1
     uintptr_t ecx;
     uint32_t edx;
     struct o_101a37a0_v0 *t1;
-    uint32_t *t2;
+    struct o_100013c0_t3 *t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -29,7 +29,7 @@ uintptr_t FsMPaletteOneMenu_fn_101a37a0(struct o_101a37a0_0 *self, uint32_t arg1
         *out_eax = (uintptr_t)((struct o_101a37a0_v0 *)ecx)->f_0;
         *out_edx = in_edx;
         t2 = ((struct o_101a37a0_v0 *)ecx)->f_0;
-        t3 = XI_CALL_AT(0, (uintptr_t)(*t2), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101a37a0_v0 *)ecx), (uintptr_t)1u);
+        t3 = XI_CALL_AT(0, (uintptr_t)t2->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101a37a0_v0 *)ecx), (uintptr_t)1u);
         t4 = (uint32_t)(*out_ecx);
         t5 = (uint32_t)(*out_edx);
         eax = t3;

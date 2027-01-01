@@ -24,9 +24,9 @@ void sqinShapeNew(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct x_KzFQuat *uVar1;
-    uVar1 = ((struct x_KzFQuat *)sqMemPoolAlloc(-24, 0x0u, 33u, 1u, 16u, (uintptr_t)(&g_103bf234), 33u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    (SqinShape_Reset((uintptr_t)uVar1, &pnx_callee_eax), 0u);
+    struct o_10265ff0_10 *uVar1;
+    uVar1 = ((struct o_10265ff0_10 *)sqMemPoolAlloc(-24, 0x0u, 33u, 1u, 16u, (uintptr_t)(&g_103bf234), 33u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (SqinShape_Reset((struct o_102aec70_0 *)uVar1, &pnx_callee_eax), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;
 }

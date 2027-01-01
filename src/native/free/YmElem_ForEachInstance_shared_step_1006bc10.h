@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmElem_ForEachInstance_shared_step(struct o_1006bc10_0 *param_1, uintptr_t param_2);
+void YmElem_ForEachInstance_shared_step(struct o_1006bc10_0 *param_1, uint32_t param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmElem_ForEachInstance_shared_step(a0, a1) YmElem_ForEachInstance_shared_step((struct o_1006bc10_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define YmElem_ForEachInstance_shared_step(a0, a1) YmElem_ForEachInstance_shared_step((struct o_1006bc10_0 *)(uintptr_t)(a0), (a1))
 #endif

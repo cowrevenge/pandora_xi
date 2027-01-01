@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sqPlayOnlineStoreHandleNameList(void *self, uintptr_t in_edx);
+uintptr_t sqPlayOnlineStoreHandleNameList(void *self, uintptr_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sqPlayOnlineStoreHandleNameList(a0, a1) sqPlayOnlineStoreHandleNameList((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define sqPlayOnlineStoreHandleNameList(a0, a1) ((uint32_t)(uintptr_t)sqPlayOnlineStoreHandleNameList((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
 #endif

@@ -3,10 +3,10 @@
 #include "CommandCalcCancelCallBack_10077a00.h"
 #include "FsMacroContainer_stopMacro_101a1cb0.h"
 
-void CommandCalcCancelCallBack(uint32_t ecx, uintptr_t *out_eax)
+void CommandCalcCancelCallBack(uintptr_t ecx, uintptr_t *out_eax)
 {
     uint8_t flag = g_1047d496;
-    *out_eax = (((uint32_t)(*out_eax)) & 0xFFFFFF00u) | ((uint32_t)flag);
+    *out_eax = ((uint32_t)(*out_eax) & 0xFFFFFF00u) | ((uint32_t)flag);
     if (flag == 0)
     {
         return;
@@ -16,4 +16,4 @@ void CommandCalcCancelCallBack(uint32_t ecx, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CommandCalcCancelCallBack(a0, a1) CommandCalcCancelCallBack((a0), (uintptr_t *)(uintptr_t)(a1))
+#define CommandCalcCancelCallBack(a0, a1) CommandCalcCancelCallBack((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

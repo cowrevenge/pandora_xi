@@ -1,18 +1,15 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102daff3 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102daff3.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXImage_ctor_102daff3.h"
 
-void CD3DXImage_ctor(struct o_102daff3_0 *param_1)
+uint32_t CD3DXImage_ctor(uint32_t *param_1)
 {
-    param_1->a_0[0].f_0 = 0;
-    param_1->a_0[0].f_4 = 0;
-    param_1->a_0[0].f_8 = 0;
-    param_1->a_0[1].f_14 = 0;
-    param_1->a_0[1].f_18 = 0;
-    param_1->f_4c = 0;
-    param_1->f_50 = 0;
-    return;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1)), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 4u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 8u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x38u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x3cu), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x4cu), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x50u), (uint32_t)(0u));
+    return (uint32_t)(uintptr_t)(param_1);
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXImage_ctor(a0) CD3DXImage_ctor((struct o_102daff3_0 *)(uintptr_t)(a0))

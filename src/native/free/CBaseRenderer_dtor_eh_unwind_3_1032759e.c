@@ -3,12 +3,12 @@
 #include "CBaseRenderer_dtor_eh_unwind_3_1032759e.h"
 #include "CAMEvent_dtor_10265bb0.h"
 
-void CBaseRenderer_dtor_eh_unwind_3(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CBaseRenderer_dtor_eh_unwind_3(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uint32_t in_ebp)
 {
-    CAMEvent_dtor(((uintptr_t *)(*out_ecx)));
+    CAMEvent_dtor((struct o_10002780_0 *)((struct o_10002760_0 *)(*out_ecx)));
     return;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseRenderer_dtor_eh_unwind_3(a0, a1, a2) CBaseRenderer_dtor_eh_unwind_3((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CBaseRenderer_dtor_eh_unwind_3(a0, a1, a2, a3) CBaseRenderer_dtor_eh_unwind_3((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3))

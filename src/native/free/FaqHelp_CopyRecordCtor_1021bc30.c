@@ -6,14 +6,14 @@
 uintptr_t FaqHelp_CopyRecordCtor(struct o_10004e90_0 *self, struct o_10067bf0_v13 *arg1, uint32_t in_df, uintptr_t *out_edx)
 {
     uintptr_t eax;
-    struct o_10001e70_v183 *ebx;
+    struct o_10001e70_v187 *ebx;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
     struct o_10004e90_0 *t1;
     *out_edx = (uintptr_t)self;
-    (FaqRecord_ctor((uintptr_t *)self), 0u);
+    (FaqRecord_ctor((struct o_10004ed0_0 *)self), 0u);
     t1 = ((struct o_10004e90_0 *)(*out_edx));
     t1->f_0 = (uintptr_t)c_1033bda4;
     edi = (uintptr_t)(&t1->p_4);
@@ -21,7 +21,7 @@ uintptr_t FaqHelp_CopyRecordCtor(struct o_10004e90_0 *self, struct o_10067bf0_v1
     ecx = 6u;
     while (ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -31,7 +31,7 @@ uintptr_t FaqHelp_CopyRecordCtor(struct o_10004e90_0 *self, struct o_10067bf0_v1
         goto L_1021bc6d;
     }
     edx = (uintptr_t)t1;
-    ebx = (struct o_10001e70_v183 *)(&t1->p_4);
+    ebx = (struct o_10001e70_v187 *)(&t1->p_4);
     if (arg1->f_0 != 1u)
     {
         eax = edx;
@@ -43,7 +43,7 @@ uintptr_t FaqHelp_CopyRecordCtor(struct o_10004e90_0 *self, struct o_10067bf0_v1
     ecx = 6u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

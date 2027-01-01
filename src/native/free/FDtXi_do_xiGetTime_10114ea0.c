@@ -16,23 +16,23 @@
 extern void FDtXi_fn_10114250(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FDtXi_fn_10114250(sp, ...) (FDtXi_fn_10114250)(__VA_ARGS__)
 #endif
-uintptr_t FDtXi_do_xiGetTime(uintptr_t self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t FDtXi_do_xiGetTime(uintptr_t self, uintptr_t arg1, uint32_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #else
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uint32_t l_14;
-    uintptr_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -49,7 +49,7 @@ uintptr_t FDtXi_do_xiGetTime(uintptr_t self, uintptr_t arg1, uintptr_t in_eax, u
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    l_14 = (uint32_t)in_esi;
+    l_14.f_0 = (uint32_t)in_esi;
     if (arg1 == 0)
     {
         eax = in_eax;
@@ -68,8 +68,8 @@ uintptr_t FDtXi_do_xiGetTime(uintptr_t self, uintptr_t arg1, uintptr_t in_eax, u
             t1 = (XI_AT(-24) xiGetTime(0u, (void *)self, edx, out_ecx, out_edx));
             t2 = ((void *)(*out_ecx));
             t3 = (uint32_t)(*out_edx);
-            l_18 = t1;
-            l_1c = arg1;
+            l_18.f_0 = t1;
+            l_1c.f_0 = arg1;
             *out_ecx = (uintptr_t)t2;
             *out_edx = t3;
             (FDtReportError(arg1, t1, eax, out_ecx, out_edx), 0u);
@@ -78,22 +78,22 @@ uintptr_t FDtXi_do_xiGetTime(uintptr_t self, uintptr_t arg1, uintptr_t in_eax, u
             ecx = (uintptr_t)t4;
             edx = t5;
         }
-        if ((*(&g_104e1958.a_0[0].f_214)) == 0)
+        if ((*((uintptr_t *)&g_104e1958.a_0[0].p_214)) == 0)
         {
-            eax = *(&g_104e1958.a_0[0].f_214);
+            eax = *((uintptr_t *)&g_104e1958.a_0[0].p_214);
         }
         else
         {
-            l_c = 0u;
-            l_8 = 0u;
-            l_10 = 0u;
+            l_c.f_0 = 0u;
+            l_8.f_0 = 0u;
+            l_10.f_0 = 0u;
             *out_edx = edx;
             t6 = (XI_AT(-24) xiGetTime(0u, ((void *)ecx), edx, out_ecx, out_edx));
             t7 = (*out_edx);
-            l_10 = t6;
-            l_18 = (uintptr_t)(&l_10);
+            l_10.f_0 = t6;
+            l_18.f_0 = (uintptr_t)(&l_10);
             *out_eax = (uintptr_t)(&l_10);
-            t8 = (FDtXi_fn_10114250(-28, 0x0u, *(&g_104e1958.a_0[0].f_214), (uintptr_t)(&l_10), in_edi, t7, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)(&l_10), out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+            t8 = (FDtXi_fn_10114250(-28, 0x0u, *((uintptr_t *)&g_104e1958.a_0[0].p_214), (uintptr_t)(&l_10), in_edi, t7, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)(&l_10), out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
             t9 = (*out_edx);
             eax = t8;
             edx = t9;
@@ -112,4 +112,4 @@ uintptr_t FDtXi_do_xiGetTime(uintptr_t self, uintptr_t arg1, uintptr_t in_eax, u
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtXi_do_xiGetTime(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) FDtXi_do_xiGetTime((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define FDtXi_do_xiGetTime(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) FDtXi_do_xiGetTime((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

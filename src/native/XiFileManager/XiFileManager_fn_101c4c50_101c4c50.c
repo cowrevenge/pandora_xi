@@ -6,7 +6,7 @@
 void XiFileManager_fn_101c4c50(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
-    user_dir_name((struct o_101c2800_0 *)((struct o_101c4c50_2 *)(*out_ecx)), ((struct o_10001e70_v183 *)(*out_edx)), 0u, &pnx_callee_ecx);
+    user_dir_name((struct o_101c2800_0 *)((struct o_101c4c50_2 *)(*out_ecx)), ((struct o_10001e70_v187 *)(*out_edx)), 0u, &pnx_callee_ecx);
     return;
     return;
 }

@@ -1,25 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ba970.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ba970 */
+#define XI_TYPED
 #include "XiEvent_CodeSetOwnRenderFlags3d_100ba970.h"
 #include "XiEvent_getwork_100af4b0.h"
 
-void XiEvent_CodeSetOwnRenderFlags3d(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void XiEvent_CodeSetOwnRenderFlags3d(struct o_100b3540_0 *param_1, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
-*out_eax = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2))))) != 0) {
-        uVar1 = (XiEvent_getwork(1u, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (300), (uint32_t)((uVar1 & 1) << 0xc ^
-             xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (300)) & 0xffffefff));
-      }
-      xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 3));
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    uint32_t t3;
+    if (g_10480af0.a_0[param_1->f_2_2] != 0)
+    {
+        eax = param_1->f_2_2;
+        *out_eax = (uint32_t)eax;
+        {
+            pnx_callee_eax = (uint32_t)(*out_eax);
+            *out_ecx = (uintptr_t)param_1;
+            t1 = ((XI_AT(-12) XiEvent_getwork(1u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        }
+        eax = t1;
+        t2 = (((uint32_t)eax & 1u) << 0xcu) ^ (((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_12c & 0xffff00ffu) | ((((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_12c >> 8u) & 0xefu) << 8u));
+        ((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_12c = t2;
+    }
+    t3 = param_1->f_256;
+    param_1->f_256 = (uint16_t)((uint16_t)(t3 + 3u));
+    *out_esi = in_esi;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeSetOwnRenderFlags3d(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a2) XiEvent_CodeSetOwnRenderFlags3d((struct o_100b3540_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

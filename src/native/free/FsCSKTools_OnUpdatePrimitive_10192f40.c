@@ -1,49 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10192f40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10192f40 */
+#define XI_TYPED
 #include "FsCSKTools_OnUpdatePrimitive_10192f40.h"
 
-uint32_t FsCSKTools_OnUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CTkMenuCtrlData_SetCursol */
+#ifdef XI_JUDGE32
+#include "CTkMenuCtrlData_SetCursol_10118db0.h"
+#ifdef XI_STACK
+#define CTkMenuCtrlData_SetCursol(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_SetCursol)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (a21), (a22), (a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28)))
+#else
+#define CTkMenuCtrlData_SetCursol(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_SetCursol)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (a21), (a22), (a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28)))
+#endif
+#else
+extern uintptr_t CTkMenuCtrlData_SetCursol(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkMenuCtrlData_SetCursol(sp, ...) (CTkMenuCtrlData_SetCursol)(__VA_ARGS__)
+#endif
+uintptr_t FsCSKTools_OnUpdatePrimitive(struct o_10192f40_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
-uint32_t esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0));
-    uint32_t eax = xi_ld32(self + (24));
-    uint32_t ecx = xi_ld32(self + (8));
-
-    /* push 0 */
-    esp -= 4u;
-    xi_st32(XI_PTR(unsigned char *, esp) + (0), (uint32_t)(0u));
-
-    /* mov dx, word ptr [eax + 0x24] */
-    uint32_t edx = (in_edx & 0xFFFF0000u) | (uint32_t)xi_ld16(XI_PTR(unsigned char *, eax) + (36));
-
-    /* push edx */
-    esp -= 4u;
-    xi_st32(XI_PTR(unsigned char *, esp) + (0), (uint32_t)(edx));
-
-    /*
-     * call 0x10118db0
-     *
-     * The original has already pushed both stack arguments.  Call the callee
-     * with no additional stack arguments; its ret 8 pops the two words we
-     * pushed manually.
-     */
-    *out_eax = eax;
-    *out_ecx = ecx;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    double pnx_callee_st[8] = {0.0};
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    t1 = (in_edx & 0xffff0000u) | ((struct o_10192f40_v1 *)self->f_18)->f_24_2;
+    t2 = self->f_18;
+    t3 = CTkMenuCtrlData_SetCursol(-64, 0x0u, self->f_8, 0u, 0u, 0u, t2, reg_ebp, reg_ebx, reg_edi, t1, reg_esi, 0u, 0u, 0u, 0u, 0u, reg_edi, reg_esi, t1, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), (uint32_t)(esp));
-
-    pnx_gcall(0x10118db0u, 0x0u, 0u, 0u, 0u, 0u);
-
-    /*
-     * The callee may have changed eax/edx.  The judge compares both, so take
-     * them from g after the call.  The original returns with a bare ret, so
-     * the caller-visible esp is the entry esp.
-     */
-    xi_st32(pnx_sp0 + (0), (uint32_t)(esp + 8u)); /* not used by adapter, but keep guest state sane */
-    *out_edx = in_edx;
-
-    return in_eax;
     return eax;
 }
+
+#undef CTkMenuCtrlData_SetCursol
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsCSKTools_OnUpdatePrimitive(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)FsCSKTools_OnUpdatePrimitive((struct o_10192f40_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

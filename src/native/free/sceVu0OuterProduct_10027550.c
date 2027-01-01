@@ -1,32 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10027550.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10027550 */
+#define XI_TYPED
 #include "sceVu0OuterProduct_10027550.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 
-uint32_t sceVu0OuterProduct(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t sceVu0OuterProduct(uintptr_t arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-double d1;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10014390_v713 l_c;
+    struct o_10014390_v713 l_8;
+    struct o_10014390_v713 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    double d1;
     double d2;
     double d3;
-    uint32_t t4;
-    uint32_t t5;
-;
-    d1 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))) - xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4))));
-    xi_stf32(pnx_sp0 + (-12), (float)((float)d1));
-    d2 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0))) - xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0))));
-    xi_stf32(pnx_sp0 + (-8), (float)((float)d2));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
-    d3 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4))) - xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))));
-    xi_stf32(pnx_sp0 + (-4), (float)((float)d3));
-    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
+    uintptr_t t4;
+    uintptr_t t5;
+    d1 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg3->f_8) * ((double)arg2->f_4)) - xi_fr(pnx_fcw, ((double)arg2->f_8) * ((double)arg3->f_4))));
+    l_c.f_0 = (float)((float)d1);
+    d2 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_8) * ((double)arg3->f_0)) - xi_fr(pnx_fcw, ((double)arg3->f_8) * ((double)arg2->f_0))));
+    l_8.f_0 = (float)((float)d2);
+    l_10.f_0 = (uintptr_t)(&l_c);
+    l_14.f_0 = arg1;
+    d3 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_0) * ((double)arg3->f_4)) - xi_fr(pnx_fcw, ((double)arg3->f_0) * ((double)arg2->f_4))));
+    l_4.f_0 = (float)((float)d3);
+    *out_eax = (uintptr_t)(&l_c);
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t4 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = VCalibrate2_fn_10026eb0((struct o_10026eb0_0 *)arg1, (struct o_10026eb0_1 *)(&l_c), &pnx_callee_eax, out_edx);
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;
-    return 0u;
 }
+
+#undef l_10
+#undef l_14
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sceVu0OuterProduct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) sceVu0OuterProduct((uintptr_t)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

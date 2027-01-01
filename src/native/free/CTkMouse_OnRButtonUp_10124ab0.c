@@ -2,15 +2,26 @@
 #define XI_TYPED
 #include "CTkMouse_OnRButtonUp_10124ab0.h"
 
-void CTkMouse_OnRButtonUp(struct o_101249e0_0 *param_1)
+uintptr_t CTkMouse_OnRButtonUp(struct o_101249e0_0 *param_1)
 {
-    if ((param_1->f_64 & 2) == 0)
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (((uint32_t)param_1->f_64 & 2u) != 0u)
     {
-        param_1->f_58 = (uint32_t)((uint32_t)(param_1->f_58 ^ 2));
-        param_1->f_64 = (uint32_t)((uint32_t)(param_1->f_64 | 2));
+        eax = param_1->f_64;
     }
-    return;
+    else
+    {
+        eax = param_1->f_64;
+        t1 = (uint32_t)param_1->f_58 ^ 2u;
+        param_1->f_58 = t1;
+        t2 = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)eax | 2u));
+        param_1->f_64 = t2;
+        eax = t2;
+    }
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMouse_OnRButtonUp(a0) CTkMouse_OnRButtonUp((struct o_101249e0_0 *)(uintptr_t)(a0))
+#define CTkMouse_OnRButtonUp(a0) ((uint32_t)(uintptr_t)CTkMouse_OnRButtonUp((struct o_101249e0_0 *)(uintptr_t)(a0)))

@@ -4,24 +4,24 @@
 #include "gcGuildGetList_100eb160.h"
 #include "gcGuildMaxList_100eb1b0.h"
 
-struct o_101ed020_11 *YkWndGuildSellCtrl_find_list_entry(uint32_t pnx_entry, struct o_101ed020_1 *self, uintptr_t arg1, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_10005130_9 *YkWndGuildSellCtrl_find_list_entry(uint32_t pnx_entry, struct o_101ed020_1 *self, uintptr_t arg1, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_101ed020_1 **)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
+    struct o_100013c0_t3 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
     struct o_101ed020_1 *l_4;
 #endif
     uintptr_t eax;
@@ -42,37 +42,37 @@ struct o_101ed020_11 *YkWndGuildSellCtrl_find_list_entry(uint32_t pnx_entry, str
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_101ed020_11 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_ebx = machine_ebx;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
             self = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_101ed036;
         case 2:
-            eax = (uintptr_t)((struct o_101ed020_11 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = (uintptr_t)l_4;
             goto E_101ed05d;
         case 3:
-            eax = (uintptr_t)((struct o_101ed020_11 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10005130_9 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = (uintptr_t)l_4;
             goto E_101ed05f;
         default:
@@ -80,10 +80,10 @@ struct o_101ed020_11 *YkWndGuildSellCtrl_find_list_entry(uint32_t pnx_entry, str
     }
 E_101ed020:;
     l_4 = self;
-    l_8 = in_ebx;
-    l_c = in_esi;
-    l_10 = in_edi;
-    l_14 = 1u;
+    l_8.f_0 = in_ebx;
+    l_c.f_0 = in_esi;
+    l_10.f_0 = in_edi;
+    l_14.f_0 = 1u;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = (gcGuildMaxList(1u, out_eax, out_ecx, out_edx), (*out_eax));
@@ -109,13 +109,13 @@ E_101ed036:;
     loc_10 = in_edi;
 L_101ed03b:;
 E_101ed03b:;
-    l_14 = (uintptr_t)(&l_4);
-    l_18 = esi;
-    l_1c = 1u;
+    l_14.f_0 = (uintptr_t)(&l_4);
+    l_18.f_0 = esi;
+    l_1c.f_0 = 1u;
     *out_eax = (uintptr_t)(&l_4);
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = gcGuildGetList(1u, esi, (uintptr_t *)(&l_4), edx, out_edx);
+    t4 = gcGuildGetList(1u, esi, (struct o_10004ed0_0 *)(&l_4), edx, out_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0u)
@@ -131,9 +131,9 @@ E_101ed04f:;
     {
         eax = (uintptr_t)l_4;
         loc_4 = (uintptr_t)l_4;
-        loc_8 = l_8;
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_8 = l_8.f_0;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         goto L_101ed05f;
     }
 L_101ed058:;
@@ -142,15 +142,15 @@ E_101ed058:;
     {
         esi = (uint32_t)esi + 1u;
         loc_4 = (uintptr_t)l_4;
-        loc_8 = l_8;
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_8 = l_8.f_0;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         goto L_101ed03b;
     }
     loc_4 = (uintptr_t)l_4;
-    loc_8 = l_8;
-    loc_c = l_c;
-    loc_10 = l_10;
+    loc_8 = l_8.f_0;
+    loc_c = l_c.f_0;
+    loc_10 = l_10.f_0;
 L_101ed05d:;
 E_101ed05d:;
     eax = 0u;
@@ -160,8 +160,8 @@ E_101ed05f:;
     *out_esi = loc_c;
     *out_edi = loc_10;
     *out_edx = edx;
-    return ((struct o_101ed020_11 *)eax);
-    return ((struct o_101ed020_11 *)eax);
+    return ((struct o_10005130_9 *)eax);
+    return ((struct o_10005130_9 *)eax);
 }
 
 #undef l_10

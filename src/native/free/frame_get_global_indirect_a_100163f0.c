@@ -4,8 +4,12 @@
 
 void frame_get_global_indirect_a(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((struct o_104569c6 *)((unsigned char *)&g_104569c4.f_0_4 + 2))->f_0_4 & 0xffu));
-    return;
+    uint32_t in0_eax = (uint32_t)(*out_eax);
+    uint32_t in_eax = in0_eax;
+    {
+        *out_eax = (in_eax & 0xffffff00u) | (*((uint8_t *)((unsigned char *)&g_104569c4.f_0_4 + 2)));
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

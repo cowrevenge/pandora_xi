@@ -14,14 +14,15 @@
 uint32_t FurnitureLocatedInfo_Locate(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx = in_edx;
+    uint32_t edx;
     uint32_t esi;
     uint32_t loc_4;
     uint32_t t1;
@@ -64,10 +65,10 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     t1 = arg_0x4;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(FurnitureLocatedInfo_DispAvailableGrid((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, edi, edx, esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = FurnitureLocatedInfo_DispAvailableGrid(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), t1, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x18u), out_ecx, out_edx);
     t3 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
@@ -79,7 +80,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return eax;
 L_101ceda1: ;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
     t4 = YkFurniture_CanHang(XI_CAST(unsigned char *, esi));
     t5 = (*out_ecx);
     t6 = (*out_edx);
@@ -92,32 +92,30 @@ L_101ceda1: ;
     ecx = t5;
     edx = t6;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t7 = (YkFurniture_GetX(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t7 = (YkFurniture_GetX(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax); }
     t8 = (*out_edx);
-    t9 = xi_ld8(XI_PTR(unsigned char *, esi) + (5));
-    xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t7 * 5u + 0x1040u), (uint8_t)((uint8_t)t9));
-    xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t7 * 5u + 0x1041u), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (16))));
-    xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t7 * 5u + 0x1042u), (uint8_t)(0u));
-    return (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) + t7 * 5u & 0xffffff00u) | 1u);
+    t9 = xi_ld8(XI_PTR(unsigned char *, esi + 5u));
+    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + t7 * 5u + 0x1040u), (uint8_t)((uint8_t)t9));
+    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + t7 * 5u + 0x1041u), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi + 0x10u))));
+    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + t7 * 5u + 0x1042u), (uint8_t)(0u));
+    return ((uint32_t)(uintptr_t)(self) + t7 * 5u & 0xffffff00u) | 1u;
 L_101cede6: ;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t10 = (YkFurniture_GetXSize(ecx, &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t10 = (YkFurniture_GetXSize(ecx, &pnx_callee_eax), pnx_callee_eax); }
     t11 = (*out_edx);
     *out_edx = t11;
-    t12 = (YkFurniture_GetX(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t12 = (YkFurniture_GetX(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax); }
     t13 = (*out_ecx);
     t14 = (*out_edx);
     *out_edx = t14;
-    t15 = (YkFurniture_GetZSize(t13, &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t15 = (YkFurniture_GetZSize(t13, &pnx_callee_eax), pnx_callee_eax); }
     t16 = (*out_edx);
     *out_edx = t16;
-    t17 = (YkFurniture_GetZ(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t17 = (YkFurniture_GetZ(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax); }
     t18 = (*out_ecx);
     t19 = (*out_edx);
     *out_edx = t19;
-    t20 = (YkFurniture_GetY(XI_CAST(uint32_t *, t18), &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t20 = (YkFurniture_GetY(XI_CAST(uint32_t *, t18), &pnx_callee_eax), pnx_callee_eax); }
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if (t20 != 0u)
@@ -133,21 +131,19 @@ L_101cede6: ;
     ebx = t15 + t17;
     edi = t10 + t12;
     loc_4 = t15 + t17;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t23 = (YkFurniture_GetX(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t23 = (YkFurniture_GetX(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax); }
     if ((int32_t)t23 >= (int32_t)edi)
     {
         eax = t23;
         goto L_101ceee3;
     }
     eax = t23;
-    arg_0x4 = (uint32_t)(eax * 0x1au);
+    arg_0x4 = eax * 0x1au;
     edx = eax * 0x1au;
     edi = edi - eax;
 L_101cee32: ;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t24 = (YkFurniture_GetZ(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t24 = (YkFurniture_GetZ(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax); }
     t25 = (*out_ecx);
     t26 = (*out_edx);
     if ((int32_t)t24 >= (int32_t)ebx)
@@ -160,14 +156,13 @@ L_101cee32: ;
         eax = t24;
         ecx = t25;
         edx = t26;
-    edx = (uint32_t)(uintptr_t)(eax * 8u + edx * 8u + (uint32_t)(uintptr_t)(self) + 4u);
+        edx = eax * 8u + edx * 8u + (uint32_t)(uintptr_t)(self) + 4u;
         ebx = ebx - eax;
 L_101cee45: ;
-        xi_st8(XI_PTR(unsigned char *, edx) + (-4), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (5))));
-        xi_st8(XI_PTR(unsigned char *, edx) + (-2), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (16))));
+        xi_st8(XI_PTR(unsigned char *, edx - 4u), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi + 5u))));
+        xi_st8(XI_PTR(unsigned char *, edx - 2u), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi + 0x10u))));
         *out_edx = edx;
-        t27 = xi_ld8(XI_PTR(unsigned char *, esi) + (5));
-        pnx_esp = pnx_sp0_src - 0x18u;
+        t27 = xi_ld8(XI_PTR(unsigned char *, esi + 5u));
         t28 = YkFurniture_CanBePut(XI_CAST(unsigned char *, esi));
         t29 = (*out_ecx);
         t30 = (*out_edx);
@@ -176,20 +171,19 @@ L_101cee45: ;
             eax = t28;
             ecx = t29;
             edx = t30;
-            xi_st8(XI_PTR(unsigned char *, edx) + (0), (uint8_t)(0u));
+            xi_st8(XI_PTR(unsigned char *, edx), (uint8_t)(0u));
         }
         else
         {
             ecx = t29;
             edx = t30;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x18u;
-            t31 = (FurnitureLocatedInfo_get_item_id(ecx, &pnx_callee_eax), pnx_callee_eax);
+            { pnx_callee_eax = reg_eax; t31 = (FurnitureLocatedInfo_get_item_id(ecx, &pnx_callee_eax), pnx_callee_eax); }
             t32 = (*out_ecx);
             t33 = (*out_edx);
-            xi_st16(XI_PTR(unsigned char *, t33) + (2), (uint16_t)((uint16_t)t31));
-            t34 = xi_ld8(XI_PTR(unsigned char *, t33) + (0));
-            xi_st8(XI_PTR(unsigned char *, t33) + (0), (uint8_t)(t34 & 0xfeu));
+            xi_st16(XI_PTR(unsigned char *, t33 + 2u), (uint16_t)((uint16_t)t31));
+            t34 = xi_ld8(XI_PTR(unsigned char *, t33));
+            xi_st8(XI_PTR(unsigned char *, t33), (uint8_t)(t34 & 0xfeu));
             eax = (t31 & 0xffffff00u) | (t34 & 0xfeu);
             ecx = t32;
             edx = t33;
@@ -203,7 +197,7 @@ L_101cee45: ;
         edx = arg_0x4;
         ebx = loc_4;
     }
-    arg_0x4 = (uint32_t)(edx + 0x1au);
+    arg_0x4 = edx + 0x1au;
     if (edi != 1u)
     {
         edx = edx + 0x1au;
@@ -212,8 +206,7 @@ L_101cee45: ;
     }
     return (eax & 0xffffff00u) | 1u;
 L_101cee98: ;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t35 = (YkFurniture_GetX(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t35 = (YkFurniture_GetX(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax); }
     if ((int32_t)t35 >= (int32_t)edi)
     {
         eax = t35;
@@ -226,8 +219,7 @@ L_101cee98: ;
         edi = edi - eax;
 L_101ceeab: ;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x18u;
-        t36 = (YkFurniture_GetZ(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax);
+        { pnx_callee_eax = reg_eax; t36 = (YkFurniture_GetZ(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax); }
         t37 = (*out_edx);
         if ((int32_t)t36 >= (int32_t)ebx)
         {
@@ -237,15 +229,15 @@ L_101ceeab: ;
         else
         {
             eax = t36;
-    ecx = (uint32_t)(uintptr_t)(eax * 8u + ebp * 8u + (uint32_t)(uintptr_t)(self) + 4u);
+            ecx = eax * 8u + ebp * 8u + (uint32_t)(uintptr_t)(self) + 4u;
             edx = ebx - eax;
 L_101ceec5: ;
-            t38 = xi_ld8(XI_PTR(unsigned char *, esi) + (5));
-            xi_st8(XI_PTR(unsigned char *, ecx) + (-3), (uint8_t)((uint8_t)t38));
-            t39 = xi_ld8(XI_PTR(unsigned char *, esi) + (16));
-            xi_st8(XI_PTR(unsigned char *, ecx) + (-1), (uint8_t)((uint8_t)t39));
-            t40 = xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
-            xi_st8(XI_PTR(unsigned char *, ecx) + (0), (uint8_t)(t40 & 0xfdu));
+            t38 = xi_ld8(XI_PTR(unsigned char *, esi + 5u));
+            xi_st8(XI_PTR(unsigned char *, ecx - 3u), (uint8_t)((uint8_t)t38));
+            t39 = xi_ld8(XI_PTR(unsigned char *, esi + 0x10u));
+            xi_st8(XI_PTR(unsigned char *, ecx - 1u), (uint8_t)((uint8_t)t39));
+            t40 = xi_ld8(XI_PTR(unsigned char *, ecx));
+            xi_st8(XI_PTR(unsigned char *, ecx), (uint8_t)(t40 & 0xfdu));
             if (edx != 1u)
             {
                 eax = ((eax | t38 | t39) & 0xffffff00u) | (t40 & 0xfdu);
@@ -265,5 +257,4 @@ L_101ceec5: ;
     }
 L_101ceee3: ;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }

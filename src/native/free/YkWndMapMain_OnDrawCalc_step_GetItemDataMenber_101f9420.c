@@ -21,21 +21,21 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_1c;
-    uint32_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
+    uintptr_t l_10;
+    struct o_100013c0_t3 l_c;
     uintptr_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -48,7 +48,7 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
     uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t esi;
-    uint32_t loc_4;
+    uintptr_t loc_4;
     uintptr_t loc_8;
     uint32_t loc_c;
     uint32_t of;
@@ -57,7 +57,7 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_10123a70_v36 *t4;
+    struct o_101f9420_18 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -78,14 +78,14 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            *out_ebp = l_14;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f9437;
         case 2:
             eax = (*out_eax);
@@ -99,14 +99,14 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            *out_ebp = l_14;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f9445;
         case 3:
             eax = (*out_eax);
@@ -121,14 +121,14 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            *out_ebp = l_14;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f944a;
         case 4:
             eax = (*out_eax);
@@ -143,14 +143,14 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            *out_ebp = l_14;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f9452;
         case 5:
             eax = (*out_eax);
@@ -165,17 +165,17 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_14;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f9468;
         case 6:
             eax = (*out_eax);
@@ -190,17 +190,17 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_14;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f9479;
         case 7:
             eax = (*out_eax);
@@ -215,17 +215,17 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_14;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f948b;
         case 8:
             eax = (*out_eax);
@@ -240,17 +240,17 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_14;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f948f;
         case 9:
             eax = (*out_eax);
@@ -265,17 +265,17 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_14;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f9499;
         case 10:
             eax = (*out_eax);
@@ -290,17 +290,17 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_14;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f94c0;
         case 11:
             eax = (*out_eax);
@@ -315,17 +315,17 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_14;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f94d7;
         case 12:
             eax = (*out_eax);
@@ -340,17 +340,17 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_14;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f94de;
         case 13:
             eax = (*out_eax);
@@ -365,17 +365,17 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_14;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f94e2;
         case 14:
             eax = (*out_eax);
@@ -390,17 +390,17 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_14;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f94f0;
         case 15:
             eax = (*out_eax);
@@ -414,17 +414,17 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(uint32_t pnx_entry, uintptr_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebp = l_14;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebp = l_14.f_0;
             in_ebx = l_10;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_14;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_14.f_0;
             *out_ebx = l_10;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_101f9501;
         default:
             break;
@@ -454,7 +454,7 @@ E_101f9420:;
                 zf = 1u;
                 sf = 0u;
                 of = 0u;
-                loc_4 = (uint32_t)t3;
+                loc_4 = t3;
                 loc_c = 0u;
                 loc_8 = 0u;
             L_101f9468:;
@@ -469,7 +469,7 @@ E_101f9420:;
             E_101f9479:;
                 *out_eax = eax;
                 *out_edx = edx;
-                t4 = ((struct o_10123a70_v36 *)CTkItemData_GetItemDataMenber(-36, 0x0u, (uintptr_t)g_10621808, (uint32_t)ecx + 0xf600u, eax, ebp, in_ebx, edi, edx, esi, ebp, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                t4 = ((struct o_101f9420_18 *)CTkItemData_GetItemDataMenber(-36, 0x0u, (uintptr_t)g_10621808, (uint32_t)ecx + 0xf600u, eax, ebp, in_ebx, edi, edx, esi, ebp, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t5 = (*out_edx);
                 eax = (uintptr_t)t4;
                 edx = t5;
@@ -486,12 +486,12 @@ E_101f9420:;
                 eax = (uintptr_t)((struct o_101f9420_v208 *)eax)->f_1580;
             E_101f9499:;
                 t6 = esi;
-                esi = (uintptr_t)((struct o_1000d3b0_0 *)eax);
+                esi = (uintptr_t)((struct o_10001e70_v187 *)eax);
                 edi = (uint32_t)t6 + (uint32_t)((struct o_101f9420_1 *)self)->f_6bc;
                 ecx = 0xa0u;
                 while ((uint32_t)ecx)
                 {
-                    *((uintptr_t *)edi) = ((struct o_1000d3d0_0 *)esi)->a_0[0].f_0;
+                    ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
                     esi = (uint32_t)esi + (in_df ? (-4) : 4u);
                     edi = (uint32_t)edi + (in_df ? (-4) : 4u);
                     ecx--;

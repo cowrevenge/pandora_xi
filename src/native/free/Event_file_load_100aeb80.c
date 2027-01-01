@@ -4,7 +4,7 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "TextInputFiles_FileMngQueueFileNumKind2_101c4820.h"
 
-uintptr_t Event_file_load(uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t Event_file_load(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -16,7 +16,7 @@ uintptr_t Event_file_load(uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, u
     uintptr_t t4;
     uintptr_t t5;
     g_10487fc8 = (uint8_t)0u;
-    g_104897e8 = (uint16_t)((uint16_t)arg1);
+    ((struct o_104897e8 *)&g_10489108.a_5e0[64])->f_0_2 = (uint16_t)((uint16_t)arg1);
     if (((uint16_t)arg1) < 0x7d0u)
     {
         if (((uint16_t)arg1) < 0x3e8u)
@@ -63,4 +63,4 @@ uintptr_t Event_file_load(uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Event_file_load(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) Event_file_load((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define Event_file_load(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) Event_file_load((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -8,8 +8,8 @@ uint32_t Cell_global_state_routine(double *pnx_st, unsigned *pnx_top, uint32_t p
     uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
-    t1 = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_224;
-    t2 = ((struct o_10120d70_v1 *)(*(&g_104e1958.a_0[0].f_3ec)))->f_220;
+    t1 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_224;
+    t2 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_220;
     if ((t2 & 0x40u) == 0u)
     {
         ecx = t2;

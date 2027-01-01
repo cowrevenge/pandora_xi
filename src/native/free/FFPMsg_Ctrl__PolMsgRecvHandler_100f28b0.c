@@ -3,7 +3,7 @@
 #include "FFPMsg_Ctrl__PolMsgRecvHandler_100f28b0.h"
 #include "FFPMsg_Ctrl_StartRecvProc_100f27e0.h"
 
-uintptr_t FFPMsg_Ctrl__PolMsgRecvHandler(struct o_100f28b0_0 *global, uint32_t arg0, struct o_100f27e0_2 *arg1, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax)
+uintptr_t FFPMsg_Ctrl__PolMsgRecvHandler(struct o_100f28b0_0 *global, uint32_t arg0, struct o_100f27e0_2 *arg1, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -26,4 +26,4 @@ uintptr_t FFPMsg_Ctrl__PolMsgRecvHandler(struct o_100f28b0_0 *global, uint32_t a
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFPMsg_Ctrl__PolMsgRecvHandler(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a17) FFPMsg_Ctrl__PolMsgRecvHandler((struct o_100f28b0_0 *)(uintptr_t)(a0), (a1), (struct o_100f27e0_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (a16), (uintptr_t *)(uintptr_t)(a18))))
+#define FFPMsg_Ctrl__PolMsgRecvHandler(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a17) FFPMsg_Ctrl__PolMsgRecvHandler((struct o_100f28b0_0 *)(uintptr_t)(a0), (a1), (struct o_100f27e0_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (a16), (uintptr_t *)(uintptr_t)(a18))))

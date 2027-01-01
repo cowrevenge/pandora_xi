@@ -4,22 +4,24 @@
 
 uint32_t CXiMovie_UpdateIfPresent_inner_step(struct o_1021d960_0 *self, uint32_t eax, uintptr_t ecx, uint32_t r, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    struct o_100446a0_v307 **obj = self->f_14;
-    if (obj == 0)
+    uintptr_t v_eax;
+    uintptr_t t1;
+    if (self->f_14 == 0)
     {
-        return 1u;
+        v_eax = self->f_14;
+        goto L_1021d974;
     }
-    struct o_100446a0_v307 *vtable = *obj;
-    uint32_t target = vtable->f_1c;
-    *out_eax = (uintptr_t)obj;
-    *out_ecx = (uintptr_t)vtable;
-    *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)obj);
-    if (((int32_t)r) >= 0)
+    v_eax = self->f_14;
+    *out_eax = v_eax;
+    t1 = XI_CALL((uintptr_t)(*((struct o_100446a0_v319 **)v_eax))->f_1c, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_100446a0_v319 **)v_eax)), (uintptr_t)0u, 1u, (uintptr_t)v_eax);
+    v_eax = t1;
+    if (((int32_t)v_eax) >= 0)
     {
-        return (r & 0xFFFFFF00u) | 1u;
+        goto L_1021d974;
     }
-    return r & 0xFFFFFF00u;
-    return 0u;
+    return (uint32_t)v_eax & 0xffffff00u;
+L_1021d974:;
+    return ((uint32_t)v_eax & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

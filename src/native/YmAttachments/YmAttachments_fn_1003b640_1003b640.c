@@ -1,24 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003b640.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003b640 */
+#define XI_TYPED
 #include "YmAttachments_fn_1003b640_1003b640.h"
 #include "ActorHandle_SetFields_10081530.h"
 
-void YmAttachments_fn_1003b640(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YmAttachments_fn_1003b640(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-*out_esi = (*out_ecx);
-*out_edi = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0));
-      *out_eax = (ActorHandle_SetFields(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x14)), (XI_GLOBAL(uint32_t, 0x10351d00u)), (XI_GLOBAL(uint32_t, 0x10351d04u))), 0u);
-      *out_eax = (ActorHandle_SetFields(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x20)), (XI_GLOBAL(uint32_t, 0x10351d00u)), (XI_GLOBAL(uint32_t, 0x10351d04u))), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0));
-      return;
-/* COW_LIFTED END */
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uintptr_t in0_edi = (*out_edi);
+    uintptr_t in_edi = in0_edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    ((struct o_1003b640_0 *)param_1)->f_c = 0u;
+    ((struct o_1003b640_0 *)param_1)->f_10 = 0u;
+    ((struct o_1003b640_0 *)param_1)->f_2c = 0u;
+    ((struct o_1003b640_0 *)param_1)->f_30 = 0u;
+    ActorHandle_SetFields((struct o_10081530_0 *)(param_1 + 0x14u), g_10351d00, g_10351d04);
+    *out_edx = g_10351d04;
+    t1 = g_10351d04;
+    ActorHandle_SetFields((struct o_10081530_0 *)(param_1 + 0x20u), g_10351d00, t1);
+    t2 = (*out_edx);
+    edx = t2;
+    ((struct o_1003b640_0 *)param_1)->f_34 = 0u;
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    *out_edx = edx;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmAttachments_fn_1003b640(a0, a1, a2, a3, a4, a5) YmAttachments_fn_1003b640((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

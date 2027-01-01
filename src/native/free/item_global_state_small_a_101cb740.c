@@ -4,7 +4,7 @@
 
 uint32_t item_global_state_small_a(void)
 {
-    struct o_100108b0_v256 *ptr = g_10456c0c;
+    struct o_100108b0_v271 *ptr = g_10456c0c;
     uint32_t val = ptr->f_4;
     val = val - 1u;
     if (val == 0u)

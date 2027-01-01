@@ -24,7 +24,7 @@ uintptr_t KaMenuMagicSortSubA_update_cursor_help_shared_step(struct o_101df180_0
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_100bd9b0_v0 *target_self = self->f_98;
+    struct o_100bd9b0_v0 *target_self = self->a_74[9];
     if (target_self == 0)
     {
         return 0u;

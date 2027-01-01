@@ -8,7 +8,7 @@ void FaqWndMainW_wraps_SetText_wrapper(void)
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    struct o_10211f00_v92 *ecx;
+    struct o_10211f00_v111 *ecx;
     if (g_10664530 != 0)
     {
         ecx = g_10664530;

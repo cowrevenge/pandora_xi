@@ -7,8 +7,8 @@
 uint32_t Skel_LoadBindPoseToScratch(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -20,44 +20,43 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-;
+
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    { pnx_callee_eax = (*out_eax); (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), &pnx_callee_eax, out_edx), pnx_callee_eax); }
     t1 = (*out_edx);
-    if (xi_ld32(self + (4)) == 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) == 0u)
     {
-        eax = xi_ld32(self + (4));
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
         edx = t1;
     }
     else
     {
-        if ((int32_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045ec24u))) + (50)) <= 0)
+        if ((int32_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045ec24u)) + 0x32u)) <= 0)
         {
             eax = (XI_GLOBAL(uint32_t, 0x1045ec24u));
-            edx = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045ec24u))) + (50));
+            edx = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045ec24u)) + 0x32u));
         }
         else
         {
             eax = (XI_GLOBAL(uint32_t, 0x1045ec24u));
-            edx = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045ec24u))) + (50));
+            edx = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045ec24u)) + 0x32u));
             eax = eax + 0x3au;
             ecx = 0x1045f034u;
 L_1003478d: ;
-            t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (-4));
-            xi_st32(XI_PTR(unsigned char *, ecx) + (-4), (uint32_t)(t2));
-            xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
-            t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
-            xi_st32(XI_PTR(unsigned char *, ecx) + (4), (uint32_t)(t3));
-            t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-            xi_st32(XI_PTR(unsigned char *, ecx) + (8), (uint32_t)(t4));
-            t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (12));
-            xi_st32(XI_PTR(unsigned char *, ecx) + (12), (uint32_t)(t5));
-            t6 = xi_ld32(XI_PTR(unsigned char *, eax) + (16));
-            xi_st32(XI_PTR(unsigned char *, ecx) + (16), (uint32_t)(t6));
-            t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
-            xi_st32(XI_PTR(unsigned char *, ecx) + (20), (uint32_t)(t7));
+            t2 = xi_ld32(XI_PTR(unsigned char *, eax - 4u));
+            xi_st32(XI_PTR(unsigned char *, ecx - 4u), (uint32_t)(t2));
+            xi_st32(XI_PTR(unsigned char *, ecx), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax))));
+            t3 = xi_ld32(XI_PTR(unsigned char *, eax + 4u));
+            xi_st32(XI_PTR(unsigned char *, ecx + 4u), (uint32_t)(t3));
+            t4 = xi_ld32(XI_PTR(unsigned char *, eax + 8u));
+            xi_st32(XI_PTR(unsigned char *, ecx + 8u), (uint32_t)(t4));
+            t5 = xi_ld32(XI_PTR(unsigned char *, eax + 0xcu));
+            xi_st32(XI_PTR(unsigned char *, ecx + 0xcu), (uint32_t)(t5));
+            t6 = xi_ld32(XI_PTR(unsigned char *, eax + 0x10u));
+            xi_st32(XI_PTR(unsigned char *, ecx + 0x10u), (uint32_t)(t6));
+            t7 = xi_ld32(XI_PTR(unsigned char *, eax + 0x14u));
+            xi_st32(XI_PTR(unsigned char *, ecx + 0x14u), (uint32_t)(t7));
             if (edx != 1u)
             {
                 eax = eax + 0x1eu;
@@ -71,8 +70,7 @@ L_1003478d: ;
     }
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t8 = (KzFQuat_fn_10032a70(), 0u);
+    t8 = KzFQuat_fn_10032a70();
     t9 = (*out_edx);
     *out_edx = t9;
     return t8;

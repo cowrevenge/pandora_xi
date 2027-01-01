@@ -1,25 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fee20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fee20 */
+#define XI_TYPED
 #include "item_info_format_imbue_puzzle_line_shared_step_a_inner_step_inner_step_100fee20.h"
 
-uint32_t item_info_format_imbue_puzzle_line_shared_step_a_inner_step_inner_step(uint32_t arg1, uint32_t arg2)
+uintptr_t item_info_format_imbue_puzzle_line_shared_step_a_inner_step_inner_step(uintptr_t arg1, uint8_t *arg2, uintptr_t in_ecx)
 {
-(void)arg1;
-
-    uint32_t eax = arg2;
-
-    if (eax == 0u)
+    uintptr_t eax;
+    uint32_t ecx;
+    if (arg2 == 0)
     {
-        return 0u;
+        goto L_100fee33;
     }
-
-    uint32_t cl = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-
-    if (cl == 0u || cl == 2u)
+    if ((*arg2) == 0u)
     {
-        return eax;
+        eax = (uintptr_t)arg2;
+        goto L_100fee35;
     }
-
-    return 0u;
+    ecx = ((uint32_t)in_ecx & 0xffffff00u) | (*arg2);
+    if (((uint8_t)ecx) == 2u)
+    {
+        eax = (uintptr_t)arg2;
+        goto L_100fee35;
+    }
+L_100fee33:;
+    eax = 0u;
+L_100fee35:;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_info_format_imbue_puzzle_line_shared_step_a_inner_step_inner_step(a0, a1, a2) ((uint32_t)(uintptr_t)item_info_format_imbue_puzzle_line_shared_step_a_inner_step_inner_step((uintptr_t)(uintptr_t)(a0), (uint8_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

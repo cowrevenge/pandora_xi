@@ -30,18 +30,18 @@ uint32_t sqmdIOWriteShadowFlags(struct o_1028cf60_0 *arg1, uintptr_t arg2, uintp
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_114 (*(uintptr_t *)(uintptr_t)(xi_my + (-276)))
-#define l_110 (*(uintptr_t *)(uintptr_t)(xi_my + (-272)))
-#define l_10c (*(uintptr_t *)(uintptr_t)(xi_my + (-268)))
-#define l_108 (*(uintptr_t *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(uintptr_t *)(uintptr_t)(xi_my + (-260)))
+#define l_114 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-276)))
+#define l_110 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-272)))
+#define l_10c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-268)))
+#define l_108 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-264)))
+#define l_104 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-256)))
 #else
-    uintptr_t l_114;
-    uintptr_t l_110;
-    uintptr_t l_10c;
-    uintptr_t l_108;
-    uintptr_t l_104;
+    struct o_10010020_4 l_114;
+    struct o_10010020_4 l_110;
+    struct o_10010020_4 l_10c;
+    struct o_10010020_4 l_108;
+    struct o_10010020_4 l_104;
     struct x_menu_conf1 l_100;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -58,34 +58,34 @@ uint32_t sqmdIOWriteShadowFlags(struct o_1028cf60_0 *arg1, uintptr_t arg2, uintp
     uint32_t sf;
     uintptr_t t1;
     uint32_t zf;
-    l_104 = in_esi;
-    l_108 = in_edi;
-    l_10c = (uintptr_t)(&g_103d3c84);
-    l_110 = (uintptr_t)(&g_1034f7e0);
-    l_114 = (uintptr_t)(&l_100);
+    l_104.f_0 = in_esi;
+    l_108.f_0 = in_edi;
+    l_10c.f_0 = (uintptr_t)(&g_103d3c84);
+    l_110.f_0 = (uintptr_t)(&g_1034f7e0);
+    l_114.f_0 = (uintptr_t)(&l_100);
     ((uint32_t)fn_10312031(-280, 0x0u, (*out_ecx), (uintptr_t)(&l_100), (uintptr_t)(&g_1034f7e0), in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)(&l_100), (uintptr_t)(&g_1034f7e0)));
     if ((arg1->f_54->a_0[(int32_t)((uint32_t)arg3)].f_0_1 & 0x40u) != 0u)
     {
         ecx = (uintptr_t)arg1->f_54;
-        l_10c = (uintptr_t)(&l_100);
-        l_110 = (uintptr_t)(&g_103ba2d4);
-        l_114 = (uintptr_t)(&l_100);
+        l_10c.f_0 = (uintptr_t)(&l_100);
+        l_110.f_0 = (uintptr_t)(&g_103ba2d4);
+        l_114.f_0 = (uintptr_t)(&l_100);
         ((uint32_t)fn_10312031(-280, 0x0u, (*out_ecx), (uintptr_t)(&l_100), (uintptr_t)(&g_103ba2d4), in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)(&l_100), (uintptr_t)(&g_103ba2d4)));
     }
     if (((int8_t)arg1->f_54->a_0[(int32_t)((uint32_t)arg3)].f_0_1) < 0)
     {
         ecx = (uintptr_t)arg1->f_54;
-        l_10c = (uintptr_t)(&l_100);
-        l_110 = (uintptr_t)(&g_103ba2c8);
-        l_114 = (uintptr_t)(&l_100);
+        l_10c.f_0 = (uintptr_t)(&l_100);
+        l_110.f_0 = (uintptr_t)(&g_103ba2c8);
+        l_114.f_0 = (uintptr_t)(&l_100);
         ((uint32_t)fn_10312031(-280, 0x0u, (*out_ecx), (uintptr_t)(&l_100), (uintptr_t)(&g_103ba2c8), in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)(&l_100), (uintptr_t)(&g_103ba2c8)));
     }
     if (((arg1->f_54->a_0[(int32_t)((uint32_t)arg3)].f_0_4 >> 8u) & 8u) != 0u)
     {
         ecx = (uintptr_t)arg1->f_54;
-        l_10c = (uintptr_t)(&l_100);
-        l_110 = (uintptr_t)(&g_103ba2bc);
-        l_114 = (uintptr_t)(&l_100);
+        l_10c.f_0 = (uintptr_t)(&l_100);
+        l_110.f_0 = (uintptr_t)(&g_103ba2bc);
+        l_114.f_0 = (uintptr_t)(&l_100);
         ((uint32_t)fn_10312031(-280, 0x0u, (*out_ecx), (uintptr_t)(&l_100), (uintptr_t)(&g_103ba2bc), in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)(&l_100), (uintptr_t)(&g_103ba2bc)));
     }
     if (((arg1->f_54->a_0[(int32_t)((uint32_t)arg3)].f_0_4 >> 8u) & 0x20u) == 0u)
@@ -95,9 +95,9 @@ uint32_t sqmdIOWriteShadowFlags(struct o_1028cf60_0 *arg1, uintptr_t arg2, uintp
     else
     {
         ecx = (uintptr_t)arg1->f_54;
-        l_10c = (uintptr_t)(&l_100);
-        l_110 = (uintptr_t)(&g_103ba2b0);
-        l_114 = (uintptr_t)(&l_100);
+        l_10c.f_0 = (uintptr_t)(&l_100);
+        l_110.f_0 = (uintptr_t)(&g_103ba2b0);
+        l_114.f_0 = (uintptr_t)(&l_100);
         *out_ecx = ecx;
         ((uint32_t)fn_10312031(-280, 0x0u, (*out_ecx), (uintptr_t)(&l_100), (uintptr_t)(&g_103ba2b0), in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)(&l_100), (uintptr_t)(&g_103ba2b0)));
         t1 = (*out_ecx);
@@ -134,9 +134,9 @@ uint32_t sqmdIOWriteShadowFlags(struct o_1028cf60_0 *arg1, uintptr_t arg2, uintp
     }
     if (((~((uint32_t)ecx)) - 1u) > 2u)
     {
-        l_104 = (uintptr_t)(&l_100);
-        l_108 = (uintptr_t)(&g_103ba2a8);
-        l_10c = arg2;
+        l_104.f_0 = (uintptr_t)(&l_100);
+        l_108.f_0 = (uintptr_t)(&g_103ba2a8);
+        l_10c.f_0 = arg2;
         ((uint32_t)fn_10314d95(-272, (*out_ecx), arg2, (uintptr_t)(&g_103ba2a8), 0u, edi, 0u, in_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edx, arg2, (uintptr_t)(&g_103ba2a8)));
     }
     return eax;

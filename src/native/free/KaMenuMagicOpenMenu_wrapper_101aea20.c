@@ -6,7 +6,7 @@
 void KaMenuMagicOpenMenu_wrapper(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    ((XI_AT(-16) KaMenuMagicOpenMenu(0u, 1u, 256u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u)), 0u);
+    ((XI_AT(-16) KaMenuMagicOpenMenu(0u, 1u, 256u, 0u, 0u, 0u, (*out_edx), 0u, 0u)), 0u);
     *out_eax = 1;
     return;
 }

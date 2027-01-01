@@ -3,7 +3,7 @@
 #include "item_clear_block_switch_routine_100ec860.h"
 #include "send_clear_block_small_100ed430.h"
 
-uint32_t item_clear_block_switch_routine(void *self, struct o_10038e10_v579 *arg3, uint32_t in_df, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t item_clear_block_switch_routine(void *self, struct o_10038e10_v580 *arg3, uint32_t in_df, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
@@ -79,7 +79,7 @@ L_100ec8af:;
     ecx = 0x14u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -117,4 +117,4 @@ L_100ec94b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_clear_block_switch_routine(a0, a1, a2, a3, a4, a5, a6) item_clear_block_switch_routine((void *)(uintptr_t)(a0), (struct o_10038e10_v579 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define item_clear_block_switch_routine(a0, a1, a2, a3, a4, a5, a6) item_clear_block_switch_routine((void *)(uintptr_t)(a0), (struct o_10038e10_v580 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

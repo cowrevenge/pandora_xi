@@ -2,15 +2,14 @@
 #define XI_TYPED
 #include "CBasePin_NonDelegatingAddRef_10262640.h"
 
-void CBasePin_NonDelegatingAddRef(uint32_t in_edx, uintptr_t arg_0x4)
+uintptr_t CBasePin_NonDelegatingAddRef(uint32_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
     uintptr_t t1;
-    t1 = ((struct o_100446a0_v227 *)arg_0x4)->f_28 + 0xcu;
+    t1 = ((struct o_100446a0_v233 *)arg_0x4)->f_28 + 0xcu;
     arg_0x4 = t1;
-    (void)XI_CALL_AT(0, (uintptr_t)(*((struct o_1000be50_v51 **)t1))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)(*((struct o_1000be50_v51 **)t1)), (uintptr_t)in_edx);
-    return;
+    return XI_CALL_AT(0, (uintptr_t)(*((struct o_1000be50_v51 **)t1))->f_4, 0x17u, (uintptr_t)t1, (uintptr_t)(*((struct o_1000be50_v51 **)t1)), (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_NonDelegatingAddRef(a0, a1, a2) (XI_SP(a1) CBasePin_NonDelegatingAddRef((a0), (uintptr_t)(uintptr_t)(a2)))
+#define CBasePin_NonDelegatingAddRef(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) CBasePin_NonDelegatingAddRef((a0), (uintptr_t)(uintptr_t)(a2))))

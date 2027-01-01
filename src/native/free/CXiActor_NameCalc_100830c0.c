@@ -28,10 +28,10 @@ uint32_t CXiActor_NameCalc(struct o_100830c0_0 *self, struct o_100830c0_1 *arg4,
     uintptr_t pnx_callee_esi = 0u;
     double d15;
     uintptr_t eax;
-    uintptr_t ecx;
+    uint32_t ecx;
     uintptr_t edx = (*out_edx);
     uintptr_t esi;
-    float *t1;
+    struct o_10014390_v713 *t1;
     uintptr_t t10;
     uint32_t t11;
     uintptr_t t12;
@@ -47,8 +47,8 @@ uint32_t CXiActor_NameCalc(struct o_100830c0_0 *self, struct o_100830c0_1 *arg4,
     struct o_100830c0_t3 *t7;
     uintptr_t t8;
     uintptr_t t9;
-    t1 = ((float *)arg_0xc);
-    *(uint32_t *)&(*t1) = 0x3f800000u;
+    t1 = ((struct o_10014390_v713 *)arg_0xc);
+    *(uint32_t *)&t1->f_0 = 0x3f800000u;
     t2 = ((uint32_t)XiActor_XiActor_calc_name_screen_pos(-36, 0x0u, arg1, (uintptr_t)arg2, edx, (uint32_t)esi, in_fswx, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi));
     if (((uint8_t)t2) != 0u)
     {
@@ -58,7 +58,7 @@ uint32_t CXiActor_NameCalc(struct o_100830c0_0 *self, struct o_100830c0_1 *arg4,
     eax = t2;
     return (uint32_t)eax;
 L_100830f0:;
-    if ((uint32_t)arg2->f_8 <= g_103581d8)
+    if (arg2->f_8 <= g_103581d8)
     {
         eax = g_103581d8;
         ecx = arg2->f_8;
@@ -67,15 +67,15 @@ L_100830f0:;
     eax = g_103581d8;
     return ((uint32_t)eax) & 0xffffff00u;
 L_10083108:;
-    if ((uint32_t)ecx >= g_103581d4)
+    if (ecx >= g_103581d4)
     {
         edx = g_103581d4;
-        *((float *)esi) = (float)((float)xi_fr(pnx_fcw, ((double)((int64_t)cow_i64(((uint32_t)eax) - (uint32_t)ecx, 0u))) / ((double)((int32_t)(((uint32_t)eax) - ((uint32_t)edx))))));
+        ((struct o_10014390_v713 *)esi)->f_0 = (float)((float)xi_fr(pnx_fcw, ((double)((int64_t)cow_i64(((uint32_t)eax) - ecx, 0u))) / ((double)((int32_t)(((uint32_t)eax) - ((uint32_t)edx))))));
         eax = ((uint32_t)eax) - ((uint32_t)edx);
     }
     else
     {
-        *(uint32_t *)&(*((float *)esi)) = 0x3f800000u;
+        *(uint32_t *)&((struct o_10014390_v713 *)esi)->f_0 = 0x3f800000u;
     }
     *out_eax = (uint32_t)eax;
     *out_edx = (uintptr_t)self->f_0;
@@ -95,7 +95,7 @@ L_10083108:;
     }
     return (uint32_t)eax & 0xffffff00u;
 L_1008315e:;
-    t6 = self->a_34_4[17];
+    t6 = self->a_44[3].f_4;
     arg4->f_0_4 = t6;
     if (((struct o_10014cf0_v5 *)g_104568fc)->f_9_1 == 0u)
     {
@@ -112,11 +112,11 @@ L_1008315e:;
         else
         {
             edx = t9;
-            t10 = (uint32_t)self->a_34_4[17] & 0xffffff00u;
+            t10 = (uint32_t)self->a_44[3].f_4 & 0xffffff00u;
             arg4->f_0_4 = t10;
         }
     }
-    if ((self->f_88_1 & 4u) != 0u)
+    if ((self->f_88 & 4u) != 0u)
     {
         t11 = arg4->f_3_1;
         t12 = (app_get_frame_count(out_eax), (*out_eax));

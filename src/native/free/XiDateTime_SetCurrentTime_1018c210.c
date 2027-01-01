@@ -13,19 +13,70 @@
 void XiDateTime_SetCurrentTime(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = XiDateTime_GetHour(XI_CAST(unsigned char *, (*out_ecx)));
-      *out_eax = (Time_FromHours(XI_CAST(unsigned char *, 275106588u), uVar1, (pnx_esp - 0x8u)), 0u);
-      uVar1 = XiDateTime_GetMinute(XI_CAST(unsigned char *, ((uint32_t)(pnx_sp0_src + (uint32_t)(4)))));
-      *out_eax = (XiDateTime_SetMinute(XI_CAST(unsigned char *, 275106588u), uVar1, (pnx_esp - 0x8u)), 0u);
-      uVar1 = XiDateTime_GetSecond(XI_CAST(unsigned char *, ((uint32_t)(pnx_sp0_src + (uint32_t)(4)))));
-      *out_eax = XiDateTime_XiDateTime_split_real_time(XI_CAST(struct XiDateTime *, 275106588u), uVar1, uVar1, out_edx);
-      uVar1 = XiDateTime_GetFrame(XI_CAST(unsigned char *, ((uint32_t)(pnx_sp0_src + (uint32_t)(4)))));
-      *out_eax = XiDateTime_fn_1018be80(XI_CAST(struct XiDateTime *, 275106588u), uVar1, uVar1, out_edx);
-      return;
-/* COW_LIFTED END */
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+
+    *out_edx = in_edx;
+    t1 = XiDateTime_GetHour(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(eax));
+    *out_eax = eax;
+    *out_edx = edx;
+    t3 = Time_FromHours(XI_CAST(unsigned char *, 0x1065cb1cu), eax, (pnx_sp0_src - 0x8u));
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    *out_eax = eax;
+    *out_edx = edx;
+    t5 = XiDateTime_GetMinute(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    t6 = (*out_edx);
+    eax = t5;
+    edx = t6;
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(eax));
+    *out_eax = eax;
+    *out_edx = edx;
+    t7 = XiDateTime_SetMinute(XI_CAST(unsigned char *, 0x1065cb1cu), eax, (pnx_sp0_src - 0x8u));
+    t8 = (*out_edx);
+    eax = t7;
+    edx = t8;
+    *out_eax = eax;
+    *out_edx = edx;
+    t9 = XiDateTime_GetSecond(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    t10 = (*out_edx);
+    eax = t9;
+    edx = t10;
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(eax));
+    *out_eax = eax;
+    *out_edx = edx;
+    t11 = XiDateTime_XiDateTime_split_real_time(XI_CAST(struct XiDateTime *, 0x1065cb1cu), (pnx_sp0_src - 0x8u), eax, out_edx);
+    t12 = (*out_edx);
+    eax = t11;
+    edx = t12;
+    *out_eax = eax;
+    *out_edx = edx;
+    t13 = XiDateTime_GetFrame(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    t14 = (*out_edx);
+    eax = t13;
+    edx = t14;
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(eax));
+    XiDateTime_fn_1018be80(XI_CAST(struct XiDateTime *, 0x1065cb1cu), (pnx_sp0_src - 0x8u), eax, out_edx);
+    return;
 }

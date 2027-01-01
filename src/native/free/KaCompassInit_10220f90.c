@@ -1,26 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10220f90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10220f90 */
+#define XI_TYPED
 #include "KaCompassInit_10220f90.h"
 
-uint32_t KaCompassInit(unsigned char *self)
+struct o_1003f440_13 *KaCompassInit(struct o_10220f90_0 *self)
 {
-uint32_t eax;
-    uint32_t edx;
-
-    if (xi_ld32(self + (0)) != 0u)
+    uintptr_t eax;
+    struct o_1003f440_13 ***edx;
+    if (self->f_0 != 0)
     {
-        edx = xi_ld32(self + (0));
+        edx = self->f_0;
         goto L_10220f99;
     }
-    return 0u;
-L_10220f99: ;
-    if ((int32_t)xi_ld32(self + (8)) >= 0)
+    return 0;
+L_10220f99:;
+    if (((int32_t)self->f_8) >= 0)
     {
-        eax = xi_ld32(self + (8));
+        eax = self->f_8;
         goto L_10220fa3;
     }
-    return 0u;
-L_10220fa3: ;
-    return xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edx) + (0)) + xi_ld32(XI_PTR(unsigned char *, eax * 8u + xi_ld32(self + (4)))) * 4u));
-    return eax;
+    return 0;
+L_10220fa3:;
+    return (*edx)[(int32_t)(self->f_4->a_0[(int32_t)((uint32_t)eax)].f_0)];
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaCompassInit(a0) ((uint32_t)(uintptr_t)KaCompassInit((struct o_10220f90_0 *)(uintptr_t)(a0)))

@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsTextInput_reset_draw_colors(void);
+uintptr_t FsTextInput_reset_draw_colors(void);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define FsTextInput_reset_draw_colors() ((uint32_t)(uintptr_t)FsTextInput_reset_draw_colors())
+#endif

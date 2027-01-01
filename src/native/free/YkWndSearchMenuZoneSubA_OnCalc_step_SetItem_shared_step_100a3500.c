@@ -4,7 +4,7 @@
 
 uint32_t YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(uint32_t arg1)
 {
-uint32_t eax;
+    uint32_t eax;
 
     if ((int32_t)(arg1 * 0x24u) < 0)
     {
@@ -42,6 +42,5 @@ uint32_t eax;
             }
         }
     }
-    return eax;
     return eax;
 }

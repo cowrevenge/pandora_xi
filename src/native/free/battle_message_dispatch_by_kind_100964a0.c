@@ -5,10 +5,10 @@
 uintptr_t battle_message_dispatch_by_kind(uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
+    uint32_t eax;
     uintptr_t t1;
     uintptr_t t2;
-    if (g_1032d600[(int32_t)arg1] == 0)
+    if (g_1032d600[(int32_t)arg1] == 0u)
     {
         goto L_100964bf;
     }

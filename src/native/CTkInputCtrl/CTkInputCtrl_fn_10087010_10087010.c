@@ -4,13 +4,16 @@
 
 uintptr_t CTkInputCtrl_fn_10087010(void)
 {
-    uintptr_t v = g_104859e4;
-    if (v != 0)
+    uintptr_t eax;
+    if (g_104859e4 == 0)
     {
-        return (uint32_t)v & 0xFFFFFF00u;
+        eax = g_104859e4;
+        goto L_1008701c;
     }
-    return ((*((uint8_t *)((unsigned char *)&g_10482f40.f_0_4 + 3))) != 0u) ? 1u : 0u;
-    return 0u;
+    eax = g_104859e4;
+    return (uint32_t)eax & 0xffffff00u;
+L_1008701c:;
+    return ((uint32_t)eax & 0xffffff00u) | ((*((uint8_t *)((unsigned char *)&g_10482f40.f_0_4 + 3))) != 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

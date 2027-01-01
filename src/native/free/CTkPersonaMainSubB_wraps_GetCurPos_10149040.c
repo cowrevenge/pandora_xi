@@ -3,21 +3,29 @@
 #include "CTkPersonaMainSubB_wraps_GetCurPos_10149040.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-void CTkPersonaMainSubB_wraps_GetCurPos(struct o_10149040_0 *param_1, uintptr_t param_2, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CTkPersonaMainSubB_wraps_GetCurPos(struct o_10149040_0 *param_1, uintptr_t param_2, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    uint8_t uVar1;
-    char cVar2;
-    param_1->f_50 = (uint8_t)((char)param_2);
-    uVar1 = 1;
-    if (param_2 == 0)
+    uintptr_t reg_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t eax;
+    uint32_t t1;
+    param_1->f_50 = (uint8_t)((uint8_t)param_2);
+    if (param_2 != 0)
     {
-        uVar1 = (uint32_t)((uintptr_t)param_1->f_54);
+        eax = 1u;
     }
-    param_1->f_53 = (uint8_t)uVar1;
-    cVar2 = YkWndList_GetCurPos((struct o_101f7100_0 *)(*out_ecx), param_2, (*out_ecx), (*out_edx), &pnx_callee_ecx);
-    param_1->f_54 = (uint8_t)(cVar2 + '\x01');
-    return;
+    else
+    {
+        eax = (uint32_t)((int8_t)param_1->f_54);
+    }
+    param_1->f_53 = (uint8_t)((uint8_t)eax);
+    reg_eax = eax;
+    t1 = (uint32_t)YkWndList_GetCurPos((struct o_101f7100_0 *)param_1, reg_eax, (uintptr_t)param_1, (*out_edx), out_ecx);
+    eax = t1;
+    param_1->f_54 = (uint8_t)((uint8_t)(((uint8_t)eax) + 1u));
+    reg_esi = in_esi;
+    return (eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) + 1u));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -1,15 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10271d90 */
 #define XI_TYPED
 #include "StAvatar_SelectEntry_10271d90.h"
+#include "StAvatar_StoreEntry_10271d20.h"
 #include "StAvatar_StoreParams_10271cc0.h"
 
-/* not converted yet: StAvatar_StoreEntry */
-#ifdef XI_JUDGE32
-#include "StAvatar_StoreEntry_10271d20.h"
-#define StAvatar_StoreEntry() (StAvatar_StoreEntry)()
-#else
-extern void StAvatar_StoreEntry(void);
-#endif
 void StAvatar_SelectEntry(uintptr_t arg1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -64,8 +58,6 @@ void StAvatar_SelectEntry(uintptr_t arg1, uintptr_t *out_eax, uintptr_t *out_ecx
     g_1099b128 = arg1;
     return;
 }
-
-#undef StAvatar_StoreEntry
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define StAvatar_SelectEntry(a0, a1, a2, a3, a4) (XI_SP(a1) StAvatar_SelectEntry((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

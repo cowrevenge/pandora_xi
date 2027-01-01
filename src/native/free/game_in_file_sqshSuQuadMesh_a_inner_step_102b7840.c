@@ -4,8 +4,7 @@
 
 void game_in_file_sqshSuQuadMesh_a_inner_step(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t ebp;
+    uint32_t ebp;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -13,26 +12,27 @@ uint32_t ebp;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t2;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg4) + (0)) <= 0)
+
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg4)) <= 0)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (76));
-        loc_4 = xi_ld32(XI_PTR(unsigned char *, arg4) + (0));
+        ecx = xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x4cu));
+        loc_4 = xi_ld32(XI_PTR(unsigned char *, arg4));
         goto L_102b78aa;
     }
-    ecx = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (76));
-    edx = xi_ld32(XI_PTR(unsigned char *, arg4) + (0));
-    loc_4 = xi_ld32(XI_PTR(unsigned char *, arg4) + (0));
-    arg_0x4 = (uint32_t)(arg4 + 4u);
+    ecx = xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x4cu));
+    edx = xi_ld32(XI_PTR(unsigned char *, arg4));
+    loc_4 = xi_ld32(XI_PTR(unsigned char *, arg4));
+    arg_0x4 = arg4 + 4u;
     ebp = 0u;
     esi = arg4 + 4u;
 L_102b786b: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == arg2) goto L_102b789a;
-    esi = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+    if (xi_ld32(XI_PTR(unsigned char *, esi)) == arg2) goto L_102b789a;
+    esi = xi_ld32(XI_PTR(unsigned char *, esi));
     edx = 0u;
     esi = ecx + esi * 0x28u;
     edi = xi_ld32(XI_PTR(unsigned char *, arg2 * 0x28u + ecx + xi_ld32(XI_PTR(unsigned char *, 0x103c7b60u + arg3 * 4u)) * 4u));
 L_102b7889: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == edi) goto L_102b78be;
+    if (xi_ld32(XI_PTR(unsigned char *, esi)) == edi) goto L_102b78be;
     if ((int32_t)(edx + 1u) < 4)
     {
         edx = edx + 1u;
@@ -42,7 +42,7 @@ L_102b7889: ;
     edx = loc_4;
 L_102b789a: ;
     t2 = arg_0x4 + 4u;
-    arg_0x4 = (uint32_t)(t2);
+    arg_0x4 = t2;
     if ((int32_t)(ebp + 1u) < (int32_t)edx)
     {
         ebp = ebp + 1u;

@@ -17,26 +17,43 @@ extern uintptr_t free_isctype_10315180(uint32_t, uintptr_t, uintptr_t, uintptr_t
 uintptr_t scanf_is_digit(void *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_8;
+    struct o_10010020_4 l_4;
+#endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uint32_t eax;
-    uintptr_t edx = in_edx;
-    uintptr_t esi = in_esi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
     if (((int32_t)g_103d023c) <= 1)
     {
-        eax = g_103d0030->a_0[(int32_t)((uint32_t)arg1)].f_0_1 & 4u;
+        eax = ((struct o_1032435e_v185 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_1 & 4u;
         edx = in_edx;
     }
     else
     {
         *out_edx = in_edx;
-        t1 = ((uint32_t)free_isctype_10315180(-16, 0x0u, (uintptr_t)self, arg1, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1));
+        {
+            l_8.f_0 = 4u;
+            l_4.f_0 = in_esi;
+            pnx_callee_eax = reg_eax;
+            t1 = ((uint32_t)free_isctype_10315180(-16, 0x0u, (uintptr_t)self, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1));
+        }
         t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;
@@ -51,10 +68,11 @@ uintptr_t scanf_is_digit(void *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t
     }
     *out_edx = edx;
     return esi;
-    return eax;
 }
 
 #undef free_isctype_10315180
+#undef l_4
+#undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define scanf_is_digit(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a7) scanf_is_digit((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8))))

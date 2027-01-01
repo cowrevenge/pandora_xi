@@ -4,10 +4,10 @@
 
 void FDtObject_ctor(struct o_10112550_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = (uint32_t)(*out_ecx);
+    *out_eax = (*out_ecx);
     *out_ecx = param_2;
-    param_1->a_0[1].a_0[0].f_0 = param_2;
-    param_1->a_0[0].a_0[0].f_0 = (uintptr_t)c_10332f40;
+    param_1->f_4 = param_2;
+    param_1->f_0 = (uintptr_t)c_10332f40;
     return;
 }
 

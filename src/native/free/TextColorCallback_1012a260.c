@@ -5,7 +5,7 @@
 
 uint32_t TextColorCallback(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_ecx, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -41,5 +41,4 @@ L_1012a289: ;
     }
     *out_edx = edx;
     return 1u;
-    return eax;
 }

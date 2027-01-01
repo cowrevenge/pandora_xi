@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "item_parse_augments_inner_step_a_10100fa0.h"
 
-void item_parse_augments_inner_step_a(uint32_t pnx_entry, struct o_10100fa0_1 *arg1, struct o_10100fa0_2 *arg2, uint32_t in_df, struct o_10004f10_18 *in_eax, uint32_t in_ebx, struct o_10040220_v615 *in_ecx, uint32_t in_edi, uint32_t machine_ebx, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
+void item_parse_augments_inner_step_a(uint32_t pnx_entry, struct o_10100fa0_1 *arg1, struct o_10100fa0_2 *arg2, uint32_t in_df, struct o_10004f10_18 *in_eax, uint32_t in_ebx, struct o_10040220_v620 *in_ecx, uintptr_t in_edi, uint32_t machine_ebx, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
     uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
@@ -29,44 +29,44 @@ void item_parse_augments_inner_step_a(uint32_t pnx_entry, struct o_10100fa0_1 *a
             ecx = (uintptr_t)in_ecx;
             in_ebx = machine_ebx;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10100fbe;
         case 2:
             eax = (uintptr_t)in_eax;
             ecx = (uintptr_t)in_ecx;
             in_ebx = machine_ebx;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10100fc9;
         case 3:
             eax = (uintptr_t)in_eax;
             ecx = (uintptr_t)in_ecx;
             ebx = machine_ebx;
             edi = in_edi;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10100fd4;
         case 4:
             eax = (uintptr_t)in_eax;
             ecx = (uintptr_t)in_ecx;
             ebx = machine_ebx;
             edi = in_edi;
-            in_ebx = l_c;
-            *out_ebx = l_c;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_ebx = l_c.f_0;
+            *out_ebx = l_c.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10100ff5;
         case 5:
             eax = (uintptr_t)in_eax;
             ecx = (uintptr_t)in_ecx;
             in_ebx = machine_ebx;
             edi = in_edi;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10101063;
         default:
             break;
@@ -77,7 +77,7 @@ E_10100fa0:;
     ecx = 0xfu;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -97,12 +97,12 @@ E_10100fa0:;
             ((struct o_10100fa0_v33 *)ecx)->f_0 = t1;
             t2 = ((*((uint16_t *)eax)) >> 0xbu) & 0xfu;
             ((struct o_10100fa0_v33 *)ecx)->f_4 = t2;
-            if (((uint32_t)edi) != 1u)
+            if (edi != 1u)
             {
                 eax = (uintptr_t)(((uint16_t *)eax) + (1));
                 ecx = (uintptr_t)((((struct o_10100fa0_v33 *)ecx) + (1)));
                 ebx = t2;
-                edi = ((uint32_t)edi) - 1u;
+                edi = (uint32_t)edi - 1u;
                 goto L_10100fd4;
             }
             eax = (uintptr_t)(((uint16_t *)eax) + (1));
@@ -133,4 +133,4 @@ E_10101063:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_parse_augments_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) item_parse_augments_inner_step_a(((a0) == 0x10100fbeu ? 1u : (a0) == 0x10100fc9u ? 2u : (a0) == 0x10100fd4u ? 3u : (a0) == 0x10100ff5u ? 4u : (a0) == 0x10101063u ? 5u : 0u), (struct o_10100fa0_1 *)(uintptr_t)(a1), (struct o_10100fa0_2 *)(uintptr_t)(a2), (a3), (struct o_10004f10_18 *)(uintptr_t)(a4), (a5), (struct o_10040220_v615 *)(uintptr_t)(a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))
+#define item_parse_augments_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) item_parse_augments_inner_step_a(((a0) == 0x10100fbeu ? 1u : (a0) == 0x10100fc9u ? 2u : (a0) == 0x10100fd4u ? 3u : (a0) == 0x10100ff5u ? 4u : (a0) == 0x10101063u ? 5u : 0u), (struct o_10100fa0_1 *)(uintptr_t)(a1), (struct o_10100fa0_2 *)(uintptr_t)(a2), (a3), (struct o_10004f10_18 *)(uintptr_t)(a4), (a5), (struct o_10040220_v620 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))

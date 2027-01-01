@@ -4,13 +4,16 @@
 
 uint32_t gcZoneProc_inner_step()
 {
-const uint32_t v = (XI_GLOBAL(uint32_t, 0x104DFD98u));
+    uint32_t eax;
 
-    if (v == 0u)
+    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
     {
-        xi_st8(XI_PTR(unsigned char *, 0x2CF53u) + (0), (uint8_t)(0u));
+        eax = ((XI_GLOBAL(uint32_t, 0x104dfd98u)) & 0xffffff00u) | 1u;
     }
-
-    return (v & 0xFFFFFF00u) | 1u;
-    return 0u;
+    else
+    {
+        eax = ((XI_GLOBAL(uint32_t, 0x104dfd98u)) & 0xffffff00u) | 1u;
+        xi_st8(XI_PTR(unsigned char *, 0x2cf53u), (uint8_t)(0u));
+    }
+    return eax;
 }

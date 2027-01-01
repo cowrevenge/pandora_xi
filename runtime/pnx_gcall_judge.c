@@ -24,6 +24,7 @@
 #include "cow_call.h"
 
 Guest *pnx_gcall_guest;
+extern int pnx_direct;   /* the harness (tools/pnx_answers.py) */
 
 #define PNX_GCALL_GAP 0x100u
 #define PNX_GCALL_MAXARGS 64u
@@ -87,6 +88,8 @@ static uint32_t pnx_gcall_core(int have_esp, uint32_t esp, uint32_t target, uint
             }
             if (pnx_gcall_gap_used)
                 g->esp = (esp0 - PNX_GCALL_GAP) & ~3u;
+            if (!(mask & 16u))
+                pnx_direct = 1;   /* a call to a fixed address: side A makes it through cow_stub_call */
             (void)cow_bridge_indirect(g, rt, 0u, n, args, g->ecx, g->edx, g->eax, 0u);
         }
         g->esp = esp0;

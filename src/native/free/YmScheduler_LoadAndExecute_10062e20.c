@@ -1,31 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10062e20 */
 #define XI_TYPED
 #include "YmScheduler_LoadAndExecute_10062e20.h"
-
-/* not converted yet: Scheduler_Execute */
-#ifdef XI_JUDGE32
 #include "Scheduler_Execute_10056c70.h"
-#ifdef XI_STACK
-#define Scheduler_Execute(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(Scheduler_Execute)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define Scheduler_Execute(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(Scheduler_Execute)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t Scheduler_Execute(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define Scheduler_Execute(sp, ...) (Scheduler_Execute)(__VA_ARGS__)
-#endif
-/* not converted yet: SqsSePlay */
-#ifdef XI_JUDGE32
 #include "SqsSePlay_10072290.h"
-#ifdef XI_STACK
-#define SqsSePlay(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(SqsSePlay)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define SqsSePlay(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(SqsSePlay)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t SqsSePlay(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define SqsSePlay(sp, ...) (SqsSePlay)(__VA_ARGS__)
-#endif
+
 /* not converted yet: YmResourceFile_ReferenceLoad */
 #ifdef XI_JUDGE32
 #include "YmResourceFile_ReferenceLoad_100731b0.h"
@@ -42,18 +20,18 @@ uintptr_t YmScheduler_LoadAndExecute(uintptr_t arg4, uintptr_t arg5, uintptr_t a
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
-#define a_4 ((uintptr_t *)(uintptr_t)(xi_my + (4)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define a_4 (*(struct o_10062e20_v20 *)(uintptr_t)(xi_my + (4)))
 #else
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
-    uintptr_t a_4[32];
-    a_4[0] = arg1;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
+    struct o_10062e20_v20 a_4;
+    a_4.f_0 = arg1;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -61,44 +39,42 @@ uintptr_t YmScheduler_LoadAndExecute(uintptr_t arg4, uintptr_t arg5, uintptr_t a
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t *t1;
+    struct o_10062e20_v20 *t1;
     uintptr_t t2;
-    struct o_10062e20_t3 *t3;
-    uintptr_t *t4;
+    uintptr_t t3;
+    struct o_10062e20_v20 *t4;
     uintptr_t t5;
     uintptr_t t6;
-    l_4 = arg1;
-    l_8 = (uintptr_t)(a_4);
+    l_4.f_0 = arg1;
+    l_8.f_0 = (uintptr_t)(&a_4);
     *out_eax = arg1;
-    t1 = ((uintptr_t *)YmResourceFile_ReferenceLoad(-12, 0x0u, g_1047d128, (uintptr_t)(a_4), arg1, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(a_4), arg1));
-    l_4 = arg2;
-    l_8 = 7u;
-    t2 = t1[0];
-    ((struct o_10062e20_2 *)t2)->f_0->f_1a = (uint8_t)(((struct o_10062e20_2 *)t2)->f_0->f_1a | 0x10u);
-    l_c = (uintptr_t)(a_4);
-    *out_eax = (uintptr_t)((struct o_10062e20_2 *)t2)->f_0;
-    t3 = ((struct o_10062e20_2 *)t2)->f_0;
-    t4 = ((uintptr_t *)SqsSePlay(-16, (uintptr_t)t3, (uintptr_t)(a_4), 7u, arg2, 0u, 0u, 0u, 0u, out_edx));
-    if (t4[0] == 0)
+    t1 = ((struct o_10062e20_v20 *)YmResourceFile_ReferenceLoad(-12, 0x0u, (uintptr_t)g_1047d128, (uintptr_t)(&a_4), arg1, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_4), arg1));
+    l_4.f_0 = arg2;
+    l_8.f_0 = 7u;
+    t2 = t1->f_0;
+    ((struct o_100446a0_v232 *)(*((uintptr_t *)t2)))->f_1a = (uint8_t)(((struct o_100446a0_v232 *)(*((uintptr_t *)t2)))->f_1a | 0x10u);
+    l_c.f_0 = (uintptr_t)(&a_4);
+    *out_eax = *((uintptr_t *)t2);
+    t3 = *((uintptr_t *)t2);
+    t4 = ((struct o_10062e20_v20 *)(XI_AT(-16) SqsSePlay((void *)t3, (struct x_XiDateTime *)(&a_4), 7u, arg2, 0u, 0u, 0u, 0u, out_edx)));
+    if (t4->f_0 == 0)
     {
-        eax = t4[0];
+        eax = t4->f_0;
     }
     else
     {
-        eax = t4[0];
-        l_4 = 0u;
-        l_8 = arg5;
-        l_c = arg4;
-        l_10 = arg3;
-        t5 = (uintptr_t)((struct o_10062e20_2 *)eax)->f_0;
-        t6 = Scheduler_Execute(-20, t5, 0u, arg3, arg4, arg5, t5, out_eax, out_edx);
+        eax = t4->f_0;
+        l_4.f_0 = 0u;
+        l_8.f_0 = arg5;
+        l_c.f_0 = arg4;
+        l_10.f_0 = arg3;
+        t5 = *((uintptr_t *)eax);
+        t6 = (XI_AT(-20) Scheduler_Execute((struct o_10056b80_1 *)t5, 0, arg3, arg4, arg5, t5, out_eax, out_edx));
         eax = t6;
     }
     return eax;
 }
 
-#undef Scheduler_Execute
-#undef SqsSePlay
 #undef YmResourceFile_ReferenceLoad
 #undef a_4
 #undef l_10

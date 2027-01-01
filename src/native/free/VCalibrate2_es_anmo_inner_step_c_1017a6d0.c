@@ -9,7 +9,7 @@ void VCalibrate2_es_anmo_inner_step_c(struct o_1017a6d0_0 *arg1, uint32_t in_edx
     uint32_t edi;
     uint32_t edx;
     uintptr_t esi;
-    struct o_1002a380_v6 *t1;
+    struct o_1017a6d0_v9 *t1;
     uint32_t t2;
     edx = in_edx;
     esi = (uintptr_t)arg1;
@@ -20,7 +20,7 @@ L_1017a6db:;
         eax = ((struct o_1017a6d0_v2 *)esi)->f_0;
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        t1 = (VCalibrate2_es_anmo_inner_step_c_inner_step((uint32_t)eax, out_eax, out_edx), ((struct o_1002a380_v6 *)(*out_eax)));
+        t1 = (VCalibrate2_es_anmo_inner_step_c_inner_step((uint32_t)eax, out_eax, out_edx), ((struct o_1017a6d0_v9 *)(*out_eax)));
         t2 = (uint32_t)(*out_edx);
         ((struct o_1017a6d0_v2 *)esi)->f_4 = (uintptr_t)t1;
         if (t1 == 0)
@@ -31,7 +31,7 @@ L_1017a6db:;
         {
             eax = (uintptr_t)t1;
             edx = t2;
-            g_1065c4d8.a_0[(int32_t)edi] = (uint8_t)((struct o_1002a380_v6 *)eax)->f_6;
+            g_1065c4d8.a_0[(int32_t)edi] = (uint8_t)((struct o_1017a6d0_v9 *)eax)->f_6;
         }
     }
     if (((int32_t)(edi + 1u)) < 256)

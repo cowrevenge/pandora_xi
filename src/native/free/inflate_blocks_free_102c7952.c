@@ -1,19 +1,83 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c7952.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c7952 */
+#define XI_TYPED
 #include "inflate_blocks_free_102c7952.h"
+
+/* not converted yet: inflate_blocks_reset */
+#ifdef XI_JUDGE32
 #include "inflate_blocks_reset_102c70f0.h"
-
-void inflate_blocks_free(uint32_t param_1, uint32_t *param_2, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define inflate_blocks_reset(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (inflate_blocks_reset)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+#define inflate_blocks_reset(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (inflate_blocks_reset)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#endif
+#else
+extern void inflate_blocks_reset(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define inflate_blocks_reset(sp, ...) (inflate_blocks_reset)(__VA_ARGS__)
+#endif
+void inflate_blocks_free(struct o_102c7952_0 *param_1, struct o_102c7952_1 *param_2, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (inflate_blocks_reset(XI_CAST(unsigned char *, (*out_ecx)), in_edi, in_esi, 0u, in_edi, (*out_edx), in_esi, (pnx_sp0_src - 0x18u), out_eax, out_edx), (*out_eax));
-      pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_esi) + (36))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 40u)))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (40))));
-      pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_esi) + (36))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 40u)))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (36))));
-      pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_esi) + (36))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 40u)))), (uint32_t)(uintptr_t)(param_1));
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    void *in0_ecx = ((void *)(*out_ecx));
+    void *self = in0_ecx;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uint32_t edx;
+    uintptr_t t1;
+    uint32_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uintptr_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    t1 = (inflate_blocks_reset(-24, (uintptr_t)self, (uintptr_t)param_1, (uintptr_t)param_2, 0u, reg_edi, in_edx, reg_esi, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t2 = (uintptr_t)((void *)(*out_ecx));
+    t3 = (uint32_t)(*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    t4 = (uint32_t)param_1->f_28;
+    t5 = param_2->f_28;
+    *out_eax = eax;
+    *out_edx = edx;
+    t6 = XI_CALL_AT(-20, (uintptr_t)param_2->f_24, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)t4);
+    t7 = (uintptr_t)((void *)(*out_ecx));
+    t8 = (uint32_t)(*out_edx);
+    eax = t6;
+    ecx = t7;
+    edx = t8;
+    t9 = (uint32_t)param_1->f_24;
+    t10 = param_2->f_28;
+    *out_eax = eax;
+    *out_edx = edx;
+    t11 = XI_CALL_AT(-28, (uintptr_t)param_2->f_24, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t10, (uintptr_t)t9);
+    t12 = (uintptr_t)((void *)(*out_ecx));
+    t13 = (uint32_t)(*out_edx);
+    eax = t11;
+    ecx = t12;
+    edx = t13;
+    t14 = param_2->f_28;
+    XI_CALL_AT(-36, (uintptr_t)param_2->f_24, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t14, (uintptr_t)param_1);
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    {
+        *out_eax = 0u;
+        return;
+    }
 }
+
+#undef inflate_blocks_reset
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define inflate_blocks_free(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) inflate_blocks_free((struct o_102c7952_0 *)(uintptr_t)(a0), (struct o_102c7952_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

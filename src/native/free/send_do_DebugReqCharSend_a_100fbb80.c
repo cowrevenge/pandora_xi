@@ -1,10 +1,22 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fbb80 */
 #define XI_TYPED
 #include "send_do_DebugReqCharSend_a_100fbb80.h"
-#include "DebugReqCharSend_100fc830.h"
 
-uint32_t send_do_DebugReqCharSend_a(struct o_100fbb80_0 *arg1, struct o_100fbb80_1 *arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+/* not converted yet: DebugReqCharSend */
+#ifdef XI_JUDGE32
+#include "DebugReqCharSend_100fc830.h"
+#ifdef XI_STACK
+#define DebugReqCharSend(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) ((uintptr_t)(uint32_t)(DebugReqCharSend)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
+#else
+#define DebugReqCharSend(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) ((uintptr_t)(uint32_t)(DebugReqCharSend)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
+#endif
+#else
+extern uintptr_t DebugReqCharSend(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define DebugReqCharSend(sp, ...) (DebugReqCharSend)(__VA_ARGS__)
+#endif
+uint32_t send_do_DebugReqCharSend_a(struct o_100fbb80_0 *arg1, struct o_10099ae0_v284 *arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t ecx;
@@ -52,8 +64,7 @@ L_100fbbe0:;
         t1 = ((uint32_t)edx & 0xffff0000u) | ((uint8_t)edx);
         t2 = (t1 & 0xffff0000u) | ((struct o_100fbb80_v28 *)esi)->f_4;
         *out_edx = t2;
-        *out_ecx = ecx;
-        t3 = DebugReqCharSend(((void *)(*out_ecx)), t2, t1, edi, (uintptr_t)((void *)(*out_ecx)), eax, (uint32_t)edx, &pnx_callee_eax, out_ecx, out_edx);
+        t3 = ((uint32_t)DebugReqCharSend(-36, (uintptr_t)((void *)(*out_ecx)), t2, t1, edi, (uintptr_t)((void *)(*out_ecx)), eax, edx, &pnx_callee_eax, out_ecx, out_edx));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -93,5 +104,7 @@ L_100fbc10:;
     return eax;
 }
 
+#undef DebugReqCharSend
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_do_DebugReqCharSend_a(a0, a1, a2, a3, a4, a5, a6, a7) send_do_DebugReqCharSend_a((struct o_100fbb80_0 *)(uintptr_t)(a0), (struct o_100fbb80_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define send_do_DebugReqCharSend_a(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) send_do_DebugReqCharSend_a((struct o_100fbb80_0 *)(uintptr_t)(a0), (struct o_10099ae0_v284 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

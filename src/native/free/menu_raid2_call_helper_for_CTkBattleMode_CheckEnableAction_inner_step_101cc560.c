@@ -9,7 +9,7 @@ void menu_raid2_call_helper_for_CTkBattleMode_CheckEnableAction_inner_step(struc
         *out_eax = 0;
         return;
     }
-    *out_eax = g_10480af0[(int32_t)((uint32_t)param_1->f_2a0)];
+    *out_eax = g_10480af0.a_0[(int32_t)((uint32_t)param_1->f_2a0)];
     return;
 }
 

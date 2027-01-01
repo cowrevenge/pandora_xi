@@ -5,7 +5,7 @@
 uintptr_t MenuPanelsSubC_do_game_get_global_indirect_a_shared_step(struct o_1022e3a0_8 *self, uintptr_t arg1)
 {
     uintptr_t t1;
-    t1 = ((uint16_t *)self->a_0[0].f_8)[(int32_t)((uint32_t)arg1)];
+    t1 = ((struct o_10040220_v766 *)self->a_0[0].f_8)->a_0[(int32_t)((uint32_t)arg1)];
     return t1;
     return 0u;
 }

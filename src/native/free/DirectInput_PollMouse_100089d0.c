@@ -17,35 +17,38 @@ extern uintptr_t DirectInput_InstallMouse(uint32_t, uintptr_t, uintptr_t, uintpt
 void DirectInput_PollMouse(struct o_100089d0_0 *self, uintptr_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
     uint32_t edx;
-    struct o_100089d0_v3 *t1;
+    struct o_100089d0_v5 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
-    struct o_100089d0_v3 **t5;
-    struct o_100089d0_v3 *t6;
+    struct o_100089d0_v5 **t5;
+    struct o_100089d0_v5 *t6;
     uintptr_t t7;
-    struct o_100089d0_v3 **t8;
+    struct o_100089d0_v5 **t8;
     uint32_t zf;
     if (self->f_8c == 0)
     {
         goto L_10008a99;
     }
     eax = (uintptr_t)self->f_8c;
-    if (((struct o_1034f92c *)&g_1034f7e0.f_14c)->f_0_1 == 0u)
+    if (g_1034f92c == 0u)
     {
         goto L_10008a99;
     }
     self->f_a30 = 0x10u;
-    *out_eax = (uintptr_t)((struct o_100089d0_v3 **)eax);
+    *out_eax = (uintptr_t)((struct o_100089d0_v5 **)eax);
     *out_edx = in_edx;
-    t1 = *((struct o_100089d0_v3 **)eax);
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_28, 0x10u, ((uintptr_t)t1), (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)((struct o_100089d0_v3 **)eax), (uintptr_t)0x14u, (uintptr_t)(&self->p_8f0), (uintptr_t)(&self->f_a30), (uintptr_t)0u);
+    t1 = *((struct o_100089d0_v5 **)eax);
+    t2 = XI_CALL_AT(-12, (uintptr_t)t1->f_28, 0x12u, (uintptr_t)0u, (uintptr_t)t1, (uintptr_t)0u, 5u, (uintptr_t)((struct o_100089d0_v5 **)eax), (uintptr_t)0x14u, (uintptr_t)(&self->p_8f0), (uintptr_t)(&self->f_a30), (uintptr_t)0u);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     if (((int32_t)t2) > (-2147024726))
@@ -78,30 +81,34 @@ L_10008a26:;
     t5 = self->f_8c;
     *out_edx = (uintptr_t)(*t5);
     t6 = *t5;
-    XI_CALL_AT(-12, (uintptr_t)t6->f_8, 0x10u, ((uintptr_t)ecx), (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t5);
+    XI_CALL_AT(-12, (uintptr_t)t6->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)t5);
     t7 = (*out_edx);
-    ((uint32_t)DirectInput_InstallMouse(-16, 0x0u, (uintptr_t)self, in_ebx, in_esi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi));
+    {
+        pnx_callee_eax = (uintptr_t)((struct o_100089d0_v5 **)(*out_eax));
+        *out_edx = t7;
+        ((uint32_t)DirectInput_InstallMouse(-16, 0x0u, (uintptr_t)self, reg_ebx, reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi));
+    }
     self->f_a30 = 0u;
     edi = (uintptr_t)(&self->p_8f0);
     eax = 0u;
     ecx = 0x50u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
     return;
 L_10008a5c:;
     t8 = self->f_8c;
-    XI_CALL_AT(-12, (uintptr_t)(*t8)->f_1c, 0x10u, ((uintptr_t)ecx), (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t8);
+    XI_CALL_AT(-12, (uintptr_t)(*t8)->f_1c, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)t8);
     self->f_a30 = 0u;
     edi = (uintptr_t)(&self->p_8f0);
     eax = 0u;
     ecx = 0x50u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -118,7 +125,7 @@ L_10008a7f:;
     ecx = 0x50u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void ModelTranslucent_SetColorForce(uintptr_t value, uint32_t byteValue);
+uintptr_t ModelTranslucent_SetColorForce(uintptr_t value, uintptr_t byteValue);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define ModelTranslucent_SetColorForce(a0, a1) ModelTranslucent_SetColorForce((uintptr_t)(uintptr_t)(a0), (a1))
+#define ModelTranslucent_SetColorForce(a0, a1) ((uint32_t)(uintptr_t)ModelTranslucent_SetColorForce((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
 #endif

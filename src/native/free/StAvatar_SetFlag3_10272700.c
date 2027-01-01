@@ -18,14 +18,14 @@ uintptr_t StAvatar_SetFlag3(uintptr_t self, uint32_t arg1)
     {
         goto L_1027272a;
     }
-    if ((*((struct o_n17928 **)&g_1099b13c.f_48))->f_9c != 0u)
+    if ((*((struct o_n18720 **)&g_1099b13c.f_48))->f_9c != 0u)
     {
-        eax = (uintptr_t)(*((struct o_n17928 **)&g_1099b13c.f_48));
-        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | (*((struct o_n17928 **)&g_1099b13c.f_48))->f_9c));
+        eax = (uintptr_t)(*((struct o_n18720 **)&g_1099b13c.f_48));
+        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | (*((struct o_n18720 **)&g_1099b13c.f_48))->f_9c));
         goto L_10272740;
     }
-    eax = (uintptr_t)(*((struct o_n17928 **)&g_1099b13c.f_48));
-    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | (*((struct o_n17928 **)&g_1099b13c.f_48))->f_9c));
+    eax = (uintptr_t)(*((struct o_n18720 **)&g_1099b13c.f_48));
+    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | (*((struct o_n18720 **)&g_1099b13c.f_48))->f_9c));
     (SqsnScene_SetItemByte18((uintptr_t)(&g_1099b13c), 3u, 1u, &pnx_callee_eax), 0u);
     return eax;
 L_1027272a:;

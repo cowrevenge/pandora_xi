@@ -21,13 +21,18 @@ extern uintptr_t YmGenerater_YmGenerater_find_attach_command_first(uintptr_t, ui
 extern void YmGenerater_UpdateAttach(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YmGenerater_UpdateAttach(sp, ...) (YmGenerater_UpdateAttach)(__VA_ARGS__)
 #endif
-void YmGenerater_YmGenerater_UpdateAttachIfPresent(struct o_10044ae0_v161 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_edx)
+void YmGenerater_YmGenerater_UpdateAttachIfPresent(uintptr_t self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     struct o_100492b0_v9 *eax;
@@ -38,13 +43,13 @@ void YmGenerater_YmGenerater_UpdateAttachIfPresent(struct o_10044ae0_v161 *self,
     {
         *out_eax = in_eax;
         *out_edx = in_edx;
-        t1 = ((struct o_100492b0_v9 *)YmGenerater_YmGenerater_find_attach_command_first((uintptr_t)self, 0x11u));
+        t1 = ((struct o_100492b0_v9 *)YmGenerater_YmGenerater_find_attach_command_first(self, 0x11u));
         t2 = (*out_edx);
         if (t1 != 0)
         {
             eax = t1;
             edx = t2;
-            (YmGenerater_UpdateAttach(-20, 0x0u, (uintptr_t)self, arg1, arg1, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebx, in_edi, in_esi, (uintptr_t)eax, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+            (YmGenerater_UpdateAttach(-20, 0x0u, self, arg1, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, (uintptr_t)eax, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
         }
     }
     return;
@@ -54,4 +59,4 @@ void YmGenerater_YmGenerater_UpdateAttachIfPresent(struct o_10044ae0_v161 *self,
 #undef YmGenerater_UpdateAttach
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmGenerater_YmGenerater_UpdateAttachIfPresent(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a9) YmGenerater_YmGenerater_UpdateAttachIfPresent((struct o_10044ae0_v161 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define YmGenerater_YmGenerater_UpdateAttachIfPresent(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a9) YmGenerater_YmGenerater_UpdateAttachIfPresent((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

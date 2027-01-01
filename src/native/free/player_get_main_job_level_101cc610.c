@@ -4,6 +4,6 @@
 
 uint32_t player_get_main_job_level(void)
 {
-    return (uint32_t)((uintptr_t)g_10485699);
+    return (uint32_t)((uintptr_t)(*((uint8_t *)((unsigned char *)&g_10485698.f_0 + 1))));
     return 0u;
 }

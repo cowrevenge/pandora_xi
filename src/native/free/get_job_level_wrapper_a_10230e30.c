@@ -7,9 +7,9 @@ uint32_t get_job_level_wrapper_a(uintptr_t in_eax, struct o_10230e30_2 *arg_0x4)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define a_4 (*(struct o_n18541 *)(uintptr_t)(xi_my + (4)))
+#define a_4 (*(struct o_n18612 *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_n18541 a_4;
+    struct o_n18612 a_4;
     a_4.f_0_4 = (uintptr_t)arg_0x4;
 #endif
     struct o_10230e30_2 *esi;

@@ -1,94 +1,71 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011d8d0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011d8d0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "font_copy_block_routine_1011d8d0.h"
 
-uintptr_t font_copy_block_routine(uintptr_t self, struct o_10109340_t3 *arg1, struct o_10067bf0_v13 *arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t font_copy_block_routine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
-    uintptr_t eax;
+uint32_t eax;
     uint32_t ecx;
-    uintptr_t edi;
+    uint32_t edi;
     uint32_t edx;
-    uintptr_t esi;
-    if (arg2->f_0 != 0x20u)
+    uint32_t esi;
+
+    if (xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) != 0x20u)
     {
-        esi = (uintptr_t)arg2;
+        esi = arg2;
         goto L_1011d8e2;
     }
     eax = in_eax;
-    esi = (uintptr_t)arg2;
-L_1011d8da:;
-    if (((struct o_1010cb40_v18 *)esi)[1].f_0 == 0x20u)
+    esi = arg2;
+L_1011d8da: ;
+    if (xi_ld8(XI_PTR(unsigned char *, esi) + (1)) == 0x20u)
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_1010cb40_v18 *)esi)[1].f_0;
-        esi = (uintptr_t)((((struct o_1010cb40_v18 *)esi) + (1)));
+        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (1));
+        esi = esi + 1u;
         goto L_1011d8da;
     }
-    esi = (uintptr_t)((((struct o_1010cb40_v18 *)esi) + (1)));
-L_1011d8e2:;
-    if (((struct o_10064440_0 *)esi)->f_0 == 0u)
+    esi = esi + 1u;
+L_1011d8e2: ;
+    if (xi_ld8(XI_PTR(unsigned char *, esi) + (0)) == 0u)
     {
         edx = in_edx;
         goto L_1011d930;
     }
-    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_10064440_0 *)esi)->f_0));
-    if (((uint8_t)ecx) == 0x20u)
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (0)));
+    if ((uint8_t)ecx == 0x20u)
     {
-        eax = (uintptr_t)((struct o_10064440_0 *)esi);
+        eax = esi;
         goto L_1011d901;
     }
-    eax = (uintptr_t)((struct o_10064440_0 *)esi);
-L_1011d8ef:;
-    if (((uint8_t)ecx) == 0x2cu)
+    eax = esi;
+L_1011d8ef: ;
+    if ((uint8_t)ecx == 0x2cu) goto L_1011d901;
+    if ((uint8_t)ecx == 0u) goto L_1011d901;
+    if (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) != 0x20u)
     {
-        goto L_1011d901;
-    }
-    if (((uint8_t)ecx) == 0u)
-    {
-        goto L_1011d901;
-    }
-    if (((struct o_10004f10_v366 *)eax)[1].f_0 != 0x20u)
-    {
-        ecx = (ecx & 0xffffff00u) | ((struct o_10004f10_v366 *)eax)[1].f_0;
-        eax = (uintptr_t)((((struct o_10004f10_v366 *)eax) + (1)));
+        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (1));
+        eax = eax + 1u;
         goto L_1011d8ef;
     }
-    eax = (uintptr_t)((((struct o_10004f10_v366 *)eax) + (1)));
-L_1011d901:;
-    if (((int32_t)((uint32_t)(eax - (uintptr_t)((struct o_10064440_0 *)esi)))) <= 0)
+    eax = eax + 1u;
+L_1011d901: ;
+    if ((int32_t)(eax - esi) <= 0)
     {
-        edx = (uint32_t)(eax - (uintptr_t)((struct o_10064440_0 *)esi));
+        edx = eax - esi;
         goto L_1011d930;
     }
-    edx = (uint32_t)(eax - (uintptr_t)((struct o_10064440_0 *)esi));
-    if (((int32_t)edx) > 63)
-    {
-        goto L_1011d930;
-    }
-    edi = (uintptr_t)arg1;
+    edx = eax - esi;
+    if ((int32_t)edx > 63) goto L_1011d930;
+    edi = arg1;
     ecx = edx >> 2u;
-    while (ecx)
-    {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
-        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
-        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-        ecx--;
-    }
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     ecx = edx & 3u;
-    while (ecx)
-    {
-        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
-        esi = (uint32_t)esi + (in_df ? (-1) : 1u);
-        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
-        ecx--;
-    }
-    arg1->a_0[(int32_t)edx] = (uint8_t)0u;
+    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
+    xi_st8(XI_PTR(unsigned char *, arg1 + edx), (uint8_t)(0u));
     *out_edx = edx;
     return eax;
-L_1011d930:;
+L_1011d930: ;
     *out_edx = edx;
     return 0u;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define font_copy_block_routine(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)font_copy_block_routine((uintptr_t)(uintptr_t)(a0), (struct o_10109340_t3 *)(uintptr_t)(a1), (struct o_10067bf0_v13 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6)))

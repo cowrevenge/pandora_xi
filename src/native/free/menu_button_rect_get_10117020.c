@@ -7,39 +7,41 @@
 uint32_t menu_button_rect_get(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = 0u;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
+
     if (arg_0x4 == 0u) goto L_10117049;
     eax = arg_0x4;
-    if (xi_ld32(self + (0)) == 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self))) == 0u)
     {
-        edx = xi_ld32(self + (0));
+        edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
         goto L_10117064;
     }
-    edx = xi_ld32(self + (0));
+    edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
     if (edx == 1u) goto L_1011704c;
-    xi_st16(XI_PTR(unsigned char *, eax) + (0), (uint16_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, eax) + (2), (uint16_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, eax) + (4), (uint16_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, eax) + (6), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, eax), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, eax + 2u), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, eax + 4u), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, eax + 6u), (uint16_t)(0u));
 L_10117049: ;
-    return (uint32_t)(eax);
+    return reg_eax;
 L_1011704c: ;
-    t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (58));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    return (uint32_t)(CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (92))), 0u, eax, t1, 1u, 0u, 0u, edx, (pnx_esp - 0x14u), out_edx));
+    t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) + 0x3au));
+    CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) + 0x5cu))), 0u, eax, t1, 1u, reg_ebx, reg_edi, (*out_edx), (pnx_sp0_src - 0x14u), out_edx);
+    return reg_eax;
 L_10117064: ;
-    t2 = xi_ld32(self + (4));
-    arg_0x4 = (uint32_t)(eax);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+    arg_0x4 = eax;
     *out_edx = edx;
-    CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, edx), t2, 0u, pnx_esp, arg_0x4, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return (uint32_t)(eax);
-    return 0u;
+    { *out_edx = edx; reg_eax = CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t2), reg_edi, reg_esi, (pnx_sp0_src - 0x0u), arg_0x4, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_ecx, out_edx); }
+    return reg_eax;
 }

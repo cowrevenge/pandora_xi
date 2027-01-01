@@ -45,7 +45,7 @@ uint32_t ntUdpClose_step_free(void *self, struct o_100e43f0_1 *arg1, uint32_t in
         ecx = 0x180u;
         while (ecx)
         {
-            *((uint32_t *)edi) = (uint32_t)eax;
+            ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
@@ -56,7 +56,7 @@ uint32_t ntUdpClose_step_free(void *self, struct o_100e43f0_1 *arg1, uint32_t in
         ecx = 9u;
         while (ecx)
         {
-            *((uint32_t *)edi) = (uint32_t)eax;
+            ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }

@@ -12,7 +12,7 @@ uintptr_t YmTask_fn_10043f00(struct o_10043f00_0 *self, uintptr_t in_eax, uintpt
     uintptr_t esi;
     uint32_t t1;
     uintptr_t t2;
-    struct o_100030c0_v14 **t3;
+    struct o_10043f00_t3 *t3;
     uintptr_t t4;
     uintptr_t t5;
     eax = in_eax;
@@ -24,7 +24,7 @@ L_10043f0a:;
     {
         *out_esi = (uintptr_t)((struct o_10043f00_v2 *)esi);
         *out_edx = edx;
-        t1 = (XI_AT(-16) VBPool_Insert((uintptr_t)g_1047bff8, (uintptr_t *)((struct o_10043f00_v2 *)esi), 0u));
+        t1 = (XI_AT(-16) VBPool_Insert((uintptr_t)g_1047bff8, (struct o_10002760_0 *)((struct o_10043f00_v2 *)esi), 0u));
         t2 = (*out_edx);
         if (((uint8_t)t1) != 0u)
         {
@@ -37,7 +37,7 @@ L_10043f0a:;
             *out_eax = (uintptr_t)((struct o_10043f00_v2 *)esi)->f_0;
             *out_edx = edx;
             t3 = ((struct o_10043f00_v2 *)esi)->f_0;
-            t4 = XI_CALL_AT(-8, (uintptr_t)(*t3)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*t3), (uintptr_t)t3);
+            t4 = XI_CALL_AT(-8, (uintptr_t)t3->f_0->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t3->f_0, (uintptr_t)t3);
             t5 = (*out_edx);
             eax = t4;
             edx = t5;

@@ -51,7 +51,6 @@ uintptr_t YmAttachments_fn_1003bd90(uint32_t pnx_entry, uintptr_t arg1, uint32_t
         default:
             break;
     }
-E_1003bd90:;
     if ((arg2 - 0x36u) > 6u)
     {
         eax = arg2;
@@ -75,7 +74,7 @@ E_1003bd9c:;
         case 6:
             goto L_1003bdcd;
         default:
-            XI_TRAP(0x03bd9cu, "switch");
+            XI_TRAP(0u, "switch");
     }
     return 0;
 L_1003bda3:;
@@ -86,7 +85,7 @@ E_1003bdd2:;
     *out_eax = eax;
     *out_edx = (uintptr_t)(*arg3);
     t2 = *arg3;
-    t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_1d0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)eax, (uintptr_t)arg1);
+    t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_1d0, 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)arg1);
     t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t4;
@@ -115,6 +114,7 @@ L_1003bdcd:;
 E_1003bdcd:;
     eax = 0x6au;
     goto L_1003bdd2;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

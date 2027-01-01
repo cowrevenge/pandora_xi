@@ -6,12 +6,12 @@ void CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a(uintptr_t *out_eax)
 {
     uint16_t uVar1;
     uVar1 = (uint16_t)((uint32_t)g_104dfd98 >> 0x10);
-    if ((g_104dfd98 == 0) || (((struct o_10014220_v6 *)g_104dfd98)->a_40c44_156[0].f_0_1 != '\x17'))
+    if ((g_104dfd98 == 0) || (((struct o_10014220_v6 *)g_104dfd98)->f_40c44_1 != '\x17'))
     {
         *out_eax = (uint32_t)(((uint32_t)uVar1) << 0x10);
         return;
     }
-    *out_eax = (uint32_t)(((((uint32_t)uVar1) & 0xffffu) << 16) | (((uint32_t)((struct o_10014220_v6 *)g_104dfd98)->f_40c48_2) & 0xffffu));
+    *out_eax = (uint32_t)(((((uint32_t)uVar1) & 0xffffu) << 16) | (((uint32_t)((struct o_10014220_v6 *)g_104dfd98)->f_40c48) & 0xffffu));
     return;
 }
 

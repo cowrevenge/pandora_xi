@@ -7,12 +7,13 @@ uint32_t RecvShopList(uint32_t pnx_entry, struct o_100f8b00_1 *arg3, uint32_t in
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uint32_t edx;
     int64_t q4;
@@ -25,40 +26,42 @@ uint32_t RecvShopList(uint32_t pnx_entry, struct o_100f8b00_1 *arg3, uint32_t in
         case 1:
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f8b30;
         case 2:
-            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
+            eax = (uintptr_t)((struct x_menu_lnowin *)(*out_eax));
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f8b31;
         case 3:
-            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
+            eax = (uintptr_t)((struct x_menu_lnowin *)(*out_eax));
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f8bb9;
         case 4:
-            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
+            eax = (uintptr_t)((struct x_menu_lnowin *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100f8bcd;
         default:
             break;
     }
-E_100f8b00:;
     t1 = arg3->f_0 >> 9u;
     *out_eax = t1;
     *out_edx = in_edx;
-    t2 = (enQueAddSizeGet(0x14u, t1, out_eax), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t2 = (enQueAddSizeGet(0x14u, t1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
     t3 = (uint32_t)(*out_edx);
     q4 = (uint64_t)cow_mulu(0xaaaaaaabu, t2);
     if (((int32_t)((cow_qhi(q4) >> 3u) + 1u)) <= 0)
@@ -71,13 +74,13 @@ E_100f8b30:;
     eax = (uintptr_t)(&arg3->p_8);
 L_100f8b31:;
 E_100f8b31:;
-    ((struct o_10014220_v6 *)g_104dfd98)->a_464c[((struct o_100f8b00_v18 *)eax)->f_6].f_0 = ((struct o_100f8b00_v18 *)eax)->f_0;
-    ((struct o_10014220_v6 *)g_104dfd98)->a_464c[((struct o_100f8b00_v18 *)eax)->f_6].f_c = (uint16_t)((struct o_100f8b00_v18 *)eax)->f_4;
-    ((struct o_10014220_v6 *)g_104dfd98)->a_464c[((struct o_100f8b00_v18 *)eax)->f_6].f_6 = (uint16_t)((struct o_100f8b00_v18 *)eax)->f_8;
-    ((struct o_10014220_v6 *)g_104dfd98)->a_464c[((struct o_100f8b00_v18 *)eax)->f_6].f_8 = (uint16_t)((struct o_100f8b00_v18 *)eax)->f_a;
+    ((struct o_10014220_v6 *)g_104dfd98)->a_464c[((struct o_100f8b00_v19 *)eax)->f_6].f_0 = ((struct o_100f8b00_v19 *)eax)->f_0;
+    ((struct o_10014220_v6 *)g_104dfd98)->a_464c[((struct o_100f8b00_v19 *)eax)->f_6].f_c = (uint16_t)((struct o_100f8b00_v19 *)eax)->f_4;
+    ((struct o_10014220_v6 *)g_104dfd98)->a_464c[((struct o_100f8b00_v19 *)eax)->f_6].f_6 = (uint16_t)((struct o_100f8b00_v19 *)eax)->f_8;
+    ((struct o_10014220_v6 *)g_104dfd98)->a_464c[((struct o_100f8b00_v19 *)eax)->f_6].f_8 = (uint16_t)((struct o_100f8b00_v19 *)eax)->f_a;
     if (edx != 1u)
     {
-        eax = (uintptr_t)((((struct o_100f8b00_v18 *)eax) + (1)));
+        eax = (uintptr_t)((((struct o_100f8b00_v19 *)eax) + (1)));
         edx = edx - 1u;
         goto L_100f8b31;
     }

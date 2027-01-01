@@ -9,11 +9,12 @@
 
 uint32_t YkWndTrack_fn_101fc400(struct YkWndTrack *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    double pnx_callee_st[8] = {0.0};
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -34,6 +35,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     if ((uint16_t)arg1 != 5u)
     {
         eax = in_eax;
@@ -63,55 +65,51 @@ uint32_t eax;
     }
     *out_eax = eax;
     *out_edx = (uint32_t)(int16_t)arg2 - 3u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = YkWndMapList_EnableEdit(XI_CAST(unsigned char *, eax), eax, 0u, 0u, (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = YkWndMapList_EnableEdit(XI_CAST(unsigned char *, eax), (*out_eax), reg_edi, reg_esi, (pnx_sp0_src - 0x8u), out_edx);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, 0u, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, reg_esi, (pnx_sp0_src - 0xcu), out_edx);
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;
 L_101fc452: ;
-    if ((self->field_0x14) != 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
     {
-        edx = (self->field_0x14);
+        edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
         goto L_101fc471;
     }
-    edx = (self->field_0x14);
+    edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = YkWndMap3_OnKeyDown_step_DisableMarkEdit(XI_CAST(unsigned char *, ecx), (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = YkWndMap3_OnKeyDown_step_DisableMarkEdit(XI_CAST(unsigned char *, ecx), (pnx_sp0_src - 0x8u), &pnx_callee_st, &pnx_callee_top, 0x27fu, out_edx);
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, reg_esi, (pnx_sp0_src - 0xcu), out_edx);
     t8 = (*out_edx);
     *out_edx = t8;
     return t7;
 L_101fc471: ;
-    t9 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
+    t9 = xi_ld32(XI_PTR(unsigned char *, eax + 0x14u));
     *out_eax = t9;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t10 = (YkWndMapMain_AddMark_iiff(ecx, 0u, t9, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    { pnx_callee_eax = (*out_eax); t10 = (YkWndMapMain_AddMark_iiff(ecx, 0u, t9, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_edx), pnx_callee_eax); }
     t11 = (*out_edx);
     *out_edx = t11;
-    t12 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t12 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, reg_esi, (pnx_sp0_src - 0xcu), out_edx);
     t13 = (*out_edx);
     *out_edx = t13;
     return t12;
 L_101fc48f: ;
-    if ((self->field_0x14) != 1u)
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 1u)
     {
         edx = (uint32_t)(int16_t)arg2 - 1u;
     }
     else
     {
-        t14 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
+        t14 = xi_ld32(XI_PTR(unsigned char *, eax + 0x14u));
         *out_eax = eax;
         *out_edx = t14;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t15 = YkWndMapMain_ShowMark(XI_CAST(unsigned char *, ecx), t14, t14, 0u);
+        t15 = YkWndMapMain_ShowMark(XI_CAST(unsigned char *, ecx), t14, (pnx_sp0_src - 0x10u), 0u);
         t16 = (*out_edx);
         eax = t15;
         edx = t16;
@@ -119,8 +117,7 @@ L_101fc48f: ;
 L_101fc4a0: ;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t17 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, reg_esi, (pnx_sp0_src - 0xcu), out_edx);
     t18 = (*out_edx);
     eax = t17;
     edx = t18;

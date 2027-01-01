@@ -4,7 +4,7 @@
 
 uint32_t CYySoundElem_FindInQueue(uint32_t arg1)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -14,19 +14,19 @@ uint32_t eax;
         eax = arg1;
         goto L_10036866;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, arg1)) == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+        eax = xi_ld32(XI_PTR(unsigned char *, arg1));
         goto L_10036866;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+    eax = xi_ld32(XI_PTR(unsigned char *, arg1));
     if ((int32_t)(XI_GLOBAL(uint32_t, 0x10463900u)) <= 0) goto L_10036866;
     edx = (XI_GLOBAL(uint32_t, 0x10463900u));
     ecx = 0u;
-    esi = xi_ld32(XI_PTR(unsigned char *, eax) + (56));
+    esi = xi_ld32(XI_PTR(unsigned char *, eax + 0x38u));
     eax = 0x10462590u + (XI_GLOBAL(uint32_t, 0x104638fcu)) * 4u;
 L_1003685a: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == esi) goto L_1003686a;
+    if (xi_ld32(XI_PTR(unsigned char *, eax)) == esi) goto L_1003686a;
     if ((int32_t)(ecx + 1u) < (int32_t)edx)
     {
         eax = eax + 4u;
@@ -38,5 +38,4 @@ L_10036866: ;
     return eax & 0xffffff00u;
 L_1003686a: ;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }

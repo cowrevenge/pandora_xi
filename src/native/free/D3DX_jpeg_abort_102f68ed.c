@@ -6,9 +6,9 @@ void D3DX_jpeg_abort(uint32_t pnx_entry, void *self, struct o_102f68ed_2 *arg1, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uint32_t edx;
@@ -21,8 +21,8 @@ void D3DX_jpeg_abort(uint32_t pnx_entry, void *self, struct o_102f68ed_2 *arg1, 
         case 1:
             eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102f68fb;
         default:
             break;
@@ -31,7 +31,7 @@ E_102f68ed:;
     *out_eax = arg1->f_4;
     *out_edx = in_edx;
     t1 = arg1->f_4;
-    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_1006d9c0_v116 *)t1)->f_24, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)1u);
+    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_1006d9c0_v114 *)t1)->f_24, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)1u);
     t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;

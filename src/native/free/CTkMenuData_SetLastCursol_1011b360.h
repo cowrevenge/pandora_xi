@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t CTkMenuData_SetLastCursol(struct o_1011b360_0 *self, uint32_t arg_sp4, uint32_t arg_sp8, uintptr_t entry_eax, uint32_t entry_edx, uintptr_t *out_edx);
+uint32_t CTkMenuData_SetLastCursol(struct o_10117520_v541 *self, uint32_t arg_sp4, uint32_t arg_sp8, uintptr_t entry_eax, uint32_t entry_edx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkMenuData_SetLastCursol(a0, a1, a2, a3, a4, a5) CTkMenuData_SetLastCursol((struct o_1011b360_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a5))
+#define CTkMenuData_SetLastCursol(a0, a1, a2, a3, a4, a5) CTkMenuData_SetLastCursol((struct o_10117520_v541 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a5))
 #endif

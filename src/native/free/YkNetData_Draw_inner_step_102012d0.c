@@ -8,7 +8,7 @@ uint32_t YkNetData_Draw_inner_step(struct o_102012d0_0 *self, uintptr_t arg1, ui
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uintptr_t t5;
+    uint32_t t5;
     uintptr_t t6;
     if (arg1 != 0)
     {
@@ -18,10 +18,10 @@ uint32_t YkNetData_Draw_inner_step(struct o_102012d0_0 *self, uintptr_t arg1, ui
 L_102012df:;
     q1 = (int64_t)cow_muls(0x66666667u, (uint32_t)arg2);
     t2 = (uint32_t)(((int32_t)cow_qhi(q1)) >> 2u);
-    t3 = xi_divs((uint32_t)((struct o_10663ad0 *)&g_10662e98.f_c38)->f_0, 0xbu - (t2 + (t2 >> 0x1fu)));
-    t4 = xi_mods((uint32_t)((struct o_10663ad0 *)&g_10662e98.f_c38)->f_0, 0xbu - (t2 + (t2 >> 0x1fu)));
-    t5 = (uint32_t)((struct o_10663ad0 *)&g_10662e98.f_c38)->f_0 + 1u;
-    ((struct o_10663ad0 *)&g_10662e98.f_c38)->f_0 = t5;
+    t3 = xi_divs(g_10663ad0, 0xbu - (t2 + (t2 >> 0x1fu)));
+    t4 = xi_mods(g_10663ad0, 0xbu - (t2 + (t2 >> 0x1fu)));
+    t5 = g_10663ad0 + 1u;
+    g_10663ad0 = t5;
     if (t4 == 0u)
     {
         t6 = (uint32_t)self->f_34 + 1u;

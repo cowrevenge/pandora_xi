@@ -14,7 +14,7 @@
 extern uintptr_t WaitDispatchingMessages(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define WaitDispatchingMessages(sp, ...) (WaitDispatchingMessages)(__VA_ARGS__)
 #endif
-uint32_t CBaseRenderer_GetState(struct o_1025e720_0 *arg1, uint32_t arg2, uint32_t *arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
+uint32_t CBaseRenderer_GetState(struct o_1025e720_0 *arg1, uint32_t arg2, struct o_100013c0_t3 *arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -44,12 +44,12 @@ L_1025e734:;
         goto L_1025e762;
     }
     t4 = arg1->f_8;
-    *arg3 = t4;
+    arg3->f_0 = t4;
     *out_edx = t4;
     return 0x40237u;
 L_1025e762:;
     t5 = arg1->f_8;
-    *arg3 = t5;
+    arg3->f_0 = t5;
     *out_edx = edx;
     return 0u;
     return 0u;
@@ -58,4 +58,4 @@ L_1025e762:;
 #undef WaitDispatchingMessages
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseRenderer_GetState(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a7) CBaseRenderer_GetState((struct o_1025e720_0 *)(uintptr_t)(a0), (a1), (uint32_t *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8)))
+#define CBaseRenderer_GetState(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a7) CBaseRenderer_GetState((struct o_1025e720_0 *)(uintptr_t)(a0), (a1), (struct o_100013c0_t3 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8)))

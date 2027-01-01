@@ -4,24 +4,23 @@
 
 void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
 {
-*out_eax = param_3;
+    double d1;
+    uint32_t eax;
+    uint32_t edx;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t pfVar1;
-    float fVar2;
-    param_3 = param_3 + -1;
-      if (0 < param_3) {
-        param_1 = param_1 - (int)param_2;
-        do {
-          pfVar1 = param_2 + 4u * (uint32_t)(1);
-          fVar2 = xi_ldf32(XI_PTR(unsigned char *, param_2) + (0));
-          param_2 = param_2 + 4u * (uint32_t)(1);
-          param_3 = param_3 + -1;
-          xi_stf32(XI_PTR(unsigned char *, param_1 + -4 + (int)param_2), (float)(xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (0)) - fVar2));
-        } while (param_3 != 0);
-      }
-      return;
-/* COW_LIFTED END */
+    if ((int32_t)(param_3 - 1u) > 0)
+    {
+        eax = param_2;
+        edx = param_3 - 1u;
+L_10293915: ;
+        d1 = xi_fr(0x27fu, (double)xi_ldf32(XI_PTR(unsigned char *, eax + 4u)) - (double)xi_ldf32(XI_PTR(unsigned char *, eax)));
+        xi_stf32(XI_PTR(unsigned char *, param_1 + eax - param_2), (float)((float)d1));
+        if (edx != 1u)
+        {
+            eax = eax + 4u;
+            edx = edx - 1u;
+            goto L_10293915;
+        }
+    }
+    return;
 }

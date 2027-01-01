@@ -18,8 +18,10 @@ uintptr_t YkWndItemCtrlPlntSubC_make_list_inner_step_a(struct o_102085c0_0 *self
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
-    uint32_t ebx;
+    uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
@@ -37,7 +39,7 @@ L_102085c9:;
     *out_edi = (uintptr_t)self;
     *out_ecx = ecx;
     *out_edx = edx;
-    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(-28, 0x0u, t1, 0x1201u, esi, eax, ecx, esi, in_of, in_pf, in_sf, in_zf, eax, &pnx_callee_esi);
+    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(-28, 0x0u, t1, 0x1201u, esi, reg_eax, (*out_ecx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_eax, &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((uint8_t)t2) == 0u)
@@ -51,7 +53,7 @@ L_102085c9:;
         eax = t2;
         ecx = t3;
         edx = t4;
-        ebx = ebx + 1u;
+        ebx = (uint32_t)ebx + 1u;
     }
     if (((int32_t)((uint32_t)esi + 1u)) < 256)
     {
@@ -60,7 +62,6 @@ L_102085c9:;
     }
     *out_edi = in_edi;
     return ebx;
-    return eax;
 }
 
 #undef YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step

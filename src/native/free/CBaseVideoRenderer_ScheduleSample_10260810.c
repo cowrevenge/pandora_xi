@@ -14,28 +14,53 @@
 extern uintptr_t CBaseRenderer_ScheduleSample(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CBaseRenderer_ScheduleSample(sp, ...) (CBaseRenderer_ScheduleSample)(__VA_ARGS__)
 #endif
-void CBaseVideoRenderer_ScheduleSample(struct o_10260810_0 *param_1, uint32_t param_2, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void CBaseVideoRenderer_ScheduleSample(struct o_10260810_0 *param_1, uint32_t param_2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uintptr_t t3;
     *out_eax = param_2;
-    *out_esi = (uint32_t)(*out_ecx);
-    uint32_t iVar1;
-    iVar1 = ((uint32_t)CBaseRenderer_ScheduleSample(-12, 0x0u, (uintptr_t)param_1, param_2, in_ebx, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi));
-    if (iVar1 == 0)
+    *out_edx = in_edx;
     {
-        param_1->f_120 = (uint32_t)(param_1->f_120 + 1);
-        *out_eax = 0;
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t1 = ((uint32_t)CBaseRenderer_ScheduleSample(-12, 0x0u, (uintptr_t)param_1, param_2, reg_ebx, reg_edi, (*out_esi), in_zf, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &pnx_callee_esi));
+    }
+    t2 = (uint32_t)(*out_edx);
+    eax = t1;
+    edx = t2;
+    if (eax != 0u)
+    {
+        goto L_10260834;
+    }
+    t3 = (uint32_t)param_1->f_120 + 1u;
+    param_1->f_120 = t3;
+    *out_esi = in_esi;
+    *out_edx = edx;
+    {
+        *out_eax = 0u;
         return;
     }
-    *out_eax = 1;
-    return;
+L_10260834:;
+    *out_esi = in_esi;
+    *out_edx = edx;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
 
 #undef CBaseRenderer_ScheduleSample
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseVideoRenderer_ScheduleSample(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) CBaseVideoRenderer_ScheduleSample((struct o_10260810_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define CBaseVideoRenderer_ScheduleSample(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) CBaseVideoRenderer_ScheduleSample((struct o_10260810_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

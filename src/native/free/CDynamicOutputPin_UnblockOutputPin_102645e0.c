@@ -6,13 +6,13 @@ uint32_t CDynamicOutputPin_UnblockOutputPin(uint32_t pnx_entry, uintptr_t self, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -37,11 +37,11 @@ uint32_t CDynamicOutputPin_UnblockOutputPin(uint32_t pnx_entry, uintptr_t self, 
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebx = l_4;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
             self = machine_ebx - 0xa4u;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_102645fb;
         case 2:
             eax = (uint32_t)(*out_eax);
@@ -49,10 +49,10 @@ uint32_t CDynamicOutputPin_UnblockOutputPin(uint32_t pnx_entry, uintptr_t self, 
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1026460a;
         case 3:
             eax = (uint32_t)(*out_eax);
@@ -60,12 +60,12 @@ uint32_t CDynamicOutputPin_UnblockOutputPin(uint32_t pnx_entry, uintptr_t self, 
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10264624;
         case 4:
             eax = (uint32_t)(*out_eax);
@@ -73,12 +73,12 @@ uint32_t CDynamicOutputPin_UnblockOutputPin(uint32_t pnx_entry, uintptr_t self, 
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_10264634;
         default:
             break;

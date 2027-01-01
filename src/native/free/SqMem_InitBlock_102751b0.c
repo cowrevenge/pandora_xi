@@ -4,18 +4,10 @@
 
 void SqMem_InitBlock(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx)
 {
-*out_eax = param_1;
-*out_ecx = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (4), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (84), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)(0));
-      return;
-/* COW_LIFTED END */
+    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 4u), (uint8_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x54u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x58u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x5cu), (uint32_t)(0u));
+    return;
 }

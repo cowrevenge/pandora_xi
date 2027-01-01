@@ -4,17 +4,17 @@
 
 void FDtXi_FDtXi_get_pending_operation_id(uintptr_t *out_eax)
 {
-    if ((*(&g_104e1958.a_0[0].f_214)) == 0)
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_214)) == 0)
     {
         *out_eax = -1;
         return;
     }
-    if (((struct o_10114a20_v2 *)(*(&g_104e1958.a_0[0].f_214)))->f_230 == ((((int16_t)((struct o_10114a20_v2 *)(*(&g_104e1958.a_0[0].f_214)))->f_232) + 1U) & 7))
+    if (((struct o_10114a20_v2 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_214)))->f_230 == ((((int16_t)((struct o_10114a20_v2 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_214)))->f_232) + 1U) & 7))
     {
         *out_eax = -1;
         return;
     }
-    *out_eax = (uint32_t)((int)((short)(((uint8_t)(((char)((struct o_10114a20_v2 *)(*(&g_104e1958.a_0[0].f_214)))->f_230) - 1)) & 7)));
+    *out_eax = (uint32_t)((int)((short)(((uint8_t)(((char)((struct o_10114a20_v2 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_214)))->f_230) - 1)) & 7)));
     return;
 }
 

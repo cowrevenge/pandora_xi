@@ -1,28 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fb710.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fb710 */
+#define XI_TYPED
 #include "YkWndTrack_ctor_101fb710.h"
 #include "Yk_InitBase_101f67c0.h"
 
-void YkWndTrack_ctor(uint32_t param_1, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndTrack_ctor(struct o_101fb710_0 *param_1, uint32_t in_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_edi = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    Yk_InitBase(XI_CAST(unsigned char *, param_1), in_edi, (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_ecx, out_edx);
-      xi_st16(XI_PTR(unsigned char *, param_1) + (80), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (82), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (96), (uint16_t)(0xffff));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (98), (uint16_t)(0xffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (84), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033a918u));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uintptr_t eax;
+    uintptr_t t1;
+    *out_edi = 0u;
+    t1 = Yk_InitBase((struct o_101f67c0_0 *)param_1, 0u, in_edx, out_ecx, out_edx);
+    eax = t1;
+    param_1->f_50 = (uint16_t)0u;
+    param_1->f_52 = (uint16_t)0u;
+    param_1->f_60 = (uint16_t)0xffffu;
+    param_1->f_62 = (uint16_t)0xffffu;
+    param_1->f_54 = 0;
+    param_1->f_5c = 0u;
+    param_1->f_58 = 0u;
+    param_1->f_0 = (uintptr_t)c_1033a918;
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    {
+        *out_eax = (uintptr_t)param_1;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndTrack_ctor(a0, a1, a2, a3, a4, a5, a6, a7) YkWndTrack_ctor((struct o_101fb710_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

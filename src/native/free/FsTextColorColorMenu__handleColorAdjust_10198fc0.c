@@ -27,18 +27,22 @@ extern uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(uint32_t, uintptr
 extern uintptr_t CTkMenuCtrlData_SetCursol(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_SetCursol(sp, ...) (CTkMenuCtrlData_SetCursol)(__VA_ARGS__)
 #endif
-uintptr_t FsTextColorColorMenu__handleColorAdjust(struct o_10198fc0_0 *self, uint32_t arg1, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_edi, uintptr_t *out_edx)
+uintptr_t FsTextColorColorMenu__handleColorAdjust(struct o_10198fc0_0 *self, uint32_t arg1, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    uintptr_t eax = 0u;
+    uintptr_t eax;
     uint32_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -90,26 +94,29 @@ uintptr_t FsTextColorColorMenu__handleColorAdjust(struct o_10198fc0_0 *self, uin
         case 0:
             goto L_10199033;
         default:
-            XI_TRAP(0x198ff5u, "switch");
+            XI_TRAP(0u, "switch");
     }
-    return (uint32_t)eax;
+    return reg_eax;
 L_10198ffc:;
     t4 = self->f_8;
     self->f_14 = 0u;
-    ((struct o_10198fc0_v8 *)t4)->f_62 = (uint8_t)1u;
-    ((struct o_10198fc0_v8 *)self->f_8)->f_85 = (uint8_t)1u;
+    ((struct o_10198fc0_v11 *)t4)->f_62 = (uint8_t)1u;
+    ((struct o_10198fc0_v11 *)self->f_8)->f_85 = (uint8_t)1u;
     eax = t4;
     edx = 1u;
 L_1019905e:;
     t5 = ((uint32_t)eax & 0xffff0000u) | self->f_34;
     t6 = self->f_8;
     *out_edx = edx;
-    t7 = CTkMenuCtrlData_SetCursol(-20, 0x0u, t6, t5, 0u, in_df, t5, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, t5, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t7 = CTkMenuCtrlData_SetCursol(-20, 0x0u, t6, in_af, in_cf, in_df, t5, reg_ebp, reg_ebx, (*out_edi), (*out_edx), reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, (*out_edi), reg_esi, t5, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t8 = (*out_edx);
     *out_edi = t6;
-    CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(-12, 0x0u, t6, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    {
+        pnx_callee_eax = reg_eax;
+        CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(-12, 0x0u, t6, in_af, in_cf, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, (*out_edi), reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    }
     *out_edi = in_edi;
-    return eax;
+    return reg_eax;
 L_10199014:;
     if (self->a_3c[(int32_t)ecx] < 4u)
     {
@@ -122,7 +129,10 @@ L_10199050:;
     edx = (uintptr_t)(&self->a_3c[0]);
 L_10199054:;
     *out_edx = edx;
-    t2 = (menu_textcol3_fn_10199090((struct o_100bdb80_1 *)(&self->a_3c[0]), &pnx_callee_eax), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        t2 = (menu_textcol3_fn_10199090((struct o_100bdb80_1 *)(&self->a_3c[0]), &pnx_callee_eax), pnx_callee_eax);
+    }
     t3 = (*out_edx);
     self->f_38 = t2;
     eax = t2;
@@ -155,10 +165,11 @@ L_10199047:;
     }
     self->a_3c[(int32_t)ecx] = (uint8_t)0xffu;
     goto L_10199050;
+    return 0u;
 }
 
 #undef CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp
 #undef CTkMenuCtrlData_SetCursol
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextColorColorMenu__handleColorAdjust(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a14) FsTextColorColorMenu__handleColorAdjust((struct o_10198fc0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))
+#define FsTextColorColorMenu__handleColorAdjust(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a14) FsTextColorColorMenu__handleColorAdjust((struct o_10198fc0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))

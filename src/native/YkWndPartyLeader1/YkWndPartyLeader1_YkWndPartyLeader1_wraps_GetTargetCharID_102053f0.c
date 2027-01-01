@@ -3,7 +3,7 @@
 #include "YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID_102053f0.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 
-uint32_t YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID(uintptr_t in_eax, uintptr_t in_edx)
+uintptr_t YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID(uintptr_t in_eax, uintptr_t in_edx)
 {
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
@@ -22,12 +22,12 @@ uint32_t YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID(uintptr_t in_
         goto L_10205419;
     }
     eax = t1;
-    if (((struct o_1007a1c0_v615 *)eax)->f_4 == 0)
+    if (((struct o_100213e0_2 *)eax)->f_4 == 0)
     {
-        eax = ((struct o_1007a1c0_v615 *)eax)->f_4;
+        eax = ((struct o_100213e0_2 *)eax)->f_4;
         goto L_10205419;
     }
-    eax = ((struct o_1007a1c0_v615 *)eax)->f_4;
+    eax = ((struct o_100213e0_2 *)eax)->f_4;
     if (((uint32_t)eax & 0xff000000u) == 0x1000000u)
     {
         eax = (uint32_t)eax & 0xff000000u;
@@ -37,8 +37,8 @@ uint32_t YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID(uintptr_t in_
     return (((uint32_t)eax) & 0xffffff00u) | 1u;
 L_10205419:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID(a0, a1, a2) YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID(a0, a1, a2) ((uint32_t)(uintptr_t)YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

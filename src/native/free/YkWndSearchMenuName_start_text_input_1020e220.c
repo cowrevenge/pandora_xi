@@ -24,7 +24,7 @@ void YkWndSearchMenuName_start_text_input(struct o_1020e220_0 *self, uint32_t in
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uint32_t edx;
-    struct o_1014ef20_v23 *t1;
+    struct o_1014ef20_v30 *t1;
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
@@ -39,7 +39,7 @@ void YkWndSearchMenuName_start_text_input(struct o_1020e220_0 *self, uint32_t in
     {
         eax = self->f_14;
         *out_eax = eax;
-        t1 = ((struct o_1014ef20_v23 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x6b4u), out_eax, &pnx_callee_ecx, out_edx)));
+        t1 = ((struct o_1014ef20_v30 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x6b4u), out_eax, &pnx_callee_ecx, out_edx)));
         t2 = (uint32_t)(*out_edx);
         if (t1 == 0)
         {
@@ -50,9 +50,9 @@ void YkWndSearchMenuName_start_text_input(struct o_1020e220_0 *self, uint32_t in
         {
             eax = (uintptr_t)t1;
             edx = t2;
-            *out_eax = (uintptr_t)((struct o_1014ef20_v23 *)eax);
+            *out_eax = (uintptr_t)((struct o_1014ef20_v30 *)eax);
             *out_edx = edx;
-            t3 = XiTextInputContext_ctor(-40, (uintptr_t)((struct o_1014ef20_v23 *)eax), (uintptr_t)c_1020e210, (uintptr_t)(&g_103d3c84), 0x14au, 0xfu, 0x114u, 1u, 0xfu, (uintptr_t)self, 0u, out_eax, &pnx_callee_ecx);
+            t3 = XiTextInputContext_ctor(-40, (uintptr_t)((struct o_1014ef20_v30 *)eax), (uintptr_t)c_1020e210, (uintptr_t)(&g_103d3c84), 0x14au, 0xfu, 0x114u, 1u, 0xfu, (uintptr_t)self, 0u, out_eax, &pnx_callee_ecx);
             t4 = (uint32_t)(*out_edx);
             eax = t3;
             edx = t4;
@@ -62,7 +62,7 @@ void YkWndSearchMenuName_start_text_input(struct o_1020e220_0 *self, uint32_t in
     ((XI_AT(-8) TextInputFiles_CloseTextInput((struct o_101c68a0_0 *)g_10662da0, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
     t5 = (uint32_t)(*out_edx);
     t6 = self->f_14;
-    ((XI_AT(-12) XiTextInputManager_textInputManagerOn((uintptr_t)g_10662da0, (struct o_101c6870_1 *)t6, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), 0u);
+    ((XI_AT(-12) XiTextInputManager_textInputManagerOn((struct o_101c6870_0 *)g_10662da0, (struct o_101c6870_1 *)t6, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), 0u);
     self->f_8->f_61 = (uint8_t)0u;
     self->f_8->f_62 = (uint8_t)0u;
     return;

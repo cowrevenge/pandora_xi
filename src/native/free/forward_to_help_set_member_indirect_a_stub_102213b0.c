@@ -5,7 +5,7 @@
 
 void forward_to_help_set_member_indirect_a_stub(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    help_set_member_indirect_a((struct o_100fe5c0_2 *)((struct o_10040220_v615 *)(*out_ecx)), (uint32_t)(*out_edx));
+    help_set_member_indirect_a((struct o_100fe5c0_2 *)((struct o_10040220_v620 *)(*out_ecx)), (uint32_t)(*out_edx));
     return;
     return;
 }

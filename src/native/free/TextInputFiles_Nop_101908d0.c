@@ -2,7 +2,8 @@
 #define XI_TYPED
 #include "TextInputFiles_Nop_101908d0.h"
 
-void TextInputFiles_Nop(void)
+uint32_t TextInputFiles_Nop(void)
 {
-    return;
+    uint32_t in_eax = 0u;
+    return in_eax;
 }

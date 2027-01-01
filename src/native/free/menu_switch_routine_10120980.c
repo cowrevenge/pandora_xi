@@ -7,20 +7,20 @@ uint32_t menu_switch_routine(uint32_t arg1, uint32_t in_eax, uintptr_t *out_edx)
     uint32_t eax;
     uintptr_t ecx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if ((*(&g_104e1958.a_0[0].f_3f4)) == 0)
+    uintptr_t t8;
+    uintptr_t t9;
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)) == 0)
     {
         eax = in_eax;
         goto L_10120a02;
     }
-    ecx = *(&g_104e1958.a_0[0].f_3f4);
+    ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
     if (arg1 > 5u)
     {
         eax = arg1;
@@ -45,33 +45,33 @@ uint32_t menu_switch_routine(uint32_t arg1, uint32_t in_eax, uintptr_t *out_edx)
     }
     return 0;
 L_1012099b:;
-    return ((struct o_100088f0_v37 *)ecx)->f_5c_4 & 1u;
+    return (uint32_t)((struct o_100088f0_v38 *)ecx)->f_5c_4 & 1u;
 L_101209a3:;
-    return ((struct o_100088f0_v37 *)ecx)->f_60_4 & 1u;
+    return (uint32_t)((struct o_100088f0_v38 *)ecx)->f_60_4 & 1u;
 L_101209ab:;
-    t6 = ((struct o_100088f0_v37 *)ecx)->f_60_4 & 0xfffffffeu;
-    t7 = ((struct o_100088f0_v37 *)ecx)->f_5c_1;
-    ((struct o_100088f0_v37 *)ecx)->f_60_4 = t6;
-    t8 = ((struct o_100088f0_v37 *)ecx)->f_64_4 & 0xfffffffeu;
-    ((struct o_100088f0_v37 *)ecx)->f_64_4 = t8;
-    t9 = ((struct o_100088f0_v37 *)ecx)->f_5c_4 & 0xfffffffeu;
-    ((struct o_100088f0_v37 *)ecx)->f_5c_4 = t9;
+    t6 = (uint32_t)((struct o_100088f0_v38 *)ecx)->f_60_4 & 0xfffffffeu;
+    t7 = ((struct o_100088f0_v38 *)ecx)->f_5c_1;
+    ((struct o_100088f0_v38 *)ecx)->f_60_4 = t6;
+    t8 = (uint32_t)((struct o_100088f0_v38 *)ecx)->f_64_4 & 0xfffffffeu;
+    ((struct o_100088f0_v38 *)ecx)->f_64_4 = t8;
+    t9 = (uint32_t)((struct o_100088f0_v38 *)ecx)->f_5c_4 & 0xfffffffeu;
+    ((struct o_100088f0_v38 *)ecx)->f_5c_4 = t9;
     *out_edx = 0xfffffffeu;
     return ((arg1 | t7) & 0xffffff00u) | (t7 & 1u);
 L_101209cf:;
-    t2 = ((struct o_100088f0_v37 *)ecx)->f_60_4 & 0xfffffffeu;
-    t3 = ((struct o_100088f0_v37 *)ecx)->f_60_1;
-    ((struct o_100088f0_v37 *)ecx)->f_60_4 = t2;
-    t4 = ((struct o_100088f0_v37 *)ecx)->f_64_4 & 0xfffffffeu;
-    ((struct o_100088f0_v37 *)ecx)->f_64_4 = t4;
-    t5 = ((struct o_100088f0_v37 *)ecx)->f_5c_4 & 0xfffffffeu;
-    ((struct o_100088f0_v37 *)ecx)->f_5c_4 = t5;
+    t2 = (uint32_t)((struct o_100088f0_v38 *)ecx)->f_60_4 & 0xfffffffeu;
+    t3 = ((struct o_100088f0_v38 *)ecx)->f_60_1;
+    ((struct o_100088f0_v38 *)ecx)->f_60_4 = t2;
+    t4 = (uint32_t)((struct o_100088f0_v38 *)ecx)->f_64_4 & 0xfffffffeu;
+    ((struct o_100088f0_v38 *)ecx)->f_64_4 = t4;
+    t5 = (uint32_t)((struct o_100088f0_v38 *)ecx)->f_5c_4 & 0xfffffffeu;
+    ((struct o_100088f0_v38 *)ecx)->f_5c_4 = t5;
     *out_edx = 0xfffffffeu;
     return (arg1 & 0xffffff00u) | (t3 & 1u);
 L_101209f3:;
-    return ((struct o_100088f0_v37 *)ecx)->f_58 & 1u;
+    return (uint32_t)((struct o_100088f0_v38 *)ecx)->f_58 & 1u;
 L_101209fb:;
-    return (arg1 & 0xffffff00u) | (((struct o_100088f0_v37 *)ecx)->f_64_1 & 1u);
+    return (arg1 & 0xffffff00u) | (((struct o_100088f0_v38 *)ecx)->f_64_1 & 1u);
 L_10120a02:;
     return eax & 0xffffff00u;
     return eax;

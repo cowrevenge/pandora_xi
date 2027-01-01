@@ -3,14 +3,14 @@
 #include "CMediaControl_GetTypeInfoCount_10266d90.h"
 #include "CBaseDispatch_GetTypeInfoCount_10266ba0.h"
 
-uint32_t CMediaControl_GetTypeInfoCount(uint32_t arg1, struct o_10001e70_v183 *arg2, uint32_t eax, uint32_t edx, uintptr_t *out_edx)
+uint32_t CMediaControl_GetTypeInfoCount(uint32_t arg1, struct o_10001e70_v187 *arg2, uint32_t eax, uint32_t edx, uintptr_t *out_edx)
 {
     uint32_t adj = arg1 + 0x10u;
-    uint32_t result = CBaseDispatch_GetTypeInfoCount(0u, (uint32_t *)arg2);
+    uint32_t result = CBaseDispatch_GetTypeInfoCount(0u, (struct o_100013c0_t3 *)arg2);
     *out_edx = (uint32_t)(*out_edx);
     return result;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaControl_GetTypeInfoCount(a0, a1, a2, a3, a4) CMediaControl_GetTypeInfoCount((a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define CMediaControl_GetTypeInfoCount(a0, a1, a2, a3, a4) CMediaControl_GetTypeInfoCount((a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

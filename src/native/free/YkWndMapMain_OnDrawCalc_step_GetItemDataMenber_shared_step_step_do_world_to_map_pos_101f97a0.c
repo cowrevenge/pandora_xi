@@ -11,9 +11,7 @@
 
 uint32_t YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_step_do_world_to_map_pos(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d20;
+    double d20;
     double d21;
     uint32_t eax;
     uint32_t ebx;
@@ -46,28 +44,29 @@ double d20;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     eax = in_eax;
     ebx = 0u;
     loc_14 = 0u;
 L_101f97af: ;
     loc_18 = 0u;
 L_101f97b7: ;
-    if (xi_ld16(XI_PTR(unsigned char *, ebx + xi_ld32(self + (1724)) + 4u)) == 0u) goto L_101f98dc;
-    eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebx + xi_ld32(self + (1724)) + 4u));
-    esi = ebx + xi_ld32(self + (1724));
-    if ((uint16_t)eax != (uint32_t)(int16_t)xi_ld16(self + (256))) goto L_101f98dc;
+    if (xi_ld16(XI_PTR(unsigned char *, ebx + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6bcu)) + 4u)) == 0u) goto L_101f98dc;
+    eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebx + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6bcu)) + 4u));
+    esi = ebx + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6bcu));
+    if ((uint16_t)eax != (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x100u))) goto L_101f98dc;
     eax = (uint16_t)eax;
-    if (xi_ld8(XI_PTR(unsigned char *, esi) + (6)) != xi_ld16(self + (258))) goto L_101f98dc;
-    if (xi_ld16(XI_PTR(unsigned char *, esi) + (2)) > 0xau)
+    if (xi_ld8(XI_PTR(unsigned char *, esi + 6u)) != xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x102u))) goto L_101f98dc;
+    if (xi_ld16(XI_PTR(unsigned char *, esi + 2u)) > 0xau)
     {
         eax = (eax & 0xffffff00u) | 1u;
-        ecx = xi_ld16(XI_PTR(unsigned char *, esi) + (2));
-        edx = xi_ld8(XI_PTR(unsigned char *, esi) + (7));
+        ecx = xi_ld16(XI_PTR(unsigned char *, esi + 2u));
+        edx = xi_ld8(XI_PTR(unsigned char *, esi + 7u));
         goto L_101f983c;
     }
     eax = (eax & 0xffffff00u) | 1u;
-    ecx = xi_ld16(XI_PTR(unsigned char *, esi) + (2));
-    edx = xi_ld8(XI_PTR(unsigned char *, esi) + (7));
+    ecx = xi_ld16(XI_PTR(unsigned char *, esi + 2u));
+    edx = xi_ld8(XI_PTR(unsigned char *, esi + 7u));
     switch (ecx)
     {
     case 0: goto L_101f980b;
@@ -77,14 +76,13 @@ L_101f97b7: ;
     case 9: goto L_101f982b;
     case 10: goto L_101f9833;
     case 4: case 5: case 6: case 7: case 8: goto L_101f983c;
-    default: XI_TRAP(0x1f9804u, "switch");
+    default: XI_TRAP(0u, "switch");
     }
     return 0;
 L_101f980b: ;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t17 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_e(edx, eax, (pnx_sp0_src - 0x30u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_e(edx, eax, (pnx_sp0_src - 0x30u), out_ecx, out_edx);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     eax = t17;
@@ -92,21 +90,21 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t19;
 L_101f9839: ;
 L_101f983c: ;
-    d20 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (8)) * (double)(XI_GLOBAL(float, 0x1032a22cu)));
-    d21 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (12)) * (double)(XI_GLOBAL(float, 0x1032a22cu)));
-    if ((uint16_t)(-(xi_ld16(XI_PTR(unsigned char *, esi) + (2)) < 0xcu) & ((edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (2)))) != (uint16_t)arg2)
+    d20 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, esi + 8u)) * (double)(XI_GLOBAL(float, 0x1032a22cu)));
+    d21 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, esi + 0xcu)) * (double)(XI_GLOBAL(float, 0x1032a22cu)));
+    if ((uint16_t)(-(xi_ld16(XI_PTR(unsigned char *, esi + 2u)) < 0xcu) & ((edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi + 2u)))) != (uint16_t)arg2)
     {
-        ecx = -(xi_ld16(XI_PTR(unsigned char *, esi) + (2)) < 0xcu) & ((edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (2)));
-        edx = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (2));
+        ecx = -(xi_ld16(XI_PTR(unsigned char *, esi + 2u)) < 0xcu) & ((edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi + 2u)));
+        edx = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi + 2u));
         loc_10_f = d20;
         loc_8_f = d21;
         goto L_101f9891;
     }
-    ecx = -(xi_ld16(XI_PTR(unsigned char *, esi) + (2)) < 0xcu) & ((edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (2)));
-    edx = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (2));
+    ecx = -(xi_ld16(XI_PTR(unsigned char *, esi + 2u)) < 0xcu) & ((edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi + 2u)));
+    edx = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi + 2u));
     loc_10_f = d20;
     loc_8_f = d21;
-    if (xi_ld16(XI_PTR(unsigned char *, esi) + (0)) != (uint16_t)arg3)
+    if (xi_ld16(XI_PTR(unsigned char *, esi)) != (uint16_t)arg3)
     {
         edx = (edx & 0xffff0000u) | (uint16_t)arg3;
         goto L_101f9891;
@@ -129,14 +127,13 @@ L_101f9899: ;
     t22 = arg_0x4;
     *out_ebx = ebx;
     *out_eax = cow_f2bits(loc_8_f);
-    pnx_esp = pnx_sp0_src - 0x28u;
-    t23 = (uint32_t)(uintptr_t)((YkWndMapMain_do_world_to_map_pos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t22, t22, cow_f2bits(loc_10_f), cow_f2bits(loc_8_f), edx, eax, edi, (uint32_t *)(uintptr_t)(out_ecx)), 0u));
+    t23 = YkWndMapMain_do_world_to_map_pos(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (pnx_sp0_src - 0x44u), t22, cow_f2bits(loc_10_f), cow_f2bits(loc_8_f), edx, eax, edi, out_ecx);
     if ((uint8_t)t23 == 0u)
     {
         eax = t23;
         goto L_101f98f1;
     }
-    arg_0x4 = (uint32_t)(arg_0x4 + 1u);
+    arg_0x4 = arg_0x4 + 1u;
 L_101f98dc: ;
     if ((int32_t)(loc_18 + 1u) < 32)
     {
@@ -158,8 +155,7 @@ L_101f98f1: ;
 L_101f9813: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x28u;
-    t14 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_d(edx, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_d(edx, eax, (pnx_sp0_src - 0x30u), out_ecx, out_edx);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     eax = t14;
@@ -169,8 +165,7 @@ L_101f9813: ;
 L_101f981b: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x28u;
-    t11 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_c(edx, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_c(edx, eax, (pnx_sp0_src - 0x30u), out_ecx, out_edx);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;
@@ -180,8 +175,7 @@ L_101f981b: ;
 L_101f9823: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x28u;
-    t8 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_b(edx, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_b(edx, eax, (pnx_sp0_src - 0x30u), out_ecx, out_edx);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -191,8 +185,7 @@ L_101f9823: ;
 L_101f982b: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x28u;
-    t5 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_a(edx, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper_a(edx, eax, (pnx_sp0_src - 0x30u), out_ecx, out_edx);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;
@@ -202,8 +195,7 @@ L_101f982b: ;
 L_101f9833: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x28u;
-    t2 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper(edx, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_wrapper(edx, eax, (pnx_sp0_src - 0x30u), out_ecx, out_edx);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;
@@ -214,5 +206,5 @@ L_101f9891: ;
     if ((uint8_t)arg4 == 0u) goto L_101f98dc;
     edi = 0x103d3c84u;
     goto L_101f9899;
-    return eax;
+    return 0u;
 }

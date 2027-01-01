@@ -3,9 +3,15 @@
 #include "FsGameIn_101ab730.h"
 #include "FsConfig_loadConfig_10195350.h"
 #include "FsUserDataArchive_loadAll_101ba030.h"
-#include "TextInputFiles_BuildSlotLinks_101a8410.h"
 #include "TextInputFiles_NoOpC_101aff30.h"
 
+/* not converted yet: TextInputFiles_BuildSlotLinks */
+#ifdef XI_JUDGE32
+#include "TextInputFiles_BuildSlotLinks_101a8410.h"
+#define TextInputFiles_BuildSlotLinks(a0, a1, a2) (TextInputFiles_BuildSlotLinks)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void TextInputFiles_BuildSlotLinks(uintptr_t, uintptr_t, uintptr_t *);
+#endif
 uint32_t FsGameIn(uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -42,7 +48,7 @@ uint32_t FsGameIn(uintptr_t in_edx, uintptr_t *out_edx)
     {
         ecx = g_106626cc;
         *out_edx = edx;
-        t5 = ((XI_AT(-4) FsConfig_loadConfig((struct o_10195350_0 *)ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        t5 = ((XI_AT(-4) FsConfig_loadConfig(ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
@@ -54,6 +60,8 @@ uint32_t FsGameIn(uintptr_t in_edx, uintptr_t *out_edx)
     }
     return (uint32_t)eax;
 }
+
+#undef TextInputFiles_BuildSlotLinks
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsGameIn(a0, a1, a2) (XI_SP(a1) FsGameIn((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

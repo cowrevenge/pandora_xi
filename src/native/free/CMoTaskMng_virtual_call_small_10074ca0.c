@@ -12,7 +12,7 @@ uintptr_t CMoTaskMng_virtual_call_small(struct o_10074ca0_0 *self, uint32_t entr
     }
     for (; ; )
     {
-        struct o_100446a0_v307 *vtable = ((struct o_10074ca0_v3 *)node)->f_0;
+        struct o_100446a0_v319 *vtable = ((struct o_10074ca0_v3 *)node)->f_0;
         struct o_10074ca0_v8 *next = ((struct o_10074ca0_v3 *)node)->f_c;
         uint32_t target = vtable->f_1c;
         *out_eax = (uintptr_t)vtable;

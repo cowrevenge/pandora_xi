@@ -12,10 +12,12 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 uint32_t gcGroupCheckID(uint32_t arg1, void *arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_edi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -33,7 +35,7 @@ uint32_t gcGroupCheckID(uint32_t arg1, void *arg2, uintptr_t in_edx, uintptr_t *
     *out_eax = t1;
     *out_ecx = (uintptr_t)arg2;
     *out_edx = ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)arg1);
-    t2 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 1u, 1u, 1u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x78u, out_eax, out_ecx, out_edx, 0x78u, 1u, 1u);
+    t2 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 1u, 1u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0x78u, &pnx_callee_eax, out_ecx, out_edx, 0x78u, 1u, 1u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 != 0)
@@ -48,9 +50,8 @@ L_100e9834:;
     return (uint32_t)eax & 0xffffff00u;
 L_100e9837:;
     *out_eax = eax;
-    t5 = enQueSet((struct o_100ddd20_0 *)eax, 4u, 0u, &pnx_callee_edx);
+    t5 = enQueSet((struct o_100ddd20_0 *)eax, 4u, 0u, out_edx);
     return ((uint32_t)t5 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
 }
 
 #undef gcZoneSendQueSearch

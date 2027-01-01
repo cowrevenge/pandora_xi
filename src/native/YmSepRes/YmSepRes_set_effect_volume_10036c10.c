@@ -5,8 +5,8 @@
 
 uintptr_t YmSepRes_set_effect_volume(uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t eax = (uint32_t)(*out_eax);
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
     uint32_t t2;
@@ -24,7 +24,7 @@ uintptr_t YmSepRes_set_effect_volume(uintptr_t arg1, uint32_t arg2, uintptr_t ar
     }
     *out_eax = arg3;
     *out_edx = in_edx;
-    t1 = (XI_AT(-16) SqsSeVolumeDirect(arg1, arg3, arg2, (uint32_t)eax, out_eax));
+    t1 = SqsSeVolumeDirect(arg1, arg3, arg2, (*out_eax), &pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);
     ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
     *out_edx = t2;
@@ -39,7 +39,7 @@ L_10036c3f:;
     {
         *out_eax = arg1;
         *out_edx = arg3;
-        t3 = (XI_AT(-16) SqsSeVolumeDirect(arg1, arg3, 0u, (uint32_t)eax, out_eax));
+        t3 = SqsSeVolumeDirect(arg1, arg3, 0u, (*out_eax), &pnx_callee_eax);
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -51,4 +51,4 @@ L_10036c5c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSepRes_set_effect_volume(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) YmSepRes_set_effect_volume((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define YmSepRes_set_effect_volume(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)YmSepRes_set_effect_volume((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

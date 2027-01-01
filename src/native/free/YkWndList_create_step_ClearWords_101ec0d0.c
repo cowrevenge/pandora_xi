@@ -6,8 +6,8 @@
 
 void YkWndList_create_step_ClearWords(struct o_101ec0d0_0 *param_1, struct o_101ec0d0_1 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (uintptr_t)((struct o_10023290_v51 *)(*out_ecx));
-    (NetCellFont_ClearWords(((struct o_10023290_v51 *)(*out_ecx))), 0u);
+    *out_esi = (uintptr_t)((struct o_10023290_v50 *)(*out_ecx));
+    (NetCellFont_ClearWords(((struct o_10023290_v50 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;

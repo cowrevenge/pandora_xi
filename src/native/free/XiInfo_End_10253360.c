@@ -14,25 +14,38 @@
 extern void XiInfo_End_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define XiInfo_End_shared_step(sp, ...) (XiInfo_End_shared_step)(__VA_ARGS__)
 #endif
-void XiInfo_End(void *self, void *in_edi, uint32_t in_esi, uint32_t saved_edi, uint32_t saved_esi, uintptr_t *out_edi, uintptr_t *out_esi)
+void XiInfo_End(void *self, uint32_t in_edi, uint32_t in_esi, uint32_t saved_edi, uint32_t saved_esi, uintptr_t *out_edi, uintptr_t *out_esi, uint32_t in_eax, uint32_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    *out_edi = (uintptr_t)self;
-    *out_esi = 0u;
-    do
+    uint32_t reg_eax = in_eax;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edx = in_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    eax = in_eax;
+    edx = in_edx;
+    esi = 0u;
+L_10253366:;
+    reg_eax = eax;
+    t1 = (XiInfo_End_shared_step(-16, (uintptr_t)self, esi, edx, &pnx_callee_eax, &reg_ecx, &reg_edx), (uint32_t)pnx_callee_eax);
+    t2 = (uint32_t)reg_edx;
+    eax = t1;
+    edx = t2;
+    if (((int32_t)(esi + 1u)) < 3)
     {
-        (XiInfo_End_shared_step(-16, (uintptr_t)in_edi, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
-        *out_esi = in_esi + 1u;
+        esi = esi + 1u;
+        goto L_10253366;
     }
-    while (((int32_t)in_esi) < 3);
-    *out_esi = saved_esi;
-    *out_edi = saved_edi;
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
 }
 
 #undef XiInfo_End_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiInfo_End(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) XiInfo_End((void *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define XiInfo_End(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) XiInfo_End((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (a8), (a9)))

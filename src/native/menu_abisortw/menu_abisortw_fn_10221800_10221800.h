@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_abisortw_fn_10221800(void);
+uint32_t menu_abisortw_fn_10221800(uint32_t in_eax);

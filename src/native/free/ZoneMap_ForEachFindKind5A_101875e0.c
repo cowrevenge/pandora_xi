@@ -3,19 +3,44 @@
 #include "ZoneMap_ForEachFindKind5A_101875e0.h"
 #include "YmCombineWeather_FindKind5A_1018aac0.h"
 
-void ZoneMap_ForEachFindKind5A(struct o_101875e0_0 *self, uintptr_t saved_esi, uintptr_t *out_esi)
+uintptr_t ZoneMap_ForEachFindKind5A(struct o_101875c0_0 *self, uint32_t saved_esi, uintptr_t *out_esi, uintptr_t in_eax, uintptr_t in_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t node = (uintptr_t)self->f_10;
-    while (((struct o_1006b090_v8 *)node) != 0)
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_edx = in_edx;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (self->f_10 == 0)
     {
-        ((XI_AT(-8) YmCombineWeather_FindKind5A(0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
-        node = (uintptr_t)((struct o_1006b090_v8 *)node)->f_8;
+        eax = in_eax;
+        goto L_101875f6;
     }
+    eax = in_eax;
+    edx = in_edx;
+    esi = (uintptr_t)self->f_10;
+L_101875e8:;
+    reg_edx = edx;
+    {
+        reg_ecx = (uintptr_t)((struct o_1006b090_v9 *)esi);
+        t1 = (XI_AT(-8) YmCombineWeather_FindKind5A(eax, reg_ebx, reg_edi, (uint32_t)(*out_esi), &reg_ecx, &reg_edx));
+    }
+    t2 = reg_edx;
+    eax = t1;
+    edx = t2;
+    if (((struct o_1006b090_v9 *)esi)->f_8 != 0)
+    {
+        esi = (uintptr_t)((struct o_1006b090_v9 *)esi)->f_8;
+        goto L_101875e8;
+    }
+L_101875f6:;
     *out_esi = saved_esi;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMap_ForEachFindKind5A(a0, a1, a2, a3) (XI_SP(a2) ZoneMap_ForEachFindKind5A((struct o_101875e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define ZoneMap_ForEachFindKind5A(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) ZoneMap_ForEachFindKind5A((struct o_101875c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5))))

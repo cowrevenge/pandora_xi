@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "DmsgTextSubG_get_member_indirect_a_10258ac0.h"
 
-void DmsgTextSubG_get_member_indirect_a(struct o_100030c0_v14 *param_1, uintptr_t *out_eax)
+void DmsgTextSubG_get_member_indirect_a(struct o_100030c0_v5 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_8;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgTextSubG_get_member_indirect_a(a0, a1) DmsgTextSubG_get_member_indirect_a((struct o_100030c0_v14 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define DmsgTextSubG_get_member_indirect_a(a0, a1) DmsgTextSubG_get_member_indirect_a((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

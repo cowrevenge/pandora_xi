@@ -10,7 +10,7 @@ uintptr_t CBasePin_DisconnectInternal(uintptr_t arg1, uint32_t in_edx, uintptr_t
     struct o_1005e0e0_0 *t1;
     uintptr_t t2;
     uint32_t t3;
-    struct o_100030c0_v14 **t4;
+    struct o_100030c0_v5 **t4;
     if (((struct o_10262c60_0 *)arg1)->f_18 == 0)
     {
         goto L_10262c8d;

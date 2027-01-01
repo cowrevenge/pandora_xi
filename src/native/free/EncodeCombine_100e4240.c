@@ -2,15 +2,15 @@
 #define XI_TYPED
 #include "EncodeCombine_100e4240.h"
 
-uint32_t EncodeCombine(struct o_100e4240_0 *arg1, uint32_t in_ebp, uint32_t in_ebx)
+uint32_t EncodeCombine(struct o_100e4240_0 *arg1, uintptr_t in_ebp, uintptr_t in_ebx)
 {
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
-    uint32_t edi;
+    uintptr_t ebp;
+    uintptr_t ebx;
+    uintptr_t edi;
     uint32_t edx;
     uint32_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -25,7 +25,7 @@ uint32_t EncodeCombine(struct o_100e4240_0 *arg1, uint32_t in_ebp, uint32_t in_e
         ebx = in_ebx;
         ebp = in_ebp;
     L_100e4252:;
-        t1 = (ebp & 0xffff0000u) | arg1->a_a[(int32_t)eax];
+        t1 = ((uint32_t)ebp & 0xffff0000u) | arg1->a_a[(int32_t)eax];
         if (((int32_t)eax) <= 0)
         {
             ebp = t1;
@@ -38,11 +38,11 @@ uint32_t EncodeCombine(struct o_100e4240_0 *arg1, uint32_t in_ebp, uint32_t in_e
     L_100e4261:;
         if (arg1->a_a[(int32_t)edx] <= ((uint16_t)edi))
         {
-            ebx = (ebx & 0xffff0000u) | arg1->a_a[(int32_t)edx];
+            ebx = ((uint32_t)ebx & 0xffff0000u) | arg1->a_a[(int32_t)edx];
         }
         else
         {
-            ebx = (ebx & 0xffff0000u) | arg1->a_a[(int32_t)edx];
+            ebx = ((uint32_t)ebx & 0xffff0000u) | arg1->a_a[(int32_t)edx];
             esi = edx;
             edi = ebx;
         }
@@ -60,7 +60,7 @@ uint32_t EncodeCombine(struct o_100e4240_0 *arg1, uint32_t in_ebp, uint32_t in_e
             t3 = arg1->a_1a[(int32_t)eax];
             arg1->a_1a[(int32_t)esi] = (uint8_t)((uint8_t)t3);
             arg1->a_1a[(int32_t)eax] = (uint8_t)((uint8_t)t2);
-            ebx = (ebx & 0xffffff00u) | t3;
+            ebx = ((uint32_t)ebx & 0xffffff00u) | t3;
         }
     L_100e4292:;
         if (((int32_t)(eax - 1u)) > 0)
@@ -104,4 +104,4 @@ L_100e42ce:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EncodeCombine(a0, a1, a2) EncodeCombine((struct o_100e4240_0 *)(uintptr_t)(a0), (a1), (a2))
+#define EncodeCombine(a0, a1, a2) EncodeCombine((struct o_100e4240_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

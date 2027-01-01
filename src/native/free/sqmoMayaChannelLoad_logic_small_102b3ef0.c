@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqmoMayaChannelLoad_logic_small_102b3ef0.h"
 
-void sqmoMayaChannelLoad_logic_small(struct o_10163090_0 *param_1, uint32_t param_2, uint32_t param_3)
+void sqmoMayaChannelLoad_logic_small(struct o_101f4160_2 *param_1, uint32_t param_2, uint32_t param_3)
 {
     param_1->f_c = param_2;
     param_1->f_10 = param_3;
@@ -10,4 +10,4 @@ void sqmoMayaChannelLoad_logic_small(struct o_10163090_0 *param_1, uint32_t para
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoMayaChannelLoad_logic_small(a0, a1, a2) sqmoMayaChannelLoad_logic_small((struct o_10163090_0 *)(uintptr_t)(a0), (a1), (a2))
+#define sqmoMayaChannelLoad_logic_small(a0, a1, a2) sqmoMayaChannelLoad_logic_small((struct o_101f4160_2 *)(uintptr_t)(a0), (a1), (a2))

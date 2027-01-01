@@ -8,7 +8,7 @@ uint32_t CDynamicOutputPin_StartUsingOutputPin_eh_unwind(uint32_t ebp, uint32_t 
     uintptr_t ecx = ebp - 0x18u;
     *out_edx = edx;
     *out_ecx = ecx;
-    *out_eax = (CCritSec_Unlock((uint32_t *)ecx), 0u);
+    *out_eax = (CCritSec_Unlock((struct o_100013c0_t3 *)ecx), 0u);
     *out_edx = (uint32_t)(*out_edx);
     return (uint32_t)(*out_eax);
     return 0u;

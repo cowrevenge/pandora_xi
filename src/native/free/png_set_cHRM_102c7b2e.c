@@ -21,7 +21,7 @@ extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void png_set_cHRM(void *self, struct o_102c3756_1 *arg1, struct o_102c7b2e_2 *arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, double arg_0xc, double arg_0x14, double arg_0x1c, double arg_0x24, double arg_0x2c, double arg_0x34, double arg_0x3c, double arg_0x44, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+void png_set_cHRM(void *self, struct o_102bcafa_1 *arg1, struct o_102c7b2e_2 *arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, double arg_0xc, double arg_0x14, double arg_0x1c, double arg_0x24, double arg_0x2c, double arg_0x34, double arg_0x3c, double arg_0x44, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -305,7 +305,7 @@ L_102c7d41:;
 L_102c7d43:;
     loc_c = (uintptr_t)(&g_103c9640);
 L_102c7d51:;
-    (png_warning(-20, 0x0u, (uintptr_t)arg1, (uintptr_t)((struct o_102c365f_2 *)loc_c), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi), 0u);
+    (png_warning(-20, 0x0u, (uintptr_t)arg1, (uintptr_t)((struct o_102c4adb_v257 *)loc_c), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi), 0u);
     goto L_102c7d5b;
 L_102c7d4a:;
 L_102c7d4c:;
@@ -317,4 +317,4 @@ L_102c7d4c:;
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_cHRM(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a7) png_set_cHRM((void *)(uintptr_t)(a0), (struct o_102c3756_1 *)(uintptr_t)(a1), (struct o_102c7b2e_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define png_set_cHRM(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a7) png_set_cHRM((void *)(uintptr_t)(a0), (struct o_102bcafa_1 *)(uintptr_t)(a1), (struct o_102c7b2e_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

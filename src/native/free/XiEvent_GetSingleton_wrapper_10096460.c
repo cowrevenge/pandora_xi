@@ -18,8 +18,8 @@ uint32_t XiEvent_GetSingleton_wrapper(void *self, uint32_t in_eax, uint32_t in_e
     edx = t2;
     ecx = (uint32_t)ecx + 0x858u;
     *out_edx = edx;
-    *((uint32_t *)ecx);
-    return *((uint32_t *)ecx);
+    ((struct o_100013c0_t3 *)ecx)->f_0;
+    return ((struct o_100013c0_t3 *)ecx)->f_0;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -11,7 +11,7 @@ void CBaseList_AddTail(struct o_10269e30_0 *self, struct o_10269e30_1 *arg1, str
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax = (uintptr_t)((struct o_10261e70_v68 *)(*out_eax));
+    uintptr_t eax = (uintptr_t)((struct o_10261e70_v38 *)(*out_eax));
     uintptr_t ecx;
     uintptr_t edx = in_edx;
     struct o_10269ac0_v15 *t1;
@@ -23,7 +23,7 @@ void CBaseList_AddTail(struct o_10269e30_0 *self, struct o_10269e30_1 *arg1, str
     {
         goto L_10269e4b;
     }
-    *out_eax = (uintptr_t)((struct o_10269e30_v15 *)(XI_AT(-16) CBaseList_AddHeadI((struct o_10269d20_0 *)self, arg2, (struct o_10269d20_2 *)eax, edx)));
+    *out_eax = (uintptr_t)((struct o_10269e30_v15 *)(XI_AT(-16) CBaseList_AddHeadI((struct o_10269d20_0 *)self, arg2, (struct o_10269320_v237 *)eax, edx)));
     return;
 L_10269e4b:;
     if ((uintptr_t)arg1 != (uintptr_t)self->f_4)

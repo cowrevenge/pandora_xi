@@ -3,7 +3,7 @@
 #include "YmResourceFile_DeleteAllChild_10073f20.h"
 #include "YmResourceFile_YmResourceFile_unlink_child_10073c30.h"
 
-uintptr_t YmResourceFile_DeleteAllChild(uint32_t arg4, uint32_t arg5, uintptr_t *arg1, struct o_10073f20_3 *arg2, uint32_t arg3, uintptr_t *out_edx)
+uintptr_t YmResourceFile_DeleteAllChild(uint32_t arg4, uint32_t arg5, struct o_10004ed0_0 *arg1, struct o_10073f20_3 *arg2, uint32_t arg3, uintptr_t *out_edx)
 {
     struct o_10073f20_v17 *eax;
     uintptr_t ecx;
@@ -39,7 +39,7 @@ L_10073f66:;
         goto L_10073f66;
     }
     ecx = (uintptr_t)eax->f_2c;
-    *arg1 = ecx;
+    arg1->f_0 = ecx;
     *out_edx = arg4 & arg5;
     return (uintptr_t)arg1;
 L_10073f84:;
@@ -66,7 +66,7 @@ L_10073f99:;
     }
     ecx = (uintptr_t)((struct o_10073f20_v17 *)ecx)->f_2c;
 L_10073fac:;
-    *arg1 = ecx;
+    arg1->f_0 = ecx;
     *out_edx = arg4 & arg5;
     return (uintptr_t)arg1;
 L_10073fb8:;
@@ -91,11 +91,11 @@ L_10073fbf:;
         goto L_10073fbf;
     }
 L_10073fd5:;
-    *arg1 = 0u;
+    arg1->f_0 = 0u;
     *out_edx = arg4 & arg5;
     return (uintptr_t)arg1;
-    return (uintptr_t)(eax);
+    return (uintptr_t)((uintptr_t)(eax));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_DeleteAllChild(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)YmResourceFile_DeleteAllChild((a0), (a1), (uintptr_t *)(uintptr_t)(a2), (struct o_10073f20_3 *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6)))
+#define YmResourceFile_DeleteAllChild(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)YmResourceFile_DeleteAllChild((a0), (a1), (struct o_10004ed0_0 *)(uintptr_t)(a2), (struct o_10073f20_3 *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6)))

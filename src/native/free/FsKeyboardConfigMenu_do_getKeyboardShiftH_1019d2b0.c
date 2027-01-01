@@ -6,9 +6,7 @@
 
 void FsKeyboardConfigMenu_do_getKeyboardShiftH(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -20,31 +18,31 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
+
     if ((XI_GLOBAL(uint8_t, 0x1037a1a0u)) != 0xffu)
     {
         eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1037a1a0u));
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uint32_t)(uintptr_t)(self);
         edx = in_edx;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x29u);
+        esi = (uint32_t)(uintptr_t)(self) + 0x29u;
         edi = 0x1037a1a0u;
 L_1019d2c3: ;
         *out_ecx = ecx;
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = getKeyboardShiftH((uint32_t)(uint8_t)(eax));
+        t1 = getKeyboardShiftH(eax);
         t2 = (*out_ecx);
         t3 = (*out_edx);
-        xi_st8(XI_PTR(unsigned char *, esi) + (0), (uint8_t)((uint8_t)t1));
-        if (xi_ld8(XI_PTR(unsigned char *, edi) + (4)) != 0xffu)
+        xi_st8(XI_PTR(unsigned char *, esi), (uint8_t)((uint8_t)t1));
+        if (xi_ld8(XI_PTR(unsigned char *, edi + 4u)) != 0xffu)
         {
-            eax = (t1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi) + (4));
+            eax = (t1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi + 4u));
             ecx = t2;
             edx = t3;
             esi = esi + 1u;
             edi = edi + 4u;
             goto L_1019d2c3;
         }
-        eax = (t1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi) + (4));
+        eax = (t1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi + 4u));
         ecx = t2;
         edx = t3;
         if ((XI_GLOBAL(uint8_t, 0x1037a1a0u)) != 0xffu)
@@ -63,8 +61,7 @@ L_1019d2eb: ;
             eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi + esi));
             *out_eax = eax;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x8u;
-            t4 = (FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step((uint32_t)(uint8_t)(eax), (uint32_t)(uint8_t)(0u)), 0u);
+            t4 = FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step(eax, 0u);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             if ((int32_t)(esi + 1u) < 4)
@@ -79,9 +76,9 @@ L_1019d2eb: ;
             ecx = t5;
             edx = t6;
 L_1019d303: ;
-            if (xi_ld8(XI_PTR(unsigned char *, ebx) + (4)) != 0xffu)
+            if (xi_ld8(XI_PTR(unsigned char *, ebx + 4u)) != 0xffu)
             {
-                eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx) + (4));
+                eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + 4u));
                 edi = ebx + 4u;
                 ebx = ebx + 4u;
                 goto L_1019d2e9;

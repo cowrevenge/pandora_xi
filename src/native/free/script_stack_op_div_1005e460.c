@@ -7,31 +7,31 @@
 
 uint32_t script_stack_op_div(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t t1;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-;
+
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t1 = (uint32_t)(uintptr_t)(script_value_div((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), arg2, (*out_edx), in_esi, (pnx_sp0_src - 0x18u), arg2, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = script_value_div(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x18u), arg2, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_edx);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t1));
-    t3 = (uint32_t)(uintptr_t)((script_value_copy((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), XI_CAST(uint32_t *, t1)), 0u));
-    t4 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t4));
-    t5 = xi_ld32(XI_PTR(unsigned char *, t3) + (4));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t5));
-    (script_value_free_owned_string((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = script_value_copy(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self)), XI_CAST(uint32_t *, t1));
+    t4 = xi_ld32(XI_PTR(unsigned char *, t3));
+    xi_st32(XI_PTR(unsigned char *, arg1), (uint32_t)(t4));
+    t5 = xi_ld32(XI_PTR(unsigned char *, t3 + 4u));
+    xi_st32(XI_PTR(unsigned char *, arg1 + 4u), (uint32_t)(t5));
+    script_value_free_owned_string((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), reg_eax, (pnx_sp0_src - 0x10u), out_edx);
     return arg1;
-    return 0u;
 }

@@ -50,15 +50,15 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -77,17 +77,17 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
     uint32_t t13;
     uint32_t t14;
     uint32_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     uintptr_t t17;
     uint32_t t18;
     uintptr_t t19;
     uint32_t t2;
     uintptr_t t20;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uint32_t t9;
     switch (pnx_entry)
@@ -99,14 +99,14 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             ebx = (uintptr_t)machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10317c61;
         case 2:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -115,14 +115,14 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             ebx = (uintptr_t)machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10317c6b;
         case 3:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -131,14 +131,14 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             ebx = (uintptr_t)machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10317c71;
         case 4:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -146,14 +146,14 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = (uintptr_t)machine_esi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10317c93;
         case 5:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -163,14 +163,14 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10317c9d;
         case 6:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -180,14 +180,14 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10317cad;
         case 7:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -197,14 +197,14 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10317cba;
         case 8:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -214,14 +214,14 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10317cc1;
         case 9:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -231,14 +231,14 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10317cc3;
         case 10:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -248,14 +248,14 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10317cd8;
         case 11:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -265,14 +265,14 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10317ce3;
         case 12:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -282,7 +282,7 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             in_ebp = machine_ebp;
             in_esi = (uintptr_t)machine_esi;
             in_edi = machine_edi;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10317ceb;
         case 13:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -292,7 +292,7 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             in_ebp = machine_ebp;
             in_esi = (uintptr_t)machine_esi;
             in_edi = machine_edi;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10317cf1;
         case 14:
             eax = (uintptr_t)((struct x_menu_conf1 *)(*out_eax));
@@ -302,7 +302,7 @@ uintptr_t free_setlocale_get_all_10317c51(uint32_t pnx_entry, void *self, uintpt
             in_ebp = machine_ebp;
             in_esi = (uintptr_t)machine_esi;
             in_edi = machine_edi;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10317cfc;
         default:
             break;
@@ -331,7 +331,7 @@ E_10317c71:;
     t3 = *((uint8_t *)eax);
     *((uint8_t *)eax) = (uint8_t)0u;
     *out_ecx = ecx;
-    t4 = ((uint32_t)free_strcats_10317e25(-40, (*out_ecx), (uintptr_t)g_103d0734.f_0, 3u, (uintptr_t)((uint8_t *)eax), edi, edx, esi, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)g_103d0734.f_0, 3u));
+    t4 = free_strcats_10317e25(-40, (*out_ecx), (uintptr_t)g_103d0734.f_0, 3u, (uintptr_t)((uint8_t *)eax), edi, edx, esi, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)g_103d0734.f_0, 3u);
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     eax = t4;
@@ -341,11 +341,11 @@ E_10317c93:;
     ebx = (uintptr_t)(&g_103d0740);
     ebp = 1u;
     esi = (uintptr_t)(&g_103d0740);
-    edi = (uintptr_t)((&g_1034f7e0.f_138));
+    edi = (uintptr_t)(&g_1034f918);
 L_10317c9d:;
 E_10317c9d:;
     *out_ecx = ecx;
-    t7 = ((uint32_t)fn_10317510(-28, 0x0u, (uintptr_t)g_103d0734.f_0, (uintptr_t)(&g_1034a2b4), eax, (*out_ecx), edi, edx, eax, edx, &pnx_callee_edi));
+    t7 = fn_10317510(-28, 0x0u, (uintptr_t)g_103d0734.f_0, (uintptr_t)(&g_1034a2b4), eax, (*out_ecx), edi, edx, eax, edx, &pnx_callee_edi);
     t8 = (*out_ecx);
     t9 = (uint32_t)(*out_edx);
     eax = t7;
@@ -372,9 +372,9 @@ E_10317cba:;
         ebp = 0u;
     }
 E_10317cc3:;
-    t15 = ((struct o_n18780 *)((unsigned char *)((struct o_10317c51_v153 *)esi) - 4))->f_0;
+    t15 = ((struct o_n18956 *)((unsigned char *)((struct o_10317c51_v153 *)esi) - 4))->f_0;
     *out_ecx = ecx;
-    t16 = ((uint32_t)free_strcats_10317e25(-40, (*out_ecx), (uintptr_t)g_103d0734.f_0, 3u, eax, edi, edx, (uintptr_t)((struct o_10317c51_v153 *)esi), out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)g_103d0734.f_0, 3u));
+    t16 = free_strcats_10317e25(-40, (*out_ecx), (uintptr_t)g_103d0734.f_0, 3u, eax, edi, edx, (uintptr_t)((struct o_10317c51_v153 *)esi), out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)g_103d0734.f_0, 3u);
     t17 = (*out_ecx);
     t18 = (uint32_t)(*out_edx);
     eax = t16;
@@ -409,7 +409,7 @@ E_10317cfc:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return *(&g_103d0740.f_c);
+    return *((uintptr_t *)&g_103d0740.p_c);
     return eax;
 }
 

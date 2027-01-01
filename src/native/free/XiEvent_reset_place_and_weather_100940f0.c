@@ -8,10 +8,12 @@
 
 void XiEvent_reset_place_and_weather(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -27,23 +29,23 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))) + (444)) == 0u)
+
+    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u)) + 0x1bcu)) == 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x1065cb04u));
         edx = in_edx;
-        esi = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))) + (444));
+        esi = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u)) + 0x1bcu));
     }
     else
     {
         ecx = (XI_GLOBAL(uint32_t, 0x1065cb04u));
-        esi = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))) + (444));
+        esi = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u)) + 0x1bcu));
         *out_eax = in_eax;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (XiZone_SetPlaceCode(XI_CAST(uint32_t *, ecx), 0xffffffffu), 0u);
+        t1 = XiZone_SetPlaceCode(XI_CAST(uint32_t *, ecx), 0xffffffffu);
         t2 = (*out_edx);
         t3 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
-        (XiZone_SetTreeState1BC(XI_CAST(unsigned char *, t3), 1u, 0u, t2, (pnx_sp0_src - 0xcu), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        XiZone_SetTreeState1BC(XI_CAST(unsigned char *, t3), 1u, reg_edi, t2, (pnx_sp0_src - 0xcu), &pnx_callee_edi, out_edx);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         ecx = t4;
@@ -53,8 +55,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_esi = esi;
     *out_eax = t6;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = XiEvent_set_area_weather(XI_CAST(unsigned char *, ecx), t6, 0u, 0u, 0u, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = XiEvent_set_area_weather(XI_CAST(unsigned char *, ecx), t6, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), (pnx_sp0_src - 0xcu), out_ecx, out_edx);
     t8 = (*out_edx);
     if ((uint8_t)t7 != 0u)
     {
@@ -65,8 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         eax = t7;
         edx = t8;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t9 = (XiZone_UpdateTree(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), eax, edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t9 = (XiZone_UpdateTree(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), eax, edx, (pnx_sp0_src - 0x8u), &pnx_callee_eax, out_edx), pnx_callee_eax);
         t10 = (*out_edx);
         eax = t9;
         edx = t10;
@@ -75,10 +75,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t11 = (XiZone_SetPlaceCode(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0xffffffffu), 0u);
+        t11 = XiZone_SetPlaceCode(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0xffffffffu);
         t12 = (*out_edx);
-        (XiZone_SetTreeState1BC(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), esi, 0u, t12, (pnx_esp - 0x8u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        XiZone_SetTreeState1BC(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), esi, reg_edi, t12, (pnx_sp0_src - 0xcu), &pnx_callee_edi, out_edx);
     }
     *out_esi = in_esi;
     return;

@@ -18,8 +18,7 @@ void Chn_InitDefaults(uintptr_t in_edx, uintptr_t arg_0x4)
     t1->f_60 = 0u;
     t1->f_64 = 0u;
     arg_0x4 = (uintptr_t)(&t1->a_20[0]);
-    SqcoConnector_Init(0);
-    return;
+    SqcoConnector_Init((struct o_1028d710_0 *)((struct o_1027e080_v12 *)arg_0x4));
     return;
 }
 

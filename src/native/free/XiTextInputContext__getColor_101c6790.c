@@ -3,18 +3,18 @@
 #include "XiTextInputContext__getColor_101c6790.h"
 #include "CTkMsgWinData_fn_10129c70_10129c70.h"
 
-uintptr_t XiTextInputContext__getColor(void *self, void *in_edx, uintptr_t arg_0x4)
+uintptr_t XiTextInputContext__getColor(void *self, uintptr_t in_edx, uintptr_t arg_0x4)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uint32_t eax;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edx = in_edx;
+    uintptr_t eax;
     uint32_t t1;
-    if ((((uint32_t)((int8_t)((uint32_t)arg_0x4))) - 0x64u) > 5u)
+    if ((((uint32_t)((int8_t)((uint8_t)((uint32_t)arg_0x4)))) - 0x64u) > 5u)
     {
         goto L_101c67d8;
     }
-    eax = ((uint32_t)((int8_t)((uint32_t)arg_0x4))) - 0x64u;
-    switch (eax)
+    eax = ((uint32_t)((int8_t)((uint8_t)((uint32_t)arg_0x4)))) - 0x64u;
+    switch ((uint32_t)eax)
     {
         case 1:
             goto L_101c67a4;
@@ -29,25 +29,24 @@ uintptr_t XiTextInputContext__getColor(void *self, void *in_edx, uintptr_t arg_0
         case 0:
             goto L_101c67d8;
         default:
-            XI_TRAP(0x1c679du, "switch");
+            XI_TRAP(0u, "switch");
     }
     return 0;
 L_101c67a4:;
     arg_0x4 = 0xa0u;
-    return CTkMsgWinData_fn_10129c70((uintptr_t)in_edx, (uintptr_t)self, (uintptr_t)in_edx, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx);
+    return CTkMsgWinData_fn_10129c70((uintptr_t)self, eax, in_edx, arg_0x4, &reg_ecx, &reg_edx);
 L_101c67b1:;
     arg_0x4 = 0x9eu;
-    return CTkMsgWinData_fn_10129c70((uintptr_t)in_edx, (uintptr_t)self, (uintptr_t)in_edx, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx);
+    return CTkMsgWinData_fn_10129c70((uintptr_t)self, eax, in_edx, arg_0x4, &reg_ecx, &reg_edx);
 L_101c67be:;
     arg_0x4 = 0x9fu;
-    return CTkMsgWinData_fn_10129c70((uintptr_t)in_edx, (uintptr_t)self, (uintptr_t)in_edx, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx);
+    return CTkMsgWinData_fn_10129c70((uintptr_t)self, eax, in_edx, arg_0x4, &reg_ecx, &reg_edx);
 L_101c67cb:;
     arg_0x4 = 0xcfu;
-    return CTkMsgWinData_fn_10129c70((uintptr_t)in_edx, (uintptr_t)self, (uintptr_t)in_edx, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx);
+    return CTkMsgWinData_fn_10129c70((uintptr_t)self, eax, in_edx, arg_0x4, &reg_ecx, &reg_edx);
 L_101c67d8:;
     return 0x80808080u;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiTextInputContext__getColor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiTextInputContext__getColor((void *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3)))
+#define XiTextInputContext__getColor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiTextInputContext__getColor((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3)))

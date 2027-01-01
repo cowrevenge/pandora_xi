@@ -18,16 +18,16 @@ uint32_t BuildReportAttrLine_do__copyData(uint32_t *self, uintptr_t arg1, uintpt
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-16)))
 #else
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
+    struct o_10010020_4 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
     struct x_menu_conf1 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -38,9 +38,9 @@ uint32_t BuildReportAttrLine_do__copyData(uint32_t *self, uintptr_t arg1, uintpt
     uintptr_t edx;
     uint32_t esi;
     uintptr_t t1;
-    l_14 = in_ebx;
-    l_18 = in_esi;
-    l_1c = in_edi;
+    l_14.f_0 = in_ebx;
+    l_18.f_0 = in_esi;
+    l_1c.f_0 = in_edi;
     edx = (uintptr_t)(&l_10);
     edi = 0u;
 L_1010c4de:;
@@ -72,7 +72,7 @@ L_1010c500:;
         goto L_1010c4de;
     }
 L_1010c506:;
-    l_20 = (uintptr_t)(&l_10);
+    l_20.f_0 = (uintptr_t)(&l_10);
     *((uint8_t *)edx) = (uint8_t)0u;
     t1 = GNString__copyData(-36, arg1, (uintptr_t)(&l_10), 0u, (uintptr_t)(&l_10), in_ebx, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     return eax;

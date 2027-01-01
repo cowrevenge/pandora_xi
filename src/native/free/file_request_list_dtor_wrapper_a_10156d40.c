@@ -31,10 +31,10 @@ void file_request_list_dtor_wrapper_a(struct o_10156d40_0 *self, uint32_t in_edx
     *out_eax = t1;
     t2 = (uint32_t)(XI_AT(-12) operator_delete(t1, out_eax, &pnx_callee_ecx));
     t3 = (*out_edx);
-    t4 = (file_request_list_cancel_and_free(-4, (uintptr_t)(&self->p_860), t3, out_eax, out_edx), (uint32_t)(*out_eax));
+    t4 = (uint32_t)(file_request_list_cancel_and_free(-4, (uintptr_t)(&self->p_860), t3, out_eax, out_edx), (*out_eax));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    (XI_AT(-4) file_buffer_release_data((struct o_10257b40_0 *)(&self->f_810), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    (XI_AT(-4) file_buffer_release_data((struct o_10257b40_0 *)(&self->a_810[0]), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     return;
     return;
 }

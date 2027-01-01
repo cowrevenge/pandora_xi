@@ -4,6 +4,7 @@
 #include "fn_10313de9_10313de9.h"
 #include "sqmdDMBIntArrayPad_10286b10.h"
 #include "sqmdDMBIntArraySave_10286a80.h"
+#include "sqmdDMBMatrixArraySave_102867c0.h"
 #include "sqmdDMBPtrArrayPad_10286a00.h"
 #include "sqmdDMBPtrArraySave_10286970.h"
 #include "sqmdDMBUpdaterEncode_10286620.h"
@@ -19,18 +20,6 @@
 #else
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmdDMBMatrixArraySave */
-#ifdef XI_JUDGE32
-#include "sqmdDMBMatrixArraySave_102867c0.h"
-#ifdef XI_STACK
-#define sqmdDMBMatrixArraySave(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, ...) ((uintptr_t)(uint32_t)(sqmdDMBMatrixArraySave)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define sqmdDMBMatrixArraySave(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, ...) ((uintptr_t)(uint32_t)(sqmdDMBMatrixArraySave)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t sqmdDMBMatrixArraySave(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define sqmdDMBMatrixArraySave(sp, ...) (sqmdDMBMatrixArraySave)(__VA_ARGS__)
 #endif
 /* not converted yet: fn_10314d95 */
 #ifdef XI_JUDGE32
@@ -234,7 +223,7 @@ uint32_t sqmdDMBIntListSave(void *self, struct o_102861e0_1 *arg1, uintptr_t arg
     uint32_t t78;
     uint32_t t79;
     uintptr_t t8;
-    struct o_10001e70_v183 *t80;
+    struct o_10001e70_v187 *t80;
     uint32_t t81;
     uintptr_t t82;
     uint32_t t83;
@@ -300,7 +289,7 @@ uint32_t sqmdDMBIntListSave(void *self, struct o_102861e0_1 *arg1, uintptr_t arg
         ebp = t11;
         ebx = eax;
     }
-    t13 = arg1->a_0[7];
+    t13 = arg1->f_1c;
     *out_ebx = ebx;
     *out_eax = eax;
     *out_ecx = (uintptr_t)t13;
@@ -368,7 +357,7 @@ L_1028627c:;
     *out_ebx = ebx;
     *out_eax = t33;
     t34 = (XI_AT(-32) sqmdDMBPtrArraySave(((void *)(*out_ecx)), t33, ebx, arg2, edi, edx, in_esi, out_eax, out_ecx, out_edx));
-    t35 = (*out_edx);
+    t35 = (uint32_t)(*out_edx);
     t36 = arg1->f_30;
     *out_ebx = ebx;
     *out_ecx = (uintptr_t)t36;
@@ -442,7 +431,7 @@ L_102862e3:;
     *out_ecx = (uintptr_t)t57;
     *out_eax = (XI_AT(-44) sqmdDMBPtrArrayPad(((void *)(*out_ecx)), 0x10u, arg2, edi, t58, in_esi, out_eax, out_ecx, out_edx));
     t59 = ((void *)(*out_ecx));
-    t60 = (*out_edx);
+    t60 = (uint32_t)(*out_edx);
     t61 = arg1->f_40;
     *out_ebx = ebx;
     *out_eax = (uintptr_t)t61;
@@ -508,12 +497,12 @@ L_10286364:;
     *out_ebx = ebx;
     *out_eax = eax;
     *out_ecx = (uintptr_t)t80;
-    t81 = (XI_AT(-32) sqmdDMBPtrArraySave((void *)((struct o_10001e70_v183 *)(*out_ecx)), (uintptr_t)t80, ebx, arg2, edi, edx, in_esi, out_eax, out_ecx, out_edx));
+    t81 = (XI_AT(-32) sqmdDMBPtrArraySave((void *)((struct o_10001e70_v187 *)(*out_ecx)), (uintptr_t)t80, ebx, arg2, edi, edx, in_esi, out_eax, out_ecx, out_edx));
     t82 = (*out_ecx);
     t83 = (uint32_t)(*out_edx);
     *out_ebx = ebx;
     *out_ecx = t82;
-    t84 = ((uint32_t)sqmdDMBMatrixArraySave(-44, (uintptr_t)arg1, ebx, arg2, (uint32_t)ebp, ebx, edi, t83, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)arg1, ebx, arg2));
+    t84 = (XI_AT(-44) sqmdDMBMatrixArraySave((struct o_102867c0_0 *)arg1, ebx, arg2, (uint32_t)ebp, ebx, edi, t83, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t85 = ((void *)(*out_ecx));
     t86 = arg1->f_54;
     *out_ebx = ebx;
@@ -577,7 +566,7 @@ L_102863d6:;
     *out_ebx = ebx;
     *out_eax = t103;
     t104 = (XI_AT(-32) sqmdDMBPtrArraySave(((void *)(*out_ecx)), t103, ebx, arg2, edi, edx, in_esi, out_eax, out_ecx, out_edx));
-    t105 = (*out_edx);
+    t105 = (uint32_t)(*out_edx);
     t106 = arg1->f_64;
     *out_ebx = ebx;
     *out_ecx = (uintptr_t)t106;
@@ -639,12 +628,12 @@ L_1028643d:;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_eax = (XI_AT(-32) sqmdDMBPtrArraySave(((void *)(*out_ecx)), t122, ebx, arg2, edi, t122, in_esi, out_eax, out_ecx, out_edx));
     t123 = (uintptr_t)((void *)(*out_ecx));
-    t124 = (*out_edx);
+    t124 = (uint32_t)(*out_edx);
     t125 = arg1->f_74;
     *out_ebx = ebx;
     *out_eax = (uintptr_t)t125;
     t126 = (XI_AT(-44) sqmdDMBIntArraySave(((void *)(*out_ecx)), t125, ebx, arg2, ebx, edi, t124, in_esi, out_eax, &pnx_callee_ebx, out_ecx, out_edx));
-    t127 = (*out_edx);
+    t127 = (uint32_t)(*out_edx);
     t128 = arg1->f_78;
     *out_ebx = ebx;
     *out_ecx = (uintptr_t)t128;
@@ -706,12 +695,12 @@ L_102864b5:;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_eax = (XI_AT(-32) sqmdDMBPtrArraySave(((void *)(*out_ecx)), t144, ebx, arg2, edi, t144, in_esi, out_eax, out_ecx, out_edx));
     t145 = (uintptr_t)((void *)(*out_ecx));
-    t146 = (*out_edx);
+    t146 = (uint32_t)(*out_edx);
     t147 = arg1->f_88;
     *out_ebx = ebx;
     *out_eax = (uintptr_t)t147;
     t148 = (XI_AT(-44) sqmdDMBIntArraySave(((void *)(*out_ecx)), t147, ebx, arg2, ebx, edi, t146, in_esi, out_eax, &pnx_callee_ebx, out_ecx, out_edx));
-    t149 = (*out_edx);
+    t149 = (uint32_t)(*out_edx);
     t150 = arg1->f_8c;
     *out_ebx = ebx;
     *out_ecx = (uintptr_t)t150;
@@ -773,7 +762,7 @@ L_10286539:;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_eax = (XI_AT(-32) sqmdDMBIntArraySave(((void *)(*out_ecx)), t166, ebx, arg2, ebx, edi, (uintptr_t)t166, in_esi, out_eax, &pnx_callee_ebx, out_ecx, out_edx));
     t167 = ((void *)(*out_ecx));
-    t168 = (*out_edx);
+    t168 = (uint32_t)(*out_edx);
     t169 = arg1->f_a0;
     *out_ebx = ebx;
     *out_eax = (uintptr_t)t169;
@@ -873,7 +862,6 @@ L_1028660c:;
 }
 
 #undef sq_debug_printf
-#undef sqmdDMBMatrixArraySave
 #undef fn_10314d95
 
 /* the judge's shim includes this file and calls it with 32-bit words */

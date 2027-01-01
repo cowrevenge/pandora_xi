@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CMediaSample_GetSize(struct o_10263b40_0 *param_1, uintptr_t *out_eax);
+void CMediaSample_GetSize(struct o_10045d40_v301 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CMediaSample_GetSize(a0, a1) CMediaSample_GetSize((struct o_10263b40_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define CMediaSample_GetSize(a0, a1) CMediaSample_GetSize((struct o_10045d40_v301 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

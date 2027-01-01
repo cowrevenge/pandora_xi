@@ -33,24 +33,24 @@ uint32_t StModelItemClear(void *self, struct o_10252500_1 *arg1, uintptr_t in_ed
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    uintptr_t t12;
+    uint32_t t12;
     uintptr_t t13;
-    uintptr_t t14;
-    uintptr_t t15;
+    uint32_t t14;
+    uint32_t t15;
     uint32_t t16;
     uint32_t t17;
-    uintptr_t t18;
+    uint32_t t18;
     uint32_t t19;
-    uintptr_t t2;
+    uint32_t t2;
     uint32_t t20;
     struct o_10252500_v105 *t21;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uint32_t t9;
@@ -58,19 +58,19 @@ uint32_t StModelItemClear(void *self, struct o_10252500_1 *arg1, uintptr_t in_ed
     {
         goto L_102525a0;
     }
-    if (((uint32_t)arg1->f_0 & 4u) == 0u)
+    if ((arg1->f_0 & 4u) == 0u)
     {
         goto L_102525a0;
     }
     eax = arg1->f_0;
     arg1->f_8 = 0xffffffffu;
-    t1 = ((uint32_t)eax & 0xffffff00u) | ((uint32_t)eax & 0xf1u);
+    t1 = (((uint32_t)eax) & 0xffffff00u) | (((uint32_t)eax) & 0xf1u);
     arg1->f_0 = t1;
     t2 = arg1->f_18;
     arg1->f_c = 0u;
     arg1->f_10 = 0u;
     arg1->f_14 = 0u;
-    if (t2 == 0)
+    if (t2 == 0u)
     {
         ecx = (uintptr_t)self;
         edx = in_edx;
@@ -94,10 +94,10 @@ uint32_t StModelItemClear(void *self, struct o_10252500_1 *arg1, uintptr_t in_ed
         ecx = t7;
         edx = t8;
     }
-    if (arg1->f_1c != 0)
+    if (arg1->f_1c != 0u)
     {
         eax = arg1->f_1c;
-        *out_eax = eax;
+        *out_eax = (uint32_t)eax;
         *out_edx = edx;
         t9 = (ErrorReport_NoOpVarargsA(), 0u);
         t10 = (*out_edx);
@@ -116,13 +116,13 @@ uint32_t StModelItemClear(void *self, struct o_10252500_1 *arg1, uintptr_t in_ed
     (sqmdModelFindDMBHdr(-16, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg1->f_20), 0u, 0u, 0u, edx, out_eax, out_ecx, out_edx), (*out_eax));
     return 0u;
 L_102525a0:;
-    if (arg1->f_18 != 0)
+    if (arg1->f_18 != 0u)
     {
         eax = arg1->f_18;
         goto L_102525b1;
     }
     eax = arg1->f_18;
-    if (arg1->f_1c != 0)
+    if (arg1->f_1c != 0u)
     {
         goto L_102525b1;
     }
@@ -133,18 +133,18 @@ L_102525a0:;
 L_102525b1:;
     t14 = arg1->f_0;
     arg1->f_8 = 0xffffffffu;
-    arg1->f_0 = (uint32_t)((uint32_t)t14 & 0xfffffffdu);
+    arg1->f_0 = (uint32_t)(t14 & 0xfffffffdu);
     arg1->f_c = 0u;
     arg1->f_10 = 0u;
     arg1->f_14 = 0u;
     if (eax == 0)
     {
         ecx = (uintptr_t)self;
-        edx = (uint32_t)t14 & 0xfffffffdu;
+        edx = t14 & 0xfffffffdu;
     }
     else
     {
-        edx = (uint32_t)t14 & 0xfffffffdu;
+        edx = t14 & 0xfffffffdu;
         *out_eax = eax;
         *out_ecx = (uintptr_t)self;
         *out_edx = (uint32_t)edx;
@@ -155,7 +155,7 @@ L_102525b1:;
         ecx = t16;
         edx = t17;
     }
-    if (arg1->f_1c != 0)
+    if (arg1->f_1c != 0u)
     {
         eax = arg1->f_1c;
         *out_eax = eax;
@@ -173,7 +173,7 @@ L_102525b1:;
         eax = (uintptr_t)arg1->f_20;
         *out_eax = eax;
         t21 = ((struct o_10252500_v105 *)sqMemFree(-24, eax, (uintptr_t)(&g_10389a74), 0xc9u, 0u, out_eax, out_ecx, out_edx));
-        arg1->f_20 = (struct o_1026ece0_v105 *)t21;
+        arg1->f_20 = (struct o_1026ece0_v112 *)t21;
     }
 L_1025261c:;
     return 0u;

@@ -1,28 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2160.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a2160 */
+#define XI_TYPED
 #include "recv_0x0BF_registration_100a2160.h"
 #include "RecvServRes_100a21a0.h"
-#include "XiEvent_XiEvent_actor_is_registered_100bab20.h"
 
-uint32_t recv_0x0BF_registration(uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: XiEvent_XiEvent_actor_is_registered */
+#ifdef XI_JUDGE32
+#include "XiEvent_XiEvent_actor_is_registered_100bab20.h"
+#define XiEvent_XiEvent_actor_is_registered(a0, a1) ((uintptr_t)(uint32_t)(XiEvent_XiEvent_actor_is_registered)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
+#else
+extern uintptr_t XiEvent_XiEvent_actor_is_registered(uintptr_t, uintptr_t);
+#endif
+uint32_t recv_0x0BF_registration(struct o_100a2160_0 *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (12));
+    t1 = arg3->f_c;
     *out_eax = t1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (RecvServRes(t1, out_eax), (*out_eax));
-    t3 = (*out_edx);
-    if (t2 != 0u)
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t2 = (RecvServRes(t1, &pnx_callee_eax), pnx_callee_eax);
+    }
+    t3 = (uint32_t)(*out_edx);
+    if (t2 != 0)
     {
         eax = t2;
         edx = t3;
@@ -31,25 +38,28 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = t2;
     edx = t3;
     *out_edx = edx;
-    return eax & 0xffffff00u;
-L_100a2179: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (212)) == 0u)
+    return (uint32_t)eax & 0xffffff00u;
+L_100a2179:;
+    if (((struct o_100a2160_v6 *)eax)->f_d4 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (212));
+        eax = ((struct o_100a2160_v6 *)eax)->f_d4;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (212));
-        t4 = xi_ld16(XI_PTR(unsigned char *, arg3) + (6));
+        eax = ((struct o_100a2160_v6 *)eax)->f_d4;
+        t4 = arg3->f_6;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t5 = (XiEvent_XiEvent_actor_is_registered(eax, t4), 0u);
-        t6 = (*out_edx);
+        t5 = XiEvent_XiEvent_actor_is_registered(eax, t4);
+        t6 = (uint32_t)(*out_edx);
         eax = t5;
         edx = t6;
     }
     *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
+
+#undef XiEvent_XiEvent_actor_is_registered
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x0BF_registration(a0, a1, a2, a3, a4) recv_0x0BF_registration((struct o_100a2160_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

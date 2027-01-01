@@ -9,9 +9,8 @@
 
 void SqPlanarShadow_do_SetCurrentIndex(uint32_t arg1, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -49,20 +48,21 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) + arg_0x8 * 0xcu;
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
-    t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) + arg_0x8 * 0xcu));
+
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x24u)) + arg_0x8 * 0xcu;
+    t2 = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x24u));
+    t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1 + 0x24u)) + arg_0x8 * 0xcu));
     t4 = arg_0x8;
-    arg_0x8 = (uint32_t)(t1);
+    arg_0x8 = t1;
     if (arg3 == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, t3) + (48));
+        eax = xi_ld32(XI_PTR(unsigned char *, t3 + 0x30u));
         edx = t2;
         ebx = t3;
         ebp = t4;
         goto L_1028f690;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, t3) + (48));
+    eax = xi_ld32(XI_PTR(unsigned char *, t3 + 0x30u));
     edx = t2;
     ebx = t3;
     ebp = t4;
@@ -73,43 +73,38 @@ L_1028f64e: ;
     *out_eax = eax;
     *out_ecx = eax == 0u;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (SqgxContext_SetCurrentIndex(0u, eax == 0u), 0u);
+    SqgxContext_SetCurrentIndex(0u, eax == 0u); t5 = 0u;
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_ecx = t6;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    (SqgxContext_StoreVec14(ebx, (pnx_sp0_src - 0x20u)), 0u);
+    SqgxContext_StoreVec14(ebx, (pnx_sp0_src - 0x20u));
     t8 = (*out_ecx);
-    t9 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (4));
+    t9 = xi_ld32(XI_PTR(unsigned char *, arg_0x8 + 4u));
     *out_eax = t9;
     *out_edx = arg_0x8;
     t10 = arg_0x8;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t11 = (SqgxContext_SetTransposedMatrix(t9, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t11 = (SqgxContext_SetTransposedMatrix(t9, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t12 = (*out_edx);
-    t13 = xi_ld32(XI_PTR(unsigned char *, ebx) + (36));
+    t13 = xi_ld32(XI_PTR(unsigned char *, ebx + 0x24u));
     *out_ecx = t13;
-    pnx_esp = pnx_sp0_src - 0x1cu;
-    (SqgxContext_SetFloat72C(t13), 0u);
+    SqgxContext_SetFloat72C(t13);
     t14 = (*out_ecx);
-    if (xi_ld8(XI_PTR(unsigned char *, ebp + xi_ld32(XI_PTR(unsigned char *, arg1) + (40)))) == 0u)
+    if (xi_ld8(XI_PTR(unsigned char *, ebp + xi_ld32(XI_PTR(unsigned char *, arg1 + 0x28u)))) == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
+        eax = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x28u));
         ecx = t14;
         loc_14 = 0u;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
+        eax = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x28u));
         ecx = t14;
         loc_14 = 1u;
     }
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = arg1;
-    pnx_esp = pnx_sp0_src - 0x20u;
-    t15 = (SqsnScene_SetupLayerLights_shared_step(loc_14), 0u);
+    t15 = SqsnScene_SetupLayerLights_shared_step(loc_14);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     if ((int32_t)edi >= 4)
@@ -126,14 +121,12 @@ L_1028f6aa: ;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t18 = (SqgxContext_SetCurrentIndex(edi, 0u), 0u);
+    SqgxContext_SetCurrentIndex(edi, 0u); t18 = 0u;
     t19 = (*out_ecx);
     t20 = (*out_edx);
     *out_ecx = t19;
     *out_edx = t20;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t21 = (SqsnScene_SetupLayerLights_shared_step(0u), 0u);
+    t21 = SqsnScene_SetupLayerLights_shared_step(0u);
     t22 = (*out_ecx);
     t23 = (*out_edx);
     if ((int32_t)(edi + 1u) < 4)
@@ -153,14 +146,12 @@ L_1028f6c7: ;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t24 = (SqgxContext_SetCurrentIndex(esi, 1u), 0u);
+    SqgxContext_SetCurrentIndex(esi, 1u); t24 = 0u;
     t25 = (*out_ecx);
     t26 = (*out_edx);
     *out_ecx = t25;
     *out_edx = t26;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t27 = (SqsnScene_SetupLayerLights_shared_step(0u), 0u);
+    t27 = SqsnScene_SetupLayerLights_shared_step(0u);
     t28 = (*out_ecx);
     t29 = (*out_edx);
     if ((int32_t)(esi + 1u) < 4)
@@ -174,9 +165,8 @@ L_1028f6c7: ;
     eax = t27;
     edx = t29;
 L_1028f6df: ;
-    t30 = xi_ld32(XI_PTR(unsigned char *, ebx) + (48)) == 0u;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    (SqgxContext_SetCurrentIndex(0u, t30), 0u);
+    t30 = xi_ld32(XI_PTR(unsigned char *, ebx + 0x30u)) == 0u;
+    SqgxContext_SetCurrentIndex(0u, t30);
     return;
 L_1028f647: ;
 L_1028f649: ;
@@ -188,4 +178,5 @@ L_1028f690: ;
     esi = 0u;
     edi = 1u;
     goto L_1028f64e;
+    return;
 }

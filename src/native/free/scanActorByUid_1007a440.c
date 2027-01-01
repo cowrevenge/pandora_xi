@@ -46,11 +46,11 @@ uintptr_t scanActorByUid(uint32_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t
     edx = in_edx;
     edi = arg1;
 L_1007a47d:;
-    if (g_10480af0[(int32_t)edi] == 0)
+    if (g_10480af0.a_0[(int32_t)edi] == 0)
     {
         goto L_1007a494;
     }
-    esi = g_10480af0[(int32_t)edi];
+    esi = g_10480af0.a_0[(int32_t)edi];
     *out_eax = eax;
     *out_edx = edx;
     t1 = (XiAtelBuff_CheckId((struct o_1008b380_0 *)esi, arg3, out_eax), (*out_eax));

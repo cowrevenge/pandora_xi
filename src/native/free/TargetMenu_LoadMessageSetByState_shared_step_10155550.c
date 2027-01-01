@@ -7,7 +7,7 @@ void TargetMenu_LoadMessageSetByState_shared_step(struct o_10155550_0 *param_1, 
 {
     param_1->f_0 = (uintptr_t)c_103350ec;
     param_1->f_4 = 0;
-    (TargetMenu_SetString_wrapper_shared_step((struct o_1011a5a0_v180 *)((struct o_10018370_0 *)(*out_ecx))), 0u);
+    (TargetMenu_SetString_wrapper_shared_step((struct o_10112550_0 *)((struct o_10018370_0 *)(*out_ecx))), 0u);
     param_1->f_0 = (uintptr_t)c_10335174;
     *out_eax = (uintptr_t)param_1;
     return;

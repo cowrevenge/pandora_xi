@@ -1,156 +1,93 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a26c0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a26c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsMacroContainer_FsMacroContainer_reload_user_data_101a26c0.h"
 #include "FsMacroContainer_fn_101a2610_101a2610.h"
 #include "FsUserDataArchive_registerUserData_P10FsUserData_101b9ec0.h"
 #include "FsUserDataArchive_unregisterUserData_101b9f90.h"
 #include "FsUserData_dtor_101b9a00.h"
-
-/* not converted yet: TextInputFiles_DatEntryCtor */
-#ifdef XI_JUDGE32
-#include "TextInputFiles_DatEntryCtor_101b9880.h"
-#define TextInputFiles_DatEntryCtor(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(TextInputFiles_DatEntryCtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-extern uintptr_t TextInputFiles_DatEntryCtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: TextInputFiles_InitWithCallback */
-#ifdef XI_JUDGE32
-#include "TextInputFiles_InitWithCallback_101b9910.h"
-#define TextInputFiles_InitWithCallback(a0, a1, a2, a3, a4, a5) (TextInputFiles_InitWithCallback)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5))
-#else
-extern void TextInputFiles_InitWithCallback(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
-/* not converted yet: FsUserData_load */
-#ifdef XI_JUDGE32
 #include "FsUserData_load_101b9bc0.h"
-#ifdef XI_STACK
-#define FsUserData_load(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a19, a20, a21, a22, a23, a24, a25) ((uintptr_t)(uint32_t)(FsUserData_load)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25)))
-#else
-#define FsUserData_load(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a19, a20, a21, a22, a23, a24, a25) ((uintptr_t)(uint32_t)(FsUserData_load)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25)))
-#endif
-#else
-extern uintptr_t FsUserData_load(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FsUserData_load(sp, ...) (FsUserData_load)(__VA_ARGS__)
-#endif
-void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a2660_0 *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
+#include "TextInputFiles_DatEntryCtor_101b9880.h"
+#include "TextInputFiles_InitWithCallback_101b9910.h"
+
+void FsMacroContainer_FsMacroContainer_reload_user_data(struct FsMacroContainer *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    XI_ENTER
-#ifdef XI_STACK
-#define l_2a8 (*(uint32_t *)(uintptr_t)(xi_my + (-680)))
-#define l_2a4 (*(uintptr_t *)(uintptr_t)(xi_my + (-676)))
-#define l_2a0 (*(uintptr_t *)(uintptr_t)(xi_my + (-672)))
-#define l_29c (*(uintptr_t *)(uintptr_t)(xi_my + (-668)))
-#define l_298 (*(uintptr_t *)(uintptr_t)(xi_my + (-664)))
-#define l_294 (*(uintptr_t *)(uintptr_t)(xi_my + (-660)))
-#define l_290 (*(uintptr_t *)(uintptr_t)(xi_my + (-656)))
-#define l_28c (*(uintptr_t *)(uintptr_t)(xi_my + (-652)))
-#define l_288 (*(uintptr_t *)(uintptr_t)(xi_my + (-648)))
-#define l_284 (*(uint32_t *)(uintptr_t)(xi_my + (-644)))
-#define l_280 (*(struct o_101a26c0_v45 *)(uintptr_t)(xi_my + (-640)))
-#define l_120 (*(struct o_n18360 *)(uintptr_t)(xi_my + (-288)))
-#else
-    uint32_t l_2a8;
-    uintptr_t l_2a4;
-    uintptr_t l_2a0;
-    uintptr_t l_29c;
-    uintptr_t l_298;
-    uintptr_t l_294;
-    uintptr_t l_290;
-    uintptr_t l_28c;
-    uintptr_t l_288;
-    uint32_t l_284;
-    struct o_101a26c0_v45 l_280;
-    struct o_n18360 l_120;
-#endif
-    uintptr_t pnx_callee_ebp = 0u;
-    uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
-    uintptr_t ebx;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
+    uint32_t eax;
+    uint32_t ebx;
     uint32_t t1;
     uint32_t t10;
-    uintptr_t t11;
-    uintptr_t t2;
-    uintptr_t t3;
+    uint32_t t11;
+    uint32_t t2;
+    uint32_t t3;
     uint32_t t4;
-    uintptr_t t5;
+    uint32_t t5;
     uint32_t t6;
-    uintptr_t t7;
+    uint32_t t7;
     uint32_t t8;
-    uintptr_t t9;
-    l_284 = in_ebx;
-    l_288 = in_esi;
-    l_28c = in_edi;
-    l_290 = arg2;
-    l_294 = arg1;
-    l_298 = (uintptr_t)(&l_280);
-    ((XI_AT(-668) FsMacroContainer_fn_101a2610((uintptr_t)(&l_280), (uint32_t)arg1, arg2, 0u, (*out_edx), in_esi, &pnx_callee_ecx)), 0u);
-    if (arg1 != 0)
+    uint32_t t9;
+
+    xi_st32(pnx_sp0 + (-644), (uint32_t)(in_ebx));
+    xi_st32(pnx_sp0 + (-648), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-652), (uint32_t)(in_edi));
+    xi_st32(pnx_sp0 + (-656), (uint32_t)(arg2));
+    xi_st32(pnx_sp0 + (-660), (uint32_t)(arg1));
+    xi_st32(pnx_sp0 + (-664), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-640))));
+    FsMacroContainer_fn_101a2610((uint32_t)(pnx_sp0_src + (uint32_t)(-640)), arg1, arg2, reg_ebp, (*out_edx), reg_esi, (pnx_sp0_src - 0x29cu), &reg_ecx);
+    if (arg1 != 0u)
     {
-        eax = (uintptr_t)c_101a1e20;
-        ebx = (uintptr_t)c_101a1fb0;
+        eax = 0x101a1e20u;
+        ebx = 0x101a1fb0u;
     }
     else
     {
-        eax = (uintptr_t)c_101a1fe0;
-        ebx = (uintptr_t)c_101a23b0;
+        eax = 0x101a1fe0u;
+        ebx = 0x101a23b0u;
     }
-    l_290 = 1u;
-    l_294 = (uintptr_t)self;
-    l_298 = eax;
-    l_29c = (uintptr_t)(&l_280);
-    l_2a0 = 1u;
+    xi_st32(pnx_sp0 + (-656), (uint32_t)(1u));
+    xi_st32(pnx_sp0 + (-660), (uint32_t)((uint32_t)(uintptr_t)(self)));
+    xi_st32(pnx_sp0 + (-664), (uint32_t)(eax));
+    xi_st32(pnx_sp0 + (-668), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-640))));
+    xi_st32(pnx_sp0 + (-672), (uint32_t)(1u));
     *out_eax = eax;
-    *out_edx = (uintptr_t)(&l_280);
-    t1 = (TextInputFiles_InitWithCallback((uintptr_t)(&l_120), 1u, (uintptr_t)(&l_280), eax, (uintptr_t)self, 1u), 0u);
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-640));
+    TextInputFiles_InitWithCallback(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-288))), 1u, eax, eax, (uint32_t)(uintptr_t)(self), 1u); t1 = 0u;
     t2 = (*out_edx);
-    l_290 = 0u;
+    xi_st32(pnx_sp0 + (-656), (uint32_t)(0u));
     *out_edx = t2;
-    FsUserData_load(-660, 0x0u, (uintptr_t)(&l_120), 0u, in_af, in_cf, in_df, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    { pnx_callee_eax = (*out_eax); FsUserData_load(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-288))), 0u, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, reg_esi, (pnx_sp0_src - 0x294u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
     t3 = (*out_edx);
-    l_290 = 1u;
-    l_294 = (uintptr_t)self;
-    l_298 = ebx;
-    l_29c = 0x1db0u;
-    l_2a0 = (uintptr_t)(&self->p_4);
-    l_2a4 = (uintptr_t)(&l_280);
-    l_2a8 = 1u;
-    *out_eax = (uintptr_t)(&l_280);
+    xi_st32(pnx_sp0 + (-656), (uint32_t)(1u));
+    xi_st32(pnx_sp0 + (-660), (uint32_t)((uint32_t)(uintptr_t)(self)));
+    xi_st32(pnx_sp0 + (-664), (uint32_t)(ebx));
+    xi_st32(pnx_sp0 + (-668), (uint32_t)(0x1db0u));
+    xi_st32(pnx_sp0 + (-672), (uint32_t)((uint32_t)(uintptr_t)(self) + 4u));
+    xi_st32(pnx_sp0 + (-676), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-640))));
+    xi_st32(pnx_sp0 + (-680), (uint32_t)(1u));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-640));
     *out_edx = t3;
-    t4 = ((uint32_t)TextInputFiles_DatEntryCtor((uintptr_t)(((struct o_n18362 *)&l_280.f_40)), 0x1db0u, ebx, (uintptr_t)self, 1u, 1u, (uintptr_t)(&l_280), (uintptr_t)(&self->p_4), out_edx));
+    t4 = TextInputFiles_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-576))), 0x1db0u, ebx, (uint32_t)(uintptr_t)(self), 1u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-640)), (uint32_t)(uintptr_t)(self) + 4u, out_edx);
     t5 = (*out_edx);
-    l_290 = (uintptr_t)(&self->p_4);
+    xi_st32(pnx_sp0 + (-656), (uint32_t)((uint32_t)(uintptr_t)(self) + 4u));
     *out_edx = t5;
-    t6 = (XI_AT(-660) FsUserDataArchive_unregisterUserData(0u, (struct o_101b9f90_1 *)g_10662db0, (uintptr_t)(&self->p_4), in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    { pnx_callee_eax = (*out_eax); t6 = FsUserDataArchive_unregisterUserData(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), (uint32_t)(uintptr_t)(self) + 4u, reg_esi, (pnx_sp0_src - 0x294u), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi); }
     t7 = (*out_edx);
-    l_290 = (uintptr_t)(((struct o_n18362 *)&l_280.f_40));
+    xi_st32(pnx_sp0 + (-656), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-576))));
     *out_edx = t7;
-    t8 = (XI_AT(-660) FsUserDataArchive_registerUserData_P10FsUserData((struct o_101b9ec0_0 *)g_10662db0, (struct o_101b9e00_1 *)(((struct o_n18362 *)&l_280.f_40)), (*out_edx), out_edx));
+    t8 = FsUserDataArchive_registerUserData_P10FsUserData(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), (*out_edx), (pnx_sp0_src - 0x294u), out_edx);
     t9 = (*out_edx);
     *out_edx = t9;
-    t10 = (FsUserData_dtor((uintptr_t *)(((struct o_n18362 *)&l_280.f_40))), 0u);
+    t10 = FsUserData_dtor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-576))));
     t11 = (*out_edx);
-    (FsUserData_dtor((uintptr_t *)(&l_120)), 0u);
+    FsUserData_dtor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-288))));
     return;
 }
-
-#undef TextInputFiles_DatEntryCtor
-#undef TextInputFiles_InitWithCallback
-#undef FsUserData_load
-#undef l_120
-#undef l_280
-#undef l_284
-#undef l_288
-#undef l_28c
-#undef l_290
-#undef l_294
-#undef l_298
-#undef l_29c
-#undef l_2a0
-#undef l_2a4
-#undef l_2a8
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroContainer_FsMacroContainer_reload_user_data(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a14) FsMacroContainer_FsMacroContainer_reload_user_data((struct o_101a2660_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

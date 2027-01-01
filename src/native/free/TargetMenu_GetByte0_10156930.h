@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void TargetMenu_GetByte0(struct o_10004f10_v259 *param_1, uintptr_t *out_eax);
+void TargetMenu_GetByte0(struct o_10038720_v130 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TargetMenu_GetByte0(a0, a1) TargetMenu_GetByte0((struct o_10004f10_v259 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define TargetMenu_GetByte0(a0, a1) TargetMenu_GetByte0((struct o_10038720_v130 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

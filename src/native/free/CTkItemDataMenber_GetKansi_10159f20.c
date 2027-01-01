@@ -6,8 +6,12 @@
 void CTkItemDataMenber_GetKansi(uint32_t pnx_entry, uintptr_t arg1, uintptr_t *arg2, uint32_t in_cf, uintptr_t in_ebx, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t cf;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uint32_t cf;
     uintptr_t eax;
     uintptr_t edx;
     uint32_t t1;
@@ -110,7 +114,6 @@ void CTkItemDataMenber_GetKansi(uint32_t pnx_entry, uintptr_t arg1, uintptr_t *a
         default:
             break;
     }
-E_10159f20:;
     if (arg2 == 0)
     {
         goto L_10159f95;
@@ -152,7 +155,7 @@ E_10159f50:;
         case 3:
             goto L_10159f86;
         default:
-            XI_TRAP(0x159f50u, "switch");
+            XI_TRAP(0u, "switch");
     }
     return;
 L_10159f4b:;
@@ -161,7 +164,7 @@ E_10159f4b:;
     zf = eax == 3u;
 L_10159f4e:;
 E_10159f4e:;
-    if (!((uint32_t)cf) && !zf)
+    if (!cf && !zf)
     {
         goto L_10159f95;
     }
@@ -171,9 +174,13 @@ E_10159f57:;
     *out_eax = *arg2;
     *out_edx = edx;
     t8 = *arg2;
-    t9 = XI_CALL_AT(0, (uintptr_t)((struct o_10159f20_v73 *)t8)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg2);
+    t9 = XI_CALL_AT(0, (uintptr_t)((struct o_10159f20_v73 *)t8)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0u, 0u);
     t10 = (*out_edx);
-    ((XI_AT(-8) XiString_Assign_cstr(arg1, cf, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, zf, out_eax, &pnx_callee_ecx, out_edx)), 0u);
+    {
+        pnx_callee_eax = (*out_eax);
+        reg_ecx = arg1;
+        ((XI_AT(-8) XiString_Assign_cstr(t9, in_cf, 0u, reg_ebp, (*out_ebx), reg_edi, reg_esi, 0u, 0u, 0u, in_zf, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    }
     *out_ebx = in_ebx;
     return;
 L_10159f67:;
@@ -181,14 +188,18 @@ E_10159f67:;
     *out_eax = eax;
     *out_edx = *arg2;
     t5 = *arg2;
-    t6 = XI_CALL_AT(0, (uintptr_t)((struct o_10159f20_v73 *)t5)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg2);
+    t6 = XI_CALL_AT(0, (uintptr_t)((struct o_10159f20_v73 *)t5)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0u, 0u);
     t7 = (*out_edx);
-    ((XI_AT(-8) XiString_Assign_cstr(arg1, cf, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, zf, out_eax, &pnx_callee_ecx, out_edx)), 0u);
+    {
+        pnx_callee_eax = (*out_eax);
+        reg_ecx = arg1;
+        ((XI_AT(-8) XiString_Assign_cstr(t6, in_cf, 0u, reg_ebp, (*out_ebx), reg_edi, reg_esi, 0u, 0u, 0u, in_zf, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    }
     *out_ebx = in_ebx;
     return;
 L_10159f77:;
 E_10159f77:;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10159f20_v73 *)(*arg2))->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg2, (uintptr_t)arg1, (uintptr_t)0xffffffffu, (uintptr_t)0u);
+    XI_CALL_AT(0, (uintptr_t)((struct o_10159f20_v73 *)(*arg2))->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)0xffffffffu, (uintptr_t)0u);
     *out_ebx = in_ebx;
     return;
 L_10159f86:;
@@ -196,9 +207,13 @@ E_10159f86:;
     *out_eax = *arg2;
     *out_edx = edx;
     t2 = *arg2;
-    t3 = XI_CALL_AT(0, (uintptr_t)((struct o_10159f20_v73 *)t2)->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg2);
+    t3 = XI_CALL_AT(0, (uintptr_t)((struct o_10159f20_v73 *)t2)->f_1c, 0x12u, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0u, 0u);
     t4 = (*out_edx);
-    ((XI_AT(-8) XiString_Assign_cstr(arg1, cf, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, zf, out_eax, &pnx_callee_ecx, out_edx)), 0u);
+    {
+        pnx_callee_eax = (*out_eax);
+        reg_ecx = arg1;
+        ((XI_AT(-8) XiString_Assign_cstr(t3, in_cf, 0u, reg_ebp, (*out_ebx), reg_edi, reg_esi, 0u, 0u, 0u, in_zf, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    }
 L_10159f95:;
 E_10159f95:;
     *out_ebx = in_ebx;

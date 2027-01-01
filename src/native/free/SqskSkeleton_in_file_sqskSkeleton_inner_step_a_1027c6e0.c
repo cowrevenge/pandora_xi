@@ -27,8 +27,8 @@ uint32_t SqskSkeleton_in_file_sqskSkeleton_inner_step_a(struct o_1027c6e0_0 *arg
         edi = (uint32_t)eax;
     L_1027c6f4:;
         *out_ecx = ecx;
-        *out_edx = (uintptr_t)((struct o_1027c6e0_v6 *)edx);
-        t1 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a((struct o_1027c6c0_0 *)((struct o_1027c6e0_v6 *)edx), &pnx_callee_eax, out_ecx), pnx_callee_eax);
+        *out_edx = (uintptr_t)((struct o_1024e000_v146 *)edx);
+        t1 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a((struct o_1027c6c0_0 *)((struct o_1024e000_v146 *)edx), &pnx_callee_eax, out_ecx), pnx_callee_eax);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (((int32_t)t1) <= ((int32_t)esi))

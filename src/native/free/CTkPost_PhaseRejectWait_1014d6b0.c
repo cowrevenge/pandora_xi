@@ -5,42 +5,40 @@
 
 void CTkPost_PhaseRejectWait(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
-    if ((xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182224)) & 0x4000000u) == 0u)
+
+    if ((xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7d0u)) & 0x4000000u) == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182224));
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7d0u));
         edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182224));
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7d0u));
         edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-        if (xi_ld32(XI_PTR(unsigned char *, edx) + (182216)) == 9u)
+        if (xi_ld32(XI_PTR(unsigned char *, edx + 0x2c7c8u)) == 9u)
         {
-            xi_st32(XI_PTR(unsigned char *, edx) + (182224), (uint32_t)(eax & 0xfbffffffu));
-            if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182220)) == 2u)
+            xi_st32(XI_PTR(unsigned char *, edx + 0x2c7d0u), (uint32_t)(eax & 0xfbffffffu));
+            if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7ccu)) == 2u)
             {
                 eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
             }
             else
             {
                 eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-                t1 = xi_ld32(self + (8));
-                xi_st32(self + (28), (uint32_t)(0xffffffffu));
-                xi_st32(self + (24), (uint32_t)(0xffffffffu));
-                xi_st8(XI_PTR(unsigned char *, t1) + (93), (uint8_t)(0u));
-                xi_st32(self + (20), (uint32_t)(5u));
+                t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+                xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu), (uint32_t)(0xffffffffu));
+                xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u), (uint32_t)(0xffffffffu));
+                xi_st8(XI_PTR(unsigned char *, t1 + 0x5du), (uint8_t)(0u));
+                xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t)(5u));
                 eax = 0xffffffffu;
                 edx = t1;
             }
         }
     }
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    CTkPost_commonTimeOutCheck((unsigned char *)(uintptr_t)(uintptr_t)(self)); return;
+    CTkPost_commonTimeOutCheck(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)));
     return;
 }

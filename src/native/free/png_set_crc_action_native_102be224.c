@@ -14,17 +14,18 @@
 extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define png_warning(sp, ...) (png_warning)(__VA_ARGS__)
 #endif
-uintptr_t png_set_crc_action_native(uint32_t pnx_entry, struct o_102be224_1 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t png_set_crc_action_native(uint32_t pnx_entry, struct o_102be224_1 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax = in_eax;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t eax;
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
@@ -36,113 +37,112 @@ uintptr_t png_set_crc_action_native(uint32_t pnx_entry, struct o_102be224_1 *arg
     {
         case 1:
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be231;
         case 2:
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be234;
         case 3:
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be237;
         case 4:
             eax = in_eax;
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be23a;
         case 5:
             eax = in_eax;
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be23c;
         case 6:
             eax = in_eax;
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be242;
         case 7:
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be250;
         case 8:
             eax = in_eax;
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be25b;
         case 9:
             eax = in_eax;
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be25d;
         case 10:
             eax = in_eax;
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be261;
         case 11:
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be268;
         case 12:
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be26c;
         case 13:
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be26f;
         case 14:
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be272;
         case 15:
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be278;
         case 16:
             eax = in_eax;
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be27e;
         case 17:
             eax = in_eax;
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be289;
         case 18:
             eax = in_eax;
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be292;
         case 19:
             eax = in_eax;
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102be295;
         default:
             break;
     }
-E_102be224:;
     if (arg2 == 2u)
     {
         goto L_102be250;
@@ -212,7 +212,7 @@ E_102be242:;
 L_102be250:;
 E_102be250:;
     *out_edx = in_edx;
-    (png_warning(-16, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c7f78), eax, in_esi, in_esi, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+    png_warning(-16, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c7f78), reg_eax, (*out_esi), (*out_esi), &reg_ecx, out_edx, &pnx_callee_esi);
     t3 = (*out_edx);
     edx = t3;
 E_102be25b:;
@@ -239,11 +239,11 @@ L_102be289:;
 E_102be289:;
     eax = ((uint32_t)arg1->f_6c_4 & 0xffff00ffu) | (((((((uint32_t)arg1->f_6c_4 >> 8u) & 0xfeu) << 8u) >> 8u) | 2u) << 8u);
     goto L_102be292;
-    return eax;
+    return 0u;
 }
 
 #undef png_warning
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_crc_action_native(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) png_set_crc_action_native(((a0) == 0x102be231u ? 1u : (a0) == 0x102be234u ? 2u : (a0) == 0x102be237u ? 3u : (a0) == 0x102be23au ? 4u : (a0) == 0x102be23cu ? 5u : (a0) == 0x102be242u ? 6u : (a0) == 0x102be250u ? 7u : (a0) == 0x102be25bu ? 8u : (a0) == 0x102be25du ? 9u : (a0) == 0x102be261u ? 10u : (a0) == 0x102be268u ? 11u : (a0) == 0x102be26cu ? 12u : (a0) == 0x102be26fu ? 13u : (a0) == 0x102be272u ? 14u : (a0) == 0x102be278u ? 15u : (a0) == 0x102be27eu ? 16u : (a0) == 0x102be289u ? 17u : (a0) == 0x102be292u ? 18u : (a0) == 0x102be295u ? 19u : 0u), (struct o_102be224_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))
+#define png_set_crc_action_native(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) png_set_crc_action_native(((a0) == 0x102be231u ? 1u : (a0) == 0x102be234u ? 2u : (a0) == 0x102be237u ? 3u : (a0) == 0x102be23au ? 4u : (a0) == 0x102be23cu ? 5u : (a0) == 0x102be242u ? 6u : (a0) == 0x102be250u ? 7u : (a0) == 0x102be25bu ? 8u : (a0) == 0x102be25du ? 9u : (a0) == 0x102be261u ? 10u : (a0) == 0x102be268u ? 11u : (a0) == 0x102be26cu ? 12u : (a0) == 0x102be26fu ? 13u : (a0) == 0x102be272u ? 14u : (a0) == 0x102be278u ? 15u : (a0) == 0x102be27eu ? 16u : (a0) == 0x102be289u ? 17u : (a0) == 0x102be292u ? 18u : (a0) == 0x102be295u ? 19u : 0u), (struct o_102be224_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

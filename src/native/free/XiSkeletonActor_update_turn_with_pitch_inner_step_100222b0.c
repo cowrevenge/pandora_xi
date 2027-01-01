@@ -5,14 +5,15 @@
 
 uint32_t XiSkeletonActor_update_turn_with_pitch_inner_step(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+    uint32_t reg_eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
+
     t1 = arg_0x4;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     t2 = XiSkeletonActor_update_turn_with_pitch_inner_step_inner_step(t1);
@@ -24,17 +25,16 @@ uint32_t eax;
         goto L_100222ca;
     }
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
-    return eax;
+    return reg_eax;
 L_100222ca: ;
     t4 = xi_ld8(XI_PTR(unsigned char *, eax + ecx + 0x14u));
-    arg_0x4 = (uint32_t)((uint8_t)t4);
+    arg_0x4 = (arg_0x4 & ~(0xffu << 0)) | ((uint32_t)(uint8_t)((uint8_t)t4) << 0);
     if ((uint8_t)t4 != 0xffu) goto L_100222df;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
-    return eax;
+    return reg_eax;
 L_100222df: ;
     t5 = (uint8_t)arg_0x4;
-    arg_0x4 = (uint32_t)(t5);
+    arg_0x4 = t5;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032a428u))));
-    return eax;
-    return eax;
+    return reg_eax;
 }

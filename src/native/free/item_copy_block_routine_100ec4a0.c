@@ -27,7 +27,7 @@ uint32_t item_copy_block_routine(struct o_100ec4a0_0 *arg1, uintptr_t arg3, uint
     ecx = 9u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

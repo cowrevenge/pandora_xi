@@ -1,22 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025daf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025daf0 */
+#define XI_TYPED
 #include "font_cache_global_destroy_1025daf0.h"
 
-uint32_t font_cache_global_destroy(uint32_t eax, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t font_cache_global_destroy(uint32_t eax, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10669470u));
-    if (ecx != 0u)
+    uintptr_t v_eax;
+    struct o_1025daf0_v5 **ecx;
+    uint32_t v_edx;
+    struct o_1025daf0_v5 *t1;
+    uintptr_t t2;
+    uint32_t t3;
+    if (g_10669470 == 0)
     {
-        const uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (0));
-
-        *out_eax = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-
-        eax = (*out_eax);
-        edx = (*out_edx);
+        v_eax = eax;
+        v_edx = edx;
     }
-
-    *out_edx = edx;
-    return eax;
-    return eax;
+    else
+    {
+        ecx = g_10669470;
+        *out_eax = (uintptr_t)(*ecx);
+        *out_edx = edx;
+        t1 = *ecx;
+        t2 = XI_CALL((uintptr_t)t1->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t3 = (uint32_t)(*out_edx);
+        v_eax = t2;
+        v_edx = t3;
+    }
+    *out_edx = v_edx;
+    return v_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define font_cache_global_destroy(a0, a1, a2, a3) ((uint32_t)(uintptr_t)font_cache_global_destroy((a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

@@ -22,15 +22,24 @@ void KaMenuMagicSel_merge_spell_lists(struct o_1022c030_0 *param_1, uintptr_t in
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (*out_ecx);
-    uintptr_t iVar1;
-    uintptr_t uVar2;
-    iVar1 = NetCellFont_GetBlock2CF54IfFlag();
-    if (iVar1 != 0)
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    t1 = NetCellFont_GetBlock2CF54IfFlag();
+    eax = t1;
+    if (eax != 0)
     {
-        uVar2 = KaComMakeIndex(-32, 0x0u, 0x400, 0u, iVar1, (uintptr_t)param_1, (uintptr_t)(&param_1->p_80), 0x400, in_eax, in_ebp, (*out_ecx), in_edi, (uint32_t)in_esi + 128u, in_esi, in_of, in_pf, in_sf, in_zf, param_1->f_880, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
-        param_1->f_880 = uVar2;
+        t2 = param_1->f_880;
+        reg_eax = eax;
+        t3 = KaComMakeIndex(-32, 0x0u, 0x400u, 0u, eax, (uintptr_t)param_1, (uintptr_t)(&param_1->p_80), 0u, reg_eax, reg_ebp, t2, reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, t2, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+        eax = t3;
+        param_1->f_880 = eax;
     }
+    *out_esi = in_esi;
     return;
 }
 

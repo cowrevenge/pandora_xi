@@ -2,9 +2,10 @@
 #define XI_TYPED
 #include "enDirCli_100dd9d0.h"
 
-uint32_t enDirCli(uintptr_t in_eax, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t enDirCli(uintptr_t in_eax, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    uintptr_t eax = in_eax;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t eax;
     double x0;
     eax = in_eax;
     x0 = (double)arg_0x4;
@@ -27,8 +28,8 @@ L_100dd9eb:;
     goto L_100dd9d4;
 L_100dda00:;
     xi_fpush(pnx_st, pnx_top, x0);
-    return (uint32_t)eax;
+    return reg_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define enDirCli(a0, a1, a2, a3, a4, a5, a6) enDirCli((uintptr_t)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6))
+#define enDirCli(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)enDirCli((uintptr_t)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6)))

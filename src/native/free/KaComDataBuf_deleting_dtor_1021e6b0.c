@@ -21,7 +21,7 @@ void KaComDataBuf_deleting_dtor(struct o_1021e6b0_0 *param_1, uint32_t param_2, 
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (KaComDataBuf_dtor(-8, (uintptr_t)param_1, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    *out_eax = (KaComDataBuf_dtor(-8, (uintptr_t)param_1, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     if ((param_2 & 1) != 0)
     {
         *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));

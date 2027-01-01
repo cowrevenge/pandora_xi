@@ -14,19 +14,24 @@
 extern uintptr_t script_value_assign(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define script_value_assign(sp, ...) (script_value_assign)(__VA_ARGS__)
 #endif
-void script_stack_push_value(struct o_10069d00_0 *self, struct o_100556e0_1 *arg1, uintptr_t in_edx)
+uint32_t script_stack_push_value(struct o_10069d00_0 *self, struct o_100556e0_1 *arg1, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = in_edx;
+    uint32_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
+    uint32_t in_esi = 0u;
     uint32_t t1;
-    script_value_assign(-12, (uintptr_t)(&self->a_0[(int32_t)(self->f_200)]), (uintptr_t)arg1, 0u, 0u, in_edx, 0u, (uintptr_t)arg1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)arg1);
+    script_value_assign(-12, (uintptr_t)(&self->a_0[(int32_t)(self->f_200)]), 0u, reg_ebx, reg_edi, in_edx, reg_esi, (uintptr_t)arg1, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_ecx, &reg_edx, (uintptr_t)arg1);
     t1 = self->f_200 + 1u;
     self->f_200 = t1;
-    return;
+    reg_esi = in_esi;
+    return t1;
 }
 
 #undef script_value_assign

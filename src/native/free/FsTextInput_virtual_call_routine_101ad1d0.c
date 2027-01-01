@@ -2,18 +2,18 @@
 #define XI_TYPED
 #include "FsTextInput_virtual_call_routine_101ad1d0.h"
 
-uint32_t FsTextInput_virtual_call_routine(uint32_t pnx_entry, uint32_t arg1, struct o_1000c050_v3 **arg2, uint32_t arg3, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FsTextInput_virtual_call_routine(uint32_t pnx_entry, uint32_t arg1, struct o_1000c050_v5 **arg2, uint32_t arg3, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uint32_t ecx;
     uint32_t esi;
-    struct o_1000c050_v3 *t1;
+    struct o_1000c050_v5 *t1;
     struct o_10064440_0 *t2;
     uint32_t t3;
     switch (pnx_entry)
@@ -22,29 +22,29 @@ uint32_t FsTextInput_virtual_call_routine(uint32_t pnx_entry, uint32_t arg1, str
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101ad1e2;
         case 2:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101ad1e7;
         case 3:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101ad1e8;
         case 4:
             eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101ad1f0;
         default:
             break;
@@ -70,10 +70,10 @@ E_101ad1e2:;
         esi = esi + 1u;
     }
 E_101ad1e8:;
-    if (((struct o_10004f10_v366 *)eax)[1].f_0 != 0u)
+    if (((struct o_10004f10_v370 *)eax)[1].f_0 != 0u)
     {
-        ecx = (ecx & 0xffffff00u) | ((struct o_10004f10_v366 *)eax)[1].f_0;
-        eax = (uintptr_t)((((struct o_10004f10_v366 *)eax) + (1)));
+        ecx = (ecx & 0xffffff00u) | ((struct o_10004f10_v370 *)eax)[1].f_0;
+        eax = (uintptr_t)((((struct o_10004f10_v370 *)eax) + (1)));
         goto L_101ad1e2;
     }
 L_101ad1f0:;
@@ -87,4 +87,4 @@ E_101ad1f0:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInput_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) FsTextInput_virtual_call_routine(((a0) == 0x101ad1e2u ? 1u : (a0) == 0x101ad1e7u ? 2u : (a0) == 0x101ad1e8u ? 3u : (a0) == 0x101ad1f0u ? 4u : 0u), (a1), (struct o_1000c050_v3 **)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define FsTextInput_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) FsTextInput_virtual_call_routine(((a0) == 0x101ad1e2u ? 1u : (a0) == 0x101ad1e7u ? 2u : (a0) == 0x101ad1e8u ? 3u : (a0) == 0x101ad1f0u ? 4u : 0u), (a1), (struct o_1000c050_v5 **)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

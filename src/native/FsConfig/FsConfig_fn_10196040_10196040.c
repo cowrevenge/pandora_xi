@@ -1,34 +1,33 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10196040 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10196040.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsConfig_fn_10196040_10196040.h"
 #include "SetChatFilterValue_10193bc0.h"
 
-void FsConfig_fn_10196040(struct o_10196040_0 *param_1, uintptr_t param_2, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void FsConfig_fn_10196040(uint32_t param_1, uint32_t param_2, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    *out_eax = (uintptr_t)param_1;
-    *out_ecx = param_2;
-    if (((int32_t)param_1->f_8 == param_2) && ((param_1->f_28 & 1) == 0))
-    {
-        *out_eax = 0xffffffff;
-        return;
-    }
-    if ((((int32_t)param_1->f_1c) != (-1)) && ((((int32_t)param_2) < ((int32_t)((int32_t)param_1->f_18))) || (((int32_t)((int32_t)param_1->f_1c)) < ((int32_t)param_2))))
-    {
-        param_2 = (int32_t)param_1->f_20;
-    }
-    param_1->f_8 = param_2;
-    if (((int32_t)param_1->f_24) != 0)
-    {
-        ((XI_AT(-12) SetChatFilterValue(0u, (struct o_1007ec90_6 *)(*out_ecx), param_1->f_4, param_1->f_8, param_1->f_8, in_edi, (*out_edx), in_esi, (struct o_1007ec90_6 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
-    }
-    *out_eax = 1;
-    return;
-}
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+*out_eax = param_1;
+*out_ecx = param_2;
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FsConfig_fn_10196040(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) FsConfig_fn_10196040((struct o_10196040_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    if (((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) == param_2) && ((xi_ld8(XI_PTR(unsigned char *, param_1) + (40)) & 1) == 0)) {
+        *out_eax = (uint32_t)(0xffffffff); return;
+      }
+      if (((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)) != -1) &&
+         ((((int32_t)(param_2) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (24)))) || (((int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28))) < (int32_t)(param_2)))))) {
+        param_2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (32));
+      }
+      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(param_2));
+      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) != 0) {
+        (SetChatFilterValue(0u, (*out_ecx), xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+      }
+      *out_eax = (uint32_t)(1); return;
+/* COW_LIFTED END */
+}

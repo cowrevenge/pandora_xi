@@ -4,22 +4,20 @@
 
 uint32_t gcZoneProc_inner_step_a(uint32_t pnx_entry)
 {
-;
     switch (pnx_entry)
     {
     case 0x100e5fccu:  goto E_100e5fcc;
     case 0x100e5fe9u:  goto E_100e5fe9;
     default: break;
     }
-E_100e5fc0:
+
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
     {
-E_100e5fcc:
-        xi_st8(XI_PTR(unsigned char *, 0x2cf48u) + (0), (uint8_t)(0u));
-        xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (184137), (uint8_t)(0u));
-        xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (184138), (uint8_t)(0u));
+    E_100e5fcc: ;
+        xi_st8(XI_PTR(unsigned char *, 0x2cf48u), (uint8_t)(0u));
+        xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2cf49u), (uint8_t)(0u));
+        xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2cf4au), (uint8_t)(0u));
     }
-E_100e5fe9:
+    E_100e5fe9: ;
     return 1u;
-    return 0u;
 }

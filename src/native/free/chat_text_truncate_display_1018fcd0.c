@@ -5,9 +5,7 @@
 
 uint32_t chat_text_truncate_display(uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
+    unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ebp;
@@ -26,6 +24,7 @@ unsigned af;
     uint32_t t5;
     uint32_t t6;
     unsigned zf;
+
     t1 = arg_0x4;
     edi = t1;
     eax = 0u;
@@ -36,9 +35,9 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     t2 = ~ecx - 1u;
-    arg_0x4 = (uint32_t)(t2);
+    arg_0x4 = t2;
     if ((int32_t)t2 <= 0)
     {
         ebx = t1;
@@ -53,8 +52,7 @@ unsigned af;
 L_1018fcf0: ;
     t3 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + esi));
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = FsPhraseConstructor_fn_1018fa80(t3, 0u, (*out_edx), (pnx_sp0_src - 0x1cu), out_edx);
     t5 = (*out_edx);
     if ((int32_t)(esi + t4) > (int32_t)arg_0x4)
     {
@@ -94,5 +92,4 @@ L_1018fd1d: ;
 L_1018fd23: ;
     xi_st8(XI_PTR(unsigned char *, ebp + ebx), (uint8_t)(0u));
     return ebp;
-    return eax;
 }

@@ -2,9 +2,8 @@
 #define XI_TYPED
 #include "FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step_10123650.h"
 
-void FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step(uint32_t param1, uint32_t param2)
+uint32_t FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step(uint32_t param1, uint32_t param2)
 {
-    uint32_t eax = (param1 & 0x80u) ? (param1 | 0xFFFFFF00u) : (param1 & 0xFFu);
-    struct o_10123650_v4 *addr = &g_1036e0f0.a_0[(int32_t)eax];
-    addr->f_0 = (uint8_t)((uint8_t)param2);
+    g_1036e0f0.a_0[(int32_t)((uint32_t)((int8_t)param1))].f_0 = (uint8_t)((uint8_t)param2);
+    return ((uint32_t)((int8_t)param1)) << 4u;
 }

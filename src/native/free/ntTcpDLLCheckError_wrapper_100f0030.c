@@ -1,20 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f0030.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f0030 */
+#define XI_TYPED
 #include "ntTcpDLLCheckError_wrapper_100f0030.h"
 #include "ntTcpDLLCheckError_101163a0.h"
 
-void ntTcpDLLCheckError_wrapper(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void ntTcpDLLCheckError_wrapper(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79504)) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      ntTcpDLLCheckError(XI_CAST(uint32_t *, (*out_eax)), &pnx_callee_eax);
-      uVar1 = pnx_callee_eax;
-      *out_eax = (uint32_t)(uVar1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uintptr_t eax;
+    uint32_t edx;
+    uintptr_t t1;
+    uint32_t t2;
+    if (((struct o_100e19a0_v0 *)g_104df770)->f_13690 == 0)
+    {
+        goto L_100f0049;
+    }
+    eax = ((struct o_100e19a0_v0 *)g_104df770)->f_13690;
+    *out_eax = eax;
+    *out_edx = in_edx;
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = (ntTcpDLLCheckError((struct o_10115d50_v531 *)eax, &pnx_callee_eax), pnx_callee_eax);
+    }
+    t2 = (uint32_t)(*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    {
+        *out_eax = eax;
+        return;
+    }
+L_100f0049:;
+    {
+        *out_eax = 0u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpDLLCheckError_wrapper(a0, a1, a2) ntTcpDLLCheckError_wrapper((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

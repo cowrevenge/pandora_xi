@@ -3,12 +3,18 @@
 #include "XiZone_XiZone_forward_for_OpenByDvdPos_6XiZoneFi_1018b110.h"
 #include "XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi_1018b8e0.h"
 
-void XiZone_XiZone_forward_for_OpenByDvdPos_6XiZoneFi(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t XiZone_XiZone_forward_for_OpenByDvdPos_6XiZoneFi(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_ecx = g_1065cb04;
-    XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi(g_1065cb04, (struct o_10001cc0_1 *)in_eax, out_edx);
-    return;
-    return;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    {
+        *out_edx = in_edx;
+        {
+            XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi(g_1065cb04, (struct o_100013c0_v172 *)in_eax, out_edx);
+            return 0u;
+        }
+    }
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

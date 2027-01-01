@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "menu_raid2_fn_101d87c0_101d87c0.h"
 
-void menu_raid2_fn_101d87c0(void)
+uint32_t menu_raid2_fn_101d87c0(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

@@ -8,7 +8,7 @@ uint32_t forward_to_help_set_member_indirect_stub_a(struct o_10221390_0 *self, u
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t new_self = 0u;
     new_self = (uintptr_t)(&self->p_18);
-    return (help_set_member_indirect((struct o_1002b390_1 *)((struct x_FsWordEntry *)new_self), param2, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    return (help_set_member_indirect((struct o_10028cd0_v255 *)((struct x_FsWordEntry *)new_self), param2, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     return 0u;
 }
 

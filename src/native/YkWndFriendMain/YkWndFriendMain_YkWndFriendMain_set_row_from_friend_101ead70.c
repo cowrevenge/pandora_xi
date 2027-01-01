@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ead70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ead70 */
+#define XI_TYPED
 #include "YkWndFriendMain_YkWndFriendMain_set_row_from_friend_101ead70.h"
 #include "YkWndFriendMain_fn_100e7660_100e7660.h"
 #include "YkWndListItem_Set_101f4b20.h"
@@ -8,74 +8,79 @@
 #include "gcFriendHandleNoGet_100e7630.h"
 #include "gcFriendOrderGet_100e7680.h"
 
-void YkWndFriendMain_YkWndFriendMain_set_row_from_friend(struct YkWndFriendMain *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndFriendMain_YkWndFriendMain_set_row_from_friend(struct o_101ead70_0 *self, struct o_101354e0_1 *arg1, struct o_101ead70_2 *arg2, struct o_101ead70_3 *arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
+    uintptr_t t12;
+    struct o_1000f790_1 *t13;
     uint32_t t14;
     uint32_t t15;
     uint32_t t16;
     uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t18;
+    uintptr_t t19;
+    struct o_101ead70_0 *t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    struct o_101ead70_0 *t5;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    uintptr_t t9;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (YkWndFriendMain_fn_100e7660(arg3, out_eax, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
-    t2 = (*out_ecx);
+    t1 = (YkWndFriendMain_fn_100e7660((struct o_100e7660_0 *)arg3, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+    t2 = ((struct o_101ead70_0 *)(*out_ecx));
     t3 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, arg2) + (8), (uint32_t)(t1));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (12), (uint32_t)(t3));
-    *out_ecx = t2;
+    arg2->f_8 = t1;
+    arg2->f_c = t3;
+    *out_ecx = (uintptr_t)t2;
     *out_edx = t3;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = (gcFriendHandleIdGet(XI_CAST(uint32_t *, arg3), out_eax), (*out_eax));
-    t5 = (*out_ecx);
+    t4 = (gcFriendHandleIdGet((struct o_100e7610_0 *)arg3, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t5 = ((struct o_101ead70_0 *)(*out_ecx));
     t6 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, arg2) + (40), (uint32_t)(t4));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (44), (uint32_t)(t6));
-    *out_ecx = t5;
+    arg2->f_28 = t4;
+    arg2->f_2c = t6;
+    *out_ecx = (uintptr_t)t5;
     *out_edx = t6;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = gcFriendHandleNoGet(XI_CAST(unsigned char *, arg3), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t8 = (*out_ecx);
+    {
+        pnx_callee_eax = (*out_eax);
+        t7 = gcFriendHandleNoGet((uintptr_t)((struct o_101ead70_0 *)(*out_ecx)), &pnx_callee_eax, out_ecx, out_edx);
+    }
+    t8 = (uint32_t)(*out_ecx);
     t9 = (*out_edx);
-    xi_st8(XI_PTR(unsigned char *, arg2) + (32), (uint8_t)((uint8_t)t7));
+    arg2->f_20 = (uint8_t)((uint8_t)t7);
     *out_ecx = t8;
     *out_edx = t9;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t10 = (gcFriendOrderGet(XI_CAST(uint32_t *, arg3), out_eax), (*out_eax));
-    t11 = (*out_ecx);
+    {
+        pnx_callee_eax = (*out_eax);
+        t10 = (gcFriendOrderGet((struct o_100e7680_0 *)arg3, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+    t11 = (uint32_t)(*out_ecx);
     t12 = (*out_edx);
-    xi_st16(XI_PTR(unsigned char *, arg2) + (48), (uint16_t)((uint16_t)t10));
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t13 = (gcFriendHandleNameGet(arg3, out_eax), (*out_eax));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (0))));
-    t14 = xi_ld32(XI_PTR(unsigned char *, t13) + (4));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (20), (uint32_t)(t14));
-    t15 = xi_ld32(XI_PTR(unsigned char *, t13) + (8));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (24), (uint32_t)(t15));
-    t16 = xi_ld32(XI_PTR(unsigned char *, t13) + (12));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (28), (uint32_t)(t16));
-    xi_st8(XI_PTR(unsigned char *, arg2) + (31), (uint8_t)(0u));
+    arg2->f_30 = (uint16_t)((uint16_t)t10);
+    {
+        pnx_callee_eax = (*out_eax);
+        t13 = (gcFriendHandleNameGet((uintptr_t)arg3, &pnx_callee_eax), ((struct o_1000f790_1 *)pnx_callee_eax));
+    }
+    arg2->f_10 = t13->f_0;
+    t14 = t13->f_4;
+    arg2->f_14 = t14;
+    t15 = t13->f_8;
+    arg2->f_18 = t15;
+    t16 = t13->f_c;
+    arg2->f_1c_4 = t16;
+    arg2->f_1f_1 = (uint8_t)0u;
     *out_eax = t16;
-    pnx_esp = pnx_sp0_src - 0x1cu;
-    t17 = YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 1u, 0x26u, arg2 + 0x10u, arg2 + 0x10u, (uint32_t *)(uintptr_t)(out_edx));
+    t17 = (uint32_t)YkWndListItem_Set((struct o_101f4b20_0 *)arg1, 0x80808080u, 1u, 0x26u, (uintptr_t)(&arg2->f_10), (uintptr_t)(&arg2->f_10), out_edx);
     t18 = (*out_edx);
-    t19 = (self->field_0x68);
-    YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 0u, 0xeu, t19, t18, (uint32_t *)(uintptr_t)(out_edx));
+    t19 = self->a_68[0];
+    YkWndListItem_Set((struct o_101f4b20_0 *)arg1, 0x80808080u, 0u, 0xeu, t19, t18, out_edx);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndFriendMain_YkWndFriendMain_set_row_from_friend(a0, a1, a2, a3, a4, a5, a6, a7, a8) YkWndFriendMain_YkWndFriendMain_set_row_from_friend((struct o_101ead70_0 *)(uintptr_t)(a0), (struct o_101354e0_1 *)(uintptr_t)(a1), (struct o_101ead70_2 *)(uintptr_t)(a2), (struct o_101ead70_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

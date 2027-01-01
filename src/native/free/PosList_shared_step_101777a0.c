@@ -34,7 +34,7 @@ void PosList_shared_step(void *self, uint32_t in_df, uintptr_t *out_eax)
     ecx = 0x40u;
     while (ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

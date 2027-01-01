@@ -23,7 +23,7 @@ uint32_t CTkPostSubB_OnInitialUpdatePrimitive(struct o_1014da30_0 *self, uint32_
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
@@ -35,14 +35,14 @@ uint32_t CTkPostSubB_OnInitialUpdatePrimitive(struct o_1014da30_0 *self, uint32_
     self->f_1c = (uint16_t)((uint16_t)(t4 + 0x14u));
     self->f_1e = (uint16_t)((uint16_t)(t5 + 0x1eu));
     *out_ecx = ((uint32_t)t3 & 0xffff0000u) | ((uint16_t)(t5 + 0x1eu));
-    t6 = ((uint32_t)fn_10312090((uintptr_t)(&self->p_44), (uintptr_t)(&g_103d3c84), 0xfu, ((uint32_t)t2 & 0xffff0000u) | ((uint16_t)(t4 + 0x14u)), (*out_edx), out_edx));
+    t6 = fn_10312090((uintptr_t)(&self->p_44), (uintptr_t)(&g_103d3c84), 0xfu, ((uint32_t)t2 & 0xffff0000u) | ((uint16_t)(t4 + 0x14u)), (*out_edx), out_edx);
     t7 = (uint32_t)(*out_ecx);
     t8 = self->f_54;
     t9 = self->f_56;
     self->f_14 = (uint16_t)((uint16_t)(t8 + 0x12u));
     self->f_16 = (uint16_t)((uint16_t)(t9 + 8u));
     *out_edx = (uintptr_t)(&self->p_24);
-    ((uint32_t)fn_10312090((uintptr_t)(&self->p_24), (uintptr_t)(&g_103d3c84), 0x1fu, (t6 & 0xffff0000u) | ((uint16_t)(t8 + 0x12u)), (*out_edx), out_edx));
+    fn_10312090((uintptr_t)(&self->p_24), (uintptr_t)(&g_103d3c84), 0x1fu, ((uint32_t)t6 & 0xffff0000u) | ((uint16_t)(t8 + 0x12u)), (*out_edx), out_edx);
     t10 = (uint32_t)(*out_edx);
     t11 = self->f_8;
     self->f_5c = (uint16_t)5u;

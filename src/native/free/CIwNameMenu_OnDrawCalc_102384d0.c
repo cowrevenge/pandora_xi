@@ -10,7 +10,7 @@ uintptr_t CIwNameMenu_OnDrawCalc(struct o_101a62e0_0 *self, uint32_t arg1, uint3
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    struct o_10001cc0_1 *t3;
+    struct o_100013c0_v172 *t3;
     uintptr_t t4;
     uint32_t t5;
     if (((uint8_t)arg1) == 0u)
@@ -35,8 +35,7 @@ uintptr_t CIwNameMenu_OnDrawCalc(struct o_101a62e0_0 *self, uint32_t arg1, uint3
             *out_eax = (uintptr_t)self->f_0;
             *out_edx = edx;
             t3 = self->f_0;
-            XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)0xcu, (uintptr_t)0u);
-            t4 = (uint32_t)(*out_eax);
+            t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)0xcu, (uintptr_t)0u);
             t5 = (uint32_t)(*out_edx);
             eax = t4;
             edx = t5;

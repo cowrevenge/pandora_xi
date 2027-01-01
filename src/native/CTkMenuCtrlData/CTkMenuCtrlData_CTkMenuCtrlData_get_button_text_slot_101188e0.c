@@ -6,19 +6,32 @@
 void CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t t1;
     *out_eax = param_1;
-    uintptr_t iVar1;
-    iVar1 = (uintptr_t)(XI_AT(-8) CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton((struct o_101181d0_0 *)(*out_ecx), (*out_eax), param_1, 0u, (*out_edx), 0u, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    if (iVar1 == 0)
+    t1 = (uintptr_t)(XI_AT(-8) CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton((struct o_101181d0_0 *)self, param_1, (*out_eax), reg_edi, in_edx, reg_esi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    eax = t1;
+    if (eax != 0)
     {
-        *out_eax = 0;
+        goto L_101188f1;
+    }
+    {
+        *out_eax = eax;
         return;
     }
-    *out_eax = (uint32_t)((uint32_t)iVar1 + 0x54);
-    return;
+L_101188f1:;
+    {
+        *out_eax = (uint32_t)eax + 0x54u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

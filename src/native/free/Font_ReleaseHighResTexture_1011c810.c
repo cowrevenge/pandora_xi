@@ -1,29 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011c810.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011c810 */
+#define XI_TYPED
 #include "Font_ReleaseHighResTexture_1011c810.h"
 #include "operator_delete_10311bf0.h"
 
-void Font_ReleaseHighResTexture(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void Font_ReleaseHighResTexture(struct o_1011c810_0 *param_1, uintptr_t in_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
-*out_ebx = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (xi_ld32(XI_PTR(unsigned char *, param_1) + (120)) != (uint32_t)0x0) {
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (120))) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 1u, 1u);
-        xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(0));
-      }
-      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (124)) != 0) {
-        operator_delete((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (124)), (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_ecx);
-        xi_st32(XI_PTR(unsigned char *, param_1) + (124), (uint32_t)(0));
-      }
-      xi_st8(XI_PTR(unsigned char *, param_1) + (128), (uint8_t)(0));
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_ebx = (*out_ebx);
+    uintptr_t in_ebx = in0_ebx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if (param_1->f_78 == 0)
+    {
+        ecx = param_1->f_78;
+        edx = in_edx;
+    }
+    else
+    {
+        ecx = param_1->f_78;
+        *out_edx = in_edx;
+        XI_CALL_AT(-8, (uintptr_t)((struct o_100108b0_v485 *)((struct o_1011bae0_v19 *)ecx)->f_0)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t1 = (*out_ecx);
+        t2 = (*out_edx);
+        ecx = t1;
+        edx = t2;
+        param_1->f_78 = 0u;
+    }
+    if (param_1->f_7c != 0)
+    {
+        eax = param_1->f_7c;
+        (XI_AT(-16) operator_delete(eax, &pnx_callee_eax, out_ecx));
+        t3 = (*out_edx);
+        edx = t3;
+        param_1->f_7c = 0u;
+    }
+    param_1->f_80 = (uint8_t)0u;
+    *out_ebx = in_ebx;
+    *out_esi = in_esi;
+    *out_edx = edx;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Font_ReleaseHighResTexture(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a2) Font_ReleaseHighResTexture((struct o_1011c810_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

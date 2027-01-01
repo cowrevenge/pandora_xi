@@ -6,15 +6,15 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ebp;
@@ -39,14 +39,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             in_edx = (*out_edx);
             ebp = machine_ebp;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396ad;
         case 2:
             eax = (*out_eax);
@@ -55,14 +55,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396b9;
         case 3:
             eax = (*out_eax);
@@ -71,14 +71,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396c0;
         case 4:
             eax = (*out_eax);
@@ -87,14 +87,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396c7;
         case 5:
             eax = (*out_eax);
@@ -103,14 +103,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396cc;
         case 6:
             eax = (*out_eax);
@@ -119,14 +119,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396d8;
         case 7:
             eax = (*out_eax);
@@ -135,14 +135,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396e0;
         case 8:
             eax = (*out_eax);
@@ -151,14 +151,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396e7;
         case 9:
             eax = (*out_eax);
@@ -167,14 +167,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396ea;
         case 10:
             eax = (*out_eax);
@@ -182,14 +182,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             edx = (*out_edx);
             ebp = machine_ebp;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396ef;
         case 11:
             eax = (*out_eax);
@@ -198,14 +198,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396f4;
         case 12:
             eax = (*out_eax);
@@ -213,19 +213,18 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
             edx = (*out_edx);
             ebp = machine_ebp;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_100396f8;
         default:
             break;
     }
-E_100396a0:;
     if (((struct o_100396a0_1 *)self)->f_8 == 0)
     {
         goto L_100396f8;
@@ -234,12 +233,12 @@ E_100396a0:;
 E_100396ad:;
     if (((struct o_100396a0_1 *)self)->f_4 != 1u)
     {
-        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_100396a0_1 *)self)->f_4));
+        ecx = ((uint32_t)self & 0xffffff00u) | ((struct o_100396a0_1 *)self)->f_4;
         edx = in_edx;
     }
     else
     {
-        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_100396a0_1 *)self)->f_4));
+        ecx = ((uint32_t)self & 0xffffff00u) | ((struct o_100396a0_1 *)self)->f_4;
     E_100396b9:;
         *out_ecx = ecx;
         *out_edx = in_edx;
@@ -266,7 +265,7 @@ E_100396d8:;
     t4 = ((struct o_100396a0_1 *)self)->f_8;
     *out_eax = t4;
     *out_edx = edx;
-    t5 = XI_CALL_AT(-16, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t4, (uintptr_t)0u);
+    t5 = XI_CALL_AT(-16, (uintptr_t)edi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;
@@ -279,7 +278,7 @@ E_100396e0:;
     }
 E_100396e7:;
     *out_edx = edx;
-    XI_CALL_AT(-16, (uintptr_t)ebp, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+    XI_CALL_AT(-16, (uintptr_t)ebp, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     ecx = t8;

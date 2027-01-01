@@ -3,29 +3,27 @@
 #include "YkWndMapMain_AddMark_iiss_101f8cf0.h"
 #include "YkWndMapMain_SetKind_101fad70.h"
 
-void YkWndMapMain_AddMark_iiss(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndMapMain_AddMark_iiss(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t in_edi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_eax = param_2;
-*out_edx = param_3;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t t1;
+    uint32_t t2;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t pbVar2;
-    uint32_t puVar3;
-    iVar1 = param_3 + param_2 * 10;
-      pbVar2 = (uint32_t)(iVar1 * 0x20 + 0x174 + (int)param_1);
-      puVar3 = (uint32_t)((int)param_1 + iVar1 * 0x16 + 0x6d4);
-      xi_st16(XI_PTR(unsigned char *, puVar3) + (0), (uint16_t)((uint16_t)param_4));
-      xi_st16(XI_PTR(unsigned char *, puVar3) + (2), (uint16_t)((uint16_t)param_5));
-      xi_st8(XI_PTR(unsigned char *, puVar3) + (20), (uint8_t)(1));
-      xi_st8(XI_PTR(unsigned char *, pbVar2) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, pbVar2) + (0)) | 0x80));
-      xi_st16(XI_PTR(unsigned char *, pbVar2) + (6), (uint16_t)((uint16_t)param_4));
-      xi_st16(XI_PTR(unsigned char *, pbVar2) + (8), (uint16_t)((uint16_t)param_5));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (2628), (uint8_t)(1));
-      (YkWndMapMain_SetKind(XI_CAST(unsigned char *, param_1), 0u, (*out_eax), (*out_edx), (pnx_sp0_src - 0x10u), out_eax, out_edx), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    t1 = param_2 * 0xau + param_3;
+    xi_st16(XI_PTR(unsigned char *, param_1 + t1 * 0x16u + 0x6d4u), (uint16_t)((uint16_t)param_4));
+    xi_st16(XI_PTR(unsigned char *, param_1 + t1 * 0x16u + 0x6d6u), (uint16_t)((uint16_t)param_5));
+    xi_st8(XI_PTR(unsigned char *, param_1 + t1 * 0x16u + 0x6e8u), (uint8_t)(1u));
+    t2 = xi_ld8(XI_PTR(unsigned char *, param_1 + t1 * 0x20u + 0x174u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + t1 * 0x20u + 0x174u), (uint8_t)((uint8_t)(t2 | 0x80u)));
+    xi_st16(XI_PTR(unsigned char *, param_1 + t1 * 0x20u + 0x17au), (uint16_t)((uint16_t)param_4));
+    xi_st16(XI_PTR(unsigned char *, param_1 + t1 * 0x20u + 0x17cu), (uint16_t)((uint16_t)param_5));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0xa44u), (uint8_t)(1u));
+    reg_edi = (in_edi & 0xffff0000u) | (uint16_t)param_5;
+    (YkWndMapMain_SetKind(XI_CAST(unsigned char *, param_1), 0u, param_1 + t1 * 0x16u + 0x6d4u, param_1 + t1 * 0x20u + 0x174u, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    return;
 }

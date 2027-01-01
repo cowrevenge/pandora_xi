@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiEvent_IsIdOutsideList_100ad7c0.h"
 
-uintptr_t XiEvent_IsIdOutsideList(uint32_t in_eax)
+uint32_t XiEvent_IsIdOutsideList(uint32_t in_eax)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -22,12 +22,12 @@ L_100ad7cc:;
     }
     return eax & 0xffffff00u;
 L_100ad7d9:;
-    if ((((struct o_10014220_v6 *)ecx)->f_40d7c - 1u) > 0xe3u)
+    if ((((struct o_10014220_v6 *)ecx)->f_40d7c_2 - 1u) > 0xe3u)
     {
-        eax = ((struct o_10014220_v6 *)ecx)->f_40d7c - 1u;
+        eax = ((struct o_10014220_v6 *)ecx)->f_40d7c_2 - 1u;
         goto L_100ad7fc;
     }
-    eax = ((struct o_10014220_v6 *)ecx)->f_40d7c - 1u;
+    eax = ((struct o_10014220_v6 *)ecx)->f_40d7c_2 - 1u;
     switch (eax)
     {
         case 0:
@@ -487,15 +487,11 @@ L_100ad7d9:;
         case 221:
             goto L_100ad7fc;
         default:
-            XI_TRAP(0x0ad7f2u, "switch");
+            XI_TRAP(0u, "switch");
     }
     return 0;
 L_100ad7f9:;
     return eax & 0xffffff00u;
 L_100ad7fc:;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_IsIdOutsideList(a0) ((uint32_t)(uintptr_t)XiEvent_IsIdOutsideList((a0)))

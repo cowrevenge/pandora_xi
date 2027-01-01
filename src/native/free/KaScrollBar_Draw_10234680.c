@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10234680 */
 #define XI_TYPED
 #include "KaScrollBar_Draw_10234680.h"
+#include "Cell_DrawFirstStretched_10120000.h"
 #include "Menu_GetTableEntry_10220cf0.h"
 
-/* not converted yet: Cell_DrawFirstStretched */
-#ifdef XI_JUDGE32
-#include "Cell_DrawFirstStretched_10120000.h"
-#ifdef XI_STACK
-#define Cell_DrawFirstStretched(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17) ((uintptr_t)(uint32_t)(Cell_DrawFirstStretched)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
-#else
-#define Cell_DrawFirstStretched(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17) ((uintptr_t)(uint32_t)(Cell_DrawFirstStretched)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
-#endif
-#else
-extern uintptr_t Cell_DrawFirstStretched(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define Cell_DrawFirstStretched(sp, ...) (Cell_DrawFirstStretched)(__VA_ARGS__)
-#endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -95,7 +84,7 @@ uintptr_t KaScrollBar_Draw(struct o_10234680_0 *self, uintptr_t in_edx, double *
         t12 = self->f_18;
         t13 = *(uint32_t *)&self->f_24;
         t14 = *(uint32_t *)&self->f_20;
-        ((uint32_t)Cell_DrawFirstStretched(-76, (uintptr_t)t10, 0u, 8u, 4u, t14, t13, t12, t11, 0u, t2, t7, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        (XI_AT(-76) Cell_DrawFirstStretched((struct o_1011e2f0_0 *)t10, 0u, 8u, 4u, t14, t13, t12, t11, 0u, t2, t7, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t15 = xi_divs((uint32_t)self->f_10 + ((self->f_8 - 9u) * self->f_c), (uint32_t)self->f_10);
         t16 = xi_mods((uint32_t)self->f_10 + ((self->f_8 - 9u) * self->f_c), (uint32_t)self->f_10);
         if (((int32_t)self->f_10) <= ((int32_t)self->f_c))
@@ -128,7 +117,7 @@ uintptr_t KaScrollBar_Draw(struct o_10234680_0 *self, uintptr_t in_edx, double *
         t22 = *(uint32_t *)&self->f_24;
         t23 = *(uint32_t *)&self->f_20;
         *out_edx = loc_c + 4u;
-        ((uint32_t)Cell_DrawFirstStretched(-76, (uintptr_t)t19, loc_c + 4u, 6u, loc_8, t23, t22, t21, t20, 0u, ebx, ebp, 1u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        (XI_AT(-76) Cell_DrawFirstStretched((struct o_1011e2f0_0 *)t19, loc_c + 4u, 6u, loc_8, t23, t22, t21, t20, 0u, ebx, ebp, 1u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t24 = (*out_ecx);
         t25 = (*out_edx);
         t26 = Menu_GetTableEntry(3u, 1u);
@@ -137,7 +126,7 @@ uintptr_t KaScrollBar_Draw(struct o_10234680_0 *self, uintptr_t in_edx, double *
         t29 = *(uint32_t *)&self->f_24;
         t30 = *(uint32_t *)&self->f_20;
         *out_edx = t30;
-        ((uint32_t)Cell_DrawFirstStretched(-76, (uintptr_t)t26, 4u, 8u, edi, t30, t29, t28, t27, 0u, ebx, ebp, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        (XI_AT(-76) Cell_DrawFirstStretched((struct o_1011e2f0_0 *)t26, 4u, 8u, edi, t30, t29, t28, t27, 0u, ebx, ebp, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t31 = (*out_ecx);
         t32 = (*out_edx);
         t33 = self->f_8;
@@ -146,12 +135,11 @@ uintptr_t KaScrollBar_Draw(struct o_10234680_0 *self, uintptr_t in_edx, double *
         t36 = self->f_18;
         t37 = *(uint32_t *)&self->f_24;
         t38 = *(uint32_t *)&self->f_20;
-        ((uint32_t)Cell_DrawFirstStretched(-76, (uintptr_t)t34, t33 - 4u, 8u, 4u, t38, t37, t36, t35, 0u, ebx, ebp, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        (XI_AT(-76) Cell_DrawFirstStretched((struct o_1011e2f0_0 *)t34, t33 - 4u, 8u, 4u, t38, t37, t36, t35, 0u, ebx, ebp, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
     }
     return eax;
 }
 
-#undef Cell_DrawFirstStretched
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -7,10 +7,33 @@
 void static_init_CTkItemData_ctor_stub(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = CTkItemData_ctor_on_static_object((uint32_t)(*out_eax), &pnx_callee_ecx, out_edx);
-    (XI_AT(0) atexit_with_CTkMenuMng_dtor_on_static_object((uint32_t)(*out_ecx), (*out_eax), out_edx));
-    return;
+    uint32_t in0_ecx = (uint32_t)(*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uint32_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uint32_t t3;
+    *out_ecx = self;
+    *out_edx = in_edx;
+    t1 = CTkItemData_ctor_on_static_object((uint32_t)(*out_eax), out_ecx, out_edx);
+    t2 = (*out_ecx);
+    t3 = (uint32_t)(*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    *out_edx = edx;
+    {
+        *out_edx = edx;
+        {
+            (XI_AT(0) atexit_with_CTkMenuMng_dtor_on_static_object(ecx, eax, out_edx));
+            *out_eax = 0u;
+            return;
+        }
+    }
     return;
 }
 

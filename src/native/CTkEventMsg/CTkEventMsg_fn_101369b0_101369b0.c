@@ -1,13 +1,15 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101369b0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101369b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEventMsg_fn_101369b0_101369b0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-uintptr_t CTkEventMsg_fn_101369b0(uint32_t in_eax, uintptr_t *out_edx)
+uint32_t CTkEventMsg_fn_101369b0(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    XI_ENTER
-    return (XI_AT(-8) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_1036f8ec), 0u, out_edx));
-}
+    uint32_t pnx_esp = pnx_sp0_src;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkEventMsg_fn_101369b0(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) CTkEventMsg_fn_101369b0((a0), (uintptr_t *)(uintptr_t)(a2))))
+    return (uint32_t)(CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272038124u, 0u, (pnx_esp - 0x8u), out_edx));
+/* COW_LIFTED END */
+}

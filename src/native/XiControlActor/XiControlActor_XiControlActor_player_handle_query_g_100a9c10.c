@@ -21,7 +21,7 @@ uint32_t XiControlActor_XiControlActor_player_handle_query_g(uint32_t arg1, uint
     uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_100a9c10_t3 *t3;
+    struct o_1009d9d0_v481 *t3;
     uintptr_t t4;
     uintptr_t t5;
     *out_edx = in_edx;
@@ -35,8 +35,8 @@ uint32_t XiControlActor_XiControlActor_player_handle_query_g(uint32_t arg1, uint
     }
     eax = t1;
     *out_eax = eax;
-    *out_edx = (uintptr_t)(*((struct o_100a9c10_t3 **)eax));
-    t3 = *((struct o_100a9c10_t3 **)eax);
+    *out_edx = (uintptr_t)(*((struct o_1009d9d0_v481 **)eax));
+    t3 = *((struct o_1009d9d0_v481 **)eax);
     t4 = XI_CALL_AT(0, (uintptr_t)t3->f_2dc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)eax, (uintptr_t)arg1, (uintptr_t)eax, (uintptr_t)arg2);
     t5 = (*out_edx);
     *out_edx = t5;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_d3dx_jpeg_error_exit_102dbb3e.h"
 
-uint32_t D3DX_d3dx_jpeg_error_exit(uint32_t pnx_entry, void *self, struct o_n18724 **arg1, uint32_t in_edx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t D3DX_d3dx_jpeg_error_exit(uint32_t pnx_entry, void *self, struct o_n18868 **arg1, uint32_t in_edx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uint32_t edx;
@@ -30,4 +30,4 @@ E_102dbb49:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_d3dx_jpeg_error_exit(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) D3DX_d3dx_jpeg_error_exit(((a0) == 0x102dbb49u ? 1u : 0u), (void *)(uintptr_t)(a1), (struct o_n18724 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define D3DX_d3dx_jpeg_error_exit(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) D3DX_d3dx_jpeg_error_exit(((a0) == 0x102dbb49u ? 1u : 0u), (void *)(uintptr_t)(a1), (struct o_n18868 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

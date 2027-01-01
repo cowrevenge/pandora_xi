@@ -5,11 +5,11 @@
 uintptr_t YkWndCombine_do_game_get_member_indirect_b_shared_step_a(struct o_101e1d00_0 *self)
 {
     uintptr_t addr = 0u;
-    addr = (uintptr_t)(&self->p_4);
+    addr = (uintptr_t)(&self->a_0[1]);
     uint32_t count = 0u;
     while (count < 10u)
     {
-        if ((*((uint32_t *)addr)) == 0u)
+        if (((struct o_101e1a70_v33 *)addr)->a_0[0].f_0 == 0)
         {
             return addr;
         }

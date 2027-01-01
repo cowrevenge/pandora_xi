@@ -9,25 +9,25 @@ uintptr_t CTkEventCtrl_OnKeyDown(struct o_10126840_0 *self, uintptr_t arg1, uint
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax = 0u;
-    struct o_10014ad0_v52 *ecx;
+    struct o_10014ad0_v56 *ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     *out_edx = in_edx;
-    t1 = (uintptr_t)((XI_AT(-16) CTkEventCtrl_CTkEventCtrl_on_cancel_key((struct o_10126880_0 *)self, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((struct o_10126840_v2 *)pnx_callee_eax));
+    t1 = ((XI_AT(-16) CTkEventCtrl_CTkEventCtrl_on_cancel_key((struct o_10126880_0 *)self, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
-    if ((uintptr_t)self != (uintptr_t)(*((struct o_10014ad0_v52 **)&g_104e1958.a_0[0].f_7f8)))
+    if ((uintptr_t)self != (uintptr_t)(*((struct o_10014ad0_v56 **)&g_104e1958.a_0[0].p_7f8)))
     {
         eax = t1;
-        ecx = *((struct o_10014ad0_v52 **)&g_104e1958.a_0[0].f_7f8);
+        ecx = *((struct o_10014ad0_v56 **)&g_104e1958.a_0[0].p_7f8);
         edx = t2;
         goto L_10126869;
     }
     eax = t1;
     edx = t2;
-    return ((XI_AT(-16) CTkEventCtrl_CTkEventCtrl_on_cancel_key((struct o_10126880_0 *)(*(&g_104e1958.a_0[0].f_7fc)), arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    return ((XI_AT(-16) CTkEventCtrl_CTkEventCtrl_on_cancel_key((struct o_10126880_0 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_7fc)), arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
 L_10126869:;
-    if ((uintptr_t)self == *(&g_104e1958.a_0[0].f_7fc))
+    if ((uintptr_t)self == *((uintptr_t *)&g_104e1958.a_0[0].p_7fc))
     {
         ((XI_AT(-16) CTkEventCtrl_CTkEventCtrl_on_cancel_key((struct o_10126880_0 *)ecx, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     }

@@ -13,7 +13,7 @@ void XiEvent_CodeSetEventDir(struct o_100b6140_0 *self, double *pnx_st, unsigned
     uintptr_t t1;
     t1 = ((XI_AT(-16) XiEvent_getwork(1u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
     d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t1)) * ((double)g_10329d2c)) * ((double)g_10330250));
-    self->f_260->f_154 = (float)((float)d2);
+    self->f_260->a_0[85] = (float)((float)d2);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 3u));
     return;
 }

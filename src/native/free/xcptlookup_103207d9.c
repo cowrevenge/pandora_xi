@@ -19,9 +19,9 @@ void xcptlookup(uintptr_t param_1, uint32_t *param_2, uintptr_t *out_eax, uintpt
                 break;
             }
         }
-        while (*((uint32_t *)piVar1) != param_1);
+        while (((struct o_100013c0_t3 *)piVar1)->f_0 != param_1);
     }
-    if (((uintptr_t)(&param_2[(int32_t)((uint32_t)(g_103d2e8c * 3))]) <= piVar1) || (*((uint32_t *)piVar1) != param_1))
+    if (((uintptr_t)(&param_2[(int32_t)((uint32_t)(g_103d2e8c * 3))]) <= piVar1) || (((struct o_100013c0_t3 *)piVar1)->f_0 != param_1))
     {
         piVar1 = 0x0;
     }

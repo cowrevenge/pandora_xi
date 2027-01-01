@@ -4,18 +4,23 @@
 
 void packet_compare_small(uint32_t param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1;
-    while (1)
+    uint32_t eax;
+    eax = param_1;
+L_100dd9b4:;
+    if (((int32_t)eax) <= 4096)
     {
-        for (; 0x1000 < param_1; param_1 = param_1 + (-0x1000))
-        {
-        }
-        if ((-1) < param_1)
-        {
-            break;
-        }
-        param_1 = param_1 + 0x1000;
+        goto L_100dd9c2;
     }
+    eax = eax - 0x1000u;
+    goto L_100dd9b4;
+L_100dd9c2:;
+    if (((int32_t)eax) >= 0)
+    {
+        goto L_100dd9cd;
+    }
+    eax = eax + 0x1000u;
+    goto L_100dd9b4;
+L_100dd9cd:;
     return;
 }
 

@@ -7,9 +7,9 @@ uint32_t OnMove__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv(
     XI_ENTER
     uintptr_t eax;
     struct o_10060b80_v2 *ecx;
-    struct o_10001cc0_1 *t1;
+    struct o_100013c0_v172 *t1;
     uintptr_t t2;
-    struct o_10001cc0_1 *t3;
+    struct o_100013c0_v172 *t3;
     uintptr_t t4;
     uintptr_t t5;
     if (self->f_78->f_14a4 == 0u)
@@ -23,15 +23,13 @@ uint32_t OnMove__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv(
     {
         *out_eax = (uintptr_t)ecx->f_0;
         t1 = ecx->f_0;
-        XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
-        t2 = (uint32_t)(*out_eax);
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         eax = t2;
     }
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t3 = self->f_0;
-    XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
-    t4 = (uint32_t)(*out_eax);
+    t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
     t5 = (*out_edx);
     *out_edx = t5;
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

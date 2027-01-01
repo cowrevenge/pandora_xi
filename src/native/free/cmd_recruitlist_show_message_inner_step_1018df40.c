@@ -1,23 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018df40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018df40 */
+#define XI_TYPED
 #include "cmd_recruitlist_show_message_inner_step_1018df40.h"
 
-void cmd_recruitlist_show_message_inner_step(uint32_t param_1, uint32_t *out_eax)
+void cmd_recruitlist_show_message_inner_step(struct o_1018df40_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    puVar1 = (uint32_t)(param_1 + 0x18);
-      iVar2 = 0x40;
-      do {
-        xi_st8(XI_PTR(unsigned char *, puVar1) + (-16), (uint8_t)(0));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));
-        puVar1 = puVar1 + 4u * (uint32_t)(5);
-        iVar2 = iVar2 + -1;
-      } while (iVar2 != 0);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uint32_t edx;
+    eax = (uintptr_t)(&param_1->p_18);
+    edx = 0x40u;
+L_1018df48:;
+    ((struct o_1018df40_v1 *)eax)[-1].f_4 = (uint8_t)0u;
+    ((struct o_1018df40_v1 *)eax)->f_0_4 = 0u;
+    if (edx != 1u)
+    {
+        eax = (uintptr_t)((((struct o_1018df40_v1 *)eax) + (1)));
+        edx = edx - 1u;
+        goto L_1018df48;
+    }
+    param_1->f_4 = 0u;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define cmd_recruitlist_show_message_inner_step(a0, a1) cmd_recruitlist_show_message_inner_step((struct o_1018df40_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

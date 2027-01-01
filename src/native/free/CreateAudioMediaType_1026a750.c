@@ -6,13 +6,13 @@ uint32_t CreateAudioMediaType(uint32_t pnx_entry, struct o_1026a750_1 *arg1, uin
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #else
-    uint32_t l_1c;
-    uint32_t l_18;
-    uint32_t l_14;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
 #endif
     uintptr_t eax;
     uint32_t ecx;
@@ -20,7 +20,7 @@ uint32_t CreateAudioMediaType(uint32_t pnx_entry, struct o_1026a750_1 *arg1, uin
     uint32_t edx;
     uintptr_t esi;
     uint32_t t1;
-    struct x_KaCompass *t10;
+    struct o_1002b390_4 *t10;
     uint32_t t11;
     uint32_t t12;
     uint32_t t13;
@@ -41,84 +41,84 @@ uint32_t CreateAudioMediaType(uint32_t pnx_entry, struct o_1026a750_1 *arg1, uin
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a78e;
         case 2:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a7ac;
         case 3:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a7dc;
         case 4:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a81f;
         case 5:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a825;
         case 6:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a82e;
         case 7:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a83a;
         case 8:
             eax = (*out_eax);
@@ -127,36 +127,36 @@ uint32_t CreateAudioMediaType(uint32_t pnx_entry, struct o_1026a750_1 *arg1, uin
             in_ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a84b;
         case 9:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a859;
         case 10:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a85f;
         case 11:
             eax = (*out_eax);
@@ -164,12 +164,12 @@ uint32_t CreateAudioMediaType(uint32_t pnx_entry, struct o_1026a750_1 *arg1, uin
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
             edi = machine_edi;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a887;
         case 12:
             eax = (*out_eax);
@@ -178,12 +178,12 @@ uint32_t CreateAudioMediaType(uint32_t pnx_entry, struct o_1026a750_1 *arg1, uin
             in_ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_1c;
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1026a89a;
         default:
             break;
@@ -250,9 +250,9 @@ E_1026a83a:;
     t9 = ((struct o_1026a750_2 *)arg2)->f_40;
     *out_eax = t9;
     *out_edx = edx;
-    t10 = (struct x_KaCompass *)((struct x_KaCompass *)(XI_CALL_AT(-28, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t9)));
+    t10 = (struct o_1002b390_4 *)((struct o_1002b390_4 *)(XI_CALL_AT(-28, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t9)));
     t11 = (uint32_t)(*out_edx);
-    ((struct o_1026a750_2 *)arg2)->f_44 = (struct o_100f5250_v250 *)t10;
+    ((struct o_1026a750_2 *)arg2)->f_44 = (struct o_10076ff0_v1813 *)t10;
     if (t10 != 0)
     {
         eax = (uintptr_t)t10;
@@ -291,11 +291,11 @@ L_1026a887:;
 E_1026a887:;
     t15 = ((struct o_1026a750_2 *)arg2)->f_40;
     esi = (uintptr_t)arg1;
-    edi = (uintptr_t)((struct o_10001e70_v183 *)eax);
+    edi = (uintptr_t)((struct o_10001e70_v187 *)eax);
     ecx = t15 >> 2u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

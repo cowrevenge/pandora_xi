@@ -4,15 +4,18 @@
 
 void CTkMenuCtrlData_OnTargetLost(struct o_10117f30_0 *self, uintptr_t *out_ecx)
 {
-    struct o_1004e3a0_0 **obj = self->f_c;
-    if (obj == 0)
+    uintptr_t reg_eax = 0u;
+    uint32_t in_edx = 0u;
+    struct o_1004e3a0_0 **ecx;
+    if (self->f_c == 0)
     {
-        return;
+        goto L_10117f3c;
     }
-    struct o_1004e3a0_0 *vtable = *obj;
-    uint32_t target = vtable->f_34;
-    *out_ecx = (uintptr_t)obj;
-    XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    ecx = self->f_c;
+    reg_eax = XI_CALL((uintptr_t)(*ecx)->f_34, 0x17u, (uintptr_t)(*ecx), (uintptr_t)ecx, (uintptr_t)in_edx, 0u);
+    return;
+L_10117f3c:;
+    return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

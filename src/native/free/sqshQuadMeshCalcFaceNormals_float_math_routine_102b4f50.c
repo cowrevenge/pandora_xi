@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b4f50 */
 #define XI_TYPED
 #include "sqshQuadMeshCalcFaceNormals_float_math_routine_102b4f50.h"
+#include "SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step_102b50e0.h"
 
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
@@ -13,46 +14,48 @@ uint32_t sqshQuadMeshCalcFaceNormals_float_math_routine(void *self, uint32_t in_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4c (*(uint32_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(uint32_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(uintptr_t *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(uint32_t *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uint32_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
+#define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(float *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(float *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4c;
-    uint32_t l_48;
-    uint32_t l_44;
-    uint32_t l_40;
-    uintptr_t l_3c;
-    uint32_t l_38;
-    uint32_t l_34;
-    uint32_t l_30;
-    uint32_t l_2c;
+    struct o_100013c0_t3 l_4c;
+    struct o_100013c0_t3 l_48;
+    struct o_100013c0_t3 l_44;
+    struct o_100013c0_t3 l_40;
+    struct o_10010020_4 l_3c;
+    struct o_100013c0_t3 l_38;
+    struct o_100013c0_t3 l_34;
+    struct o_100013c0_t3 l_30;
+    struct o_100013c0_t3 l_2c;
     uint32_t l_28;
     uint32_t l_24;
     uint32_t l_20;
-    float l_1c;
+    struct o_10014390_v713 l_1c;
     uint32_t l_18;
     uint32_t l_14;
-    float l_10;
-    float l_c;
-    float l_8;
-    float l_4;
+    struct o_10014390_v713 l_10;
+    struct o_10014390_v713 l_c;
+    struct o_10014390_v713 l_8;
+    struct o_10014390_v713 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = in_eax;
     double d1;
     double d15;
     double d22;
@@ -101,11 +104,11 @@ uint32_t sqshQuadMeshCalcFaceNormals_float_math_routine(void *self, uint32_t in_
     uint32_t t9;
     double x0;
     d1 = (double)arg_0x4;
-    l_2c = in_ebx;
-    l_30 = in_ebp;
-    l_34 = in_esi;
-    l_38 = in_edi;
-    *(uint32_t *)&l_1c = 0u;
+    l_2c.f_0 = in_ebx;
+    l_30.f_0 = in_ebp;
+    l_34.f_0 = in_esi;
+    l_38.f_0 = in_edi;
+    *(uint32_t *)&l_1c.f_0 = 0u;
     if (!(d1 < ((double)g_103295d8)))
     {
         eax = (in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
@@ -243,7 +246,7 @@ uint32_t sqshQuadMeshCalcFaceNormals_float_math_routine(void *self, uint32_t in_
 L_102b501e:;
     l_14 = (uint32_t)(edi + 1u);
     d27 = (double)((float)xi_fr(pnx_fcw, ((double)arg_0x4) - ((double)((int32_t)loc_20))));
-    l_10 = (float)((float)d27);
+    l_10.f_0 = (float)((float)d27);
     if (((int32_t)(edi + 1u)) < ((int32_t)edi))
     {
         goto L_102b50bb;
@@ -253,7 +256,7 @@ L_102b501e:;
 L_102b5039:;
     l_14 = (uint32_t)(esi + 1u);
     d28 = (double)((float)xi_fr(pnx_fcw, ((double)arg_0x8) - ((double)((int32_t)loc_14))));
-    l_c = (float)((float)d28);
+    l_c.f_0 = (float)((float)d28);
     if (((int32_t)(esi + 1u)) < ((int32_t)esi))
     {
         goto L_102b50a8;
@@ -263,7 +266,7 @@ L_102b5039:;
 L_102b5050:;
     l_14 = (uint32_t)(ebx + 1u);
     d29 = (double)((float)xi_fr(pnx_fcw, ((double)arg_0xc) - ((double)((int32_t)loc_14))));
-    l_8 = (float)((float)d29);
+    l_8.f_0 = (float)((float)d29);
     if (((int32_t)(ebx + 1u)) < ((int32_t)ebx))
     {
         goto L_102b5099;
@@ -271,20 +274,20 @@ L_102b5050:;
     esi = ebx + 1u;
     loc_14 = ebx + 1u;
 L_102b5067:;
-    l_3c = (uintptr_t)(&l_10);
-    l_40 = esi;
-    l_44 = edi;
-    l_48 = ebp;
-    l_4c = loc_20;
+    l_3c.f_0 = (uintptr_t)(&l_10);
+    l_40.f_0 = esi;
+    l_44.f_0 = edi;
+    l_48.f_0 = ebp;
+    l_4c.f_0 = loc_20;
     d30 = (double)((float)xi_fr(pnx_fcw, ((double)arg_0x10) - ((double)((int32_t)loc_14))));
-    l_4 = (float)((float)d30);
+    l_4.f_0 = (float)((float)d30);
     *out_edx = edx;
-    XI_CALL_AT(-56, (uintptr_t)c_102b50e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)loc_20, (uintptr_t)ebp, (uintptr_t)edi, (uintptr_t)esi);
+    SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(0, loc_20, ebp, edi, esi, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx);
     t31 = (uint32_t)(*out_edx);
     d32 = xi_fpop(pnx_st, pnx_top);
     l_14 = (uint32_t)(esi - 1u);
-    d33 = (double)((float)xi_fr(pnx_fcw, d32 + ((double)l_1c)));
-    l_1c = (float)((float)d33);
+    d33 = (double)((float)xi_fr(pnx_fcw, d32 + ((double)l_1c.f_0)));
+    l_1c.f_0 = (float)((float)d33);
     if (((int32_t)(esi - 1u)) >= ((int32_t)ebx))
     {
         edx = t31;
@@ -325,13 +328,12 @@ L_102b50bb:;
         goto L_102b501e;
     }
 L_102b50cc:;
-    *out_ebx = l_2c;
-    *out_esi = l_34;
-    *out_edi = l_38;
-    *out_ebp = l_30;
+    *out_ebx = l_2c.f_0;
+    *out_esi = l_34.f_0;
+    *out_edi = l_38.f_0;
+    *out_ebp = l_30.f_0;
     xi_fpush(pnx_st, pnx_top, loc_1c_f);
-    return eax;
-    return eax;
+    return reg_eax;
 }
 
 #undef free_ftol_10311c6c

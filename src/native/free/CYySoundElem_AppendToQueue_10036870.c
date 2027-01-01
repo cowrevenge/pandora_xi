@@ -1,18 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10036870.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10036870 */
+#define XI_TYPED
 #include "CYySoundElem_AppendToQueue_10036870.h"
 
-void CYySoundElem_AppendToQueue(uint32_t param_1)
+void CYySoundElem_AppendToQueue(struct o_10036870_v3 **param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (((param_1 != (uint32_t)0x0) && (xi_ld32(XI_PTR(unsigned char *, param_1) + (0)) != 0)) && ((XI_GLOBAL(uint32_t, 0x104638fcu)) + (XI_GLOBAL(uint32_t, 0x10463900u)) + 1 < 0x40)) {
-        xi_st32(XI_PTR(unsigned char *, 0x10462590u + 4u * (uint32_t)((XI_GLOBAL(uint32_t, 0x104638fcu)) + (XI_GLOBAL(uint32_t, 0x10463900u)))), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (56))));
-        XI_GLOBAL(uint32_t, 0x10463900u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10463900u)) + 1);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    uint32_t eax;
+    struct o_10036870_v3 *ecx;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (param_1 != 0)
+    {
+        if ((*param_1) != 0)
+        {
+            ecx = *param_1;
+            if (((int32_t)(((uint32_t)g_104638fc + (uint32_t)g_10463900) + 1u)) < 64)
+            {
+                eax = (uint32_t)g_104638fc + (uint32_t)g_10463900;
+                t1 = ecx->f_38;
+                g_10462590[(int32_t)eax] = t1;
+                t2 = (uint32_t)g_10463900 + 1u;
+                g_10463900 = t2;
+            }
+        }
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYySoundElem_AppendToQueue(a0) CYySoundElem_AppendToQueue((struct o_10036870_v3 **)(uintptr_t)(a0))

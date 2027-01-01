@@ -6,78 +6,93 @@
 
 uint32_t ActorColorDriveTaskSubC_vector_deleting_dtor(uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = ebp;
+    uint32_t reg_ebx = ebx;
+    uint32_t reg_edi = edi;
+    uint32_t reg_esi = esi;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t self = (*out_ecx) - 0x34u;
-    uint32_t bl_val = arg_0x4; /* [esp+8] in original after push ebx, which is (uint32_t)(pnx_sp0_src + (uint32_t)(4)) here */
-    
-    if (bl_val & 2)
+    uint32_t v_eax;
+    uint32_t v_ecx;
+    uint32_t v_edi;
+    uint32_t v_edx;
+    uint32_t v_esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+
+    if ((arg_0x4 & 2u) == 0u) goto L_100616fc;
+    t1 = xi_ld32(XI_PTR(unsigned char *, ecx - 0x38u));
+    if ((int32_t)(t1 - 1u) < 0)
     {
-        uint32_t eax = xi_ld32(XI_PTR(unsigned char *, self) + (-4));
-        uint32_t ebp = self - 4u;
-        
-        /* ecx = eax * 17 */
-        uint32_t ecx_calc = (eax << 4) + eax;
-        
-        /* esi = self + ecx*8 */
-        uint32_t esi = self + (ecx_calc << 3);
-        
-        eax--; /* dec eax */
-        
-        if ((int32_t)eax >= 0) /* js checks sign of eax after dec */
-        {
-            uint32_t edi = eax + 1;
-            
-            do
-            {
-                esi -= 0x88u;
-                /* call 0x10061530 with ecx=esi (fastcall) */
-                *out_eax = (free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(0u, XI_CAST(unsigned char *, esi), edi, 0, esi, esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
-                
-                edi--;
-            } while (edi != 0);
-        }
-        
-        if (bl_val & 1)
-        {
-            /* call 0x1002c8e0 with stack arg ebp */
-            *out_eax = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, ebp, &pnx_callee_edx);
-        }
-        
-        *out_edx = (*out_edx); /* edx is not modified in this path explicitly by instructions shown, but let's check. 
-                            The original code doesn't write to edx in the 'if (bl & 2)' block before ret.
-                            However, calls might clobber it. The prompt says "Leave in eax and edx exactly what the original leaves".
-                            If a call clobbers edx, we must simulate that or assume the callee preserves/restores? 
-                            Usually __fastcall/cdecl callees preserve ebx/esi/edi/ebp but not eax/ecx/edx.
-                            Since we are calling helpers, they handle their own register state if implemented correctly.
-                            But here we just need to return what's in (*out_eax) and set (*out_edx).
-                            In the 'if (bl & 2)' path, edx is never explicitly written by the main function instructions.
-                            It might be clobbered by calls. We assume the helper calls preserve the guest state appropriately 
-                            or that we just return current (*out_edx) if not touched. 
-                            Actually, looking at the other branch:
-                        */
-        
-        /* Return eax = ebp */
-        return ebp;
+        v_eax = t1 - 1u;
+        v_ecx = t1 * 0x11u;
+        v_edx = edx;
     }
     else
     {
-        /* call 0x10061530 with ecx=self (fastcall) */
-        *out_eax = (free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(0u, XI_CAST(unsigned char *, self), edi, 0, esi, esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
-        
-        if (bl_val & 1)
+        v_eax = t1 - 1u;
+        v_esi = ecx + t1 * 0x88u - 0x34u;
+        v_edx = edx;
+        v_edi = v_eax + 1u;
+L_100616d5: ;
+        *out_eax = v_eax;
+        *out_edx = v_edx;
+        { pnx_callee_eax = (*out_eax); t2 = (free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(0u, XI_CAST(unsigned char *, v_esi - 0x88u), reg_edi, (*out_edx), reg_esi, reg_esi, (pnx_sp0_src - 0x14u), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax); }
+        t3 = (*out_ecx);
+        t4 = (*out_edx);
+        v_eax = t2;
+        v_ecx = t3;
+        v_edx = t4;
+        v_esi = v_esi - 0x88u;
+        if (v_edi != 1u)
         {
-            /* call 0x10028710 with stack arg self */
-            *out_eax = Mem_FreeBlockMergeNeighbours(0u, pnx_esp, self, &pnx_callee_edx);
+            v_edi = v_edi - 1u;
+            goto L_100616d5;
         }
-        
-        /* Return eax = esi (which is self) */
-        return self;
     }
-    return eax;
+    if (arg_0x4 & 1u)
+    {
+        *out_edx = v_edx;
+        Mem_FreeBlockMergeNeighbours((*out_edx), (pnx_sp0_src - 0x14u), ecx - 0x38u, out_edx);
+        t5 = (*out_edx);
+        v_edx = t5;
+    }
+    reg_ebx = ebx;
+    reg_esi = esi;
+    reg_edi = edi;
+    reg_ebp = ebp;
+    *out_edx = v_edx;
+    return ecx - 0x38u;
+L_100616fc: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    { pnx_callee_eax = (*out_eax); t6 = (free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(0u, XI_CAST(unsigned char *, ecx - 0x34u), reg_edi, (*out_edx), reg_esi, reg_esi, (pnx_sp0_src - 0xcu), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax); }
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
+    v_eax = t6;
+    v_ecx = t7;
+    v_edx = t8;
+    if (arg_0x4 & 1u)
+    {
+        *out_edx = v_edx;
+        Mem_FreeBlockMergeNeighbours((*out_edx), (pnx_sp0_src - 0x10u), ecx - 0x34u, out_edx);
+        t9 = (*out_edx);
+        v_edx = t9;
+    }
+    reg_ebx = ebx;
+    reg_esi = esi;
+    reg_edi = edi;
+    reg_ebp = ebp;
+    *out_edx = v_edx;
+    return ecx - 0x34u;
 }

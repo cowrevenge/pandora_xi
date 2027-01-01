@@ -5,20 +5,22 @@
 
 uint32_t gcItemLookStart(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-*out_eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+    uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0) {
-        return 0;
-      }
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (103168), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (103172), (uint32_t)((XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x9868 + param_1 * 0xdec));
-      return gcItemLookNext();
-      return 1;
-    return 0;   /* fell through: no tail call taken, run the epilogue */
-/* COW_LIFTED END */
-    return 0u;
+    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        goto L_100eb53a;
+    }
+    return (*out_eax);
+L_100eb53a: ;
+    xi_st32(XI_PTR(unsigned char *, eax + 0x19300u), (uint32_t)(0u));
+    t1 = param_1 * 0xdecu + (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x9868u;
+    t2 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+    xi_st32(XI_PTR(unsigned char *, t2 + 0x19304u), (uint32_t)(t1));
+    *out_edx = t1;
+    *out_eax = gcItemLookNext();
+    return (*out_eax);
 }

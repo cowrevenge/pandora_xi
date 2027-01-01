@@ -5,22 +5,43 @@
 
 void CXiSkeletonActor_GetElem_shared_step(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    char cVar1;
-    uint32_t iVar2;
-    iVar2 = CXiSkeletonActor_GetElem_shared_step_inner_step((*out_eax));
-    if (iVar2 < 0)
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    uint32_t t2;
+    uintptr_t t3;
+    uint32_t t4;
+    t1 = param_2;
+    *out_eax = t1;
+    *out_ecx = param_1;
+    t2 = CXiSkeletonActor_GetElem_shared_step_inner_step(t1);
+    t3 = (*out_ecx);
+    eax = t2;
+    ecx = t3;
+    if (((int32_t)eax) >= 0)
     {
-        *out_eax = '\0';
+        goto L_10022356;
+    }
+    {
+        *out_eax = 0u;
         return;
     }
-    cVar1 = ((uint8_t *)(*out_ecx))[(int32_t)(iVar2 + 0x1c)];
-    if (cVar1 == (-1))
+L_10022356:;
+    t4 = ((struct o_10022340_0 *)ecx)->a_1c[(int32_t)eax];
+    param_2 = ((uint32_t)param_2 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)((uint8_t)t4))) << 0);
+    if (((uint8_t)t4) != 0xffu)
     {
-        *out_eax = '\0';
+        goto L_10022367;
+    }
+    {
+        *out_eax = 0u;
         return;
     }
-    *out_eax = (uint32_t)cVar1;
-    return;
+L_10022367:;
+    {
+        *out_eax = (uint8_t)((uint32_t)param_2);
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

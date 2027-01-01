@@ -6,35 +6,35 @@
 #include "CD3DXResource_dtor_102e730a.h"
 #include "D3DXLoadVolumeFromFileInMemory_102d46db.h"
 
-uintptr_t D3DXLoadVolumeFromResourceW(uintptr_t arg4, uint32_t arg5, uintptr_t *arg6, uintptr_t arg7, uint32_t arg8, struct o_102d46db_5 *arg9, struct o_1000fe50_1 **arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t D3DXLoadVolumeFromResourceW(uintptr_t arg4, uint32_t arg5, struct o_10004eb0_0 *arg6, uintptr_t arg7, uint32_t arg8, struct o_102d2840_2 *arg9, struct o_1000fe50_1 **arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_38 (*(uintptr_t *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uint32_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n18720 *)(uintptr_t)(xi_my + (-16)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_n18859 *)(uintptr_t)(xi_my + (-16)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_38;
-    uint32_t l_34;
-    uint32_t l_30;
-    uintptr_t l_2c;
-    uintptr_t l_28;
-    uintptr_t l_24;
-    uint32_t l_20;
-    uint32_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    struct o_n18720 l_10;
-    uint32_t l_4;
+    struct o_10010020_4 l_38;
+    struct o_100013c0_t3 l_34;
+    struct o_100013c0_t3 l_30;
+    struct o_10010020_4 l_2c;
+    struct o_10010020_4 l_28;
+    struct o_10010020_4 l_24;
+    struct o_100013c0_t3 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_n18859 l_10;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -48,21 +48,21 @@ uintptr_t D3DXLoadVolumeFromResourceW(uintptr_t arg4, uint32_t arg5, uintptr_t *
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_102d46db_1 *t5;
-    struct o_102d46db_0 *t6;
+    struct o_102d2840_1 *t5;
+    struct o_102d43f5_v32 *t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    l_4 = in_ebp;
-    l_14 = in_esi;
+    l_4.f_0 = (uint32_t)in_ebp;
+    l_14.f_0 = (uint32_t)in_esi;
     *out_edx = in_edx;
-    (CD3DXResource_ctor((struct o_100ab830_1 *)(&l_10)), 0u);
+    (CD3DXResource_ctor((struct o_100ab880_1 *)(&l_10)), 0u);
     t1 = (*out_edx);
-    l_18 = 1u;
-    l_1c = 1u;
-    l_20 = arg5;
-    l_24 = arg4;
-    t2 = (XI_AT(-40) CD3DXResource_Open(0u, (struct o_100ab830_1 *)(&l_10), 1u, (uint32_t)arg4, arg5, 1u, eax, in_ebp, in_ebx, in_edi, t1, in_esi, (struct o_100ab830_1 *)in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    l_18.f_0 = 1u;
+    l_1c.f_0 = 1u;
+    l_20.f_0 = arg5;
+    l_24.f_0 = arg4;
+    t2 = (XI_AT(-40) CD3DXResource_Open(0u, (struct o_100ab880_1 *)(&l_10), 1u, (uint32_t)arg4, arg5, 1u, eax, in_ebp, in_ebx, in_edi, t1, in_esi, (struct o_100ab880_1 *)in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((int32_t)t2) < 0)
@@ -74,24 +74,24 @@ uintptr_t D3DXLoadVolumeFromResourceW(uintptr_t arg4, uint32_t arg5, uintptr_t *
     {
         ecx = t3;
         edx = t4;
-        l_18 = (uintptr_t)arg9;
-        l_1c = arg8;
-        l_20 = (uint32_t)arg7;
-        l_24 = (uintptr_t)arg6;
+        l_18.f_0 = (uintptr_t)arg9;
+        l_1c.f_0 = arg8;
+        l_20.f_0 = (uint32_t)arg7;
+        l_24.f_0 = (uintptr_t)arg6;
         t5 = *(&l_10.f_8);
-        l_28 = (uintptr_t)t5;
+        l_28.f_0 = (uintptr_t)t5;
         t6 = *(&l_10.f_4);
-        l_2c = (uintptr_t)t6;
-        l_30 = arg3;
-        l_34 = arg2;
-        l_38 = (uintptr_t)arg1;
+        l_2c.f_0 = (uintptr_t)t6;
+        l_30.f_0 = arg3;
+        l_34.f_0 = arg2;
+        l_38.f_0 = (uintptr_t)arg1;
         *out_edx = edx;
-        t7 = (XI_AT(-60) D3DXLoadVolumeFromFileInMemory(t6, (uintptr_t)t5, arg6, arg7, arg8, arg9, arg1, arg2, arg3, 0u, in_ebp, 0u, 0u, edx, in_esi, 0u, 0u, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t7 = (XI_AT(-60) D3DXLoadVolumeFromFileInMemory(t6, (uintptr_t)t5, arg6, arg7, arg8, arg9, arg1, arg2, arg3, 0u, in_ebp, 0u, 0u, edx, (uint32_t)in_esi, 0u, 0u, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }
-    (CD3DXResource_dtor((uintptr_t *)(&l_10)), 0u);
+    (CD3DXResource_dtor((struct o_10004ed0_0 *)(&l_10)), 0u);
     t9 = (*out_edx);
     *out_edx = t9;
     return eax;
@@ -112,4 +112,4 @@ uintptr_t D3DXLoadVolumeFromResourceW(uintptr_t arg4, uint32_t arg5, uintptr_t *
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXLoadVolumeFromResourceW(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a14) D3DXLoadVolumeFromResourceW((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (struct o_102d46db_5 *)(uintptr_t)(a5), (struct o_1000fe50_1 **)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))
+#define D3DXLoadVolumeFromResourceW(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a14) D3DXLoadVolumeFromResourceW((uintptr_t)(uintptr_t)(a0), (a1), (struct o_10004eb0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (struct o_102d2840_2 *)(uintptr_t)(a5), (struct o_1000fe50_1 **)(uintptr_t)(a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))

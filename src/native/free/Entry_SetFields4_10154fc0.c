@@ -4,10 +4,10 @@
 
 void Entry_SetFields4(struct o_10154fc0_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t param_5)
 {
-    param_1->a_0[2] = param_2;
-    param_1->a_0[3] = param_3;
-    param_1->a_0[4] = param_4;
-    param_1->a_0[1] = param_5;
+    param_1->f_8 = param_2;
+    param_1->f_c = param_3;
+    param_1->f_10 = param_4;
+    param_1->f_4 = param_5;
     return;
 }
 

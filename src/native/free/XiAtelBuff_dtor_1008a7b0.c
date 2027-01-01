@@ -4,27 +4,25 @@
 #include "XiAtelBuff_EventDelete_1008ee30.h"
 #include "XiAtelBuff_fn_10092900_10092900.h"
 
-void XiAtelBuff_dtor(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_esi)
+uint32_t XiAtelBuff_dtor(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-/* mov dword ptr [esi], 0x1032d69c */
-    xi_st32(self + (0), (uint32_t)(0x1032d69cu));
+    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t reg_edx = 0u;
+    uint32_t in_eax = 0u;
+    uint32_t in_edx = 0u;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
 
-    /* push esi / call FUN_1008ee30 / pop esi
-       Preserve esi across the call because the callee may clobber it. */
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    arg_0x4 = (uint32_t)(saved_esi);
-
-    XiAtelBuff_EventDelete((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-
-    pnx_esp = pnx_sp0_src - 0x0u;
-    *out_esi = saved_esi;
-
-    /* mov ecx, esi / jmp FUN_10092900
-       Tail call with this in ecx. */
-    (XiAtelBuff_fn_10092900((struct XiAtelBuff *)(uintptr_t)(uintptr_t)(self), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(0x1032d69cu));
+    reg_edx = in_edx;
+    t1 = XiAtelBuff_EventDelete(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), in_eax, (pnx_sp0_src - 0x8u), &pnx_callee_eax, &reg_ecx, &reg_edx);
+    t2 = reg_edx;
+    eax = t1;
+    edx = t2;
+    *out_esi = esi;
+    reg_edx = edx;
+    return XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, (uint32_t)(uintptr_t)(self)), edx, (*out_esi), (pnx_sp0_src - 0x0u), &reg_edx);
 }

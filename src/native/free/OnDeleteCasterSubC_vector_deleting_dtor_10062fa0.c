@@ -6,13 +6,12 @@
 
 uint32_t OnDeleteCasterSubC_vector_deleting_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx = in_edx;
+    uint32_t edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
@@ -22,7 +21,6 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    ;
     switch (pnx_entry)
     {
     case 0x10062090u: in_eax = (*out_eax); in_edx = (*out_edx); in_ebx = machine_ebx; in_ebp = machine_ebp; in_esi = machine_esi; in_edi = machine_edi; self = XI_CAST(unsigned char *, (*out_ecx) - 0xffffffccu); goto E_10062090;
@@ -38,29 +36,28 @@ uint32_t eax;
     case 0x100620edu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebp = machine_ebp; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); self = XI_CAST(unsigned char *, machine_esi - 0xffffffccu); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_100620ed;
     default: break;
     }
-E_10062fa0:
-E_10062090:
+
+    E_10062090: ;
     if ((arg1 & 2u) == 0u) goto L_100620d8;
-E_1006209d:
-    if ((int32_t)(xi_ld32(self + (-56)) - 1u) < 0)
+    E_1006209d: ;
+    if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x38u)) - 1u) < 0)
     {
-        eax = xi_ld32(self + (-56)) - 1u;
-        ecx = xi_ld32(self + (-56)) * 0xfu;
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x38u)) - 1u;
+        ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x38u)) * 0xfu;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(self + (-56)) - 1u;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (-56)) * 0x78u - 0x34u);
-E_100620b0:
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x38u)) - 1u;
+        esi = (uint32_t)(uintptr_t)(self) + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x38u)) * 0x78u - 0x34u;
+    E_100620b0: ;
         edx = in_edx;
         edi = eax + 1u;
 L_100620b4: ;
-E_100620b4:
+    E_100620b4: ;
         *out_eax = eax;
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t1 = (OnDeleteCasterSubC_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi - 0x78u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t1 = (OnDeleteCasterSubC_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi - 0x78u), (*out_edx), (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (edi != 1u)
@@ -74,31 +71,29 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         eax = t1;
         ecx = t2;
         edx = t3;
-E_100620c1: ;
+    E_100620c1: ;
     }
-E_100620c2:
+    E_100620c2: ;
     if (arg1 & 1u)
     {
-E_100620c7:
+    E_100620c7: ;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        Mem_FreeBlockMergeNeighbours(0u, pnx_esp, (uint32_t)(uintptr_t)(self - 0x38u), &pnx_callee_edx);
+        Mem_FreeBlockMergeNeighbours((*out_edx), (pnx_sp0_src - 0x14u), (uint32_t)(uintptr_t)(self) - 0x38u, out_edx);
         t4 = (*out_edx);
         edx = t4;
     }
-E_100620d0:
+    E_100620d0: ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return (uint32_t)(((uint32_t)(uintptr_t)(self)) - 0x38u);
+    return (uint32_t)(uintptr_t)(self) - 0x38u;
 L_100620d8: ;
-E_100620d8:
+    E_100620d8: ;
     *out_eax = in_eax;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = (uint32_t)(uintptr_t)((OnDeleteCasterSubC_vector_deleting_dtor_step_GetCaster((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t5 = (OnDeleteCasterSubC_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x34u), (*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (!(arg1 & 1u))
@@ -110,18 +105,17 @@ E_100620d8:
         eax = t5;
         ecx = t6;
         edx = t7;
-E_100620e4:
+    E_100620e4: ;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        Mem_FreeBlockMergeNeighbours(0u, pnx_esp, (uint32_t)(uintptr_t)(self - 0x34u), &pnx_callee_edx);
+        Mem_FreeBlockMergeNeighbours((*out_edx), (pnx_sp0_src - 0x10u), (uint32_t)(uintptr_t)(self) - 0x34u, out_edx);
         t8 = (*out_edx);
         edx = t8;
     }
-E_100620ed:
+    E_100620ed: ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return (uint32_t)(((uint32_t)(uintptr_t)(self)) - 0x34u);
+    return (uint32_t)(uintptr_t)(self) - 0x34u;
 }

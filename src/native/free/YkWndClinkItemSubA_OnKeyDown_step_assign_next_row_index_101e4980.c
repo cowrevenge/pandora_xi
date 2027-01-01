@@ -9,11 +9,11 @@ uintptr_t YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(uint32_t arg1)
     uintptr_t eax = 0u;
     uint32_t t1;
     uintptr_t t2;
-    if ((*(&g_10662e98.f_688)) == 0)
+    if (g_10663520 == 0)
     {
         goto L_101e49c6;
     }
-    eax = *(&g_10662e98.f_688);
+    eax = g_10663520;
     if ((((uint32_t)((int16_t)arg1)) - 1u) > 3u)
     {
         goto L_101e49af;
@@ -33,20 +33,20 @@ uintptr_t YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(uint32_t arg1)
     }
     return eax;
 L_101e499d:;
-    ((struct o_101d1e90_v156 *)eax)->f_78 = (uint8_t)1u;
+    ((struct o_10140400_v598 *)eax)->f_78 = (uint8_t)1u;
 L_101e49b2:;
-    t2 = ((struct o_101d1e90_v156 *)(*(&g_10662e98.f_688)))->f_8;
+    t2 = ((struct o_10140400_v598 *)g_10663520)->f_8;
     (CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t2, 0u, 0u, &pnx_callee_edx), 0u);
 L_101e49c6:;
     return eax;
 L_101e49a3:;
-    ((struct o_101d1e90_v156 *)eax)->f_78 = (uint8_t)2u;
+    ((struct o_10140400_v598 *)eax)->f_78 = (uint8_t)2u;
     goto L_101e49b2;
 L_101e49a9:;
-    ((struct o_101d1e90_v156 *)eax)->f_78 = (uint8_t)5u;
+    ((struct o_10140400_v598 *)eax)->f_78 = (uint8_t)5u;
     goto L_101e49b2;
 L_101e49af:;
-    ((struct o_101d1e90_v156 *)eax)->f_78 = (uint8_t)0u;
+    ((struct o_10140400_v598 *)eax)->f_78 = (uint8_t)0u;
     goto L_101e49b2;
 }
 

@@ -17,7 +17,7 @@ uint32_t SynthFavoriteToggleMenuSubA_make_list_inner_step(uintptr_t in_eax, uint
     uintptr_t t2;
     uint32_t zf;
     *out_edx = in_edx;
-    t1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(in_eax);
+    t1 = (uint32_t)CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(in_eax);
     t2 = (*out_edx);
     if (((uint8_t)t1) != 0u)
     {
@@ -29,13 +29,13 @@ L_10087bcc:;
     eax = 0u;
     ecx = 0u;
 L_10087bd0:;
-    if (g_10482fec.a_0_1[(int32_t)ecx] == 0u)
+    if (g_10482fec[(int32_t)ecx] == 0u)
     {
-        edx = ((uint32_t)edx & 0xffffff00u) | g_10482fec.a_0_1[(int32_t)ecx];
+        edx = ((uint32_t)edx & 0xffffff00u) | g_10482fec[(int32_t)ecx];
     }
     else
     {
-        edx = ((uint32_t)edx & 0xffffff00u) | g_10482fec.a_0_1[(int32_t)ecx];
+        edx = ((uint32_t)edx & 0xffffff00u) | g_10482fec[(int32_t)ecx];
         eax = eax + 1u;
     }
     if (((int32_t)(ecx + 1u)) < 128)
@@ -83,7 +83,7 @@ L_10087c05:;
         ecx = ecx + 1u;
         goto L_10087c05;
     }
-    if ((uintptr_t)(esi + (1)) < (uintptr_t)(&g_10483118))
+    if ((uintptr_t)(esi + (1)) < (uintptr_t)(g_10483118))
     {
         esi = esi + (1);
         goto L_10087c01;

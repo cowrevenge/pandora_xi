@@ -11,7 +11,7 @@ void CTkMouse_dtor(void)
         eax = (uintptr_t)(&g_1036e4ec);
         ecx = (uintptr_t)(&g_1036e4ec);
     L_101245a0:;
-        ((struct o_10124440_v26 *)ecx)->f_0 = 0u;
+        ((struct o_10124440_v38 *)ecx)->f_0 = 0u;
         if (((struct o_10124440_v23 *)eax)[1].f_0 != 0)
         {
             ecx = (uintptr_t)((((struct o_10124440_v23 *)eax) + (1)));

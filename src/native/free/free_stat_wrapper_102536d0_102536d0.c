@@ -18,15 +18,15 @@ uint32_t free_stat_wrapper_102536d0(uintptr_t arg1, uintptr_t in_eax, uintptr_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-36)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #else
-    uintptr_t l_2c;
-    uintptr_t l_28;
+    struct o_10010020_4 l_2c;
+    struct o_10010020_4 l_28;
     struct x_YmMcb l_24;
-    uint32_t l_10;
+    struct o_100013c0_t3 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -37,8 +37,8 @@ uint32_t free_stat_wrapper_102536d0(uintptr_t arg1, uintptr_t in_eax, uintptr_t 
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
     uint32_t t1;
-    l_28 = (uintptr_t)(&l_24);
-    l_2c = arg1;
+    l_28.f_0 = (uintptr_t)(&l_24);
+    l_2c.f_0 = arg1;
     t1 = ((uint32_t)free_stat_103124c7(-48, 0x0u, arg1, arg1, (uintptr_t)(&l_24), 0u, 0u, 0u, in_edx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     if (((int32_t)t1) < 0)
     {
@@ -46,7 +46,7 @@ uint32_t free_stat_wrapper_102536d0(uintptr_t arg1, uintptr_t in_eax, uintptr_t 
     }
     else
     {
-        eax = l_10;
+        eax = l_10.f_0;
     }
     return eax;
     return eax;

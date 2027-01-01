@@ -25,25 +25,25 @@ extern uintptr_t gcGroupComlinkActiveGet(uintptr_t, uintptr_t, uintptr_t, uintpt
 extern uintptr_t CTkEquip_IsEquipment(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkEquip_IsEquipment(sp, ...) (CTkEquip_IsEquipment)(__VA_ARGS__)
 #endif
-uint32_t YkWndItemCtrlList_item_row_is_selectable(struct o_101f06e0_0 *arg1, struct o_101f06e0_1 *arg2, uintptr_t in_eax, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t YkWndItemCtrlList_item_row_is_selectable(struct o_101f06e0_0 *arg1, struct o_101f06e0_1 *arg2, uint32_t in_eax, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_5 (*(uint8_t *)(uintptr_t)(xi_my + (-5)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
+    struct o_100013c0_t3 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
     uint8_t l_5;
     uint32_t l_4;
 #endif
@@ -51,12 +51,12 @@ uint32_t YkWndItemCtrlList_item_row_is_selectable(struct o_101f06e0_0 *arg1, str
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    uintptr_t t14;
+    uint32_t t14;
     uintptr_t t15;
     uintptr_t t16;
     uint32_t t17;
@@ -68,9 +68,9 @@ uint32_t YkWndItemCtrlList_item_row_is_selectable(struct o_101f06e0_0 *arg1, str
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uintptr_t t9;
-    l_c = in_esi;
-    l_10 = in_edi;
+    uint32_t t9;
+    l_c.f_0 = in_esi;
+    l_10.f_0 = in_edi;
     *out_edx = in_edx;
     t1 = KmItem_fn_101cc3e0(in_eax, out_ecx, out_edx);
     t2 = (*out_edx);
@@ -95,8 +95,8 @@ L_101f06fb:;
     }
     ecx = (uintptr_t)t4;
     edx = t5;
-    l_14 = 0u;
-    l_18 = (uintptr_t)arg1;
+    l_14.f_0 = 0u;
+    l_18.f_0 = (uintptr_t)arg1;
     t6 = (XI_AT(-28) CTkEquip_IsEquipment_wrapper((uintptr_t)((void *)ecx), (struct o_101cc3a0_1 *)arg1, 0u, machine_eax, edx, out_ecx));
     t7 = (*out_edx);
     if (((uint8_t)t6) == 0u)
@@ -106,30 +106,30 @@ L_101f06fb:;
         goto L_101f072a;
     }
     edx = t7;
-    *out_esi = l_c;
-    *out_edi = l_10;
+    *out_esi = l_c.f_0;
+    *out_edi = l_10.f_0;
     *out_edx = edx;
     return 0x80407090u;
 L_101f072a:;
-    l_14 = 0u;
+    l_14.f_0 = 0u;
     t8 = ((uint32_t)eax & 0xffffff00u) | arg1->f_2;
-    l_18 = t8;
-    t9 = CTkEquip_IsEquipment(-28, g_105781a8, t8, 0u, 0u, edx, &pnx_callee_ebx, out_ecx, out_edx);
+    l_18.f_0 = t8;
+    t9 = ((uint32_t)CTkEquip_IsEquipment(-28, g_105781a8, t8, 0u, 0u, edx, &pnx_callee_ebx, out_ecx, out_edx));
     t10 = (*out_edx);
     if (((uint8_t)t9) == 0u)
     {
         goto L_101f074c;
     }
     edx = t10;
-    *out_esi = l_c;
-    *out_edi = l_10;
+    *out_esi = l_c.f_0;
+    *out_edi = l_10.f_0;
     *out_edx = edx;
     return 0x80509050u;
 L_101f074c:;
-    l_14 = 1u;
-    l_18 = (uintptr_t)(&l_4);
-    l_1c = (uintptr_t)(&l_5);
-    l_20 = 0u;
+    l_14.f_0 = 1u;
+    l_18.f_0 = (uintptr_t)(&l_4);
+    l_1c.f_0 = (uintptr_t)(&l_5);
+    l_20.f_0 = 0u;
     *out_edx = (uintptr_t)(&l_5);
     t11 = gcGroupComlinkActiveGet((uintptr_t)(&l_4), 1u, 0u, (uintptr_t)(&l_5), (uintptr_t)(&l_4), eax, out_edx);
     t12 = (*out_ecx);
@@ -147,22 +147,22 @@ L_101f074c:;
         ecx = ((uint32_t)ecx & 0xffffff00u) | arg1->f_2;
         goto L_101f0791;
     }
-    if ((uint8_t)l_4 != *(&g_10662e98.f_8e8))
+    if ((uint8_t)l_4 != g_10663780)
     {
         ecx = (uint8_t)l_4;
         goto L_101f0791;
     }
-    *out_esi = l_c;
-    *out_edi = l_10;
+    *out_esi = l_c.f_0;
+    *out_edi = l_10.f_0;
     *out_edx = edx;
     return 0x80509050u;
 L_101f0791:;
-    l_14 = 2u;
-    l_18 = (uintptr_t)(&l_4);
-    l_1c = (uintptr_t)(&l_5);
-    l_20 = 0u;
+    l_14.f_0 = 2u;
+    l_18.f_0 = (uintptr_t)(&l_4);
+    l_1c.f_0 = (uintptr_t)(&l_5);
+    l_20.f_0 = 0u;
     *out_edx = (uintptr_t)(&l_4);
-    t14 = gcGroupComlinkActiveGet((uintptr_t)((void *)ecx), 2u, 0u, (uintptr_t)(&l_5), (uintptr_t)(&l_4), eax, out_edx);
+    t14 = ((uint32_t)gcGroupComlinkActiveGet((uintptr_t)((void *)ecx), 2u, 0u, (uintptr_t)(&l_5), (uintptr_t)(&l_4), eax, out_edx));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (((uint8_t)t14) == 0u)
@@ -177,14 +177,14 @@ L_101f0791:;
     {
         goto L_101f07d6;
     }
-    if ((uint8_t)l_4 != *(&g_10662e98.f_8e8))
+    if ((uint8_t)l_4 != g_10663780)
     {
         edx = (uint8_t)l_4;
         goto L_101f07d6;
     }
     edx = (uint8_t)l_4;
-    *out_esi = l_c;
-    *out_edi = l_10;
+    *out_esi = l_c.f_0;
+    *out_edi = l_10.f_0;
     *out_edx = (uint32_t)edx;
     return 0x80509050u;
 L_101f07d6:;
@@ -214,8 +214,8 @@ L_101f07d6:;
 L_101f0801:;
     eax = 0x80909040u;
 L_101f0806:;
-    *out_esi = l_c;
-    *out_edi = l_10;
+    *out_esi = l_c.f_0;
+    *out_edi = l_10.f_0;
     *out_edx = edx;
     return (uint32_t)eax;
     return (uint32_t)eax;
@@ -233,4 +233,4 @@ L_101f0806:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlList_item_row_is_selectable(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) YkWndItemCtrlList_item_row_is_selectable((struct o_101f06e0_0 *)(uintptr_t)(a0), (struct o_101f06e0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define YkWndItemCtrlList_item_row_is_selectable(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) YkWndItemCtrlList_item_row_is_selectable((struct o_101f06e0_0 *)(uintptr_t)(a0), (struct o_101f06e0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

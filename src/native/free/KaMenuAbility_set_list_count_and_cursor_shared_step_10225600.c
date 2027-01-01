@@ -1,44 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225600.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10225600 */
+#define XI_TYPED
 #include "KaMenuAbility_set_list_count_and_cursor_shared_step_10225600.h"
 
-uint32_t KaMenuAbility_set_list_count_and_cursor_shared_step(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+uintptr_t KaMenuAbility_set_list_count_and_cursor_shared_step(uint32_t arg1, uintptr_t arg2, struct o_10225600_2 *arg3, uintptr_t in_edx, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-
-    if (arg3 == 0u)
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    if (arg3 == 0)
     {
         edx = in_edx;
         goto L_10225635;
     }
-    if ((XI_GLOBAL(uint32_t, 0x1066715cu)) == 0u)
+    if (g_1066715c == 0)
     {
         edx = in_edx;
         goto L_10225635;
     }
-    if (arg2 == 0u)
+    if (arg2 == 0)
     {
         edx = arg2;
         goto L_10225635;
     }
     eax = 0u;
-    ecx = arg3;
-L_10225624: ;
-    if (xi_ld16(XI_PTR(unsigned char *, ecx) + (0)) == arg1) goto L_1022563b;
-    if (eax + 1u < arg2)
+    ecx = (uintptr_t)arg3;
+L_10225624:;
+    if (((struct o_100b3690_v1 *)ecx)->f_0 == arg1)
+    {
+        goto L_1022563b;
+    }
+    if ((eax + 1u) < (uint32_t)arg2)
     {
         eax = eax + 1u;
-        ecx = ecx + 0x20u;
+        ecx = (uintptr_t)((((struct o_100b3690_v1 *)ecx) + (1)));
         goto L_10225624;
     }
     edx = arg2;
-L_10225635: ;
+L_10225635:;
     *out_edx = edx;
     return 0u;
-L_1022563b: ;
+L_1022563b:;
     *out_edx = arg2;
-    return arg3 + eax * 0x20u;
-    return eax;
+    return (uintptr_t)(&arg3->a_0[(int32_t)eax]);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuAbility_set_list_count_and_cursor_shared_step(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)KaMenuAbility_set_list_count_and_cursor_shared_step((a0), (uintptr_t)(uintptr_t)(a1), (struct o_10225600_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

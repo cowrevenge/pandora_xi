@@ -1,22 +1,39 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102bc600 */
 #define XI_TYPED
 #include "sqshQuadMeshCalcVertexIndices_logic_small_m_102bc600.h"
+#include "sqshQuadMeshCalcVertexIndices_logic_small_a_102bc480.h"
 #include "sqshQuadMeshCalcVertexIndices_logic_small_c_102bc4c0.h"
 
-/* not converted yet: sqshQuadMeshCalcVertexIndices_logic_small_a */
-#ifdef XI_JUDGE32
-#include "sqshQuadMeshCalcVertexIndices_logic_small_a_102bc480.h"
-#define sqshQuadMeshCalcVertexIndices_logic_small_a(a0) (sqshQuadMeshCalcVertexIndices_logic_small_a)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void sqshQuadMeshCalcVertexIndices_logic_small_a(uintptr_t);
-#endif
-void sqshQuadMeshCalcVertexIndices_logic_small_m(struct x_StDancer *param)
+uintptr_t sqshQuadMeshCalcVertexIndices_logic_small_m(struct o_102bc520_2 *param)
 {
-    (sqshQuadMeshCalcVertexIndices_logic_small_c((struct o_101e0580_0 *)param), 0u);
-    (sqshQuadMeshCalcVertexIndices_logic_small_a((uintptr_t)param), 0u);
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ecx = 0u;
+    uint32_t reg_edx = 0u;
+    uint32_t reg_esi = 0u;
+    struct x_StDancer *self = 0;
+    uint32_t in_edx = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    uint32_t t3;
+    uintptr_t t4;
+    reg_ecx = (uintptr_t)self;
+    sqshQuadMeshCalcVertexIndices_logic_small_c((struct o_101d9640_0 *)((struct x_StDancer *)reg_ecx));
+    t1 = 0u;
+    t2 = (uintptr_t)((struct x_StDancer *)reg_ecx);
+    t3 = reg_edx;
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    reg_eax = (uint32_t)eax;
+    t4 = sqshQuadMeshCalcVertexIndices_logic_small_a((struct o_102bc480_0 *)param);
+    eax = t4;
+    reg_esi = in_esi;
+    return eax;
 }
 
-#undef sqshQuadMeshCalcVertexIndices_logic_small_a
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshQuadMeshCalcVertexIndices_logic_small_m(a0) sqshQuadMeshCalcVertexIndices_logic_small_m((struct x_StDancer *)(uintptr_t)(a0))
+#define sqshQuadMeshCalcVertexIndices_logic_small_m(a0) ((uint32_t)(uintptr_t)sqshQuadMeshCalcVertexIndices_logic_small_m((struct o_102bc520_2 *)(uintptr_t)(a0)))

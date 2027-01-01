@@ -9,13 +9,13 @@ uintptr_t Mem_FreeBlockMergeNeighbours(uintptr_t in_edx, uintptr_t arg_0x4, uint
     uintptr_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     struct o_10028aa0_v12 *t4;
     struct o_10028aa0_v17 *t5;
     struct o_10028aa0_v17 *t6;
-    t1 = (uint32_t)arg_0x4;
+    t1 = arg_0x4;
     *out_edx = in_edx;
     t2 = (Mem_GetPtrMinus0x20(t1, &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_edx);

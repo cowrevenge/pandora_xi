@@ -4,26 +4,28 @@
 
 void sqmdDMBUpdaterEncode_inner_step_a(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx)
 {
-*out_ecx = param_1;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t piVar2;
-    if ((param_1 != 0) && (param_2 != 0)) {
-        iVar1 = 0;
-        if (((int32_t)(0) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (68))))) {
-          piVar2 = xi_ld32(XI_PTR(unsigned char *, param_1) + (60));
-          do {
-            if (xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) == param_2) {
-              *out_eax = (uint32_t)(iVar1); return;
-            }
-            iVar1 = iVar1 + 1;
-            piVar2 = piVar2 + 4u * (uint32_t)(1);
-          } while (((int32_t)(iVar1) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (68)))));
-        }
-      }
-      *out_eax = (uint32_t)(-0x10412246); return;
-/* COW_LIFTED END */
+    if (param_1 == 0u) goto L_10286779;
+    if (param_2 == 0u) goto L_10286779;
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0x44u)) <= 0) goto L_10286779;
+    edx = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x44u));
+    eax = 0u;
+    ecx = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x3cu));
+L_1028676d: ;
+    t1 = xi_ld32(XI_PTR(unsigned char *, ecx));
+    if (t1 == param_2) goto L_1028677e;
+    if ((int32_t)(eax + 1u) < (int32_t)edx)
+    {
+        eax = eax + 1u;
+        ecx = ecx + 4u;
+        goto L_1028676d;
+    }
+L_10286779: ;
+    eax = 0xefbeddbau;
+L_1028677e: ;
+    { *out_eax = eax; return; }
 }

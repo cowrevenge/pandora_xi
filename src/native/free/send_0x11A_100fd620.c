@@ -15,16 +15,16 @@ uint32_t send_0x11A(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx = in_edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x11au, out_eax, out_ecx, out_edx, 0x11au, 0u, 0u);
+    t1 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x11au, out_eax, out_ecx, out_edx, 0x11au, 0u, 0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (t1 == 0)
+    if (t1 == 0u)
     {
         eax = t1;
         goto L_100fd645;
@@ -36,7 +36,7 @@ uint32_t send_0x11A(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *
     t4 = enQueSet((struct o_100ddd20_0 *)eax, 4u, 0u, out_edx);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
 L_100fd645:;
-    return (uint32_t)eax & 0xffffff00u;
+    return ((uint32_t)eax) & 0xffffff00u;
     return (uint32_t)eax;
 }
 

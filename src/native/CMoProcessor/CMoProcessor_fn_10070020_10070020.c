@@ -1,25 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10070020.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10070020 */
+#define XI_TYPED
 #include "CMoProcessor_fn_10070020_10070020.h"
 #include "CMoProcessor_CMoProcessor_CalcScreenBoundsAndVisible_1006ed10.h"
 
-void CMoProcessor_fn_10070020(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CMoProcessor_fn_10070020(struct o_10029240_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_edi = 0u;
+    uint32_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-*out_eax = param_7;
-*out_edx = param_6;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (CMoProcessor_CMoProcessor_CalcScreenBoundsAndVisible(0u, (*out_ecx), (*out_ecx), (*out_edx), (*out_eax), (*out_eax), arg_0x8, in_esi, arg_0x10, arg_0x14, in_esi, pnx_esp, arg_0x10, arg_0x14, arg_0x18, arg_0x1c, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    uint32_t pnx_callee_top = 0u;
+    struct o_10070020_17 *in0_ecx = ((struct o_10070020_17 *)(*out_ecx));
+    struct o_10070020_17 *self = in0_ecx;
+    uint32_t t1;
+    uint32_t t2;
+    t1 = param_7;
+    t2 = param_6;
+    param_7 = t1;
+    param_6 = t2;
+    *out_edx = t2;
+    {
+        *out_edx = t2;
+        {
+            (XI_AT(0) CMoProcessor_CMoProcessor_CalcScreenBoundsAndVisible(0u, (struct o_1006ed10_1 *)self, (struct o_1006ed10_2 *)param_1, param_2, param_3, t1, reg_edi, reg_esi, 0u, (struct o_1006ed10_1 *)reg_edi, reg_esi, param_4, param_5, xi_as_f32(param_6), xi_as_f32(param_7), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            *out_eax = 0u;
+            return;
+        }
+    }
     return;
-      return;
-/* COW_LIFTED END */
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoProcessor_fn_10070020(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a8) CMoProcessor_fn_10070020((struct o_10029240_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

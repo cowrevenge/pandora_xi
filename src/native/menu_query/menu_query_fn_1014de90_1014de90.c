@@ -17,11 +17,11 @@ uintptr_t menu_query_fn_1014de90(uint32_t arg1)
         goto L_1014deb6;
     }
     t1 = g_1057876c;
-    ((struct o_10079810_v26 *)t1)->f_74 = (uint8_t)(((struct o_10079810_v26 *)t1)->f_74 | 1u);
-    return t1;
+    ((struct o_10079810_v28 *)t1)->f_74 = (uint8_t)(((struct o_10079810_v28 *)t1)->f_74 | 1u);
+    return (uint32_t)eax;
 L_1014dead:;
     t2 = g_1057876c;
-    ((struct o_10079810_v26 *)t2)->f_74 = (uint8_t)(((struct o_10079810_v26 *)t2)->f_74 & 0xfeu);
+    ((struct o_10079810_v28 *)t2)->f_74 = (uint8_t)(((struct o_10079810_v28 *)t2)->f_74 & 0xfeu);
     eax = t2;
 L_1014deb6:;
     return eax;

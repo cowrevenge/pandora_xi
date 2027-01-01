@@ -14,8 +14,8 @@ void D3DX_latch_quant_tables(void *self, uint32_t in_df, struct o_102f5cdc_2 *in
     struct o_102f5cdc_v6 **loc_8;
     uint32_t loc_c;
     uint32_t t1;
-    uint32_t *t2;
-    struct o_10001e70_v183 *t3;
+    struct o_100013c0_t3 *t2;
+    struct o_10001e70_v187 *t3;
     uint32_t t4;
     struct o_102f5cdc_v29 *t5;
     if (((int32_t)in_ebx->f_120) > 0)
@@ -47,7 +47,7 @@ void D3DX_latch_quant_tables(void *self, uint32_t in_df, struct o_102f5cdc_2 *in
             in_ebx->f_0->f_14 = 0x33u;
             in_ebx->f_0->f_18 = (uint32_t)esi;
             *out_edx = edx;
-            XI_CALL_AT(0, (uintptr_t)in_ebx->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
+            XI_CALL_AT(-28, (uintptr_t)in_ebx->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 0u);
             t1 = (uint32_t)(*out_edx);
             ecx = (uintptr_t)in_ebx;
             edx = t1;
@@ -55,7 +55,7 @@ void D3DX_latch_quant_tables(void *self, uint32_t in_df, struct o_102f5cdc_2 *in
             *out_eax = (uintptr_t)in_ebx->f_4;
             *out_edx = edx;
             t2 = in_ebx->f_4;
-            t3 = (struct o_10001e70_v183 *)((struct o_10001e70_v183 *)(XI_CALL_AT(-28, (uintptr_t)(*t2), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx)));
+            t3 = (struct o_10001e70_v187 *)((struct o_10001e70_v187 *)(XI_CALL_AT(-36, (uintptr_t)t2->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 0u)));
             t4 = (uint32_t)(*out_edx);
             t5 = in_ebx->a_90[(int32_t)((uint32_t)esi)].f_0;
             esi = (uintptr_t)t5;
@@ -63,14 +63,12 @@ void D3DX_latch_quant_tables(void *self, uint32_t in_df, struct o_102f5cdc_2 *in
             ecx = 0x20u;
             while ((uint32_t)ecx)
             {
-                ((struct o_1012c980_buf *)edi)->f_0_4 = ((struct o_1012c980_buf *)esi)->f_0_4;
+                ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
                 esi = (uint32_t)esi + (in_df ? (-4) : 4u);
                 edi = (uint32_t)edi + (in_df ? (-4) : 4u);
                 ecx--;
             }
-            ((struct o_1012c980_buf *)edi)->f_0_2 = (uint16_t)((struct o_1012c980_buf *)esi)->f_0_2;
-            esi = (uint32_t)esi + (in_df ? (-2) : 2u);
-            edi = (uint32_t)edi + (in_df ? (-2) : 2u);
+            ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((struct o_10015cb0_v964 *)esi)->f_0_2;
             loc_10->f_4c = (uintptr_t)t3;
             ecx = (uintptr_t)loc_10;
             edx = t4;

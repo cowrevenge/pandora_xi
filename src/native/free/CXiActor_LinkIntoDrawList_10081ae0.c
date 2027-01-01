@@ -5,21 +5,48 @@
 
 void CXiActor_LinkIntoDrawList(struct o_10081ae0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (uint32_t)(*out_ecx);
-    uintptr_t uVar1;
-    if ((param_1->f_88_1 & 2) == 0)
+    uintptr_t reg_eax = in_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t in0_esi = (uint32_t)(*out_esi);
+    uint32_t in_esi = in0_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uintptr_t t3;
+    uint32_t t4;
+    t1 = param_1->f_88_1;
+    if ((t1 & 2u) != 0u)
     {
-        if (g_1047d578 != 0)
-        {
-            g_1047d578->f_58 = (struct o_n17428 *)param_1;
-        }
-        param_1->f_54 = (struct o_n17427 *)g_1047d578;
-        param_1->f_58 = 0;
-        g_1047d578 = (struct o_10082d70_t3 *)param_1;
-        uVar1 = Actor_CountAll((uint32_t)(*out_edx), out_edx);
-        param_1->f_74 = uVar1;
-        param_1->f_88_4 = (uint32_t)((uint32_t)((uint32_t)param_1->f_88_4 | 2));
+        edx = in_edx;
     }
+    else
+    {
+        if (g_1047d578 == 0)
+        {
+            eax = (uintptr_t)g_1047d578;
+        }
+        else
+        {
+            eax = (uintptr_t)g_1047d578;
+            ((struct o_10081ae0_v7 *)eax)->f_58 = (struct o_n17970 *)param_1;
+            eax = (uintptr_t)g_1047d578;
+        }
+        param_1->f_54 = ((struct o_10081ae0_v8 *)eax);
+        param_1->f_58 = 0;
+        g_1047d578 = (struct o_10081ae0_v7 *)param_1;
+        reg_eax = (uintptr_t)((struct o_10081ae0_v8 *)eax);
+        t2 = Actor_CountAll(in_edx, out_edx);
+        t3 = (*out_edx);
+        eax = t2;
+        edx = t3;
+        param_1->f_74 = (uint32_t)eax;
+        t4 = (param_1->f_88_4 & 0xffffff00u) | ((uint8_t)(param_1->f_88_4 | 2u));
+        param_1->f_88_4 = t4;
+    }
+    *out_esi = in_esi;
+    *out_edx = edx;
     return;
 }
 

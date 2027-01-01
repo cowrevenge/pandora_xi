@@ -4,7 +4,7 @@
 
 uint32_t XiInfo_Read(uint32_t arg1)
 {
-uint32_t eax;
+    uint32_t eax;
 
     if ((int32_t)arg1 <= 3) goto L_102534de;
     return 0u;
@@ -21,6 +21,5 @@ L_102534f6: ;
     {
         eax = 0xfffffffeu;
     }
-    return eax;
     return eax;
 }

@@ -42,11 +42,11 @@ uint32_t OnMove__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cppFv
     uintptr_t t31;
     uint32_t t4;
     uintptr_t t5;
-    struct o_10001cc0_1 *t7;
+    struct o_100013c0_v172 *t7;
     uintptr_t t8;
     uintptr_t t9;
     double x0;
-    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_10040220_v651 *)g_1047bfa8)->f_eb0));
+    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_10040220_v657 *)g_1047bfa8)->f_eb0));
     t2 = g_1047bfa8;
     d3 = (double)g_103295d8;
     self->f_34 = (float)((float)d1);
@@ -65,7 +65,7 @@ uint32_t OnMove__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cppFv
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = t5;
     t7 = self->f_0;
-    XI_CALL_AT(0, (uintptr_t)t7->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);    t8 = (uint32_t)(*out_eax);
+    t8 = XI_CALL_AT(0, (uintptr_t)t7->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
     t9 = (*out_edx);
     *out_edx = t9;
     return ((uint32_t)t8 & 0xffffff00u) | 1u;

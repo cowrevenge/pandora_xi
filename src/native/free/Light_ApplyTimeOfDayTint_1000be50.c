@@ -7,21 +7,21 @@ uint32_t Light_ApplyTimeOfDayTint(uint32_t pnx_entry, struct o_1000be50_1 *self,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(float *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    float l_10;
-    float l_c;
-    float l_8;
-    float l_4;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct o_10014390_v713 l_10;
+    struct o_10014390_v713 l_c;
+    struct o_10014390_v713 l_8;
+    struct o_10014390_v713 l_4;
 #endif
     double d2;
     double d3;
@@ -60,36 +60,36 @@ uint32_t Light_ApplyTimeOfDayTint(uint32_t pnx_entry, struct o_1000be50_1 *self,
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1000be50_1 *)(*out_ecx));
-            loc_10_f = l_10;
+            loc_10_f = l_10.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_1000bef4;
         case 7:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1000be50_1 *)(*out_ecx));
-            loc_10_f = l_10;
+            loc_10_f = l_10.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_1000bef7;
         case 8:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1000be50_1 *)(*out_ecx));
-            loc_10_f = l_10;
+            loc_10_f = l_10.f_0;
             goto E_1000bf06;
         case 9:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1000be50_1 *)(*out_ecx));
-            loc_10_f = l_10;
+            loc_10_f = l_10.f_0;
             goto E_1000bf09;
         case 10:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1000be50_1 *)(*out_ecx));
-            loc_10_f = l_10;
+            loc_10_f = l_10.f_0;
             goto E_1000bf1c;
         case 11:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1000be50_1 *)(*out_ecx));
-            loc_10_f = l_10;
+            loc_10_f = l_10.f_0;
             goto E_1000bf1f;
         case 12:
             eax = (*out_eax);
@@ -98,18 +98,17 @@ uint32_t Light_ApplyTimeOfDayTint(uint32_t pnx_entry, struct o_1000be50_1 *self,
         default:
             break;
     }
-E_1000be50:;
     if (g_10456a7c == 0)
     {
         eax = g_10456a7c;
         goto L_1000bf27;
     }
 E_1000be60:;
-    l_14 = (uintptr_t)(&l_4);
-    l_18 = (uintptr_t)(&l_8);
-    l_1c = (uintptr_t)(&l_c);
+    l_14.f_0 = (uintptr_t)(&l_4);
+    l_18.f_0 = (uintptr_t)(&l_8);
+    l_1c.f_0 = (uintptr_t)(&l_c);
     *out_eax = (uintptr_t)(&l_c);
-    t1 = GammaRamp_GetChannelSamples((struct o_10017100_0 *)(&self->p_1f4), &l_8, &l_4, (uintptr_t)(&l_c), pnx_st, pnx_top, 0u);
+    t1 = GammaRamp_GetChannelSamples((struct o_10017100_0 *)(&self->p_1f4), &l_8, &l_4, (uintptr_t)(&l_c), pnx_st, pnx_top, pnx_fcw);
     eax = t1;
 E_1000be7a:;
     d2 = (double)((struct o_1000be50_4 *)arg_0x4)->f_4;
@@ -137,15 +136,15 @@ E_1000bea6:;
     }
     eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d4, (double)g_10329a34, (*pnx_top), 0u, (uint32_t)in_fswx));
 E_1000beb6:;
-    d5 = xi_fr(pnx_fcw, ((double)l_c) * ((double)((struct o_1000be50_v41 *)ecx)->f_4));
-    arg_0x4 = (float)((float)d5);
+    d5 = xi_fr(pnx_fcw, ((double)l_c.f_0) * ((double)((struct o_1000be50_v41 *)ecx)->f_4));
+    arg_0x4 = xi_as_u32((float)((float)d5));
     ((struct o_1000be50_v41 *)ecx)->f_4 = (float)((float)d5);
-    d6 = xi_fr(pnx_fcw, ((double)l_8) * ((double)((struct o_1000be50_v41 *)ecx)->f_8));
+    d6 = xi_fr(pnx_fcw, ((double)l_8.f_0) * ((double)((struct o_1000be50_v41 *)ecx)->f_8));
     ((struct o_1000be50_v41 *)ecx)->f_8 = (float)((float)d6);
-    d7 = xi_fr(pnx_fcw, ((double)l_4) * ((double)((struct o_1000be50_v41 *)ecx)->f_c));
-    l_10 = (float)((float)((double)((float)d7)));
+    d7 = xi_fr(pnx_fcw, ((double)l_4.f_0) * ((double)((struct o_1000be50_v41 *)ecx)->f_c));
+    l_10.f_0 = (float)((float)((double)((float)d7)));
     ((struct o_1000be50_v41 *)ecx)->f_c = (float)((float)d7);
-    d8 = (double)((uint32_t)arg_0x4);
+    d8 = (double)xi_as_f32((uint32_t)arg_0x4);
     if ((xi_fsw(d8, (double)g_1032961c, (*pnx_top), 1u, (uint32_t)in_fswx) & 0x100u) != 0u)
     {
         eax = xi_fsw(d8, (double)g_1032961c, (*pnx_top), 1u, (uint32_t)in_fswx) & 0x100u;
@@ -169,7 +168,7 @@ E_1000bef7:;
     {
         eax = xi_fsw(x0, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x100u;
     E_1000bf06:;
-        ((struct o_100030c0_v14 *)ecx)->f_8 = 0x3f800000u;
+        ((struct o_100030c0_v5 *)ecx)->f_8 = 0x3f800000u;
     }
 E_1000bf09:;
     if ((xi_fsw(loc_10_f, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x100u) != 0u)
@@ -180,14 +179,13 @@ E_1000bf09:;
     {
         eax = xi_fsw(loc_10_f, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x100u;
     E_1000bf1c:;
-        ((struct o_10009710_1 *)ecx)->f_c = 0x3f800000u;
+        ((struct o_100057d0_v234 *)ecx)->f_c = 0x3f800000u;
     }
 E_1000bf1f:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_1000bf27:;
 E_1000bf27:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
 }
 
 #undef l_10

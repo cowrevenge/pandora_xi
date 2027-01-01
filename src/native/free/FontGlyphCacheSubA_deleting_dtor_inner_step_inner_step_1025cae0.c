@@ -1,16 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025cae0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025cae0 */
+#define XI_TYPED
 #include "FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step_1025cae0.h"
 
-void FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step()
+void FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step(void)
 {
-const uint32_t hModule = (XI_GLOBAL(uint32_t, 0x10669468u));
-
-    if (hModule != 0u)
+    uintptr_t eax;
+    if (g_10669468 != 0)
     {
-        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329130u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(hModule));
+        eax = g_10669468;
+        XI_CALL((uintptr_t)g_10329130, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
     }
-
-    XI_GLOBAL(uint32_t, 0x10669468u) = (uint32_t)(0u);
-;
+    g_10669468 = 0u;
+    return;
 }

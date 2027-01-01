@@ -11,14 +11,14 @@ uintptr_t XiActor_logic_small(struct o_100ac2c0_0 *self, uint32_t arg1, uintptr_
     eax = (uintptr_t)(&self->p_10c);
     ecx = 0x30u;
 L_100ac2dc:;
-    ((struct o_100283c0_v7 *)eax)->f_0 = arg1;
+    ((struct o_100283c0_v9 *)eax)->f_0 = arg1;
     if (ecx != 1u)
     {
-        eax = (uintptr_t)((((struct o_100283c0_v7 *)eax) + (1)));
+        eax = (uintptr_t)((((struct o_100283c0_v9 *)eax) + (1)));
         ecx = ecx - 1u;
         goto L_100ac2dc;
     }
-    eax = (uintptr_t)((((struct o_100283c0_v7 *)eax) + (1)));
+    eax = (uintptr_t)((((struct o_100283c0_v9 *)eax) + (1)));
     *out_edx = arg1;
     return eax;
 }

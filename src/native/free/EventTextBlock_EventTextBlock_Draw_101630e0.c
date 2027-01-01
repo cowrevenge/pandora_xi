@@ -1,24 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101630e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101630e0 */
+#define XI_TYPED
 #include "EventTextBlock_EventTextBlock_Draw_101630e0.h"
 #include "EventTextBlock_DrawBgRect_10163390.h"
 #include "TextInputFiles_DrawTextBlockOnce_1019ebb0.h"
 
-void EventTextBlock_EventTextBlock_Draw(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void EventTextBlock_EventTextBlock_Draw(struct o_1015f6a0_18 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) != 0) {
-        *out_eax = (EventTextBlock_DrawBgRect(param_1, (*out_eax), (pnx_sp0_src - 0x8u), out_edx), 0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (252))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))), 0u, 0x10u, 2u);
-        *out_eax = TextInputFiles_DrawTextBlockOnce(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), out_edx);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (252))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))), 0u, 0x10u, 1u);
-      }
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    if (param_1->f_c != 0)
+    {
+        eax = (uintptr_t)param_1->f_c;
+        *out_edx = in_edx;
+        (XI_AT(-8) EventTextBlock_DrawBgRect((struct o_1000f790_v123 *)param_1, (*out_eax), out_edx));
+        t1 = (*out_edx);
+        edx = t1;
+        t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+        *out_eax = t2;
+        *out_edx = edx;
+        t3 = XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t2)))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)0u, 4u, (uintptr_t)t2, (uintptr_t)0u, (uintptr_t)0x10u, (uintptr_t)2u);
+        t4 = (*out_edx);
+        eax = t3;
+        edx = t4;
+        (XI_AT(-8) TextInputFiles_DrawTextBlockOnce((uintptr_t)param_1->f_c, eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0u, out_edx));
+        t5 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+        XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t5)))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t5)), (uintptr_t)0u, 4u, (uintptr_t)t5, (uintptr_t)0u, (uintptr_t)0x10u, (uintptr_t)1u);
+    }
+    *out_esi = in_esi;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define EventTextBlock_EventTextBlock_Draw(a0, a1, a2, a3, a4, a5) (XI_SP(a1) EventTextBlock_EventTextBlock_Draw((struct o_1015f6a0_18 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

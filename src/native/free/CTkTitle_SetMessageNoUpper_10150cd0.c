@@ -14,22 +14,25 @@
 extern uintptr_t KaHelpMes_SetHelpMes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define KaHelpMes_SetHelpMes(sp, ...) (KaHelpMes_SetHelpMes)(__VA_ARGS__)
 #endif
-void CTkTitle_SetMessageNoUpper(struct o_10150cd0_0 *self, uintptr_t ecx, struct o_10135920_v18 *arg_0x4, uintptr_t arg_0x8)
+uintptr_t CTkTitle_SetMessageNoUpper(struct o_10150cd0_0 *self, uintptr_t ecx, struct o_1011d000_0 *arg_0x4, uintptr_t arg_0x8, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t adjusted_self = 0u;
-    adjusted_self = (uintptr_t)(&self->p_a4);
-    KaHelpMes_SetHelpMes(-12, (uintptr_t)((struct o_1013a320_4 *)adjusted_self), (uintptr_t)arg_0x4, arg_0x8, 0u, 0u, 0u, 0u, 0u, arg_0x8, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)arg_0x4, 0u);
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_edx = in_edx;
+    uintptr_t reg_esi = 0u;
+    uint32_t in_eax = 0u;
+    return KaHelpMes_SetHelpMes(0, (uintptr_t)(&self->a_a4[0]), (uintptr_t)arg_0x4, 0u, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, arg_0x8, (uint32_t)arg_0x8 >> 16, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi, (uintptr_t)arg_0x4, (uint32_t)arg_0x8 >> 16);
 }
 
 #undef KaHelpMes_SetHelpMes
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkTitle_SetMessageNoUpper(a0, a1, a2, a3, a4) (XI_SP(a2) CTkTitle_SetMessageNoUpper((struct o_10150cd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10135920_v18 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4)))
+#define CTkTitle_SetMessageNoUpper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkTitle_SetMessageNoUpper((struct o_10150cd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1011d000_0 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5))))

@@ -26,7 +26,7 @@ uint32_t CTkMsgWinData_EventMessageRemoveALL(uint32_t pnx_entry, uintptr_t in_ed
     uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_10014ad0_v52 *t3;
+    struct o_10014ad0_v56 *t3;
     uintptr_t t4;
     uintptr_t t5;
     switch (pnx_entry)
@@ -52,20 +52,20 @@ uint32_t CTkMsgWinData_EventMessageRemoveALL(uint32_t pnx_entry, uintptr_t in_ed
     }
 E_10127ea0:;
     *out_edx = in_edx;
-    t1 = (CTkEventCtrl_RemoveAllData(-4, (uintptr_t)(*((struct o_10014ad0_v52 **)&g_104e1958.a_0[0].f_7f8)), 0u, 0u, 0u, edx, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    t1 = (CTkEventCtrl_RemoveAllData(-4, (uintptr_t)(*((struct o_10014ad0_v56 **)&g_104e1958.a_0[0].p_7f8)), 0u, 0u, 0u, edx, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
 E_10127eab:;
-    (CTkEventCtrl_RemoveAllData(-4, *(&g_104e1958.a_0[0].f_7fc), 0u, 0u, 0u, edx, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    (CTkEventCtrl_RemoveAllData(-4, *((uintptr_t *)&g_104e1958.a_0[0].p_7fc), 0u, 0u, 0u, edx, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
 E_10127eb6:;
-    t3 = *((struct o_10014ad0_v52 **)&g_104e1958.a_0[0].f_7f8);
+    t3 = *((struct o_10014ad0_v56 **)&g_104e1958.a_0[0].p_7f8);
     g_10488208 = (uint8_t)2u;
     XI_CALL_AT(0, (uintptr_t)t3->f_30->f_0->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t3->f_30);
 E_10127eca:;
-    *out_eax = *(&g_104e1958.a_0[0].f_7fc);
-    t4 = *(&g_104e1958.a_0[0].f_7fc);
-    t5 = XI_CALL_AT(0, (uintptr_t)((struct o_10014ad0_v52 *)t4)->f_30->f_0->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014ad0_v52 *)t4)->f_30);
+    *out_eax = *((uintptr_t *)&g_104e1958.a_0[0].p_7fc);
+    t4 = *((uintptr_t *)&g_104e1958.a_0[0].p_7fc);
+    t5 = XI_CALL_AT(0, (uintptr_t)((struct o_10014ad0_v56 *)t4)->f_30->f_0->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014ad0_v56 *)t4)->f_30);
     eax = t5;
 E_10127ed7:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;

@@ -34,13 +34,17 @@ LASTW={}
 WHY={}                                                       # the reasons of every round: a later round only sees what is left
 def write_all():
     global live,no,out,why,GE
-    Gn.HINT.clear(); Gn.LAY.clear(); C.EXT.clear(); Gn.SIM.clear(); Gn.CYC.clear(); Gn.ALI.clear(); Gn.MARK.clear(); Gn.SAME.clear(); Gn.PT.clear(); Gn.PTS.clear(); Gn.GRC.clear(); Gn.INNER.clear(); Gn.CONF.clear(); Gn.hints(live); why={}; live=set(live)-set(BAN)
+    Gn.HINT.clear(); Gn.LAY.clear(); C.EXT.clear(); Gn.SIM.clear(); Gn.CYC.clear(); Gn.ALI.clear(); Gn.MARK.clear(); Gn.SAME.clear(); Gn.PL.clear(); Gn.INNER.clear(); Gn.CONF.clear(); Gn.hints(live); why={}; live=set(live)-set(BAN)
     def one(e):
         if e in Gn.BLAME: raise No('seen in two ways that do not agree')
         if any(C.isout(UN[e],i) and '*'+pn not in UN[e].track for i,(pn,_t) in enumerate(UN[e].params)): raise No('an out cell it hands on')
-        g=Gn.Gen(UN[e]); b=g.body(); sg=Gn.sig(UN[e]); return sg[0],b,Gn.door(UN[e]),sorted(g.calls),g
-    Gn.agree()
-    for pass_ in (0,1):
+        g=Gn.Gen(UN[e]); b=g.body()
+        if re.search(r'(?:[(,=!&|] ?|return )\?(?=[ ,;)])',b if isinstance(b,str) else '\n'.join(map(str,b))): raise No('an address the text only compares')
+        sg=Gn.sig(UN[e]); return sg[0],b,Gn.door(UN[e]),sorted(g.calls),g
+    Gn.SAMEO.clear(); best=-1
+    for tour in range(6):                                        # what the writing itself shows about two views goes into the map
+        Gn.STR.clear(); Gn.GL.clear(); Gn.CODE.clear(); Gn.OPQ.clear(); Gn.MARK.clear()
+        if not tour: Gn.pmaps()
         n=Gn.taint(); print('  %d views left out'%n,flush=True); why.clear()
         t=time.time(); out={}
         for e in sorted(live):                                   # what one unit becomes does not depend on the others
@@ -50,10 +54,12 @@ def write_all():
                 why[e]='bug %s %s'%(type(x).__name__,str(x)[:60])
                 if 'TB' in globals() and why[e] not in TB: import traceback; TB[why[e]]=e+' '+traceback.format_exc()[-900:]
         print('  could be written: %d of %d (%.0f s)'%(len(out),len(live),time.time()-t),flush=True)
-        if pass_ or Gn.SLOT: break
-        if not os.path.exists('/tmp/noslot'): Gn.same_slots()
-        else: break
-        Gn.STR.clear(); Gn.GL.clear(); Gn.CODE.clear(); Gn.OPQ.clear()
+        if len(out)<=best+5 or tour==(int(open('/tmp/tours').read()) if os.path.exists('/tmp/tours') else 5): break
+        best=len(out); k0=[LASTW[e][1] for e in why if LASTW.get(e) and LASTW[e][0]==why[e] and LASTW[e][1]]
+        pr={(id(l[1]),l[2],id(l[3])):(l[1],l[2],l[3]) for l in k0 if l[0]=='same'}; cn=collections.Counter((id(l[1]),l[2],id(l[3])) for l in k0 if l[0]=='same')
+        tr=[Gn.TREL[e][:3] for e in why if e in Gn.TREL and not isinstance(Gn.TREL[e],list)]
+        j_=Gn.join([pr[k] for k,_ in cn.most_common()]+tr); j_+=Gn.addcells([l[1:4] for l in k0 if l[0]=='mem'])
+        if not j_: break
     GE_OLD=set(out)
     while 1:                                                 # a call goes to the converted callee or to the unit as it is now
         Gn.STR.clear(); Gn.GL.clear(); Gn.CODE.clear(); Gn.OPQ.clear(); Gn.MARK.clear(); GE={}; todo=sorted(out); n=len(out)

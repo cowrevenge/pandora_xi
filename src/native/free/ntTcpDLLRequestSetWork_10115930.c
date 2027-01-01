@@ -1,25 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10115930.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10115930 */
+#define XI_TYPED
 #include "ntTcpDLLRequestSetWork_10115930.h"
 
-void ntTcpDLLRequestSetWork(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax)
+void ntTcpDLLRequestSetWork(struct o_10115930_0 *param_1, struct o_10001e70_v187 *param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    if ((int32_t)(*(uint32_t *)((char *)(param_1) + 324008u)) != 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-    puVar2 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 324012u)));
-      for (iVar1 = 0x68d; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (0))));
-        param_2 = param_2 + 4u * (uint32_t)(1);
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      *(uint32_t *)((char *)(param_1) + 324008u) = (uint32_t)(0xd);
-;
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t esi;
+    if (param_1->f_4f1a8 == 0u)
+    {
+        goto L_10115941;
+    }
+    {
+        *out_eax = 0u;
+        return;
+    }
+L_10115941:;
+    esi = (uintptr_t)param_2;
+    edi = (uintptr_t)param_1->f_4f1ac;
+    ecx = 0x68du;
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        esi = (uint32_t)esi + (0u ? (-4) : 4u);
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    param_1->f_4f1a8 = 0xdu;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpDLLRequestSetWork(a0, a1, a2) ntTcpDLLRequestSetWork((struct o_10115930_0 *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

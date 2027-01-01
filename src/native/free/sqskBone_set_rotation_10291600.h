@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sqskBone_set_rotation(uintptr_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_ecx);
+uint32_t sqskBone_set_rotation(uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sqskBone_set_rotation(a0, a1, a2, a3) sqskBone_set_rotation((uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define sqskBone_set_rotation(a0, a1, a2, a3) sqskBone_set_rotation((uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

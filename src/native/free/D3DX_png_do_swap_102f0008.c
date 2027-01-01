@@ -27,13 +27,13 @@ uintptr_t D3DX_png_do_swap(uintptr_t arg1, struct o_10004f10_18 *arg2, uintptr_t
             edx = arg1;
             esi = ecx;
         L_102f0024:;
-            t1 = ((struct o_100024f0_v25 *)eax)->f_1;
-            t2 = ((struct o_100024f0_v25 *)eax)->f_0;
-            ((struct o_100024f0_v25 *)eax)->f_0 = (uint8_t)((uint8_t)t1);
-            ((struct o_100024f0_v25 *)eax)->f_1 = (uint8_t)((uint8_t)t2);
+            t1 = ((struct o_100024f0_v27 *)eax)->f_1;
+            t2 = ((struct o_100024f0_v27 *)eax)->f_0;
+            ((struct o_100024f0_v27 *)eax)->f_0 = (uint8_t)((uint8_t)t1);
+            ((struct o_100024f0_v27 *)eax)->f_1 = (uint8_t)((uint8_t)t2);
             if (esi != 1u)
             {
-                eax = (uintptr_t)((((struct o_100024f0_v25 *)eax) + (1)));
+                eax = (uintptr_t)((((struct o_100024f0_v27 *)eax) + (1)));
                 ecx = (ecx & 0xffffff00u) | t1;
                 edx = ((uint32_t)edx & 0xffffff00u) | t2;
                 esi = esi - 1u;

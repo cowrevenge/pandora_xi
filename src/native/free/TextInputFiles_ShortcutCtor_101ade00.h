@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void TextInputFiles_ShortcutCtor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi);
+void TextInputFiles_ShortcutCtor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi, uint32_t in_ebx);

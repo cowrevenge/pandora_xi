@@ -2,16 +2,16 @@
 #define XI_TYPED
 #include "FsCSKLogicSubA_vector_deleting_dtor_shared_step_101b4610.h"
 
-void FsCSKLogicSubA_vector_deleting_dtor_shared_step(struct o_101b45e0_0 *param_1)
+uint32_t FsCSKLogicSubA_vector_deleting_dtor_shared_step(struct o_101b45e0_0 *param_1)
 {
     param_1->f_0 = (uintptr_t)c_103379c0;
-    param_1->f_4 = 0;
-    param_1->f_8 = 0;
-    param_1->f_c = (uint8_t)0;
-    param_1->f_d = (uint8_t)0;
-    param_1->f_e = (uint8_t)0;
-    param_1->f_f = (uint8_t)0;
-    return;
+    param_1->f_4 = 0u;
+    param_1->f_8 = 0u;
+    param_1->f_c = (uint8_t)0u;
+    param_1->f_d = (uint8_t)0u;
+    param_1->f_e = (uint8_t)0u;
+    param_1->f_f = (uint8_t)0u;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

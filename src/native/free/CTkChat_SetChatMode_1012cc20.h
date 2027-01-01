@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CTkChat_SetChatMode(uint32_t arg1);
+uint32_t CTkChat_SetChatMode(uint32_t arg1);

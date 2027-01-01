@@ -50,7 +50,7 @@ E_1014b8c0:;
         E_1014b8cf:;
             *out_eax = arg5;
             *out_edx = in_edx;
-            t1 = (XI_AT(-8) CTkMenuMng_fn_10161720((struct o_10161720_0 *)g_10578448, arg5, 0u, 0u, (struct o_100bd9b0_v0 *)edx, 0u, arg5));
+            t1 = (XI_AT(-8) CTkMenuMng_fn_10161720(g_10578448, arg5, 0u, 0u, edx, 0u, arg5));
             t2 = (uint32_t)(*out_edx);
             if (t1 == 0)
             {

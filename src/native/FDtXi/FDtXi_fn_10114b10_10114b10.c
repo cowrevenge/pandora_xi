@@ -22,8 +22,8 @@ void FDtXi_fn_10114b10(uint32_t param_1, uintptr_t param_2, uintptr_t param_3, u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_ecx = *(&g_104e1958.a_0[0].f_214);
-    if ((*(&g_104e1958.a_0[0].f_214)) != 0)
+    *out_ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_214);
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_214)) != 0)
     {
         (FDtXi_FDtXi_add_operation_record(-20, 0x0u, (*out_ecx), param_4, param_1, param_2, param_3, param_4, in_df, in_eax, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
     }

@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "FsPhraseConstructor_getMaximumStringLen_101ac230.h"
 
-uint32_t FsPhraseConstructor_getMaximumStringLen(struct o_101ac230_0 *self)
+uintptr_t FsPhraseConstructor_getMaximumStringLen(struct o_101ac230_0 *self)
 {
-    uint32_t a = self->f_888;
-    uint32_t b = self->f_a50;
+    uintptr_t a = self->f_888;
+    uintptr_t b = self->f_a50;
     if (((int32_t)a) <= ((int32_t)b))
     {
         a = b;
@@ -15,4 +15,4 @@ uint32_t FsPhraseConstructor_getMaximumStringLen(struct o_101ac230_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsPhraseConstructor_getMaximumStringLen(a0) FsPhraseConstructor_getMaximumStringLen((struct o_101ac230_0 *)(uintptr_t)(a0))
+#define FsPhraseConstructor_getMaximumStringLen(a0) ((uint32_t)(uintptr_t)FsPhraseConstructor_getMaximumStringLen((struct o_101ac230_0 *)(uintptr_t)(a0)))

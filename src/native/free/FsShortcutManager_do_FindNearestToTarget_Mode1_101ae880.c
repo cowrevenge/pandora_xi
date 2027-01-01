@@ -30,7 +30,7 @@ uint32_t FsShortcutManager_do_FindNearestToTarget_Mode1(uintptr_t in_edx, uintpt
     *out_edx = in_edx;
     t1 = ((XI_AT(-12) CXiActor_FindNearestToTarget_Mode1(0xffu, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((struct o_1007a600_v12 *)pnx_callee_eax));
     t2 = (*out_edx);
-    CTkInputCtrl_SetTarget_P10CTkXiActorc(-16, g_1057876c, (uintptr_t)t1, 0u, 0u, 0u, 0u, t2, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    ((uint32_t)CTkInputCtrl_SetTarget_P10CTkXiActorc(-16, g_1057876c, (uintptr_t)t1, 0u, 0u, 0u, 0u, t2, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_edx);
     *out_edx = t3;
     return 1u;

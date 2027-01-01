@@ -19,16 +19,16 @@ uintptr_t CD3DXCodecDXT_scalar_deleting_dtor(struct o_102e6075_0 *self, uint32_t
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uint32_t edx = in_edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (CD3DXCodecDXT_dtor(-8, (uintptr_t)((struct o_102e6075_0 *)(*out_ecx)), 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    t1 = (CD3DXCodecDXT_dtor(-8, (uintptr_t)((struct o_102e6075_0 *)(*out_ecx)), 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (!(arg1 & 1u))

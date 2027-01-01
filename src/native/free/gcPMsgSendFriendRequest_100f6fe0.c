@@ -1,19 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f6fe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f6fe0 */
+#define XI_TYPED
 #include "gcPMsgSendFriendRequest_100f6fe0.h"
 #include "FFMsg_MsgOperation_InitFriendRequestOperation_100f2450.h"
 
-void gcPMsgSendFriendRequest(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcPMsgSendFriendRequest(uint32_t param_1, uint32_t param_2, struct o_10002760_0 *param_3, struct o_10004f10_18 *param_4, struct o_10004f10_18 *param_5, uint32_t param_6, uint32_t param_7, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    if ((XI_GLOBAL(uint32_t, 0x104df908u)) == 0) {
-        *out_eax = (uint32_t)(2); return;
-      }
-      uVar1 = FFMsg_MsgOperation_InitFriendRequestOperation(XI_CAST(unsigned char *, (*out_ecx)), param_4, param_5, param_6, param_7, param_1, param_2, param_3, (pnx_esp - 0x20u));
-      *out_eax = (uint32_t)(uVar1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    if (g_104df908 != 0)
+    {
+        ecx = g_104df908;
+        goto L_100f6ff0;
+    }
+    {
+        *out_eax = 2u;
+        return;
+    }
+L_100f6ff0:;
+    *out_eax = param_1;
+    t1 = (XI_AT(-32) FFMsg_MsgOperation_InitFriendRequestOperation((struct o_100f2240_0 *)ecx, param_4, param_5, param_6, param_7, param_1, param_2, param_3));
+    eax = t1;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcPMsgSendFriendRequest(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) gcPMsgSendFriendRequest((a0), (a1), (struct o_10002760_0 *)(uintptr_t)(a2), (struct o_10004f10_18 *)(uintptr_t)(a3), (struct o_10004f10_18 *)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

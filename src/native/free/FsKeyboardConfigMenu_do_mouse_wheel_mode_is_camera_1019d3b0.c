@@ -10,15 +10,17 @@
 
 uint32_t FsKeyboardConfigMenu_do_mouse_wheel_mode_is_camera(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -38,10 +40,10 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    xi_st32(self + (36), (uint32_t)(0x1eu));
+
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u), (uint32_t)(0x1eu));
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (mouse_wheel_mode_is_camera(out_eax), (*out_eax));
+    { pnx_callee_eax = (*out_eax); t1 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), pnx_callee_eax); }
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
@@ -52,39 +54,37 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         eax = t1;
         edx = t2;
-        xi_st32(self + (36), (uint32_t)(0x1cu));
+        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u), (uint32_t)(0x1cu));
     }
-    t3 = xi_ld32(self + (8));
-    xi_st32(self + (108), (uint32_t)(0x1037a128u));
-    xi_st32(self + (20), (uint32_t)(0u));
+    t3 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6cu), (uint32_t)(0x1037a128u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t)(0u));
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t3), 1u, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0xcu), 1u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t3), in_af, in_cf, in_df, eax, reg_ebp, reg_ebx, (*out_edi), (*out_edx), reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, (*out_edi), reg_esi, (pnx_sp0_src - 0x14u), 1u, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t5 = (*out_edx);
     *out_edi = t3;
     *out_edx = t5;
-    t6 = CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(0u, XI_CAST(struct CTkMenuCtrlData *, t3), in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    { pnx_callee_eax = (*out_eax); t6 = CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(0u, XI_CAST(struct CTkMenuCtrlData *, t3), in_af, in_cf, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, (*out_edi), reg_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
     t7 = (*out_edx);
-    t8 = (t6 & 0xffff0000u) | xi_ld16(self + (36));
-    NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, xi_ld32(self + (8))), t8, 0xeu, t7, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (133), (uint8_t)(0u));
-    t9 = xi_ld32(self + (20));
-    t10 = xi_ld32(self + (8));
-    xi_st8(self + (40), (uint8_t)(0u));
-    t11 = xi_ld32(XI_PTR(unsigned char *, t10) + (136));
-    xi_st32(XI_PTR(unsigned char *, t11) + (20), (uint32_t)(t9));
+    t8 = (t6 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u));
+    NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), t8, 0xeu, t7, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx);
+    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) + 0x85u), (uint8_t)(0u));
+    t9 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
+    t10 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x28u), (uint8_t)(0u));
+    t11 = xi_ld32(XI_PTR(unsigned char *, t10 + 0x88u));
+    xi_st32(XI_PTR(unsigned char *, t11 + 0x14u), (uint32_t)(t9));
     *out_eax = t11;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
+    *out_edx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662d40u))));
     t12 = (XI_GLOBAL(uint32_t, 0x10662d40u));
-    t13 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662d40u)) + (0));
-    t14 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (40))), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t12), 2u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
+    t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662d40u))));
+    t14 = pnx_gcall_at((pnx_sp0_src - 0x8u), xi_ld32(XI_PTR(unsigned char *, t13 + 0x28u)), 0x12u, 0u, t12, 0u, 8u, 2u, 0u, 5u, 0x78u, 0u, 0u, 0u, 0xau);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     *out_edx = t16;
-    t17 = (FsShortcutConfigMenuSubA_setup_cursor_and_help_set_global_helper((uint32_t)(uint8_t)(0u)), 0u);
+    t17 = FsShortcutConfigMenuSubA_setup_cursor_and_help_set_global_helper(0u, t14);
     t18 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x8u;
     *out_edi = in_edi;
     *out_edx = t18;
-    FsKeyboardConfigMenu_do_getKeyboardShiftH((unsigned char *)(uintptr_t)(uintptr_t)(self), t17, t18, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return (*out_eax);
+    return (FsKeyboardConfigMenu_do_getKeyboardShiftH(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), t17, t18, (pnx_sp0_src - 0x0u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
 }

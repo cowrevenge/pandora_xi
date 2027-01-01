@@ -4,34 +4,35 @@
 #include "FsConfig_do_pol_viewer_api_slot_e2c_10196470.h"
 #include "pol_viewer_api_slot_30c_103100a7.h"
 
-uint32_t FsConfig_do_pol_viewer_api_slot_30c(uint32_t pnx_entry, struct o_10196330_1 *self, uint32_t arg1, uintptr_t in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_10196330_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FsConfig_do_pol_viewer_api_slot_30c(uint32_t pnx_entry, struct o_10196330_1 *self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10196330_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uintptr_t l_4;
+    struct o_100013c0_t3 l_8;
+    uint32_t l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
+    uint32_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     switch (pnx_entry)
     {
         case 1:
             in_eax = (*out_eax);
             self = ((struct o_10196330_1 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_1019633d;
         case 2:
@@ -39,9 +40,9 @@ uint32_t FsConfig_do_pol_viewer_api_slot_30c(uint32_t pnx_entry, struct o_101963
             ecx = (uintptr_t)((struct o_10196330_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10196343;
         case 3:
@@ -49,9 +50,9 @@ uint32_t FsConfig_do_pol_viewer_api_slot_30c(uint32_t pnx_entry, struct o_101963
             ecx = (uintptr_t)((struct o_10196330_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10196347;
         case 4:
@@ -59,9 +60,9 @@ uint32_t FsConfig_do_pol_viewer_api_slot_30c(uint32_t pnx_entry, struct o_101963
             ecx = (uintptr_t)((struct o_10196330_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_1019634a;
         case 5:
@@ -69,9 +70,9 @@ uint32_t FsConfig_do_pol_viewer_api_slot_30c(uint32_t pnx_entry, struct o_101963
             ecx = (uintptr_t)((struct o_10196330_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10196351;
         case 6:
@@ -79,9 +80,9 @@ uint32_t FsConfig_do_pol_viewer_api_slot_30c(uint32_t pnx_entry, struct o_101963
             ecx = (uintptr_t)((struct o_10196330_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10196356;
         case 7:
@@ -89,24 +90,23 @@ uint32_t FsConfig_do_pol_viewer_api_slot_30c(uint32_t pnx_entry, struct o_101963
             ecx = (uintptr_t)((struct o_10196330_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_10196366;
         case 8:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_10196330_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4;
             goto E_1019637c;
         default:
             break;
     }
-E_10196330:;
     if (arg1 == self->f_10)
     {
         eax = in_eax;
@@ -119,7 +119,10 @@ E_10196330:;
         *out_eax = in_eax;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        t1 = (XI_AT(-16) FsConfig_do_pol_viewer_api_slot_e2c(0u, (void *)((struct o_10196330_1 *)(*out_ecx)), arg1, in_edi, (uint32_t)edx, in_esi, in_edi, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        {
+            pnx_callee_eax = (*out_eax);
+            t1 = (XI_AT(-16) FsConfig_do_pol_viewer_api_slot_e2c(0u, (void *)((struct o_10196330_1 *)(*out_ecx)), arg1, (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), (uint32_t)(*out_edi), (uint32_t)(*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        }
         t2 = (*out_ecx);
         t3 = (uint32_t)(*out_edx);
         eax = t1;
@@ -129,7 +132,7 @@ E_10196330:;
         if (((int32_t)eax) >= 0)
         {
         E_10196347:;
-            self->f_10 = arg1;
+            self->f_10 = (uint32_t)arg1;
         }
     }
 E_1019634a:;
@@ -144,12 +147,12 @@ E_10196351:;
         goto L_1019637c;
     }
 E_10196356:;
-    *out_eax = (uint32_t)eax;
-    t4 = (pol_viewer_api_slot_30c(((void *)(*out_ecx)), edx), 0u);
+    *out_eax = eax;
+    t4 = pol_viewer_api_slot_30c(((void *)(*out_ecx)), (*out_edx));
     eax = t4;
 E_10196366:;
-    self->f_8 = (uint32_t)eax;
-    self->f_c = arg1;
+    self->f_8 = eax;
+    self->f_c = (uint32_t)arg1;
     self->f_4 = (uint8_t)1u;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -159,11 +162,10 @@ E_1019637c:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return 1u;
-    return (uint32_t)eax;
 }
 
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsConfig_do_pol_viewer_api_slot_30c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) FsConfig_do_pol_viewer_api_slot_30c(((a0) == 0x1019633du ? 1u : (a0) == 0x10196343u ? 2u : (a0) == 0x10196347u ? 3u : (a0) == 0x1019634au ? 4u : (a0) == 0x10196351u ? 5u : (a0) == 0x10196356u ? 6u : (a0) == 0x10196366u ? 7u : (a0) == 0x1019637cu ? 8u : 0u), (struct o_10196330_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (struct o_10196330_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define FsConfig_do_pol_viewer_api_slot_30c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) FsConfig_do_pol_viewer_api_slot_30c(((a0) == 0x1019633du ? 1u : (a0) == 0x10196343u ? 2u : (a0) == 0x10196347u ? 3u : (a0) == 0x1019634au ? 4u : (a0) == 0x10196351u ? 5u : (a0) == 0x10196356u ? 6u : (a0) == 0x10196366u ? 7u : (a0) == 0x1019637cu ? 8u : 0u), (struct o_10196330_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (struct o_10196330_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

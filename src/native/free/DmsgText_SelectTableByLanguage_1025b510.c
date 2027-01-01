@@ -1,46 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025b510.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025b510 */
+#define XI_TYPED
 #include "DmsgText_SelectTableByLanguage_1025b510.h"
 
-void DmsgText_SelectTableByLanguage(uint32_t arg1)
+void DmsgText_SelectTableByLanguage(uintptr_t arg1)
 {
-uint32_t t1;
+    uint32_t t1;
     uint32_t t2;
-
-    if (arg1 > 3u) goto L_1025b56e;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1025b570u + arg1 * 4u));
-    switch (t1 - XI_RD)
+    if ((uint32_t)arg1 > 3u)
     {
-    case 0x1025b520u: goto L_1025b520;
-    case 0x1025b52bu: goto L_1025b52b;
-    case 0x1025b537u: goto L_1025b537;
-    case 0x1025b54du: goto L_1025b54d;
-    default: XI_TRAP(0x1025b519u, "switch");
+        goto L_1025b56e;
+    }
+    switch ((uint32_t)arg1)
+    {
+        case 0:
+            goto L_1025b520;
+        case 2:
+            goto L_1025b52b;
+        case 1:
+            goto L_1025b537;
+        case 3:
+            goto L_1025b54d;
+        default:
+            XI_TRAP(0u, "switch");
     }
     return;
-L_1025b520: ;
-    XI_GLOBAL(uint32_t, 0x10669464u) = (uint32_t)(0x1038ab08u);
-;
+L_1025b520:;
+    g_10669464 = g_1038ab08;
     return;
-L_1025b52b: ;
-    if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) >= 0) goto L_1025b542;
-L_1025b537: ;
-    XI_GLOBAL(uint32_t, 0x10669464u) = (uint32_t)(0x1038a548u);
-;
-    return;
-L_1025b542: ;
-    XI_GLOBAL(uint32_t, 0x10669464u) = (uint32_t)(0x1038a388u);
-;
-    return;
-L_1025b54d: ;
-    t2 = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24));
-    XI_GLOBAL(uint32_t, 0x10669464u) = (uint32_t)(0x1038a548u);
-;
-    if ((int8_t)t2 >= 0)
+L_1025b52b:;
+    if (((int8_t)((struct o_10001240_v326 *)g_10456a28)->f_18_1) >= 0)
     {
-        XI_GLOBAL(uint32_t, 0x10669464u) = (uint32_t)(0x1038a708u);
-;
+        goto L_1025b542;
     }
-L_1025b56e: ;
+L_1025b537:;
+    g_10669464 = g_1038a548;
+    return;
+L_1025b542:;
+    g_10669464 = g_1038a388;
+    return;
+L_1025b54d:;
+    t2 = ((struct o_10001240_v326 *)g_10456a28)->f_18_1;
+    g_10669464 = g_1038a548;
+    if (((int8_t)t2) >= 0)
+    {
+        g_10669464 = g_1038a708;
+    }
+L_1025b56e:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_SelectTableByLanguage(a0) DmsgText_SelectTableByLanguage((uintptr_t)(uintptr_t)(a0))

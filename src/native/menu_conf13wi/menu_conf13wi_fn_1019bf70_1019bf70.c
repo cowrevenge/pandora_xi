@@ -4,33 +4,47 @@
 #include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void menu_conf13wi_fn_1019bf70(struct x_menu_conf13wi *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t menu_conf13wi_fn_1019bf70(struct o_1000f790_v123 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx, uint32_t in_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    if (self->f_8 != 0)
+    uintptr_t t3;
+    if (self->f_8 == 0)
     {
-        ecx = (uintptr_t)self->f_8;
-        *out_edx = in_edx;
-        t1 = (XI_AT(-16) CTkMenuCtrlData_GetButtonStatus((struct o_101181d0_0 *)ecx, arg1, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        eax = in_eax;
+    }
+    else
+    {
+        ecx = self->f_8;
+        reg_eax = in_eax;
+        t1 = (XI_AT(-16) CTkMenuCtrlData_GetButtonStatus((struct o_101181d0_0 *)ecx, arg1, reg_edi, in_edx, reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t2 = (*out_edx);
-        if (t1 != 5u)
+        eax = t1;
+        edx = t2;
+        if (eax != 5u)
         {
-            eax = t1;
-            edx = t2;
-            (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->f_8, 5u, arg1, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            reg_eax = eax;
+            t3 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->f_8, 5u, arg1, reg_edi, edx, reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            eax = t3;
         }
     }
-    return;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_conf13wi_fn_1019bf70(a0, a1, a2, a3, a4) (XI_SP(a3) menu_conf13wi_fn_1019bf70((struct x_menu_conf13wi *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define menu_conf13wi_fn_1019bf70(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) menu_conf13wi_fn_1019bf70((struct o_1000f790_v123 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (a5))))

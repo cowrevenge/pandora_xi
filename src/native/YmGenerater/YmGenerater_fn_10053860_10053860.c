@@ -26,7 +26,7 @@ uintptr_t YmGenerater_fn_10053860(struct o_10037ac0_1 *self, uintptr_t in_edx, u
     }
     eax = ((uint32_t)eax) - 3u;
 L_1005386e:;
-    t1 = self->a_0[5];
+    t1 = self->f_14;
     arg_0x4 = t1;
     *out_eax = eax;
     *out_edx = in_edx;

@@ -1,30 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101310a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101310a0 */
+#define XI_TYPED
 #include "FFwTextLabel_draw_temp_101310a0.h"
 #include "FFwTextLabelSubA_draw_string_with_shadow_10131000.h"
 #include "FFwTextLabel_ctor_10130fd0.h"
 #include "FFwTextLabel_set_base_vtable_10130fc0.h"
 
-void FFwTextLabel_draw_temp(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void FFwTextLabel_draw_temp(void *self, uint32_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t t1;
-    uint32_t t2;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    (FFwTextLabel_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t *)(uintptr_t)(uintptr_t)(self), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(arg4));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(arg3));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
+    XI_ENTER
+#ifdef XI_STACK
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10002780_0 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_10002780_0 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t t1;
+    uintptr_t t2;
+    l_4.f_0 = (uintptr_t)self;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        (FFwTextLabel_ctor((struct o_10002760_0 *)(&l_4), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+    }
+    l_8.f_0 = arg4;
+    l_c.f_0 = arg3;
+    l_10.f_0 = arg2;
+    l_14.f_0 = arg1;
     *out_eax = arg1;
     *out_edx = arg2;
-    pnx_esp = pnx_sp0_src - 0x0u;
-    t1 = (FFwTextLabelSubA_draw_string_with_shadow(0u, arg1, arg2, arg3, (pnx_sp0_src - 0x18u)), 0u);
+    {
+        l_8.f_0 = arg4;
+        (XI_AT(-24) FFwTextLabelSubA_draw_string_with_shadow(0u, arg1, arg2, arg3));
+        t1 = 0u;
+    }
     t2 = (*out_edx);
-    (FFwTextLabel_set_base_vtable(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)))), 0u);
+    FFwTextLabel_set_base_vtable(&l_4);
     return;
 }
+
+#undef l_10
+#undef l_14
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFwTextLabel_draw_temp(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) FFwTextLabel_draw_temp((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

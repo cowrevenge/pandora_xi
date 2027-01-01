@@ -8,7 +8,7 @@ void SqcoConnector_Init(struct o_1028d710_0 *param_1)
     param_1->f_8 = (uintptr_t)c_1028d760;
     param_1->f_c = (uintptr_t)c_1028d770;
     param_1->f_10 = (uintptr_t)c_1028d790;
-    param_1->f_14 = (uint8_t)0xff;
+    param_1->f_14_1 = (uint8_t)0xff;
     param_1->f_18 = (uintptr_t)c_1028d840;
     param_1->f_1c = 0;
     param_1->f_20 = 0;

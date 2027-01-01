@@ -1,22 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10282410.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10282410 */
+#define XI_TYPED
 #include "sqgxAlphaTest_10282410.h"
 
-void sqgxAlphaTest(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t sqgxAlphaTest(uintptr_t param_1, uintptr_t param_2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((param_1 != (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2284))) || (param_2 != (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2296)))) {
-        xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2284), (uint32_t)(param_1));
-        xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2296), (uint32_t)(param_2));
-        XI_GLOBAL(uint32_t, 0x109a2618u) = (uint32_t)(1);
-;
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), 0x18u, (uint32_t)(uintptr_t)(param_2));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), 0xfu, (uint32_t)(uintptr_t)(param_1));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), 0x19u, 7u);
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    if (param_1 != ((struct o_1024d2e0_v104 *)g_1099d200)->f_8ec)
+    {
+        ecx = g_1099d200;
+        goto L_10282431;
+    }
+    ecx = g_1099d200;
+    if (param_2 == ((struct o_1024d2e0_v104 *)ecx)->f_8f8)
+    {
+        eax = param_2;
+        goto L_10282482;
+    }
+L_10282431:;
+    ((struct o_10282410_v5 *)ecx)->a_8b0[15] = param_1;
+    ((struct o_1024d2e0_v104 *)g_1099d200)->f_8f8 = param_2;
+    t1 = *(&g_10669158.f_2c4);
+    g_109a2618 = 1u;
+    *out_edx = *((uintptr_t *)t1);
+    t2 = *((uintptr_t *)t1);
+    XI_CALL((uintptr_t)((struct o_102501e0_v26 *)t2)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t1, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0x18u, (uintptr_t)param_2);
+    t3 = (*out_edx);
+    edx = t3;
+    t4 = *((uintptr_t *)(*(&g_10669158.f_2c4)));
+    XI_CALL((uintptr_t)((struct o_102501e0_v26 *)t4)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t4, (uintptr_t)0u, 3u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)0xfu, (uintptr_t)param_1);
+    t5 = (*out_ecx);
+    ecx = t5;
+    reg_eax = *(&g_10669158.f_2c4);
+    t6 = *(&g_10669158.f_2c4);
+    t7 = XI_CALL((uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)t6)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)t6, (uintptr_t)0x19u, (uintptr_t)7u);
+    eax = t7;
+L_10282482:;
+    reg_esi = in_esi;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqgxAlphaTest(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)sqgxAlphaTest((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

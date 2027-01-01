@@ -3,16 +3,27 @@
 #include "game_in_file_sqshSuQuadMesh_c_102b72c0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 
-void game_in_file_sqshSuQuadMesh_c(struct o_102b72c0_0 *param_1, uintptr_t param_2, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t game_in_file_sqshSuQuadMesh_c(struct o_102b72c0_0 *param_1, uintptr_t param_2, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uint32_t uVar1;
-    uVar1 = ((XI_AT(-24) SqMem_AllocZeroed(param_2, 0x28, (uintptr_t)(&g_103c2194), 0x15c, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t eax;
+    uint32_t t1;
+    {
+        pnx_callee_eax = reg_eax;
+        t1 = ((XI_AT(-24) SqMem_AllocZeroed(param_2, 0x28u, (uintptr_t)(&g_103c2194), 0x15cu, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    }
+    eax = t1;
     param_1->f_48 = param_2;
-    param_1->f_4c = uVar1;
-    return;
+    param_1->f_4c = eax;
+    reg_esi = in_esi;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

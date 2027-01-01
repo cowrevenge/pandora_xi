@@ -9,53 +9,85 @@
 
 void XiDoorActor_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t in0_eax = (*out_eax);
+    uint32_t in_eax = in0_eax;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in_ebx = 0u;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    uint32_t pvVar2;
-    int iVar3;
-    *out_eax = CXiControlActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, (*out_eax), (*out_edx), 0u, (pnx_sp0_src - 0x10u), &pnx_callee_ecx, out_edx);
-      *out_eax = (OcclusionQuery_Init(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x88c))), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032fd58u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (1636), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (2168), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (1640), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2180), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2184), (uint32_t)(0));
-      puVar1 = (uint32_t)((int)param_1 + 0x628);
-      iVar3 = 4;
-      do {
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (4), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (-4), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (8), (uint32_t)(0x3f800000));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (-60), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (-64), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (-68), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (-56), (uint32_t)(0x3f800000));
-        puVar1 = puVar1 + 4u * (uint32_t)(4);
-        iVar3 = iVar3 + -1;
-      } while (iVar3 != 0);
-      *out_eax = (XiActor_fn_10085000(XI_CAST(uint32_t *, param_1), 0x3f800000), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2172), (uint32_t)(0xffffffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2176), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2160), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2164), (uint32_t)(0));
-      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))) + (428)) == 0) {
-        pvVar2 = param_1;
-      }
-      else {
-        pvVar2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))) + (428))) + (20));
-      }
-      *out_eax = (XiActor_SetModel(XI_CAST(uint32_t *, param_1), pvVar2), 0u);
-      xi_st8(XI_PTR(unsigned char *, param_1) + (178), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (178)) | 1));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (176), (uint8_t)(1));
-      *out_eax = (glow_tasks_walk(param_1, 4u, 0u, 0u, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_edx = in_edx;
+    t1 = CXiControlActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, in_eax, (*out_edx), (*out_esi), (pnx_sp0_src - 0x10u), out_ecx, out_edx);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    OcclusionQuery_Init(XI_CAST(uint32_t *, param_1 + 0x88cu));
+    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x1032fd58u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x664u), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0x878u), (uint8_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x668u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x884u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x888u), (uint32_t)(0u));
+    eax = param_1 + 0x628u;
+    ecx = 4u;
+L_100ac92b: ;
+    xi_st32(XI_PTR(unsigned char *, eax + 4u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, eax - 4u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, eax + 8u), (uint32_t)(0x3f800000u));
+    xi_st32(XI_PTR(unsigned char *, eax - 0x3cu), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, eax - 0x40u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, eax - 0x44u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, eax - 0x38u), (uint32_t)(0x3f800000u));
+    if (ecx != 1u)
+    {
+        eax = eax + 0x10u;
+        ecx = ecx - 1u;
+        goto L_100ac92b;
+    }
+    eax = eax + 0x10u;
+    *out_edx = 0x3f800000u;
+    XiActor_fn_10085000(XI_CAST(uint32_t *, param_1), 0x3f800000u);
+    t3 = (*out_edx);
+    edx = t3;
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x87cu), (uint32_t)(0xffffffffu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x880u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x870u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x874u), (uint32_t)(0u));
+    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u)) + 0x1acu)) == 0u)
+    {
+        eax = param_1;
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u)) + 0x1acu));
+        eax = xi_ld32(XI_PTR(unsigned char *, eax + 0x14u));
+    }
+    *out_eax = eax;
+    *out_edx = edx;
+    t4 = XiActor_SetModel(XI_CAST(uint32_t *, param_1), eax);
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
+    eax = t4;
+    ecx = t5;
+    edx = t6;
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0xb2u), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_1 + 0xb2u)) | 1u));
+    xi_st8(XI_PTR(unsigned char *, param_1 + 0xb0u), (uint8_t)(1u));
+    { pnx_callee_eax = (*out_eax); (glow_tasks_walk(param_1, 4u, reg_edi, (*out_esi), (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    reg_ebx = in_ebx;
+    *out_esi = in_esi;
+    { *out_eax = param_1; return; }
 }

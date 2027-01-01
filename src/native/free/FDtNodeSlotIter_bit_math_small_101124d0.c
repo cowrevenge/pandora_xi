@@ -29,7 +29,7 @@ uintptr_t FDtNodeSlotIter_bit_math_small(struct o_101124d0_0 *self, uint32_t in_
 L_101124ef:;
     *out_edx = edx;
     return 0u;
-    return (uintptr_t)(eax);
+    return (uintptr_t)((uintptr_t)(eax));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

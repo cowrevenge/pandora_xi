@@ -14,10 +14,10 @@ void shadow_texture_load_inner_step(struct o_101678e0_0 *param_1, uintptr_t *out
     param_1->f_34150 = 0;
     param_1->f_34158 = 0;
     param_1->f_34154 = 0;
-    param_1->f_3415c = (uint8_t)0;
-    param_1->f_3415d = (uint8_t)0;
-    param_1->f_3415e = (uint8_t)0;
-    param_1->f_3415f = (uint8_t)0;
+    param_1->f_3415c_1 = (uint8_t)0;
+    param_1->f_3415d_1 = (uint8_t)0;
+    param_1->f_3415e_1 = (uint8_t)0;
+    param_1->f_3415f_1 = (uint8_t)0;
     return;
 }
 

@@ -1,45 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dec10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101dec10 */
+#define XI_TYPED
 #include "YkWndBazarSellCtrl_do_Clear_i_101dec10.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "YkWndBazarMessage_Clear_i_101de750.h"
 #include "gcBazaarItemSet_100e0250.h"
 
-uint32_t YkWndBazarSellCtrl_do_Clear_i(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t YkWndBazarSellCtrl_do_Clear_i(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t pnx_callee_eax = 0u;
+    struct o_1005e2a0_0 *eax;
+    uintptr_t edx;
+    struct o_1005e2a0_0 *t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    if ((uint8_t)arg2 != 0u)
+    struct o_101dcf00_v26 *t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    if (((uint8_t)arg2) != 0u)
     {
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (YkWndBazarMessage_Clear_i((XI_GLOBAL(uint32_t, 0x1066348cu)), out_eax), (*out_eax));
+        {
+            pnx_callee_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg2);
+            t1 = (YkWndBazarMessage_Clear_i((struct o_101de750_0 *)g_1066348c, &pnx_callee_eax), ((struct o_1005e2a0_0 *)pnx_callee_eax));
+        }
         t2 = (*out_edx);
-        if (t1 != 0u)
+        if (t1 != 0)
         {
             eax = t1;
             edx = t2;
-            t3 = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (2));
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            gcBazaarItemSet(XI_CAST(unsigned char *, (*out_ecx)), t3, arg1, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
+            t3 = ((uint32_t)edx & 0xffffff00u) | eax->f_2;
+            gcBazaarItemSet(((void *)(*out_ecx)), t3, arg1, &pnx_callee_eax, out_ecx);
         }
     }
-    t4 = (XI_GLOBAL(uint32_t, 0x1066348cu));
-    xi_st8(XI_PTR(unsigned char *, t4) + (16), (uint8_t)(0u));
-    t5 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664508u))) + (8));
-    *out_eax = t4;
-    pnx_esp = pnx_sp0_src - 0x0u;
-    t6 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t5, 0u, t5, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = g_1066348c;
+    t4->f_10 = (uint8_t)0u;
+    t5 = ((struct o_10134760_v16 *)g_10664508)->f_8;
+    *out_eax = (uintptr_t)t4;
+    t6 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t5, 0u, t5, out_edx);
     t7 = (*out_edx);
     *out_edx = t7;
     return t6;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndBazarSellCtrl_do_Clear_i(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)YkWndBazarSellCtrl_do_Clear_i((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

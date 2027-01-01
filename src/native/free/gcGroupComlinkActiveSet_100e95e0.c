@@ -1,56 +1,75 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e95e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e95e0 */
+#define XI_TYPED
 #include "gcGroupComlinkActiveSet_100e95e0.h"
 #include "enQueSet_100ddd20.h"
-#include "gcItemMaxSpaceGet_100eb940.h"
-#include "gcZoneSendQueSearch_100fc3c0.h"
 
-uint32_t gcGroupComlinkActiveSet(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: gcItemMaxSpaceGet */
+#ifdef XI_JUDGE32
+#include "gcItemMaxSpaceGet_100eb940.h"
+#ifdef XI_STACK
+#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#endif
+#else
+extern uintptr_t gcItemMaxSpaceGet(uintptr_t, uintptr_t *);
+#define gcItemMaxSpaceGet(sp, ...) (gcItemMaxSpaceGet)(__VA_ARGS__)
+#endif
+/* not converted yet: gcZoneSendQueSearch */
+#ifdef XI_JUDGE32
+#include "gcZoneSendQueSearch_100fc3c0.h"
+#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uint32_t gcGroupComlinkActiveSet(uintptr_t self, uintptr_t arg4, struct o_100e95e0_2 *arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t10;
-    uint32_t t11;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t11;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
+    if (g_104dfd98 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100e9625;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    if (xi_ld8(XI_PTR(unsigned char *, arg5) + (0)) == 0u) goto L_100e9625;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    eax = g_104dfd98;
+    if (arg5->f_0_1 == 0u)
+    {
+        goto L_100e9625;
+    }
+    *out_ecx = self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcItemMaxSpaceGet((uint8_t)arg2, (uint8_t)arg2, (uint32_t *)(uintptr_t)(out_ecx));
+    t1 = gcItemMaxSpaceGet(-16, (uint8_t)arg2, out_ecx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if ((uint8_t)arg3 >= (uint8_t)t1)
+    if (((uint8_t)arg3) >= ((uint8_t)t1))
     {
         eax = t1;
         goto L_100e9625;
     }
-    ecx = (t2 & 0xffffff00u) | (uint8_t)arg3;
+    ecx = ((uint32_t)t2 & 0xffffff00u) | ((uint8_t)arg3);
     edx = t3;
-    *out_ecx = ecx;
+    *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_ecx), 0u, edx, edx, 0xc4u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0xc4u, &pnx_callee_eax, out_ecx, out_edx, 0xc4u, 0u, 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    if (t4 != 0u)
+    if (t4 != 0)
     {
         eax = t4;
         ecx = t5;
@@ -58,35 +77,39 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         goto L_100e962a;
     }
     eax = t4;
-L_100e9625: ;
-    return eax & 0xffffff00u;
-L_100e962a: ;
-    xi_st8(XI_PTR(unsigned char *, eax) + (7), (uint8_t)((uint8_t)arg2));
-    xi_st8(XI_PTR(unsigned char *, eax) + (27), (uint8_t)((uint8_t)arg1));
-    xi_st8(XI_PTR(unsigned char *, eax) + (6), (uint8_t)((uint8_t)arg3));
-    xi_st8(XI_PTR(unsigned char *, eax) + (8), (uint8_t)((uint8_t)arg4));
-    xi_st32(XI_PTR(unsigned char *, eax) + (12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg5) + (0))));
-    t7 = xi_ld32(XI_PTR(unsigned char *, arg5) + (4));
-    xi_st32(XI_PTR(unsigned char *, eax) + (16), (uint32_t)(t7));
-    t8 = xi_ld32(XI_PTR(unsigned char *, arg5) + (8));
-    xi_st32(XI_PTR(unsigned char *, eax) + (20), (uint32_t)(t8));
-    t9 = xi_ld16(XI_PTR(unsigned char *, arg5) + (12));
-    xi_st16(XI_PTR(unsigned char *, eax) + (24), (uint16_t)((uint16_t)t9));
-    t10 = xi_ld8(XI_PTR(unsigned char *, arg5) + (14));
-    xi_st8(XI_PTR(unsigned char *, eax) + (26), (uint8_t)((uint8_t)t10));
-    xi_st16(XI_PTR(unsigned char *, eax) + (4), (uint16_t)((uint16_t)((uint8_t)(arg7 << 4u ^ (arg6 & 0xff0fu)) | (arg8 << 8u >> 8u | 0xf0u) << 8u)));
+L_100e9625:;
+    return (uint32_t)eax & 0xffffff00u;
+L_100e962a:;
+    ((struct o_100e95e0_v24 *)eax)->f_7 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100e95e0_v24 *)eax)->f_1b = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e95e0_v24 *)eax)->f_6 = (uint8_t)((uint8_t)arg3);
+    ((struct o_100e95e0_v24 *)eax)->f_8 = (uint8_t)((uint8_t)arg4);
+    ((struct o_100e95e0_v24 *)eax)->f_c = arg5->f_0_4;
+    t7 = arg5->f_4;
+    ((struct o_100e95e0_v24 *)eax)->f_10 = t7;
+    t8 = arg5->f_8;
+    ((struct o_100e95e0_v24 *)eax)->f_14 = t8;
+    t9 = arg5->f_c;
+    ((struct o_100e95e0_v24 *)eax)->f_18 = (uint16_t)((uint16_t)t9);
+    t10 = arg5->f_e;
+    ((struct o_100e95e0_v24 *)eax)->f_1a = (uint8_t)((uint8_t)t10);
+    ((struct o_100e95e0_v24 *)eax)->f_4 = (uint16_t)((uint16_t)(((uint8_t)((arg7 << 4u) ^ (arg6 & 0xff0fu))) | ((((arg8 << 8u) >> 8u) | 0xf0u) << 8u)));
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = enQueSet(eax, 0x1cu, 0u, &pnx_callee_edx);
-    if ((uint8_t)arg4 == 0u)
+    t11 = enQueSet((struct o_100ddd20_0 *)eax, 0x1cu, 0u, out_edx);
+    if (((uint8_t)arg4) == 0u)
     {
         eax = t11;
     }
     else
     {
-        xi_st32(XI_PTR(unsigned char *, arg1 * 4u + (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x9818u), (uint32_t)(1u));
+        ((struct o_10014220_v6 *)g_104dfd98)->a_9818[(uint8_t)arg1] = 1u;
         eax = (uint8_t)arg1;
     }
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
+
+#undef gcItemMaxSpaceGet
+#undef gcZoneSendQueSearch
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcGroupComlinkActiveSet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a10) gcGroupComlinkActiveSet((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100e95e0_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

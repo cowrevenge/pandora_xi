@@ -2,13 +2,19 @@
 #define XI_TYPED
 #include "Vec3_MulInPlace_10027310.h"
 
-void Vec3_MulInPlace(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2)
+uintptr_t Vec3_MulInPlace(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2)
 {
-    param_1->f_0 = param_1->f_0 * param_2->f_0;
-    param_1->f_4 = param_2->f_4 * param_1->f_4;
-    param_1->f_8 = param_2->f_8 * param_1->f_8;
-    return;
+    double d1;
+    double d2;
+    double d3;
+    d1 = xi_fr(0x27fu, ((double)param_1->f_0) * ((double)param_2->f_0));
+    param_1->f_0 = (float)((float)d1);
+    d2 = xi_fr(0x27fu, ((double)param_2->f_4) * ((double)param_1->f_4));
+    param_1->f_4 = (float)((float)d2);
+    d3 = xi_fr(0x27fu, ((double)param_2->f_8) * ((double)param_1->f_8));
+    param_1->f_8 = (float)((float)d3);
+    return (uintptr_t)param_1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Vec3_MulInPlace(a0, a1) Vec3_MulInPlace((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1))
+#define Vec3_MulInPlace(a0, a1) ((uint32_t)(uintptr_t)Vec3_MulInPlace((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1)))

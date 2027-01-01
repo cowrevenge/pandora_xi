@@ -33,7 +33,7 @@ uintptr_t D3DX_process_data_context_main(void *self, uint32_t arg4, struct o_103
     uint32_t t15;
     uint32_t t16;
     uint32_t t17;
-    struct o_10009710_1 *t2;
+    struct o_100057d0_v234 *t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -144,7 +144,7 @@ L_10302d6c:;
         ((struct o_10302cbf_v19 *)ebx)->a_38[2] = (uint32_t)(((struct o_10302cbf_v19 *)ebx)->a_38[2] ^ 1u);
         ((struct o_10302cbf_v19 *)ebx)->f_30 = (uint8_t)0u;
         t16 = arg1->f_114 + 1u;
-        *((uint32_t *)esi) = t16;
+        ((struct o_100013c0_t3 *)esi)->f_0 = t16;
         t17 = arg1->f_114 + 2u;
         ((struct o_10302cbf_v19 *)ebx)->a_38[4] = t17;
         ((struct o_10302cbf_v19 *)ebx)->a_38[3] = 2u;

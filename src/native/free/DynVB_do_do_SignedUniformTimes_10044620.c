@@ -1,13 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10044620.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10044620 */
+#define XI_TYPED
 #include "DynVB_do_do_SignedUniformTimes_10044620.h"
+#include "DynVB_do_SignedUniformTimes_10044590.h"
 
-uint32_t DynVB_do_do_SignedUniformTimes(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uintptr_t DynVB_do_do_SignedUniformTimes(uintptr_t arg4, struct o_1001e6d0_1 *arg1, struct o_100235c0_2 *arg2, void *in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
-double d2;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = (uintptr_t)in_ecx;
+    uintptr_t reg_esi = 0u;
+    double d2;
     double d3;
     double d4;
     double d5;
@@ -15,19 +18,20 @@ double d2;
     double d7;
     uint32_t t1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    pnx_gcall(0x10044590u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
-    t1 = machine_edx;
-    d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8));
-    d3 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4));
-    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (32))) + xi_fr(pnx_fcw, d3 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (16)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (48)));
-    d5 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d4));
-    d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (36))) + xi_fr(pnx_fcw, d3 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (20)))) + xi_fr(pnx_fcw, d5 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (52)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((float)d6));
-    d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (40))) + xi_fr(pnx_fcw, d3 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (24)))) + xi_fr(pnx_fcw, d5 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (56)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d7));
+    (XI_AT(-64) DynVB_do_SignedUniformTimes(0u, ((void *)reg_ecx), 0u, arg4, (uint32_t)(*out_edx), reg_esi, 0u, (struct x_menu_lnowin *)reg_esi, (uintptr_t)arg1, xi_as_f32(0u), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(*out_edx);
+    d2 = (double)arg1->f_8;
+    d3 = (double)arg1->f_4;
+    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 * ((double)arg2->f_20)) + xi_fr(pnx_fcw, d3 * ((double)arg2->f_10))) + xi_fr(pnx_fcw, ((double)arg1->f_0) * ((double)arg2->f_0))) + ((double)arg2->f_30));
+    d5 = (double)arg1->f_0;
+    arg1->f_0 = (float)((float)d4);
+    d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 * ((double)arg2->f_24)) + xi_fr(pnx_fcw, d3 * ((double)arg2->f_14))) + xi_fr(pnx_fcw, d5 * ((double)arg2->f_4))) + ((double)arg2->f_34));
+    arg1->f_4 = (float)((float)d6);
+    d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 * ((double)arg2->f_28)) + xi_fr(pnx_fcw, d3 * ((double)arg2->f_18))) + xi_fr(pnx_fcw, d5 * ((double)arg2->f_8))) + ((double)arg2->f_38));
+    arg1->f_8 = (float)((float)d7);
     *out_edx = t1;
-    return arg1;
-    return 0u;
+    return (uintptr_t)arg1;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DynVB_do_do_SignedUniformTimes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)DynVB_do_do_SignedUniformTimes((uintptr_t)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_100235c0_2 *)(uintptr_t)(a2), (void *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9)))

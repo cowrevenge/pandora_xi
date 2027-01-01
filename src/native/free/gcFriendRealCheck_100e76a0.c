@@ -4,15 +4,22 @@
 
 void gcFriendRealCheck(struct o_100e7680_0 *param_1, uintptr_t *out_eax)
 {
-    uint32_t uVar1;
-    uVar1 = (uint32_t)((uint32_t)((uint32_t)param_1->f_8 & 0x10000000));
-    if (uVar1 == 0)
+    uint32_t eax;
+    if ((param_1->f_8 & 0x10000000u) != 0u)
     {
-        *out_eax = 1;
+        eax = param_1->f_8 & 0x10000000u;
+        goto L_100e76b5;
+    }
+    eax = param_1->f_8 & 0x10000000u;
+    {
+        *out_eax = (eax & 0xffffff00u) | 1u;
         return;
     }
-    *out_eax = uVar1;
-    return;
+L_100e76b5:;
+    {
+        *out_eax = eax & 0xffffff00u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

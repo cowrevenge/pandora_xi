@@ -17,7 +17,6 @@ uintptr_t free_CxxRestoreUnhandledExceptionFilter_10320a3b(uint32_t pnx_entry, u
         default:
             break;
     }
-E_10320a3b:;
     *out_edx = in_edx;
     t1 = XI_CALL((uintptr_t)g_103292cc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)g_109b28c8);
     t2 = (uint32_t)(*out_edx);

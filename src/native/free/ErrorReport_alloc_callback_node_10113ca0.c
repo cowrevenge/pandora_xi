@@ -12,19 +12,19 @@ uint32_t ErrorReport_alloc_callback_node(void *self, uintptr_t arg1, uintptr_t a
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10108460_v200 *t1;
+    struct o_1005e3a0_1 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    if ((*(&g_104e1958.a_0[0].f_210)) == 0)
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_210)) == 0)
     {
         goto L_10113cac;
     }
     return 0u;
 L_10113cac:;
-    t1 = ((struct o_10108460_v200 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(8u), &pnx_callee_eax, out_ecx, out_edx)));
+    t1 = ((struct o_1005e3a0_1 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(8u), &pnx_callee_eax, out_ecx, out_edx)));
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -33,12 +33,12 @@ L_10113cac:;
         goto L_10113d10;
     }
     eax = (uintptr_t)t1;
-    ((struct o_10108460_v200 *)eax)->f_0 = arg2;
-    ((struct o_10108460_v200 *)eax)->f_4 = arg3;
-    *(&g_104e1958.a_0[0].f_210) = (uintptr_t)((struct o_10108460_v200 *)eax);
+    ((struct o_1005e3a0_1 *)eax)->f_0 = arg2;
+    ((struct o_1005e3a0_1 *)eax)->f_4 = arg3;
+    *((uintptr_t *)&g_104e1958.a_0[0].p_210) = (uintptr_t)((struct o_1005e3a0_1 *)eax);
     *out_ecx = arg2;
     *out_edx = arg3;
-    t3 = (XI_AT(-16) ErrorReport_alloc_callback_node_inner_step(arg1, (uintptr_t)c_10113c50, (uintptr_t)((struct o_10108460_v200 *)eax), &pnx_callee_eax, out_edx));
+    t3 = (XI_AT(-16) ErrorReport_alloc_callback_node_inner_step(arg1, (uintptr_t)c_10113c50, (uintptr_t)((struct o_1005e3a0_1 *)eax), &pnx_callee_eax, out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0)
@@ -48,22 +48,22 @@ L_10113cac:;
     }
     ecx = t4;
     edx = t5;
-    if ((*(&g_104e1958.a_0[0].f_210)) != 0)
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_210)) != 0)
     {
-        eax = *(&g_104e1958.a_0[0].f_210);
+        eax = *((uintptr_t *)&g_104e1958.a_0[0].p_210);
         if (1u)
         {
-            *(&g_104e1958.a_0[0].f_210) = 0u;
+            *((uintptr_t *)&g_104e1958.a_0[0].p_210) = 0u;
         }
         (XI_AT(-8) operator_delete(eax, &pnx_callee_eax, out_ecx));
         t6 = (*out_edx);
         edx = t6;
     }
-    *(&g_104e1958.a_0[0].f_210) = 0u;
+    *((uintptr_t *)&g_104e1958.a_0[0].p_210) = 0u;
     *out_edx = edx;
     return 0u;
 L_10113d10:;
-    *(&g_104e1958.a_0[0].f_210) = 0u;
+    *((uintptr_t *)&g_104e1958.a_0[0].p_210) = 0u;
     *out_edx = edx;
     return 0xffffffffu;
 L_10113d1e:;

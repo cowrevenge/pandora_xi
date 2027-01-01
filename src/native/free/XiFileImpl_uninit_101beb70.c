@@ -4,11 +4,11 @@
 
 uint32_t XiFileImpl_uninit(struct o_101beb70_0 *self, uintptr_t *out_eax)
 {
-    uint32_t **obj = self->f_1f0;
+    struct o_100013c0_v109 *obj = self->f_1f0;
     if (obj != 0)
     {
-        uint32_t *vtable = *obj;
-        uint32_t target = *vtable;
+        struct o_100013c0_t3 *vtable = obj->f_0;
+        uint32_t target = vtable->f_0;
         *out_eax = (uintptr_t)vtable;
         XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)obj, (uintptr_t)1u);
     }

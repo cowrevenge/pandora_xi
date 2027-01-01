@@ -8,7 +8,7 @@ void IwClearCharInfo(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, 
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_1;
     *out_ecx = g_103601bc;
-    (NT_SYS_setChrName((*out_eax), (struct o_100db810_1 *)(&g_1034f2b8), out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    (NT_SYS_setChrName((*out_eax), (struct x_menu_conf1 *)(&g_1034f2b8), out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     *out_eax = 0;
     return;
 }

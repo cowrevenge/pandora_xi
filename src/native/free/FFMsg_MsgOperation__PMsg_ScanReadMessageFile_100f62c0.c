@@ -15,27 +15,29 @@
 extern uintptr_t FFMsg_MsgOperation_scanMessageFile(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FFMsg_MsgOperation_scanMessageFile(sp, ...) (FFMsg_MsgOperation_scanMessageFile)(__VA_ARGS__)
 #endif
-uint32_t FFMsg_MsgOperation__PMsg_ScanReadMessageFile(uint32_t pnx_entry, struct o_100f62c0_1 *arg1, uintptr_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FFMsg_MsgOperation__PMsg_ScanReadMessageFile(uint32_t pnx_entry, struct o_100f62c0_1 *arg1, uintptr_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
+    uint32_t reg_ebx = in_ebx;
+    uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi = in_edi;
-    uintptr_t edx = in_edx;
-    uint32_t t1;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
@@ -48,87 +50,86 @@ uint32_t FFMsg_MsgOperation__PMsg_ScanReadMessageFile(uint32_t pnx_entry, struct
             ecx = (uintptr_t)((struct x_KmItemBase *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f62ce;
         case 2:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct x_KmItemBase *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f62ee;
         case 3:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct x_KmItemBase *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f630b;
         case 4:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct x_KmItemBase *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f6313;
         case 5:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct x_KmItemBase *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f6318;
         case 6:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct x_KmItemBase *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f6322;
         case 7:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct x_KmItemBase *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f6328;
         case 8:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct x_KmItemBase *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100f6333;
         default:
             break;
     }
-E_100f62c0:;
     if (arg2 != 0)
     {
         eax = in_eax;
@@ -142,13 +143,13 @@ E_100f62c0:;
         ecx = 0x80u;
         while ((uint32_t)ecx)
         {
-            *((uint32_t *)edi) = eax;
+            ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
-        *out_eax = eax;
+        *out_eax = (uint32_t)eax;
         *out_edx = (uintptr_t)(&arg1->p_c48);
-        t1 = (sqPlayOnlineGetDirectoryName((void *)((struct x_KmItemBase *)(*out_ecx)), edx), 0u);
+        t1 = sqPlayOnlineGetDirectoryName((void *)((struct x_KmItemBase *)(*out_ecx)), (*out_edx));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -160,14 +161,17 @@ E_100f62c0:;
 E_100f630b:;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = ((uint32_t)FFMsg_MsgOperation_scanMessageFile(-16, 0x0u, (uintptr_t)arg1, arg2, in_ebp, in_ebx, edi, in_esi, in_sf, in_ebp, edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    {
+        pnx_callee_eax = (*out_eax);
+        t3 = ((uint32_t)FFMsg_MsgOperation_scanMessageFile(-16, 0x0u, (uintptr_t)arg1, arg2, (uint32_t)(*out_ebp), reg_ebx, (*out_edi), (uint32_t)(*out_esi), in_sf, (uint32_t)(*out_ebp), (*out_edi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;
     ecx = t4;
     edx = t5;
 E_100f6313:;
-    if (eax == 0x17u)
+    if (((uint32_t)eax) == 0x17u)
     {
     E_100f6318:;
         if (arg1->f_cc == 0u)
@@ -178,17 +182,17 @@ E_100f6313:;
                 ecx = (uintptr_t)arg1->f_0;
             E_100f6328:;
                 t6 = arg1->f_c8;
-                ((struct o_1007ffa0_v195 *)ecx)->f_14 = (uint16_t)((uint16_t)t6);
+                ((struct o_1007ffa0_v199 *)ecx)->f_14 = (uint16_t)((uint16_t)t6);
                 edx = ((uint32_t)edx & 0xffff0000u) | t6;
             }
         }
     }
 E_100f6333:;
-    *out_esi = (uint32_t)in_esi;
+    *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return eax;
+    return (uint32_t)eax;
 }
 
 #undef FFMsg_MsgOperation_scanMessageFile
@@ -197,4 +201,4 @@ E_100f6333:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFMsg_MsgOperation__PMsg_ScanReadMessageFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) FFMsg_MsgOperation__PMsg_ScanReadMessageFile(((a0) == 0x100f62ceu ? 1u : (a0) == 0x100f62eeu ? 2u : (a0) == 0x100f630bu ? 3u : (a0) == 0x100f6313u ? 4u : (a0) == 0x100f6318u ? 5u : (a0) == 0x100f6322u ? 6u : (a0) == 0x100f6328u ? 7u : (a0) == 0x100f6333u ? 8u : 0u), (struct o_100f62c0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define FFMsg_MsgOperation__PMsg_ScanReadMessageFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) FFMsg_MsgOperation__PMsg_ScanReadMessageFile(((a0) == 0x100f62ceu ? 1u : (a0) == 0x100f62eeu ? 2u : (a0) == 0x100f630bu ? 3u : (a0) == 0x100f6313u ? 4u : (a0) == 0x100f6318u ? 5u : (a0) == 0x100f6322u ? 6u : (a0) == 0x100f6328u ? 7u : (a0) == 0x100f6333u ? 8u : 0u), (struct o_100f62c0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

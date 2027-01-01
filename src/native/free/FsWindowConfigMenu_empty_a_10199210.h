@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsWindowConfigMenu_empty_a(void);
+uint32_t FsWindowConfigMenu_empty_a(uint32_t in_eax);

@@ -10,7 +10,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t send_0x0E9(uintptr_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t send_0x0E9(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t edx = in_edx;
@@ -32,8 +32,8 @@ uint32_t send_0x0E9(uintptr_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *o
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
 L_100fc748:;
-    ((struct o_100a2720_v11 *)eax)->f_4 = arg1;
-    ((struct o_100a2720_v11 *)eax)->f_8_2 = (uint16_t)((uint16_t)arg2);
+    ((struct o_10099ae0_v251 *)eax)->f_4 = arg1;
+    ((struct o_10099ae0_v251 *)eax)->f_8 = (uint16_t)((uint16_t)arg2);
     *out_eax = eax;
     *out_edx = ((uint32_t)edx & 0xffff0000u) | ((uint16_t)arg2);
     t3 = enQueSet((struct o_100ddd20_0 *)eax, 0xcu, 0u, out_edx);
@@ -46,4 +46,4 @@ L_100fc748:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x0E9(a0, a1, a2, a3, a4, a5, a6) send_0x0E9((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define send_0x0E9(a0, a1, a2, a3, a4, a5, a6) send_0x0E9((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

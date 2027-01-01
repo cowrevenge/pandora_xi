@@ -3,7 +3,7 @@
 #include "soldier_bit_math_small_101d70e0.h"
 #include "YkSoldier_bit_math_small_a_101d6e20.h"
 
-uint32_t soldier_bit_math_small(struct x_KzFQuat *self, uint32_t arg1, uint32_t *arg2, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t soldier_bit_math_small(struct x_KzFQuat *self, uint32_t arg1, struct o_100013c0_t3 *arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     struct o_1000be50_v51 *eax;
@@ -24,10 +24,10 @@ uint32_t soldier_bit_math_small(struct x_KzFQuat *self, uint32_t arg1, uint32_t 
     return 1u;
 L_101d70f6:;
     t3 = eax->f_4;
-    *arg2 = t3;
+    arg2->f_0 = t3;
     *out_edx = (uintptr_t)arg2;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define soldier_bit_math_small(a0, a1, a2, a3, a4) soldier_bit_math_small((struct x_KzFQuat *)(uintptr_t)(a0), (a1), (uint32_t *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define soldier_bit_math_small(a0, a1, a2, a3, a4) soldier_bit_math_small((struct x_KzFQuat *)(uintptr_t)(a0), (a1), (struct o_100013c0_t3 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4))

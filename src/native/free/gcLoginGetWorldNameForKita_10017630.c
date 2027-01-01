@@ -5,6 +5,7 @@
 
 void gcLoginGetWorldNameForKita(uint32_t pnx_entry, void *self, uintptr_t arg1, uint32_t arg2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
+    uint32_t reg_edx = 0u;
     uint32_t eax;
     uintptr_t ecx;
     uint32_t t1;
@@ -18,16 +19,16 @@ void gcLoginGetWorldNameForKita(uint32_t pnx_entry, void *self, uintptr_t arg1, 
         default:
             break;
     }
-E_10017630:;
     *out_eax = arg1;
     *out_ecx = (uintptr_t)self;
-    t1 = (sqPolSetReturnValue2(((void *)(*out_ecx)), 0u), 0u);
+    sqPolSetReturnValue2(((void *)(*out_ecx)), reg_edx);
+    t1 = 0u;
     t2 = (uintptr_t)((void *)(*out_ecx));
     eax = t1;
     ecx = t2;
 E_1001763c:;
-    g_10456a50.f_0_1 = (uint8_t)((uint8_t)(g_10456a50.f_0_1 + 1u));
-    ((struct o_10456a51 *)((unsigned char *)&g_10456a50.f_0_4 + 1))->f_0_1 = (uint8_t)((uint8_t)arg2);
+    g_10456a50 = (uint8_t)((uint8_t)(g_10456a50 + 1u));
+    g_10456a51 = (uint8_t)((uint8_t)arg2);
     return;
 }
 

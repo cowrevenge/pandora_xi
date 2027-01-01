@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "FDtSubSlot_FDtSubSlot_read_members_10112590.h"
 
-void FDtSubSlot_FDtSubSlot_read_members(struct o_100e9100_v81 *param_1, struct o_1002c800_v10 *param_2)
+void FDtSubSlot_FDtSubSlot_read_members(struct o_1010b4a0_v234 *param_1, struct o_100720b0_v34 *param_2)
 {
     param_1->f_4 = param_2->f_4;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtSubSlot_FDtSubSlot_read_members(a0, a1) FDtSubSlot_FDtSubSlot_read_members((struct o_100e9100_v81 *)(uintptr_t)(a0), (struct o_1002c800_v10 *)(uintptr_t)(a1))
+#define FDtSubSlot_FDtSubSlot_read_members(a0, a1) FDtSubSlot_FDtSubSlot_read_members((struct o_1010b4a0_v234 *)(uintptr_t)(a0), (struct o_100720b0_v34 *)(uintptr_t)(a1))

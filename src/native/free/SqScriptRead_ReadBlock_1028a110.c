@@ -7,38 +7,63 @@
 
 void SqScriptRead_ReadBlock(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = param_2;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_ebx = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
+    uint32_t in_ebp = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    int iVar2;
-    uint32_t uVar3;
-    uint32_t puVar4;
-    uint32_t puVar5;
-    uVar1 = param_2 * (uint32_t)(uintptr_t)(param_3);
-      puVar4 = param_4;
-      puVar5 = param_1;
-      for (uVar3 = uVar1 >> 2; uVar3 != 0; uVar3 = uVar3 - 1) {
-        xi_st32(XI_PTR(unsigned char *, puVar5) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar4) + (0))));
-        puVar4 = puVar4 + 4u * (uint32_t)(1);
-        puVar5 = puVar5 + 4u * (uint32_t)(1);
-      }
-      for (uVar3 = uVar1 & 3; uVar3 != 0; uVar3 = uVar3 - 1) {
-        xi_st8(XI_PTR(unsigned char *, puVar5) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, puVar4) + (0))));
-        puVar4 = (uint32_t)((int)puVar4 + 1);
-        puVar5 = (uint32_t)((int)puVar5 + 1);
-      }
-      if (param_5 != 0) {
-        (SqNibbleSwap_SwapNibblesXor(param_1, uVar1, param_2, (*out_edx)), 0u);
-      }
-      iVar2 = (SqScriptRead_ReturnZero(out_eax), (*out_eax));
-      if (iVar2 != 0) {
-        sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), param_2, param_2, (uint32_t)((*out_edx)), (pnx_sp0_src - 0x20u), param_1, param_3, out_eax, &pnx_callee_ecx, out_edx);
-      }
-      *out_eax = (uint32_t)((uint32_t)((int)param_4 + uVar1)); return;
-/* COW_LIFTED END */
+    esi = param_4;
+    edi = param_1;
+    ecx = param_2 * param_3 >> 2u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (0u ? (uint32_t)-4 : 4u); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+    ecx = param_2 * param_3 & 3u;
+    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi)))); esi += (0u ? (uint32_t)-1 : 1u); edi += (0u ? (uint32_t)-1 : 1u); ecx--; }
+    if (param_5 == 0u)
+    {
+        eax = param_2 * param_3;
+        ecx = param_5;
+        edx = param_2 * param_3;
+    }
+    else
+    {
+        *out_ecx = param_5;
+        t1 = SqNibbleSwap_SwapNibblesXor(param_1, param_2 * param_3, param_2 * param_3, param_2 * param_3);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
+        eax = t1;
+        ecx = t2;
+        edx = t3;
+    }
+    *out_eax = eax;
+    *out_edx = edx;
+    { pnx_callee_eax = (*out_eax); t4 = (SqScriptRead_ReturnZero(&pnx_callee_eax), pnx_callee_eax); }
+    t5 = (*out_edx);
+    eax = t4;
+    edx = t5;
+    if (eax != 0u)
+    {
+        sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), param_2, (*out_eax), (*out_edx), (pnx_sp0_src - 0x20u), param_1, param_3, &pnx_callee_eax, out_ecx, out_edx);
+    }
+    t6 = param_4 + param_2 * param_3;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    { *out_eax = t6; return; }
 }

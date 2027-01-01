@@ -4,7 +4,7 @@
 
 uint32_t XiSkeletonActor_fn_10074380(uint32_t pnx_entry, struct o_10074380_1 *self, uintptr_t in_eax, struct o_10074380_1 *in_ecx, uintptr_t in_edx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
     uintptr_t eax;
     uintptr_t edx;
     switch (pnx_entry)
@@ -13,46 +13,45 @@ uint32_t XiSkeletonActor_fn_10074380(uint32_t pnx_entry, struct o_10074380_1 *se
             eax = in_eax;
             self = in_ecx;
             edx = (*out_edx);
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_10074388;
         case 2:
             eax = in_eax;
             self = in_ecx;
             edx = (*out_edx);
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_1007438f;
         case 3:
             eax = in_eax;
             self = in_ecx;
             edx = (*out_edx);
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_1007439e;
         case 4:
             eax = in_eax;
             edx = (*out_edx);
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100743aa;
         case 5:
             eax = in_eax;
             self = in_ecx;
             edx = (*out_edx);
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100743ae;
         case 6:
             eax = in_eax;
             edx = (*out_edx);
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100743bb;
         case 7:
             eax = in_eax;
             edx = (*out_edx);
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_100743bf;
         default:
             break;
     }
-E_10074380:;
-    if (self->f_14 == 0u)
+    if (self->f_14 == 0)
     {
         eax = self->f_14;
         edx = in_edx;
@@ -60,35 +59,35 @@ E_10074380:;
     }
     eax = self->f_14;
 E_10074388:;
-    if (self->f_c == 0u)
+    if (self->f_c == 0)
     {
         goto L_100743ae;
     }
     edx = self->f_c;
 E_1007438f:;
-    if ((((struct o_10047ce0_v402 *)eax)->f_24 & 0x7fu) != cow_f2bits(self->f_8))
+    if (((struct o_10047ce0_v394 *)eax)->f_24 & 0x7fu != self->f_8)
     {
         goto L_100743bf;
     }
 E_1007439e:;
-    if (((struct o_10074380_v20 *)eax)->f_20 & cow_f2bits(self->f_10) != edx)
+    if (((struct o_10074380_v20 *)eax)->f_20 & self->f_10 != edx)
     {
-        eax = ((struct o_10074380_v20 *)eax)->f_20 & cow_f2bits(self->f_10);
+        eax = ((struct o_10074380_v20 *)eax)->f_20 & self->f_10;
         goto L_100743bf;
     }
-    eax = ((struct o_10074380_v20 *)eax)->f_20 & cow_f2bits(self->f_10);
+    eax = ((struct o_10074380_v20 *)eax)->f_20 & self->f_10;
 E_100743aa:;
     *out_edx = edx;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_100743ae:;
 E_100743ae:;
-    if ((((struct o_10047ce0_v402 *)eax)->f_24 & 0x7fu) != cow_f2bits(self->f_8))
+    if (((struct o_10047ce0_v394 *)eax)->f_24 & 0x7fu != self->f_8)
     {
-        edx = ((struct o_10047ce0_v402 *)eax)->f_24 & 0x7fu;
+        edx = ((struct o_10047ce0_v394 *)eax)->f_24 & 0x7fu;
         eax = self->f_8;
         goto L_100743bf;
     }
-    edx = ((struct o_10047ce0_v402 *)eax)->f_24 & 0x7fu;
+    edx = ((struct o_10047ce0_v394 *)eax)->f_24 & 0x7fu;
     eax = self->f_8;
 E_100743bb:;
     *out_edx = edx;
@@ -97,7 +96,6 @@ L_100743bf:;
 E_100743bf:;
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

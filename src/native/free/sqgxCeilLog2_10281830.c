@@ -19,7 +19,6 @@ uintptr_t sqgxCeilLog2(uint32_t pnx_entry, uint32_t arg1, uintptr_t in_eax, uint
         default:
             break;
     }
-E_10281830:;
     if (((int32_t)arg1) <= 1)
     {
         eax = 0u;
@@ -38,7 +37,6 @@ E_1028183f:;
     eax = (uint32_t)eax + 1u;
 L_10281846:;
 E_10281846:;
-    return eax;
     return eax;
 }
 

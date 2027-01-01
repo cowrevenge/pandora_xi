@@ -2,12 +2,17 @@
 #define XI_TYPED
 #include "D3DX_jpeg_open_backing_store_103028fc.h"
 
-void D3DX_jpeg_open_backing_store(struct o_102f5da8_v53 **arg1)
+uintptr_t D3DX_jpeg_open_backing_store(struct o_101f2bb0_v462 **arg1)
 {
+    uintptr_t reg_eax = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
     (*arg1)->f_14 = 0x30u;
-    XI_CALL((uintptr_t)(*arg1)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1), (uintptr_t)arg1);
-    return;
+    reg_eax = (uintptr_t)arg1;
+    t1 = XI_CALL((uintptr_t)(*arg1)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)(*arg1), (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    eax = t1;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_jpeg_open_backing_store(a0) D3DX_jpeg_open_backing_store((struct o_102f5da8_v53 **)(uintptr_t)(a0))
+#define D3DX_jpeg_open_backing_store(a0) ((uint32_t)(uintptr_t)D3DX_jpeg_open_backing_store((struct o_101f2bb0_v462 **)(uintptr_t)(a0)))

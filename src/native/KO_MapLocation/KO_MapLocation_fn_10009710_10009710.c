@@ -5,7 +5,7 @@
 void KO_MapLocation_fn_10009710(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t iVar1;
-    iVar1 = XI_CALL((uintptr_t)((struct o_10009710_1 *)(*out_ecx))->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uint32_t)(*out_eax)));
+    iVar1 = XI_CALL((uintptr_t)((struct o_100057d0_v234 *)(*out_ecx))->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uint32_t)(*out_eax)));
     *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(iVar1 == 0)) & 0xffu));
     return;
 }

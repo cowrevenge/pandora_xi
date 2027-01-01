@@ -3,7 +3,7 @@
 #include "CTkDelivery_PhaseAddressInit_1012f570.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "CTkStringDlg_SetCaptionString_1014f7d0.h"
-#include "CTkStringDlg_SetString_1014f780.h"
+#include "CTkStringDlg_SetMode_1014f250.h"
 #include "SendReqPost_work_100f7b70.h"
 
 /* not converted yet: CTkMenuCtrlData_SetCursol */
@@ -18,17 +18,12 @@
 extern uintptr_t CTkMenuCtrlData_SetCursol(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_SetCursol(sp, ...) (CTkMenuCtrlData_SetCursol)(__VA_ARGS__)
 #endif
-/* not converted yet: CTkStringDlg_SetMode */
+/* not converted yet: CTkStringDlg_SetString */
 #ifdef XI_JUDGE32
-#include "CTkStringDlg_SetMode_1014f250.h"
-#ifdef XI_STACK
-#define CTkStringDlg_SetMode(sp, a0, a1, a2, a4, a5, a6) (CTkStringDlg_SetMode)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#include "CTkStringDlg_SetString_1014f780.h"
+#define CTkStringDlg_SetString(a0, a1, a2) (CTkStringDlg_SetString)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
 #else
-#define CTkStringDlg_SetMode(sp, a0, a1, a2, a4, a5, a6) (CTkStringDlg_SetMode)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void CTkStringDlg_SetMode(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkStringDlg_SetMode(sp, ...) (CTkStringDlg_SetMode)(__VA_ARGS__)
+extern void CTkStringDlg_SetString(uintptr_t, uintptr_t, uintptr_t *);
 #endif
 /* not converted yet: StringPageDestroyAll */
 #ifdef XI_JUDGE32
@@ -46,15 +41,16 @@ void CTkDelivery_PhaseAddressInit(uint32_t pnx_entry, struct o_1012eb40_0 *self,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
@@ -81,68 +77,73 @@ void CTkDelivery_PhaseAddressInit(uint32_t pnx_entry, struct o_1012eb40_0 *self,
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1012f580;
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             in_edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1012f58b;
         default:
             break;
     }
-E_1012f570:;
-    if (((struct o_1012e5f0_v1 *)g_10578470)->f_8 != 0)
+    if (((struct o_1012e5f0_v2 *)g_10578470)->f_8 != 0)
     {
-        eax = ((struct o_1012e5f0_v1 *)g_10578470)->f_8;
+        eax = ((struct o_1012e5f0_v2 *)g_10578470)->f_8;
         ecx = g_10578470;
         goto L_1012f58b;
     }
 E_1012f580:;
-    self->f_1b4 = (uint16_t)0x18u;
+    self->f_1b4_2 = (uint16_t)0x18u;
     *out_esi = in_esi;
     return;
 L_1012f58b:;
 E_1012f58b:;
     *out_eax = eax;
     *out_edx = in_edx;
-    t1 = (CTkStringDlg_SetString((struct o_1014f780_0 *)((void *)ecx), (uintptr_t)(&g_103d3c84), out_eax), (*out_eax));
+    t1 = (CTkStringDlg_SetString((uintptr_t)((void *)ecx), (uintptr_t)(&g_103d3c84), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = g_10578470;
-    (CTkStringDlg_SetMode(-12, t3, 1u, eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+    {
+        pnx_callee_esi = (*out_esi);
+        (XI_AT(-12) CTkStringDlg_SetMode((struct o_1014f250_0 *)t3, 1u, (*out_eax), out_ecx, out_edx, &pnx_callee_esi));
+    }
     t4 = (uintptr_t)((void *)(*out_ecx));
     t5 = (*out_edx);
     t6 = g_10578470;
-    ((struct o_1012e5f0_v1 *)t6)->f_15c = (uint16_t)0u;
+    ((struct o_1012e5f0_v2 *)t6)->f_15c = (uint16_t)0u;
     *out_eax = t6;
     *out_edx = t5;
-    t7 = StringPageDestroyAll(-4, 0u, 0x2eu, 0u, 9u, 0x2eu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t7 = StringPageDestroyAll(-16, (uintptr_t)((void *)(*out_ecx)), 0x2eu, (*out_edx), 9u, 0x2eu, &pnx_callee_eax, out_ecx, out_edx);
     t8 = (*out_edx);
-    t9 = (CTkStringDlg_SetCaptionString((struct o_1014f7d0_0 *)g_10578470, t7, out_ecx, out_edx), 0u);
-    ((struct o_1012e5f0_v1 *)g_10578470)->f_18 = 0u;
+    t9 = CTkStringDlg_SetCaptionString((struct o_1014f7d0_0 *)g_10578470, t7, out_ecx, out_edx);
+    ((struct o_1012e5f0_v2 *)g_10578470)->f_18 = 0u;
     *out_edx = g_10578470;
     t10 = g_10578470;
-    CTkMenuCtrlData_SetCursol(-16, 0x0u, ((struct o_1012e5f0_v1 *)t10)->f_8, 1u, 0u, in_df, t9, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, 1u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    CTkMenuCtrlData_SetCursol(-16, 0x0u, ((struct o_1012e5f0_v2 *)t10)->f_8, 0u, 0u, in_df, t9, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, reg_edi, (*out_esi), 1u, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t11 = (*out_edx);
-    t12 = ((struct o_1012e5f0_v1 *)g_10578470)->f_8;
+    t12 = ((struct o_1012e5f0_v2 *)g_10578470)->f_8;
     *out_eax = g_10578470;
     t13 = g_10578470;
     t14 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t12, 0u, t11, out_edx);
     t15 = (*out_ecx);
     t16 = (*out_edx);
-    (SendReqPost_work(2u, 0xffffffffu, out_eax, out_ecx, out_edx), 0u);
-    self->f_1b4 = (uint16_t)6u;
+    {
+        pnx_callee_eax = t14;
+        ((XI_AT(-16) SendReqPost_work(2u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    }
+    self->f_1b4_2 = (uint16_t)6u;
     *out_esi = in_esi;
     return;
 }
 
 #undef CTkMenuCtrlData_SetCursol
-#undef CTkStringDlg_SetMode
+#undef CTkStringDlg_SetString
 #undef StringPageDestroyAll
 #undef l_4
 

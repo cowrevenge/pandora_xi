@@ -1,20 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018bae0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018bae0 */
+#define XI_TYPED
 #include "XiZone_XiZone_SetPtr1D8FromTable_1018bae0.h"
 
-uint32_t XiZone_XiZone_SetPtr1D8FromTable(struct XiZone *self, uint32_t arg1)
+uintptr_t XiZone_XiZone_SetPtr1D8FromTable(struct o_1018bae0_0 *self, uint32_t arg1)
 {
-uint32_t t1;
-    uint32_t t2;
-
-    if (arg1 < 2u) goto L_1018bafb;
-    t1 = (XI_GLOBAL(uint32_t, 0x10377c58u));
-    self->field_0x1d8 = (uint32_t)(t1);
-;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (arg1 < 2u)
+    {
+        goto L_1018bafb;
+    }
+    t1 = g_10377c58[0];
+    self->f_1d8 = t1;
     return t1;
-L_1018bafb: ;
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x10377c58u + arg1 * 4u));
-    self->field_0x1d8 = (uint32_t)(t2);
-;
+L_1018bafb:;
+    t2 = g_10377c58[(int32_t)arg1];
+    self->f_1d8 = t2;
     return arg1;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiZone_XiZone_SetPtr1D8FromTable(a0, a1) ((uint32_t)(uintptr_t)XiZone_XiZone_SetPtr1D8FromTable((struct o_1018bae0_0 *)(uintptr_t)(a0), (a1)))

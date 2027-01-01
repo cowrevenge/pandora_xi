@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkPost_OnDestroyPrimitive(uint32_t *param_1);
+uint32_t CTkPost_OnDestroyPrimitive(uint32_t *param_1);

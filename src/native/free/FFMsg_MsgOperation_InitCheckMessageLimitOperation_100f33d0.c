@@ -29,10 +29,10 @@ L_100f33e3:;
     {
         goto L_100f3421;
     }
-    t1 = (XI_AT(-8) FFMsg_fn_100f32b0(0u, (struct o_100f32b0_1 *)self, (uint32_t *)(&g_10362308), in_edi, ((uint32_t)arg1 & 0xffff0000u) | ((uint16_t)arg2), in_esi, (struct o_100f32b0_1 *)in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-8) FFMsg_fn_100f32b0(0u, (struct o_100f32b0_1 *)self, (struct o_100013c0_t3 *)(&g_10362308), in_edi, ((uint32_t)arg1 & 0xffff0000u) | ((uint16_t)arg2), in_esi, (struct o_100f32b0_1 *)in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     return t1;
 L_100f3421:;
-    t2 = (XI_AT(-8) FFMsg_fn_100f32b0(0u, (struct o_100f32b0_1 *)self, (uint32_t *)(&g_10362314), in_edi, ((uint32_t)arg1 & 0xffff0000u) | ((uint16_t)arg2), in_esi, (struct o_100f32b0_1 *)in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t2 = (XI_AT(-8) FFMsg_fn_100f32b0(0u, (struct o_100f32b0_1 *)self, (struct o_100013c0_t3 *)(&g_10362314), in_edi, ((uint32_t)arg1 & 0xffff0000u) | ((uint16_t)arg2), in_esi, (struct o_100f32b0_1 *)in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     return t2;
     return 0u;
 }

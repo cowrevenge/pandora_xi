@@ -1,31 +1,15 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10225550 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225550.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_abisortw_fn_10225550_10225550.h"
-
-/* not converted yet: KaMenuMagicSel_dtor */
-#ifdef XI_JUDGE32
 #include "KaMenuMagicSel_dtor_102218c0.h"
-#ifdef XI_STACK
-#define KaMenuMagicSel_dtor(sp, a0, a1, a3, a4) (KaMenuMagicSel_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-#define KaMenuMagicSel_dtor(sp, a0, a1, a3, a4) (KaMenuMagicSel_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#endif
-#else
-extern void KaMenuMagicSel_dtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define KaMenuMagicSel_dtor(sp, ...) (KaMenuMagicSel_dtor)(__VA_ARGS__)
-#endif
-void menu_abisortw_fn_10225550(struct o_10225550_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void menu_abisortw_fn_10225550(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    param_1->f_0 = (uintptr_t)c_1033c118;
-    KaMenuMagicSel_dtor(0, (*out_ecx), 0u, &pnx_callee_ecx, &pnx_callee_esi);
-    return;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1)), (uint32_t)(0x1033c118u));
+    KaMenuMagicSel_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(param_1)), reg_esi, (pnx_sp0_src - 0x0u), out_ecx, &pnx_callee_esi);
     return;
 }
-
-#undef KaMenuMagicSel_dtor
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_abisortw_fn_10225550(a0, a1, a2, a3, a4) (XI_SP(a2) menu_abisortw_fn_10225550((struct o_10225550_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

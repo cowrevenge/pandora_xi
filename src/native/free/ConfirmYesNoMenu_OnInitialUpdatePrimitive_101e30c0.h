@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void ConfirmYesNoMenu_OnInitialUpdatePrimitive(uint32_t param_1);
+uint32_t ConfirmYesNoMenu_OnInitialUpdatePrimitive(uint32_t param_1);

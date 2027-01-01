@@ -23,10 +23,10 @@ void SqdfShape_in_file_sqdfShape_a(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t uVar1;
-    uVar1 = sqMemPoolAlloc(-24, 0x0u, 230u, 1u, 60u, (uintptr_t)(&g_103bf324), 230u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-    (SqdfShape_InitCallbacks(uVar1, uVar1), 0u);
-    *out_eax = uVar1;
+    struct o_102af160_v13 *uVar1;
+    uVar1 = ((struct o_102af160_v13 *)sqMemPoolAlloc(-24, 0x0u, 230u, 1u, 60u, (uintptr_t)(&g_103bf324), 230u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (SqdfShape_InitCallbacks((uintptr_t)uVar1, (uintptr_t)uVar1), 0u);
+    *out_eax = (uintptr_t)uVar1;
     return;
 }
 

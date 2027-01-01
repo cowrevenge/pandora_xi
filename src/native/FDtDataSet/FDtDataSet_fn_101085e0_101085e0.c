@@ -11,9 +11,9 @@ void FDtDataSet_fn_101085e0(void *param_1, uintptr_t in_ebp, uintptr_t in_ebx, u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = (uintptr_t)g_104e0b00;
+    *out_eax = g_104e0b00;
     *out_ecx = (uintptr_t)param_1;
-    *out_eax = (XI_AT(-12) FFWCaBuildQueryBlock_do_TakeFreeBlock(0u, ((void *)(*out_ecx)), (uintptr_t)((void *)(*out_ecx)), (struct o_10108460_3 *)(*out_eax), (*out_eax), (uintptr_t)g_104e0b00, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = (XI_AT(-12) FFWCaBuildQueryBlock_do_TakeFreeBlock(0u, ((void *)(*out_ecx)), (uintptr_t)((void *)(*out_ecx)), (struct o_10108460_3 *)(*out_eax), (*out_eax), g_104e0b00, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

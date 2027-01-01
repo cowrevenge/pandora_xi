@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void MathVector_ReturnThis_on_static_object_f(uint32_t in_eax, uintptr_t *out_edx);
+uint32_t MathVector_ReturnThis_on_static_object_f(uint32_t in_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define MathVector_ReturnThis_on_static_object_f(a0, a1) MathVector_ReturnThis_on_static_object_f((a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

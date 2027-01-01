@@ -4,20 +4,18 @@
 
 uint32_t LockColorDriveTaskSubB_kill_self_on_attachment_delete(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    ;
     switch (pnx_entry)
     {
     case 0x10061bf7u: eax = (*out_eax); in_edx = (*out_edx); self = XI_CAST(unsigned char *, (*out_ecx) - 0xffffffccu); goto E_10061bf7;
     case 0x10061bfeu: eax = (*out_eax); edx = (*out_edx); goto E_10061bfe;
     default: break;
     }
-E_10061bf0:
+
     if ((uint32_t)(uintptr_t)(self) == 0x34u)
     {
         eax = in_eax;
@@ -25,18 +23,16 @@ E_10061bf0:
     }
     else
     {
-E_10061bf7:
-        *out_eax = xi_ld32(self + (-52));
+    E_10061bf7: ;
+        *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x34u));
         *out_edx = in_edx;
-        t1 = xi_ld32(self + (-52));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u)), 1u));
+        t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x34u));
+        t2 = pnx_gcall_at((pnx_sp0_src - 0x0u), xi_ld32(XI_PTR(unsigned char *, t1 + 0x18u)), 0x12u, 0u, (uint32_t)(uintptr_t)(self) - 0x34u, 0u, 1u, 1u);
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }
-E_10061bfe:
+    E_10061bfe: ;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }

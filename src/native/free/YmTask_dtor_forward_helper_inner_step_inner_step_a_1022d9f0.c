@@ -6,23 +6,23 @@
 void YmTask_dtor_forward_helper_inner_step_inner_step_a(uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    uintptr_t self = (uintptr_t)g_10668378;
-    if (((struct o_1007d270_v0 *)self) != 0)
+    uintptr_t self = g_10668378;
+    if (self != 0)
     {
-        uint32_t *vtable = ((struct o_1007d270_v0 *)self)->f_0;
-        uint32_t target = *vtable;
+        uintptr_t vtable = (uintptr_t)((struct o_1007d270_v6 *)self)->f_0;
+        uint32_t target = ((struct o_10114e30_v25 *)vtable)->f_0;
         *out_esi = 0u;
-        *out_eax = (uintptr_t)vtable;
-        XI_CALL_AT(0, (uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1007d270_v0 *)self), (uintptr_t)1u);
-        g_10668378 = 0;
+        *out_eax = (uintptr_t)((struct o_10114e30_v25 *)vtable);
+        XI_CALL_AT(0, (uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+        g_10668378 = 0u;
     }
     self = (uintptr_t)g_1066837c;
     if (((struct o_101450c0_v17 *)self) != 0)
     {
-        uint32_t *vtable = ((struct o_101450c0_v17 *)self)->f_0;
-        uint32_t target = *vtable;
+        uintptr_t vtable = (uintptr_t)((struct o_101450c0_v17 *)self)->f_0;
+        uint32_t target = ((struct o_100013c0_t3 *)vtable)->f_0;
         *out_esi = 0u;
-        *out_edx = (uintptr_t)vtable;
+        *out_edx = (uintptr_t)((struct o_100013c0_t3 *)vtable);
         XI_CALL_AT(0, (uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101450c0_v17 *)self), (uintptr_t)1u);
         g_1066837c = 0;
     }

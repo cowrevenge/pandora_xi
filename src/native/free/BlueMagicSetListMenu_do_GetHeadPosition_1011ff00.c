@@ -14,30 +14,30 @@ uintptr_t BlueMagicSetListMenu_do_GetHeadPosition(uint32_t pnx_entry, uintptr_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_30;
-    uintptr_t l_2c;
-    uintptr_t l_28;
-    uintptr_t l_24;
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uintptr_t l_10;
+    struct o_10010020_4 l_30;
+    struct o_10010020_4 l_2c;
+    struct o_10010020_4 l_28;
+    struct o_10010020_4 l_24;
+    struct o_10010020_4 l_20;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
     uintptr_t l_c;
-    uintptr_t l_8;
+    struct o_10010020_4 l_8;
     uint32_t l_4;
 #endif
     uintptr_t eax;
@@ -69,17 +69,17 @@ uintptr_t BlueMagicSetListMenu_do_GetHeadPosition(uint32_t pnx_entry, uintptr_t 
             in_ebp = machine_ebp;
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             self = l_4 - 0x4u;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_1011ff1b;
         case 2:
             eax = (*out_eax);
             edx = (*out_edx);
-            loc_1c = l_1c;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_1c = l_1c.f_0;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_4 = l_4;
             goto E_1011ff32;
@@ -107,7 +107,7 @@ uintptr_t BlueMagicSetListMenu_do_GetHeadPosition(uint32_t pnx_entry, uintptr_t 
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_4 = l_4;
             goto E_1011ff62;
@@ -115,13 +115,13 @@ uintptr_t BlueMagicSetListMenu_do_GetHeadPosition(uint32_t pnx_entry, uintptr_t 
             break;
     }
 E_1011ff00:;
-    l_10 = in_esi;
+    l_10.f_0 = in_esi;
     l_4 = (uint32_t)(self + 4u);
     *out_edx = in_edx;
     t1 = ((struct o_1011fb60_1 *)self)->f_14;
-    t2 = (CTkObList_GetHeadPosition((uint32_t *)(self + 4u), out_eax), (*out_eax));
+    t2 = (CTkObList_GetHeadPosition((struct o_100013c0_t3 *)(self + 4u), out_eax), (*out_eax));
     t3 = (*out_edx);
-    l_8 = t2;
+    l_8.f_0 = t2;
     if (((int32_t)t1) <= 0)
     {
         eax = t2;
@@ -136,9 +136,9 @@ E_1011ff00:;
         edx = t3;
         esi = t1;
     E_1011ff1b:;
-        l_14 = in_ebx;
-        l_18 = in_ebp;
-        l_1c = in_edi;
+        l_14.f_0 = in_ebx;
+        l_18.f_0 = in_ebp;
+        l_1c.f_0 = in_edi;
         l_c = esi;
         loc_10 = in_esi;
         loc_4 = (uint32_t)(self + 4u);
@@ -148,7 +148,7 @@ E_1011ff00:;
         loc_c = esi;
     L_1011ff32:;
     E_1011ff32:;
-        l_20 = (uintptr_t)(&l_8);
+        l_20.f_0 = (uintptr_t)(&l_8);
         *out_eax = (uintptr_t)(&l_8);
         t4 = ((uint32_t)CTkObList_GetNext((uintptr_t)(&l_8), edx, out_edx));
         t5 = (*out_edx);
@@ -161,11 +161,11 @@ E_1011ff00:;
             eax = t4;
             edx = t5;
         E_1011ff44:;
-            l_20 = arg5;
-            l_24 = arg4;
-            l_28 = arg3;
-            l_2c = arg2;
-            l_30 = arg1;
+            l_20.f_0 = arg5;
+            l_24.f_0 = arg4;
+            l_28.f_0 = arg3;
+            l_2c.f_0 = arg2;
+            l_30.f_0 = arg1;
             *out_edx = edx;
             XI_CALL_AT(-28, (uintptr_t)c_1011ed70, 0x2u, (uintptr_t)0u, (uintptr_t)eax, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5);
             t6 = (*out_edx);
@@ -177,20 +177,20 @@ E_1011ff00:;
         l_c = t7;
         if (t8 != 1u)
         {
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_4 = l_4;
-            loc_14 = l_14;
-            loc_18 = l_18;
-            loc_1c = l_1c;
+            loc_14 = l_14.f_0;
+            loc_18 = l_18.f_0;
+            loc_1c = l_1c.f_0;
             loc_c = t7;
             goto L_1011ff32;
         }
         eax = t7;
     E_1011ff5f:;
-        ebx = l_14;
-        ebp = l_18;
-        edi = l_1c;
-        loc_10 = l_10;
+        ebx = l_14.f_0;
+        ebp = l_18.f_0;
+        edi = l_1c.f_0;
+        loc_10 = l_10.f_0;
     }
 E_1011ff62:;
     *out_ebx = ebx;

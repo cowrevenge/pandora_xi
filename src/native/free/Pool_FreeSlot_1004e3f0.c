@@ -1,20 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1004e3f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1004e3f0 */
+#define XI_TYPED
 #include "Pool_FreeSlot_1004e3f0.h"
 
-void Pool_FreeSlot(uint32_t *param_1)
+uintptr_t Pool_FreeSlot(struct o_10027de0_9 **param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    int iVar2;
-    int iVar3;
-    iVar2 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
-    uVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u)));
-      iVar3 = (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) + -1;
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704), (uint32_t)(iVar3));
-      xi_st32(XI_PTR(unsigned char *, iVar2 + 0xa10 + iVar3 * 4), (uint32_t)(uVar1));
-      return;
-/* COW_LIFTED END */
+    uintptr_t reg_edx = 0u;
+    uintptr_t t1;
+    uintptr_t t2;
+    struct o_10027de0_9 *t3;
+    t1 = (uint32_t)((struct o_10027de0_v40 *)g_1047cf7c)->f_a90 - 1u;
+    t2 = g_1047cf7c;
+    t3 = *param_1;
+    ((struct o_10027de0_v40 *)t2)->f_a90 = t1;
+    ((struct o_10027de0_v40 *)t2)->a_a10[(int32_t)((uint32_t)t1)].f_0 = (uintptr_t)t3;
+    reg_edx = t1;
+    return t2;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Pool_FreeSlot(a0) ((uint32_t)(uintptr_t)Pool_FreeSlot((struct o_10027de0_9 **)(uintptr_t)(a0)))

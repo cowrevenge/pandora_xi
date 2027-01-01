@@ -9,13 +9,12 @@ uint32_t StAvatarScene_do_SetCursorIfInRange(uint32_t arg1, uint32_t pnx_sp0_src
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
     uint32_t pnx_callee_sf = 0u;
     uint32_t pnx_callee_zf = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d2;
+    double d2;
     double d3;
     uint32_t eax;
     uint32_t ecx;
@@ -38,6 +37,7 @@ double d2;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
+
     if ((int32_t)arg1 > 0)
     {
         eax = arg1;
@@ -48,9 +48,7 @@ double d2;
     }
     t1 = (XI_GLOBAL(uint32_t, 0x1099b0f4u));
     XI_GLOBAL(uint32_t, 0x1099b12cu) = (uint32_t)(t1);
-;
     XI_GLOBAL(uint32_t, 0x1099b0f4u) = (uint32_t)(t1 + 1u);
-;
     if ((int32_t)(t1 + 1u) < (int32_t)eax)
     {
         ecx = t1;
@@ -60,26 +58,22 @@ double d2;
     {
         ecx = t1;
         XI_GLOBAL(uint32_t, 0x1099b0f4u) = (uint32_t)(0u);
-;
         edx = 0u;
     }
     d2 = (double)(XI_GLOBAL(float, 0x1099b138u));
     d3 = (double)(XI_GLOBAL(float, 0x103295d8u));
     XI_GLOBAL(uint32_t, 0x1099b130u) = (uint32_t)(edx);
-;
     if (!(d2 <= d3)) goto L_10273203;
     t4 = xi_ld32(XI_PTR(unsigned char *, 0x1099b1b4u + edx * 4u));
     *out_eax = t4;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (SqsnScene_SetCursorIfInRange(XI_CAST(uint32_t *, 0x1099b13cu), t4), 0u);
+    t5 = SqsnScene_SetCursorIfInRange(XI_CAST(uint32_t *, 0x1099b13cu), t4);
     eax = t5;
     esi = 0u;
 L_102731df: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, 0x1099b1b4u + (XI_GLOBAL(uint32_t, 0x1099b0f4u)) * 4u));
     *out_eax = eax;
     *out_edx = t6;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = (SqsnScene_SetEntryField8(0x1099b13cu, esi, t6), 0u);
+    t7 = SqsnScene_SetEntryField8(0x1099b13cu, esi, t6);
     t8 = (*out_edx);
     if ((int32_t)(esi + 1u) < 4)
     {
@@ -94,23 +88,19 @@ L_102731df: ;
 L_10273203: ;
     t9 = (XI_GLOBAL(uint32_t, 0x1099b0d8u));
     XI_GLOBAL(uint32_t, 0x1099b134u) = (uint32_t)(0u);
-;
     t10 = (t9 & 0xffff00ffu) | (uint8_t)(t9 >> 8u | 1u) << 8u;
     XI_GLOBAL(uint32_t, 0x1099b0d8u) = (uint32_t)(t10);
-;
     t11 = 0x1099b33cu + ecx * 0x7cu;
     t12 = 0x1099b1d0u + ecx * 0x34u;
     *out_ecx = ecx * 0xdu;
     *out_edx = t12;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (SceneCamera_SetCameraEntry(6u, t12, t11, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
+    (SceneCamera_SetCameraEntry(6u, t12, t11, (pnx_sp0_src - 0x14u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     *out_eax = (XI_GLOBAL(uint32_t, 0x1099b1ccu));
     *out_edx = t14;
     t15 = (XI_GLOBAL(uint32_t, 0x1099b1ccu));
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t16 = (SqsnScene_SetCursorIfInRange(XI_CAST(uint32_t *, 0x1099b13cu), t15), 0u);
+    t16 = SqsnScene_SetCursorIfInRange(XI_CAST(uint32_t *, 0x1099b13cu), t15);
     t17 = (*out_edx);
     eax = t16;
     edx = t17;
@@ -118,8 +108,7 @@ L_10273203: ;
 L_10273253: ;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t18 = (SqsnScene_SetEntryField8(0x1099b13cu, esi, (XI_GLOBAL(uint32_t, 0x1099b1ccu))), 0u);
+    t18 = SqsnScene_SetEntryField8(0x1099b13cu, esi, (XI_GLOBAL(uint32_t, 0x1099b1ccu)));
     t19 = (*out_edx);
     if ((int32_t)(esi + 1u) < 4)
     {

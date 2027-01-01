@@ -40,24 +40,24 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 extern uintptr_t fn_10314d95(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10314d95(sp, ...) (fn_10314d95)(__VA_ARGS__)
 #endif
-uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886f0_2 *arg1, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886f0_2 *arg1, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, struct o_10002760_0 *machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t **)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10001e70_v183 **)(uintptr_t)(xi_my + (-8)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10002760_0 **)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10001e70_v187 **)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_1c;
-    uint32_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
-    uintptr_t *l_c;
-    struct o_10001e70_v183 *l_8;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_10002760_0 *l_c;
+    struct o_10001e70_v187 *l_8;
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
@@ -73,11 +73,11 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
     uint32_t loc_4;
     uintptr_t loc_8;
     uintptr_t loc_c;
-    uint32_t t1;
-    uint32_t t10;
+    uintptr_t t1;
+    uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
     void *t16;
@@ -88,7 +88,7 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
     uintptr_t t20;
     uint32_t t21;
     uintptr_t t22;
-    uint32_t t23;
+    uintptr_t t23;
     uintptr_t t24;
     uintptr_t t25;
     uintptr_t t26;
@@ -122,7 +122,7 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
     uintptr_t t51;
     uint32_t t52;
     uintptr_t t53;
-    uint32_t t54;
+    uintptr_t t54;
     uintptr_t t55;
     uintptr_t t56;
     uintptr_t t57;
@@ -143,10 +143,10 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             in_ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_14;
-            in_esi = l_10;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10288703;
         case 2:
             eax = (*out_eax);
@@ -156,10 +156,10 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             in_ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_14;
-            in_esi = l_10;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10288718;
         case 3:
             eax = (*out_eax);
@@ -168,11 +168,11 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             in_ebx = machine_ebx;
             in_ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_4 = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1028873c;
         case 4:
             eax = (*out_eax);
@@ -182,17 +182,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1028873e;
         case 5:
             eax = (*out_eax);
@@ -202,17 +202,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1028877a;
         case 6:
             eax = (*out_eax);
@@ -222,17 +222,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10288793;
         case 7:
             eax = (*out_eax);
@@ -241,17 +241,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102887a8;
         case 8:
             eax = (*out_eax);
@@ -260,17 +260,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102887b4;
         case 9:
             eax = (*out_eax);
@@ -279,17 +279,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102887d8;
         case 10:
             eax = (*out_eax);
@@ -299,17 +299,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102887ed;
         case 11:
             eax = (*out_eax);
@@ -319,17 +319,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102887fc;
         case 12:
             eax = (*out_eax);
@@ -339,17 +339,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10288803;
         case 13:
             eax = (*out_eax);
@@ -359,17 +359,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10288826;
         case 14:
             eax = (*out_eax);
@@ -379,17 +379,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1028883f;
         case 15:
             eax = (*out_eax);
@@ -399,17 +399,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1028886c;
         case 16:
             eax = (*out_eax);
@@ -419,17 +419,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10288872;
         case 17:
             eax = (*out_eax);
@@ -439,17 +439,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10288894;
         case 18:
             eax = (*out_eax);
@@ -458,17 +458,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102888a2;
         case 19:
             eax = (*out_eax);
@@ -478,17 +478,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102888a9;
         case 20:
             eax = (*out_eax);
@@ -497,17 +497,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102888d3;
         case 21:
             eax = (*out_eax);
@@ -517,17 +517,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102888e0;
         case 22:
             eax = (*out_eax);
@@ -537,17 +537,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102888e7;
         case 23:
             eax = (*out_eax);
@@ -557,17 +557,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102888ed;
         case 24:
             eax = (*out_eax);
@@ -577,17 +577,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_102888f6;
         case 25:
             eax = (*out_eax);
@@ -597,17 +597,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10288915;
         case 26:
             eax = (*out_eax);
@@ -617,17 +617,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1028892e;
         case 27:
             eax = (*out_eax);
@@ -637,17 +637,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1028894a;
         case 28:
             eax = (*out_eax);
@@ -657,17 +657,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1028894e;
         case 29:
             eax = (*out_eax);
@@ -677,17 +677,17 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_ebp = l_1c;
-            in_ebx = l_18;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_ebp = l_1c.f_0;
+            in_ebx = l_18.f_0;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_ebp = l_1c;
-            *out_ebx = l_18;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_ebp = l_1c.f_0;
+            *out_ebx = l_18.f_0;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_1028895f;
         case 30:
             eax = (*out_eax);
@@ -697,13 +697,13 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
             in_ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_14;
-            in_esi = l_10;
+            in_edi = l_14.f_0;
+            in_esi = l_10.f_0;
             loc_c = (uintptr_t)l_c;
             loc_8 = (uintptr_t)l_8;
             loc_4 = l_4;
-            *out_edi = l_14;
-            *out_esi = l_10;
+            *out_edi = l_14.f_0;
+            *out_esi = l_10.f_0;
             goto E_10288961;
         default:
             break;
@@ -724,7 +724,7 @@ E_102886f0:;
         *out_eax = in_eax;
         *out_ecx = (uintptr_t)self;
         *out_edx = edx;
-        t1 = (uint32_t)(SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
+        t1 = (SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_ecx = t2;
@@ -779,14 +779,14 @@ E_10288718:;
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t10 = (uint32_t)(SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
+            t10 = (SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
             t11 = (*out_ecx);
             t12 = (*out_edx);
             *out_ebx = ebx;
             *out_eax = ((uint32_t)fn_10314d95(-48, (*out_ecx), t12, (uintptr_t)(&g_103b8fec), ebx, edi, t12, esi, out_eax, out_ecx, out_edx, t12, (uintptr_t)(&g_103b8fec)));
         }
     E_10288793:;
-        arg1->f_1c[(int32_t)((uint32_t)edi)] = (struct o_n17779 *)((struct o_102886f0_v278 *)ebx);
+        arg1->f_1c[(int32_t)((uint32_t)edi)] = (struct o_n18745 *)((struct o_102886f0_v278 *)ebx);
         if ((uintptr_t)((struct o_102886f0_v278 *)ebx)->f_1c != 0xffffffffu)
         {
             eax = (uintptr_t)((struct o_102886f0_v278 *)ebx)->f_1c;
@@ -810,7 +810,7 @@ E_10288718:;
                 *out_eax = eax;
                 *out_ecx = (uintptr_t)arg1;
                 *out_edx = edx;
-                t13 = (uint32_t)(SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
+                t13 = (SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
                 t14 = (*out_ecx);
                 t15 = (*out_edx);
                 *out_ebx = ebx;
@@ -861,7 +861,7 @@ E_10288718:;
                 *out_eax = eax;
                 *out_ecx = ecx;
                 *out_edx = edx;
-                t23 = (uint32_t)(SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
+                t23 = (SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
                 t24 = (*out_ecx);
                 t25 = (*out_edx);
                 *out_ebx = ebx;
@@ -877,7 +877,7 @@ E_10288718:;
             *out_edx = t28;
             t30 = XI_CALL_AT(-12, (uintptr_t)c_10281850, 0x2u, (uintptr_t)0u, (uintptr_t)t27, (uintptr_t)0u, 9u, (uintptr_t)t29, (uintptr_t)t28, (uintptr_t)t27, (uintptr_t)t26, (uintptr_t)0u, (uintptr_t)in_ebp, (uintptr_t)in_ebx, (uintptr_t)in_edi, (uintptr_t)in_esi);
             t31 = (*out_edx);
-            *((uintptr_t *)loc_c) = t30;
+            ((struct o_10002780_0 *)loc_c)->f_0 = t30;
             t32 = (uint32_t)((struct o_102886f0_v381 *)ebx)->f_20 | 1u;
             ((struct o_102886f0_v381 *)ebx)->f_20 = t32;
             eax = t30;
@@ -913,7 +913,7 @@ E_10288718:;
                     *out_eax = eax;
                     *out_ecx = ecx;
                     *out_edx = edx;
-                    t54 = (uint32_t)(SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
+                    t54 = (SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
                     t55 = (*out_ecx);
                     t56 = (*out_edx);
                     *out_ebx = ebx;
@@ -926,8 +926,8 @@ E_10288718:;
                 *out_ebx = ebx;
                 *out_eax = t57;
                 t60 = ((uint32_t)sqgxTextureClutAdd(-44, 0x0u, t58, t57, eax, ebx, (uintptr_t)((struct o_102886f0_v428 *)edi), esi, ebx, (uintptr_t)((struct o_102886f0_v428 *)edi), &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &pnx_callee_esi));
-                *((uint32_t *)loc_8) = t60;
-                ecx = (uintptr_t)((uint32_t *)loc_8);
+                ((struct o_100013c0_t3 *)loc_8)->f_0 = t60;
+                ecx = (uintptr_t)((struct o_100013c0_t3 *)loc_8);
                 esi = (uint32_t)ebx + (uint32_t)esi;
             }
             else
@@ -1016,7 +1016,7 @@ E_102888a9:;
     t43 = XI_CALL_AT(-12, (uintptr_t)c_10281850, 0x2u, (uintptr_t)0u, (uintptr_t)t40, (uintptr_t)0u, 9u, (uintptr_t)t41, (uintptr_t)t40, (uintptr_t)t42, (uintptr_t)t39, (uintptr_t)0u, (uintptr_t)in_ebp, (uintptr_t)in_ebx, (uintptr_t)in_edi, (uintptr_t)in_esi);
     t44 = ((void *)(*out_ecx));
     t45 = (*out_edx);
-    *((uintptr_t *)ebp) = t43;
+    ((struct o_10002780_0 *)ebp)->f_0 = t43;
     t46 = ((uint32_t)((struct o_102886f0_v381 *)ebx)->f_20 & 0xffffff00u) | ((uint8_t)((uint32_t)((struct o_102886f0_v381 *)ebx)->f_20 | 1u));
     ((struct o_102886f0_v381 *)ebx)->f_20 = t46;
     eax = t46;
@@ -1051,4 +1051,4 @@ E_102888d3:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdDMBResolveTextures(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a12) sqmdDMBResolveTextures(((a0) == 0x10288703u ? 1u : (a0) == 0x10288718u ? 2u : (a0) == 0x1028873cu ? 3u : (a0) == 0x1028873eu ? 4u : (a0) == 0x1028877au ? 5u : (a0) == 0x10288793u ? 6u : (a0) == 0x102887a8u ? 7u : (a0) == 0x102887b4u ? 8u : (a0) == 0x102887d8u ? 9u : (a0) == 0x102887edu ? 10u : (a0) == 0x102887fcu ? 11u : (a0) == 0x10288803u ? 12u : (a0) == 0x10288826u ? 13u : (a0) == 0x1028883fu ? 14u : (a0) == 0x1028886cu ? 15u : (a0) == 0x10288872u ? 16u : (a0) == 0x10288894u ? 17u : (a0) == 0x102888a2u ? 18u : (a0) == 0x102888a9u ? 19u : (a0) == 0x102888d3u ? 20u : (a0) == 0x102888e0u ? 21u : (a0) == 0x102888e7u ? 22u : (a0) == 0x102888edu ? 23u : (a0) == 0x102888f6u ? 24u : (a0) == 0x10288915u ? 25u : (a0) == 0x1028892eu ? 26u : (a0) == 0x1028894au ? 27u : (a0) == 0x1028894eu ? 28u : (a0) == 0x1028895fu ? 29u : (a0) == 0x10288961u ? 30u : 0u), (void *)(uintptr_t)(a1), (struct o_102886f0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))
+#define sqmdDMBResolveTextures(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a12) sqmdDMBResolveTextures(((a0) == 0x10288703u ? 1u : (a0) == 0x10288718u ? 2u : (a0) == 0x1028873cu ? 3u : (a0) == 0x1028873eu ? 4u : (a0) == 0x1028877au ? 5u : (a0) == 0x10288793u ? 6u : (a0) == 0x102887a8u ? 7u : (a0) == 0x102887b4u ? 8u : (a0) == 0x102887d8u ? 9u : (a0) == 0x102887edu ? 10u : (a0) == 0x102887fcu ? 11u : (a0) == 0x10288803u ? 12u : (a0) == 0x10288826u ? 13u : (a0) == 0x1028883fu ? 14u : (a0) == 0x1028886cu ? 15u : (a0) == 0x10288872u ? 16u : (a0) == 0x10288894u ? 17u : (a0) == 0x102888a2u ? 18u : (a0) == 0x102888a9u ? 19u : (a0) == 0x102888d3u ? 20u : (a0) == 0x102888e0u ? 21u : (a0) == 0x102888e7u ? 22u : (a0) == 0x102888edu ? 23u : (a0) == 0x102888f6u ? 24u : (a0) == 0x10288915u ? 25u : (a0) == 0x1028892eu ? 26u : (a0) == 0x1028894au ? 27u : (a0) == 0x1028894eu ? 28u : (a0) == 0x1028895fu ? 29u : (a0) == 0x10288961u ? 30u : 0u), (void *)(uintptr_t)(a1), (struct o_102886f0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (struct o_10002760_0 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))

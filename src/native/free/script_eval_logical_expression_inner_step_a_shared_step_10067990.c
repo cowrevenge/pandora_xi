@@ -3,7 +3,7 @@
 #include "script_eval_logical_expression_inner_step_a_shared_step_10067990.h"
 #include "Allocator_Generic_10311bfb.h"
 
-uintptr_t script_eval_logical_expression_inner_step_a_shared_step(struct o_10067990_0 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
+uintptr_t script_eval_logical_expression_inner_step_a_shared_step(struct o_10067990_0 *self, uintptr_t arg1, uint32_t in_df, uintptr_t in_eax, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -74,4 +74,4 @@ uintptr_t script_eval_logical_expression_inner_step_a_shared_step(struct o_10067
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_eval_logical_expression_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a7) script_eval_logical_expression_inner_step_a_shared_step((struct o_10067990_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6))))
+#define script_eval_logical_expression_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a7) script_eval_logical_expression_inner_step_a_shared_step((struct o_10067990_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6))))

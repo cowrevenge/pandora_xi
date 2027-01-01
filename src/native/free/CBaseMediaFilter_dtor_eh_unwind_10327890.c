@@ -3,13 +3,13 @@
 #include "CBaseMediaFilter_dtor_eh_unwind_10327890.h"
 #include "CBaseObject_dtor_from_outer_ptr_102614c0.h"
 
-void CBaseMediaFilter_dtor_eh_unwind(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CBaseMediaFilter_dtor_eh_unwind(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, void **in_ebp)
 {
     XI_ENTER
-    (XI_AT(0) CBaseObject_dtor_from_outer_ptr((uintptr_t)((void *)(*out_ecx))));
-    return;
-    return;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    return (XI_AT(0) CBaseObject_dtor_from_outer_ptr((struct o_101a2660_0 *)in_ebp[-4], in_edx));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseMediaFilter_dtor_eh_unwind(a0, a1, a2, a3) (XI_SP(a1) CBaseMediaFilter_dtor_eh_unwind((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define CBaseMediaFilter_dtor_eh_unwind(a0, a1, a2, a3, a4) (XI_SP(a1) CBaseMediaFilter_dtor_eh_unwind((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (void **)(uintptr_t)(a4)))

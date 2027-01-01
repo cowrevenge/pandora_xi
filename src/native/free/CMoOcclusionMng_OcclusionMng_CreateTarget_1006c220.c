@@ -14,59 +14,59 @@
 extern uintptr_t KO_MapLocation_fn_1000a6e0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define KO_MapLocation_fn_1000a6e0(sp, ...) (KO_MapLocation_fn_1000a6e0)(__VA_ARGS__)
 #endif
-uintptr_t CMoOcclusionMng_OcclusionMng_CreateTarget(uint32_t pnx_entry, struct o_1006c220_1 *self, uint32_t in_edx, uintptr_t in_esi, struct o_1006c220_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CMoOcclusionMng_OcclusionMng_CreateTarget(uint32_t pnx_entry, struct o_1006c220_1 *self, uintptr_t in_edx, uintptr_t in_esi, struct o_1006c220_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_1c;
-    uint32_t l_18;
-    uintptr_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_10010020_4 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10004ed0_0 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     switch (pnx_entry)
     {
         case 1:
             eax = (*out_eax);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            *out_esi = l_8.f_0;
             goto E_1006c244;
         default:
             break;
     }
 E_1006c220:;
-    l_4 = (uintptr_t)self;
-    l_8 = in_esi;
-    l_c = 0u;
-    l_10 = 1u;
-    l_14 = (uintptr_t)(&l_4);
-    l_18 = 0x10u;
-    l_1c = 0x10u;
-    l_4 = 0u;
+    l_4.f_0 = (uintptr_t)self;
+    l_8.f_0 = in_esi;
+    l_c.f_0 = 0u;
+    l_10.f_0 = 1u;
+    l_14.f_0 = (uintptr_t)(&l_4);
+    l_18.f_0 = 0x10u;
+    l_1c.f_0 = 0x10u;
+    l_4.f_0 = 0u;
     *out_eax = (uintptr_t)(&l_4);
     *out_edx = in_edx;
     t1 = KO_MapLocation_fn_1000a6e0(-32, g_1045666c, 1u, 0u, 0x10u, 0x10u, (uintptr_t)(&l_4), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0x10u, 0x10u, (uintptr_t)(&l_4), 1u, 0u);
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
 E_1006c244:;
@@ -87,4 +87,4 @@ E_1006c244:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoOcclusionMng_OcclusionMng_CreateTarget(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) CMoOcclusionMng_OcclusionMng_CreateTarget(((a0) == 0x1006c244u ? 1u : 0u), (struct o_1006c220_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (struct o_1006c220_1 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define CMoOcclusionMng_OcclusionMng_CreateTarget(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) CMoOcclusionMng_OcclusionMng_CreateTarget(((a0) == 0x1006c244u ? 1u : 0u), (struct o_1006c220_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_1006c220_1 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

@@ -7,11 +7,11 @@ uint32_t fn_100fc8a0(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_edx = in_edx;
+    uint32_t reg_esi = in_esi;
+    unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ecx;
@@ -23,9 +23,9 @@ unsigned af;
     uint32_t t1;
     uint32_t t2;
     unsigned zf;
+
     *out_ecx = (uint32_t)(uintptr_t)(self);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = fn_10311ef0(0u, arg1, arg2, arg1, edi, in_edx, in_esi, arg1, (pnx_sp0_src - 0x10u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t1 = fn_10311ef0(0u, arg1, arg2, arg1, reg_edi, in_edx, reg_esi, arg1, (pnx_sp0_src - 0x10u), &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi);
     t2 = (*out_ecx);
     if (t1 == 0u)
     {
@@ -44,7 +44,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         zf = 1u;
         sf = 0u;
         of = 0u;
-        while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+        while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
         if (xi_ld8(XI_PTR(unsigned char *, edx + ~ecx - 1u)) == 0u)
         {
             edx = edx + ~ecx - 1u;
@@ -56,9 +56,9 @@ L_100fc8cb: ;
         if ((uint8_t)eax == 0x20u) goto L_100fc8d3;
         if ((uint8_t)eax != 9u) goto L_100fc8db;
 L_100fc8d3: ;
-        if (xi_ld8(XI_PTR(unsigned char *, edx) + (1)) != 0u)
+        if (xi_ld8(XI_PTR(unsigned char *, edx + 1u)) != 0u)
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx) + (1));
+            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx + 1u));
             edx = edx + 1u;
             goto L_100fc8cb;
         }
@@ -66,5 +66,4 @@ L_100fc8d3: ;
     }
 L_100fc8db: ;
     return edx;
-    return eax;
 }

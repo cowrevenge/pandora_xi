@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "menu_fep_OnDestroyPrimitive_1018f000.h"
 
-void menu_fep_OnDestroyPrimitive(void)
+uint32_t menu_fep_OnDestroyPrimitive(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

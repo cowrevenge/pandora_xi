@@ -37,14 +37,13 @@ uint32_t KO_MapLocation_fn_1000ae40(struct o_1000ae40_0 *self, uint32_t arg3, ui
         goto L_1000ae9a;
     }
     eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
-    self->f_174 = 0u;
+    *(uint32_t *)&self->f_174 = 0u;
     return (eax & 0xffffff00u) | 1u;
 L_1000ae90:;
-    self->f_174 = 0x43000000u;
+    *(uint32_t *)&self->f_174 = 0x43000000u;
     eax = arg3;
 L_1000ae9a:;
     return eax & 0xffffff00u;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

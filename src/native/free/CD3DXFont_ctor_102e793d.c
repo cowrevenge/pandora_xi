@@ -2,15 +2,15 @@
 #define XI_TYPED
 #include "CD3DXFont_ctor_102e793d.h"
 
-void CD3DXFont_ctor(struct o_102e793d_0 *param_1)
+uintptr_t CD3DXFont_ctor(struct o_102e793d_0 *param_1)
 {
-    param_1->f_0 = (struct o_100030c0_v14 *)c_10346468;
-    param_1->f_4 = 1;
-    param_1->f_8 = 0;
+    param_1->f_0 = (struct o_100030c0_v5 *)c_10346468;
+    param_1->f_4 = 1u;
+    param_1->f_8 = 0u;
     param_1->f_48 = 0;
     param_1->f_4c = 0;
-    return;
+    return (uintptr_t)param_1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXFont_ctor(a0) CD3DXFont_ctor((struct o_102e793d_0 *)(uintptr_t)(a0))
+#define CD3DXFont_ctor(a0) ((uint32_t)(uintptr_t)CD3DXFont_ctor((struct o_102e793d_0 *)(uintptr_t)(a0)))

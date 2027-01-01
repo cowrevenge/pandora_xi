@@ -5,11 +5,12 @@
 
 uint32_t XiAtelBuff_XiAtelBuff_call_helper_for_SetStatusMotion(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t eax;
+    uint32_t t1;
 
-    return (uint32_t)(XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(XI_CAST(unsigned char *, (param_1 + 592u)), 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_edx));
-/* COW_LIFTED END */
+    t1 = XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(XI_CAST(unsigned char *, param_1 + 0x250u), 0u, 0u, reg_ebx, reg_edi, (pnx_sp0_src - 0x8u), out_edx);
+    eax = t1;
+    return eax;
 }

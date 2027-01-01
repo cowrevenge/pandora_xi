@@ -28,7 +28,7 @@ uintptr_t BoneShadow_Construct(struct o_10033710_0 *self, uintptr_t in_edx, uint
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
-    struct o_10033710_v32 *t10;
+    struct o_1000c0b0_3 *t10;
     uintptr_t t11;
     uintptr_t t12;
     struct o_1000c0b0_3 *t13;
@@ -42,9 +42,9 @@ uintptr_t BoneShadow_Construct(struct o_10033710_0 *self, uintptr_t in_edx, uint
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    struct o_10033710_v32 **t7;
+    struct o_1000c0b0_3 **t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     self->f_0 = (uintptr_t)c_1032a844;
     if (g_1045b818 != 0)
     {
@@ -64,9 +64,9 @@ uintptr_t BoneShadow_Construct(struct o_10033710_0 *self, uintptr_t in_edx, uint
     t5 = (*out_edx);
     *out_edx = t5;
     t6 = g_1045666c;
-    t7 = ((struct o_10033710_v32 **)KO_MapLocation_fn_1000a6e0(-28, t6, 1u, eax, t4, t1, (uintptr_t)(&g_1045b81c), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t4, t1, (uintptr_t)(&g_1045b81c), 1u, eax));
+    t7 = ((struct o_1000c0b0_3 **)KO_MapLocation_fn_1000a6e0(-28, t6, 1u, eax, t4, t1, (uintptr_t)(&g_1045b81c), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t4, t1, (uintptr_t)(&g_1045b81c), 1u, eax));
     t8 = (*out_ecx);
-    t9 = (uint32_t)(*out_edx);
+    t9 = (*out_edx);
     g_1045b818 = t7;
     if (t7 == 0)
     {
@@ -79,15 +79,15 @@ uintptr_t BoneShadow_Construct(struct o_10033710_0 *self, uintptr_t in_edx, uint
     edx = t9;
 L_1003374a:;
     *out_edx = edx;
-    t10 = *((struct o_10033710_v32 **)eax);
-    XI_CALL_AT(-4, (uintptr_t)t10->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t10, (uintptr_t)((struct o_10033710_v32 **)eax));
+    t10 = *((struct o_1000c0b0_3 **)eax);
+    XI_CALL_AT(-4, (uintptr_t)t10->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t10, (uintptr_t)((struct o_1000c0b0_3 **)eax));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     eax = (uintptr_t)g_1045b818;
     ecx = t11;
     edx = t12;
 L_10033755:;
-    self->f_8 = ((struct o_10033710_v32 **)eax);
+    self->f_8 = ((struct o_1000c0b0_3 **)eax);
     if (g_1045b81c == 0)
     {
         eax = (uintptr_t)g_1045b81c;
@@ -113,7 +113,7 @@ L_10033755:;
     (Vec3_SetZero((struct o_1000d950_0 *)(&self->p_20)), 0u);
     t18 = (*out_edx);
     *(uint32_t *)&g_1045b810 = 0x3f800000u;
-    self->f_4 = (uint8_t)0u;
+    self->f_4_1 = (uint8_t)0u;
     *out_edx = t18;
     return (uintptr_t)self;
     return eax;

@@ -88,11 +88,11 @@ L_10098292:;
         goto L_100982b5;
     }
     ebx = esi >> 7u;
-    if (g_104807f5.f_0_1 == 0u)
+    if (g_104807f5 == 0u)
     {
         goto L_100982b5;
     }
-    edx = (edx & 0xffffff00u) | g_104807f5.f_0_1;
+    edx = (edx & 0xffffff00u) | g_104807f5;
     if ((esi & 0x20000u) == 0u)
     {
         goto L_100982d1;

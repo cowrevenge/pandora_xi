@@ -5,11 +5,12 @@
 
 uint32_t FsCandidateMenu__copyUpToMax(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t reg_ecx = 0u;
+    uint32_t reg_edx = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -21,6 +22,7 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
+
     if ((int32_t)arg4 <= 0)
     {
         edi = 0u;
@@ -86,8 +88,7 @@ L_1018f9dc: ;
 L_1018f9a3: ;
     t2 = (ecx & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)eax;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = font_usgaiji_shape_find(t2, ecx, esi, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_edx, &pnx_callee_esi);
+    t3 = font_usgaiji_shape_find(t2, reg_ecx, reg_esi, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, &reg_edx, &pnx_callee_esi);
     if ((int32_t)(loc_4 + t3) > (int32_t)arg5) goto L_1018f9e8;
     eax = loc_4 + t3;
     edx = loc_4;
@@ -95,10 +96,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st8(XI_PTR(unsigned char *, arg1 + edi), (uint8_t)((uint8_t)t4));
     t5 = (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg3 + esi));
     *out_eax = t5;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t6 = font_usgaiji_shape_find(t5, ecx, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_edx, &pnx_callee_esi);
+    t6 = font_usgaiji_shape_find(t5, reg_ecx, reg_esi, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, &reg_edx, &pnx_callee_esi);
     eax = t6;
     loc_4 = loc_4 + t6;
     goto L_1018f9dc;
-    return eax;
+    return 0u;
 }

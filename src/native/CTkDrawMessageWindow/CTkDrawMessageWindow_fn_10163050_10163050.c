@@ -1,23 +1,21 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10163050 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10163050.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawMessageWindow_fn_10163050_10163050.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-uintptr_t CTkDrawMessageWindow_fn_10163050(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t CTkDrawMessageWindow_fn_10163050(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    *out_eax = ((struct o_10163050_2 *)arg_0x4)->a_0[0].f_0;
+    uint32_t reg_esi = 0u;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+
+    *out_eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4));
     *out_edx = in_edx;
-    t1 = ((struct o_10163050_2 *)arg_0x4)->a_0[0].f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)((struct o_10162fb0_v10 *)t1)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10163050_2 *)arg_0x4));
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4));
+    t2 = pnx_gcall_at((pnx_sp0_src - 0x0u), xi_ld32(XI_PTR(unsigned char *, t1 + 0x54u)), 0x12u, 0u, arg_0x4, 0u, 0u);
     t3 = (*out_edx);
     arg_0x4 = t2;
     *out_edx = t3;
-    return (XI_AT(0) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)t3, (uintptr_t)(&g_10621838), 0u, out_edx));
+    { *out_edx = t3; return CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), arg_0x4, reg_esi, (pnx_sp0_src - 0x0u), out_edx); }
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDrawMessageWindow_fn_10163050(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a1) CTkDrawMessageWindow_fn_10163050((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

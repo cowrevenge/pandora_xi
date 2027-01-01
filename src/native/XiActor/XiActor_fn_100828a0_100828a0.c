@@ -4,7 +4,7 @@
 
 void XiActor_fn_100828a0(struct o_10082780_0 *param_1, uintptr_t param_2)
 {
-    param_1->a_34[28] = param_2;
+    param_1->f_a4 = param_2;
     return;
 }
 

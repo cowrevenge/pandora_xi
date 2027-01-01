@@ -8,9 +8,9 @@ void YmScheduler_fn_1001e070(struct o_1001e070_0 *self, struct o_1001e070_1 *arg
     uintptr_t t2;
     arg1->f_0 = g_1035120c;
     arg1->f_4 = g_10351210;
-    t1 = self->a_0[18];
+    t1 = self->f_48;
     arg1->f_8 = t1;
-    t2 = self->a_0[19];
+    t2 = self->f_4c;
     arg1->f_c = t2;
     return;
 }

@@ -26,23 +26,23 @@ extern void YkJpeg_MakeQt(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_
 /* not converted yet: YkJpeg_YkJpeg_PutBytes */
 #ifdef XI_JUDGE32
 #include "YkJpeg_YkJpeg_PutBytes_101d09e0.h"
-#define YkJpeg_YkJpeg_PutBytes(a0, a1, a2) (YkJpeg_YkJpeg_PutBytes)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
+#define YkJpeg_YkJpeg_PutBytes(a0, a1, a2) ((uintptr_t)(uint32_t)(YkJpeg_YkJpeg_PutBytes)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
 #else
-extern void YkJpeg_YkJpeg_PutBytes(uintptr_t, uintptr_t, uintptr_t);
+extern uintptr_t YkJpeg_YkJpeg_PutBytes(uintptr_t, uintptr_t, uintptr_t);
 #endif
 uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uint32_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_edi, struct o_101d0640_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_10;
-    uint32_t l_c;
+    struct o_100013c0_t3 l_c;
     uintptr_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -60,7 +60,7 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
     uintptr_t t1;
     uint32_t t10;
     uintptr_t t11;
-    struct o_101d0600_2 *t12;
+    struct o_101d0370_23 *t12;
     uint32_t t13;
     uint32_t t14;
     uint32_t t15;
@@ -75,7 +75,7 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
     uint32_t t23;
     uintptr_t t24;
     uint32_t t25;
-    uintptr_t *t26;
+    struct o_101b72b0_2 *t26;
     uintptr_t t27;
     uint32_t t28;
     uintptr_t t29;
@@ -96,12 +96,12 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    struct o_101d0640_v250 *t9;
+    struct o_101d0370_v337 *t9;
     uint32_t zf;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             self = ((struct o_101d0640_1 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             edi = machine_edi;
@@ -111,15 +111,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d064c;
         case 2:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -130,15 +130,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0651;
         case 3:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -149,15 +149,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0658;
         case 4:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -168,15 +168,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0672;
         case 5:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -187,15 +187,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d067c;
         case 6:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -206,15 +206,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0683;
         case 7:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -225,15 +225,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0693;
         case 8:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -244,15 +244,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0695;
         case 9:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -263,15 +263,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0697;
         case 10:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -282,15 +282,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d06a8;
         case 11:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -301,15 +301,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d06b7;
         case 12:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -321,15 +321,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d06c6;
         case 13:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -341,15 +341,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d06d5;
         case 14:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -361,15 +361,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d06e2;
         case 15:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -381,15 +381,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d06e7;
         case 16:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -401,15 +401,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0702;
         case 17:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -421,15 +421,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0708;
         case 18:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -441,15 +441,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0711;
         case 19:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -461,15 +461,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d071d;
         case 20:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             self = machine_esi;
@@ -481,15 +481,15 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0724;
         case 21:
-            eax = (uintptr_t)((struct o_101d0600_2 *)(*out_eax));
+            eax = (uintptr_t)((struct o_101d0370_23 *)(*out_eax));
             ecx = (uintptr_t)((struct o_101d0640_1 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -500,11 +500,11 @@ uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, struct o_101d0640_1 *self, uin
             sf = in_sf;
             of = in_of;
             loc_10 = l_10;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8;
             goto E_101d0733;
         default:
@@ -521,7 +521,7 @@ E_101d0640:;
         eax = self->f_4;
     E_101d064c:;
         *out_eax = eax;
-        t1 = ((XI_AT(-16) YkJpeg_YkJpeg_Dispose((struct o_10111a60_v154 *)self, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+        t1 = ((XI_AT(-16) YkJpeg_YkJpeg_Dispose((struct o_10111a60_v162 *)self, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
         t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;
@@ -549,7 +549,7 @@ E_101d0672:;
     self->f_4 = eax;
     *out_eax = eax;
     *out_edx = edx;
-    t9 = ((struct o_101d0640_v250 *)(XI_AT(-24) Mem_AllocDefault(0x14u, edx, out_ecx, out_edx)));
+    t9 = ((struct o_101d0370_v337 *)(XI_AT(-24) Mem_AllocDefault(0x14u, edx, out_ecx, out_edx)));
     t10 = (uint32_t)(*out_edx);
     eax = (uintptr_t)t9;
     edx = t10;
@@ -563,20 +563,20 @@ E_101d067c:;
     {
     E_101d0683:;
         t11 = self->f_4;
-        *out_eax = (uintptr_t)((struct o_101d0640_v250 *)eax);
+        *out_eax = (uintptr_t)((struct o_101d0370_v337 *)eax);
         *out_edx = (uint32_t)edx;
-        t12 = (YkJpgBit_ctor((struct o_101d08e0_0 *)((struct o_101d0640_v250 *)eax), t11, 0xa00000u), (struct o_101d0600_2 *)0);
+        t12 = (YkJpgBit_ctor((struct o_101d08e0_0 *)((struct o_101d0370_v337 *)eax), t11, 0xa00000u), (struct o_101d0370_23 *)0);
         t13 = (uint32_t)(*out_edx);
         eax = (uintptr_t)t12;
         edx = t13;
     E_101d0693:;
     }
 E_101d0697:;
-    self->f_8 = ((struct o_101d0600_2 *)eax);
+    self->f_8 = ((struct o_101d0370_23 *)eax);
     *out_ebx = arg2;
-    *out_eax = (uintptr_t)((struct o_101d0600_2 *)eax);
+    *out_eax = (uintptr_t)((struct o_101d0370_23 *)eax);
     *out_edx = (uint32_t)edx;
-    t14 = (YkJpeg_YkJpeg_PutBytes((uintptr_t)((struct o_101d0600_2 *)eax), (uintptr_t)(&g_1037e2f4), 0x19u), 0u);
+    t14 = (((uint32_t)YkJpeg_YkJpeg_PutBytes((uintptr_t)((struct o_101d0370_23 *)eax), (uintptr_t)(&g_1037e2f4), 0x19u)), 0u);
     t15 = (uint32_t)(*out_edx);
     eax = t14;
     edx = t15;
@@ -600,7 +600,7 @@ E_101d06c6:;
     *out_ebx = (uint16_t)arg2;
     *out_eax = eax;
     *out_edx = (uint32_t)edx;
-    t20 = (YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, (uintptr_t)(&g_1037e310), 0xau), 0u);
+    t20 = (((uint32_t)YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, (uintptr_t)(&g_1037e310), 0xau)), 0u);
     t21 = (uint32_t)(*out_edx);
     eax = t20;
     edx = t21;
@@ -609,7 +609,7 @@ E_101d06d5:;
     *out_eax = eax;
     *out_edx = (uint32_t)edx;
     t22 = (uintptr_t)self->f_8;
-    t23 = ((XI_AT(-80) JpegScreenshot_PutFFThenByte(t22, 0xfeu, out_ecx)), 0u);
+    t23 = (JpegScreenshot_PutFFThenByte(t22, 0xfeu, out_ecx), 0u);
     t24 = (*out_ecx);
     t25 = (uint32_t)(*out_edx);
     eax = t23;
@@ -618,12 +618,12 @@ E_101d06d5:;
 E_101d06e2:;
     *out_ebx = (uint16_t)arg2;
     *out_eax = eax;
-    t26 = ((XI_AT(-16) YkJpeg_fn_101d05e0(0u, out_eax, out_ecx, out_edx)), ((uintptr_t *)(*out_eax)));
+    t26 = ((XI_AT(-16) YkJpeg_fn_101d05e0(0u, out_eax, out_ecx, out_edx)), ((struct o_101b72b0_2 *)(*out_eax)));
     t27 = (*out_ecx);
     eax = (uintptr_t)t26;
     ecx = t27;
 E_101d06e7:;
-    edi = (uintptr_t)((uintptr_t *)eax);
+    edi = (uintptr_t)((struct o_101b72b0_2 *)eax);
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -636,7 +636,7 @@ E_101d06e7:;
     {
         {
             uint8_t a = (uint8_t)((uint32_t)eax);
-            uint8_t b = ((struct o_10004f10_v259 *)edi)->f_0_1;
+            uint8_t b = ((struct o_100179e0_v36 *)edi)->f_0_1;
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -676,7 +676,7 @@ E_101d0702:;
 E_101d0708:;
     *out_ebx = (uint16_t)arg2;
     *out_edx = (uint32_t)edx;
-    (YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, eax, loc_10), 0u);
+    (((uint32_t)YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, eax, loc_10)), 0u);
     t35 = (uint32_t)(*out_edx);
     edx = t35;
 E_101d0711:;
@@ -690,14 +690,14 @@ E_101d071d:;
     *out_ebx = (uint16_t)arg2;
     *out_eax = eax;
     *out_edx = (uint32_t)edx;
-    t38 = ((XI_AT(-16) YkJpeg_MakeHuff((struct o_101cf870_0 *)self, out_eax, out_edx)), (*out_eax));
+    t38 = (YkJpeg_MakeHuff((struct o_101cf870_0 *)self, out_eax, out_edx), (*out_eax));
     t39 = (*out_edx);
     eax = t38;
     edx = t39;
 E_101d0724:;
     *out_ebx = (uint16_t)arg2;
     *out_edx = edx;
-    (YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, (uintptr_t)(&g_1037e31c), 0xeu), 0u);
+    (((uint32_t)YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, (uintptr_t)(&g_1037e31c), 0xeu)), 0u);
     t40 = (*out_edx);
     edx = t40;
 E_101d0733:;

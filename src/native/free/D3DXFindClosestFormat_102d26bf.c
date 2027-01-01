@@ -6,9 +6,7 @@
 
 uint32_t D3DXFindClosestFormat(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -21,43 +19,42 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t zf;
+
     t1 = arg_0x4;
-    arg_0x4 = (uint32_t)(t1);
+    arg_0x4 = t1;
     eax = t1;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    ecx = (uint32_t)(uintptr_t)(self);
     edx = in_edx;
     ebx = 0xffffffffu;
     edi = 0x10345708u;
 L_102d271c: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) != 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, eax)) != 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+        eax = xi_ld32(XI_PTR(unsigned char *, eax));
         goto L_102d26d5;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
+    eax = xi_ld32(XI_PTR(unsigned char *, edi));
 L_102d2724: ;
     return eax;
 L_102d26d5: ;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = D3DXGetFormatInfo(eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = D3DXGetFormatInfo(eax, (*out_edx), out_edx);
     t3 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, t2) + (0)) == 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, t2)) == 0u)
     {
         ecx = eax;
         edx = t3;
         goto L_102d2715;
     }
     ecx = eax;
-    eax = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
+    eax = xi_ld32(XI_PTR(unsigned char *, t2));
     edx = t3;
     esi = t2;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 1u) goto L_102d26f0;
+    if (xi_ld32(XI_PTR(unsigned char *, esi + 4u)) != 1u) goto L_102d26f0;
     if (arg2 == 0u) goto L_102d2715;
 L_102d26f0: ;
-    if (xi_ld32(XI_PTR(unsigned char *, arg3) + (0)) == eax) goto L_102d2729;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = D3DXScoreFormat(XI_CAST(unsigned char *, arg3), esi, (uint32_t *)(uintptr_t)(out_edx));
+    if (xi_ld32(XI_PTR(unsigned char *, arg3)) == eax) goto L_102d2729;
+    t4 = D3DXScoreFormat(XI_CAST(unsigned char *, arg3), esi, out_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0xffffffffu)
@@ -74,23 +71,23 @@ L_102d26f0: ;
         {
             zf = eax == ebx;
             if (!zf) goto L_102d2711;
-            if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) >= xi_ld32(XI_PTR(unsigned char *, edi) + (8)))
+            if (xi_ld32(XI_PTR(unsigned char *, esi + 8u)) >= xi_ld32(XI_PTR(unsigned char *, edi + 8u)))
             {
-                ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
+                ecx = xi_ld32(XI_PTR(unsigned char *, esi + 8u));
                 goto L_102d2715;
             }
-            ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
+            ecx = xi_ld32(XI_PTR(unsigned char *, esi + 8u));
 L_102d2711: ;
             ebx = eax;
             edi = esi;
         }
     }
 L_102d2715: ;
-    arg_0x4 = (uint32_t)(arg_0x4 + 4u);
+    arg_0x4 = arg_0x4 + 4u;
     eax = arg_0x4;
     goto L_102d271c;
 L_102d2729: ;
-    eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
+    eax = xi_ld32(XI_PTR(unsigned char *, arg3));
     goto L_102d2724;
-    return eax;
+    return 0u;
 }

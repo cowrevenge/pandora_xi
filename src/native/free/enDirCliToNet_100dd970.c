@@ -12,20 +12,21 @@ extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *)
 #endif
 uint32_t enDirCliToNet(void *self, uintptr_t arg1, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    uint32_t reg_eax = 0u;
     double d4;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = enDirCli(arg1, 0u, arg1, pnx_st, pnx_top, 0u);
+    t1 = (uint32_t)enDirCli(arg1, 0u, xi_as_f32((uint32_t)arg1), pnx_st, pnx_top, pnx_fcw);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t3;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * ((double)g_1032a344)) * ((double)g_10331814)));
-    return ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
-    return 0u;
+    reg_eax = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    return reg_eax;
 }
 
 #undef free_ftol_10311c6c

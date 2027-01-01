@@ -9,7 +9,7 @@ uint32_t perror_fragment_wrapper_b_shared_step(struct o_1026db61_0 *arg1, uint32
     {
         if (((int32_t)arg2) < ((int32_t)arg1->f_4))
         {
-            eax = (arg2 * 0x10058u) + (uint32_t)arg1->f_0;
+            eax = (arg2 * 0x10058u) + arg1->f_0;
         }
         else
         {

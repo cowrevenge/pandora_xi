@@ -5,18 +5,13 @@
 
 void TargetMenu_wraps_GetSelectedActer(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = param_2;
-*out_edx = param_1;
+    uint32_t eax;
+    uint32_t t1;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = YkWindows_GetSelectedActer((*out_edx), (*out_edx), (*out_eax), &pnx_callee_ecx, out_edx);
-      if (iVar1 == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, iVar1) + (160))); return;
-/* COW_LIFTED END */
+    t1 = YkWindows_GetSelectedActer(0u, param_1, param_2, out_ecx, out_edx);
+    eax = t1;
+    if (eax != 0u) goto L_102034d6;
+    { *out_eax = eax; return; }
+L_102034d6: ;
+    { *out_eax = xi_ld32(XI_PTR(unsigned char *, eax + 0xa0u)); return; }
 }

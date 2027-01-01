@@ -10,7 +10,7 @@ uintptr_t sprite_composite_release(struct o_1011e2a0_0 *self, uintptr_t in_eax, 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    struct x_FsWordEntry *ecx;
+    struct o_10062e80_v20 *ecx;
     uintptr_t edx;
     uint32_t esi;
     uintptr_t t1;
@@ -33,7 +33,7 @@ L_1011e2ac:;
         ecx = self->f_20[(int32_t)esi];
         *out_eax = eax;
         *out_edx = edx;
-        t1 = (XI_AT(-12) Cell_ResolveTextureList((struct o_10120070_0 *)ecx, 0u, edx, esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t1 = (XI_AT(-12) Cell_ResolveTextureList((struct o_1011fb60_1 *)ecx, 0u, edx, esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;

@@ -1,51 +1,51 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102ed93a */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ed93a.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_get_soi_102ed93a.h"
 
-uintptr_t D3DX_get_soi(void *self, uintptr_t in_edx, struct o_102ed93a_2 *in_esi, uintptr_t *out_edx)
+uint32_t D3DX_get_soi(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t eax;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
     uint32_t ecx;
-    uintptr_t edx;
-    uintptr_t t1;
-    uintptr_t t2;
-    in_esi->f_0->f_14 = 0x65u;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_esi) + (0))) + (20), (uint32_t)(0x65u));
     *out_edx = in_edx;
-    XI_CALL_AT(0, (uintptr_t)in_esi->f_0->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_esi) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     t1 = (*out_edx);
-    if (((struct o_102ed93a_v25 *)in_esi->f_190)->f_50 != 0u)
+    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_esi) + (400))) + (80)) != 0u)
     {
         edx = t1;
-        in_esi->f_0->f_14 = 0x3cu;
-        XI_CALL_AT(-12, (uintptr_t)in_esi->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_esi) + (0))) + (20), (uint32_t)(0x3cu));
+        pnx_esp = pnx_sp0_src - 0xcu;
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_esi) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 1u, 1u);
     }
-    eax = (uintptr_t)(&in_esi->p_da);
+    eax = in_esi + 0xdau;
     ecx = 0x10u;
-L_102ed973:;
-    ((uint8_t *)eax)[-16] = (uint8_t)0u;
-    *((uint8_t *)eax) = (uint8_t)1u;
-    ((uint8_t *)eax)[16] = (uint8_t)5u;
+L_102ed973: ;
+    xi_st8(XI_PTR(unsigned char *, eax) + (-16), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)(1u));
+    xi_st8(XI_PTR(unsigned char *, eax) + (16), (uint8_t)(5u));
     if (ecx != 1u)
     {
-        eax = (uintptr_t)(((uint8_t *)eax) + (1));
+        eax = eax + 1u;
         ecx = ecx - 1u;
         goto L_102ed973;
     }
-    t2 = in_esi->f_190;
-    in_esi->f_fc = 0u;
-    in_esi->f_24 = 0u;
-    in_esi->f_108 = (uint8_t)0u;
-    in_esi->f_100 = (uint8_t)0u;
-    in_esi->f_101 = (uint8_t)0u;
-    in_esi->f_106 = (uint8_t)0u;
-    in_esi->f_107 = (uint8_t)0u;
-    in_esi->f_102 = (uint16_t)1u;
-    in_esi->f_104 = (uint16_t)1u;
-    ((struct o_102ed93a_v25 *)t2)->f_50 = (uint8_t)1u;
-    return ((uint32_t)t2 & 0xffffff00u) | 1u;
+    t2 = xi_ld32(XI_PTR(unsigned char *, in_esi) + (400));
+    xi_st32(XI_PTR(unsigned char *, in_esi) + (252), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, in_esi) + (36), (uint32_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, in_esi) + (264), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, in_esi) + (256), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, in_esi) + (257), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, in_esi) + (262), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, in_esi) + (263), (uint8_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, in_esi) + (258), (uint16_t)(1u));
+    xi_st16(XI_PTR(unsigned char *, in_esi) + (260), (uint16_t)(1u));
+    xi_st8(XI_PTR(unsigned char *, t2) + (80), (uint8_t)(1u));
+    return (t2 & 0xffffff00u) | 1u;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_get_soi(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) D3DX_get_soi((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_102ed93a_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

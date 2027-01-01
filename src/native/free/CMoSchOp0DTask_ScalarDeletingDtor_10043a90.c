@@ -1,24 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10043a90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10043a90 */
+#define XI_TYPED
 #include "CMoSchOp0DTask_ScalarDeletingDtor_10043a90.h"
 #include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "YmTask_ctor_alt_10043ab0.h"
 
-void CMoSchOp0DTask_ScalarDeletingDtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CMoSchOp0DTask_ScalarDeletingDtor(struct o_10043a90_0 *param_1, uintptr_t param_2, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (YmTask_ctor_alt(XI_CAST(unsigned char *, param_1), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
-      if ((param_2 & 1) != 0) {
-        *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), pnx_esp, in_esi, &pnx_callee_edx);
-      }
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uint32_t t2;
+    uintptr_t t3;
+    *out_edx = in_edx;
+    t1 = ((XI_AT(-8) YmTask_ctor_alt((struct o_10043ab0_0 *)param_1, (*out_edx), &pnx_callee_eax, out_edx)), pnx_callee_eax);
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if ((uint32_t)param_2 & 1u)
+    {
+        Mem_FreeBlockMergeNeighbours((*out_edx), (uintptr_t)param_1, out_edx);
+    }
+    *out_esi = in_esi;
+    {
+        *out_eax = (uintptr_t)param_1;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoSchOp0DTask_ScalarDeletingDtor(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) CMoSchOp0DTask_ScalarDeletingDtor((struct o_10043a90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

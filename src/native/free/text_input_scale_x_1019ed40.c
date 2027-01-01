@@ -9,13 +9,16 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void text_input_scale_x(struct o_1019ed10_0 *self, uint32_t arg1, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t text_input_scale_x(struct o_1019ed10_0 *self, uint32_t arg1, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d1;
+    uint32_t eax;
+    uint32_t t2;
     d1 = xi_fr(pnx_fcw, ((double)((int32_t)arg1)) * ((double)self->f_4c));
     xi_fpush(pnx_st, pnx_top, d1);
-    ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
-    return;
+    t2 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    eax = t2;
+    return eax;
 }
 
 #undef free_ftol_10311c6c

@@ -4,8 +4,7 @@
 
 uint32_t D3DX_color_quantize(uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax = 0u;
+    uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
@@ -23,9 +22,10 @@ uint32_t eax = 0u;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (420))) + (24));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (92));
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (100));
+
+    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x1a4u)) + 0x18u));
+    t2 = xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x5cu));
+    t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x64u));
     if ((int32_t)arg_0x10 <= 0)
     {
         eax = t3;
@@ -43,8 +43,8 @@ uint32_t eax = 0u;
         loc_c = edx;
 L_10307ef1: ;
         t4 = xi_ld32(XI_PTR(unsigned char *, arg2 + ecx - arg3));
-        t5 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        arg_0x10 = (uint32_t)(t5);
+        t5 = xi_ld32(XI_PTR(unsigned char *, ecx));
+        arg_0x10 = t5;
         if (esi == 0u)
         {
             edx = t4;
@@ -55,12 +55,12 @@ L_10307ef1: ;
             ebx = t5;
             loc_8 = esi;
 L_10307f00: ;
-            arg_0x4 = (uint32_t)(0u);
+            arg_0x4 = 0u;
             if ((int32_t)eax <= 0) goto L_10307f23;
             esi = 0u;
 L_10307f0a: ;
             t6 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + loc_10));
-            xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint32_t)(arg_0x4 + xi_ld8(XI_PTR(unsigned char *, xi_ld8(XI_PTR(unsigned char *, edx) + (0)) + t6))));
+            arg_0x4 = arg_0x4 + xi_ld8(XI_PTR(unsigned char *, xi_ld8(XI_PTR(unsigned char *, edx)) + t6));
             if ((int32_t)(esi + 1u) < (int32_t)loc_14)
             {
                 edx = edx + 1u;
@@ -71,10 +71,10 @@ L_10307f0a: ;
             edx = edx + 1u;
             ebx = t6;
 L_10307f23: ;
-            t7 = arg_0x4;
+            t7 = (uint8_t)arg_0x4;
             t8 = arg_0x10;
-            arg_0x10 = (uint32_t)(t8 + 1u);
-            xi_st8(XI_PTR(unsigned char *, t8) + (0), (uint8_t)((uint8_t)t7));
+            arg_0x10 = t8 + 1u;
+            xi_st8(XI_PTR(unsigned char *, t8), (uint8_t)((uint8_t)t7));
             if (loc_8 != 1u)
             {
                 ebx = (ebx & 0xffffff00u) | t7;
@@ -91,5 +91,5 @@ L_10307f23: ;
         }
     }
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }

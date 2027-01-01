@@ -4,10 +4,10 @@
 
 uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self, struct o_1026a230_2 *arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
     uint32_t af;
     uint32_t cf;
     uint32_t ecx;
@@ -30,10 +30,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a58c;
         case 2:
             ecx = in_ecx;
@@ -46,10 +46,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a59b;
         case 3:
             ecx = in_ecx;
@@ -62,10 +62,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a5a4;
         case 4:
             ecx = in_ecx;
@@ -78,10 +78,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a5b9;
         case 5:
             ecx = in_ecx;
@@ -94,10 +94,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a5c9;
         case 6:
             ecx = in_ecx;
@@ -110,10 +110,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a5d2;
         case 7:
             ecx = in_ecx;
@@ -126,10 +126,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a5e7;
         case 8:
             ecx = in_ecx;
@@ -142,10 +142,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a5f7;
         case 9:
             ecx = in_ecx;
@@ -158,10 +158,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a600;
         case 10:
             ecx = in_ecx;
@@ -174,10 +174,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a60a;
         case 11:
             ecx = in_ecx;
@@ -190,10 +190,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a613;
         case 12:
             ecx = in_ecx;
@@ -206,10 +206,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a617;
         case 13:
             ecx = in_ecx;
@@ -222,10 +222,10 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a623;
         case 14:
             ecx = in_ecx;
@@ -238,15 +238,14 @@ uint32_t CMediaType_MatchesPartial(uint32_t pnx_entry, struct o_1026a570_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1026a62a;
         default:
             break;
     }
-E_1026a570:;
     esi = (uintptr_t)arg1;
     edi = (uintptr_t)(&g_1034a118);
     ecx = 4u;
@@ -524,7 +523,6 @@ L_1026a62a:;
 E_1026a62a:;
     *out_edx = (uintptr_t)self;
     return 1u;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

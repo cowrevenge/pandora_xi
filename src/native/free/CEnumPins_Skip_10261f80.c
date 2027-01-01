@@ -6,13 +6,13 @@ uint32_t CEnumPins_Skip(uint32_t pnx_entry, struct o_10261f80_1 *arg1, uint32_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uint32_t eax;
     uint32_t edx;
-    struct o_10028cd0_v254 *t1;
+    struct o_10028cd0_v255 *t1;
     uintptr_t t2;
     uint32_t t3;
     switch (pnx_entry)
@@ -20,26 +20,26 @@ uint32_t CEnumPins_Skip(uint32_t pnx_entry, struct o_10261f80_1 *arg1, uint32_t 
         case 1:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10261f92;
         case 2:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10261f9b;
         case 3:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10261fab;
         case 4:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10261fb4;
         default:
             break;

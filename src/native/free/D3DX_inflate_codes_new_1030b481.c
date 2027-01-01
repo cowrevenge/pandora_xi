@@ -1,51 +1,70 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1030b481.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1030b481 */
+#define XI_TYPED
 #include "D3DX_inflate_codes_new_1030b481.h"
 
-void D3DX_inflate_codes_new(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
+void D3DX_inflate_codes_new(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_1030b481_3 *arg5, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_4;
+#endif
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    ;
+    struct o_103085d2_v1782 *t2;
+    uintptr_t t3;
+    uintptr_t t4;
     switch (pnx_entry)
     {
-    case 0x1030b498u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_1030b498;
-    case 0x1030b4b3u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_1030b4b3;
-    default: break;
+        case 1:
+            eax = (uintptr_t)((struct o_103085d2_v1782 *)(*out_eax));
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            goto E_1030b498;
+        case 2:
+            eax = (uintptr_t)((struct o_103085d2_v1782 *)(*out_eax));
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            goto E_1030b4b3;
+        default:
+            break;
     }
-E_1030b481:
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg5) + (40));
-    *out_eax = arg5;
+    t1 = arg5->f_28;
+    *out_eax = (uintptr_t)arg5;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg5) + (32))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1), 1u, 0x1cu));
+    t2 = (struct o_103085d2_v1782 *)((struct o_103085d2_v1782 *)(XI_CALL_AT(-4, (uintptr_t)arg5->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0x1cu)));
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    if (t2 == 0u)
+    if (t2 == 0)
     {
         edx = t4;
     }
     else
     {
-        eax = t2;
+        eax = (uintptr_t)t2;
         ecx = t3;
         edx = t4;
-E_1030b498:
-        xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0u));
-        xi_st8(XI_PTR(unsigned char *, eax) + (16), (uint8_t)((uint8_t)arg1));
-        xi_st8(XI_PTR(unsigned char *, eax) + (17), (uint8_t)((uint8_t)arg2));
-        xi_st32(XI_PTR(unsigned char *, eax) + (20), (uint32_t)(arg3));
-        xi_st32(XI_PTR(unsigned char *, eax) + (24), (uint32_t)(arg4));
+    E_1030b498:;
+        ((struct o_1030b481_v17 *)eax)->f_0 = 0u;
+        ((struct o_1030b481_v17 *)eax)->f_10_1 = (uint8_t)((uint8_t)arg1);
+        ((struct o_1030b481_v17 *)eax)->f_11_1 = (uint8_t)((uint8_t)arg2);
+        ((struct o_1030b481_v17 *)eax)->f_14 = arg3;
+        ((struct o_1030b481_v17 *)eax)->f_18 = arg4;
     }
-E_1030b4b3:
+E_1030b4b3:;
     *out_ebp = in_ebp;
     *out_edx = edx;
     return;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_inflate_codes_new(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) D3DX_inflate_codes_new(((a0) == 0x1030b498u ? 1u : (a0) == 0x1030b4b3u ? 2u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1030b481_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

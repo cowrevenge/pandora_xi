@@ -2,15 +2,19 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqimImage_in_file_sqimImage_a_shared_step_102924e0.h"
 
-void SqimImage_in_file_sqimImage_a_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx)
+uint32_t SqimImage_in_file_sqimImage_a_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
 
-    if (arg2 != 0u)
+    if (arg2 == 0u)
+    {
+        eax = in_eax;
+    }
+    else
     {
         eax = in_eax;
         ecx = 0u;
@@ -26,6 +30,7 @@ L_102924f0: ;
             edx = (edx & 0xffffff00u) | (uint8_t)(t2 >> 4u ^ t2 << 4u ^ t1);
             goto L_102924f0;
         }
+        eax = (eax & 0xffffff00u) | t1;
     }
-    return;
+    return eax;
 }

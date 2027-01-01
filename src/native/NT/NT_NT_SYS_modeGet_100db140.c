@@ -1,23 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100db140.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100db140 */
+#define XI_TYPED
 #include "NT_NT_SYS_modeGet_100db140.h"
 
-void NT_NT_SYS_modeGet(uint32_t *param_1, uint32_t *out_eax)
+void NT_NT_SYS_modeGet(struct o_100db140_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = 100;
-      if ((*(uint32_t *)((char *)(param_1) + 144u)) != 100) {
-    iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 140u)));
-        if (-1 < iVar1) {
-          *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(iVar1);
-;
-          *out_eax = (uint32_t)(iVar1); return;
-        }
-        iVar1 = 0x65;
-      }
-      *out_eax = (uint32_t)(iVar1); return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    if (param_1->f_90 == 0x64u)
+    {
+        eax = 0x64u;
+        goto L_100db162;
+    }
+    if (((int32_t)param_1->f_8c) < 0)
+    {
+        goto L_100db15d;
+    }
+    eax = param_1->f_8c;
+    param_1->f_14 = eax;
+    {
+        *out_eax = eax;
+        return;
+    }
+L_100db15d:;
+    eax = 0x65u;
+L_100db162:;
+    {
+        *out_eax = (uint32_t)eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NT_NT_SYS_modeGet(a0, a1) NT_NT_SYS_modeGet((struct o_100db140_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

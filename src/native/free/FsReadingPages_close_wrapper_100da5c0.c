@@ -23,7 +23,7 @@ void FsReadingPages_close_wrapper(uint32_t param_1, uintptr_t *out_eax, uintptr_
         *out_eax = 0;
         return;
     }
-    uVar1 = ((struct x_menu_conf1 *)FsReadingPages_close(-12, (uintptr_t)((struct o_10071d80_3 *)(*out_ecx)), param_1, 1));
+    uVar1 = ((struct x_menu_conf1 *)FsReadingPages_close(-12, (uintptr_t)((struct o_1007dd40_10 *)(*out_ecx)), param_1, 1));
     *out_eax = (uintptr_t)uVar1;
     return;
 }

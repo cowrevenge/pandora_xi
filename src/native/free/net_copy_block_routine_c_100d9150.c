@@ -6,13 +6,13 @@ uintptr_t net_copy_block_routine_c(uint32_t pnx_entry, void *self, struct o_100d
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -40,10 +40,10 @@ uintptr_t net_copy_block_routine_c(uint32_t pnx_entry, void *self, struct o_100d
             in_edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d9163;
         case 2:
             eax = (uint32_t)(*out_eax);
@@ -51,10 +51,10 @@ uintptr_t net_copy_block_routine_c(uint32_t pnx_entry, void *self, struct o_100d
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d9172;
         case 3:
             eax = (uint32_t)(*out_eax);
@@ -62,10 +62,10 @@ uintptr_t net_copy_block_routine_c(uint32_t pnx_entry, void *self, struct o_100d
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d917a;
         case 4:
             eax = (uint32_t)(*out_eax);
@@ -74,70 +74,70 @@ uintptr_t net_copy_block_routine_c(uint32_t pnx_entry, void *self, struct o_100d
             in_ebp = machine_ebp;
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d9188;
         case 5:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
-            in_ebp = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_ebp = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d91a4;
         case 6:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
-            in_ebp = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_ebp = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d91aa;
         case 7:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
-            in_ebp = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_ebp = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d91b1;
         case 8:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
-            in_ebp = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_ebp = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d91b7;
         case 9:
             eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
-            in_ebp = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_ebp = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d91bb;
         case 10:
             eax = (uint32_t)(*out_eax);
@@ -145,12 +145,12 @@ uintptr_t net_copy_block_routine_c(uint32_t pnx_entry, void *self, struct o_100d
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_ebp = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_ebp = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d91f1;
         case 11:
             eax = (uint32_t)(*out_eax);
@@ -158,12 +158,12 @@ uintptr_t net_copy_block_routine_c(uint32_t pnx_entry, void *self, struct o_100d
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_ebp = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_ebp = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d91fd;
         case 12:
             eax = (uint32_t)(*out_eax);
@@ -171,12 +171,12 @@ uintptr_t net_copy_block_routine_c(uint32_t pnx_entry, void *self, struct o_100d
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_ebp = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_ebp = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d9203;
         case 13:
             eax = (uint32_t)(*out_eax);
@@ -184,12 +184,12 @@ uintptr_t net_copy_block_routine_c(uint32_t pnx_entry, void *self, struct o_100d
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = machine_edi;
-            in_ebp = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_c;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_ebp = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_c.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d921e;
         case 14:
             eax = (uint32_t)(*out_eax);
@@ -198,10 +198,10 @@ uintptr_t net_copy_block_routine_c(uint32_t pnx_entry, void *self, struct o_100d
             in_ebp = machine_ebp;
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d9221;
         case 15:
             eax = (uint32_t)(*out_eax);
@@ -210,15 +210,14 @@ uintptr_t net_copy_block_routine_c(uint32_t pnx_entry, void *self, struct o_100d
             in_ebp = machine_ebp;
             esi = machine_esi;
             in_edi = machine_edi;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_100d922e;
         default:
             break;
     }
-E_100d9150:;
     if (arg1 == 0)
     {
         esi = 1u;
@@ -283,7 +282,7 @@ E_100d9150:;
                 ecx = 0x2au;
                 while (ecx)
                 {
-                    *((uint32_t *)edi) = *((uint32_t *)esi);
+                    ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
                     esi = (uint32_t)esi + (in_df ? (-4) : 4u);
                     edi = (uint32_t)edi + (in_df ? (-4) : 4u);
                     ecx--;
@@ -298,7 +297,7 @@ E_100d9150:;
                     t6 = arg1->f_1c;
                     *out_eax = (uint32_t)eax;
                     *out_edx = t6;
-                    t7 = XI_CALL_AT(-12, (uintptr_t)((uint32_t)eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)ecx, (uintptr_t)t6, (uintptr_t)(&arg1->f_47c), (uintptr_t)0xb8u);
+                    t7 = XI_CALL_AT(-12, (uintptr_t)((uint32_t)eax), 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)t6, (uintptr_t)(&arg1->f_47c), (uintptr_t)0xb8u);
                     t8 = (*out_ecx);
                     t9 = (uint32_t)(*out_edx);
                     eax = t7;
@@ -330,7 +329,6 @@ E_100d922e:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     return esi;
-    return eax;
 }
 
 #undef l_4

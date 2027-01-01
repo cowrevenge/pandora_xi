@@ -5,12 +5,12 @@
 
 uint32_t YkWndMapMenu_forward_indirect(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_eax = (uintptr_t)(*(&g_10662e98.f_9ec));
-    if ((*(&g_10662e98.f_9ec)) == 0)
+    *out_eax = (uintptr_t)g_10663884;
+    if (g_10663884 == 0)
     {
         return 0;
     }
-    return (YkWndMapMain_do_chat_get_channel_label_string_shared_step((struct o_1014b950_v46 *)((struct o_10024a70_8 *)(*out_ecx)), out_edx), 0u);
+    return (YkWndMapMain_do_chat_get_channel_label_string_shared_step((struct o_100aec70_v15 *)((struct o_10024a70_8 *)(*out_ecx)), out_edx), 0u);
     return 1;
     return 0;
     return 0u;

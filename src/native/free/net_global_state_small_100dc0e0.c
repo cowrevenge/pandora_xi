@@ -1,46 +1,66 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dc0e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100dc0e0 */
+#define XI_TYPED
 #include "net_global_state_small_100dc0e0.h"
-#include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t net_global_state_small(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
+#include "free_ftol_10311c6c_10311c6c.h"
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+uint32_t net_global_state_small(uint32_t pnx_entry, uintptr_t self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, struct o_100dc0e0_5 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-double d3;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_100013c0_t3 l_c;
+#endif
+    double d3;
     uint32_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
+    struct o_100dc0a0_v5 *t2;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
-    ;
     switch (pnx_entry)
     {
-    case 0x100dc108u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_100dc108;
-    default: break;
+        case 1:
+            eax = in_eax;
+            ecx = (*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            esi = (uintptr_t)machine_esi;
+            in_esi = l_c.f_0;
+            *out_esi = l_c.f_0;
+            goto E_100dc108;
+        default:
+            break;
     }
-E_100dc0e0:
-    t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10492e10u))) + (16));
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    t1 = g_10492e10->f_10;
+    *out_ecx = self;
     *out_edx = in_edx;
-    t2 = (XI_GLOBAL(uint32_t, 0x10492e10u));
-    d3 = xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t1, 0u) * (double)(XI_GLOBAL(float, 0x10331810u)));
+    t2 = g_10492e10;
+    d3 = xi_fr(pnx_fcw, ((double)((int64_t)cow_i64(t1, 0u))) * ((double)g_10331810));
     xi_fpush(pnx_st, pnx_top, d3);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t4 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     t5 = (*out_ecx);
-    t6 = (*out_edx);
+    t6 = (uint32_t)(*out_edx);
     eax = t4;
     ecx = t5;
     edx = t6;
-    esi = t2;
-E_100dc108:
+    esi = (uintptr_t)t2;
+E_100dc108:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return (eax & 0xffff0000u) | (uint16_t)(((ecx & 0xffff0000u) | (uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (12)) * 0x3cu)) - eax);
-    return eax;
+    return (eax & 0xffff0000u) | ((uint16_t)((((uint32_t)ecx & 0xffff0000u) | ((uint16_t)(((struct o_100dc0e0_v17 *)esi)->f_c_2 * 0x3cu))) - eax));
 }
+
+#undef free_ftol_10311c6c
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define net_global_state_small(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a6) net_global_state_small(((a0) == 0x100dc108u ? 1u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_100dc0e0_5 *)(uintptr_t)(a5), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

@@ -5,12 +5,12 @@
 
 void CheckPartyType(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_ecx = ((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0;
+    *out_ecx = g_106643a8;
     uintptr_t iVar1;
-    if (((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0 != 0)
+    if (g_106643a8 != 0)
     {
         iVar1 = (YkPartyListBase_GetPartyInfo(out_eax), (*out_eax));
-        if ((((struct o_102053a0_v1 *)iVar1)->f_4 != 0) && (((struct o_102053a0_v1 *)iVar1)->f_13_1 == '\x01'))
+        if ((((struct o_102053a0_v1 *)iVar1)->a_4[0] != 0) && (((struct o_102053a0_v1 *)iVar1)->f_13 == '\x01'))
         {
             *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
             return;

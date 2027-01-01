@@ -31,14 +31,21 @@ uint32_t sqArrayAddAfter(uint32_t pnx_entry, void *self, struct o_102a3c50_2 *ar
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_1c;
+    struct o_10010020_4 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -50,7 +57,7 @@ uint32_t sqArrayAddAfter(uint32_t pnx_entry, void *self, struct o_102a3c50_2 *ar
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     switch (pnx_entry)
     {
         case 1:
@@ -58,80 +65,82 @@ uint32_t sqArrayAddAfter(uint32_t pnx_entry, void *self, struct o_102a3c50_2 *ar
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a3c62;
         case 2:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a3c6c;
         case 3:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a3c80;
         case 4:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a3c8b;
         case 5:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a3c95;
         case 6:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102a3ca4;
         default:
             break;
     }
-E_102a3c50:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqArrayAddAfter_shared_step((struct o_102a3b00_0 *)arg1, arg2, out_eax, out_ecx), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t1 = (sqArrayAddAfter_shared_step((struct o_102a3b00_0 *)arg1, arg2, &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
+    }
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     eax = t1;
@@ -149,7 +158,11 @@ E_102a3c6c:;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t4 = sq_debug_printf(-28, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_14.f_0 = (uintptr_t)(&g_103bd72c);
+        l_10.f_0 = 0x15cu;
+        t4 = sq_debug_printf(-28, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -158,7 +171,10 @@ E_102a3c6c:;
 E_102a3c80:;
     *out_ebx = (uintptr_t)arg1;
     *out_edx = edx;
-    sq_debug_printf(-36, (uintptr_t)(&g_103bd828), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bd828));
+    {
+        l_1c.f_0 = arg2;
+        sq_debug_printf(-36, (uintptr_t)(&g_103bd828), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bd828));
+    }
     t7 = (*out_edx);
     edx = t7;
 E_102a3c8b:;
@@ -170,20 +186,25 @@ E_102a3c8b:;
 L_102a3c95:;
 E_102a3c95:;
     *out_edx = (uint32_t)edx;
-    (sqArrayInsert(-28, (uintptr_t)arg1, esi + 1u, arg3, out_eax, out_ecx, out_edx), 0u);
-    t8 = (uint32_t)(*out_edx);
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        (sqArrayInsert(-28, (uintptr_t)arg1, esi + 1u, arg3, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
+    t8 = (*out_edx);
     edx = t8;
 E_102a3ca4:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     return esi + 1u;
-    return (uint32_t)eax;
 }
 
 #undef sq_debug_printf
 #undef sqArrayInsert
+#undef l_10
+#undef l_14
+#undef l_1c
 #undef l_4
 #undef l_8
 #undef l_c

@@ -6,8 +6,8 @@
 void forward_to_CTkDrawMessageWindow_dtor_stub(struct o_10161c10_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
-    param_1->a_0[0].f_0 = (uintptr_t)c_10335470;
-    CTkDrawMessageWindow_dtor((struct o_1000d3d0_0 *)((struct x_menu_album *)(*out_ecx)), in_eax, &pnx_callee_ecx, out_edx);
+    param_1->f_0 = (uintptr_t)c_10335470;
+    CTkDrawMessageWindow_dtor((struct o_1012ac00_0 *)(*out_ecx), in_eax, &pnx_callee_ecx, out_edx);
     return;
     return;
 }

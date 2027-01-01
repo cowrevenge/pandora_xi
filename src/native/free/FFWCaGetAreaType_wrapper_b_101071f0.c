@@ -13,7 +13,7 @@ void FFWCaGetAreaType_wrapper_b(uint32_t param_1, uint32_t param_2, uint32_t par
 {
     *out_eax = param_2;
     *out_ecx = param_3;
-    (FFWCaGetAreaType((uint32_t)(*out_ecx), 3u, (uint32_t)(*out_eax), (uintptr_t)(&g_10364950), out_eax), (uint32_t)(*out_eax));
+    (FFWCaGetAreaType((uint32_t)(*out_ecx), 3u, (uint32_t)(*out_eax), (uintptr_t)(&g_10364950), out_eax), (*out_eax));
     return;
 }
 

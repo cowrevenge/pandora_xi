@@ -7,12 +7,12 @@ void SqQuatMul_NegateInPlace(struct o_1027b080_0 *arg1)
     double d1;
     double d2;
     double d3;
-    d1 = (double)arg1->f_0_4;
-    arg1->f_0_4 = (float)((float)(-d1));
-    d2 = (double)arg1->f_4_4;
-    arg1->f_4_4 = (float)((float)(-d2));
-    d3 = (double)arg1->f_8_4;
-    arg1->f_8_4 = (float)((float)(-d3));
+    d1 = (double)arg1->f_0;
+    arg1->f_0 = (float)((float)(-d1));
+    d2 = (double)arg1->f_4;
+    arg1->f_4 = (float)((float)(-d2));
+    d3 = (double)arg1->f_8;
+    arg1->f_8 = (float)((float)(-d3));
     return;
 }
 

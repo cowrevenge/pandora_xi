@@ -1,23 +1,24 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a80d0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a80d0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "lockstyle_resend_on_zone_101a80d0.h"
 #include "config_get_value_10193850.h"
 #include "send_0x053_lockstyle_b_100e5520.h"
 
-void lockstyle_resend_on_zone(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void lockstyle_resend_on_zone(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t ecx;
-    uintptr_t edx;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t ecx;
+    uint32_t edx;
     uint32_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    *out_ecx = (uintptr_t)self;
+    uint32_t t2;
+    uint32_t t3;
+
+    *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (config_get_value(0xbfu, &pnx_callee_eax, out_ecx, out_edx), 0u);
-    t2 = (uintptr_t)((void *)(*out_ecx));
+    { pnx_callee_eax = in_eax; t1 = (config_get_value(0xbfu, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (((uint8_t)t1) == 0u)
+    if ((uint8_t)t1 == 0u)
     {
         ecx = t2;
         edx = t3;
@@ -25,12 +26,9 @@ void lockstyle_resend_on_zone(void *self, uint32_t in_eax, uint32_t in_edx, uint
     }
     ecx = t2;
     edx = t3;
-    send_0x053_lockstyle_b(((void *)(*out_ecx)), 1u, 0u, edx, &pnx_callee_eax, out_ecx, out_edx);
+    send_0x053_lockstyle_b(XI_CAST(unsigned char *, (*out_ecx)), 1u, 0u, (*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, out_edx);
     return;
-L_101a80ee:;
-    send_0x053_lockstyle_b(((void *)(*out_ecx)), 0u, 0u, edx, &pnx_callee_eax, out_ecx, out_edx);
+L_101a80ee: ;
+    send_0x053_lockstyle_b(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, (*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, out_edx);
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define lockstyle_resend_on_zone(a0, a1, a2, a3, a4, a5) lockstyle_resend_on_zone((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -37,16 +37,16 @@ L_10233083:;
         goto L_102330a3;
     }
 L_10233096:;
-    if (((int8_t)((struct o_10004f10_v366 *)edx)[1].f_0) >= 0)
+    if (((int8_t)((struct o_10004f10_v370 *)edx)[1].f_0) >= 0)
     {
-        eax = (eax & 0xffffff00u) | ((struct o_10004f10_v366 *)edx)[1].f_0;
-        pf = PARITY(((struct o_10004f10_v366 *)edx)[1].f_0);
-        zf = ((struct o_10004f10_v366 *)edx)[1].f_0 == 0u;
-        sf = ((int8_t)((struct o_10004f10_v366 *)edx)[1].f_0) < 0;
-        edx = (uintptr_t)((((struct o_10004f10_v366 *)edx) + (1)));
+        eax = (eax & 0xffffff00u) | ((struct o_10004f10_v370 *)edx)[1].f_0;
+        pf = PARITY(((struct o_10004f10_v370 *)edx)[1].f_0);
+        zf = ((struct o_10004f10_v370 *)edx)[1].f_0 == 0u;
+        sf = ((int8_t)((struct o_10004f10_v370 *)edx)[1].f_0) < 0;
+        edx = (uintptr_t)((((struct o_10004f10_v370 *)edx) + (1)));
         goto L_10233083;
     }
-    eax = (eax & 0xffffff00u) | ((struct o_10004f10_v366 *)edx)[1].f_0;
+    eax = (eax & 0xffffff00u) | ((struct o_10004f10_v370 *)edx)[1].f_0;
 L_1023309e:;
     return eax & 0xffffff00u;
 L_102330a3:;

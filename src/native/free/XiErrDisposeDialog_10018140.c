@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10018140 */
 #define XI_TYPED
 #include "XiErrDisposeDialog_10018140.h"
+#include "CIwOkMenu_SetErrorString_1023c160.h"
 
 /* not converted yet: StringPageDestroyAll */
 #ifdef XI_JUDGE32
@@ -14,18 +15,6 @@
 extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
 #endif
-/* not converted yet: CIwOkMenu_SetErrorString */
-#ifdef XI_JUDGE32
-#include "CIwOkMenu_SetErrorString_1023c160.h"
-#ifdef XI_STACK
-#define CIwOkMenu_SetErrorString(sp, a0, a1, a2, a4, a5) (CIwOkMenu_SetErrorString)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define CIwOkMenu_SetErrorString(sp, a0, a1, a2, a4, a5) (CIwOkMenu_SetErrorString)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void CIwOkMenu_SetErrorString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CIwOkMenu_SetErrorString(sp, ...) (CIwOkMenu_SetErrorString)(__VA_ARGS__)
-#endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -38,28 +27,30 @@ extern void CIwOkMenu_SetErrorString(uintptr_t, uintptr_t, uintptr_t, uintptr_t 
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-void XiErrDisposeDialog(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void XiErrDisposeDialog(uint32_t pnx_entry, uintptr_t arg1, uint32_t in_ebp, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_40c (*(uintptr_t *)(uintptr_t)(xi_my + (-1036)))
-#define l_408 (*(uintptr_t *)(uintptr_t)(xi_my + (-1032)))
-#define l_404 (*(uintptr_t *)(uintptr_t)(xi_my + (-1028)))
-#define l_400 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-1024)))
+#define l_40c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1036)))
+#define l_408 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1032)))
+#define l_404 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1028)))
+#define l_400 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1024)))
+#define l_3fc (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1020)))
 #else
-    uintptr_t l_40c;
-    uintptr_t l_408;
-    uintptr_t l_404;
-    struct x_YmMcb l_400;
+    struct o_10010020_4 l_40c;
+    struct o_10010020_4 l_408;
+    struct o_10010020_4 l_404;
+    struct o_100013c0_t3 l_400;
+    struct o_100013c0_t3 l_3fc;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -69,29 +60,34 @@ void XiErrDisposeDialog(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_ebp, ui
     {
         case 1:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10017e40_v229 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017e40_21 *)(*out_ecx));
             edx = (*out_edx);
             goto E_1001816f;
         case 2:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10017e40_v229 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017e40_21 *)(*out_ecx));
             edx = (*out_edx);
             goto E_10018179;
         default:
             break;
     }
-E_10018140:;
-    l_404 = arg1;
-    l_408 = 1u;
-    l_40c = 7u;
+    l_404.f_0 = arg1;
+    l_408.f_0 = 1u;
+    l_40c.f_0 = 7u;
     *out_eax = arg1;
     *out_edx = in_edx;
-    t1 = StringPageDestroyAll(-1028, 0u, 1u, 0u, 7u, 1u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t1 = StringPageDestroyAll(-1040, (uintptr_t)((struct o_10017e40_21 *)(*out_ecx)), 1u, (*out_edx), 7u, 1u, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_edx);
-    l_408 = t1;
-    l_40c = (uintptr_t)(&l_400);
+    l_408.f_0 = t1;
+    l_40c.f_0 = (uintptr_t)(&l_400);
     *out_edx = t2;
-    t3 = ((uint32_t)fn_10312031(-1040, 0x0u, (uintptr_t)((struct o_10017e40_v229 *)(*out_ecx)), (uintptr_t)(&l_400), t1, in_ebp, edx, in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_400), t1));
+    {
+        l_404.f_0 = arg1;
+        l_400.f_0 = l_400.f_0;
+        l_3fc.f_0 = l_3fc.f_0;
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t3 = ((uint32_t)fn_10312031(-1040, 0x0u, (*out_ecx), (uintptr_t)(&l_400), t1, reg_ebp, (*out_edx), reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_400), t1));
+    }
     t4 = (*out_edx);
     if (g_10668ff8 == 0)
     {
@@ -102,9 +98,9 @@ E_10018140:;
         eax = t3;
         ecx = g_10668ff8;
     E_1001816f:;
-        l_404 = (uintptr_t)(&l_400);
+        l_404.f_0 = (uintptr_t)(&l_400);
         *out_edx = (uintptr_t)(&l_400);
-        (CIwOkMenu_SetErrorString(-1032, (uintptr_t)((struct o_10017e40_v229 *)ecx), (uintptr_t)(&l_400), edx, out_ecx, out_edx), 0u);
+        CIwOkMenu_SetErrorString((struct o_1023c160_0 *)((struct o_10017e40_21 *)ecx), (uintptr_t)(&l_400), (*out_edx), out_ecx, out_edx);
         t5 = (*out_edx);
         edx = t5;
     }
@@ -114,12 +110,12 @@ E_10018179:;
 }
 
 #undef StringPageDestroyAll
-#undef CIwOkMenu_SetErrorString
 #undef fn_10312031
+#undef l_3fc
 #undef l_400
 #undef l_404
 #undef l_408
 #undef l_40c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiErrDisposeDialog(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) XiErrDisposeDialog(((a0) == 0x1001816fu ? 1u : (a0) == 0x10018179u ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define XiErrDisposeDialog(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) XiErrDisposeDialog(((a0) == 0x1001816fu ? 1u : (a0) == 0x10018179u ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

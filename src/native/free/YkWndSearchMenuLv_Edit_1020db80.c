@@ -2,12 +2,13 @@
 #define XI_TYPED
 #include "YkWndSearchMenuLv_Edit_1020db80.h"
 
-void YkWndSearchMenuLv_Edit(struct o_1020db80_0 *self, uint32_t arg1, uintptr_t in_edx)
+uint32_t YkWndSearchMenuLv_Edit(struct o_1020db80_0 *self, uint32_t arg1, uintptr_t in_edx, uint32_t in_eax)
 {
     uint32_t eax;
     uint32_t edx;
     if (self->f_14 == 0u)
     {
+        eax = (in_eax & 0xffffff00u) | self->f_14;
         goto L_1020dbd8;
     }
     if (((int32_t)(((uint32_t)((int16_t)arg1)) + ((uint32_t)((int16_t)self->a_18[(int32_t)((uint32_t)((int8_t)self->f_16))])))) >= 1)
@@ -33,7 +34,7 @@ void YkWndSearchMenuLv_Edit(struct o_1020db80_0 *self, uint32_t arg1, uintptr_t 
         self->a_18[1] = (uint16_t)((uint16_t)eax);
     }
     self->a_18[0] = (uint16_t)((uint16_t)eax);
-    return;
+    return eax;
 L_1020dbc8:;
     if (((int32_t)eax) < ((int16_t)self->a_18[0]))
     {
@@ -41,8 +42,8 @@ L_1020dbc8:;
     }
     self->a_18[1] = (uint16_t)((uint16_t)eax);
 L_1020dbd8:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchMenuLv_Edit(a0, a1, a2) YkWndSearchMenuLv_Edit((struct o_1020db80_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2))
+#define YkWndSearchMenuLv_Edit(a0, a1, a2, a3) YkWndSearchMenuLv_Edit((struct o_1020db80_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3))

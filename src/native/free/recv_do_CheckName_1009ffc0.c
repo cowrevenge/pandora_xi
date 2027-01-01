@@ -1,42 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009ffc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1009ffc0 */
+#define XI_TYPED
 #include "recv_do_CheckName_1009ffc0.h"
 #include "XiAtelBuff_CheckName_1008b270.h"
 #include "XiEvent_StepTimedMessage_shared_step_10087df0.h"
 
-uint32_t recv_do_CheckName(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t recv_do_CheckName(uintptr_t arg1, struct x_menu_conf1 *arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = in_eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    XI_ENTER
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     eax = in_eax;
     edx = in_edx;
-    esi = 0x10480af0u;
-L_1009ffd0: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != 0u)
+    esi = (uintptr_t)(&g_10480af0);
+L_1009ffd0:;
+    if ((*((uintptr_t *)esi)) != 0)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-        if (!(xi_ld32(XI_PTR(unsigned char *, ecx) + (288)) >> 9u & 1u))
+        ecx = *((uintptr_t *)esi);
+        if (!(((uint32_t)((struct o_10014390_v863 *)ecx)->f_120 >> 9u) & 1u))
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (288)) >> 9u;
+            eax = (uint32_t)((struct o_10014390_v863 *)ecx)->f_120 >> 9u;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (288)) >> 9u;
-            if ((xi_ld32(XI_PTR(unsigned char *, ecx) + (120)) & 0xff000000u) == 0u)
+            eax = (uint32_t)((struct o_10014390_v863 *)ecx)->f_120 >> 9u;
+            if (((uint32_t)((struct o_10014390_v863 *)ecx)->f_78 & 0xff000000u) == 0u)
             {
                 *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t1 = XiAtelBuff_CheckName(XI_CAST(unsigned char *, ecx), arg1, 0u, 0u, 0u, eax, 0u, 0u, edx, esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
+                t1 = (XI_AT(-24) XiAtelBuff_CheckName((struct o_1008b270_0 *)ecx, arg1, 0u, 0u, 0u, reg_eax, reg_ebp, reg_edi, (*out_edx), reg_esi, out_edx));
                 t2 = (*out_edx);
-                if (t1 == 0u)
+                if (t1 == 0)
                 {
                     eax = t1;
                     edx = t2;
@@ -46,8 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     eax = t1;
                     edx = t2;
                     *out_edx = edx;
-                    pnx_esp = pnx_sp0_src - 0xcu;
-                    t3 = (XiEvent_StepTimedMessage_shared_step(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), arg2, eax), 0u);
+                    t3 = XiEvent_StepTimedMessage_shared_step((struct o_10087df0_0 *)(*((uintptr_t *)esi)), arg2, eax);
                     t4 = (*out_edx);
                     eax = t3;
                     edx = t4;
@@ -55,11 +56,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             }
         }
     }
-    if ((int32_t)(esi + 4u) < (int32_t)0x10482ef0u)
+    if ((uintptr_t)(((uintptr_t *)esi) + (1)) < (uintptr_t)(&g_10482ef0))
     {
-        esi = esi + 4u;
+        esi = (uintptr_t)(((uintptr_t *)esi) + (1));
         goto L_1009ffd0;
     }
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_do_CheckName(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) recv_do_CheckName((uintptr_t)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))))

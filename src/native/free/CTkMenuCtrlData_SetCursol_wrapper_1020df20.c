@@ -14,38 +14,49 @@
 extern uintptr_t CTkMenuCtrlData_SetCursol(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_SetCursol(sp, ...) (CTkMenuCtrlData_SetCursol)(__VA_ARGS__)
 #endif
-void CTkMenuCtrlData_SetCursol_wrapper(struct o_1020df20_0 *self, uint32_t arg1, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_edx)
+uintptr_t CTkMenuCtrlData_SetCursol_wrapper(struct o_1020df20_0 *self, uint32_t arg1, uintptr_t in_df, uint32_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
     uintptr_t t1;
     uintptr_t t2;
+    uintptr_t t3;
     if (((uint8_t)arg1) == 0u)
     {
         goto L_1020df2f;
     }
     if (((uint8_t)arg1) != 1u)
     {
+        eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
         goto L_1020df54;
     }
 L_1020df2f:;
-    t1 = (uintptr_t)self->f_8;
+    t1 = self->f_8;
     self->f_16 = (uint8_t)((uint8_t)arg1);
     t2 = ((in_eax & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)arg1)))) + 1u;
     self->f_14 = (uint8_t)1u;
-    CTkMenuCtrlData_SetCursol(-16, 0x0u, t1, t2, 0u, in_df, t2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, t2, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-    self->f_8->f_61 = (uint8_t)0u;
-    self->f_8->f_62 = (uint8_t)0u;
+    t3 = CTkMenuCtrlData_SetCursol(-16, 0x0u, t1, 0u, 0u, in_df, t2, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, reg_edi, reg_esi, t2, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    eax = t3;
+    ((struct o_101443a0_v2 *)self->f_8)->f_61 = (uint8_t)0u;
+    ((struct o_101443a0_v2 *)self->f_8)->f_62 = (uint8_t)0u;
 L_1020df54:;
-    return;
+    reg_esi = in_esi;
+    return eax;
 }
 
 #undef CTkMenuCtrlData_SetCursol
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_SetCursol_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a13) CTkMenuCtrlData_SetCursol_wrapper((struct o_1020df20_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14)))
+#define CTkMenuCtrlData_SetCursol_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a13) CTkMenuCtrlData_SetCursol_wrapper((struct o_1020df20_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14))))

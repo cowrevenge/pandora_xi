@@ -2,19 +2,19 @@
 #define XI_TYPED
 #include "CApp_CopyTextToClipboard_10001cc0.h"
 
-uintptr_t CApp_CopyTextToClipboard(uint32_t pnx_entry, struct o_10001cc0_1 *self, struct x_menu_conf1 *arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10001cc0_1 *machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CApp_CopyTextToClipboard(uint32_t pnx_entry, struct o_100013c0_v172 *self, struct x_menu_conf1 *arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_100013c0_v172 *machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uint32_t af;
     uint32_t cf;
@@ -65,14 +65,14 @@ uintptr_t CApp_CopyTextToClipboard(uint32_t pnx_entry, struct o_10001cc0_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001ce1;
         case 2:
             eax = (uint32_t)(*out_eax);
@@ -87,14 +87,14 @@ uintptr_t CApp_CopyTextToClipboard(uint32_t pnx_entry, struct o_10001cc0_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001cea;
         case 3:
             eax = (uint32_t)(*out_eax);
@@ -109,14 +109,14 @@ uintptr_t CApp_CopyTextToClipboard(uint32_t pnx_entry, struct o_10001cc0_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001cf2;
         case 4:
             eax = (uint32_t)(*out_eax);
@@ -131,14 +131,14 @@ uintptr_t CApp_CopyTextToClipboard(uint32_t pnx_entry, struct o_10001cc0_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001cf9;
         case 5:
             eax = (uint32_t)(*out_eax);
@@ -152,14 +152,14 @@ uintptr_t CApp_CopyTextToClipboard(uint32_t pnx_entry, struct o_10001cc0_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001d03;
         case 6:
             eax = (uint32_t)(*out_eax);
@@ -173,14 +173,14 @@ uintptr_t CApp_CopyTextToClipboard(uint32_t pnx_entry, struct o_10001cc0_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001d09;
         case 7:
             eax = (uint32_t)(*out_eax);
@@ -194,14 +194,14 @@ uintptr_t CApp_CopyTextToClipboard(uint32_t pnx_entry, struct o_10001cc0_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001d12;
         case 8:
             eax = (uint32_t)(*out_eax);
@@ -215,14 +215,14 @@ uintptr_t CApp_CopyTextToClipboard(uint32_t pnx_entry, struct o_10001cc0_1 *self
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_10;
-            in_esi = l_c;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10001d18;
         default:
             break;
@@ -348,4 +348,4 @@ E_10001d18:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CApp_CopyTextToClipboard(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) ((uint32_t)(uintptr_t)(XI_SP(a18) CApp_CopyTextToClipboard(((a0) == 0x10001ce1u ? 1u : (a0) == 0x10001ceau ? 2u : (a0) == 0x10001cf2u ? 3u : (a0) == 0x10001cf9u ? 4u : (a0) == 0x10001d03u ? 5u : (a0) == 0x10001d09u ? 6u : (a0) == 0x10001d12u ? 7u : (a0) == 0x10001d18u ? 8u : 0u), (struct o_10001cc0_1 *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (struct o_10001cc0_1 *)(uintptr_t)(a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25))))
+#define CApp_CopyTextToClipboard(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) ((uint32_t)(uintptr_t)(XI_SP(a18) CApp_CopyTextToClipboard(((a0) == 0x10001ce1u ? 1u : (a0) == 0x10001ceau ? 2u : (a0) == 0x10001cf2u ? 3u : (a0) == 0x10001cf9u ? 4u : (a0) == 0x10001d03u ? 5u : (a0) == 0x10001d09u ? 6u : (a0) == 0x10001d12u ? 7u : (a0) == 0x10001d18u ? 8u : 0u), (struct o_100013c0_v172 *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (struct o_100013c0_v172 *)(uintptr_t)(a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25))))

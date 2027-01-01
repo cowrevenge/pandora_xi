@@ -12,12 +12,12 @@
 
 uint32_t XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet(uint32_t pnx_entry, uint32_t arg4, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -57,7 +57,6 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     uint32_t zf;
-    ;
     switch (pnx_entry)
     {
     case 0x1008f514u: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); in_ebx = machine_ebx; ebp = machine_ebp; esi = machine_esi; edi = machine_edi; zf = in_zf; in_edi = xi_ld32(pnx_sp0 + (-28)); in_esi = xi_ld32(pnx_sp0 + (-24)); in_ebp = xi_ld32(pnx_sp0 + (-20)); *out_ebp = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-28)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1008f514;
@@ -114,13 +113,13 @@ uint32_t eax;
     case 0x1008f710u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); ebx = machine_ebx; ebp = machine_ebp; esi = machine_esi; edi = machine_edi; zf = in_zf; in_edi = xi_ld32(pnx_sp0 + (-28)); in_esi = xi_ld32(pnx_sp0 + (-24)); in_ebp = xi_ld32(pnx_sp0 + (-20)); in_ebx = xi_ld32(pnx_sp0 + (-16)); loc_c = xi_ld32(pnx_sp0 + (-12)); loc_8 = xi_ld32(pnx_sp0 + (-8)); loc_4 = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-20)); *out_ebx = xi_ld32(pnx_sp0 + (-16)); *out_edi = xi_ld32(pnx_sp0 + (-28)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1008f710;
     default: break;
     }
-E_1008f500:
+
     if ((XI_GLOBAL(uint32_t, 0x106643a8u)) == 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x106643a8u));
         goto L_1008f710;
     }
-E_1008f514:
+    E_1008f514: ;
     t1 = arg_0xc;
     if (arg_0x4 == 0u)
     {
@@ -128,7 +127,7 @@ E_1008f514:
         ebp = arg_0x4;
         loc_4 = t1 & 0xfu;
         loc_c = (xi_ld32(pnx_sp0 + (-12)) & 0xffffffu) | (t1 >> 7u & 1u) << 0x18u;
-E_1008f53b:
+    E_1008f53b: ;
         loc_8 = 0u;
     }
     else
@@ -136,15 +135,14 @@ E_1008f53b:
         ebp = arg_0x4;
         loc_4 = t1 & 0xfu;
         loc_c = (xi_ld32(pnx_sp0 + (-12)) & 0xffffffu) | (t1 >> 7u & 1u) << 0x18u;
-E_1008f532:
-        t2 = xi_ld32(XI_PTR(unsigned char *, ebp) + (120));
+    E_1008f532: ;
+        t2 = xi_ld32(XI_PTR(unsigned char *, ebp + 0x78u));
         eax = t2;
         loc_8 = t2;
     }
-E_1008f543:
+    E_1008f543: ;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t3 = (XiAtelBuff_ObjectDeleteSub_step_config_flag_get_shared_step(XI_CAST(uint32_t *, arg2), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+    { pnx_callee_eax = (*out_eax); t3 = (XiAtelBuff_ObjectDeleteSub_step_config_flag_get_shared_step(XI_CAST(uint32_t *, arg2), &pnx_callee_eax, in_edx), pnx_callee_eax); }
     t4 = (*out_edx);
     if (arg4 == 0u)
     {
@@ -156,16 +154,15 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     eax = t3;
     edx = t4;
     edi = t3;
-E_1008f55a:
+    E_1008f55a: ;
     if (arg4 == arg2)
     {
         ecx = arg4;
         goto L_1008f573;
     }
-E_1008f55e:
+    E_1008f55e: ;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t5 = (XiAtelBuff_ObjectDeleteSub_step_config_flag_get_shared_step(XI_CAST(uint32_t *, arg4), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+    { pnx_callee_eax = (*out_eax); t5 = (XiAtelBuff_ObjectDeleteSub_step_config_flag_get_shared_step(XI_CAST(uint32_t *, arg4), &pnx_callee_eax, edx), pnx_callee_eax); }
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;
@@ -173,36 +170,34 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     edx = t7;
     zf = t5 == arg2;
 L_1008f56d: ;
-E_1008f56d:
+    E_1008f56d: ;
     if (!zf) goto L_1008f710;
 L_1008f573: ;
-E_1008f573:
+    E_1008f573: ;
     ebx = (in_ebx & 0xffffff00u) | 1u;
 L_1008f575: ;
-E_1008f575:
-    arg_0xc = (uint32_t)(0u);
-    arg_0x4 = (uint32_t)(0u);
+    E_1008f575: ;
+    arg_0xc = (arg_0xc & ~(0xffu << 0)) | ((uint32_t)(uint8_t)(0u) << 0);
+    arg_0x4 = (arg_0x4 & ~(0xffu << 0)) | ((uint32_t)(uint8_t)(0u) << 0);
     if ((uint8_t)ebx == 0u) goto L_1008f58b;
-E_1008f583:
+    E_1008f583: ;
     if (edi == 0u)
     {
         esi = arg2;
     }
     else
     {
-E_1008f587:
+    E_1008f587: ;
         esi = edi;
     }
 L_1008f5cf: ;
-E_1008f5cf:
+    E_1008f5cf: ;
     *out_edx = edx;
-    t20 = xi_ld32(XI_PTR(unsigned char *, esi) + (120));
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t21 = YkCommon_ActorPairTest1FF(esi, eax, (pnx_esp - 0x10u));
+    t20 = xi_ld32(XI_PTR(unsigned char *, esi + 0x78u));
+    { xi_st32(pnx_sp0 + (-28), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-24), (uint32_t)(in_esi)); t21 = YkCommon_ActorPairTest1FF(esi, eax, (pnx_sp0_src - 0x24u)); }
     t22 = (*out_edx);
     *out_edx = t22;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t23 = XiAtelBuff_is_dead_status(XI_CAST(unsigned char *, esi), edx, (uint32_t *)(uintptr_t)(out_edx));
+    t23 = XiAtelBuff_is_dead_status(XI_CAST(unsigned char *, esi), (*out_edx), out_edx);
     t24 = (*out_edx);
     if (loc_4 - 2u > 7u)
     {
@@ -214,7 +209,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     edx = t24;
     ebx = (ebx & 0xffffff00u) | (uint8_t)t21;
     edi = t20;
-E_1008f5f4:
+    E_1008f5f4: ;
     switch (ecx)
     {
     case 0: goto L_1008f5fb;
@@ -225,28 +220,27 @@ E_1008f5f4:
     case 6: goto L_1008f6d7;
     case 5: goto L_1008f6fc;
     case 2: goto L_1008f710;
-    default: XI_TRAP(0x08f5f4u, "switch");
+    default: XI_TRAP(0u, "switch");
     }
     return 0;
 L_1008f567: ;
-E_1008f567:
+    E_1008f567: ;
     if (edi == 0u)
     {
         ecx = arg4;
         ebx = in_ebx & 0xffffff00u;
         goto L_1008f575;
     }
-E_1008f56b:
+    E_1008f56b: ;
     ecx = arg4;
     zf = edi == ebp;
     goto L_1008f56d;
 L_1008f58b: ;
-E_1008f58b:
+    E_1008f58b: ;
     *out_esi = arg2;
     *out_eax = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t8 = (CTkTarget_OnDrawPrimitive_shared_step_a(XI_CAST(uint32_t *, arg2), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+    { pnx_callee_eax = (*out_eax); t8 = (CTkTarget_OnDrawPrimitive_shared_step_a(XI_CAST(uint32_t *, arg2), &pnx_callee_eax, (*out_esi)), pnx_callee_eax); }
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 == 0u)
@@ -260,17 +254,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     ecx = t9;
     edx = t10;
     edi = t8;
-E_1008f598:
+    E_1008f598: ;
     if (loc_c >> 0x18u != 0u)
     {
         eax = (eax & 0xffffff00u) | loc_c >> 0x18u;
         goto L_1008f710;
     }
     eax = (eax & 0xffffff00u) | loc_c >> 0x18u;
-E_1008f5a4:
+    E_1008f5a4: ;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     t11 = menu_fulllog_fn_101cc4f0();
     t12 = (*out_ecx);
     t13 = (*out_edx);
@@ -286,17 +279,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
         eax = t11;
         ecx = t12;
         edx = t13;
-E_1008f5ad:
-        arg_0xc = (uint32_t)(1u);
+    E_1008f5ad: ;
+        arg_0xc = (arg_0xc & ~(0xffu << 0)) | ((uint32_t)(uint8_t)(1u) << 0);
         esi = edi;
     }
     goto L_1008f5cf;
 L_1008f5b6: ;
-E_1008f5b6:
+    E_1008f5b6: ;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t14 = (CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(eax, out_ecx, out_edx);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (t14 == 0u)
@@ -310,12 +302,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     {
         eax = t14;
         edx = t16;
-E_1008f5bf:
+    E_1008f5bf: ;
         *out_esi = arg2;
         *out_eax = eax;
         *out_edx = edx;
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t17 = (CTkTarget_OnDrawPrimitive_shared_step_a(XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+        { pnx_callee_eax = (*out_eax); t17 = (CTkTarget_OnDrawPrimitive_shared_step_a(XI_CAST(uint32_t *, eax), &pnx_callee_eax, (*out_esi)), pnx_callee_eax); }
         t18 = (*out_ecx);
         t19 = (*out_edx);
         if (t17 != arg2)
@@ -330,153 +321,148 @@ E_1008f5bf:
             eax = t17;
             ecx = t18;
             edx = t19;
-E_1008f5ca:
-            arg_0x4 = (uint32_t)(1u);
+    E_1008f5ca: ;
+            arg_0x4 = (arg_0x4 & ~(0xffu << 0)) | ((uint32_t)(uint8_t)(1u) << 0);
             esi = arg2;
         }
     }
     goto L_1008f5cf;
 L_1008f5fb: ;
-E_1008f5fb:
+    E_1008f5fb: ;
     if ((uint8_t)eax != 0u) goto L_1008f710;
-E_1008f603:
+    E_1008f603: ;
     if ((uint8_t)ebx != 0u) goto L_1008f710;
-E_1008f60b:
-    if (arg_0xc != 0u)
+    E_1008f60b: ;
+    if ((uint8_t)arg_0xc != 0u)
     {
-        eax = (eax & 0xffffff00u) | arg_0xc;
+        eax = (eax & 0xffffff00u) | (uint8_t)arg_0xc;
         goto L_1008f710;
     }
-    eax = (eax & 0xffffff00u) | arg_0xc;
-E_1008f617:
+    eax = (eax & 0xffffff00u) | (uint8_t)arg_0xc;
+    E_1008f617: ;
     *out_ebx = ebx;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t29 = XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_inner_step(0u, edi, loc_8, eax, ebx, ecx, edx, esi, eax, ebx, (pnx_esp - 0xcu), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t29 = XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_inner_step(0u, edi, loc_8, (*out_eax), (*out_ebx), (*out_ecx), (*out_edx), (*out_esi), (*out_eax), (*out_ebx), (pnx_sp0_src - 0x28u), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     eax = t29;
 L_1008f697: ;
-E_1008f697:
+    E_1008f697: ;
     if ((uint8_t)eax == 0u) goto L_1008f710;
-E_1008f69b:
+    E_1008f69b: ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     return (eax & 0xffffff00u) | 1u;
 L_1008f62a: ;
-E_1008f62a:
+    E_1008f62a: ;
     if ((uint8_t)eax != 0u) goto L_1008f710;
-E_1008f632:
+    E_1008f632: ;
     if ((uint8_t)ebx != 0u) goto L_1008f710;
-E_1008f63a:
-    eax = (eax & 0xffffff00u) | arg_0xc;
-    zf = arg_0xc == 0u;
+    E_1008f63a: ;
+    eax = (eax & 0xffffff00u) | (uint8_t)arg_0xc;
+    zf = (uint8_t)arg_0xc == 0u;
 L_1008f681: ;
-E_1008f681:
+    E_1008f681: ;
     if (!zf) goto L_1008f710;
-E_1008f687:
+    E_1008f687: ;
     *out_ebx = ebx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t28 = YkPartyListBase_IsParty(edi, 0u, 1u, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t28 = YkPartyListBase_IsParty(edi, 0u, 1u, eax, (pnx_sp0_src - 0x2cu), out_edx);
     eax = t28;
     goto L_1008f697;
 L_1008f642: ;
-E_1008f642:
+    E_1008f642: ;
     if ((uint8_t)eax != 0u) goto L_1008f710;
-E_1008f64a:
+    E_1008f64a: ;
     if ((uint8_t)ebx != 0u) goto L_1008f710;
-E_1008f652:
+    E_1008f652: ;
     *out_ebx = ebx;
     *out_eax = loc_8;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t27 = XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_inner_step(0u, edi, loc_8, eax, ebx, ecx, edx, esi, eax, ebx, (pnx_esp - 0xcu), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t27 = XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_inner_step(0u, edi, loc_8, (*out_eax), (*out_ebx), (*out_ecx), (*out_edx), (*out_esi), (*out_eax), (*out_ebx), (pnx_sp0_src - 0x28u), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     if ((uint8_t)t27 == 0u)
     {
         eax = t27;
         goto L_1008f710;
     }
     eax = t27;
-E_1008f66b:
+    E_1008f66b: ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     return (eax & 0xffffff00u) | 1u;
 L_1008f677: ;
-E_1008f677:
+    E_1008f677: ;
     if ((uint8_t)eax != 0u) goto L_1008f710;
-E_1008f67f:
+    E_1008f67f: ;
     zf = (uint8_t)ebx == 0u;
     goto L_1008f681;
 L_1008f6a7: ;
-E_1008f6a7:
+    E_1008f6a7: ;
     if ((uint8_t)eax != 0u) goto L_1008f710;
-E_1008f6ab:
+    E_1008f6ab: ;
     if ((uint8_t)ebx != 0u) goto L_1008f710;
-E_1008f6af:
-    if (arg_0xc == 0u)
+    E_1008f6af: ;
+    if ((uint8_t)arg_0xc == 0u)
     {
-        eax = (eax & 0xffffff00u) | arg_0xc;
+        eax = (eax & 0xffffff00u) | (uint8_t)arg_0xc;
         goto L_1008f6c3;
     }
-    eax = (eax & 0xffffff00u) | arg_0xc;
-E_1008f6b7:
+    eax = (eax & 0xffffff00u) | (uint8_t)arg_0xc;
+    E_1008f6b7: ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     return (eax & 0xffffff00u) | 1u;
 L_1008f6c3: ;
-E_1008f6c3:
-    if (arg_0x4 == 0u)
+    E_1008f6c3: ;
+    if ((uint8_t)arg_0x4 == 0u)
     {
-        eax = (eax & 0xffffff00u) | arg_0x4;
+        eax = (eax & 0xffffff00u) | (uint8_t)arg_0x4;
         goto L_1008f710;
     }
-    eax = (eax & 0xffffff00u) | arg_0x4;
-E_1008f6cb:
+    eax = (eax & 0xffffff00u) | (uint8_t)arg_0x4;
+    E_1008f6cb: ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     return (eax & 0xffffff00u) | 1u;
 L_1008f6d7: ;
-E_1008f6d7:
+    E_1008f6d7: ;
     if ((uint8_t)ebx != 0u) goto L_1008f710;
-E_1008f6db:
+    E_1008f6db: ;
     *out_ebx = ebx;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t26 = XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_inner_step(0u, edi, loc_8, eax, ebx, ecx, edx, esi, eax, ebx, (pnx_esp - 0xcu), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t26 = XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_inner_step(0u, edi, loc_8, (*out_eax), (*out_ebx), (*out_ecx), (*out_edx), (*out_esi), (*out_eax), (*out_ebx), (pnx_sp0_src - 0x28u), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     if ((uint8_t)t26 == 0u)
     {
         eax = t26;
         goto L_1008f710;
     }
     eax = t26;
-E_1008f6f0:
+    E_1008f6f0: ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     return (eax & 0xffffff00u) | 1u;
 L_1008f6fc: ;
-E_1008f6fc:
+    E_1008f6fc: ;
     if ((uint8_t)eax != 0u) goto L_1008f710;
-E_1008f700:
+    E_1008f700: ;
     if ((uint8_t)ebx == 0u) goto L_1008f710;
-E_1008f704:
+    E_1008f704: ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     return (eax & 0xffffff00u) | 1u;
 L_1008f710: ;
-E_1008f710:
+    E_1008f710: ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     return eax & 0xffffff00u;
-    return eax;
 }

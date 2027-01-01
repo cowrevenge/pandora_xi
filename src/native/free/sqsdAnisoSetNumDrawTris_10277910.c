@@ -17,6 +17,14 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 void sqsdAnisoSetNumDrawTris(void *self, struct o_102778e0_0 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_c;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
@@ -32,10 +40,16 @@ void sqsdAnisoSetNumDrawTris(void *self, struct o_102778e0_0 *arg1, uintptr_t ar
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_c.f_0 = (uintptr_t)(&g_103b37b4);
+        t1 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    sq_debug_printf(-28, (uintptr_t)(&g_103b3758), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b3758));
+    {
+        l_14.f_0 = arg2;
+        sq_debug_printf(-28, (uintptr_t)(&g_103b3758), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b3758));
+    }
     esi = 1u;
 L_10277962:;
 L_10277965:;
@@ -51,15 +65,24 @@ L_1027793c:;
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t4 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_c.f_0 = (uintptr_t)(&g_103b37b4);
+        t4 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    sq_debug_printf(-28, (uintptr_t)(&g_103b36f8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b36f8));
+    {
+        l_14.f_0 = arg2;
+        sq_debug_printf(-28, (uintptr_t)(&g_103b36f8), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b36f8));
+    }
     esi = 4u;
     goto L_10277962;
+    return;
 }
 
 #undef sq_debug_printf
+#undef l_14
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqsdAnisoSetNumDrawTris(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) sqsdAnisoSetNumDrawTris((void *)(uintptr_t)(a0), (struct o_102778e0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

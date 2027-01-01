@@ -4,7 +4,7 @@
 
 uint32_t MenuPanels_RotateBytesByBitCount(struct o_1021e870_0 *arg1, uint32_t arg2)
 {
-    uint32_t eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -62,9 +62,9 @@ L_1021e975:;
         case 4:
             goto L_1021e9c2;
         default:
-            XI_TRAP(0x21e989u, "switch");
+            XI_TRAP(0u, "switch");
     }
-    return eax;
+    return 0;
 L_1021e990:;
     eax = (eax & 0xffffff00u) | (arg1->a_0[(int32_t)ecx] >> 7u);
     edx = (edx & 0xffffff00u) | ((uint8_t)(arg1->a_0[(int32_t)ecx] * 2u));
@@ -95,6 +95,7 @@ L_1021e9c2:;
     eax = (eax & 0xffffff00u) | (arg1->a_0[(int32_t)ecx] >> 5u);
     edx = (edx & 0xffffff00u) | ((uint8_t)(arg1->a_0[(int32_t)ecx] << 3u));
     goto L_1021e9cd;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

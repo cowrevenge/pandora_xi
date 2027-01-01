@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "TargetMenu_get_member_indirect_10154f10.h"
 
-void TargetMenu_get_member_indirect(struct o_100030c0_v14 *param_1, uintptr_t *out_eax)
+void TargetMenu_get_member_indirect(struct o_100030c0_v5 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_8;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_get_member_indirect(a0, a1) TargetMenu_get_member_indirect((struct o_100030c0_v14 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define TargetMenu_get_member_indirect(a0, a1) TargetMenu_get_member_indirect((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

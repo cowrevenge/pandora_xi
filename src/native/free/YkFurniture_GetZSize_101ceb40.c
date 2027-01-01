@@ -9,12 +9,12 @@ void YkFurniture_GetZSize(struct o_101ceaf0_0 *param_1, uintptr_t *out_eax)
         case 0:
             ;
         case 2:
-            *out_eax = (uint32_t)((uint32_t)param_1->f_f0->f_5_1);
+            *out_eax = (uint32_t)((uint32_t)param_1->f_f0->f_5);
             return;
         case 1:
             ;
         case 3:
-            *out_eax = (uint32_t)((uint32_t)param_1->f_f0->f_4_1);
+            *out_eax = (uint32_t)((uint32_t)param_1->f_f0->f_4);
             return;
         default:
             *out_eax = (uintptr_t)param_1;

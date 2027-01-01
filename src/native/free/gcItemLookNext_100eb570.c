@@ -1,38 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eb570.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100eb570 */
+#define XI_TYPED
 #include "gcItemLookNext_100eb570.h"
 
-uint32_t gcItemLookNext()
+struct o_100c2d00_1 *gcItemLookNext(void)
 {
-uint32_t eax;
+    struct o_100eb570_v2 *eax;
     uint32_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
-
-    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (103172)) == 0u) goto L_100eb5b6;
-    eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (103172));
-    edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    if (xi_ld32(XI_PTR(unsigned char *, edx) + (103168)) >= 0x51u) goto L_100eb5ac;
-    ecx = xi_ld32(XI_PTR(unsigned char *, edx) + (103168));
-L_100eb58b: ;
-    if (xi_ld16(XI_PTR(unsigned char *, eax) + (0)) != 0u) goto L_100eb5b9;
-    xi_st32(XI_PTR(unsigned char *, edx) + (103168), (uint32_t)(ecx + 1u));
-    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (103168)) < 0x51u)
+    if (((struct o_10014220_v6 *)g_104dfd98)->f_19304 == 0)
     {
-        eax = eax + 0x2cu;
-        ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (103168));
-        edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        goto L_100eb5b6;
+    }
+    eax = ((struct o_10014220_v6 *)g_104dfd98)->f_19304;
+    edx = g_104dfd98;
+    if (((struct o_10014220_v6 *)edx)->f_19300 >= 0x51u)
+    {
+        goto L_100eb5ac;
+    }
+    ecx = ((struct o_10014220_v6 *)edx)->f_19300;
+L_100eb58b:;
+    if (eax->f_0 != 0u)
+    {
+        goto L_100eb5b9;
+    }
+    ((struct o_100eb570_v3 *)edx)->f_19300 = (uint32_t)(ecx + 1u);
+    if (((struct o_10014220_v6 *)g_104dfd98)->f_19300 < 0x51u)
+    {
+        eax = (eax + (1));
+        ecx = ((struct o_10014220_v6 *)g_104dfd98)->f_19300;
+        edx = g_104dfd98;
         goto L_100eb58b;
     }
-    edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-L_100eb5ac: ;
-    xi_st32(XI_PTR(unsigned char *, edx) + (103172), (uint32_t)(0u));
-L_100eb5b6: ;
-    return 0u;
-L_100eb5b9: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, edx) + (103168)) + 1u;
-    xi_st32(XI_PTR(unsigned char *, edx) + (103168), (uint32_t)(t1));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (103172), (uint32_t)(eax + 0x2cu));
-    return eax;
-    return eax;
+    edx = g_104dfd98;
+L_100eb5ac:;
+    ((struct o_100eb570_v6 *)edx)->f_19304 = 0u;
+L_100eb5b6:;
+    return 0;
+L_100eb5b9:;
+    t1 = ((struct o_100eb570_v3 *)edx)->f_19300 + 1u;
+    ((struct o_100eb570_v3 *)edx)->f_19300 = t1;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_19304 = (eax + (1));
+    return (struct o_100c2d00_1 *)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcItemLookNext() ((uint32_t)(uintptr_t)gcItemLookNext())

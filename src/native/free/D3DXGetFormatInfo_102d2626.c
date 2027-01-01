@@ -4,7 +4,7 @@
 
 uint32_t D3DXGetFormatInfo(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
 
@@ -16,7 +16,7 @@ uint32_t eax;
     eax = 0x10345730u;
     ecx = (XI_GLOBAL(uint32_t, 0x103cc408u));
 L_102d2635: ;
-    if (arg1 == xi_ld32(XI_PTR(unsigned char *, eax) + (0)))
+    if (arg1 == xi_ld32(XI_PTR(unsigned char *, eax)))
     {
         edx = arg1;
         goto L_102d2649;
@@ -31,6 +31,5 @@ L_102d2644: ;
     eax = 0x10345708u;
 L_102d2649: ;
     *out_edx = edx;
-    return eax;
     return eax;
 }

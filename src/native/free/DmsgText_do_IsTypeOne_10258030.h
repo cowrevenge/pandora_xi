@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t DmsgText_do_IsTypeOne(void *self, struct x_menu_conf1 *arg1, uintptr_t *out_ecx, uintptr_t *out_edx);
+uint32_t DmsgText_do_IsTypeOne(void *self, struct o_10154bf0_v69 *arg1, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DmsgText_do_IsTypeOne(a0, a1, a2, a3, a4) DmsgText_do_IsTypeOne((void *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define DmsgText_do_IsTypeOne(a0, a1, a2, a3, a4) DmsgText_do_IsTypeOne((void *)(uintptr_t)(a0), (struct o_10154bf0_v69 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
 #endif

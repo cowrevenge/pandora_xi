@@ -8,13 +8,13 @@ void D3DX_jinit_huff_decoder(void *self, struct o_10304461_1 *arg1, uint32_t in_
     uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t *t1;
+    struct o_100013c0_t3 *t1;
     struct o_10304461_v7 *t2;
     uint32_t t3;
     *out_eax = (uintptr_t)arg1->f_4;
     *out_edx = in_edx;
     t1 = arg1->f_4;
-    t2 = (struct o_10304461_v7 *)((struct o_10304461_v7 *)(XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)1u, (uintptr_t)0x58u)));
+    t2 = (struct o_10304461_v7 *)((struct o_10304461_v7 *)(XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)1u, (uintptr_t)0x58u)));
     t3 = (uint32_t)(*out_edx);
     arg1->f_194 = (uintptr_t)t2;
     t2->f_0 = (uintptr_t)c_10304332;

@@ -57,12 +57,12 @@ E_1018c947:;
     }
     eax = (uintptr_t)((struct o_1018c940_v19 *)ecx)->f_4;
 E_1018c94e:;
-    if ((*((struct o_n17868 **)eax)) == 0)
+    if ((*((struct o_n18338 **)eax)) == 0)
     {
         edx = in_edx;
         goto L_1018c975;
     }
-    eax = (uintptr_t)(*((struct o_n17868 **)eax));
+    eax = (uintptr_t)(*((struct o_n18338 **)eax));
 E_1018c954:;
     if (!((((struct o_1018c940_v25 *)eax)->f_120 >> 9u) & 1u))
     {
@@ -70,7 +70,7 @@ E_1018c954:;
         goto L_1018c975;
     }
 E_1018c962:;
-    if (((struct o_1018c940_v27 *)eax)->f_78 != ((struct o_10063b80_v95 *)ecx)->f_8)
+    if (((struct o_1018c940_v27 *)eax)->f_78 != ((struct o_10063b80_v94 *)ecx)->f_8)
     {
         edx = ((struct o_1018c940_v27 *)eax)->f_78;
         goto L_1018c975;

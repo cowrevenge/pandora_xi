@@ -8,7 +8,7 @@ void static_init_DmsgText_Clear_stub(uintptr_t *out_eax, uintptr_t *out_ecx, uin
 {
     XI_ENTER
     *out_eax = (DmsgText_Clear_on_static_object((uint32_t)(*out_eax), out_edx), 0u);
-    (XI_AT(0) atexit_with_file_buffer_release_data_on_static_object((uint32_t)(*out_ecx), (uint32_t)(*out_eax), out_edx));
+    (XI_AT(0) atexit_with_file_buffer_release_data_on_static_object((*out_ecx), (uint32_t)(*out_eax), out_edx));
     return;
     return;
 }

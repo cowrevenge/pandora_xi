@@ -71,22 +71,22 @@ L_10109e84:;
     {
         goto L_10109ead;
     }
-    if (((struct o_1002c800_v10 *)eax) == 0)
+    if (((struct o_100720b0_v34 *)eax) == 0)
     {
         goto L_10109e9f;
     }
-    t2 = ((struct o_1002c800_v10 *)eax)->f_4;
+    t2 = ((struct o_100720b0_v34 *)eax)->f_4;
     XI_CALL_AT(-4, (uintptr_t)arg1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
     return (uintptr_t)self;
 L_10109e9f:;
     XI_CALL_AT(-4, (uintptr_t)arg1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0u);
     return (uintptr_t)self;
 L_10109ead:;
-    if (((struct o_1002c800_v10 *)eax) == 0)
+    if (((struct o_100720b0_v34 *)eax) == 0)
     {
         goto L_10109ec3;
     }
-    t3 = ((struct o_1002c800_v10 *)eax)->f_4;
+    t3 = ((struct o_100720b0_v34 *)eax)->f_4;
     ((XI_AT(-12) GNString_Decorder((uintptr_t)arg1, (struct o_10067bf0_v13 *)t3, t3, 0u, edx, &pnx_callee_ecx, out_edx)), 0u);
     return (uintptr_t)self;
 L_10109ec3:;

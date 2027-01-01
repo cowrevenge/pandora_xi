@@ -6,9 +6,9 @@ uintptr_t CEnumMediaTypes_ctor(uint32_t pnx_entry, struct o_10262020_1 *self, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t t1;
     uint32_t t2;
@@ -17,30 +17,29 @@ uintptr_t CEnumMediaTypes_ctor(uint32_t pnx_entry, struct o_10262020_1 *self, ui
     {
         case 1:
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1026204f;
         case 2:
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10262060;
         default:
             break;
     }
-E_10262020:;
-    self->f_8 = (struct o_1000c050_v3 **)arg1;
+    self->f_8 = (struct o_1000c050_v5 **)arg1;
     self->f_4 = 0u;
     self->f_10 = 1u;
     self->f_0 = (uintptr_t)c_10340780;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_10262020_2 *)arg1)->f_c->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10262020_2 *)arg1)->f_c, (uintptr_t)(arg1 + 0xcu));
+    XI_CALL_AT(-4, (uintptr_t)((struct o_10262020_2 *)arg1)->f_c->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10262020_2 *)arg1)->f_c, (uintptr_t)0u, 1u, (uintptr_t)(arg1 + 0xcu));
     if (arg2 != 0)
     {
         goto L_10262060;
     }
 E_1026204f:;
     *out_eax = (uintptr_t)arg2;
-    t1 = XI_CALL_AT(-4, (uintptr_t)(*self->f_8)->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self->f_8);
+    t1 = XI_CALL_AT(-4, (uintptr_t)(*self->f_8)->f_10, 0x12u, (uintptr_t)0u, (uintptr_t)self->f_8, (uintptr_t)0u, 0u);
     self->f_c = t1;
     *out_esi = in_esi;
     return (uintptr_t)self;
@@ -52,7 +51,6 @@ E_10262060:;
     self->f_c = t3;
     *out_esi = in_esi;
     return (uintptr_t)self;
-    return 0u;
 }
 
 #undef l_4

@@ -1,32 +1,72 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10167950.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10167950 */
+#define XI_TYPED
 #include "ZoneMap_ReleaseBuffers_10167950.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void ZoneMap_ReleaseBuffers(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void ZoneMap_ReleaseBuffers(struct o_10167950_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (20)) != 0) {
-        *out_eax = (YmFreeMem_prefixed(XI_CAST(unsigned char *, param_1), (*out_eax), (pnx_sp0_src - 0x10u), (*out_eax)), 0u);
-      }
-      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)) != 0) {
-        *out_eax = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)), (pnx_sp0_src - 0x10u), (uint32_t)(uintptr_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)))), 0u);
-      }
-      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) != 0) {
-        *out_eax = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), (pnx_sp0_src - 0x10u), (uint32_t)(uintptr_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)))), 0u);
-      }
-      puVar2 = (uint32_t)(param_1 + 8);
-      for (iVar1 = 0x1b; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      return;
-/* COW_LIFTED END */
+    uint32_t reg_edi = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    struct o_10167950_0 *t1;
+    uintptr_t t2;
+    void *t3;
+    uintptr_t t4;
+    if (param_1->f_14 == 0)
+    {
+        ecx = (uintptr_t)param_1;
+        edx = in_edx;
+    }
+    else
+    {
+        eax = param_1->f_14;
+        *out_ecx = (uintptr_t)param_1;
+        *out_edx = in_edx;
+        YmFreeMem_prefixed((void *)((struct o_10167950_0 *)(*out_ecx)), (*out_edx), eax);
+        t1 = ((struct o_10167950_0 *)(*out_ecx));
+        t2 = (*out_edx);
+        ecx = (uintptr_t)t1;
+        edx = t2;
+    }
+    if (param_1->f_1c != 0)
+    {
+        eax = param_1->f_1c;
+        *out_ecx = (uintptr_t)((void *)ecx);
+        *out_edx = edx;
+        YmFreeMem_prefixed(((void *)(*out_ecx)), (*out_edx), eax);
+        t3 = ((void *)(*out_ecx));
+        t4 = (*out_edx);
+        ecx = (uintptr_t)t3;
+        edx = t4;
+    }
+    if (param_1->f_24 != 0)
+    {
+        eax = param_1->f_24;
+        YmFreeMem_prefixed(((void *)(*out_ecx)), (*out_edx), eax);
+    }
+    edi = (uintptr_t)(&param_1->a_0[2]);
+    eax = 0u;
+    ecx = 0x1bu;
+    while ((uint32_t)ecx)
+    {
+        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ZoneMap_ReleaseBuffers(a0, a1, a2, a3, a4, a5) ZoneMap_ReleaseBuffers((struct o_10167950_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

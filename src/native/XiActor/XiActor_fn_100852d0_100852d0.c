@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "XiActor_fn_100852d0_100852d0.h"
 
-uintptr_t XiActor_fn_100852d0(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, struct o_100852d0_4 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t XiActor_fn_100852d0(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_100852d0_4 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t edx;
@@ -22,15 +22,15 @@ uintptr_t XiActor_fn_100852d0(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in
             eax = (*out_eax);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100852db;
         case 2:
             eax = (*out_eax);
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_100852ec;
         default:
             break;
@@ -66,4 +66,4 @@ E_100852ec:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_fn_100852d0(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) XiActor_fn_100852d0(((a0) == 0x100852dbu ? 1u : (a0) == 0x100852ecu ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_100852d0_4 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define XiActor_fn_100852d0(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) XiActor_fn_100852d0(((a0) == 0x100852dbu ? 1u : (a0) == 0x100852ecu ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_100852d0_4 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

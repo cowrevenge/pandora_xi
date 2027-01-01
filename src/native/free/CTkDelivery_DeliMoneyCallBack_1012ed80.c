@@ -36,10 +36,10 @@ uintptr_t CTkDelivery_DeliMoneyCallBack(uint32_t arg1, uint32_t in_edx, uintptr_
     }
 L_1012eda5:;
     t4 = g_10578198;
-    ((struct o_100964f0_v67 *)t4)->f_1b4 = (uint16_t)9u;
+    ((struct o_100964f0_v74 *)t4)->f_1b4 = (uint16_t)9u;
     eax = t4;
 L_1012edb3:;
-    t5 = (uintptr_t)((struct o_100964f0_v67 *)g_10578198)->f_8;
+    t5 = (uintptr_t)((struct o_100964f0_v74 *)g_10578198)->f_8;
     *out_eax = eax;
     t6 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t5, 0u, t5, out_edx);
     t7 = (*out_edx);

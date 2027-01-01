@@ -6,14 +6,14 @@ uint32_t CEnumMediaTypes_Reset(uint32_t pnx_entry, struct o_10262450_1 *arg1, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uint32_t edx;
-    struct o_1000c050_v3 **t1;
-    struct o_1000c050_v3 *t2;
+    struct o_1000c050_v5 **t1;
+    struct o_1000c050_v5 *t2;
     uintptr_t t3;
     uint32_t t4;
     switch (pnx_entry)
@@ -21,19 +21,18 @@ uint32_t CEnumMediaTypes_Reset(uint32_t pnx_entry, struct o_10262450_1 *arg1, ui
         case 1:
             eax = (uint32_t)(*out_eax);
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10262464;
         default:
             break;
     }
-E_10262450:;
     t1 = arg1->f_8;
     arg1->f_4 = 0u;
     *out_eax = (uintptr_t)(*t1);
     *out_edx = in_edx;
     t2 = *t1;
-    t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
+    t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_10, 0x12u, (uintptr_t)0u, (uintptr_t)t1, (uintptr_t)0u, 0u);
     t4 = (uint32_t)(*out_edx);
     eax = t3;
     edx = t4;
@@ -42,7 +41,6 @@ E_10262464:;
     *out_esi = in_esi;
     *out_edx = edx;
     return 0u;
-    return (uint32_t)eax;
 }
 
 #undef l_4

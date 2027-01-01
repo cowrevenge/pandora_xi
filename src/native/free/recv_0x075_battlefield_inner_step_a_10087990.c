@@ -9,6 +9,7 @@ void recv_0x075_battlefield_inner_step_a(uint32_t arg4, uint32_t arg5, uint32_t 
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_esi = 0u;
     uintptr_t eax;
     struct o_10087990_v7 *ecx;
     uint32_t edx;
@@ -18,7 +19,7 @@ void recv_0x075_battlefield_inner_step_a(uint32_t arg4, uint32_t arg5, uint32_t 
     g_10480814 = arg3;
     g_10480818 = arg4;
     g_1048081c = arg5;
-    ((struct o_10480825 *)((unsigned char *)&g_10480824.f_0_4 + 1))->f_0_1 = (uint8_t)((uint8_t)arg1);
+    *((uint8_t *)((unsigned char *)&g_10480824.f_0_4 + 1)) = (uint8_t)((uint8_t)arg1);
     *out_edx = arg5;
     t1 = ((struct o_10087990_v7 *)menu_fulllog_fn_101cc4f0());
     t2 = (uint32_t)(*out_edx);
@@ -36,11 +37,13 @@ void recv_0x075_battlefield_inner_step_a(uint32_t arg4, uint32_t arg5, uint32_t 
     *out_edx = edx;
     XiActor_clear_flag_indirect((struct o_1009adb0_0 *)ecx);
     return;
-    return;
 L_100879d6:;
     *out_edx = edx;
-    (XI_AT(0) Acter_ReleaseTenSlots_wrapper((struct o_1009adb0_0 *)ecx, eax, out_ecx, out_edx, &pnx_callee_esi));
-    return;
+    {
+        *out_edx = edx;
+        pnx_callee_esi = reg_esi;
+        (XI_AT(0) Acter_ReleaseTenSlots_wrapper((struct o_1009adb0_0 *)ecx, eax, out_ecx, out_edx, &pnx_callee_esi));
+    }
     return;
 L_100879db:;
     return;

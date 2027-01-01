@@ -1,33 +1,76 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a1d50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a1d50 */
+#define XI_TYPED
 #include "ActerBuff_GetStringByIdLookup_100a1d50.h"
 #include "MesConv_1008a930.h"
 
-void ActerBuff_GetStringByIdLookup(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void ActerBuff_GetStringByIdLookup(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_edx = param_1;
-*out_ecx = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    iVar2 = 0;
-      while ((xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar2))) == 0 || (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar2)))) + (120)) != param_1))) {
-        iVar2 = iVar2 + 1;
-        if (0x8ff < iVar2) {
-          puVar1 = (uint32_t)(MesConv(param_1, out_eax), (*out_eax));
-          if (puVar1 == (uint32_t)0x0) {
-            puVar1 = 0x103d3c84u;
-          }
-          *out_eax = (uint32_t)(puVar1); return;
-        }
-      }
-      iVar2 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar2)));
-      if (xi_ld16(XI_PTR(unsigned char *, iVar2) + (528)) == 0) {
-        *out_eax = (uint32_t)((uint32_t)(iVar2 + 0x7c)); return;
-      }
-      *out_eax = (uint32_t)((uint32_t)(iVar2 + 0x214)); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uintptr_t t4;
+    ecx = 0u;
+L_100a1d5a:;
+    if (g_10480af0.a_0[(int32_t)((uint32_t)ecx)] == 0)
+    {
+        eax = g_10480af0.a_0[(int32_t)((uint32_t)ecx)];
+        goto L_100a1d73;
+    }
+    eax = g_10480af0.a_0[(int32_t)((uint32_t)ecx)];
+    t1 = ((struct o_10077cf0_v12 *)eax)->f_74;
+    if (((struct o_10077cf0_v12 *)eax)->f_78 == param_1)
+    {
+        goto L_100a1d93;
+    }
+L_100a1d73:;
+    if (((int32_t)(((uint32_t)ecx) + 1u)) < 2304)
+    {
+        ecx = ((uint32_t)ecx) + 1u;
+        goto L_100a1d5a;
+    }
+    ecx = ((uint32_t)ecx) + 1u;
+    *out_eax = eax;
+    *out_edx = param_1;
+    {
+        pnx_callee_eax = (*out_eax);
+        t3 = (MesConv(param_1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+    t4 = (*out_edx);
+    eax = t3;
+    edx = t4;
+    if (((uint32_t)eax) == 0u)
+    {
+        eax = (uintptr_t)(&g_103d3c84);
+    }
+L_100a1d8e:;
+    reg_esi = in_esi;
+    *out_edx = edx;
+    {
+        *out_eax = eax;
+        return;
+    }
+L_100a1d93:;
+    t2 = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)ecx)])->f_210;
+    if (((uint16_t)t2) != 0u)
+    {
+        eax = g_10480af0.a_0[(int32_t)((uint32_t)ecx)] + 0x214u;
+        edx = param_1;
+        goto L_100a1d8e;
+    }
+    ecx = g_10480af0.a_0[(int32_t)((uint32_t)ecx)];
+    reg_esi = in_esi;
+    *out_edx = param_1;
+    {
+        *out_eax = (uint32_t)ecx + 0x7cu;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ActerBuff_GetStringByIdLookup(a0, a1, a2, a3) ActerBuff_GetStringByIdLookup((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

@@ -4,7 +4,7 @@
 
 uint32_t gcFriendLevelGet(uintptr_t param, uint32_t eax)
 {
-    return ((uint32_t)param & 0xFFFFFF00u) | ((uint32_t)(((struct o_100e7670_0 *)param)->f_8_1 & 0x3u));
+    return ((uint32_t)param & 0xFFFFFF00u) | ((uint32_t)(((struct o_100e7670_0 *)param)->f_8 & 0x3u));
     return 0u;
 }
 

@@ -5,8 +5,7 @@
 
 void construct_static_ConfirmYesNoMenu_reset_member_indirect_stub(uint32_t in_eax, uintptr_t *out_edx)
 {
-    void pnx_tail_101e3360_101e3420(uintptr_t);
-    pnx_tail_101e3360_101e3420((uintptr_t)((uintptr_t *)(((struct o_10663510 *)&g_10662e98.a_668[0].f_10))));
+    ConfirmYesNoMenu_reset_member_indirect((struct o_10004ed0_0 *)(&g_10663510));
     return;
     return;
 }

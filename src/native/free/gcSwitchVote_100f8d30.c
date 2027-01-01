@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f8d30 */
 #define XI_TYPED
 #include "gcSwitchVote_100f8d30.h"
+#include "chat_sender_is_blacklisted_100e0a50.h"
 #include "enQueSet_100ddd20.h"
 #include "gcSwitchVote_inner_step_100f8db0.h"
 
-/* not converted yet: chat_sender_is_blacklisted */
-#ifdef XI_JUDGE32
-#include "chat_sender_is_blacklisted_100e0a50.h"
-#ifdef XI_STACK
-#define chat_sender_is_blacklisted(sp, a0, a1, a2, a3, a4, a6, a7, a8) (chat_sender_is_blacklisted)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define chat_sender_is_blacklisted(sp, a0, a1, a2, a3, a4, a6, a7, a8) (chat_sender_is_blacklisted)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void chat_sender_is_blacklisted(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define chat_sender_is_blacklisted(sp, ...) (chat_sender_is_blacklisted)(__VA_ARGS__)
-#endif
 /* not converted yet: gcZoneSendQueSearch */
 #ifdef XI_JUDGE32
 #include "gcZoneSendQueSearch_100fc3c0.h"
@@ -23,16 +12,20 @@ extern void chat_sender_is_blacklisted(uintptr_t, uintptr_t, uintptr_t, uintptr_
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t gcSwitchVote(void *self, uintptr_t arg1, uint32_t arg2, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uintptr_t esi;
     uint32_t of;
     uint32_t pf;
@@ -44,7 +37,7 @@ uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uin
     uintptr_t t13;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -58,7 +51,7 @@ uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uin
     }
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0xa1u, out_eax, out_ecx, out_edx, 0xa1u, 0u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0xa1u, &pnx_callee_eax, out_ecx, out_edx, 0xa1u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -71,10 +64,10 @@ uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uin
     esi = t1;
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = (gcSwitchVote_inner_step(esi + 5u, arg1, 0xfu, (uintptr_t)arg1), 0u);
+    t4 = gcSwitchVote_inner_step(esi + 5u, (struct o_10004f10_18 *)arg1, 0xfu, arg1);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    if (((struct o_100f8d30_v12 *)esi)->f_5_1 != 0u)
+    if (((struct o_100f8d30_v12 *)esi)->f_5 != 0u)
     {
         ecx = t5;
         edx = t6;
@@ -82,13 +75,13 @@ uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uin
     }
     else
     {
-        eax = (t4 & 0xffffff00u) | ((struct o_100f8d30_v12 *)esi)->f_5_1;
+        eax = ((uint32_t)t4 & 0xffffff00u) | ((struct o_100f8d30_v12 *)esi)->f_5;
         ecx = t5;
         edx = t6;
         edi = esi + 5u;
         *out_ecx = ecx;
         *out_edx = edx;
-        (gcSwitchVote_inner_step(edi, (struct o_10004f10_18 *)(&g_104df910), 0xfu, eax), 0u);
+        gcSwitchVote_inner_step(edi, (struct o_10004f10_18 *)(&g_104df910), 0xfu, eax);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         ecx = t7;
@@ -96,7 +89,10 @@ uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uin
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    t9 = (chat_sender_is_blacklisted(-16, edi, 0u, 0u, edi, esi, out_eax, out_ecx, out_edx), (*out_eax));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t9 = ((XI_AT(-16) chat_sender_is_blacklisted(edi, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (t9 == 0)
@@ -109,7 +105,7 @@ uint32_t gcSwitchVote(void *self, struct o_10004f10_18 *arg1, uint32_t arg2, uin
 L_100f8d88:;
     return (uint32_t)eax & 0xffffff00u;
 L_100f8d8d:;
-    ((struct o_100f8d30_v12 *)esi)->f_4_1 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100f8d30_v12 *)esi)->f_4 = (uint8_t)((uint8_t)arg2);
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -140,13 +136,11 @@ L_100f8d8d:;
     }
     t12 = (~((uint32_t)ecx)) - 1u;
     *out_eax = (uint32_t)eax;
-    t13 = enQueSet((struct o_100ddd20_0 *)esi, 6u, t12, &pnx_callee_edx);
+    t13 = enQueSet((struct o_100ddd20_0 *)esi, 6u, t12, out_edx);
     return ((uint32_t)t13 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
 }
 
-#undef chat_sender_is_blacklisted
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcSwitchVote(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) gcSwitchVote((void *)(uintptr_t)(a0), (struct o_10004f10_18 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define gcSwitchVote(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) gcSwitchVote((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -2,45 +2,94 @@
 #define XI_TYPED
 #include "Acter_UpdateFrame_shared_step_1008b170.h"
 
-void Acter_UpdateFrame_shared_step(struct o_1008b170_0 *param_1)
+uintptr_t Acter_UpdateFrame_shared_step(struct o_1008b170_0 *param_1)
 {
-    struct o_1008b170_v13 *iVar1;
-    if (((uint32_t)param_1->f_120 & 0x200) != 0)
+    uintptr_t eax;
+    uint32_t t1;
+    struct o_1008b170_v26 *t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uintptr_t t17;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if ((((uint32_t)param_1->f_120 >> 8u) & 2u) == 0u)
     {
-        if ((((char)param_1->f_120) < '\0') && (g_104807f5.f_0_4 != '\0'))
-        {
-            if (((((uint8_t)g_104808fc.f_0_4) | ((uint8_t)g_1047fb40.f_0_4)) & 4) == 0)
-            {
-                return;
-            }
-        }
-        else
-        {
-            if (((param_1->f_12c >> 0xd) & 1) != 0)
-            {
-                return;
-            }
-        }
-        g_10485f88 = param_1->f_a0->f_34;
-        g_10485f8c = param_1->f_a0->f_38;
-        g_10485f90 = param_1->f_a0->f_3c;
-        g_10485f94 = param_1->f_a0->f_40;
-        *((uint32_t *)((unsigned char *)&g_1048557a.f_0_4 + 2)) = param_1->f_a0->f_34;
-        g_10485580 = param_1->f_a0->f_38;
-        g_10485584 = param_1->f_a0->f_3c;
-        g_10485588 = param_1->f_a0->f_40;
-        iVar1 = param_1->f_a0;
-        param_1->f_4 = iVar1->f_34;
-        param_1->f_8 = iVar1->f_38;
-        param_1->f_c = iVar1->f_3c;
-        param_1->f_10 = iVar1->f_40;
-        param_1->f_14 = iVar1->f_44;
-        param_1->f_18 = iVar1->f_48;
-        param_1->f_1c = iVar1->f_4c;
-        param_1->f_20 = iVar1->f_50;
+        eax = param_1->f_120;
     }
-    return;
+    else
+    {
+        eax = param_1->f_120;
+        if (((int8_t)eax) >= 0)
+        {
+            goto L_1008b1a3;
+        }
+        if (g_104807f5 == 0u)
+        {
+            eax = ((uint32_t)eax & 0xffffff00u) | g_104807f5;
+            goto L_1008b1a3;
+        }
+        eax = ((uint32_t)eax & 0xffffff00u) | g_104807f5;
+        if (((g_104808fc.f_0_1 | g_1047fb40.f_0_1) & 4u) == 0u)
+        {
+            eax = ((((uint32_t)eax) & 0xffffff00u) | g_104808fc.f_0_1) | g_1047fb40.f_0_1;
+            goto L_1008b263;
+        }
+    L_1008b1b5:;
+        t1 = *(uint32_t *)&param_1->f_a0->f_34;
+        *(uint32_t *)&g_10485f88 = t1;
+        t2 = param_1->f_a0->f_38;
+        g_10485f8c = t2;
+        t3 = *(uint32_t *)&param_1->f_a0->f_3c;
+        *(uint32_t *)&g_10485f90 = t3;
+        t4 = param_1->f_a0->f_40;
+        g_10485f94 = t4;
+        t5 = *(uint32_t *)&param_1->f_a0->f_34;
+        *(uint32_t *)&(*((float *)((unsigned char *)&g_1048557a.f_0_4 + 2))) = t5;
+        t6 = param_1->f_a0->f_38;
+        g_10485580 = t6;
+        t7 = *(uint32_t *)&param_1->f_a0->f_3c;
+        *(uint32_t *)&g_10485584 = t7;
+        t8 = param_1->f_a0->f_40;
+        g_10485588 = t8;
+        t9 = *(uint32_t *)&param_1->f_a0->f_34;
+        t10 = param_1->f_a0;
+        param_1->f_4 = t9;
+        t11 = t10->f_38;
+        param_1->f_8 = t11;
+        t12 = *(uint32_t *)&t10->f_3c;
+        param_1->f_c = t12;
+        t13 = t10->f_40;
+        param_1->f_10 = t13;
+        t14 = t10->f_44;
+        param_1->f_14 = t14;
+        t15 = t10->f_48;
+        param_1->f_18 = t15;
+        t16 = t10->f_4c;
+        param_1->f_1c = t16;
+        t17 = t10->f_50;
+        param_1->f_20 = t17;
+        eax = t17;
+    }
+L_1008b263:;
+    return eax;
+L_1008b1a3:;
+    if ((param_1->f_12c >> 0xdu) & 1u)
+    {
+        goto L_1008b263;
+    }
+    goto L_1008b1b5;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Acter_UpdateFrame_shared_step(a0) Acter_UpdateFrame_shared_step((struct o_1008b170_0 *)(uintptr_t)(a0))
+#define Acter_UpdateFrame_shared_step(a0) ((uint32_t)(uintptr_t)Acter_UpdateFrame_shared_step((struct o_1008b170_0 *)(uintptr_t)(a0)))

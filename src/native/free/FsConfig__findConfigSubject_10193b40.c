@@ -6,24 +6,24 @@ void FsConfig__findConfigSubject(uint32_t pnx_entry, struct o_10193b40_1 *self, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t ecx;
-    uint32_t **t1;
+    struct o_100108b0_v278 *t1;
     switch (pnx_entry)
     {
         case 1:
-            ecx = (uintptr_t)((uint32_t **)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100108b0_v278 *)(*out_ecx));
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10193b50;
         case 2:
-            ecx = (uintptr_t)((uint32_t **)(*out_ecx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            ecx = (uintptr_t)((struct o_100108b0_v278 *)(*out_ecx));
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10193b5d;
         default:
             break;
@@ -35,7 +35,7 @@ E_10193b40:;
     {
         ecx = (uintptr_t)t1;
     E_10193b50:;
-        XI_CALL_AT(-4, (uintptr_t)(*(*((uint32_t **)ecx))), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v278 *)ecx)->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v278 *)ecx), (uintptr_t)1u);
         self->f_4 = 0;
     }
 E_10193b5d:;

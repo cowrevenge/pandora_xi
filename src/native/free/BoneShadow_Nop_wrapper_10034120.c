@@ -5,21 +5,33 @@
 
 uint32_t BoneShadow_Nop_wrapper(uint32_t in_edi, uint32_t in_esi, uint32_t result_eax, uint32_t result_edx, uint32_t saved_edi, uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (uintptr_t)(&g_1045ec20);
-    *out_edi = 0x100u;
-    do
+    uint32_t eax;
+    uint32_t edi;
+    uint32_t edx;
+    uintptr_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    eax = result_eax;
+    edx = result_edx;
+    esi = (uintptr_t)(&g_1045ec20);
+    edi = 0x100u;
+L_1003412c:;
+    *out_eax = eax;
+    *out_edx = edx;
+    t1 = (uint32_t)KzFQuat_fn_10032a70();
+    t2 = (uint32_t)(*out_edx);
+    eax = t1;
+    edx = t2;
+    esi = (uint32_t)esi - 0x34u;
+    if (edi != 1u)
     {
-        *out_esi = in_esi - 0x34u;
-        *out_ecx = in_esi;
-        *out_eax = (KzFQuat_fn_10032a70(), 0u);
-        *out_edi = in_edi - 1u;
+        edi = edi - 1u;
+        goto L_1003412c;
     }
-    while (in_edi != 0u);
-    *out_esi = saved_esi;
-    *out_edi = saved_edi;
-    *out_edx = result_edx;
-    return result_eax;
-    return 0u;
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    *out_edx = edx;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

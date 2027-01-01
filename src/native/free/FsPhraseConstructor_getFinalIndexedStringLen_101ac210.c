@@ -2,15 +2,15 @@
 #define XI_TYPED
 #include "FsPhraseConstructor_getFinalIndexedStringLen_101ac210.h"
 
-uint32_t FsPhraseConstructor_getFinalIndexedStringLen(struct o_101ac210_0 *self)
+uintptr_t FsPhraseConstructor_getFinalIndexedStringLen(struct o_101ac210_0 *self)
 {
     if (((uint8_t)self->f_c24) == 0u)
     {
         return self->f_c20;
     }
-    return self->f_888;
+    return (uintptr_t)self->f_888;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsPhraseConstructor_getFinalIndexedStringLen(a0) FsPhraseConstructor_getFinalIndexedStringLen((struct o_101ac210_0 *)(uintptr_t)(a0))
+#define FsPhraseConstructor_getFinalIndexedStringLen(a0) ((uint32_t)(uintptr_t)FsPhraseConstructor_getFinalIndexedStringLen((struct o_101ac210_0 *)(uintptr_t)(a0)))

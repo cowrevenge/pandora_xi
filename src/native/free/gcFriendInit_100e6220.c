@@ -1,29 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e6220.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e6220 */
+#define XI_TYPED
 #include "gcFriendInit_100e6220.h"
 #include "gcFriendUpdateCycleSet_100e6880.h"
 #include "gcFrinedSearchClear_100e7260.h"
 
-void gcFriendInit(uint32_t arg1, uint32_t *out_edx)
+uint32_t gcFriendInit(uint32_t arg1, uintptr_t *out_edx)
 {
-uint32_t t1;
-    uint32_t t2;
-
-    (gcFriendUpdateCycleSet(arg1), 0u);
-    xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (304), (uint16_t)(0xffffu));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (296), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (2056), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (1520), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (1516), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (980), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (1512), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (1500), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (2052), (uint32_t)(0u));
-    t1 = (XI_GLOBAL(uint32_t, 0x104df770u));
-    xi_st32(XI_PTR(unsigned char *, t1) + (2040), (uint32_t)(0u));
-    t2 = (XI_GLOBAL(uint32_t, 0x104df770u));
-    xi_st32(XI_PTR(unsigned char *, t2) + (2060), (uint32_t)(0u));
+    uintptr_t t1;
+    uintptr_t t2;
+    gcFriendUpdateCycleSet(arg1);
+    ((struct o_100e19a0_v0 *)g_104df770)->f_130 = (uint16_t)0xffffu;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_128 = 0u;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_808 = 0;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_5f0 = 0u;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_5ec = 0;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_3d4 = 0u;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_5e8 = 0u;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_5dc = 0u;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_804 = 0u;
+    t1 = g_104df770;
+    ((struct o_100e19a0_v0 *)t1)->f_7f8 = 0u;
+    t2 = g_104df770;
+    ((struct o_100e19a0_v0 *)t2)->f_80c = 0u;
     *out_edx = t1;
-    gcFrinedSearchClear(); return;
-    return;
+    return gcFrinedSearchClear();
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcFriendInit(a0, a1) gcFriendInit((a0), (uintptr_t *)(uintptr_t)(a1))

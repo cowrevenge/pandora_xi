@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void se_open_wave_file_shared_step(void);
+uintptr_t se_open_wave_file_shared_step(void);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define se_open_wave_file_shared_step() ((uint32_t)(uintptr_t)se_open_wave_file_shared_step())
+#endif

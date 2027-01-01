@@ -4,7 +4,7 @@
 
 void CXiSkeletonActor_AddSchRef(struct o_10083390_0 *param_1)
 {
-    param_1->a_34[20] = param_1->a_34[20] + 1;
+    param_1->f_84 = (uint32_t)((uint32_t)((uint32_t)param_1->f_84 + 1));
     return;
 }
 

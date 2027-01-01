@@ -7,35 +7,60 @@
 
 void TargetMenu_TableHolderCtor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_esi = (*out_ecx);
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uint32_t puVar2;
-    int iVar3;
-    *out_eax = (DmsgText_Clear(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x810))), 0u);
-      *out_eax = (TextInputFiles_EntriesCtorEmpty((uint32_t)((int)param_1 + 0x860), 0u, (pnx_sp0_src - 0xcu), out_eax, out_edx), (*out_eax));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2160), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10335220u));
-      uVar1 = Scene_GetTableValue(62u, (*out_edx), (pnx_sp0_src - 0x10u), out_edx);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(uVar1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0xffffffff));
-      puVar2 = (uint32_t)((int)param_1 + 0xc);
-      for (iVar3 = 0x100; iVar3 != 0; iVar3 = iVar3 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (1036), (uint32_t)(0));
-      puVar2 = (uint32_t)((int)param_1 + 0x410);
-      iVar3 = 0x10;
-      do {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0xffffffff));
-        puVar2 = puVar2 + 4u * (uint32_t)(0x10);
-        iVar3 = iVar3 + -1;
-      } while (iVar3 != 0);
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_edx = in_edx;
+    t1 = DmsgText_Clear(XI_CAST(uint32_t *, param_1 + 0x810u));
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_eax = eax;
+    *out_edx = edx;
+    { pnx_callee_eax = (*out_eax); t3 = (TextInputFiles_EntriesCtorEmpty(param_1 + 0x860u, (*out_esi), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_edx), pnx_callee_eax); }
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
+    eax = t3;
+    ecx = t4;
+    edx = t5;
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x870u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x10335220u));
+    *out_eax = eax;
+    t6 = Scene_GetTableValue(0x3eu, edx, (pnx_sp0_src - 0x10u), out_edx);
+    eax = t6;
+    xi_st32(XI_PTR(unsigned char *, param_1 + 4u), (uint32_t)(eax));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 8u), (uint32_t)(0xffffffffu));
+    edi = param_1 + 0xcu;
+    eax = 0u;
+    ecx = 0x100u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x40cu), (uint32_t)(eax));
+    eax = param_1 + 0x410u;
+    ecx = 0x10u;
+L_10156deb: ;
+    xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(0xffffffffu));
+    if (ecx != 1u)
+    {
+        eax = eax + 0x40u;
+        ecx = ecx - 1u;
+        goto L_10156deb;
+    }
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    { *out_eax = param_1; return; }
 }

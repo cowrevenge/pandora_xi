@@ -9,6 +9,8 @@ void XiEvent_CodeRandMod(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr_t 
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -20,7 +22,11 @@ void XiEvent_CodeRandMod(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr_t 
     uint32_t t5;
     uintptr_t t6;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-16) XiEvent_getwork(3u, esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = (uintptr_t)self;
+        t1 = ((XI_AT(-16) XiEvent_getwork(3u, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint32_t)t1 + 1u) == 0u)
@@ -41,7 +47,11 @@ void XiEvent_CodeRandMod(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr_t 
         edx = t6;
         esi = t6;
     }
-    ((XI_AT(-20) XiEvent_setwork(1u, esi, esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        *out_ecx = (uintptr_t)self;
+        ((XI_AT(-20) XiEvent_setwork(1u, esi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 5u));
     return;
 }

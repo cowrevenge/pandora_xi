@@ -14,19 +14,25 @@
 extern uintptr_t FsPhraseConstructor_FsPhraseConstructor_convertFirstWord(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsPhraseConstructor_FsPhraseConstructor_convertFirstWord(sp, ...) (FsPhraseConstructor_FsPhraseConstructor_convertFirstWord)(__VA_ARGS__)
 #endif
-uintptr_t FsTextInput_convertFirstWord(struct o_101b7260_0 *self, uint32_t arg4, uintptr_t *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_edx)
+uint32_t FsTextInput_convertFirstWord(struct o_101b7260_0 *self, uint32_t arg4, struct o_101b72b0_2 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    return FsPhraseConstructor_FsPhraseConstructor_convertFirstWord(-24, 0x0u, (uintptr_t)(&self->p_7e30), arg4, 0u, (uintptr_t)arg1, arg2, arg3, in_df, arg2, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
+    uint32_t reg_eax = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    FsPhraseConstructor_FsPhraseConstructor_convertFirstWord(-24, 0x0u, (uintptr_t)(&self->p_7e30), arg4, 0u, (uintptr_t)arg1, arg2, arg3, in_df, arg2, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &pnx_callee_esi);
+    return reg_eax;
 }
 
 #undef FsPhraseConstructor_FsPhraseConstructor_convertFirstWord
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInput_convertFirstWord(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a10) FsTextInput_convertFirstWord((struct o_101b7260_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11))))
+#define FsTextInput_convertFirstWord(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a10) FsTextInput_convertFirstWord((struct o_101b7260_0 *)(uintptr_t)(a0), (a1), (struct o_101b72b0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11)))

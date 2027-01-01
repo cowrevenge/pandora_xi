@@ -6,9 +6,9 @@ void FsErrorQueueSubA_deleting_dtor_inner_step(struct o_101a0bb0_0 *self, uint32
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_101a07e0_v61 *ecx;
-    struct o_101a07e0_v61 *t1;
-    uint32_t *t2;
+    struct o_100108b0_v278 *ecx;
+    struct o_100108b0_v278 *t1;
+    struct o_100013c0_t3 *t2;
     uintptr_t t3;
     t1 = self->f_4;
     self->f_0 = (uintptr_t)c_10337208;
@@ -19,15 +19,15 @@ void FsErrorQueueSubA_deleting_dtor_inner_step(struct o_101a0bb0_0 *self, uint32
     else
     {
         ecx = t1;
-        *out_eax = (uintptr_t)ecx->a_0[0].f_0;
-        t2 = ecx->a_0[0].f_0;
-        t3 = XI_CALL_AT(0, (uintptr_t)(*t2), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)3u);
+        *out_eax = (uintptr_t)ecx->f_0;
+        t2 = ecx->f_0;
+        t3 = XI_CALL_AT(0, (uintptr_t)t2->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)3u);
         eax = t3;
     }
     if (self->f_1c != 0)
     {
         ecx = self->f_1c;
-        XI_CALL_AT(-4, (uintptr_t)(*ecx->a_0[0].f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)ecx->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
     }
     return;
 }

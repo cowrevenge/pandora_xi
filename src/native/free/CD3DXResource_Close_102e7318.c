@@ -2,28 +2,28 @@
 #define XI_TYPED
 #include "CD3DXResource_Close_102e7318.h"
 
-uint32_t CD3DXResource_Close(uint32_t pnx_entry, struct o_100ab830_1 *self, uintptr_t in_eax, uintptr_t in_esi, struct o_100ab830_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_esi)
+uintptr_t CD3DXResource_Close(uint32_t pnx_entry, struct o_100ab880_1 *self, uintptr_t in_eax, uintptr_t in_esi, struct o_100ab880_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     switch (pnx_entry)
     {
         case 1:
             eax = in_eax;
-            self = ((struct o_100ab830_1 *)(*out_ecx));
-            in_esi = l_4;
-            *out_esi = l_4;
+            self = ((struct o_100ab880_1 *)(*out_ecx));
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102e7321;
         case 2:
             eax = in_eax;
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102e7328;
         default:
             break;
@@ -41,10 +41,10 @@ E_102e7328:;
     self->f_8 = 0u;
     *out_esi = in_esi;
     return 0u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXResource_Close(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) CD3DXResource_Close(((a0) == 0x102e7321u ? 1u : (a0) == 0x102e7328u ? 2u : 0u), (struct o_100ab830_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_100ab830_1 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define CD3DXResource_Close(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) CD3DXResource_Close(((a0) == 0x102e7321u ? 1u : (a0) == 0x102e7328u ? 2u : 0u), (struct o_100ab880_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_100ab880_1 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

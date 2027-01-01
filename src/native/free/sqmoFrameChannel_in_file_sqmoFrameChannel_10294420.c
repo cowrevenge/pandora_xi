@@ -18,6 +18,14 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 uintptr_t sqmoFrameChannel_in_file_sqmoFrameChannel(void *self, struct o_10294420_1 *arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t t1;
     uintptr_t t10;
     float *t11;
@@ -47,11 +55,17 @@ uintptr_t sqmoFrameChannel_in_file_sqmoFrameChannel(void *self, struct o_1029442
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_c.f_0 = (uintptr_t)(&g_103bb558);
+        t1 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = sq_debug_printf(-24, (uintptr_t)(&g_103bb604), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb604));
+    {
+        l_10.f_0 = (uintptr_t)(&g_103b379c);
+        t4 = sq_debug_printf(-24, (uintptr_t)(&g_103bb604), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb604));
+    }
     t5 = (*out_edx);
     *out_edx = t5;
     xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
@@ -64,11 +78,17 @@ L_10294452:;
     *out_eax = in_eax;
     *out_ecx = arg2;
     *out_edx = in_edx;
-    t6 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_c.f_0 = (uintptr_t)(&g_103bb558);
+        t6 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t7 = (*out_ecx);
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = sq_debug_printf(-24, (uintptr_t)(&g_103bb5f4), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb5f4));
+    {
+        l_10.f_0 = (uintptr_t)(&g_103b379c);
+        t9 = sq_debug_printf(-24, (uintptr_t)(&g_103bb5f4), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb5f4));
+    }
     t10 = (*out_edx);
     *out_edx = t10;
     xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
@@ -83,7 +103,10 @@ L_10294483:;
         goto L_102944a0;
     }
     *out_edx = in_edx;
-    t11 = ((XI_AT(-16) sqmoFrameChannel_GetFramePtr((struct o_102943d0_0 *)arg1, arg2, out_eax, out_ecx, out_edx)), ((float *)(*out_eax)));
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t11 = ((XI_AT(-16) sqmoFrameChannel_GetFramePtr((struct o_102943d0_0 *)arg1, arg2, &pnx_callee_eax, out_ecx, out_edx)), ((float *)pnx_callee_eax));
+    }
     t12 = (*out_edx);
     *out_edx = t12;
     xi_fpush(pnx_st, pnx_top, (double)t11[(int32_t)arg3]);
@@ -92,11 +115,17 @@ L_102944a0:;
     *out_eax = (uintptr_t)arg1;
     *out_ecx = arg2;
     *out_edx = in_edx;
-    t13 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_c.f_0 = (uintptr_t)(&g_103bb558);
+        t13 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t14 = (*out_ecx);
     t15 = (*out_edx);
     *out_edx = t15;
-    t16 = sq_debug_printf(-24, (uintptr_t)(&g_103bb444), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb444));
+    {
+        l_10.f_0 = (uintptr_t)(&g_103b379c);
+        t16 = sq_debug_printf(-24, (uintptr_t)(&g_103bb444), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb444));
+    }
     t17 = (*out_edx);
     *out_edx = t17;
     xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
@@ -105,19 +134,26 @@ L_102944c9:;
     *out_eax = (uintptr_t)arg1;
     *out_ecx = arg2;
     *out_edx = in_edx;
-    t18 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    {
+        l_c.f_0 = (uintptr_t)(&g_103bb558);
+        t18 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t19 = (*out_ecx);
     t20 = (*out_edx);
     *out_edx = t20;
-    t21 = sq_debug_printf(-24, (uintptr_t)(&g_103bb430), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb430));
+    {
+        l_10.f_0 = (uintptr_t)(&g_103b379c);
+        t21 = sq_debug_printf(-24, (uintptr_t)(&g_103bb430), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb430));
+    }
     t22 = (*out_edx);
     *out_edx = t22;
     xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return t21;
-    return 0u;
 }
 
 #undef sq_debug_printf
+#undef l_10
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqmoFrameChannel_in_file_sqmoFrameChannel(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a6) sqmoFrameChannel_in_file_sqmoFrameChannel((void *)(uintptr_t)(a0), (struct o_10294420_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

@@ -5,26 +5,34 @@
 
 void CTkPost_PhaseReject(uint32_t param_1, uint32_t in_eax, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
+    uint32_t reg_eax = in_eax;
+    uint32_t reg_edi = in_edi;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t eax;
+    uint32_t edi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    int iVar2;
-    iVar2 = (int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (76)) + -1;
-      cVar1 = (SendReqPost_reject(1u, in_edi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      if (cVar1 == '\0') {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0x13));
-        return;
-      }
-      xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (93), (uint8_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(iVar2));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(300));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0xd));
-      return;
-/* COW_LIFTED END */
+    t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x4cu)) - 1u;
+    reg_eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
+    t2 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
+    { pnx_callee_eax = reg_eax; t3 = (SendReqPost_reject(1u, t1, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    eax = t3;
+    edi = t1;
+    if ((uint8_t)eax == 0u) goto L_1014d6a6;
+    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x5du), (uint8_t)(1u));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x18u), (uint32_t)(edi));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1cu), (uint32_t)(0x12cu));
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14u), (uint32_t)(0xdu));
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    return;
+L_1014d6a6: ;
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14u), (uint32_t)(0x13u));
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    return;
 }

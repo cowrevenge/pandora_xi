@@ -19,45 +19,49 @@ void YmCombineWeather_fn_1018a260(uint32_t pnx_entry, struct o_1018a260_1 *self,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10004ed0_0 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    struct o_1018a260_1 *reg_eax = in_eax;
+    uintptr_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    void *t3;
+    uintptr_t t3;
     switch (pnx_entry)
     {
         case 1:
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            *out_esi = l_8.f_0;
             goto E_1018a274;
         case 2:
             self = in_eax;
             edx = (*out_edx);
-            in_esi = l_8;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            *out_esi = l_8.f_0;
             goto E_1018a27c;
         case 3:
             self = in_eax;
             edx = (*out_edx);
-            in_esi = l_8;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            *out_esi = l_8.f_0;
             goto E_1018a281;
         case 4:
             edx = (*out_edx);
@@ -65,20 +69,23 @@ void YmCombineWeather_fn_1018a260(uint32_t pnx_entry, struct o_1018a260_1 *self,
         case 5:
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_8;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            *out_esi = l_8.f_0;
             goto E_1018a28c;
         default:
             break;
     }
-E_1018a260:;
-    l_4 = (uintptr_t)self;
-    l_8 = in_esi;
+    l_4.f_0 = (uintptr_t)self;
+    l_8.f_0 = in_esi;
     t1 = self->f_10;
-    l_c = t1;
-    l_10 = (uintptr_t)(&l_4);
+    l_c.f_0 = t1;
+    l_10.f_0 = (uintptr_t)(&l_4);
     *out_edx = in_edx;
-    (Env_FindNextKey(-20, 0x0u, (uintptr_t)self, (uintptr_t)(&l_4), 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    {
+        l_c.f_0 = t1;
+        pnx_callee_eax = (uintptr_t)reg_eax;
+        (Env_FindNextKey(-20, 0x0u, (uintptr_t)self, (uintptr_t)(&l_4), reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    }
     t2 = (*out_edx);
     edx = t2;
 E_1018a274:;
@@ -93,15 +100,18 @@ E_1018a27c:;
         goto L_1018a28c;
     }
 E_1018a281:;
-    l_c = (uintptr_t)self;
-    (YmCombineWeather_YmCombineWeather_set_prev_sound((struct o_1018a2f0_0 *)self, (uintptr_t)self, &pnx_callee_eax), 0u);
+    l_c.f_0 = (uintptr_t)self;
+    {
+        pnx_callee_eax = (uintptr_t)reg_eax;
+        (YmCombineWeather_YmCombineWeather_set_prev_sound((struct o_1018a2f0_0 *)self, (uintptr_t)self, &pnx_callee_eax), pnx_callee_eax);
+    }
 E_1018a289:;
-    *out_esi = l_8;
+    *out_esi = l_8.f_0;
     return;
 L_1018a28c:;
 E_1018a28c:;
     self->f_35 = (uint8_t)1u;
-    *out_esi = l_8;
+    *out_esi = l_8.f_0;
     return;
 }
 

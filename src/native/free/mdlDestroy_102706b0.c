@@ -5,24 +5,26 @@
 
 void mdlDestroy(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-*out_ecx = param_1;
-*out_edx = (XI_GLOBAL(uint32_t, 0x1099aed0u));
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t esi;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    iVar2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099aed0u)) + 0xa4 + param_1 * 0xac));
-      iVar1 = (XI_GLOBAL(uint32_t, 0x1099aed0u)) + param_1 * 0xac;
-      if (iVar2 != 0) {
-        sqMemFree(in_eax, 272308160u, 3715u, 0u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (164), (uint32_t)(0));
-      }
-      xi_st32(XI_PTR(unsigned char *, iVar1) + (140), (uint32_t)(0));
-      return;
-/* COW_LIFTED END */
+    if (xi_ld32(XI_PTR(unsigned char *, param_1 * 0xacu + (XI_GLOBAL(uint32_t, 0x1099aed0u)) + 0xa4u)) == 0u)
+    {
+        esi = param_1 * 0xacu + (XI_GLOBAL(uint32_t, 0x1099aed0u));
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, param_1 * 0xacu + (XI_GLOBAL(uint32_t, 0x1099aed0u)) + 0xa4u));
+        edx = (XI_GLOBAL(uint32_t, 0x1099aed0u));
+        esi = param_1 * 0xacu + (XI_GLOBAL(uint32_t, 0x1099aed0u));
+        sqMemFree(eax, 0x103b17c0u, 0xe83u, 0u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx);
+        xi_st32(XI_PTR(unsigned char *, esi + 0xa4u), (uint32_t)(0u));
+    }
+    xi_st32(XI_PTR(unsigned char *, esi + 0x8cu), (uint32_t)(0u));
+    reg_esi = in_esi;
+    return;
 }

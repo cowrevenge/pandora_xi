@@ -4,7 +4,7 @@
 
 void gcFriendSearch_inner_step_b(struct o_100e71d0_0 *param_1, struct o_100e71d0_1 *param_2, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)param_1->f_d8_2) - ((uint32_t)param_2->f_d8))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)param_1->f_d8) - ((uint32_t)param_2->f_d8))));
     return;
 }
 

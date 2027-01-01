@@ -4,12 +4,12 @@
 
 void CTsZoneMap_DrawProjectedShadow_read_members_helper(struct o_10167940_0 *param_1, uintptr_t *out_eax)
 {
-    if (param_1->a_4c[5] == 0)
+    if (param_1->f_60 == 0)
     {
         *out_eax = 0;
         return;
     }
-    *out_eax = (uintptr_t)(&param_1->f_8);
+    *out_eax = (uintptr_t)(&param_1->a_0[2]);
     return;
 }
 

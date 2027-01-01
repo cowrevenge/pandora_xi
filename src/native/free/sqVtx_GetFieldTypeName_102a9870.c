@@ -44,7 +44,6 @@ uintptr_t sqVtx_GetFieldTypeName(uint32_t pnx_entry, uintptr_t arg1)
         default:
             break;
     }
-E_102a9870:;
     if (((int32_t)arg1) < 0)
     {
         goto L_102a98d1;
@@ -87,7 +86,7 @@ E_102a9882:;
         case 11:
             goto L_102a98cb;
         default:
-            XI_TRAP(0x2a9882u, "switch");
+            XI_TRAP(0u, "switch");
     }
     return 0;
 L_102a9889:;
@@ -132,7 +131,6 @@ E_102a98d1:;
 L_102a98d7:;
 E_102a98d7:;
     return arg1;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

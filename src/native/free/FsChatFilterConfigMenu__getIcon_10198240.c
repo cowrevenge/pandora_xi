@@ -1,16 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10198240 */
 #define XI_TYPED
 #include "FsChatFilterConfigMenu__getIcon_10198240.h"
+#include "bitset_test_offset_30_101939a0.h"
 #include "config_bit_test_10193960.h"
 
-/* not converted yet: bitset_test_offset_30 */
-#ifdef XI_JUDGE32
-#include "bitset_test_offset_30_101939a0.h"
-#define bitset_test_offset_30(a0, a1, a2, a3) (bitset_test_offset_30)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void bitset_test_offset_30(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-uint32_t FsChatFilterConfigMenu__getIcon(uintptr_t self, uint32_t arg1, uintptr_t in_eax, uintptr_t *out_ecx)
+uint32_t FsChatFilterConfigMenu__getIcon(uintptr_t self, uint32_t arg1, uint32_t in_eax, uintptr_t *out_ecx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
@@ -24,10 +18,10 @@ uint32_t FsChatFilterConfigMenu__getIcon(uintptr_t self, uint32_t arg1, uintptr_
     uint32_t t7;
     if (g_10379a28.a_0[(int32_t)arg1].f_0 != 0x33u)
     {
-        eax = ((uint32_t)in_eax & 0xffffff00u) | g_10379a28.a_0[(int32_t)arg1].f_0;
+        eax = (in_eax & 0xffffff00u) | g_10379a28.a_0[(int32_t)arg1].f_0;
         goto L_101982a8;
     }
-    eax = ((uint32_t)in_eax & 0xffffff00u) | g_10379a28.a_0[(int32_t)arg1].f_0;
+    eax = (in_eax & 0xffffff00u) | g_10379a28.a_0[(int32_t)arg1].f_0;
     if (((int8_t)((struct o_10379a29 *)&g_10379a28.a_0[0].p_1)->a_0[(int32_t)arg1].f_0) >= 0)
     {
         eax = (eax & 0xffffff00u) | ((struct o_10379a29 *)&g_10379a28.a_0[0].p_1)->a_0[(int32_t)arg1].f_0;
@@ -99,7 +93,5 @@ L_10198312:;
     return eax;
 }
 
-#undef bitset_test_offset_30
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsChatFilterConfigMenu__getIcon(a0, a1, a2, a3, a4) FsChatFilterConfigMenu__getIcon((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))
+#define FsChatFilterConfigMenu__getIcon(a0, a1, a2, a3, a4) FsChatFilterConfigMenu__getIcon((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))

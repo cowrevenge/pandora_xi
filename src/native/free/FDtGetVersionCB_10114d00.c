@@ -38,24 +38,24 @@ uintptr_t FDtGetVersionCB(struct o_10114d00_0 *arg4, uint32_t in_ebp, uint32_t i
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_40 (*(uintptr_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(uintptr_t *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(uint32_t *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uintptr_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
+#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-32)))
 #else
-    uintptr_t l_40;
-    uintptr_t l_3c;
-    uint32_t l_38;
-    uintptr_t l_34;
-    uint32_t l_30;
-    uint32_t l_2c;
-    uint32_t l_28;
-    uint32_t l_24;
+    struct o_10010020_4 l_40;
+    struct o_10010020_4 l_3c;
+    struct o_100013c0_t3 l_38;
+    struct o_10010020_4 l_34;
+    struct o_100013c0_t3 l_30;
+    struct o_100013c0_t3 l_2c;
+    struct o_100013c0_t3 l_28;
+    struct o_100013c0_t3 l_24;
     struct x_YmMcb l_20;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -81,10 +81,10 @@ uintptr_t FDtGetVersionCB(struct o_10114d00_0 *arg4, uint32_t in_ebp, uint32_t i
     uintptr_t t7;
     uintptr_t t8;
     uint32_t zf;
-    l_24 = in_ebx;
-    l_28 = in_ebp;
-    l_2c = in_esi;
-    l_30 = in_edi;
+    l_24.f_0 = in_ebx;
+    l_28.f_0 = in_ebp;
+    l_2c.f_0 = in_esi;
+    l_30.f_0 = in_edi;
     ecx = 0u;
     ebx = ((struct o_10001240_v326 *)g_10456a28)->f_10;
     ebp = ((struct o_10001240_v326 *)g_10456a28)->f_14;
@@ -112,10 +112,10 @@ L_10114d18:;
     esi = ((uint32_t)esi) | ((-(((uint32_t)ebx & (1u << (((uint32_t)ecx) & 0x1fu))) != 0u)) & (1u << (((uint32_t)ecx) & 0x1fu)));
     edi = edi | ((-(((uint32_t)ebp & (1u << (((uint32_t)ecx) & 0x1fu))) != 0u)) & (1u << (((uint32_t)ecx) & 0x1fu)));
     ecx = ((uint32_t)ecx) + 1u;
-    l_34 = esi;
-    l_38 = edi;
-    l_3c = (uintptr_t)(&g_1036c128);
-    l_40 = (uintptr_t)(&l_20);
+    l_34.f_0 = esi;
+    l_38.f_0 = edi;
+    l_3c.f_0 = (uintptr_t)(&g_1036c128);
+    l_40.f_0 = (uintptr_t)(&l_20);
     *out_ebx = ebx;
     *out_edx = edx;
     ((uint32_t)fn_10312031(-68, 0x0u, (*out_ecx), (uintptr_t)(&l_20), (uintptr_t)(&g_1036c128), ebp, edx, esi, esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_20), (uintptr_t)(&g_1036c128)));
@@ -144,25 +144,25 @@ L_10114d6a:;
 L_10114d6e:;
     eax = (uintptr_t)(&g_1036c124);
 L_10114d7a:;
-    l_34 = eax;
+    l_34.f_0 = eax;
     *out_edx = edx;
     t2 = GNString__copyData(-56, (uintptr_t)arg4, eax, 0u, eax, ebx, edx, &pnx_callee_eax, out_ecx, out_edx);
     t3 = (*out_edx);
-    l_34 = (uintptr_t)(&l_20);
+    l_34.f_0 = (uintptr_t)(&l_20);
     *out_edx = t3;
     (XI_AT(-56) std_string_assign_cstr((struct o_10109340_0 *)arg4, (uintptr_t)(&l_20), 0u, eax, &pnx_callee_eax, out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
     t5 = (XiFileManager_getVersionString(g_10662dcc, &pnx_callee_eax), pnx_callee_eax);
     t6 = (*out_edx);
-    l_34 = t5;
+    l_34.f_0 = t5;
     *out_edx = t6;
     t7 = (XI_AT(-56) std_string_assign_cstr((struct o_10109340_0 *)arg4, t5, 0u, eax, &pnx_callee_eax, out_edx));
     t8 = (*out_edx);
-    *out_ebx = l_24;
-    *out_esi = l_2c;
-    *out_edi = l_30;
-    *out_ebp = l_28;
+    *out_ebx = l_24.f_0;
+    *out_esi = l_2c.f_0;
+    *out_edi = l_30.f_0;
+    *out_ebp = l_28.f_0;
     *out_edx = t8;
     return t7;
 L_10114d75:;

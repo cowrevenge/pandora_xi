@@ -1,71 +1,116 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10089ff0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10089ff0 */
+#define XI_TYPED
 #include "XiAtelBuff_fn_10089ff0_10089ff0.h"
-#include "XiAtelBuff_fn_1008a080_1008a080.h"
 
-uint32_t XiAtelBuff_fn_10089ff0(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: XiAtelBuff_fn_1008a080 */
+#ifdef XI_JUDGE32
+#include "XiAtelBuff_fn_1008a080_1008a080.h"
+#ifdef XI_STACK
+#define XiAtelBuff_fn_1008a080(sp, a0, a1) (XiAtelBuff_fn_1008a080)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#else
+#define XiAtelBuff_fn_1008a080(sp, a0, a1) (XiAtelBuff_fn_1008a080)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#endif
+#else
+extern void XiAtelBuff_fn_1008a080(uintptr_t, uintptr_t);
+#define XiAtelBuff_fn_1008a080(sp, ...) (XiAtelBuff_fn_1008a080)(__VA_ARGS__)
+#endif
+uintptr_t XiAtelBuff_fn_10089ff0(uint32_t pnx_entry, struct o_10089ff0_1 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_10089ff0_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax = in_eax;
-    uint32_t ecx;
-    uint32_t t1;
-    uint32_t t10;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_4;
+#endif
+    uintptr_t reg_eax = in_eax;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    uintptr_t t10;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    ;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
     switch (pnx_entry)
     {
-    case 0x1008a001u: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); self = XI_CAST(struct XiAtelBuff *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1008a001;
-    case 0x1008a01fu: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); self = XI_CAST(struct XiAtelBuff *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1008a01f;
-    case 0x1008a05fu: eax = in_eax; ecx = (*out_ecx); self = XI_CAST(struct XiAtelBuff *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1008a05f;
-    case 0x1008a06fu: eax = in_eax; ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1008a06f;
-    default: break;
+        case 1:
+            eax = in_eax;
+            ecx = (*out_ecx);
+            in_edx = (*out_edx);
+            self = machine_esi;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
+            goto E_1008a001;
+        case 2:
+            eax = in_eax;
+            ecx = (*out_ecx);
+            in_edx = (*out_edx);
+            self = machine_esi;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
+            goto E_1008a01f;
+        case 3:
+            eax = in_eax;
+            ecx = (*out_ecx);
+            self = machine_esi;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
+            goto E_1008a05f;
+        case 4:
+            eax = in_eax;
+            ecx = (*out_ecx);
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
+            goto E_1008a06f;
+        default:
+            break;
     }
-E_10089ff0:
-    if (((self->field_0x13c) & 0x3f000u) != 0u)
+    if (((uint32_t)self->f_13c & 0x3f000u) != 0u)
     {
-        ecx = (self->field_0x13c);
-E_1008a001:
-        t1 = (((ecx & 0xfffff000u) - 1u ^ ecx) & 0x3f000u) ^ ecx;
-        self->field_0x13c = (uint32_t)(t1);
-;
-        if ((((ecx & 0xfffff000u) - 1u ^ ecx ^ ecx) & 0x3f000u) == 0u)
+        ecx = self->f_13c;
+    E_1008a001:;
+        t1 = (((((uint32_t)ecx & 0xfffff000u) - 1u) ^ (uint32_t)ecx) & 0x3f000u) ^ (uint32_t)ecx;
+        self->f_13c = t1;
+        if (((((((uint32_t)ecx & 0xfffff000u) - 1u) ^ (uint32_t)ecx) ^ (uint32_t)ecx) & 0x3f000u) == 0u)
         {
             eax = t1;
-E_1008a01f:
+        E_1008a01f:;
             *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t2 = (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 2u, (pnx_esp - 0x8u)), 0u);
+            XiAtelBuff_fn_1008a080(-12, (uintptr_t)self, 2u);
+            t2 = 0u;
             t3 = (*out_edx);
             *out_edx = t3;
-            t4 = (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 5u, (pnx_esp - 0x8u)), 0u);
+            XiAtelBuff_fn_1008a080(-12, (uintptr_t)self, 5u);
+            t4 = 0u;
             t5 = (*out_edx);
             *out_edx = t5;
-            t6 = (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 8u, (pnx_esp - 0x8u)), 0u);
+            XiAtelBuff_fn_1008a080(-12, (uintptr_t)self, 8u);
+            t6 = 0u;
             t7 = (*out_edx);
-            (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 0xbu, (pnx_esp - 0x8u)), 0u);
+            XiAtelBuff_fn_1008a080(-12, (uintptr_t)self, 0xbu);
             t8 = (*out_ecx);
-            t9 = (self->field_0x13c) & 0xfffc0fffu;
-            self->field_0x13c = (uint32_t)(t9);
-;
-            if ((uint8_t)arg1 != 0u)
+            t9 = (uint32_t)self->f_13c & 0xfffc0fffu;
+            self->f_13c = t9;
+            if (((uint8_t)arg1) != 0u)
             {
                 eax = t9;
-E_1008a05f:
-                t10 = (eax & 0xfffdefffu) | 0x1e000u;
-                self->field_0x13c = (uint32_t)(t10);
-;
+            E_1008a05f:;
+                t10 = ((uint32_t)eax & 0xfffdefffu) | 0x1e000u;
+                self->f_13c = t10;
             }
         }
     }
-E_1008a06f:
+E_1008a06f:;
     *out_esi = in_esi;
-    return (uint32_t)(eax);
+    return reg_eax;
 }
+
+#undef XiAtelBuff_fn_1008a080
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_fn_10089ff0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) XiAtelBuff_fn_10089ff0(((a0) == 0x1008a001u ? 1u : (a0) == 0x1008a01fu ? 2u : (a0) == 0x1008a05fu ? 3u : (a0) == 0x1008a06fu ? 4u : 0u), (struct o_10089ff0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10089ff0_1 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

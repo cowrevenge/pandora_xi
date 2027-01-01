@@ -12,13 +12,13 @@ void CYyModel_Destructor(struct o_1002b550_0 *self, uintptr_t in_eax, uintptr_t 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
-    struct o_10001cc0_1 **ecx;
+    struct o_100013c0_v172 **ecx;
     uintptr_t edx;
-    struct o_10001cc0_1 **t1;
+    struct o_100013c0_v172 **t1;
     uintptr_t t10;
     uint32_t t11;
     uintptr_t t12;
-    struct o_10001cc0_1 *t2;
+    struct o_100013c0_v172 *t2;
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
@@ -47,17 +47,17 @@ void CYyModel_Destructor(struct o_1002b550_0 *self, uintptr_t in_eax, uintptr_t 
     }
     *out_eax = eax;
     *out_edx = edx;
-    t5 = (uint32_t)((uint32_t)(CYyModel_Destructor_reset_member_helper_a(&self->f_9c), 0u));
+    t5 = (uint32_t)((uint32_t)(CYyModel_Destructor_reset_member_helper_a((struct o_10002780_0 *)(&self->p_9c)), 0u));
     t6 = (*out_edx);
-    t7 = (uint32_t)((uint32_t)((XI_AT(-8) CYyModel_Destructor_shared_step_a((struct o_100252f0_0 *)(&self->f_90), &pnx_callee_ecx)), 0u));
+    t7 = (uint32_t)((uint32_t)((XI_AT(-8) CYyModel_Destructor_shared_step_a((struct o_100252f0_0 *)(&self->p_90), &pnx_callee_ecx)), 0u));
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = (uint32_t)((uint32_t)(CYyModel_Destructor_reset_member_helper(&self->f_8c), 0u));
+    t9 = (uint32_t)((uint32_t)(CYyModel_Destructor_reset_member_helper((struct o_10002780_0 *)(&self->p_8c)), 0u));
     t10 = (*out_edx);
-    t11 = (uint32_t)((uint32_t)((XI_AT(-8) CYyModel_Destructor_shared_step_b((struct o_1001d1f0_0 *)(&self->f_74), t10, &pnx_callee_ecx, out_edx)), 0u));
+    t11 = (uint32_t)((uint32_t)((XI_AT(-8) CYyModel_Destructor_shared_step_b((struct o_1001d1f0_0 *)(&self->a_58[7]), t10, &pnx_callee_ecx, out_edx)), 0u));
     t12 = (*out_edx);
     *out_edx = t12;
-    (XI_AT(-4) CYyModel_Destructor_shared_step((struct o_100337c0_0 *)(&self->f_48), &pnx_callee_ecx));
+    (XI_AT(-4) CYyModel_Destructor_shared_step((struct o_100337c0_0 *)(&self->a_48[0]), &pnx_callee_ecx));
     return;
     return;
 }

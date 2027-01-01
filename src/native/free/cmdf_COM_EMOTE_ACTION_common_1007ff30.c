@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "cmdf_COM_EMOTE_ACTION_common_1007ff30.h"
 
-uint32_t cmdf_COM_EMOTE_ACTION_common(uintptr_t in_df, struct x_menu_conf1 *arg_0x4)
+uintptr_t cmdf_COM_EMOTE_ACTION_common(uintptr_t in_df, struct x_menu_conf1 *arg_0x4)
 {
     uintptr_t a_4;
     a_4 = (uintptr_t)arg_0x4;
@@ -151,8 +151,8 @@ L_1007ff80:;
     a_4 = eax;
 L_1007ff9b:;
     return 0u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmdf_COM_EMOTE_ACTION_common(a0, a1, a2) cmdf_COM_EMOTE_ACTION_common((uintptr_t)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a2))
+#define cmdf_COM_EMOTE_ACTION_common(a0, a1, a2) ((uint32_t)(uintptr_t)cmdf_COM_EMOTE_ACTION_common((uintptr_t)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a2)))

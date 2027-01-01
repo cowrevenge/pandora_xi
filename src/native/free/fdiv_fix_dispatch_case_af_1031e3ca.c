@@ -4,8 +4,7 @@
 
 uint32_t fdiv_fix_dispatch_case_af(void)
 {
-    XI_TRAP(0x31e3cdu, "int 6 reached");
-    XI_TRAP(0x31e3cdu, "no way on");
+    XI_TRAP(0u, "switch");
+    XI_TRAP(0u, "switch");
     return 0;
-    return 0u;
 }

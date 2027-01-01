@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMediaSample_empty_b_1025f8c0.h"
 
-void CMediaSample_empty_b(void)
+uint32_t CMediaSample_empty_b(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

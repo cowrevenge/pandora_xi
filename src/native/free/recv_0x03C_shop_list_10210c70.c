@@ -12,17 +12,17 @@ uint32_t recv_0x03C_shop_list(uintptr_t arg3, uint32_t in_edx, uintptr_t *out_ed
     }
     else
     {
-        if (g_1066450c->f_24 == 0u)
+        if (((struct o_10210c70_v4 *)g_1066450c)->f_24 == 0u)
         {
-            ecx = (uintptr_t)g_1066450c;
-            edx = (in_edx & 0xffffff00u) | g_1066450c->f_24;
+            ecx = g_1066450c;
+            edx = (in_edx & 0xffffff00u) | ((struct o_10210c70_v4 *)g_1066450c)->f_24;
         }
         else
         {
-            ecx = (uintptr_t)g_1066450c;
-            edx = (in_edx & 0xffffff00u) | g_1066450c->f_24;
+            ecx = g_1066450c;
+            edx = (in_edx & 0xffffff00u) | ((struct o_10210c70_v4 *)g_1066450c)->f_24;
             ((struct o_10210c70_v4 *)ecx)->f_25 = (uint8_t)1u;
-            ecx = (uintptr_t)g_1066450c;
+            ecx = g_1066450c;
         }
         ((struct o_10210c70_v5 *)ecx)->f_24 = (uint8_t)1u;
     }

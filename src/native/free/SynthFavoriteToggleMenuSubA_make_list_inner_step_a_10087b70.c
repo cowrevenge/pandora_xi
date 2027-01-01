@@ -7,9 +7,9 @@ uint32_t SynthFavoriteToggleMenuSubA_make_list_inner_step_a(uint32_t pnx_entry, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uint32_t eax;
     uint32_t ecx;
@@ -30,13 +30,13 @@ uint32_t SynthFavoriteToggleMenuSubA_make_list_inner_step_a(uint32_t pnx_entry, 
             in_esi = machine_esi;
             goto E_10087b88;
         case 4:
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10087b93;
         case 5:
             ecx = (uint32_t)(*out_ecx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10087b98;
         case 6:
             eax = machine_eax;
@@ -46,8 +46,7 @@ uint32_t SynthFavoriteToggleMenuSubA_make_list_inner_step_a(uint32_t pnx_entry, 
         default:
             break;
     }
-E_10087b70:;
-    t1 = CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(in_eax);
+    t1 = (uint32_t)CTkPersonaProf_OnDrawPrimitive_touch_globals_helper(in_eax);
     if (((uint8_t)t1) == 0u)
     {
         eax = t1;
@@ -82,7 +81,6 @@ L_10087bb4:;
 E_10087bb4:;
     *out_esi = in_esi;
     return eax & 0xffffff00u;
-    return eax;
 }
 
 #undef l_4

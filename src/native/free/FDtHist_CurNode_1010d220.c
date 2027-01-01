@@ -20,7 +20,7 @@ void FDtHist_CurNode(struct o_1010d220_0 *param_1, uintptr_t *out_eax)
             return;
         }
     }
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (0 & 0xffffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | (0 & 0xffffu));
     return;
 }
 

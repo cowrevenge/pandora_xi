@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "gcLoginCliinitProcStart_shared_step_10103970.h"
 
-uintptr_t gcLoginCliinitProcStart_shared_step(uintptr_t in_eax)
+uintptr_t gcLoginCliinitProcStart_shared_step(uint32_t in_eax)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -28,11 +28,11 @@ uintptr_t gcLoginCliinitProcStart_shared_step(uintptr_t in_eax)
 L_1010398e:;
     return 1u;
 L_10103994:;
-    eax = (uint32_t)in_eax & 0xffff0000u;
+    eax = in_eax & 0xffff0000u;
 L_10103997:;
     return eax;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcLoginCliinitProcStart_shared_step(a0) ((uint32_t)(uintptr_t)gcLoginCliinitProcStart_shared_step((uintptr_t)(uintptr_t)(a0)))
+#define gcLoginCliinitProcStart_shared_step(a0) ((uint32_t)(uintptr_t)gcLoginCliinitProcStart_shared_step((a0)))

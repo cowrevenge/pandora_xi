@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101edee0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101edee0 */
+#define XI_TYPED
 #include "YkWndImage_CalcLimit_101edee0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-uint32_t YkWndImage_CalcLimit(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t YkWndImage_CalcLimit(struct o_101edee0_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d1;
+    uintptr_t reg_eax = in_eax;
+    double d1;
     double d11;
     double d12;
     double d14;
@@ -18,79 +17,82 @@ double d1;
     double d7;
     double d8;
     double d9;
-    uint32_t eax = in_eax;
-    uint32_t edx;
+    uintptr_t eax;
+    uintptr_t edx;
     uint32_t t10;
     uint32_t t13;
-    uint32_t t4;
+    uintptr_t t4;
     double x0;
     double x1;
-    if (xi_ld8(self + (216)) == 0u)
+    if (self->f_d8_1 == 0u)
     {
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(self + (216));
-        d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (200)) - (double)xi_ldf32(self + (220))) * (double)xi_ldf32(self + (232))) + (double)xi_ldf32(self + (220)));
-        xi_stf32(self + (188), (float)((float)d1));
-        d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (204)) - (double)xi_ldf32(self + (224))) * (double)xi_ldf32(self + (232))) + (double)xi_ldf32(self + (224)));
-        xi_stf32(self + (192), (float)((float)d2));
-        d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (208)) - (double)xi_ldf32(self + (228))) * (double)xi_ldf32(self + (232))) + (double)xi_ldf32(self + (228)));
-        xi_stf32(self + (196), (float)((float)d3));
+        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_d8_1;
+        d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_c8) - ((double)self->f_dc)) * ((double)self->f_e8)) + ((double)self->f_dc));
+        self->f_bc = (float)((float)d1);
+        d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_cc) - ((double)self->f_e0)) * ((double)self->f_e8)) + ((double)self->f_e0));
+        self->f_c0 = (float)((float)d2);
+        d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_d0) - ((double)self->f_e4)) * ((double)self->f_e8)) + ((double)self->f_e4));
+        self->f_c4 = (float)((float)d3);
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
+        CTkInputCtrl_fn_10014cf0(eax, in_fswx, pnx_st, pnx_top, pnx_fcw);
         t4 = (*out_edx);
         d5 = xi_fpop(pnx_st, pnx_top);
-        if (xi_ld8(self + (216)) == 1u)
+        if (self->f_d8_1 == 1u)
         {
-            eax = xi_ld8(self + (216)) - 1u;
+            eax = self->f_d8_1 - 1u;
             edx = t4;
-            x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * (double)xi_ldf32(self + (212))) * (double)(XI_GLOBAL(float, 0x1032a334u)));
-            d7 = xi_fr(pnx_fcw, x0 + (double)xi_ldf32(self + (232)));
-            xi_stf32(self + (232), (float)((float)d7));
+            x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * ((double)self->f_d4)) * ((double)g_1032a334));
+            d7 = xi_fr(pnx_fcw, x0 + ((double)self->f_e8));
+            self->f_e8 = (float)((float)d7);
         }
         else
         {
-            eax = xi_ld8(self + (216)) - 1u;
+            eax = self->f_d8_1 - 1u;
             edx = t4;
-            x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * (double)xi_ldf32(self + (212))) * (double)(XI_GLOBAL(float, 0x1032a334u)));
-            if (eax == 1u)
+            x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * ((double)self->f_d4)) * ((double)g_1032a334));
+            if (((uint32_t)eax) == 1u)
             {
-                eax = eax - 1u;
+                eax = ((uint32_t)eax) - 1u;
                 goto L_101ee01b;
             }
-            eax = eax - 1u;
-            if (eax != 1u)
+            eax = ((uint32_t)eax) - 1u;
+            if (((uint32_t)eax) != 1u)
             {
-                eax = eax - 1u;
+                eax = ((uint32_t)eax) - 1u;
                 goto L_101edf90;
             }
-            eax = eax - 1u;
-            x1 = (double)xi_ldf32(self + (232));
-L_101edf7c: ;
-            d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, x1 + (double)(XI_GLOBAL(float, 0x1032b7b4u))) * x0) + (double)xi_ldf32(self + (232)));
-            xi_stf32(self + (232), (float)((float)d6));
-L_101edf90: ;
+            eax = ((uint32_t)eax) - 1u;
+            x1 = (double)self->f_e8;
+        L_101edf7c:;
+            d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, x1 + ((double)g_1032b7b4)) * x0) + ((double)self->f_e8));
+            self->f_e8 = (float)((float)d6);
+        L_101edf90:;
         }
-        d8 = (double)xi_ldf32(self + (232));
-        if ((xi_fsw(d8, (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx) & 0x100u) == 0u)
+        d8 = (double)self->f_e8;
+        if ((xi_fsw(d8, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x100u) == 0u)
         {
-            xi_st32(self + (232), (uint32_t)(0x3f800000u));
+            *(uint32_t *)&self->f_e8 = 0x3f800000u;
         }
     }
-    d9 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (196)) * (double)xi_ldf32(self + (104)));
-    xi_stf32(self + (88), (float)((float)d9));
-    t10 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u)));
-    d11 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (188)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t10 * xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / d9)) * (double)(XI_GLOBAL(float, 0x10329a08u))));
-    d12 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / d9);
-    xi_stf32(self + (36), (float)((float)d11));
-    t13 = (uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u)));
-    d14 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (192)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t13 * d12) * (double)(XI_GLOBAL(float, 0x10329a08u))));
-    xi_stf32(self + (40), (float)((float)d14));
-    return (uint32_t)(eax);
-L_101ee01b: ;
-    x1 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)xi_ldf32(self + (232)));
+    d9 = xi_fr(pnx_fcw, ((double)self->f_c4) * ((double)self->f_68_4));
+    self->f_58_4 = (float)((float)d9);
+    t10 = (uint32_t)((int16_t)((uint32_t)((struct o_106218b8 *)&g_10621838.a_7c[1])->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.a_7c[0])->f_0_4));
+    d11 = xi_fr(pnx_fcw, ((double)self->f_bc) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t10)) * xi_fr(pnx_fcw, ((double)g_1032961c) / d9)) * ((double)g_10329a08)));
+    d12 = xi_fr(pnx_fcw, ((double)g_1032961c) / d9);
+    self->f_24_4 = (float)((float)d11);
+    t13 = (uint32_t)((int16_t)((*((uint16_t *)((unsigned char *)&g_10621838.a_7c[1] + 2))) - (*((uint16_t *)((unsigned char *)&g_10621838.a_7c[0] + 2)))));
+    d14 = xi_fr(pnx_fcw, ((double)self->f_c0) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t13)) * d12) * ((double)g_10329a08)));
+    self->f_28_4 = (float)((float)d14);
+    return reg_eax;
+L_101ee01b:;
+    x1 = xi_fr(pnx_fcw, ((double)g_1032961c) - ((double)self->f_e8));
     goto L_101edf7c;
+    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndImage_CalcLimit(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)YkWndImage_CalcLimit((struct o_101edee0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

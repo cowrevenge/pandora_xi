@@ -5,51 +5,61 @@
 #include "TargetMenu_ZeroDwords_101633d0.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-void CodeOPENPASSWIN_do_ZeroDwords(struct o_101630b0_0 *self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+void CodeOPENPASSWIN_do_ZeroDwords(uintptr_t self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t *eax;
-    uint32_t **ecx;
+    uintptr_t reg_ecx = self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    struct o_10163130_t3 *ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
-    (TargetMenu_ZeroDwords((struct o_1000d950_0 *)self, (uintptr_t)self, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    {
+        pnx_callee_eax = (*out_eax);
+        (TargetMenu_ZeroDwords((struct o_101633d0_0 *)self, self, &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
+    }
     t1 = (*out_edx);
-    if (self->f_c == 0)
+    if (((struct o_101632a0_0 *)self)->f_c == 0)
     {
         edx = t1;
     }
     else
     {
-        ecx = self->f_c;
+        ecx = ((struct o_101632a0_0 *)self)->f_c;
         edx = t1;
         *out_edx = edx;
-        XI_CALL_AT(-4, (uintptr_t)(*(*ecx)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)ecx->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t2 = (*out_edx);
-        self->f_c = 0;
+        ((struct o_101632a0_0 *)self)->f_c = 0;
         edx = t2;
     }
-    if (self->f_10 != 0)
+    if (((struct o_101632a0_0 *)self)->f_10 != 0)
     {
-        eax = self->f_10;
-        if ((*eax) != 0)
+        eax = ((struct o_101632a0_0 *)self)->f_10;
+        if (((struct o_10010020_4 *)eax)->f_0 != 0)
         {
             if (eax != 0)
             {
-                *out_eax = (uintptr_t)eax;
+                *out_eax = eax;
                 *out_edx = edx;
-                t3 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*eax), in_edi, edx, in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                {
+                    pnx_callee_eax = (*out_eax);
+                    t3 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)((struct o_10010020_4 *)eax)->f_0, reg_edi, (*out_edx), reg_esi, (struct o_10071ec0_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                }
                 t4 = (*out_edx);
-                ((XI_AT(-8) YmResource_fn_10071050((uintptr_t)eax, 0u, 0u, &pnx_callee_ecx, out_edx)), 0u);
-                self->f_10 = 0;
+                {
+                    reg_ecx = self + 0x10u;
+                    (XI_AT(-8) YmResource_fn_10071050((*out_eax), reg_edi, reg_esi, &reg_ecx, out_edx));
+                }
+                ((struct o_101632a0_0 *)self)->f_10 = 0u;
             }
         }
     }
@@ -57,4 +67,4 @@ void CodeOPENPASSWIN_do_ZeroDwords(struct o_101630b0_0 *self, uintptr_t in_edi, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CodeOPENPASSWIN_do_ZeroDwords(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CodeOPENPASSWIN_do_ZeroDwords((struct o_101630b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define CodeOPENPASSWIN_do_ZeroDwords(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CodeOPENPASSWIN_do_ZeroDwords((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

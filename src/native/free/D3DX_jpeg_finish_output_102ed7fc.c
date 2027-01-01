@@ -61,7 +61,7 @@ L_102ed82b:;
     edx = t3;
     goto L_102ed848;
 L_102ed84b:;
-    if (((struct o_102ed4ce_v56 *)arg1->f_18c)->f_11 != 0u)
+    if (((struct o_102ed4ce_v60 *)arg1->f_18c)->f_11 != 0u)
     {
         eax = arg1->f_18c;
         goto L_102ed86a;
@@ -69,7 +69,7 @@ L_102ed84b:;
     eax = arg1->f_18c;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = XI_CALL_AT(-8, (uintptr_t)((struct o_102ed4ce_v56 *)eax)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
+    t4 = XI_CALL_AT(-8, (uintptr_t)((struct o_102ed4ce_v60 *)eax)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
     t5 = (uint32_t)(*out_edx);
     if (t4 == 0)
     {

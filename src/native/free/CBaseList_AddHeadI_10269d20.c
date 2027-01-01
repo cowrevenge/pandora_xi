@@ -3,7 +3,7 @@
 #include "CBaseList_AddHeadI_10269d20.h"
 #include "Allocator_Generic_10311bfb.h"
 
-struct o_10269d20_2 *CBaseList_AddHeadI(struct o_10269d20_0 *self, struct o_10269320_9 *arg1, struct o_10269d20_2 *in_eax, uintptr_t in_edx)
+struct o_10269320_v237 *CBaseList_AddHeadI(struct o_10269d20_0 *self, struct o_10269320_9 *arg1, struct o_10269320_v237 *in_eax, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -38,7 +38,7 @@ L_10269d3b:;
         eax = (uintptr_t)t3;
         goto L_10269d4d;
     }
-    return ((struct o_10269d20_2 *)eax);
+    return ((struct o_10269320_v237 *)eax);
 L_10269d4d:;
     ((struct o_10269d20_v7 *)eax)->f_0 = 0;
     ((struct o_10269d20_v7 *)eax)->f_8 = arg1;
@@ -52,14 +52,14 @@ L_10269d4d:;
     self->f_4 = (uintptr_t)((struct o_10269d20_v7 *)eax);
     self->f_0 = (struct o_10269ac0_v15 *)((struct o_10269d20_v7 *)eax);
     self->f_8 = (uint32_t)(t4 + 1u);
-    return (struct o_10269d20_2 *)((struct o_10269d20_v7 *)eax);
+    return (struct o_10269320_v237 *)((struct o_10269d20_v7 *)eax);
 L_10269d75:;
     ((struct o_10269ac0_v15 *)ecx)->f_0 = (struct o_10269c30_v5 *)((struct o_10269d20_v7 *)eax);
     t5 = self->f_8;
     self->f_0 = (struct o_10269ac0_v15 *)((struct o_10269d20_v7 *)eax);
     self->f_8 = (uint32_t)(t5 + 1u);
-    return (struct o_10269d20_2 *)((struct o_10269d20_v7 *)eax);
+    return (struct o_10269320_v237 *)((struct o_10269d20_v7 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseList_AddHeadI(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a4) CBaseList_AddHeadI((struct o_10269d20_0 *)(uintptr_t)(a0), (struct o_10269320_9 *)(uintptr_t)(a1), (struct o_10269d20_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))))
+#define CBaseList_AddHeadI(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a4) CBaseList_AddHeadI((struct o_10269d20_0 *)(uintptr_t)(a0), (struct o_10269320_9 *)(uintptr_t)(a1), (struct o_10269320_v237 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))))

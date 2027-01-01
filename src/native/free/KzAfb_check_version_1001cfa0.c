@@ -6,7 +6,7 @@
 
 void KzAfb_check_version(struct o_1001cfa0_0 *param_1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (uint32_t)(*out_ecx);
+    *out_esi = (*out_ecx);
     if (((int8_t)param_1->f_1f) != '\0')
     {
         *out_eax = (Kz_check_version_noop(), 0u);

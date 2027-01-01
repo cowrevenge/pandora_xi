@@ -30,22 +30,22 @@ uintptr_t format_angle_bracket_value(struct o_1013af90_0 *self, uintptr_t arg1, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_21c (*(uintptr_t *)(uintptr_t)(xi_my + (-540)))
-#define l_218 (*(uintptr_t *)(uintptr_t)(xi_my + (-536)))
-#define l_214 (*(uint32_t *)(uintptr_t)(xi_my + (-532)))
-#define l_210 (*(uintptr_t *)(uintptr_t)(xi_my + (-528)))
-#define l_20c (*(uintptr_t *)(uintptr_t)(xi_my + (-524)))
-#define l_208 (*(uintptr_t *)(uintptr_t)(xi_my + (-520)))
-#define l_204 (*(uintptr_t *)(uintptr_t)(xi_my + (-516)))
+#define l_21c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-540)))
+#define l_218 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-536)))
+#define l_214 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-532)))
+#define l_210 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-528)))
+#define l_20c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-524)))
+#define l_208 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-520)))
+#define l_204 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-516)))
 #define l_200 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-512)))
 #else
-    uintptr_t l_21c;
-    uintptr_t l_218;
-    uint32_t l_214;
-    uintptr_t l_210;
-    uintptr_t l_20c;
-    uintptr_t l_208;
-    uintptr_t l_204;
+    struct o_10010020_4 l_21c;
+    struct o_10010020_4 l_218;
+    struct o_100013c0_t3 l_214;
+    struct o_10010020_4 l_210;
+    struct o_10010020_4 l_20c;
+    struct o_10010020_4 l_208;
+    struct o_10010020_4 l_204;
     struct x_YmMcb l_200;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -63,13 +63,13 @@ uintptr_t format_angle_bracket_value(struct o_1013af90_0 *self, uintptr_t arg1, 
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
-    l_204 = in_esi;
+    l_204.f_0 = in_esi;
     if (((uint16_t)arg2) == 0u)
     {
         eax = in_eax;
         goto L_1013b003;
     }
-    l_208 = 0x3eu;
+    l_208.f_0 = 0x3eu;
     *out_edx = in_edx;
     t1 = self->f_14;
     t2 = XiAtelMess_expand_entry_text(-524, 0x0u, (uintptr_t)t1, 0x3eu, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0x3eu);
@@ -83,22 +83,22 @@ uintptr_t format_angle_bracket_value(struct o_1013af90_0 *self, uintptr_t arg1, 
     }
     ecx = t3;
     edx = t4;
-    l_208 = (uint32_t)((uint16_t)arg2);
-    l_20c = (uintptr_t)(((struct o_1036fdcc *)&g_1036fdc4.f_8));
-    l_210 = arg1;
-    t5 = ((uint32_t)fn_10312031(-532, 0x0u, (*out_ecx), arg1, (uintptr_t)(((struct o_1036fdcc *)&g_1036fdc4.f_8)), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg1, (uintptr_t)(((struct o_1036fdcc *)&g_1036fdc4.f_8))));
-    *out_esi = l_204;
+    l_208.f_0 = (uint32_t)((uint16_t)arg2);
+    l_20c.f_0 = (uintptr_t)(&g_1036fdcc);
+    l_210.f_0 = arg1;
+    t5 = ((uint32_t)fn_10312031(-532, 0x0u, (*out_ecx), arg1, (uintptr_t)(&g_1036fdcc), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg1, (uintptr_t)(&g_1036fdcc)));
+    *out_esi = l_204.f_0;
     return eax;
 L_1013afd7:;
-    l_208 = eax;
-    l_20c = (uintptr_t)(&g_1036fdc4);
-    l_210 = (uintptr_t)(&l_200);
+    l_208.f_0 = eax;
+    l_20c.f_0 = (uintptr_t)(&g_1036fdc4);
+    l_210.f_0 = (uintptr_t)(&l_200);
     *out_ecx = (uintptr_t)(&l_200);
     ((uint32_t)fn_10312031(-532, 0x0u, (*out_ecx), (uintptr_t)(&l_200), (uintptr_t)(&g_1036fdc4), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_200), (uintptr_t)(&g_1036fdc4)));
     t6 = (*out_ecx);
-    l_214 = (uint32_t)((uint16_t)arg2);
-    l_218 = (uintptr_t)(&l_200);
-    l_21c = arg1;
+    l_214.f_0 = (uint32_t)((uint16_t)arg2);
+    l_218.f_0 = (uintptr_t)(&l_200);
+    l_21c.f_0 = arg1;
     t7 = ((uint32_t)fn_10312031(-544, 0x0u, (*out_ecx), arg1, (uintptr_t)(&l_200), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg1, (uintptr_t)(&l_200)));
     eax = t7;
 L_1013b003:;

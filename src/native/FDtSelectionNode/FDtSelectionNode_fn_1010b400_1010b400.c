@@ -4,7 +4,7 @@
 #include "FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112780_10112780.h"
 #include "FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810_10112810.h"
 
-uint32_t FDtSelectionNode_fn_1010b400(struct o_1010b400_0 *self, uint32_t *arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t FDtSelectionNode_fn_1010b400(struct o_1010b400_0 *self, struct o_100013c0_t3 *arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -16,12 +16,12 @@ uint32_t FDtSelectionNode_fn_1010b400(struct o_1010b400_0 *self, uint32_t *arg1,
     uintptr_t esi;
     uintptr_t t1;
     uint32_t t2;
-    struct o_10009710_1 *t3;
+    struct o_100057d0_v234 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
-    if ((*arg1) == 0u)
+    if (arg1->f_0 == 0u)
     {
         goto L_1010b488;
     }
@@ -41,8 +41,8 @@ L_1010b427:;
         goto L_1010b448;
     }
     eax = (uintptr_t)((struct o_1010b400_v12 *)esi)->f_8;
-    *out_edx = (uintptr_t)(*((struct o_1010b400_v12 *)esi)->f_0);
-    t3 = *((struct o_1010b400_v12 *)esi)->f_0;
+    *out_edx = (uintptr_t)((struct o_1010b400_v12 *)esi)->f_0->f_0;
+    t3 = ((struct o_1010b400_v12 *)esi)->f_0->f_0;
     XI_CALL_AT(-12, (uintptr_t)t3->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1010b400_v12 *)esi)->f_0, (uintptr_t)arg1);
     t4 = (*out_edx);
     if (((struct o_1010b400_v12 *)esi)->f_8 == 0)
@@ -68,7 +68,7 @@ L_1010b44b:;
         goto L_1010b46c;
     }
     *out_edx = edx;
-    XI_CALL_AT(-12, (uintptr_t)(*((struct o_1010b400_v12 *)esi)->f_0)->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1010b400_v12 *)esi)->f_0, (uintptr_t)arg1);
+    XI_CALL_AT(-12, (uintptr_t)((struct o_1010b400_v12 *)esi)->f_0->f_0->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1010b400_v12 *)esi)->f_0, (uintptr_t)arg1);
     t5 = (*out_edx);
     if (((struct o_1010b400_v12 *)esi)->f_8 == 0)
     {
@@ -93,4 +93,4 @@ L_1010b488:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtSelectionNode_fn_1010b400(a0, a1, a2, a3, a4, a5) (XI_SP(a4) FDtSelectionNode_fn_1010b400((struct o_1010b400_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define FDtSelectionNode_fn_1010b400(a0, a1, a2, a3, a4, a5) (XI_SP(a4) FDtSelectionNode_fn_1010b400((struct o_1010b400_0 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

@@ -1,50 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009edd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1009edd0 */
+#define XI_TYPED
 #include "RecvWpos_step_spell_id_is_valid_1009edd0.h"
 #include "packet_byte_to_radians_100dd990.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-void RecvWpos_step_spell_id_is_valid(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void RecvWpos_step_spell_id_is_valid(uintptr_t self, struct o_1009edd0_1 *arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d6;
-    uint32_t ecx;
+    uintptr_t pnx_callee_eax = 0u;
+    double d6;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t7;
-    uint32_t t8;
-    t1 = xi_ld16(XI_PTR(unsigned char *, arg1) + (20));
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    uintptr_t t5;
+    uintptr_t t7;
+    uintptr_t t8;
+    t1 = arg1->f_14;
+    *out_ecx = self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (spell_id_is_valid(t1, &pnx_callee_eax), pnx_callee_eax);
+    {
+        pnx_callee_eax = t1;
+        t2 = (spell_id_is_valid(t1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
     t3 = (*out_ecx);
-    t4 = (*out_edx);
-    if ((uint8_t)t2 != 0u)
+    t4 = (uint32_t)(*out_edx);
+    if (((uint8_t)t2) != 0u)
     {
         ecx = t3;
         edx = t4;
-        if (xi_ld32(XI_PTR(unsigned char *, arg1) + (16)) != 0u)
+        if (arg1->f_10 != 0u)
         {
-            t5 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (23));
-            pnx_esp = pnx_sp0_src - 0x4u;
-            packet_byte_to_radians(t5, t5, pnx_st, pnx_top, 0u);
+            t5 = ((uint32_t)ecx & 0xffffff00u) | arg1->f_17;
+            packet_byte_to_radians(t5, pnx_st, pnx_top, pnx_fcw);
             d6 = xi_fpop(pnx_st, pnx_top);
-            t7 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg1) + (20)) * 4u));
-            xi_st32(XI_PTR(unsigned char *, t7) + (20), (uint32_t)(0u));
-            xi_stf32(XI_PTR(unsigned char *, t7) + (24), (float)((float)d6));
-            xi_st32(XI_PTR(unsigned char *, t7) + (28), (uint32_t)(0u));
-            t8 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg1) + (20)) * 4u));
-            xi_st32(XI_PTR(unsigned char *, t8) + (52), (uint32_t)(0u));
-            xi_stf32(XI_PTR(unsigned char *, t8) + (56), (float)((float)d6));
-            xi_st32(XI_PTR(unsigned char *, t8) + (60), (uint32_t)(0u));
+            t7 = g_10480af0.a_0[arg1->f_14];
+            *(uint32_t *)&((struct o_10077cf0_v12 *)t7)->f_14 = 0u;
+            ((struct o_10077cf0_v12 *)t7)->f_18 = (float)((float)d6);
+            *(uint32_t *)&((struct o_10077cf0_v12 *)t7)->f_1c = 0u;
+            t8 = g_10480af0.a_0[arg1->f_14];
+            *(uint32_t *)&((struct o_10077cf0_v12 *)t8)->f_34 = 0u;
+            ((struct o_10077cf0_v12 *)t8)->f_38 = (float)((float)d6);
+            *(uint32_t *)&((struct o_10077cf0_v12 *)t8)->f_3c = 0u;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define RecvWpos_step_spell_id_is_valid(a0, a1, a2, a3, a4, a5, a6, a7, a8) RecvWpos_step_spell_id_is_valid((uintptr_t)(uintptr_t)(a0), (struct o_1009edd0_1 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

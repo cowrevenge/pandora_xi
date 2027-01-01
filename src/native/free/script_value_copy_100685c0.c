@@ -1,13 +1,13 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100685c0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100685c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_value_copy_100685c0.h"
 
-void script_value_copy(struct o_10062900_1 *param_1, struct o_10062900_1 *param_2)
+uint32_t script_value_copy(uint32_t *param_1, uint32_t *param_2)
 {
-    param_1->a_0[0].f_0 = param_2->a_0[0].f_0;
-    param_1->a_0[0].f_4 = param_2->a_0[0].f_4;
-    return;
-}
+    uint32_t t1;
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define script_value_copy(a0, a1) script_value_copy((struct o_10062900_1 *)(uintptr_t)(a0), (struct o_10062900_1 *)(uintptr_t)(a1))
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1)), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2)))));
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2) + 4u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 4u), (uint32_t)(t1));
+    return (uint32_t)(uintptr_t)(param_1);
+}

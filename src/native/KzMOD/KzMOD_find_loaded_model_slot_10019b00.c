@@ -4,7 +4,7 @@
 
 uint32_t KzMOD_find_loaded_model_slot(uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
 
@@ -34,5 +34,5 @@ L_10019b11: ;
         eax = (XI_GLOBAL(uint32_t, 0x10462430u));
     }
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }

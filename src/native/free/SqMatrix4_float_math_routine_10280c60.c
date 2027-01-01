@@ -34,7 +34,7 @@ uintptr_t SqMatrix4_float_math_routine(uintptr_t arg_0x4, float arg_0x8, float a
     t1->f_3c = 0u;
     d3 = xi_fr(pnx_fcw, g_1032a100 - d2);
     d4 = xi_fr(pnx_fcw, sin((double)arg_0x14));
-    arg_0x14 = (float)((float)d3);
+    arg_0x14 = xi_as_f32(xi_as_u32((float)((float)d3)));
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x8) * xi_fr(pnx_fcw, d3 * ((double)arg_0x8))) + d2);
     d6 = xi_fr(pnx_fcw, d3 * ((double)arg_0x8));
     t1->f_0 = (float)((float)d5);
@@ -43,10 +43,9 @@ uintptr_t SqMatrix4_float_math_routine(uintptr_t arg_0x4, float arg_0x8, float a
     d9 = xi_fr(pnx_fcw, d4 * ((double)arg_0x10));
     t1->f_4 = (float)((float)d8);
     d10 = xi_fr(pnx_fcw, d6 * ((double)arg_0x10));
-    float arg_0x4_f;
-    arg_0x4_f = (float)(d10);
+    arg_0x4 = xi_as_u32((float)((float)d10));
     d11 = (double)((float)xi_fr(pnx_fcw, d4 * ((double)arg_0xc)));
-    d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * ((double)arg_0xc)) + ((double)arg_0x4_f));
+    d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * ((double)arg_0xc)) + ((double)xi_as_f32((uint32_t)arg_0x4)));
     t1->f_8 = (float)((float)d12);
     t1->f_10 = (float)((float)xi_fr(pnx_fcw, d9 + d7));
     d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0xc) * xi_fr(pnx_fcw, ((double)arg_0x14) * ((double)arg_0xc))) + d2);
@@ -56,13 +55,12 @@ uintptr_t SqMatrix4_float_math_routine(uintptr_t arg_0x4, float arg_0x8, float a
     d16 = xi_fr(pnx_fcw, d15 - xi_fr(pnx_fcw, d4 * ((double)arg_0x8)));
     d17 = xi_fr(pnx_fcw, d4 * ((double)arg_0x8));
     t1->f_18 = (float)((float)d16);
-    d18 = xi_fr(pnx_fcw, ((double)arg_0x4_f) - d11);
+    d18 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg_0x4)) - d11);
     t1->f_20 = (float)((float)d18);
     t1->f_24 = (float)((float)xi_fr(pnx_fcw, d17 + d15));
     d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x14) * ((double)arg_0x10)) * ((double)arg_0x10)) + d2);
     t1->f_28 = (float)((float)d19);
     return (uintptr_t)t1;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

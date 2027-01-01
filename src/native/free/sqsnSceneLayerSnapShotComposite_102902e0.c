@@ -1,143 +1,135 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102902e0 */
 #define XI_TYPED
 #include "sqsnSceneLayerSnapShotComposite_102902e0.h"
-
-/* not converted yet: SqgxTextureImage_CompositeBlendPasses */
-#ifdef XI_JUDGE32
 #include "SqgxTextureImage_CompositeBlendPasses_102813d0.h"
-#ifdef XI_STACK
-#define SqgxTextureImage_CompositeBlendPasses(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (SqgxTextureImage_CompositeBlendPasses)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
-#else
-#define SqgxTextureImage_CompositeBlendPasses(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (SqgxTextureImage_CompositeBlendPasses)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
-#endif
-#else
-extern void SqgxTextureImage_CompositeBlendPasses(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define SqgxTextureImage_CompositeBlendPasses(sp, ...) (SqgxTextureImage_CompositeBlendPasses)(__VA_ARGS__)
-#endif
-uint32_t sqsnSceneLayerSnapShotComposite(struct o_102902e0_0 *arg1, uint32_t arg2, uint32_t in_edi, uintptr_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx)
+
+uint32_t sqsnSceneLayerSnapShotComposite(struct o_102902e0_0 *arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_110 (*(uintptr_t *)(uintptr_t)(xi_my + (-272)))
-#define l_10c (*(float *)(uintptr_t)(xi_my + (-268)))
-#define l_108 (*(uintptr_t *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(uintptr_t *)(uintptr_t)(xi_my + (-260)))
-#define l_100 (*(struct o_n18636 *)(uintptr_t)(xi_my + (-256)))
-#define l_fc (*(struct o_n18636 *)(uintptr_t)(xi_my + (-252)))
-#define l_f8 (*(uint32_t *)(uintptr_t)(xi_my + (-248)))
-#define l_f4 (*(uint32_t *)(uintptr_t)(xi_my + (-244)))
-#define l_f0 (*(uint32_t *)(uintptr_t)(xi_my + (-240)))
-#define l_ec (*(uint32_t *)(uintptr_t)(xi_my + (-236)))
-#define l_e8 (*(uint32_t *)(uintptr_t)(xi_my + (-232)))
-#define l_e4 (*(uint32_t *)(uintptr_t)(xi_my + (-228)))
-#define l_e0 (*(uint32_t *)(uintptr_t)(xi_my + (-224)))
-#define l_dc (*(uint32_t *)(uintptr_t)(xi_my + (-220)))
-#define l_d8 (*(uint32_t *)(uintptr_t)(xi_my + (-216)))
-#define l_d4 (*(uint32_t *)(uintptr_t)(xi_my + (-212)))
-#define l_d0 (*(uint32_t *)(uintptr_t)(xi_my + (-208)))
-#define l_cc (*(uint32_t *)(uintptr_t)(xi_my + (-204)))
-#define l_c8 (*(uint32_t *)(uintptr_t)(xi_my + (-200)))
-#define l_c4 (*(uint32_t *)(uintptr_t)(xi_my + (-196)))
-#define l_c0 (*(uint32_t *)(uintptr_t)(xi_my + (-192)))
-#define l_bc (*(uint32_t *)(uintptr_t)(xi_my + (-188)))
-#define l_b8 (*(uint32_t *)(uintptr_t)(xi_my + (-184)))
-#define l_b4 (*(uint32_t *)(uintptr_t)(xi_my + (-180)))
-#define l_b0 (*(uint32_t *)(uintptr_t)(xi_my + (-176)))
-#define l_ac (*(uint32_t *)(uintptr_t)(xi_my + (-172)))
-#define l_a8 (*(uint32_t *)(uintptr_t)(xi_my + (-168)))
-#define l_a4 (*(uint32_t *)(uintptr_t)(xi_my + (-164)))
-#define l_a0 (*(uint32_t *)(uintptr_t)(xi_my + (-160)))
-#define l_9c (*(uint32_t *)(uintptr_t)(xi_my + (-156)))
-#define l_98 (*(uint32_t *)(uintptr_t)(xi_my + (-152)))
-#define l_94 (*(uint32_t *)(uintptr_t)(xi_my + (-148)))
-#define l_90 (*(uint32_t *)(uintptr_t)(xi_my + (-144)))
-#define l_8c (*(uint32_t *)(uintptr_t)(xi_my + (-140)))
-#define l_88 (*(uint32_t *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(uint32_t *)(uintptr_t)(xi_my + (-132)))
+#define l_110 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-272)))
+#define l_10c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-268)))
+#define l_108 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-264)))
+#define l_104 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-260)))
+#define l_100 (*(struct o_100b0a00_v156 *)(uintptr_t)(xi_my + (-256)))
+#define l_fc (*(struct o_100b0a00_v156 *)(uintptr_t)(xi_my + (-252)))
+#define l_f8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-248)))
+#define l_f4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-244)))
+#define l_f0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-240)))
+#define l_ec (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-236)))
+#define l_e8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-232)))
+#define l_e4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-228)))
+#define l_e0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-224)))
+#define l_dc (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-220)))
+#define l_d8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-216)))
+#define l_d4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-212)))
+#define l_d0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-208)))
+#define l_cc (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-204)))
+#define l_c8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-200)))
+#define l_c4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-196)))
+#define l_c0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-192)))
+#define l_bc (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-188)))
+#define l_b8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-184)))
+#define l_b4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-180)))
+#define l_b0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-176)))
+#define l_ac (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-172)))
+#define l_a8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-168)))
+#define l_a4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-164)))
+#define l_a0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-160)))
+#define l_9c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-156)))
+#define l_98 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-152)))
+#define l_94 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-148)))
+#define l_90 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-144)))
+#define l_8c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-140)))
+#define l_88 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-132)))
 #define l_80 ((uint8_t *)(uintptr_t)(xi_my + (-128)))
 #define l_7c ((uint8_t *)(uintptr_t)(xi_my + (-124)))
 #else
-    uintptr_t l_110;
-    float l_10c;
-    uintptr_t l_108;
-    uintptr_t l_104;
-    struct o_n18636 l_100;
-    struct o_n18636 l_fc;
-    uint32_t l_f8;
-    uint32_t l_f4;
-    uint32_t l_f0;
-    uint32_t l_ec;
-    uint32_t l_e8;
-    uint32_t l_e4;
-    uint32_t l_e0;
-    uint32_t l_dc;
-    uint32_t l_d8;
-    uint32_t l_d4;
-    uint32_t l_d0;
-    uint32_t l_cc;
-    uint32_t l_c8;
-    uint32_t l_c4;
-    uint32_t l_c0;
-    uint32_t l_bc;
-    uint32_t l_b8;
-    uint32_t l_b4;
-    uint32_t l_b0;
-    uint32_t l_ac;
-    uint32_t l_a8;
-    uint32_t l_a4;
-    uint32_t l_a0;
-    uint32_t l_9c;
-    uint32_t l_98;
-    uint32_t l_94;
-    uint32_t l_90;
-    uint32_t l_8c;
-    uint32_t l_88;
-    uint32_t l_84;
+    struct o_100013c0_t3 l_110;
+    struct o_10014390_v713 l_10c;
+    struct o_10010020_4 l_108;
+    struct o_100013c0_t3 l_104;
+    struct o_100b0a00_v156 l_100;
+    struct o_100b0a00_v156 l_fc;
+    struct o_100013c0_t3 l_f8;
+    struct o_100013c0_t3 l_f4;
+    struct o_100013c0_t3 l_f0;
+    struct o_100013c0_t3 l_ec;
+    struct o_100013c0_t3 l_e8;
+    struct o_100013c0_t3 l_e4;
+    struct o_100013c0_t3 l_e0;
+    struct o_100013c0_t3 l_dc;
+    struct o_100013c0_t3 l_d8;
+    struct o_100013c0_t3 l_d4;
+    struct o_100013c0_t3 l_d0;
+    struct o_100013c0_t3 l_cc;
+    struct o_100013c0_t3 l_c8;
+    struct o_100013c0_t3 l_c4;
+    struct o_100013c0_t3 l_c0;
+    struct o_100013c0_t3 l_bc;
+    struct o_100013c0_t3 l_b8;
+    struct o_100013c0_t3 l_b4;
+    struct o_100013c0_t3 l_b0;
+    struct o_100013c0_t3 l_ac;
+    struct o_100013c0_t3 l_a8;
+    struct o_100013c0_t3 l_a4;
+    struct o_100013c0_t3 l_a0;
+    struct o_100013c0_t3 l_9c;
+    struct o_100013c0_t3 l_98;
+    struct o_100013c0_t3 l_94;
+    struct o_100013c0_t3 l_90;
+    struct o_100013c0_t3 l_8c;
+    struct o_100013c0_t3 l_88;
+    struct o_100013c0_t3 l_84;
     uint8_t l_80[4];
     uint8_t l_7c[124];
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_edi = in_edi;
+    uintptr_t reg_edx = 0u;
+    uint32_t reg_esi = in_esi;
     double d1;
     double d2;
-    uint32_t eax = 0u;
-    struct o_102902e0_v11 *ecx;
-    uintptr_t t3;
+    uint32_t eax;
+    struct o_102902e0_v13 *ecx;
+    uint32_t t3;
     double x0;
     l_100.f_0_4 = 0xbf7cb3f6u;
     l_fc.f_0_4 = 0xba67ff58u;
-    l_f8 = 0xbf489396u;
-    l_f4 = 0xbf2c0757u;
-    l_f0 = 0xbe31f96au;
-    l_ec = 0x3eec2dcfu;
-    l_e8 = 0xbf376b6eu;
-    l_e4 = 0x3e925d29u;
-    l_e0 = 0x3f6af7d3u;
-    l_dc = 0x3f77abebu;
-    l_d8 = 0xbf1ae32eu;
-    l_d4 = 0x3e13393bu;
-    l_d0 = 0xbef54de8u;
-    l_cc = 0x3ebb3d6cu;
-    l_c8 = 0x3eb9dd7fu;
-    l_c4 = 0xbf1a933au;
-    l_c0 = 0x3eb8956cu;
-    l_bc = 0x3f5b5bb4u;
-    l_b8 = 0xbf0b0718u;
-    l_b4 = 0xbec31d93u;
-    l_b0 = 0xbee24dd3u;
-    l_ac = 0x3f07f716u;
-    l_a8 = 0x3d352114u;
-    l_a4 = 0x3f4be39fu;
-    l_a0 = 0xbdcf31b1u;
-    l_9c = 0xbe3e3971u;
-    l_98 = 0xbeff9df5u;
-    l_94 = 0xbe22c94bu;
-    l_90 = 0x3f06b713u;
-    l_8c = 0x3f230f49u;
-    l_88 = 0x3f7417ecu;
-    l_84 = 0u;
+    l_f8.f_0 = 0xbf489396u;
+    l_f4.f_0 = 0xbf2c0757u;
+    l_f0.f_0 = 0xbe31f96au;
+    l_ec.f_0 = 0x3eec2dcfu;
+    l_e8.f_0 = 0xbf376b6eu;
+    l_e4.f_0 = 0x3e925d29u;
+    l_e0.f_0 = 0x3f6af7d3u;
+    l_dc.f_0 = 0x3f77abebu;
+    l_d8.f_0 = 0xbf1ae32eu;
+    l_d4.f_0 = 0x3e13393bu;
+    l_d0.f_0 = 0xbef54de8u;
+    l_cc.f_0 = 0x3ebb3d6cu;
+    l_c8.f_0 = 0x3eb9dd7fu;
+    l_c4.f_0 = 0xbf1a933au;
+    l_c0.f_0 = 0x3eb8956cu;
+    l_bc.f_0 = 0x3f5b5bb4u;
+    l_b8.f_0 = 0xbf0b0718u;
+    l_b4.f_0 = 0xbec31d93u;
+    l_b0.f_0 = 0xbee24dd3u;
+    l_ac.f_0 = 0x3f07f716u;
+    l_a8.f_0 = 0x3d352114u;
+    l_a4.f_0 = 0x3f4be39fu;
+    l_a0.f_0 = 0xbdcf31b1u;
+    l_9c.f_0 = 0xbe3e3971u;
+    l_98.f_0 = 0xbeff9df5u;
+    l_94.f_0 = 0xbe22c94bu;
+    l_90.f_0 = 0x3f06b713u;
+    l_8c.f_0 = 0x3f230f49u;
+    l_88.f_0 = 0x3f7417ecu;
+    l_84.f_0 = 0u;
     eax = 0u;
     ecx = &arg1->f_48->a_0[(int32_t)arg2];
     x0 = (double)arg1->f_48->a_0[(int32_t)arg2].f_0;
@@ -153,15 +145,18 @@ L_10290408:;
     }
     eax = eax + 8u;
     t3 = *(uint32_t *)&ecx->f_10;
-    l_104 = t3;
-    l_108 = (uintptr_t)(l_80);
-    *(uint32_t *)&l_10c = (uint32_t)t3;
-    l_10c = (float)((float)((double)((float)((double)((int32_t)t3)))));
-    l_110 = t3;
-    return (SqgxTextureImage_CompositeBlendPasses(-276, 0x0u, (uintptr_t)((void *)(*out_ecx)), t3, cow_f2bits((double)((float)((double)((int32_t)t3)))), in_esi, in_edi, in_esi, t3, cow_f2bits((double)((float)((double)((int32_t)t3)))), pnx_st, pnx_top, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    l_104.f_0 = t3;
+    l_108.f_0 = (uintptr_t)(l_80);
+    *(uint32_t *)&l_10c.f_0 = t3;
+    l_10c.f_0 = (float)((float)((double)((float)((double)((int32_t)t3)))));
+    l_110.f_0 = t3;
+    {
+        pnx_callee_eax = reg_eax;
+        ((XI_AT(-276) SqgxTextureImage_CompositeBlendPasses(0u, ((void *)(*out_ecx)), reg_edi, (uint32_t)reg_edx, reg_esi, reg_edi, reg_esi, t3, xi_as_f32(cow_f2bits((double)((float)((double)((int32_t)t3))))), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi)), pnx_callee_eax);
+    }
+    return reg_eax;
 }
 
-#undef SqgxTextureImage_CompositeBlendPasses
 #undef l_100
 #undef l_104
 #undef l_108
@@ -202,4 +197,4 @@ L_10290408:;
 #undef l_fc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqsnSceneLayerSnapShotComposite(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) sqsnSceneLayerSnapShotComposite((struct o_102902e0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8)))
+#define sqsnSceneLayerSnapShotComposite(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) sqsnSceneLayerSnapShotComposite((struct o_102902e0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8)))

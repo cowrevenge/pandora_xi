@@ -10,7 +10,7 @@ uintptr_t OnMove__Q215YmSchedulerTask32YmActorTask_2616ymschdecript_cppFv(struct
     uintptr_t t1;
     uintptr_t t3;
     t1 = g_1047bfa8;
-    d2 = xi_fr(pnx_fcw, ((double)self->f_74) - ((double)((struct o_10040220_v651 *)g_1047bfa8)->f_eb0));
+    d2 = xi_fr(pnx_fcw, ((double)self->f_74) - ((double)((struct o_10040220_v657 *)g_1047bfa8)->f_eb0));
     self->f_74 = (float)((float)d2);
     if (!(d2 < ((double)g_103295d8)))
     {
@@ -19,11 +19,10 @@ uintptr_t OnMove__Q215YmSchedulerTask32YmActorTask_2616ymschdecript_cppFv(struct
     }
     eax = ((uint32_t)t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
     *out_eax = eax;
-    t3 = XI_CALL_AT(0, (uintptr_t)self->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    t3 = XI_CALL_AT(0, (uintptr_t)self->f_0->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     return ((uint32_t)t3 & 0xffffff00u) | 1u;
 L_10061138:;
     return eax & 0xffffff00u;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

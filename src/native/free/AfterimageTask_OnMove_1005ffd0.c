@@ -10,11 +10,11 @@ uint32_t AfterimageTask_OnMove(struct o_1005ffd0_0 *self, uint32_t in_fswx, doub
     double d7;
     uint32_t eax;
     uintptr_t t2;
-    struct o_10001cc0_1 *t4;
+    struct o_100013c0_v172 *t4;
     uintptr_t t5;
     uintptr_t t6;
     double x0;
-    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_10040220_v651 *)g_1047bfa8)->f_eb0));
+    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_10040220_v657 *)g_1047bfa8)->f_eb0));
     t2 = g_1047bfa8;
     d3 = (double)g_103295d8;
     self->f_34 = (float)((float)d1);
@@ -29,15 +29,14 @@ uint32_t AfterimageTask_OnMove(struct o_1005ffd0_0 *self, uint32_t in_fswx, doub
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t4 = self->f_0;
-    t5 = XI_CALL_AT(0, (uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    t5 = XI_CALL_AT(0, (uintptr_t)t4->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t6 = (*out_edx);
     *out_edx = t6;
     return ((uint32_t)t5 & 0xffffff00u) | 1u;
 L_1005fffa:;
     d7 = xi_fr(pnx_fcw, x0 / ((double)self->f_38));
-    g_1045689c = (float)d7;
+    g_1045689c = (float)((float)d7);
     return eax & 0xffffff00u;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

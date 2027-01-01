@@ -1,14 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e8930 */
 #define XI_TYPED
 #include "gcGroupInit_100e8930.h"
-#include "RecvPacketControl_100fc370.h"
-
-/* not converted yet: gcGroupInit_inner_step */
-#ifdef XI_JUDGE32
 #include "gcGroupInit_inner_step_100da570.h"
-#define gcGroupInit_inner_step(a0) (gcGroupInit_inner_step)((uint32_t *)(uintptr_t)(a0))
+
+/* not converted yet: RecvPacketControl */
+#ifdef XI_JUDGE32
+#include "RecvPacketControl_100fc370.h"
+#define RecvPacketControl(a0, a1, a2) ((uintptr_t)(uint32_t)(RecvPacketControl)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
 #else
-extern void gcGroupInit_inner_step(uintptr_t *);
+extern uintptr_t RecvPacketControl(uintptr_t, uintptr_t, uintptr_t);
 #endif
 /* not converted yet: fn_10312090 */
 #ifdef XI_JUDGE32
@@ -62,7 +62,7 @@ uintptr_t gcGroupInit(uint32_t in_df, uintptr_t *out_eax, uintptr_t *out_ecx, ui
     uintptr_t t42;
     uintptr_t t43;
     uintptr_t t44;
-    uintptr_t t45;
+    uint32_t t45;
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
@@ -74,7 +74,7 @@ uintptr_t gcGroupInit(uint32_t in_df, uintptr_t *out_eax, uintptr_t *out_ecx, ui
     ecx = 0x1024u;
     while (ecx)
     {
-        *((uintptr_t *)edi) = eax;
+        ((struct o_10004ed0_0 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -219,46 +219,46 @@ L_100e8a33:;
 L_100e8a36:;
     t31 = g_104dfd98 + 0x3c3a4u;
     t32 = g_104dfd98 + 0x57dau;
-    ((uint32_t)fn_10312090(t32, t31, 0x10u, t32, (*out_edx), out_edx));
+    fn_10312090(t32, t31, 0x10u, t32, (*out_edx), out_edx);
     t33 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c390;
     ((struct o_10014220_v6 *)g_104dfd98)->f_57ec = t33;
     t34 = g_104dfd98 + 0x3c3a4u;
     t35 = g_104dfd98 + 0x609eu;
-    ((uint32_t)fn_10312090(t35, t34, 0x10u, t35, (*out_edx), out_edx));
+    fn_10312090(t35, t34, 0x10u, t35, (*out_edx), out_edx);
     t36 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c390;
     ((struct o_10014220_v6 *)g_104dfd98)->f_60b0 = t36;
     t37 = g_104dfd98 + 0x3c3a4u;
     t38 = g_104dfd98 + 0x6962u;
-    ((uint32_t)fn_10312090(t38, t37, 0x10u, t38, (*out_edx), out_edx));
+    fn_10312090(t38, t37, 0x10u, t38, (*out_edx), out_edx);
     t39 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c390;
     ((struct o_10014220_v6 *)g_104dfd98)->f_6974 = t39;
     t40 = g_104dfd98 + 0x3c3a4u;
     t41 = g_104dfd98 + 0x7226u;
     *out_ecx = t40;
-    ((uint32_t)fn_10312090(t41, t40, 0x10u, t41, (*out_edx), out_edx));
+    fn_10312090(t41, t40, 0x10u, t41, (*out_edx), out_edx);
     t42 = (*out_ecx);
     t43 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c390;
     t44 = g_104dfd98;
     ((struct o_10014220_v6 *)t44)->f_7238 = t43;
     *out_eax = t44;
-    t45 = (gcGroupInit_inner_step(out_eax), (*out_eax));
-    if (t45 == 0)
+    t45 = (gcGroupInit_inner_step(out_eax), (uint32_t)(*out_eax));
+    if (t45 == 0u)
     {
         goto L_100e8b13;
     }
-    ((struct o_10014220_v6 *)g_104dfd98)->f_981c = 0u;
-    ((struct o_10014220_v6 *)g_104dfd98)->f_9820 = 0u;
-    ((struct o_10014220_v6 *)g_104dfd98)->f_9824 = 0u;
+    ((struct o_10014220_v6 *)g_104dfd98)->a_9818[1] = 0u;
+    ((struct o_10014220_v6 *)g_104dfd98)->a_9818[2] = 0u;
+    ((struct o_10014220_v6 *)g_104dfd98)->a_9818[3] = 0u;
     return 1u;
 L_100e8b13:;
-    ((struct o_10014220_v6 *)g_104dfd98)->f_981c = 2u;
-    ((struct o_10014220_v6 *)g_104dfd98)->f_9820 = 2u;
-    ((struct o_10014220_v6 *)g_104dfd98)->f_9824 = 2u;
+    ((struct o_10014220_v6 *)g_104dfd98)->a_9818[1] = 2u;
+    ((struct o_10014220_v6 *)g_104dfd98)->a_9818[2] = 2u;
+    ((struct o_10014220_v6 *)g_104dfd98)->a_9818[3] = 2u;
     return 1u;
     return eax;
 }
 
-#undef gcGroupInit_inner_step
+#undef RecvPacketControl
 #undef fn_10312090
 
 /* the judge's shim includes this file and calls it with 32-bit words */

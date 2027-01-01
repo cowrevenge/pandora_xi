@@ -8,11 +8,13 @@ uint32_t FsWordCategory__loadJpnData(uint32_t in_df, uint32_t pnx_sp0_src, uint3
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_edx = 0u;
+    uint32_t reg_esi = 0u;
+    unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ebp;
@@ -35,14 +37,15 @@ unsigned af;
     uint32_t t8;
     uint32_t t9;
     unsigned zf;
-    if (xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (1)) == 4u)
+
+    if (xi_ld8(XI_PTR(unsigned char *, arg_0x4 + 1u)) == 4u)
     {
         esi = arg_0x4;
         goto L_101ba75e;
     }
     esi = arg_0x4;
-    xi_st32(XI_PTR(unsigned char *, arg_0x10) + (0), (uint32_t)(1u));
-    return xi_ld32(XI_PTR(unsigned char *, esi) + (68));
+    xi_st32(XI_PTR(unsigned char *, arg_0x10), (uint32_t)(1u));
+    return xi_ld32(XI_PTR(unsigned char *, esi + 0x44u));
 L_101ba75e: ;
     edi = esi + 0x24u;
     eax = 0u;
@@ -53,16 +56,15 @@ L_101ba75e: ;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     t1 = ~ecx - 1u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = YkCommon_CompareMapped(0u, esi + 6u, esi + 0x24u, t1, 0u, esi + 0x24u, esi, ebp, ebx, edi, esi, (pnx_sp0_src - 0x28u), esi + 6u, esi + 0x24u, t1, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t2 = YkCommon_CompareMapped(0u, eax, reg_ebp, reg_ebx, reg_edi, esi + 0x24u, reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x28u), esi + 6u, esi + 0x24u, t1, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi);
     t3 = arg_0x10;
-    arg_0x10 = (uint32_t)(0u);
+    arg_0x10 = 0u;
     t4 = (t2 != 0u) + 1u;
-    xi_st32(XI_PTR(unsigned char *, t3) + (0), (uint32_t)(t4));
-    t5 = xi_ld32(XI_PTR(unsigned char *, esi) + (68));
-    arg_0x4 = (uint32_t)(0u);
+    xi_st32(XI_PTR(unsigned char *, t3), (uint32_t)(t4));
+    t5 = xi_ld32(XI_PTR(unsigned char *, esi + 0x44u));
+    arg_0x4 = 0u;
     if ((int32_t)t5 <= 0)
     {
         loc_4 = t5;
@@ -78,7 +80,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edi = arg_0x8;
 L_101ba7ab: ;
         t6 = xi_ld8(XI_PTR(unsigned char *, ecx + edi));
-        xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (12), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ecx + edi + 4u))));
+        arg_0xc = (arg_0xc & ~(0xffu << 0)) | ((uint32_t)(uint8_t)(xi_ld8(XI_PTR(unsigned char *, ecx + edi + 4u))) << 0);
         if ((uint8_t)t6 < 7u)
         {
             esi = ecx + 5u;
@@ -91,10 +93,10 @@ L_101ba7ab: ;
         if ((uint8_t)edx >= 0x13u) goto L_101ba7d8;
         eax = arg_0x10 + 1u;
 L_101ba80c: ;
-        arg_0x10 = (uint32_t)(eax);
+        arg_0x10 = eax;
         t8 = arg_0x4 + 1u;
         t9 = arg_0x4;
-        arg_0x4 = (uint32_t)(t8);
+        arg_0x4 = t8;
         if ((int32_t)(t9 + 1u) < (int32_t)loc_4)
         {
             eax = t8;
@@ -106,7 +108,7 @@ L_101ba821: ;
     return arg_0x10;
 L_101ba7d8: ;
     t7 = xi_ld8(XI_PTR(unsigned char *, ecx + edi));
-    arg_0x8 = (uint32_t)((uint8_t)t7);
+    arg_0x8 = (arg_0x8 & ~(0xffu << 0)) | ((uint32_t)(uint8_t)((uint8_t)t7) << 0);
     if ((int32_t)esi >= (int32_t)ebp) goto L_101ba821;
     edx = ecx + 1u;
     ecx = ecx + (uint8_t)arg_0x8 + 1u;
@@ -125,5 +127,5 @@ L_101ba7d8: ;
         eax = eax + 1u;
     }
     goto L_101ba80c;
-    return eax;
+    return 0u;
 }

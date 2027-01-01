@@ -14,7 +14,7 @@ void gcUserMessageGet(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx
         cVar1 = (XI_AT(-4) gcUserMessageReady(0u, (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx));
         if (cVar1 != '\0')
         {
-            *out_eax = (uintptr_t)((struct o_10014220_v6 *)g_104dfd98)->f_19dd0;
+            *out_eax = ((struct o_10014220_v6 *)g_104dfd98)->f_19dd0;
             return;
         }
     }

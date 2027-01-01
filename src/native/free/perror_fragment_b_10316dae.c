@@ -4,7 +4,7 @@
 
 uint32_t perror_fragment_b(void)
 {
-    XI_TRAP(0x316db9u, "int3 reached");
-    XI_TRAP(0x316db9u, "no way on");
+    XI_TRAP(0u, "switch");
+    XI_TRAP(0u, "switch");
     return 0;
 }

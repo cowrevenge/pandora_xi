@@ -1,50 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101791f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101791f0 */
+#define XI_TYPED
 #include "KO_MapLocation_DrawBGModelMIMEWithPointLight_101791f0.h"
 #include "KO_MapLocation_DrawBGModelMIME_1000cc00.h"
 
-uint32_t KO_MapLocation_DrawBGModelMIMEWithPointLight(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t KO_MapLocation_DrawBGModelMIMEWithPointLight(struct o_101791f0_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t10;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t t1;
+    uintptr_t t10;
     uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
+    uintptr_t t12;
+    uintptr_t t13;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
-    t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), (uint32_t)(uintptr_t)(t1), 0u, 0u);
-    t2 = xi_ld32(self + (234580));
-    t3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
+    t1 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t1)))->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u);
+    t2 = self->f_39454;
+    t3 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_edx = t2;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (304))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (0))), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2));
-    t4 = (*out_edx);
-    t5 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (0))), (uint32_t)(uintptr_t)(t5), 0x16u, 2u);
-    t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (332))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))), (uint32_t)(uintptr_t)(t6), 0u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10631f20u))), 0xcu);
-    t7 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t7) + (0))) + (332))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))), (uint32_t)(uintptr_t)(t7), 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10639040u))), 0x18u);
-    t8 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
+    XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t3)))->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t3)), (uintptr_t)0u, 2u, (uintptr_t)t3, (uintptr_t)t2);
+    t4 = (uint32_t)(*out_edx);
+    t5 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t5)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t5)), (uintptr_t)0u, 3u, (uintptr_t)t5, (uintptr_t)0x16u, (uintptr_t)2u);
+    t6 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_14c, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)), (uintptr_t)0u, 4u, (uintptr_t)t6, (uintptr_t)0u, (uintptr_t)g_10631f20, (uintptr_t)0xcu);
+    t7 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t7)))->f_14c, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t7)), (uintptr_t)0u, 4u, (uintptr_t)t7, (uintptr_t)1u, (uintptr_t)g_10639040, (uintptr_t)0x18u);
+    t8 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_eax = t8;
-    *out_edx = (XI_GLOBAL(uint32_t, 0x10631f10u));
-    t9 = (XI_GLOBAL(uint32_t, 0x10631f10u));
-    t10 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t8) + (0))) + (340))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (0))), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t9), 0u);
-    t11 = (*out_edx);
+    *out_edx = g_10631f10;
+    t9 = g_10631f10;
+    t10 = XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t8)))->f_154, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t8)), (uintptr_t)0u, 3u, (uintptr_t)t8, (uintptr_t)t9, (uintptr_t)0u);
+    t11 = (uint32_t)(*out_edx);
     *out_edx = t11;
-    t12 = KO_MapLocation_DrawBGModelMIME(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0xcu, 4u, 0u, 0x18u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (XI_AT(-28) KO_MapLocation_DrawBGModelMIME((struct o_1000cc00_0 *)g_1045666c, 0u, 0xcu, 4u, 0u, 0x18u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_edx));
     t13 = (*out_edx);
     *out_edx = t13;
     return t12;
-    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KO_MapLocation_DrawBGModelMIMEWithPointLight(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) KO_MapLocation_DrawBGModelMIMEWithPointLight((struct o_101791f0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

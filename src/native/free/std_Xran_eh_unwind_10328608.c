@@ -3,7 +3,7 @@
 #include "std_Xran_eh_unwind_10328608.h"
 #include "std_string_Tidy_and_free_10327174.h"
 
-void std_Xran_eh_unwind(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void std_Xran_eh_unwind(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uint32_t in_ebp)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -13,4 +13,4 @@ void std_Xran_eh_unwind(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define std_Xran_eh_unwind(a0, a1, a2, a3) (XI_SP(a1) std_Xran_eh_unwind((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define std_Xran_eh_unwind(a0, a1, a2, a3, a4) (XI_SP(a1) std_Xran_eh_unwind((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4)))

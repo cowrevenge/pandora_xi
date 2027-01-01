@@ -23,7 +23,7 @@ uintptr_t XiSkeletonActor_set_weapon_visible(uintptr_t edx, uintptr_t in_ecx, ui
     ecx = (uintptr_t)(*eax);
     if (((void *)ecx) == 0)
     {
-        *out_edx = (uint32_t)(*out_edx);
+        *out_edx = (*out_edx);
         return (uintptr_t)eax;
     }
     uint32_t arg0 = arg_0x4;
@@ -34,9 +34,9 @@ uintptr_t XiSkeletonActor_set_weapon_visible(uintptr_t edx, uintptr_t in_ecx, ui
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = arg1;
     uintptr_t result = ((uint32_t)KzObject_fn_1002b430(-16, (uintptr_t)((void *)(*out_ecx)), arg0, arg1, arg2, (uint32_t)(*out_edx), out_edx));
-    *out_edx = (uint32_t)(*out_edx);
+    *out_edx = (*out_edx);
     return result;
-    return (uintptr_t)(eax);
+    return (uintptr_t)((uintptr_t)(eax));
 }
 
 #undef KzObject_fn_1002b430

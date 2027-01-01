@@ -1,17 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103028cb.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_103028cb */
+#define XI_TYPED
 #include "D3DX_jpeg_get_small_103028cb.h"
 #include "fn_10312fd6_10312fd6.h"
 
-uint32_t D3DX_jpeg_get_small(uint32_t param1, uint32_t param2, uint32_t ecx, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+uintptr_t D3DX_jpeg_get_small(uintptr_t param1, uintptr_t param2, uintptr_t ecx, uintptr_t *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-(void)param1;
-    /* push [esp+8] -> param2 is the argument to malloc */
-    uint32_t result = fn_10312fd6(param2, (pnx_esp - 0x8u), &pnx_callee_ecx);
-    /* pop ecx: the value popped is the return address pushed by call, which equals 0x103028d4 */
-    *out_ecx = 0x103028D4u + XI_RD;
-    return result;
-    return 0u;
+    XI_ENTER
+    uintptr_t reg_eax = 0u;
+    uint32_t reg_edx = 0u;
+    uint32_t in_edx = 0u;
+    uint32_t edx;
+    uint32_t t1;
+    (XI_AT(-8) fn_10312fd6(param2, out_ecx));
+    t1 = reg_edx;
+    edx = t1;
+    reg_edx = edx;
+    return reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_jpeg_get_small(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) D3DX_jpeg_get_small((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

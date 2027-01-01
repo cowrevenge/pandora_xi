@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_miss00_fn_1022b260(void);
+uint32_t menu_miss00_fn_1022b260(void);

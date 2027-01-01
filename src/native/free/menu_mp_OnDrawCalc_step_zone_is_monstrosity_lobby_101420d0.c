@@ -17,7 +17,7 @@
 extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
 #endif
-uint32_t menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(uintptr_t self, uint32_t in_df, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(uintptr_t self, uintptr_t in_df, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -30,9 +30,9 @@ uint32_t menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(uintptr_t self, uint3
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
     if (g_1057825c.f_0_2 != 0u)
@@ -51,8 +51,8 @@ uint32_t menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(uintptr_t self, uint3
             t4 = (((uint32_t)eax) & 0xffffff00u) | g_10578260;
             t5 = (((uint32_t)edx) & 0xffff0000u) | (*((uint16_t *)&g_1057825c.p_2));
             *out_edx = t5;
-            t6 = (XI_AT(-24) menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job((uintptr_t *)(&g_10578262), (struct o_1003e640_0 *)(&g_1057827a), in_df, (uint32_t)eax, edi, 0u, out_ecx));
-            t7 = (uint32_t)(*out_edx);
+            t6 = (XI_AT(-24) menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job((struct o_10004eb0_0 *)(&g_10578262), (struct o_1003e640_0 *)(&g_1057827a), in_df, (uint32_t)eax, edi, 0u, out_ecx));
+            t7 = (*out_edx);
             if (g_1057825c.f_0_1 & 1u)
             {
                 edx = t7;
@@ -76,7 +76,7 @@ uint32_t menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(uintptr_t self, uint3
         ecx = 6u;
         while ((uint32_t)ecx)
         {
-            *((uintptr_t *)edi) = eax;
+            ((struct o_10004ed0_0 *)edi)->f_0 = eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
@@ -89,4 +89,4 @@ uint32_t menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(uintptr_t self, uint3
 #undef XiActorHandle_GetActor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(a0, a1, a2, a3, a4, a5) (XI_SP(a3) menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(a0, a1, a2, a3, a4, a5) (XI_SP(a3) menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

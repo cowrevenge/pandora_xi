@@ -1,32 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101122c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101122c0 */
+#define XI_TYPED
 #include "FDtNodeSlotIter_ctor_101122c0.h"
 #include "FDtNodeSlotIter__fixPosition_10112380.h"
 
-uint32_t FDtNodeSlotIter_ctor(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t FDtNodeSlotIter_ctor(struct o_101122c0_0 *self, uint32_t arg4, struct o_101122c0_2 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    xi_st32(self + (0), (uint32_t)(arg2));
-    xi_st8(self + (4), (uint8_t)((uint8_t)arg4));
-    xi_st8(self + (5), (uint8_t)((uint8_t)arg3));
-    xi_st32(self + (8), (uint32_t)(0x10332f3cu));
-    xi_st32(self + (12), (uint32_t)(arg1 + 0x24u));
-    if ((uint8_t)arg4 == 0u) goto L_10112300;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (60));
-    xi_st32(self + (16), (uint32_t)(t1));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    FDtNodeSlotIter__fixPosition((unsigned char *)(uintptr_t)(uintptr_t)(self), arg4, t1, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_ecx);
-    return (uint32_t)(uintptr_t)(self);
-L_10112300: ;
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
-    xi_st32(self + (16), (uint32_t)(t2));
-    pnx_esp = pnx_sp0_src - 0x4u;
-    FDtNodeSlotIter__fixPosition((unsigned char *)(uintptr_t)(uintptr_t)(self), arg4, t2, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
-    return (uint32_t)(uintptr_t)(self);
-    return 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t t1;
+    uintptr_t t2;
+    self->f_0 = arg2;
+    self->f_4 = (uint8_t)((uint8_t)arg4);
+    self->f_5 = (uint8_t)((uint8_t)arg3);
+    self->f_8 = (uintptr_t)c_10332f3c;
+    self->f_c = (uintptr_t)(&arg1->a_8[7]);
+    if (((uint8_t)arg4) == 0u)
+    {
+        goto L_10112300;
+    }
+    t1 = arg1->f_3c;
+    self->f_10 = (struct o_101122c0_v6 *)t1;
+    FDtNodeSlotIter__fixPosition((struct o_10112380_0 *)self, arg4, t1, &pnx_callee_eax, &reg_ecx);
+    return (uintptr_t)self;
+L_10112300:;
+    t2 = arg1->f_34;
+    self->f_10 = (struct o_101122c0_v6 *)t2;
+    FDtNodeSlotIter__fixPosition((struct o_10112380_0 *)self, arg4, t2, &pnx_callee_eax, &reg_ecx);
+    return (uintptr_t)self;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtNodeSlotIter_ctor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)FDtNodeSlotIter_ctor((struct o_101122c0_0 *)(uintptr_t)(a0), (a1), (struct o_101122c0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6)))

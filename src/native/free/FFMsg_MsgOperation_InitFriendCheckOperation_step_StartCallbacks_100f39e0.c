@@ -28,7 +28,7 @@ L_100f39f3:;
     self->f_44_1 = (uint8_t)((-(((uint8_t)arg5) != 0u)) & 0x78u);
     self->f_88 = (uint8_t)0u;
     *out_eax = 0u;
-    t1 = (XI_AT(-8) FFMsg_fn_100f32b0(0u, (struct o_100f32b0_1 *)self, (uint32_t *)(&g_10362180), in_edi, (-(((uint8_t)arg5) != 0u)) & 0x78u, in_esi, (struct o_100f32b0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-8) FFMsg_fn_100f32b0(0u, (struct o_100f32b0_1 *)self, (struct o_100013c0_t3 *)(&g_10362180), in_edi, (-(((uint8_t)arg5) != 0u)) & 0x78u, in_esi, (struct o_100f32b0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     return t1;
     return 0u;
 }

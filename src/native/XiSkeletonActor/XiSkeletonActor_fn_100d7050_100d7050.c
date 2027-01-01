@@ -1,42 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d7050.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d7050 */
+#define XI_TYPED
 #include "XiSkeletonActor_fn_100d7050_100d7050.h"
 #include "CMoTask_Destructor_100747c0.h"
 #include "XiSkeletonActor_fn_100d7090_100d7090.h"
 
-uint32_t XiSkeletonActor_fn_100d7050(struct XiSkeletonActor *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t XiSkeletonActor_fn_100d7050(struct o_100d7050_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    struct o_100d7050_v3 *t1;
     uint32_t t2;
-    self->sema = (uint32_t)(0x103313acu);
-;
-    if ((XI_GLOBAL(uint32_t, 0x1048a3d8u)) == self)
+    self->f_0 = (struct o_10056ce0_v69 *)c_103313ac;
+    if (g_1048a3d8 == (uintptr_t)self)
     {
-        XI_GLOBAL(uint32_t, 0x1048a3d8u) = (uint32_t)(0u);
-;
+        g_1048a3d8 = 0u;
     }
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (XiSkeletonActor_fn_100d7090(XI_PTRP(uint32_t *, self), &pnx_callee_eax), pnx_callee_eax);
-    t2 = (*out_edx);
-    if (t1 == 0u)
     {
-        eax = t1;
+        pnx_callee_eax = (uint32_t)reg_eax;
+        t1 = (XiSkeletonActor_fn_100d7090((struct o_100d7090_0 *)self, &pnx_callee_eax), ((struct o_100d7050_v3 *)pnx_callee_eax));
+    }
+    t2 = (uint32_t)(*out_edx);
+    if (t1 == 0)
+    {
+        eax = (uintptr_t)t1;
         edx = t2;
     }
     else
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         edx = t2;
-        xi_st32(XI_PTR(unsigned char *, eax) + (2568), (uint32_t)(0u));
+        ((struct o_100d7050_v3 *)eax)->f_a08 = 0u;
     }
-    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    return (uint32_t)(CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)));
-    return 0u;
+    {
+        *out_edx = edx;
+        reg_eax = (XI_AT(0) CMoTask_Destructor((uintptr_t)self, eax, out_edx));
+    }
+    return reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_fn_100d7050(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) XiSkeletonActor_fn_100d7050((struct o_100d7050_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))))

@@ -1,24 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c4840.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c4840 */
+#define XI_TYPED
 #include "XiFileManager_XiFileManager_forward_for_fs_selftest_a_101c4840.h"
 #include "XiFileImpl_XiFileImpl_request_user_file_write_101bfaa0.h"
 
-uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest_a(struct XiFileManager *self, uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg4, uint32_t arg5, uint32_t pnx_sp0_src)
+uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest_a(struct o_101c4840_0 *self, uintptr_t arg0, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg4, uintptr_t arg5, uint32_t in_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t new_self = 0u;
-uint32_t eax = arg5;
-
-    if (eax == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_edx = in_edx;
+    uint32_t reg_esi = 0u;
+    uintptr_t eax;
+    struct o_101bedd0_0 *t1;
+    if (arg5 != 0)
     {
-        eax = 0x101c4d50u;
+        eax = arg5;
     }
-
-    new_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(uintptr_t)(self->m_fileImpl))));
-    return XiFileImpl_XiFileImpl_request_user_file_write(XI_CAST(struct XiFileImpl *, new_self), arg3, arg4, eax, arg0, arg1, arg2, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi);
-    return eax;
+    else
+    {
+        eax = (uintptr_t)c_101c4d50;
+    }
+    t1 = self->f_4;
+    arg5 = eax;
+    {
+        reg_edx = in_edx;
+        return (XI_AT(0) XiFileImpl_XiFileImpl_request_user_file_write(t1, arg3, arg4, arg5, arg0, arg1, arg2, 0u, 0u, 0u, eax, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &reg_edx, &pnx_callee_esi));
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiFileManager_XiFileManager_forward_for_fs_selftest_a(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a7) XiFileManager_XiFileManager_forward_for_fs_selftest_a((struct o_101c4840_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a8)))

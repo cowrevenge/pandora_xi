@@ -26,7 +26,7 @@ uintptr_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_k(struct o_100609
     uintptr_t t1;
     t1 = (YmTask_ctor_P12YmParentTask(-12, (uintptr_t)self, (uintptr_t)arg1, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     self->f_40 = arg4;
-    self->f_0 = (struct o_10001cc0_1 *)c_1032bb80;
+    self->f_0 = (struct o_100013c0_v172 *)c_1032bb80;
     self->f_48 = (uint8_t)((uint8_t)arg5);
     self->f_44 = arg2;
     self->f_34 = arg3;

@@ -16,11 +16,27 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uint32_t SqMatrixSet_in_file_sqMatrix3(void *self, struct o_1027a9f0_0 *arg1, struct o_1027a9f0_0 *arg2, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t SqMatrixSet_in_file_sqMatrix3(void *self, struct o_1027a9f0_0 *arg1, struct o_1027a9f0_0 *arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_100013c0_t3 l_1c;
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+    struct o_100013c0_t3 l_8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     double d12;
     double d13;
     double d14;
@@ -34,7 +50,7 @@ uint32_t SqMatrixSet_in_file_sqMatrix3(void *self, struct o_1027a9f0_0 *arg1, st
     double d4;
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uint32_t edx;
     uint32_t t1;
     uintptr_t t10;
     uint32_t t11;
@@ -48,7 +64,7 @@ uint32_t SqMatrixSet_in_file_sqMatrix3(void *self, struct o_1027a9f0_0 *arg1, st
     double x0;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = SqMatrix3_Determinant(arg2, pnx_st, pnx_top, 0u);
+    t1 = SqMatrix3_Determinant(arg2, pnx_st, pnx_top, pnx_fcw);
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -65,16 +81,30 @@ uint32_t SqMatrixSet_in_file_sqMatrix3(void *self, struct o_1027a9f0_0 *arg1, st
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t5 = sq_debug_printf(-20, (uintptr_t)(&g_103b27fc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
+    {
+        l_c.f_0 = (uintptr_t)(&g_103bbbb8);
+        t5 = sq_debug_printf(-20, (uintptr_t)(&g_103b27fc), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
+    }
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_ecx = t6;
     *out_edx = t7;
-    t8 = sq_debug_printf(-24, (uintptr_t)(&g_103b478c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b478c));
+    {
+        l_10.f_0 = (uintptr_t)(&g_103b27fc);
+        t8 = sq_debug_printf(-24, (uintptr_t)(&g_103b478c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b478c));
+    }
     t9 = (*out_ecx);
     t10 = (*out_edx);
     *out_edx = t10;
-    ((XI_AT(-36) M3fPrint(0u, (void *)(*out_ecx), (struct o_10297260_2 *)arg2, 0u, in_edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
+    {
+        l_1c.f_0 = 0u;
+        l_14.f_0 = (uintptr_t)(&g_103b478c);
+        l_10.f_0 = (uintptr_t)(&g_103b27fc);
+        l_c.f_0 = (uintptr_t)(&g_103bbbb8);
+        l_8.f_0 = 0xf5u;
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        ((XI_AT(-36) M3fPrint(0u, (void *)(*out_ecx), (struct o_10297260_2 *)arg2, 0u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+    }
     t11 = (uint32_t)(*out_edx);
     *out_edx = t11;
     return 0u;
@@ -98,12 +128,16 @@ L_10296730:;
     arg1->f_14 = (float)((float)(-d20));
     d21 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_10) * ((double)arg2->f_0)) - xi_fr(pnx_fcw, ((double)arg2->f_4) * ((double)arg2->f_c))) * d13);
     arg1->f_20 = (float)((float)d21);
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     return 0xffu;
-    return eax;
 }
 
 #undef sq_debug_printf
+#undef l_10
+#undef l_14
+#undef l_1c
+#undef l_8
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMatrixSet_in_file_sqMatrix3(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) SqMatrixSet_in_file_sqMatrix3((void *)(uintptr_t)(a0), (struct o_1027a9f0_0 *)(uintptr_t)(a1), (struct o_1027a9f0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define SqMatrixSet_in_file_sqMatrix3(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) SqMatrixSet_in_file_sqMatrix3((void *)(uintptr_t)(a0), (struct o_1027a9f0_0 *)(uintptr_t)(a1), (struct o_1027a9f0_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

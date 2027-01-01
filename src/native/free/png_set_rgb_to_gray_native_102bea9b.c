@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "png_set_rgb_to_gray_native_102bea9b.h"
 
-uintptr_t png_set_rgb_to_gray_native(struct o_102be319_0 *arg1)
+uintptr_t png_set_rgb_to_gray_native(struct o_101dbc20_v144 *arg1)
 {
     uint32_t t1;
     t1 = arg1->f_71;
@@ -12,4 +12,4 @@ uintptr_t png_set_rgb_to_gray_native(struct o_102be319_0 *arg1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_rgb_to_gray_native(a0) ((uint32_t)(uintptr_t)png_set_rgb_to_gray_native((struct o_102be319_0 *)(uintptr_t)(a0)))
+#define png_set_rgb_to_gray_native(a0) ((uint32_t)(uintptr_t)png_set_rgb_to_gray_native((struct o_101dbc20_v144 *)(uintptr_t)(a0)))

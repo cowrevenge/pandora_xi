@@ -5,12 +5,15 @@
 void ntGameTimeSet(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t iVar1;
-    iVar1 = XI_CALL_AT(0, (uintptr_t)c_100dc130, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 0u);
-    *out_eax = iVar1;
-    g_104e0af8 = (uint32_t)(param_1 - (uint32_t)iVar1);
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
-    return;
+    uintptr_t eax;
+    uintptr_t t1;
+    t1 = XI_CALL_AT(0, (uintptr_t)c_100dc130, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    eax = t1;
+    g_104e0af8 = (uint32_t)(param_1 - (uint32_t)eax);
+    {
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | 1u;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

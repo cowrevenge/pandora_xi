@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "FDtDataSet_link_node_after_1010ba90.h"
 
-void FDtDataSet_link_node_after(struct o_1010ba90_0 *param_1, struct o_1010b4a0_v122 *param_2)
+void FDtDataSet_link_node_after(struct o_1010ba90_0 *param_1, struct o_1010b4a0_v146 *param_2)
 {
-    struct o_10028cd0_v278 *iVar1;
+    struct o_10028cd0_v279 *iVar1;
     iVar1 = param_2->f_4;
-    param_1->f_8 = (struct o_1002c800_v10 *)param_2;
+    param_1->f_8 = (struct o_100720b0_v34 *)param_2;
     param_1->f_4 = (uintptr_t)iVar1;
     if (iVar1 != 0)
     {
@@ -20,4 +20,4 @@ void FDtDataSet_link_node_after(struct o_1010ba90_0 *param_1, struct o_1010b4a0_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtDataSet_link_node_after(a0, a1) FDtDataSet_link_node_after((struct o_1010ba90_0 *)(uintptr_t)(a0), (struct o_1010b4a0_v122 *)(uintptr_t)(a1))
+#define FDtDataSet_link_node_after(a0, a1) FDtDataSet_link_node_after((struct o_1010ba90_0 *)(uintptr_t)(a0), (struct o_1010b4a0_v146 *)(uintptr_t)(a1))

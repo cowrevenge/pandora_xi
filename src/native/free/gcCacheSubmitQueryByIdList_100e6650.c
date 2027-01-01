@@ -1,21 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e6650.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e6650 */
+#define XI_TYPED
 #include "gcCacheSubmitQueryByIdList_100e6650.h"
 #include "gcCacheSubmitQueryByIdList_inner_step_100e2ee0.h"
 
-void gcCacheSubmitQueryByIdList(uint32_t arg1, uint32_t pnx_sp0_src)
+uint32_t gcCacheSubmitQueryByIdList(uint32_t arg1)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-uint32_t t1;
-    uint32_t t2;
-
-    xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (368), (uint8_t)((uint8_t)arg1));
-    t1 = (XI_GLOBAL(uint32_t, 0x104df770u));
-    xi_st8(XI_PTR(unsigned char *, t1) + (308), (uint8_t)(1u));
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (324));
-    (gcCacheSubmitQueryByIdList_inner_step(t2, 0u, 3u, 0x100e6690u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    return;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edx = 0u;
+    uint32_t eax;
+    uintptr_t t1;
+    struct o_10001e70_v187 *t2;
+    uintptr_t t3;
+    uint32_t t4;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_170 = (uint8_t)((uint8_t)arg1);
+    t1 = g_104df770;
+    ((struct o_100e19a0_v0 *)t1)->f_134 = (uint8_t)1u;
+    t2 = ((struct o_100e19a0_v0 *)g_104df770)->f_144;
+    reg_eax = g_104df770;
+    t3 = g_104df770;
+    t4 = ((XI_AT(-24) gcCacheSubmitQueryByIdList_inner_step(t2, 0u, 3u, (void *)c_100e6690, 0u, &pnx_callee_eax, &reg_ecx, &reg_edx)), (uint32_t)pnx_callee_eax);
+    eax = t4;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcCacheSubmitQueryByIdList(a0, a1) (XI_SP(a1) gcCacheSubmitQueryByIdList((a0)))

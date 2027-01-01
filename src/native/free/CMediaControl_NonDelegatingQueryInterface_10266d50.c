@@ -1,29 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10266d50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10266d50 */
+#define XI_TYPED
 #include "CMediaControl_NonDelegatingQueryInterface_10266d50.h"
 #include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
 #include "GetInterface_10265b00.h"
 
-uint32_t CMediaControl_NonDelegatingQueryInterface(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CMediaControl_NonDelegatingQueryInterface(struct o_1000be50_v51 **arg1, struct o_10004eb0_0 *arg3, uint32_t in_df, uint32_t in_eax, uint32_t arg_0x4, struct o_10004eb0_0 *arg_0x8, uint32_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
-    unsigned cf;
-    uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t af;
+    uint32_t cf;
+    struct o_10004eb0_0 *eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
-    uint32_t t1;
+    uintptr_t edi;
+    uintptr_t esi;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
+    struct o_10004eb0_0 *t1;
     uint32_t t2;
     uint32_t t3;
-    unsigned zf;
+    uint32_t zf;
     t1 = arg_0x8;
-    esi = t1;
-    edi = 0x1033eee8u;
+    esi = (uintptr_t)t1;
+    edi = (uintptr_t)(&g_1033eee8);
     ecx = 4u;
     cf = 0u;
     pf = PARITY(0u);
@@ -31,21 +31,41 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint32_t a = xi_ld32(XI_PTR(unsigned char *, esi) + (0)), b = xi_ld32(XI_PTR(unsigned char *, edi) + (0)), r = (uint32_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 31 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 31) & 1u; pf = PARITY(r); } esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; if (!zf) break; }
+    while (ecx)
+    {
+        {
+            uintptr_t a = *((uintptr_t *)esi);
+            uint32_t b = *((uint32_t *)edi);
+            uint32_t r = (uint32_t)((uint32_t)a - b);
+            cf = (uint32_t)a < b;
+            of = ((((uint32_t)a ^ b) & ((uint32_t)a ^ r)) >> 31) & 1u;
+            af = ((((uint32_t)a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 31) & 1u;
+            pf = PARITY(r);
+        }
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+        if (!zf)
+        {
+            break;
+        }
+    }
     if (!zf)
     {
         eax = t1;
         goto L_10266d7f;
     }
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = GetInterface(arg1 - 4u, arg3, (pnx_esp - 0xcu));
-    t3 = (*out_edx);
+    t2 = (XI_AT(-12) GetInterface((uintptr_t)(((struct o_n18703 *)((unsigned char *)arg1 - XI_BY(4, 8)))), (struct o_10004ed0_0 *)arg3));
+    t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return t2;
-L_10266d7f: ;
-    arg_0x8 = (uint32_t)(eax);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+L_10266d7f:;
+    arg_0x8 = eax;
     *out_edx = 0u;
-    return (CUnknown_NonDelegatingQueryInterface(arg_0x4, arg_0x8, arg_0xc, pnx_esp, (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
-    return eax;
+    return ((XI_AT(0) CUnknown_NonDelegatingQueryInterface(arg1, arg_0x8, (struct o_10004ed0_0 *)arg3, &pnx_callee_eax)), (uint32_t)pnx_callee_eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMediaControl_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a4) CMediaControl_NonDelegatingQueryInterface((struct o_1000be50_v51 **)(uintptr_t)(a0), (struct o_10004eb0_0 *)(uintptr_t)(a1), (a2), (a3), (a5), (struct o_10004eb0_0 *)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

@@ -7,10 +7,12 @@
 
 uint32_t YkWndAuctionMain_YkWndAuctionMain_OnDrawCalc_a(uint32_t pnx_entry, struct YkWndAuctionMain *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-double d4;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = in_eax;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_edi = 0u;
+    double d4;
     double d5;
     double d6;
     uint32_t eax;
@@ -25,7 +27,6 @@ double d4;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    ;
     switch (pnx_entry)
     {
     case 0x101da5d0u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YkWndAuctionMain *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101da5d0;
@@ -33,11 +34,10 @@ double d4;
     case 0x101da61bu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_101da61b;
     default: break;
     }
-E_101da5c0:
+
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t1 = (gcZoneActIndex(&pnx_callee_eax), pnx_callee_eax);
+    { pnx_callee_eax = reg_eax; t1 = (gcZoneActIndex(&pnx_callee_eax), pnx_callee_eax); }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint16_t)t1 == 0u)
@@ -51,9 +51,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
         eax = t1;
         ecx = t2;
         edx = t3;
-E_101da5d0:
-        d4 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u))) + (4)) - (double)(self->field_0x14));
-        d5 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u))) + (12)) - (double)(self->field_0x1c));
+    E_101da5d0: ;
+        d4 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u)) + 4u)) - (double)xi_ldf32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)));
+        d5 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u)) + 0xcu)) - (double)xi_ldf32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu)));
         d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * d5) + xi_fr(pnx_fcw, d4 * d4));
         if ((xi_fsw(d6, (double)(XI_GLOBAL(float, 0x103344b4u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
         {
@@ -61,11 +61,10 @@ E_101da5d0:
         }
         else
         {
-E_101da60b:
-            t7 = (self->field_0x8);
+    E_101da60b: ;
+            t7 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
             *out_edx = edx;
-        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            t8 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t7, 1u, t7, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t8 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t7, 1u, t7, (*out_edx), (pnx_sp0_src - 0x20u), &pnx_callee_eax, out_edx);
             t9 = (*out_ecx);
             t10 = (*out_edx);
             eax = t8;
@@ -73,10 +72,9 @@ E_101da60b:
             edx = t10;
         }
     }
-E_101da61b:
+    E_101da61b: ;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t11 = YkWndAuctionMain_YkWndAuctionMain_do_sys_get_frame_delta_clamped(XI_CAST(struct YkWndAuctionMain *, (*out_ecx)), 0u, 0u, eax, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = YkWndAuctionMain_YkWndAuctionMain_do_sys_get_frame_delta_clamped(XI_CAST(struct YkWndAuctionMain *, (*out_ecx)), 0u, 0u, eax, reg_ebp, reg_edi, (*out_edx), (*out_esi), (pnx_sp0_src - 0x1cu), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx);
     t12 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t12;

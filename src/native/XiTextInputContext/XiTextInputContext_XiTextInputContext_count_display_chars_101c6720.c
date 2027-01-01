@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiTextInputContext_XiTextInputContext_count_display_chars_101c6720.h"
 
-void XiTextInputContext_XiTextInputContext_count_display_chars(struct XiTextInputContext *self, uint32_t arg1, uint32_t arg2)
+uint32_t XiTextInputContext_XiTextInputContext_count_display_chars(struct XiTextInputContext *self, uint32_t arg1, uint32_t arg2)
 {
-uint32_t ecx;
+    uint32_t ecx;
     uint32_t edx;
 
     if ((int32_t)arg2 <= 0) goto L_101c6785;
@@ -32,7 +32,7 @@ L_101c6762: ;
     if ((int32_t)edx < (int32_t)arg2) goto L_101c672f;
     if (ecx != 2u) goto L_101c6775;
     xi_st8(XI_PTR(unsigned char *, arg1 + arg2 - ecx), (uint8_t)(0u));
-    return;
+    return arg2 - ecx;
 L_101c675f: ;
     ecx = 0u;
     edx = edx + 1u;
@@ -40,8 +40,8 @@ L_101c675f: ;
 L_101c6775: ;
     if (ecx != 1u) goto L_101c6785;
     xi_st8(XI_PTR(unsigned char *, arg1 + arg2 - 2u), (uint8_t)(0u));
-    return;
+    return arg2 - 2u;
 L_101c6785: ;
     xi_st8(XI_PTR(unsigned char *, arg1 + arg2 - 1u), (uint8_t)(0u));
-    return;
+    return arg2 - 1u;
 }

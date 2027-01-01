@@ -1,42 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015b3c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015b3c0 */
+#define XI_TYPED
 #include "TargetMenu_RotateBufferOnce_1015b3c0.h"
-#include "PolCallBack_1015d7f0.h"
-#include "TargetMenu_FindRange_10159eb0.h"
 
-void TargetMenu_RotateBufferOnce(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: TargetMenu_FindRange */
+#ifdef XI_JUDGE32
+#include "TargetMenu_FindRange_10159eb0.h"
+#define TargetMenu_FindRange(a0, a1, a2) ((uintptr_t)(uint32_t)(TargetMenu_FindRange)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t TargetMenu_FindRange(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: PolCallBack */
+#ifdef XI_JUDGE32
+#include "PolCallBack_1015d7f0.h"
+#define PolCallBack(a0, a1, a2, a3) (PolCallBack)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void PolCallBack(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void TargetMenu_RotateBufferOnce(struct o_1015b3c0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    XI_ENTER
+    struct o_1015b3c0_v9 *eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if (xi_ld8(self + (5544)) != 0u)
+    uintptr_t t2;
+    uintptr_t t3;
+    struct o_1015b3c0_v9 *t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (self->f_15a8 != 0u)
     {
         edx = in_edx;
     }
     else
     {
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((PolCallBack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xb0u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xb0u), in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        PolCallBack((uintptr_t)(&self->p_b0), (uintptr_t)(&self->p_b0), in_edx, out_edx);
+        t1 = 0u;
         t2 = (*out_edx);
-        t3 = xi_ld32(self + (5296));
+        t3 = self->f_14b0;
         *out_ecx = t3;
         *out_edx = t2;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = TargetMenu_FindRange(t3, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = ((struct o_1015b3c0_v9 *)TargetMenu_FindRange(t3, (*out_edx), out_edx));
         t5 = (*out_ecx);
         t6 = (*out_edx);
-        if (t4 == 0u)
+        if (t4 == 0)
         {
             edx = t6;
         }
@@ -45,17 +55,22 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             eax = t4;
             ecx = t5;
             edx = t6;
-            *out_eax = eax;
+            *out_eax = (uintptr_t)eax;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (16))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+            t7 = XI_CALL_AT(-4, (uintptr_t)eax->f_10_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)self);
             t8 = (*out_edx);
-            pnx_gcall_at(pnx_esp, 0x1015b410u, 0x6u, 0u, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(t8), 0u);
+            XI_CALL_AT(-4, (uintptr_t)c_1015b410, 0x6u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)t8, 0u);
             t9 = (*out_edx);
-            xi_st8(self + (5544), (uint8_t)(1u));
+            self->f_15a8 = (uint8_t)1u;
             edx = t9;
         }
     }
     *out_edx = edx;
     return;
 }
+
+#undef TargetMenu_FindRange
+#undef PolCallBack
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_RotateBufferOnce(a0, a1, a2, a3, a4, a5) (XI_SP(a2) TargetMenu_RotateBufferOnce((struct o_1015b3c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

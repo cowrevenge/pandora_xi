@@ -25,7 +25,7 @@ uintptr_t YkPartyListBase_IsParty(uintptr_t arg1, uintptr_t arg2, uint32_t arg3,
         goto L_10203241;
     }
     eax = ((uint32_t)in_eax & 0xffffff00u) | ((uint8_t)arg2);
-    edx = (uintptr_t)(((struct o_10663af0 *)&g_10662e98.f_c58));
+    edx = (uintptr_t)(((struct o_10663af0 *)&g_10663ad8.f_18));
     esi = 0u;
 L_10203214:;
     if (((struct o_102031f0_v6 *)edx)->f_62_1 == 0u)
@@ -33,12 +33,12 @@ L_10203214:;
         eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_102031f0_v6 *)edx)->f_62_1;
         goto L_10203239;
     }
-    if (((struct o_102031f0_v6 *)edx)->f_0 != arg1)
+    if (((struct o_102031f0_v6 *)edx)->a_0_124[0].a_0[0].f_0 != arg1)
     {
-        eax = ((struct o_102031f0_v6 *)edx)->f_0;
+        eax = ((struct o_102031f0_v6 *)edx)->a_0_124[0].a_0[0].f_0;
         goto L_10203239;
     }
-    eax = ((struct o_102031f0_v6 *)edx)->f_0;
+    eax = ((struct o_102031f0_v6 *)edx)->a_0_124[0].a_0[0].f_0;
     if (((uint8_t)arg3) != 0u)
     {
         goto L_10203249;

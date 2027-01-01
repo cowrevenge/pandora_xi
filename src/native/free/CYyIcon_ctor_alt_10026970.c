@@ -1,21 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10026970.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10026970 */
+#define XI_TYPED
 #include "CYyIcon_ctor_alt_10026970.h"
 
-void CYyIcon_ctor_alt(unsigned char *self, uint32_t pnx_sp0_src)
+void CYyIcon_ctor_alt(struct o_10026970_0 *self)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    uint32_t t1;
-    t1 = xi_ld32(self + (8));
-    xi_st32(self + (0), (uint32_t)(0x1032a494u));
-    if (t1 != 0u)
+    XI_ENTER
+    struct o_10026890_v43 *ecx;
+    struct o_10026890_v43 *t1;
+    t1 = self->f_8;
+    self->f_0 = (uintptr_t)c_1032a494;
+    if (t1 != 0)
     {
         ecx = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        xi_st32(self + (8), (uint32_t)(0u));
+        XI_CALL_AT(-4, (uintptr_t)ecx->f_0->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        self->f_8 = 0;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyIcon_ctor_alt(a0, a1) (XI_SP(a1) CYyIcon_ctor_alt((struct o_10026970_0 *)(uintptr_t)(a0)))

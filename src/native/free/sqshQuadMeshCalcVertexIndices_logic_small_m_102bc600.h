@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sqshQuadMeshCalcVertexIndices_logic_small_m(struct x_StDancer *param);
+uintptr_t sqshQuadMeshCalcVertexIndices_logic_small_m(struct o_102bc520_2 *param);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sqshQuadMeshCalcVertexIndices_logic_small_m(a0) sqshQuadMeshCalcVertexIndices_logic_small_m((struct x_StDancer *)(uintptr_t)(a0))
+#define sqshQuadMeshCalcVertexIndices_logic_small_m(a0) ((uint32_t)(uintptr_t)sqshQuadMeshCalcVertexIndices_logic_small_m((struct o_102bc520_2 *)(uintptr_t)(a0)))
 #endif

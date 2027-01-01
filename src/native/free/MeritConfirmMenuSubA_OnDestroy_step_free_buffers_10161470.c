@@ -51,7 +51,7 @@ void MeritConfirmMenuSubA_OnDestroy_step_free_buffers(struct o_10161470_0 *self,
         (XI_AT(-20) operator_delete(edi, out_eax, out_ecx));
         self->f_18 = 0u;
     }
-    self->f_1c = (uint8_t)0u;
+    self->f_1c_1 = (uint8_t)0u;
     self->f_24 = 0u;
     return;
 }

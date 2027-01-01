@@ -1,21 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e1ab0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e1ab0 */
+#define XI_TYPED
 #include "gcCacheReleaseLocalWorkArea_100e1ab0.h"
+
+/* not converted yet: gcCacheGetLocalWorkArea */
+#ifdef XI_JUDGE32
 #include "gcCacheGetLocalWorkArea_100e19c0.h"
-
-void gcCacheReleaseLocalWorkArea(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define gcCacheGetLocalWorkArea(a0, a1, a2, a3) (gcCacheGetLocalWorkArea)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3))
+#else
+extern void gcCacheGetLocalWorkArea(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t);
+#endif
+void gcCacheReleaseLocalWorkArea(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x104df770u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x104df770u)) == 0) {
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uintptr_t eax;
+    uint32_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uint32_t t3;
+    if (g_104df770 != 0)
+    {
+        eax = g_104df770;
+        goto L_100e1aba;
+    }
+    eax = g_104df770;
+    {
+        *out_eax = eax;
         return;
-      }
-      (gcCacheGetLocalWorkArea(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79516)), out_eax, &pnx_callee_ecx), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    }
+L_100e1aba:;
+    t1 = ((struct o_100e19a0_v0 *)eax)->f_1369c;
+    *out_eax = t1;
+    *out_edx = in_edx;
+    {
+        pnx_callee_eax = (*out_eax);
+        t2 = (gcCacheGetLocalWorkArea(t1, &pnx_callee_eax, out_ecx, reg_edi), pnx_callee_eax);
+    }
+    t3 = (uint32_t)(*out_edx);
+    eax = t2;
+    edx = t3;
+    *out_edx = edx;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+#undef gcCacheGetLocalWorkArea
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcCacheReleaseLocalWorkArea(a0, a1, a2) gcCacheReleaseLocalWorkArea((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

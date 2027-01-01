@@ -1,19 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102915e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102915e0 */
+#define XI_TYPED
 #include "SqQuat_QuatFromEuler_wrapper_102915e0.h"
 #include "SqQuat_QuatFromEuler_1027ab00.h"
 
-void SqQuat_QuatFromEuler_wrapper(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqQuat_QuatFromEuler_wrapper(uint32_t param_1, struct o_100c4c20_v7 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-*out_eax = param_2;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (SqQuat_QuatFromEuler(param_1 + 0x68, xi_ld32(XI_PTR(unsigned char *, param_2) + (0)), (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)((uint32_t)param_2))), (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)((uint32_t)(param_2 + 4u * (uint32_t)(1))))), (uint32_t)(xi_ld32((const unsigned char *)(uintptr_t)((uint32_t)(param_2 + 4u * (uint32_t)(2))))), pnx_callee_st, &pnx_callee_top, 0u), 0u);
-      return;
-/* COW_LIFTED END */
+    uint32_t pnx_callee_top = 0u;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    t1 = param_2->f_8;
+    t2 = param_2->f_4;
+    *out_eax = param_2->f_0;
+    *out_edx = t2;
+    t3 = param_2->f_0;
+    SqQuat_QuatFromEuler(param_1 + 0x68u, xi_as_f32(t3), xi_as_f32(t2), xi_as_f32(t1), pnx_callee_st, &pnx_callee_top, 0x27fu);
+    t4 = 0u;
+    t5 = (uint32_t)(*out_edx);
+    eax = t4;
+    edx = t5;
+    *out_edx = edx;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqQuat_QuatFromEuler_wrapper(a0, a1, a2, a3, a4) SqQuat_QuatFromEuler_wrapper((a0), (struct o_100c4c20_v7 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

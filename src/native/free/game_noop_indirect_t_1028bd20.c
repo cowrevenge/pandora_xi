@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "game_noop_indirect_t_1028bd20.h"
 
-void game_noop_indirect_t(void)
+uint32_t game_noop_indirect_t(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

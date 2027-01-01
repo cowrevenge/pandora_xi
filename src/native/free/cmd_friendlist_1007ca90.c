@@ -14,23 +14,53 @@
 extern void YkWndFriendMain_OpenFriend(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkWndFriendMain_OpenFriend(sp, ...) (YkWndFriendMain_OpenFriend)(__VA_ARGS__)
 #endif
-void cmd_friendlist(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void cmd_friendlist(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_ecx = *(&g_10662e98.f_7ec);
-    if (((*(&g_10662e98.f_7ec)) != 0) && (((int32_t)((struct o_1007ca90_v0 *)(*(&g_10662e98.f_7ec)))->f_8) == 0))
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    if (g_10663684 == 0)
     {
-        (YkWndFriendMain_OpenFriend(-8, 0x0u, (*out_ecx), 0u, 0u, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        edx = in_edx;
     }
-    *out_eax = param_3;
-    return;
+    else
+    {
+        ecx = g_10663684;
+        if (((struct o_1007ca90_v6 *)ecx)->f_8 != 0u)
+        {
+            edx = in_edx;
+        }
+        else
+        {
+            eax = ((struct o_1007ca90_v6 *)ecx)->f_8;
+            *out_edx = in_edx;
+            {
+                pnx_callee_eax = (uintptr_t)((uintptr_t *)(*out_eax));
+                (YkWndFriendMain_OpenFriend(-8, 0x0u, ecx, 0u, reg_ebx, reg_edi, (*out_edx), reg_esi, in_zf, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+            }
+            t1 = (*out_edx);
+            edx = t1;
+        }
+    }
+    *out_edx = edx;
+    {
+        *out_eax = param_3;
+        return;
+    }
 }
 
 #undef YkWndFriendMain_OpenFriend
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_friendlist(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) cmd_friendlist((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define cmd_friendlist(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) cmd_friendlist((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

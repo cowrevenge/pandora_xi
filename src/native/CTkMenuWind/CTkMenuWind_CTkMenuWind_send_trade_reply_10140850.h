@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t CTkMenuWind_CTkMenuWind_send_trade_reply(uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7);
+uintptr_t CTkMenuWind_CTkMenuWind_send_trade_reply(uintptr_t in_eax, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkMenuWind_CTkMenuWind_send_trade_reply(a0, a1, a2, a3, a4, a5) (XI_SP(a1) CTkMenuWind_CTkMenuWind_send_trade_reply((a0), (a2), (a3), (a4), (a5)))
+#define CTkMenuWind_CTkMenuWind_send_trade_reply(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a1) CTkMenuWind_CTkMenuWind_send_trade_reply((uintptr_t)(uintptr_t)(a0), (a2), (a3), (a4), (a5))))
 #endif

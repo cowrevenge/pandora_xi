@@ -5,9 +5,16 @@
 
 void FsFileThreadManager_doExit(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (FsThread_exitSelf(), 0u);
-    *out_eax = 1;
-    return;
+    uint32_t in0_ecx = (uint32_t)(*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    FsThread_exitSelf();
+    XI_TRAP(0u, "switch");
+    {
+        *out_eax = 0;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

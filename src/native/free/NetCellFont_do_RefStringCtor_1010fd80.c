@@ -27,34 +27,34 @@ extern void NetCellFont_RefStringCtor(uintptr_t, uintptr_t, uintptr_t *, uintptr
 extern void NetCellFont_RecorderAddHandler(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define NetCellFont_RecorderAddHandler(sp, ...) (NetCellFont_RecorderAddHandler)(__VA_ARGS__)
 #endif
-uintptr_t NetCellFont_do_RefStringCtor(uint32_t arg4, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t NetCellFont_do_RefStringCtor(uint32_t arg4, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_48 (*(uintptr_t *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(uintptr_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(uint32_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(uint32_t *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(uint32_t *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uint32_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
+#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_1010fc50_v48 *)(uintptr_t)(xi_my + (-40)))
 #define l_20 (*(struct o_1010fc50_v10 *)(uintptr_t)(xi_my + (-32)))
-#define l_18 (*(struct o_10001e70_v183 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-24)))
 #define l_c ((uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #else
-    uintptr_t l_48;
-    uintptr_t l_44;
-    uint32_t l_40;
-    uint32_t l_3c;
-    uint32_t l_38;
-    uint32_t l_34;
-    uint32_t l_30;
-    uint32_t l_2c;
+    struct o_10010020_4 l_48;
+    struct o_10010020_4 l_44;
+    struct o_100013c0_t3 l_40;
+    struct o_100013c0_t3 l_3c;
+    struct o_100013c0_t3 l_38;
+    struct o_100013c0_t3 l_34;
+    struct o_100013c0_t3 l_30;
+    struct o_100013c0_t3 l_2c;
     struct o_1010fc50_v48 l_28;
     struct o_1010fc50_v10 l_20;
-    struct o_10001e70_v183 l_18;
+    struct o_10001e70_v187 l_18;
     uintptr_t l_c[3];
 #endif
     uintptr_t pnx_callee_ebp = 0u;
@@ -88,22 +88,22 @@ uintptr_t NetCellFont_do_RefStringCtor(uint32_t arg4, uintptr_t arg1, uintptr_t 
     }
     else
     {
-        l_2c = (uint32_t)arg2;
+        l_2c.f_0 = (uint32_t)arg2;
         *out_eax = arg2;
         t1 = (NetCellFont_RefStringCtor(-48, (uintptr_t)(&l_20), arg2, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_1010fc50_v10 *)(*out_eax)));
-        if (t1->a_0[1].f_0 == 0)
+        if (t1->f_4 == 0)
         {
-            eax = t1->a_0[1].f_0;
+            eax = t1->f_4;
             edx = 0u;
         }
         else
         {
-            eax = t1->a_0[1].f_0;
+            eax = t1->f_4;
             edx = (uintptr_t)((struct o_10067bf0_0 *)eax)->f_4;
         }
-        l_2c = in_ebx;
-        l_30 = in_esi;
-        l_34 = in_edi;
+        l_2c.f_0 = in_ebx;
+        l_30.f_0 = in_esi;
+        l_34.f_0 = in_edi;
         ebx = 3u;
         edi = (uintptr_t)(&l_18);
     L_1010fdb8:;
@@ -150,7 +150,7 @@ uintptr_t NetCellFont_do_RefStringCtor(uint32_t arg4, uintptr_t arg1, uintptr_t 
             edi = (uintptr_t)(((uint32_t *)edi) + (1));
             goto L_1010fdb8;
         }
-        l_38 = (uint32_t)arg1;
+        l_38.f_0 = (uint32_t)arg1;
         *out_eax = eax;
         t2 = (NetCellFont_RefStringCtor(-60, (uintptr_t)(&l_28), arg1, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_1010fc50_v48 *)(*out_eax)));
         if (t2->f_4 == 0)
@@ -203,11 +203,11 @@ uintptr_t NetCellFont_do_RefStringCtor(uint32_t arg4, uintptr_t arg1, uintptr_t 
             ebx = (uint32_t)ebx - 1u;
             goto L_1010fe23;
         }
-        l_38 = arg4;
-        l_3c = arg3;
-        l_40 = 0u;
-        l_44 = (uintptr_t)(&l_18);
-        l_48 = (uintptr_t)(l_c);
+        l_38.f_0 = arg4;
+        l_3c.f_0 = arg3;
+        l_40.f_0 = 0u;
+        l_44.f_0 = (uintptr_t)(&l_18);
+        l_48.f_0 = (uintptr_t)(l_c);
         *out_eax = arg3;
         t5 = (uint32_t)(NetCellFont_RecorderAddHandler(-76, 0x0u, g_104e1708, arg3, arg4, (uintptr_t)(l_c), 0u, arg4, in_ebp, ebx, edi, (uintptr_t)(l_c), esi, in_ebp, ebx, edi, esi, (uintptr_t)(&l_18), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         t6 = (*out_edx);
@@ -219,9 +219,9 @@ uintptr_t NetCellFont_do_RefStringCtor(uint32_t arg4, uintptr_t arg1, uintptr_t 
         t10 = (*out_edx);
         eax = t9;
         edx = t10;
-        ebx = l_2c;
-        esi = l_30;
-        edi = l_34;
+        ebx = l_2c.f_0;
+        esi = l_30.f_0;
+        edi = l_34.f_0;
     }
     *out_ebx = (uint32_t)ebx;
     *out_esi = (uint32_t)esi;
@@ -246,4 +246,4 @@ uintptr_t NetCellFont_do_RefStringCtor(uint32_t arg4, uintptr_t arg1, uintptr_t 
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_do_RefStringCtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a9) NetCellFont_do_RefStringCtor((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))
+#define NetCellFont_do_RefStringCtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a9) NetCellFont_do_RefStringCtor((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

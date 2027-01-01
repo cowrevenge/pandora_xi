@@ -2,16 +2,22 @@
 #define XI_TYPED
 #include "auction_sort_init_slots_101d7310.h"
 
-void auction_sort_init_slots(struct o_101d7310_0 *self)
+uintptr_t auction_sort_init_slots(struct o_101d7310_0 *self)
 {
-    uintptr_t edx = 0u;
-    edx = (uintptr_t)(&self->p_4);
-    for (uint32_t i = 0u; i < 7u; ++i)
+    uintptr_t edx;
+    uint32_t esi;
+    edx = (uintptr_t)(&self->f_4);
+    esi = 7u;
+L_101d731b:;
+    ((struct o_101d7310_v0 *)edx)->f_0 = 0xffffffffu;
+    if (esi != 1u)
     {
-        *((uint32_t *)edx) = 0xFFFFFFFFu;
-        edx = (uint32_t)edx + (0xCu);
+        edx = (uintptr_t)((((struct o_101d7310_v0 *)edx) + (1)));
+        esi = esi - 1u;
+        goto L_101d731b;
     }
+    return (uintptr_t)self;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define auction_sort_init_slots(a0) auction_sort_init_slots((struct o_101d7310_0 *)(uintptr_t)(a0))
+#define auction_sort_init_slots(a0) ((uint32_t)(uintptr_t)auction_sort_init_slots((struct o_101d7310_0 *)(uintptr_t)(a0)))

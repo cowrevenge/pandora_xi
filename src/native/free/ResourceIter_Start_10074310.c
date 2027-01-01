@@ -1,48 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10074310.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10074310 */
+#define XI_TYPED
 #include "ResourceIter_Start_10074310.h"
 #include "XiSkeletonActor_fn_10074380_10074380.h"
 #include "XiSkeletonActor_fn_100743d0_100743d0.h"
 
-uint32_t ResourceIter_Start(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t ResourceIter_Start(uintptr_t self, uintptr_t arg4, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx = (*out_edx);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = self;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    t1 = (XI_GLOBAL(uint32_t, 0x1047d130u)) + 1u;
-    XI_GLOBAL(uint32_t, 0x1047d130u) = (uint32_t)(t1);
-;
-    xi_st32(self + (4), (uint32_t)(arg1));
-    xi_st32(self + (0), (uint32_t)(0u));
-    xi_st32(self + (8), (uint32_t)(arg2));
-    xi_st32(self + (12), (uint32_t)(arg3 & arg4));
-    xi_st32(self + (16), (uint32_t)(arg4));
-    xi_st32(self + (24), (uint32_t)(0u));
-    if (xi_ld32(XI_PTR(unsigned char *, 0x1047cf80u + arg2 * 4u)) == 0u)
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    t1 = g_1047d130 + 1u;
+    g_1047d130 = t1;
+    ((struct o_100742b0_0 *)self)->f_4 = arg1;
+    ((struct o_100742b0_0 *)self)->f_0 = 0u;
+    ((struct o_100742b0_0 *)self)->f_8 = arg2;
+    ((struct o_100742b0_0 *)self)->f_c = (uint32_t)(arg3 & (uint32_t)arg4);
+    ((struct o_100742b0_0 *)self)->f_10 = arg4;
+    ((struct o_100742b0_0 *)self)->f_18 = 0u;
+    if (g_1047cf80[(int32_t)arg2] == 0)
     {
         eax = 0u;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, 0x1047cf80u + arg2 * 4u));
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+        eax = g_1047cf80[(int32_t)arg2];
+        eax = ((struct o_10004ed0_0 *)eax)->f_0;
     }
-    xi_st32(self + (20), (uint32_t)(eax));
-    *out_edx = arg3 & arg4;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(XiSkeletonActor_fn_10074380(0u, (struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    ((struct o_100742b0_0 *)self)->f_14 = eax;
+    *out_edx = arg3 & (uint32_t)arg4;
+    t2 = XiSkeletonActor_fn_10074380(0u, (struct o_10074380_1 *)self, (*out_eax), (struct o_10074380_1 *)self, (*out_edx), out_edx, &pnx_callee_esi);
     t3 = (*out_edx);
-    if ((uint8_t)t2 != 0u)
+    if (((uint8_t)t2) != 0u)
     {
         eax = t2;
         edx = t3;
@@ -53,8 +54,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t3;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (uint32_t)(uintptr_t)(XiSkeletonActor_fn_100743d0(0u, (struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebp, in_ebx, in_esi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+        {
+            pnx_callee_eax = (*out_eax);
+            t4 = (XI_AT(-8) XiSkeletonActor_fn_100743d0(0u, self, reg_ebp, reg_ebx, reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, out_edx, &pnx_callee_esi));
+        }
         t5 = (*out_edx);
         eax = t4;
         edx = t5;
@@ -62,3 +65,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ResourceIter_Start(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) ResourceIter_Start((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

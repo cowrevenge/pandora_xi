@@ -7,9 +7,9 @@ void menu_chswin_OnKeyDown_inner_step_a(uint32_t param_1, uintptr_t *out_eax, ui
     *out_ecx = g_10669080;
     *out_eax = 1u;
     *out_eax = 0x1u;
-    ((struct o_10164b80_v89 *)g_10669080)->f_1c = 1;
-    ((struct o_10164b80_v89 *)g_10669080)->f_31_1 = (uint8_t)param_1;
-    ((struct o_n18553 *)((struct o_10164b80_v89 *)g_10669080)->f_8)->f_5d = (uint8_t)1;
+    ((struct o_10164b80_v91 *)g_10669080)->f_1c = 1;
+    ((struct o_10164b80_v91 *)g_10669080)->f_31 = (uint8_t)param_1;
+    ((struct o_1012f620_v20 *)((struct o_10164b80_v91 *)g_10669080)->f_8)->f_5d = (uint8_t)1;
     return;
 }
 

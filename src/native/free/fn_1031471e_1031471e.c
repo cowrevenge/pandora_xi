@@ -14,7 +14,7 @@
 extern uintptr_t free_isctype_10315180(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define free_isctype_10315180(sp, ...) (free_isctype_10315180)(__VA_ARGS__)
 #endif
-uint32_t fn_1031471e(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t fn_1031471e(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -23,23 +23,23 @@ uint32_t fn_1031471e(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *ou
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     if (((int32_t)g_103d023c) <= 1)
     {
         goto L_10314738;
     }
     *out_edx = in_edx;
-    t1 = ((uint32_t)free_isctype_10315180(-12, 0x0u, (uintptr_t)self, 0x103u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0x103u, arg1));
+    t1 = ((uint32_t)free_isctype_10315180(-12, 0x0u, (uintptr_t)self, 0x103u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;
 L_10314738:;
-    return g_103d0030->a_0[(int32_t)((uint32_t)arg1)].f_0_2 & 0x103u;
+    return ((struct o_1032435e_v185 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_2 & 0x103u;
     return 0u;
 }
 
 #undef free_isctype_10315180
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_1031471e(a0, a1, a2, a3, a4) (XI_SP(a3) fn_1031471e((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define fn_1031471e(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) fn_1031471e((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

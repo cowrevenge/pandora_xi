@@ -6,7 +6,7 @@ void CTkMenuMng_OnZoneChange(struct o_1015eea0_0 *self, uint32_t arg1, uintptr_t
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t *ecx;
+    uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
@@ -20,19 +20,19 @@ void CTkMenuMng_OnZoneChange(struct o_1015eea0_0 *self, uint32_t arg1, uintptr_t
     L_1015eeb7:;
         if (((struct o_1015eea0_v1 *)esi)->f_0 == 0)
         {
-            eax = (uintptr_t)((struct o_1015eea0_v1 *)esi)->f_0;
+            eax = ((struct o_1015eea0_v1 *)esi)->f_0;
         }
         else
         {
-            eax = (uintptr_t)((struct o_1015eea0_v1 *)esi)->f_0;
-            if ((*((uintptr_t **)eax)) != 0)
+            eax = ((struct o_1015eea0_v1 *)esi)->f_0;
+            if ((*((uintptr_t *)eax)) != 0)
             {
-                ecx = *((uintptr_t **)eax);
+                ecx = *((uintptr_t *)eax);
                 t1 = ((uint32_t)edx & 0xffffff00u) | self->f_aa;
-                *out_eax = *ecx;
+                *out_eax = *((uintptr_t *)ecx);
                 *out_edx = t1;
-                t2 = *ecx;
-                t3 = XI_CALL_AT(0, (uintptr_t)((struct o_1002dc10_v2404 *)t2)->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)arg1, (uintptr_t)t1);
+                t2 = *((uintptr_t *)ecx);
+                t3 = XI_CALL_AT(0, (uintptr_t)((struct o_1002dc10_v2401 *)t2)->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)arg1, (uintptr_t)t1);
                 t4 = (*out_edx);
                 eax = t3;
                 edx = t4;

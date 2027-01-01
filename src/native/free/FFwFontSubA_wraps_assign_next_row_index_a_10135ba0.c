@@ -6,20 +6,23 @@
 
 uint32_t FFwFontSubA_wraps_assign_next_row_index_a(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t in0_eax = (*out_eax);
+    uint32_t in_eax = in0_eax;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
 
-    if ((int32_t)(*(uint32_t *)((char *)(param_1) + 28u)) == 1) {
-        xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781c8u))) + (4), (uint8_t)(0));
-        *out_eax = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (8)), 0, (*out_edx), out_edx);
-        return 0;
-      }
-      return (FFwFont_menu_mcresed(pnx_esp, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      return 1;
-    return 0;   /* fell through: no tail call taken, run the epilogue */
-/* COW_LIFTED END */
-    return 0u;
+    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu));
+    if (t1 != 1u) goto L_10135bc6;
+    t2 = (XI_GLOBAL(uint32_t, 0x105781c8u));
+    xi_st8(XI_PTR(unsigned char *, t2 + 4u), (uint8_t)(0u));
+    t3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u)) + 8u));
+    CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t3, 0u, t3, out_edx);
+    return (*out_eax);
+L_10135bc6: ;
+    { pnx_callee_eax = in_eax; *out_ecx = (uint32_t)(uintptr_t)(param_1); *out_edx = in_edx; *out_eax = (FFwFont_menu_mcresed((pnx_sp0_src - 0x0u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    return (*out_eax);
 }

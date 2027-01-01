@@ -8,12 +8,16 @@
 void CTkSubWindow_DrawPet(uintptr_t self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_1014fc90_v1 *esi;
+    struct o_1014fc90_v6 *esi;
     uintptr_t loc_4;
-    struct o_1014fc90_v1 *t1;
+    struct o_1014fc90_v6 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -21,7 +25,7 @@ void CTkSubWindow_DrawPet(uintptr_t self, uintptr_t in_eax, uintptr_t in_ebp, ui
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    t1 = (CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(in_eax, out_ecx, out_edx), (struct o_1014fc90_v1 *)0);
+    t1 = ((struct o_1014fc90_v6 *)CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(in_eax, out_ecx, out_edx));
     if (t1 == 0)
     {
         loc_4 = self;
@@ -37,40 +41,40 @@ void CTkSubWindow_DrawPet(uintptr_t self, uintptr_t in_eax, uintptr_t in_ebp, ui
         else
         {
             eax = esi->f_a0;
-            if (((struct o_1014fc90_0 *)self)->a_0_148[0].f_34 == esi->f_78)
+            if (((struct o_1014fc90_0 *)self)->f_34 == esi->f_78)
             {
                 edx = esi->f_78;
-                loc_4 = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | esi->f_ec));
+                loc_4 = ((uint32_t)self & 0xffffff00u) | esi->f_ec;
             }
             else
             {
                 eax = ((uint32_t)eax & 0xffffff00u) | esi->f_ec;
-                loc_4 = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | esi->f_ec));
-                ((struct o_1014fc90_0 *)self)->f_30_1 = (uint8_t)((uint8_t)eax);
+                loc_4 = ((uint32_t)self & 0xffffff00u) | esi->f_ec;
+                ((struct o_1014fc90_0 *)self)->f_30 = (uint8_t)((uint8_t)((uint32_t)eax));
                 t2 = esi->f_78;
-                ((struct o_1014fc90_0 *)self)->a_0_148[0].f_34 = t2;
+                ((struct o_1014fc90_0 *)self)->f_34 = t2;
                 edx = t2;
             }
-            t3 = ((uint32_t)edx & 0xffff0000u) | ((uint16_t)(((struct o_1014fc90_0 *)self)->f_16_2 + 0x11u));
-            t4 = (uint32_t)((uint32_t)(((uint32_t)(self + 0x30u) & 0xffff0000u) | ((uint16_t)(((struct o_1014fc90_0 *)self)->f_14_2 + 0x1cu))));
+            t3 = ((uint32_t)edx & 0xffff0000u) | ((uint16_t)(((struct o_1014fc90_0 *)self)->f_16 + 0x11u));
+            t4 = ((uint32_t)(self + 0x30u) & 0xffff0000u) | ((uint16_t)(((struct o_1014fc90_0 *)self)->f_14 + 0x1cu));
             *out_eax = t4;
-            t5 = (XI_AT(-32) CTkTarget_fn_101cb090(t4, t3, loc_4, self + 0x30u, eax, out_ecx, out_edx));
+            t5 = (XI_AT(-32) CTkTarget_fn_101cb090(t4, t3, loc_4, self + 0x30u, (*out_eax), out_ecx, out_edx));
             eax = t5;
         }
         if (esi->f_210 != 0u)
         {
             ecx = (uintptr_t)(&esi->p_214);
-            edx = *(&g_104e1958.a_0[0].f_244);
+            edx = *((uintptr_t *)&g_104e1958.a_0[0].p_244);
         }
         else
         {
-            edx = *(&g_104e1958.a_0[0].f_244);
-            ecx = (uintptr_t)(&esi->p_7c);
+            edx = *((uintptr_t *)&g_104e1958.a_0[0].p_244);
+            ecx = (uintptr_t)(&esi->a_7c[0]);
         }
-        t6 = ((uint32_t)ecx & 0xffff0000u) | ((uint16_t)(((struct o_1014fc90_0 *)self)->f_16_2 + 3u));
-        t7 = (((uint32_t)eax & 0xffff0000u) | ((struct o_1014fc90_0 *)self)->f_14_2) + 5u;
-        t8 = (((uint32_t)t6 & 0xffff0000u) | ((uint16_t)(((struct o_1014fc90_0 *)self)->f_18_2 - ((struct o_1014fc90_0 *)self)->f_14_2))) - 0xdu;
-        (XI_AT(-36) YkWndFriendMenuMess_fn_101c9d50(0u, ((void *)(*out_ecx)), (uintptr_t)((void *)(*out_ecx)), t7, t6, ecx, edx, eax, in_ebp, in_ebx, in_edi, (uintptr_t)esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, t8, t7, t6, ecx, edx, out_ecx, out_edx));
+        t6 = ((uint32_t)ecx & 0xffff0000u) | ((uint16_t)(((struct o_1014fc90_0 *)self)->f_16 + 3u));
+        t7 = (((uint32_t)eax & 0xffff0000u) | ((struct o_1014fc90_0 *)self)->f_14) + 5u;
+        t8 = (((uint32_t)t6 & 0xffff0000u) | ((uint16_t)(((struct o_1014fc90_0 *)self)->f_18 - ((struct o_1014fc90_0 *)self)->f_14))) - 0xdu;
+        (XI_AT(-36) YkWndFriendMenuMess_fn_101c9d50(0u, ((void *)(*out_ecx)), ecx, t7, 0u, 0u, 0u, (*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, (*out_eax), t8, t7, t6, ecx, edx, out_ecx, out_edx));
     }
     return;
 }

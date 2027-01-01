@@ -8,7 +8,7 @@ uint32_t free_FrameUnwindToState_fragment_1032136f(uint32_t *in_ebp, uintptr_t i
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t param = in_ebp[-5];
-    *out_eax = (XI_AT(-8) FrameUnwindFilter(0u, (void *)(*out_ecx), (uint32_t **)param, (uintptr_t)((struct o_10178610_9 *)(*out_eax)), (uintptr_t)in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fs_base, out_eax, out_ecx, &pnx_callee_edx));
+    *out_eax = (XI_AT(-8) FrameUnwindFilter(0u, (void *)(*out_ecx), (struct o_100013c0_v109 *)param, (uintptr_t)((struct o_10178610_9 *)(*out_eax)), (uintptr_t)in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fs_base, out_eax, out_ecx, &pnx_callee_edx));
     return (uint32_t)(*out_eax);
     return 0u;
 }

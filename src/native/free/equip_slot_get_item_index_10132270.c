@@ -4,7 +4,7 @@
 
 uint32_t equip_slot_get_item_index(uint32_t arg1, uint32_t in_eax)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
 
@@ -40,6 +40,5 @@ uint32_t eax;
 L_101322a8: ;
     eax = 0xffffffffu;
 L_101322ab: ;
-    return eax;
     return eax;
 }

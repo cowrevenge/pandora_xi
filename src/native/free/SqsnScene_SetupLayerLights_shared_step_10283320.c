@@ -1,16 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10283320.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10283320 */
+#define XI_TYPED
 #include "SqsnScene_SetupLayerLights_shared_step_10283320.h"
 
-void SqsnScene_SetupLayerLights_shared_step(uint32_t param_1)
+uintptr_t SqsnScene_SetupLayerLights_shared_step(uint32_t param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x854 + ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (1932)) + (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (1936)) * 8) * 4), (uint32_t)(param_1));
-      XI_GLOBAL(uint32_t, 0x109a2720u) = (uint32_t)(1);
-;
-      return;
-/* COW_LIFTED END */
+    uintptr_t t1;
+    t1 = g_1099d200;
+    ((struct o_n18737 *)&((struct o_1024d2e0_v104 *)t1)->a_854[(int32_t)(((struct o_1024d2e0_v104 *)t1)->f_790)])->a_0[(int32_t)(((struct o_1024d2e0_v104 *)t1)->f_78c)] = param_1;
+    g_109a2720 = 1u;
+    return t1;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqsnScene_SetupLayerLights_shared_step(a0) ((uint32_t)(uintptr_t)SqsnScene_SetupLayerLights_shared_step((a0)))

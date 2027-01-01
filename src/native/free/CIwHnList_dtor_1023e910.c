@@ -9,10 +9,10 @@ void CIwHnList_dtor(struct o_1023e910_0 *self, uint32_t in_edx, uintptr_t *out_e
     XI_ENTER
     uint32_t t1;
     uint32_t t2;
-    self->a_0[0].f_0 = (uintptr_t)c_1033ca40;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-8) YmIcon_dtor((struct o_10001cc0_1 ***)(&self->a_0[0].f_50), in_edx, out_edx)), 0u));
+    self->f_0 = (uintptr_t)c_1033ca40;
+    t1 = (uint32_t)((uint32_t)((XI_AT(-8) YmIcon_dtor(&self->a_50[0], in_edx, out_edx)), 0u));
     t2 = (uint32_t)(*out_edx);
-    self->a_0[0].f_0 = (uintptr_t)c_10333360;
+    self->f_0 = (uintptr_t)c_10333360;
     *out_edx = t2;
     CTkObject_dtor();
     return;

@@ -5,9 +5,23 @@
 
 void Plant1Menu_OnActive(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    *out_eax = param_2;
-    (plant_menu_set_active_flag((uint32_t)((uint8_t)((uint32_t)(*out_eax)))), 0u);
-    return;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    *out_edx = in_edx;
+    plant_menu_set_active_flag(param_2);
+    t1 = 0u;
+    t2 = (uint32_t)(*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

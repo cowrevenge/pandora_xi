@@ -13,7 +13,7 @@ void SqshCurves_Init(struct o_102acf60_0 *param_1, uintptr_t in_eax, uintptr_t *
     param_1->f_10 = (uintptr_t)c_102ad0b0;
     param_1->f_2c = (uintptr_t)c_10291280;
     param_1->f_30 = (uintptr_t)c_102b3500;
-    (SqBounds_Reset((struct o_1028d9c0_0 *)(&param_1->f_14), &pnx_callee_eax, &pnx_callee_ecx), 0u);
+    (SqBounds_Reset((struct o_1028d9c0_0 *)(&param_1->a_14[0]), &pnx_callee_eax, &pnx_callee_ecx), 0u);
     param_1->f_34 = 0;
     param_1->f_38 = 0;
     param_1->f_3c = 0;
@@ -21,8 +21,8 @@ void SqshCurves_Init(struct o_102acf60_0 *param_1, uintptr_t in_eax, uintptr_t *
     param_1->f_44 = 0;
     param_1->f_48 = 0;
     param_1->f_50 = 0;
-    param_1->a_54[0] = 0x3f800000;
-    param_1->a_54[1] = 0;
+    param_1->f_54 = 0x3f800000;
+    param_1->f_58 = 0;
     param_1->f_5c = 0;
     param_1->f_60 = 0;
     param_1->f_64 = 0;

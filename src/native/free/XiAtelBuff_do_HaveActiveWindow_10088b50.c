@@ -18,26 +18,90 @@ extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintp
 void XiAtelBuff_do_HaveActiveWindow(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_ecx = (uintptr_t)(&g_10621838);
-    char cVar1;
-    cVar1 = CTkMenuMng_HaveActiveWindow((*out_ecx), &pnx_callee_ecx);
-    if (cVar1 != '\0')
+#ifdef XI_STACK
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#else
+    struct o_100013c0_t3 l_10;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    *out_edx = in_edx;
+    t1 = CTkMenuMng_HaveActiveWindow((uintptr_t)(&g_10621838), out_ecx);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (((uint8_t)eax) != 0u)
     {
-        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+        goto L_10088ba3;
+    }
+    *out_edx = edx;
+    {
+        l_10.f_0 = 0x3eu;
+        t4 = CTkInputCtrl_fn_10123a70(-20, 1u, eax, reg_ebx, (*out_edx), 0xeu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+    }
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
+    eax = t4;
+    ecx = t5;
+    edx = t6;
+    if (((uint8_t)eax) != 0u)
+    {
+        goto L_10088ba0;
+    }
+    *out_edx = edx;
+    {
+        l_10.f_0 = 0x3fu;
+        t7 = CTkInputCtrl_fn_10123a70(-20, 5u, eax, reg_ebx, (*out_edx), 0x8bu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+    }
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
+    eax = t7;
+    ecx = t8;
+    edx = t9;
+    if (((uint8_t)eax) != 0u)
+    {
+        goto L_10088ba0;
+    }
+    {
+        l_10.f_0 = 0x3fu;
+        t10 = CTkInputCtrl_fn_10123a70(-20, 5u, eax, reg_ebx, (*out_edx), 0x8cu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+    }
+    eax = t10;
+    if (((uint8_t)eax) == 0u)
+    {
+        goto L_10088ba3;
+    }
+L_10088ba0:;
+    {
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | 1u;
         return;
     }
-    cVar1 = CTkInputCtrl_fn_10123a70(-20, 1, (*out_eax), 1, (*out_edx), 0xe, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
-    if (((cVar1 == '\0') && (cVar1 = CTkInputCtrl_fn_10123a70(-20, 5, (*out_eax), 5, (*out_edx), 0x8b, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx), cVar1 == '\0')) && (cVar1 = CTkInputCtrl_fn_10123a70(-20, 5, (*out_eax), 5, (*out_edx), 0x8c, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx), cVar1 == '\0'))
+L_10088ba3:;
     {
-        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+        *out_eax = (uint32_t)eax & 0xffffff00u;
         return;
     }
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
-    return;
 }
 
 #undef CTkInputCtrl_fn_10123a70
+#undef l_10
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define XiAtelBuff_do_HaveActiveWindow(a0, a1, a2, a3) (XI_SP(a0) XiAtelBuff_do_HaveActiveWindow((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

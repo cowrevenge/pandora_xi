@@ -22,13 +22,13 @@ void zone_map_find_object_by_id(uintptr_t param_1, uintptr_t *out_eax, uintptr_t
         {
             do
             {
-                if (((struct o_101747f0_v5 *)iVar2)->f_40_4 == param_1)
+                if (((struct o_10173c10_v93 *)iVar2)->f_40_4 == param_1)
                 {
-                    *out_eax = (uintptr_t)((struct o_101747f0_v5 *)iVar2);
+                    *out_eax = (uintptr_t)((struct o_10173c10_v93 *)iVar2);
                     return;
                 }
                 iVar3 = iVar3 + 1;
-                iVar2 = (uintptr_t)((((struct o_101747f0_v5 *)iVar2) + (1)));
+                iVar2 = (uintptr_t)((((struct o_10173c10_v93 *)iVar2) + (1)));
             }
             while (iVar3 < ((int)((struct o_101747f0_v0 *)puVar1)->f_10));
         }

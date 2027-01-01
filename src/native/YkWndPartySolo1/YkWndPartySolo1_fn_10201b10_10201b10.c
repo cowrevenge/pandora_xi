@@ -4,14 +4,12 @@
 
 uint32_t YkWndPartySolo1_fn_10201b10(struct o_10201b10_0 *self, uint32_t arg_byte, uint32_t eax_in, uint32_t edx_in, uintptr_t *out_edx)
 {
-    uint32_t eax = (eax_in & 0xFFFFFF00u) | (arg_byte & 0xFFu);
-    if ((arg_byte & 0xFFu) != 0u)
+    uint32_t eax;
+    if (((uint8_t)arg_byte) != 0u)
     {
         self->f_30 = (uint8_t)0u;
     }
-    *out_edx = edx_in;
-    return eax;
-    return eax;
+    return (eax_in & 0xffffff00u) | ((uint8_t)arg_byte);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

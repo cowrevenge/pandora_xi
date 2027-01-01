@@ -35,8 +35,8 @@ uint32_t gcMyroomJobChangeSet(void *self, uint32_t arg1, uint32_t arg2, uintptr_
     eax = t1;
     return (uint32_t)eax & 0xffffff00u;
 L_100f0f48:;
-    ((struct o_100e96f0_v11 *)eax)->f_4_1 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100e96f0_v11 *)eax)->f_5_1 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100e3570_v170 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e3570_v170 *)eax)->f_5 = (uint8_t)((uint8_t)arg2);
     *out_eax = eax;
     t4 = enQueSet((struct o_100ddd20_0 *)eax, 6u, 0u, &pnx_callee_edx);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

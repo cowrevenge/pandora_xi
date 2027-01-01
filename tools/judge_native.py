@@ -300,7 +300,7 @@ def unread(entry):
     except (OSError, ValueError):
         return None
     v = _UNREAD['map'].get(entry)
-    return (0xFFFFFFFF if v[0] else 0, 1 if v[1] else 0) if v else None
+    return (0xFFFFFFFF if v[0] == 1 else v[0], 1 if v[1] else 0) if v else None   # a bool or a char: only the low byte is the result
 
 
 def own_words(entry):
@@ -362,6 +362,8 @@ def harness_source():
                   '    for (unsigned k = 0; k < na; ++k)\n    {\n        const uint32_t a = ca->args[k], b = cb->args[k];\n'
                   '        if (a != b && !(a >= STACK_FLOOR && a < g_sp0 && b >= STACK_FLOOR && b < g_sp0))\n'
                   '            return 0;\n    }\n    return 1;\n}\n\n' + en)
+    import pnx_answers                                         # side B's half of `the callees answer`
+    t = pnx_answers.harness(t)
     d = os.path.join(ROOT, 'build', 'pnx_harness')
     os.makedirs(d, exist_ok=True)
     q = os.path.join(d, 'cowdiff.c')
@@ -714,6 +716,9 @@ _DOOR_MACHINE = re.compile(r'\bpnxm_(?:cow_(?:cdecl|stdcall|thiscall|thiscall_cd
                            r'|tailcall_away|bridge_\w+)|rt_call_indirect|guest_call\w*|guest_thiscall\w*)\s*\(')
 
 
+XI_TYPED_RE = re.compile(r'#define XI_TYPED\b')
+
+
 def door_tag(entry, caller_text, covered=()):
     """The comment that tells the harness how this unit reaches its callees; '' for a unit that calls nothing."""
     if not DOORTAG:
@@ -721,6 +726,9 @@ def door_tag(entry, caller_text, covered=()):
     callees = [c for c in (callees_of_235(entry) or []) if c != entry]
     real = sorted(c for c in callees if c not in set(covered or ()))
     if not callees and 'pnx_gcall' not in (caller_text or '') and not _DOOR_MACHINE.search(caller_text or ''):
+        return ''
+    # a true 64-bit unit whose every callee is a reference stub passes the seam (tools/pnx_answers.py)
+    if not real and STUBS.who(entry) and XI_TYPED_RE.search(caller_text or '') and not _DOOR_MACHINE.search(caller_text or ''):
         return ''
     out = '\n/* COW_OWNER: conveyor - calls reach their callees outside the named bridges (DOORTAG, judge_native.py) */\n'
     if real:
@@ -762,6 +770,11 @@ def _ref_stub_block(entry, caller_text, under_test=()):
             # STUBFORCE (PNX_STUB_FORCE=1, default off): the refusal is a flow-blind text scan, and the alternative
             # is linking a callee body the judge has NOT proven. A gold callee keeps its real body.
             t, reason = STUBS.stub_for(ce, force=True)
+        if t and STUBS.WHO:
+            import pnx_thunks                                  # the original may call it through a one-jump door
+            t = pnx_thunks.through(ROOT, ce, t, STUBS.lifted_text(entry))
+            import pnx_answers
+            t = pnx_answers.raised(t)
         if t:
             texts.append(t)
             covered.add(ce)
@@ -775,6 +788,8 @@ def _ref_stub_block(entry, caller_text, under_test=()):
             ' through the\n   vendor\'s own call helpers. Judge build only - never in src/native, never in the'
             ' x64 DLL. */\n'
             'Guest *pnx_ref_guest;\n')
+    if STUBS.WHO:
+        head += 'extern int pnx_direct;\n'
     if STUBS.MODERN:
         head += 'uint32_t pnx_ref_ecx;\n'
     if getattr(STUBS, 'STUB_ESP', False):
@@ -1028,6 +1043,18 @@ def assemble(entries):
     n = 0
     for e in entries:
         shim = os.path.join(JUDGE_SRC, 'cow_%s.c' % e)
+        # a unit written from the vendor's lifter follows one convention: its shim is made from that, not read from the
+        # store, where one written for its old text would still be lying. Never while a control is in flight.
+        if os.environ.get('PNX_POISON_INFLIGHT') != '1':
+            import pnx_lifter_shims
+            _uf = native_files_for(e)
+            _uh = next((f for f in _uf if f.endswith('.h')), None)
+            _uc = next((f for f in _uf if f.endswith('.c')), None)
+            _lt = pnx_lifter_shims.text(ROOT, e, os.path.basename(_uc), open(_uh, encoding='utf-8', errors='replace').read()) if _uh and _uc else None
+            if _lt and (not os.path.exists(shim) or open(shim, encoding='utf-8', errors='replace').read() != _lt):
+                os.makedirs(JUDGE_SRC, exist_ok=True)
+                with open(shim, 'w', encoding='utf-8', newline='\n') as _fh:
+                    _fh.write(_lt)
         if MACHINE_ON237 and is_machine_237(e):
             # PASS 237b: the 93 replaced guest-shaped units still have the shim the STATION wrote for them, and that
             # shim calls a function whose .c this tier deleted (measured: nocompile / C4013 'YmElem_IsNever'
@@ -1087,6 +1114,8 @@ def assemble(entries):
                 caller_txt += open(_up, encoding='utf-8', errors='replace').read()
         import pnx_unseam                                      # a tail call made as a plain call needs no seam
         shim_txt = pnx_unseam.unseam(shim_txt, caller_txt)
+        import pnx_answers
+        shim_txt = pnx_answers.eax_back(shim_txt) if '#define XI_TYPED' in caller_txt else shim_txt
         covered = set()
         if REF_STUBS:
             stub_src, covered, refused = _ref_stub_block(e, caller_txt, entries)
@@ -1730,6 +1759,8 @@ def judge_x86(entries):
 
     import pnx_argwords                                        # a cdecl callee's real argument words
     pnx_argwords.install(LP.cowdiff, VENDOR_WORKING)
+    import pnx_answers
+    pnx_answers.install(LP.judge2, VENDOR_WORKING, unread)
     _lock0 = getattr(LP.cowdiff, '_pnx_lock0', None) or LP.cowdiff.harness_lock
     LP.cowdiff._pnx_lock0 = _lock0
 

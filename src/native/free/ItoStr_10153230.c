@@ -4,7 +4,7 @@
 
 uint32_t ItoStr(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t esi;
@@ -70,5 +70,4 @@ L_1015326b: ;
     xi_st8(XI_PTR(unsigned char *, arg1 + esi), (uint8_t)(0u));
     *out_edx = arg1;
     return edi;
-    return eax;
 }

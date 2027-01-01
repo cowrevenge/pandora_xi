@@ -6,14 +6,14 @@
 
 uint32_t KzObject_fn_1002c600(void *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    struct o_n16070 **eax;
+    struct o_n17836 **eax;
     uintptr_t ecx;
     uint32_t edx;
-    struct o_n16070 **t1;
+    struct o_n17836 **t1;
     uint32_t t2;
     uint32_t t3;
     *out_edx = 0u;
-    t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)self, out_eax), ((struct o_n16070 **)(*out_eax)));
+    t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)self, out_eax), ((struct o_n17836 **)(*out_eax)));
     t2 = (uint32_t)(*out_edx);
     if ((*t1) != 0)
     {
@@ -31,13 +31,13 @@ L_1002c618:;
         goto L_1002c629;
     }
     edx = edx + 1u;
-    if (((struct o_1002c600_v10 *)ecx)->f_4 != 0)
+    if (((struct o_1002c520_v14 *)ecx)->f_4 != 0)
     {
-        eax = &((struct o_1002c600_v10 *)ecx)->f_4;
-        ecx = (uintptr_t)((struct o_1002c600_v10 *)ecx)->f_4;
+        eax = &((struct o_1002c520_v14 *)ecx)->f_4;
+        ecx = (uintptr_t)((struct o_1002c520_v14 *)ecx)->f_4;
         goto L_1002c618;
     }
-    eax = &((struct o_1002c600_v10 *)ecx)->f_4;
+    eax = &((struct o_1002c520_v14 *)ecx)->f_4;
 L_1002c629:;
     *out_eax = (uintptr_t)eax;
     t3 = (KzObject_fn_1002a9e0((struct o_1002a9e0_0 *)(*eax), arg1, out_eax), (uint32_t)(*out_eax));

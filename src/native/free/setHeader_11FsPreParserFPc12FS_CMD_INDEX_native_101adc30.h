@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void setHeader_11FsPreParserFPc12FS_CMD_INDEX_native(unsigned char *self, uint32_t arg1, uint32_t arg2);
+uint32_t setHeader_11FsPreParserFPc12FS_CMD_INDEX_native(unsigned char *self, uint32_t arg1, uint32_t arg2);

@@ -20,7 +20,7 @@ void XiFileManager_execUserDirectory(uintptr_t in_eax, uintptr_t in_ebp, uintptr
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    ((uint32_t)XiFileImpl_fn_101c2e70(0, 0x0u, (uintptr_t)((struct o_101c1460_0 *)(*out_ecx)), in_ebp, (*out_edx), in_esi, in_ebp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx));
+    ((uint32_t)XiFileImpl_fn_101c2e70(0, 0x0u, (uintptr_t)((struct o_101c4cd0_2 *)(*out_ecx)), in_ebp, (*out_edx), in_esi, in_ebp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx));
     return;
     return;
 }

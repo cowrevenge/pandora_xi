@@ -1,56 +1,83 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327123.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10327123 */
+#define XI_TYPED
 #include "std_out_of_range_raise_10327123.h"
-#include "free_CxxThrowException_10315aae_10315aae.h"
 #include "std_out_of_range_copy_ctor_1032715c.h"
 #include "std_out_of_range_deleting_dtor_10327140.h"
 
-uint32_t std_out_of_range_raise(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_CxxThrowException_10315aae */
+#ifdef XI_JUDGE32
+#include "free_CxxThrowException_10315aae_10315aae.h"
+#ifdef XI_STACK
+#define free_CxxThrowException_10315aae(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(free_CxxThrowException_10315aae)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
+#else
+#define free_CxxThrowException_10315aae(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(free_CxxThrowException_10315aae)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
+#endif
+#else
+extern uintptr_t free_CxxThrowException_10315aae(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define free_CxxThrowException_10315aae(sp, ...) (free_CxxThrowException_10315aae)(__VA_ARGS__)
+#endif
+uint32_t std_out_of_range_raise(uint32_t pnx_entry, void *self, uint32_t in_ebp, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
-uint32_t ecx;
-    uint32_t edx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-32)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10010020_4 l_28;
+    struct o_10010020_4 l_24;
+    struct x_YmMcb l_20;
+    struct o_100013c0_t3 l_4;
+#endif
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t ecx;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    ;
-;
+    uintptr_t t4;
+    uintptr_t t5;
     switch (pnx_entry)
     {
-    case 0x10327132u: ecx = (*out_ecx); edx = (*out_edx); goto E_10327132;
-    default: break;
+        case 1:
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            goto E_10327132;
+        default:
+            break;
     }
-E_10327123:
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(uintptr_t)(self));
-    *out_ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
+E_10327123:;
+    l_4.f_0 = in_ebp;
+    l_24.f_0 = (uintptr_t)self;
+    *out_ebp = (uintptr_t)(&l_4);
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-
-    *out_eax = (uint32_t)(uintptr_t)((std_out_of_range_copy_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
-    t1 = (*out_ecx);
-    t2 = (*out_edx);
+    *out_eax = (uint32_t)((uint32_t)((XI_AT(-40) std_out_of_range_copy_ctor((struct o_1032715c_0 *)(&l_20), (uintptr_t)self, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u));
+    t1 = (uint32_t)(*out_ecx);
+    t2 = (uint32_t)(*out_edx);
     ecx = t1;
     edx = t2;
-E_10327132:
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(0x1034cb90u));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
-    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-32));
+E_10327132:;
+    l_24.f_0 = (uintptr_t)(&g_1034cb90);
+    l_28.f_0 = (uintptr_t)(&l_20);
+    *out_eax = (uintptr_t)(&l_20);
     *out_ecx = ecx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-
-    t3 = free_CxxThrowException_10315aae(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0x1034cb90u, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0xcu), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0x1034cb90u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t4 = (*out_ecx);
-    t5 = (*out_edx);
-    *out_ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
+    t3 = ((uint32_t)free_CxxThrowException_10315aae(-44, 0x0u, (uintptr_t)(&l_20), (uintptr_t)(&g_1034cb90), in_edi, edx, in_esi, in_edi, in_esi, (uintptr_t)(&l_20), (uintptr_t)(&g_1034cb90), out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t4 = (uint32_t)(*out_ecx);
+    t5 = (uint32_t)(*out_edx);
+    *out_ebp = (uintptr_t)(&l_4);
     *out_edx = t5;
-    return std_out_of_range_deleting_dtor(XI_CAST(unsigned char *, t5), t4, t5, pnx_esp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));        
+    return (uint32_t)(XI_AT(-32) std_out_of_range_deleting_dtor((void *)t5, t4, t5, out_ecx, out_edx));
 }
+
+#undef free_CxxThrowException_10315aae
+#undef l_20
+#undef l_24
+#undef l_28
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define std_out_of_range_raise(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) std_out_of_range_raise(((a0) == 0x10327132u ? 1u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

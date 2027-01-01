@@ -14,7 +14,7 @@
 extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
 #endif
-uintptr_t XiAtelMess_format_braced_shared_step(uintptr_t arg1, uintptr_t arg2, uint32_t *arg3)
+uintptr_t XiAtelMess_format_braced_shared_step(uintptr_t arg1, uintptr_t arg2, struct o_10004ed0_0 *arg3)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -31,10 +31,10 @@ uintptr_t XiAtelMess_format_braced_shared_step(uintptr_t arg1, uintptr_t arg2, u
     }
     if (arg3 != 0)
     {
-        *arg3 = 0x80808080u;
+        arg3->f_0 = 0x80808080u;
         if (eax == 0)
         {
-            *arg3 = 0x80803040u;
+            arg3->f_0 = 0x80803040u;
         }
     }
     if (((uint8_t)arg2) != 0u)
@@ -49,4 +49,4 @@ L_100a372c:;
 #undef StringPageDestroyAll
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_format_braced_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a3) XiAtelMess_format_braced_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))))
+#define XiAtelMess_format_braced_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a3) XiAtelMess_format_braced_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10004ed0_0 *)(uintptr_t)(a2))))

@@ -10,7 +10,7 @@ uintptr_t YmResource_fn_10071050(uintptr_t in_eax, uintptr_t in_edi, uintptr_t i
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_ecx = g_1047d128;
+    *out_ecx = (uintptr_t)g_1047d128;
     return (XI_AT(-8) YmResourceFile_fn_10073b20(0u, in_eax, in_edi, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
 }
 

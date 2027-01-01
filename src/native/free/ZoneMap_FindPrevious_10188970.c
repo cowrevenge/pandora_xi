@@ -3,7 +3,7 @@
 #include "ZoneMap_FindPrevious_10188970.h"
 #include "ZoneMap_GetCurrent_10188900.h"
 
-struct o_10003710_t3 *ZoneMap_FindPrevious(void *self, uintptr_t *out_edx)
+struct o_10065f00_1 *ZoneMap_FindPrevious(void *self, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -33,8 +33,8 @@ L_1018897e:;
 L_1018898b:;
     return 0;
 L_1018898f:;
-    return ((struct o_10003710_t3 *)edx);
-    return ((struct o_10003710_t3 *)eax);
+    return ((struct o_10065f00_1 *)edx);
+    return ((struct o_10065f00_1 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

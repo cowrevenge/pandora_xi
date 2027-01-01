@@ -4,11 +4,11 @@
 
 uintptr_t c_D3DXMatrixMultiplyTranspose(struct x_YmKeyFrame *arg1, struct o_10028170_0 *arg2, struct o_10028170_0 *arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
-    uint32_t l_50;
-    uint32_t l_4c;
-    uint32_t l_48;
+    struct o_100013c0_t3 l_50;
+    struct o_100013c0_t3 l_4c;
+    struct o_100013c0_t3 l_48;
     struct x_YmKeyFrame l_44;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
     double d1;
     double d10;
     double d11;
@@ -28,8 +28,8 @@ uintptr_t c_D3DXMatrixMultiplyTranspose(struct x_YmKeyFrame *arg1, struct o_1002
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t esi;
-    l_4 = in_ebp;
-    l_48 = in_esi;
+    l_4.f_0 = in_ebp;
+    l_48.f_0 = in_esi;
     if ((uintptr_t)arg1 == (uintptr_t)arg2)
     {
         goto L_102d720c;
@@ -76,13 +76,13 @@ L_102d720f:;
     ((struct o_10028170_0 *)esi)->f_3c = (float)((float)d16);
     if ((uintptr_t)((struct o_10028170_0 *)esi) != (uintptr_t)arg1)
     {
-        l_4c = in_edi;
-        l_50 = 0x10u;
+        l_4c.f_0 = in_edi;
+        l_50.f_0 = 0x10u;
         edi = (uintptr_t)arg1;
         ecx = 0x10u;
         while (ecx)
         {
-            *((uint32_t *)edi) = *((uint32_t *)esi);
+            ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;

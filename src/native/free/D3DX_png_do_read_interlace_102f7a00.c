@@ -4,17 +4,17 @@
 
 void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg3, uint32_t in_cf, uint32_t in_df, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_ecx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x8, uint32_t arg_0xb, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t l_2c;
-    uintptr_t l_28;
-    uintptr_t l_24;
-    uintptr_t l_20;
-    struct o_10001e70_v183 l_1c;
+    struct o_100013c0_t3 l_2c;
+    struct o_10010020_4 l_28;
+    struct o_10010020_4 l_24;
+    struct o_10010020_4 l_20;
+    struct o_10001e70_v187 l_1c;
     uintptr_t l_18;
     uintptr_t l_14;
     uintptr_t l_10;
     uint32_t l_c;
     uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
     uint32_t cf;
     uintptr_t eax;
     uintptr_t ebx;
@@ -82,8 +82,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102f7a11;
         case 2:
             eax = in_eax;
@@ -96,10 +96,10 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_20;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_edi = l_20;
+            in_edi = l_20.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_edi = l_20.f_0;
             goto E_102f7a1d;
         case 3:
             eax = in_eax;
@@ -113,15 +113,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_28;
-            in_ebx = l_24;
-            in_edi = l_20;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
+            in_edi = l_20.f_0;
             loc_10 = l_10;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_24;
-            *out_edi = l_20;
-            *out_esi = l_28;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_28.f_0;
             goto E_102f7a40;
         case 4:
             eax = in_eax;
@@ -135,15 +135,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_28;
-            in_ebx = l_24;
-            in_edi = l_20;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
+            in_edi = l_20.f_0;
             loc_10 = l_10;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_24;
-            *out_edi = l_20;
-            *out_esi = l_28;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_28.f_0;
             goto E_102f7a47;
         case 5:
             eax = in_eax;
@@ -157,15 +157,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_28;
-            in_ebx = l_24;
-            in_edi = l_20;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
+            in_edi = l_20.f_0;
             loc_10 = l_10;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_24;
-            *out_edi = l_20;
-            *out_esi = l_28;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_28.f_0;
             goto E_102f7a4b;
         case 6:
             eax = in_eax;
@@ -179,13 +179,13 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7a71;
         case 7:
             eax = in_eax;
@@ -253,15 +253,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_28;
-            in_ebx = l_24;
-            in_edi = l_20;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
+            in_edi = l_20.f_0;
             loc_10 = l_10;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_24;
-            *out_edi = l_20;
-            *out_esi = l_28;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_28.f_0;
             goto E_102f7ac5;
         case 12:
             eax = in_eax;
@@ -275,15 +275,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7b05;
         case 13:
             eax = in_eax;
@@ -297,15 +297,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7b18;
         case 14:
             eax = in_eax;
@@ -334,15 +334,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7b20;
         case 16:
             eax = in_eax;
@@ -396,15 +396,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7b4d;
         case 20:
             eax = in_eax;
@@ -418,15 +418,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7b53;
         case 21:
             eax = in_eax;
@@ -440,15 +440,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7b5a;
         case 22:
             eax = in_eax;
@@ -462,15 +462,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7b5e;
         case 23:
             eax = in_eax;
@@ -484,15 +484,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7b6b;
         case 24:
             eax = in_eax;
@@ -506,15 +506,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_28;
-            in_ebx = l_24;
-            in_edi = l_20;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
+            in_edi = l_20.f_0;
             loc_10 = l_10;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_24;
-            *out_edi = l_20;
-            *out_esi = l_28;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_28.f_0;
             goto E_102f7b70;
         case 25:
             eax = in_eax;
@@ -528,15 +528,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7bac;
         case 26:
             eax = in_eax;
@@ -550,15 +550,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7bbf;
         case 27:
             eax = in_eax;
@@ -587,15 +587,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7bc7;
         case 29:
             eax = in_eax;
@@ -649,15 +649,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7bf4;
         case 33:
             eax = in_eax;
@@ -671,15 +671,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7bfa;
         case 34:
             eax = in_eax;
@@ -693,15 +693,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7c01;
         case 35:
             eax = in_eax;
@@ -715,15 +715,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7c05;
         case 36:
             eax = in_eax;
@@ -737,15 +737,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7c12;
         case 37:
             eax = in_eax;
@@ -759,15 +759,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_esi = l_28;
-            in_ebx = l_24;
-            in_edi = l_20;
+            in_esi = l_28.f_0;
+            in_ebx = l_24.f_0;
+            in_edi = l_20.f_0;
             loc_10 = l_10;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_24;
-            *out_edi = l_20;
-            *out_esi = l_28;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_24.f_0;
+            *out_edi = l_20.f_0;
+            *out_esi = l_28.f_0;
             goto E_102f7c17;
         case 38:
             eax = in_eax;
@@ -781,15 +781,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7c4b;
         case 39:
             eax = in_eax;
@@ -803,15 +803,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7c5e;
         case 40:
             eax = in_eax;
@@ -840,15 +840,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7c66;
         case 42:
             eax = in_eax;
@@ -902,15 +902,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7c92;
         case 46:
             eax = in_eax;
@@ -924,15 +924,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7c98;
         case 47:
             eax = in_eax;
@@ -946,15 +946,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7c9f;
         case 48:
             eax = in_eax;
@@ -968,15 +968,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7ca2;
         case 49:
             eax = in_eax;
@@ -990,15 +990,15 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_28 = l_28;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_28 = l_28.f_0;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
             loc_c = l_c;
             loc_8 = l_8;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_102f7caf;
         case 50:
             eax = in_eax;
@@ -1012,8 +1012,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_20 = l_20;
-            loc_4 = l_4;
+            loc_20 = l_20.f_0;
+            loc_4 = l_4.f_0;
             goto E_102f7cc6;
         case 51:
             eax = in_eax;
@@ -1027,14 +1027,13 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_20 = l_20;
-            loc_4 = l_4;
+            loc_20 = l_20.f_0;
+            loc_4 = l_4.f_0;
             goto E_102f7cc7;
         default:
             break;
     }
-E_102f7a00:;
-    l_4 = in_ebp;
+    l_4.f_0 = in_ebp;
     if (arg_0x8 == 0)
     {
         edx = (uint32_t)in_edx;
@@ -1047,7 +1046,7 @@ E_102f7a00:;
     {
         ecx = arg_0x8;
     E_102f7a11:;
-        l_20 = in_edi;
+        l_20.f_0 = in_edi;
         if (arg1 == 0)
         {
             edx = in_edx;
@@ -1059,8 +1058,8 @@ E_102f7a00:;
         else
         {
         E_102f7a1d:;
-            l_24 = in_ebx;
-            l_28 = in_esi;
+            l_24.f_0 = in_ebx;
+            l_28.f_0 = in_esi;
             t1 = g_10348928[(int32_t)arg3];
             l_10 = t1;
             t2 = ((struct o_102f7a00_1 *)arg1)->f_b;
@@ -1072,10 +1071,10 @@ E_102f7a00:;
             E_102f7c17:;
                 t25 = l_14;
                 l_14 = 0u;
-                l_2c = 7u;
+                l_2c.f_0 = 7u;
                 t26 = 7u - (((uint32_t)eax - 1u) & 7u);
                 l_c = t26;
-                l_2c = 7u;
+                l_2c.f_0 = 7u;
                 t27 = 7u - (((uint32_t)edx - 1u) & 7u);
                 l_8 = t27;
                 if (eax == 0)
@@ -1104,7 +1103,7 @@ E_102f7a00:;
             L_102f7c4b:;
             E_102f7c4b:;
                 t28 = *((uint8_t *)edi);
-                arg_0xb = (uint32_t)((((loc_c & 0x1fu) != 0u) ? (t28 >> (loc_c & 0x1fu)) : t28) & 1u);
+                arg_0x8 = ((uint32_t)arg_0x8 & (~(0xffu << 24))) | (((uint32_t)((uint8_t)((((loc_c & 0x1fu) != 0u) ? (t28 >> (loc_c & 0x1fu)) : t28) & 1u))) << 24);
                 if (((int32_t)loc_10) > 0)
                 {
                     eax = ((uint32_t)eax & 0xffffff00u) | ((((loc_c & 0x1fu) != 0u) ? (t28 >> (loc_c & 0x1fu)) : t28) & 1u);
@@ -1114,7 +1113,7 @@ E_102f7a00:;
                     loc_18 = ecx;
                 L_102f7c66:;
                 E_102f7c66:;
-                    l_2c = 7u;
+                    l_2c.f_0 = 7u;
                     *((uint8_t *)esi) = (uint8_t)((uint8_t)((((uint8_t)((uint32_t)(((int32_t)0x7f7fu) >> ((((7u - loc_8) & 0x1fu) < 0x20u) ? ((7u - loc_8) & 0x1fu) : 0x1fu)))) & (*((uint8_t *)esi))) | (((loc_8 & 0x1fu) != 0u) ? ((uint8_t)(((uint32_t)((uint8_t)eax)) << (loc_8 & 0x1fu))) : ((uint8_t)eax))));
                     if (loc_8 != 7u)
                     {
@@ -1141,10 +1140,10 @@ E_102f7a00:;
                         loc_18 = (uint32_t)t31 - 1u;
                         goto L_102f7c63;
                     }
-                    loc_4 = l_4;
-                    loc_20 = l_20;
-                    loc_24 = l_24;
-                    loc_28 = l_28;
+                    loc_4 = l_4.f_0;
+                    loc_20 = l_20.f_0;
+                    loc_24 = l_24.f_0;
+                    loc_28 = l_28.f_0;
                     loc_10 = l_10;
                     loc_14 = l_14;
                     loc_c = l_c;
@@ -1191,10 +1190,10 @@ E_102f7a00:;
                 E_102f7b70:;
                     t18 = l_14;
                     l_14 = 0u;
-                    l_2c = 3u;
+                    l_2c.f_0 = 3u;
                     t19 = (-((((uint32_t)eax - 1u) & 3u) * 2u)) + 6u;
                     l_c = t19;
-                    l_2c = 3u;
+                    l_2c.f_0 = 3u;
                     t20 = (-((((uint32_t)edx - 1u) & 3u) * 2u)) + 6u;
                     l_8 = t20;
                     if (eax == 0)
@@ -1223,7 +1222,7 @@ E_102f7a00:;
                 L_102f7bac:;
                 E_102f7bac:;
                     t21 = *((uint8_t *)edi);
-                    arg_0xb = (uint32_t)((((loc_c & 0x1fu) != 0u) ? (t21 >> (loc_c & 0x1fu)) : t21) & 3u);
+                    arg_0x8 = ((uint32_t)arg_0x8 & (~(0xffu << 24))) | (((uint32_t)((uint8_t)((((loc_c & 0x1fu) != 0u) ? (t21 >> (loc_c & 0x1fu)) : t21) & 3u))) << 24);
                     if (((int32_t)loc_10) > 0)
                     {
                         eax = ((uint32_t)eax & 0xffffff00u) | ((((loc_c & 0x1fu) != 0u) ? (t21 >> (loc_c & 0x1fu)) : t21) & 3u);
@@ -1233,7 +1232,7 @@ E_102f7a00:;
                         loc_18 = ecx;
                     L_102f7bc7:;
                     E_102f7bc7:;
-                        l_2c = 6u;
+                        l_2c.f_0 = 6u;
                         *((uint8_t *)esi) = (uint8_t)((uint8_t)((((uint8_t)((uint32_t)(((int32_t)0x3f3fu) >> ((((6u - loc_8) & 0x1fu) < 0x20u) ? ((6u - loc_8) & 0x1fu) : 0x1fu)))) & (*((uint8_t *)esi))) | (((loc_8 & 0x1fu) != 0u) ? ((uint8_t)(((uint32_t)((uint8_t)eax)) << (loc_8 & 0x1fu))) : ((uint8_t)eax))));
                         if (loc_8 != 6u)
                         {
@@ -1260,10 +1259,10 @@ E_102f7a00:;
                             loc_18 = (uint32_t)t24 - 1u;
                             goto L_102f7bc4;
                         }
-                        loc_4 = l_4;
-                        loc_20 = l_20;
-                        loc_24 = l_24;
-                        loc_28 = l_28;
+                        loc_4 = l_4.f_0;
+                        loc_20 = l_20.f_0;
+                        loc_24 = l_24.f_0;
+                        loc_28 = l_28.f_0;
                         loc_10 = l_10;
                         loc_14 = l_14;
                         loc_c = l_c;
@@ -1308,10 +1307,10 @@ E_102f7a00:;
                         t11 = l_14;
                         l_14 = 0u;
                         t12 = (((uint32_t)eax - 1u) & 1u) << 2u;
-                        l_2c = 4u;
+                        l_2c.f_0 = 4u;
                         l_c = (uint32_t)(4u - t12);
                         t13 = (((uint32_t)edx - 1u) & 1u) << 2u;
-                        l_2c = 4u;
+                        l_2c.f_0 = 4u;
                         l_8 = (uint32_t)(4u - t13);
                         if (eax == 0)
                         {
@@ -1339,7 +1338,7 @@ E_102f7a00:;
                     L_102f7b05:;
                     E_102f7b05:;
                         t14 = *((uint8_t *)edi);
-                        arg_0xb = (uint32_t)((((loc_c & 0x1fu) != 0u) ? (t14 >> (loc_c & 0x1fu)) : t14) & 0xfu);
+                        arg_0x8 = ((uint32_t)arg_0x8 & (~(0xffu << 24))) | (((uint32_t)((uint8_t)((((loc_c & 0x1fu) != 0u) ? (t14 >> (loc_c & 0x1fu)) : t14) & 0xfu))) << 24);
                         if (((int32_t)loc_10) > 0)
                         {
                             eax = ((uint32_t)eax & 0xffffff00u) | ((((loc_c & 0x1fu) != 0u) ? (t14 >> (loc_c & 0x1fu)) : t14) & 0xfu);
@@ -1349,7 +1348,7 @@ E_102f7a00:;
                             loc_18 = ecx;
                         L_102f7b20:;
                         E_102f7b20:;
-                            l_2c = 4u;
+                            l_2c.f_0 = 4u;
                             *((uint8_t *)esi) = (uint8_t)((uint8_t)((((uint8_t)((uint32_t)(((int32_t)0xf0fu) >> ((((4u - loc_8) & 0x1fu) < 0x20u) ? ((4u - loc_8) & 0x1fu) : 0x1fu)))) & (*((uint8_t *)esi))) | (((loc_8 & 0x1fu) != 0u) ? ((uint8_t)(((uint32_t)((uint8_t)eax)) << (loc_8 & 0x1fu))) : ((uint8_t)eax))));
                             if (loc_8 != 4u)
                             {
@@ -1376,10 +1375,10 @@ E_102f7a00:;
                                 loc_18 = (uint32_t)t17 - 1u;
                                 goto L_102f7b1d;
                             }
-                            loc_4 = l_4;
-                            loc_20 = l_20;
-                            loc_24 = l_24;
-                            loc_28 = l_28;
+                            loc_4 = l_4.f_0;
+                            loc_20 = l_20.f_0;
+                            loc_24 = l_24.f_0;
+                            loc_28 = l_28.f_0;
                             loc_10 = l_10;
                             loc_14 = l_14;
                             loc_c = l_c;
@@ -1439,12 +1438,12 @@ E_102f7a00:;
                         loc_c = (uint32_t)esi >> 3u;
                     L_102f7a71:;
                     E_102f7a71:;
-                        esi = (uintptr_t)((struct o_10001e70_v183 *)ebx);
+                        esi = (uintptr_t)((struct o_10001e70_v187 *)ebx);
                         edi = (uintptr_t)(&l_1c);
                         ecx = loc_c >> 2u;
                         while ((uint32_t)ecx)
                         {
-                            *((uint32_t *)edi) = *((uint32_t *)esi);
+                            ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
                             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
                             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
                             ecx--;
@@ -1469,13 +1468,13 @@ E_102f7a00:;
                             t6 = l_c;
                             t7 = arg_0x8;
                             t8 = arg_0x8;
-                            arg_0x8 = (uint32_t)((uint32_t)t7 - t6);
+                            arg_0x8 = (uint32_t)t7 - t6;
                             esi = (uintptr_t)(&l_1c);
                             edi = t8;
                             ecx = t6 >> 2u;
                             while ((uint32_t)ecx)
                             {
-                                *((uint32_t *)edi) = *((uint32_t *)esi);
+                                ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
                                 esi = (uint32_t)esi + (in_df ? (-4) : 4u);
                                 edi = (uint32_t)edi + (in_df ? (-4) : 4u);
                                 ecx--;
@@ -1502,20 +1501,20 @@ E_102f7a00:;
                         if ((t10 + 1u) < (uint32_t)((struct o_102f7a00_1 *)arg1)->f_0)
                         {
                             ebx = (uint32_t)ebx - l_c;
-                            loc_4 = l_4;
-                            loc_20 = l_20;
-                            loc_24 = l_24;
-                            loc_28 = l_28;
+                            loc_4 = l_4.f_0;
+                            loc_20 = l_20.f_0;
+                            loc_24 = l_24.f_0;
+                            loc_28 = l_28.f_0;
                             loc_10 = l_10;
                             loc_8 = t10 + 1u;
                             loc_c = l_c;
                             goto L_102f7a71;
                         }
                     E_102f7ac0:;
-                        loc_4 = l_4;
-                        loc_20 = l_20;
-                        loc_24 = l_24;
-                        loc_28 = l_28;
+                        loc_4 = l_4.f_0;
+                        loc_20 = l_20.f_0;
+                        loc_24 = l_24.f_0;
+                        loc_28 = l_28.f_0;
                     }
                 }
             }
@@ -1525,10 +1524,10 @@ E_102f7a00:;
             ((struct o_102f7a00_1 *)arg1)->f_0 = edx;
             t33 = ((t32 * (uint32_t)edx) + 7u) >> 3u;
             ((struct o_102f7a00_1 *)arg1)->f_4 = t33;
-            ebx = l_24;
+            ebx = l_24.f_0;
             esi = loc_28;
-            loc_4 = l_4;
-            loc_20 = l_20;
+            loc_4 = l_4.f_0;
+            loc_20 = l_20.f_0;
         }
     E_102f7cc6:;
         edi = loc_20;
@@ -1542,37 +1541,38 @@ E_102f7cc7:;
     return;
 L_102f7b1d:;
 E_102f7b1d:;
-    eax = ((uint32_t)eax & 0xffffff00u) | arg_0xb;
-    loc_4 = l_4;
-    loc_20 = l_20;
-    loc_24 = l_24;
-    loc_28 = l_28;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)arg_0x8 >> 24));
+    loc_4 = l_4.f_0;
+    loc_20 = l_20.f_0;
+    loc_24 = l_24.f_0;
+    loc_28 = l_28.f_0;
     loc_10 = l_10;
     loc_14 = l_14;
     loc_c = l_c;
     goto L_102f7b20;
 L_102f7bc4:;
 E_102f7bc4:;
-    eax = ((uint32_t)eax & 0xffffff00u) | arg_0xb;
-    loc_4 = l_4;
-    loc_20 = l_20;
-    loc_24 = l_24;
-    loc_28 = l_28;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)arg_0x8 >> 24));
+    loc_4 = l_4.f_0;
+    loc_20 = l_20.f_0;
+    loc_24 = l_24.f_0;
+    loc_28 = l_28.f_0;
     loc_10 = l_10;
     loc_14 = l_14;
     loc_c = l_c;
     goto L_102f7bc7;
 L_102f7c63:;
 E_102f7c63:;
-    eax = ((uint32_t)eax & 0xffffff00u) | arg_0xb;
-    loc_4 = l_4;
-    loc_20 = l_20;
-    loc_24 = l_24;
-    loc_28 = l_28;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)arg_0x8 >> 24));
+    loc_4 = l_4.f_0;
+    loc_20 = l_20.f_0;
+    loc_24 = l_24.f_0;
+    loc_28 = l_28.f_0;
     loc_10 = l_10;
     loc_14 = l_14;
     loc_c = l_c;
     goto L_102f7c66;
+    return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

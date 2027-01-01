@@ -1,25 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102518b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102518b0 */
+#define XI_TYPED
 #include "StDancer_SetJobLock_102518b0.h"
 #include "StAvatar_SetLock_10250b30.h"
 
-void StDancer_SetJobLock(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src)
+uintptr_t StDancer_SetJobLock(struct o_102518b0_0 *self, uintptr_t arg1, uintptr_t in_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
+    XI_ENTER
+    uint32_t reg_eax = 0u;
+    uintptr_t eax;
+    uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
-    if ((int32_t)arg1 >= 0)
+    uint32_t t2;
+    if (((int32_t)arg1) < 0)
     {
-        if ((int32_t)arg1 < 24)
+        eax = arg1;
+    }
+    else
+    {
+        if (((int32_t)arg1) >= 24)
         {
-            t1 = xi_ld8(self + (4));
-            xi_st32(self + (32), (uint32_t)(arg1));
-            if ((t1 & 2u) != 0u)
+            eax = arg1;
+        }
+        else
+        {
+            t1 = self->f_4;
+            self->f_20 = arg1;
+            if ((t1 & 2u) == 0u)
             {
-                edx = (in_edx & 0xffffff00u) | t1;
-                if (arg1 != 0u)
+                eax = arg1;
+            }
+            else
+            {
+                edx = ((uint32_t)in_edx & 0xffffff00u) | t1;
+                if (arg1 != 0)
                 {
                     ecx = 1u;
                 }
@@ -27,10 +41,14 @@ uint32_t ecx;
                 {
                     ecx = 0u;
                 }
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                StAvatar_SetLock(0x10669158u, arg1 - 1u, ecx, (pnx_esp - 0x10u));
+                reg_eax = (uint32_t)arg1 - 1u;
+                t2 = (XI_AT(-16) StAvatar_SetLock((struct o_10250b30_0 *)(&g_10669158), (uint32_t)arg1 - 1u, ecx));
+                eax = t2;
             }
         }
     }
-    return;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StDancer_SetJobLock(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a3) StDancer_SetJobLock((struct o_102518b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))))

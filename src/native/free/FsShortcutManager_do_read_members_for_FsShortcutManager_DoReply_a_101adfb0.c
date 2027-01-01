@@ -1,21 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101adfb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101adfb0 */
+#define XI_TYPED
 #include "FsShortcutManager_do_read_members_for_FsShortcutManager_DoReply_a_101adfb0.h"
 #include "FsTextInputDisplay_FsTextInputDisplay_read_members_101b8620.h"
 #include "FsTextInput_FsTextInput_read_members_for_FsShortcutManager_DoReply_101b5cb0.h"
 
-void FsShortcutManager_do_read_members_for_FsShortcutManager_DoReply_a(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsShortcutManager_do_read_members_for_FsShortcutManager_DoReply_a(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    cVar1 = (FsTextInput_FsTextInput_read_members_for_FsShortcutManager_DoReply(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax), 0u);
-      if (cVar1 == '\0') {
-        *out_eax = (uint32_t)(0); return;
-      }
-      cVar1 = FsTextInputDisplay_FsTextInputDisplay_read_members(XI_CAST(struct FsTextInputDisplay *, (*out_ecx)));
-      *out_eax = (uint32_t)(cVar1 != '\0'); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    *out_edx = in_edx;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t1 = (FsTextInput_FsTextInput_read_members_for_FsShortcutManager_DoReply((struct o_10122e30_v349 *)g_10662d40, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+    t2 = (uint32_t)(*out_edx);
+    eax = t1;
+    edx = t2;
+    if (((uint8_t)eax) != 0u)
+    {
+        goto L_101adfc2;
+    }
+    *out_edx = edx;
+    {
+        *out_eax = 0u;
+        return;
+    }
+L_101adfc2:;
+    *out_eax = eax;
+    *out_edx = edx;
+    t3 = FsTextInputDisplay_FsTextInputDisplay_read_members((struct o_101b8620_0 *)g_10662d98);
+    t4 = (uint32_t)(*out_edx);
+    eax = t3;
+    edx = t4;
+    *out_edx = edx;
+    {
+        *out_eax = ((uint8_t)eax) != 0u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsShortcutManager_do_read_members_for_FsShortcutManager_DoReply_a(a0, a1, a2) FsShortcutManager_do_read_members_for_FsShortcutManager_DoReply_a((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

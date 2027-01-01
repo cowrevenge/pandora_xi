@@ -7,11 +7,7 @@
 void ModelMinMax_in_file_mdl_step_GetItemKind2(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -22,6 +18,7 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
+
     if (arg1 != 0xffffffffu)
     {
         ecx = arg1;
@@ -37,37 +34,35 @@ uint32_t eax;
     {
         ecx = t1;
         esi = t2;
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (68)) > 0)
+        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi + 0x44u)) > 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (68));
+            eax = xi_ld32(XI_PTR(unsigned char *, esi + 0x44u));
             edx = arg2;
             edi = 0u;
 L_1027052c: ;
             *out_eax = eax;
             *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t3 = (SqmdModel_GetItemKind2(esi, edi, (pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            { pnx_callee_eax = (*out_eax); t3 = (SqmdModel_GetItemKind2(esi, edi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
             t4 = (*out_edx);
-            if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) != 0xb0001u)
+            if (xi_ld32(XI_PTR(unsigned char *, t3)) != 0xb0001u)
             {
-                ecx = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
+                ecx = xi_ld32(XI_PTR(unsigned char *, t3));
                 edx = t4;
             }
             else
             {
                 eax = t3;
-                ecx = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
+                ecx = xi_ld32(XI_PTR(unsigned char *, t3));
                 edx = t4;
-                if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (28))) + (104)) != 0u)
+                if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax + 0x1cu)) + 0x68u)) != 0u)
                 {
-                    eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (28))) + (104));
-                    if (xi_ld32(XI_PTR(unsigned char *, eax) + (100)) != 0u)
+                    eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax + 0x1cu)) + 0x68u));
+                    if (xi_ld32(XI_PTR(unsigned char *, eax + 0x64u)) != 0u)
                     {
-                        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (100));
+                        eax = xi_ld32(XI_PTR(unsigned char *, eax + 0x64u));
                         *out_ecx = ecx;
                         *out_edx = edx;
-                        pnx_esp = pnx_sp0_src - 0xcu;
-                        (SqVec_SetXyz(eax + 0x78u, arg2, arg2, arg2, &pnx_callee_eax, &pnx_callee_edx), 0u);
+                        { pnx_callee_eax = (*out_eax); (SqVec_SetXyz(eax + 0x78u, arg2, arg2, arg2, &pnx_callee_eax, out_edx), pnx_callee_eax); }
                         t5 = (*out_ecx);
                         t6 = (*out_edx);
                         ecx = t5;
@@ -75,9 +70,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     }
                 }
             }
-            if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (68)))
+            if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, esi + 0x44u)))
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, esi) + (68));
+                eax = xi_ld32(XI_PTR(unsigned char *, esi + 0x44u));
                 edi = edi + 1u;
                 goto L_1027052c;
             }

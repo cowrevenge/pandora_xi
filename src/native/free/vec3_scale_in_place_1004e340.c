@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "vec3_scale_in_place_1004e340.h"
 
-void vec3_scale_in_place(struct o_1001e6d0_1 *param_1, uint32_t param_2)
+void vec3_scale_in_place(struct o_1001e6d0_1 *param_1, float param_2)
 {
-    param_1->f_0 = (*(float *)&param_2) * param_1->f_0;
-    param_1->f_4 = (*(float *)&param_2) * param_1->f_4;
-    param_1->f_8 = (*(float *)&param_2) * param_1->f_8;
+    param_1->f_0 = param_2 * param_1->f_0;
+    param_1->f_4 = param_2 * param_1->f_4;
+    param_1->f_8 = param_2 * param_1->f_8;
     return;
 }
 

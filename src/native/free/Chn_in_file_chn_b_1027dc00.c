@@ -15,19 +15,19 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void Chn_in_file_chn_b(uint32_t *param_1, struct o_1027dc00_1 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void Chn_in_file_chn_b(struct o_100013c0_t3 *param_1, struct o_1027dc00_1 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t uVar1;
-    uVar1 = *param_1;
+    uVar1 = param_1->f_0;
     *out_eax = (XI_AT(-16) Chn_ReleaseRefs((uintptr_t)in_esi, (uintptr_t)in_esi, out_edx));
     *out_eax = ((uint32_t)sqMemFree(-28, (uintptr_t)in_esi, (uintptr_t)(&g_103b46c0), 284u, 0u, out_eax, &pnx_callee_ecx, out_edx));
-    *param_1 = 0;
+    param_1->f_0 = 0;
     return;
 }
 
 #undef sqMemFree
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Chn_in_file_chn_b(a0, a1, a2, a3, a4, a5) (XI_SP(a2) Chn_in_file_chn_b((a0), (struct o_1027dc00_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define Chn_in_file_chn_b(a0, a1, a2, a3, a4, a5) (XI_SP(a2) Chn_in_file_chn_b((struct o_100013c0_t3 *)(uintptr_t)(a0), (struct o_1027dc00_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

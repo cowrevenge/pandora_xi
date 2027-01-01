@@ -3,12 +3,13 @@
 #include "TextInputFiles_ResetBuffer_101b7190.h"
 #include "TextInputFiles_ClearAll_101b4f90.h"
 
-void TextInputFiles_ResetBuffer(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t TextInputFiles_ResetBuffer(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    void pnx_tail_101b4f90_101b7190(uintptr_t);
-    pnx_tail_101b4f90_101b7190((uintptr_t)((struct o_101b4bb0_0 *)((struct o_101b7190_1 *)(*out_ecx))));
-    return;
-    return;
+    uint32_t in0_ecx = (uint32_t)(*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    return TextInputFiles_ClearAll(self + 0x8aacu);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

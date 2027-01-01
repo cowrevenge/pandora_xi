@@ -18,12 +18,15 @@ uint32_t XiControlActor_XiControlActor_empty_vslot182(void *self, uintptr_t in_e
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = in_edx;
+    uint32_t reg_esi = 0u;
     uint32_t t1;
     t1 = arg_0x4 + 0xc7efu;
     arg_0x4 = t1;
-    XiControlActor_XiControlActor_start_magic_resource_read(0, (uintptr_t)self, arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx, arg_0x4, arg_0x8, arg_0xc);
-    return (uint32_t)pnx_callee_eax;
+    return (XiControlActor_XiControlActor_start_magic_resource_read(0, (uintptr_t)self, arg_0x4, arg_0x8, arg_0xc, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, &pnx_callee_eax, &reg_edx, arg_0x4, arg_0x8, arg_0xc), (uint32_t)pnx_callee_eax);
 }
 
 #undef XiControlActor_XiControlActor_start_magic_resource_read

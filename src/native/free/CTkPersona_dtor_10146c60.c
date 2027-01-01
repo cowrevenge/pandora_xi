@@ -9,85 +9,85 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t *t1;
-    uint32_t *t10;
+    struct o_100013c0_t3 *t1;
+    struct o_100013c0_t3 *t10;
     uintptr_t t11;
     uintptr_t t12;
-    uint32_t *t13;
+    struct o_100013c0_t3 *t13;
     uintptr_t t14;
     uintptr_t t15;
-    uint32_t *t16;
+    struct o_100013c0_t3 *t16;
     uintptr_t t17;
     uintptr_t t18;
-    uint32_t *t19;
+    struct o_100013c0_t3 *t19;
     uintptr_t t2;
     uintptr_t t20;
     uintptr_t t21;
-    uint32_t *t22;
+    struct o_100013c0_t3 *t22;
     uintptr_t t23;
     uintptr_t t24;
-    uint32_t *t25;
+    struct o_100013c0_t3 *t25;
     uintptr_t t26;
     uintptr_t t27;
-    uint32_t *t28;
+    struct o_100013c0_t3 *t28;
     uintptr_t t29;
     uint32_t t3;
     uintptr_t t30;
-    uint32_t *t31;
+    struct o_100013c0_t3 *t31;
     uintptr_t t32;
     uintptr_t t33;
-    uint32_t *t34;
+    struct o_100013c0_t3 *t34;
     uintptr_t t35;
     uintptr_t t36;
-    uint32_t *t37;
+    struct o_100013c0_t3 *t37;
     uintptr_t t38;
     uintptr_t t39;
-    uint32_t *t4;
-    uint32_t *t40;
+    struct o_100013c0_t3 *t4;
+    struct o_100013c0_t3 *t40;
     uintptr_t t41;
     uintptr_t t42;
-    uint32_t *t43;
+    struct o_100013c0_t3 *t43;
     uintptr_t t44;
     uintptr_t t45;
-    uint32_t *t46;
+    struct o_100013c0_t3 *t46;
     uintptr_t t47;
     uintptr_t t48;
-    uint32_t *t49;
+    struct o_100013c0_t3 *t49;
     uintptr_t t5;
     uintptr_t t50;
     uintptr_t t51;
-    struct o_10001cc0_1 *t52;
+    struct o_100013c0_v172 *t52;
     uintptr_t t53;
     uintptr_t t54;
-    uint32_t *t55;
+    struct o_100013c0_t3 *t55;
     uintptr_t t56;
     uintptr_t t57;
-    struct o_10001cc0_1 *t58;
+    struct o_100013c0_v172 *t58;
     uintptr_t t59;
     uintptr_t t6;
     uintptr_t t60;
-    uint32_t *t61;
+    struct o_100013c0_t3 *t61;
     uintptr_t t62;
     uintptr_t t63;
-    uint32_t *t64;
+    struct o_100013c0_t3 *t64;
     uintptr_t t65;
     uintptr_t t66;
-    uint32_t *t67;
+    struct o_100013c0_t3 *t67;
     uintptr_t t68;
     uintptr_t t69;
     uintptr_t t7;
-    uint32_t *t70;
+    struct o_100013c0_t3 *t70;
     uintptr_t t71;
     uintptr_t t72;
-    uint32_t *t73;
+    struct o_100013c0_t3 *t73;
     uintptr_t t74;
     uintptr_t t75;
-    struct o_10001cc0_1 *t76;
+    struct o_100013c0_v172 *t76;
     uintptr_t t77;
     uintptr_t t78;
     uintptr_t t8;
     uintptr_t t9;
-    self->a_0[0].f_0 = (uintptr_t)c_10334928;
+    self->f_0 = (uintptr_t)c_10334928;
     if (g_105783e0 == 0)
     {
         eax = in_eax;
@@ -96,10 +96,10 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     else
     {
         ecx = (uintptr_t)g_105783e0;
-        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+        *out_eax = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
         *out_edx = in_edx;
-        t1 = *((uint32_t **)ecx);
-        t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t1 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         g_105783e0 = 0;
         eax = t2;
@@ -107,13 +107,13 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     }
     if (g_105783e8 != 0)
     {
-        ecx = (uintptr_t)g_105783e8;
+        ecx = g_105783e8;
         *out_eax = eax;
         *out_edx = (uintptr_t)((struct o_10142170_v1 *)ecx)->f_0;
         t4 = ((struct o_10142170_v1 *)ecx)->f_0;
-        t5 = XI_CALL_AT(-8, (uintptr_t)(*t4), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10142170_v1 *)ecx), (uintptr_t)1u);
+        t5 = XI_CALL_AT(-8, (uintptr_t)t4->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t6 = (*out_edx);
-        g_105783e8 = 0;
+        g_105783e8 = 0u;
         eax = t5;
         edx = t6;
     }
@@ -133,9 +133,9 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     {
         ecx = (uintptr_t)g_105783f0;
         *out_eax = eax;
-        *out_edx = (uintptr_t)(*((uint32_t **)ecx));
-        t10 = *((uint32_t **)ecx);
-        t11 = XI_CALL_AT(-8, (uintptr_t)(*t10), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
+        t10 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t11 = XI_CALL_AT(-8, (uintptr_t)t10->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t12 = (*out_edx);
         g_105783f0 = 0;
         eax = t11;
@@ -144,10 +144,10 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     if (g_105783f4 != 0)
     {
         ecx = (uintptr_t)g_105783f4;
-        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+        *out_eax = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
         *out_edx = edx;
-        t13 = *((uint32_t **)ecx);
-        t14 = XI_CALL_AT(-8, (uintptr_t)(*t13), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t13 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t14 = XI_CALL_AT(-8, (uintptr_t)t13->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t15 = (*out_edx);
         g_105783f4 = 0;
         eax = t14;
@@ -157,9 +157,9 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     {
         ecx = (uintptr_t)g_105783f8;
         *out_eax = eax;
-        *out_edx = (uintptr_t)(*((uint32_t **)ecx));
-        t16 = *((uint32_t **)ecx);
-        t17 = XI_CALL_AT(-8, (uintptr_t)(*t16), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
+        t16 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t17 = XI_CALL_AT(-8, (uintptr_t)t16->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t18 = (*out_edx);
         g_105783f8 = 0;
         eax = t17;
@@ -168,10 +168,10 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     if (g_105783fc != 0)
     {
         ecx = (uintptr_t)g_105783fc;
-        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+        *out_eax = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
         *out_edx = edx;
-        t19 = *((uint32_t **)ecx);
-        t20 = XI_CALL_AT(-8, (uintptr_t)(*t19), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t19 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t20 = XI_CALL_AT(-8, (uintptr_t)t19->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t21 = (*out_edx);
         g_105783fc = 0;
         eax = t20;
@@ -181,9 +181,9 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     {
         ecx = (uintptr_t)g_10578400;
         *out_eax = eax;
-        *out_edx = (uintptr_t)(*((uint32_t **)ecx));
-        t22 = *((uint32_t **)ecx);
-        t23 = XI_CALL_AT(-8, (uintptr_t)(*t22), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
+        t22 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t23 = XI_CALL_AT(-8, (uintptr_t)t22->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t24 = (*out_edx);
         g_10578400 = 0;
         eax = t23;
@@ -192,10 +192,10 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     if (g_10578404 != 0)
     {
         ecx = (uintptr_t)g_10578404;
-        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+        *out_eax = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
         *out_edx = edx;
-        t25 = *((uint32_t **)ecx);
-        t26 = XI_CALL_AT(-8, (uintptr_t)(*t25), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t25 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t26 = XI_CALL_AT(-8, (uintptr_t)t25->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t27 = (*out_edx);
         g_10578404 = 0;
         eax = t26;
@@ -207,7 +207,7 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
         *out_eax = eax;
         *out_edx = (uintptr_t)((struct o_10146c60_v74 *)ecx)->f_0;
         t28 = ((struct o_10146c60_v74 *)ecx)->f_0;
-        t29 = XI_CALL_AT(-8, (uintptr_t)(*t28), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10146c60_v74 *)ecx), (uintptr_t)1u);
+        t29 = XI_CALL_AT(-8, (uintptr_t)t28->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10146c60_v74 *)ecx), (uintptr_t)1u);
         t30 = (*out_edx);
         g_10578408 = 0;
         eax = t29;
@@ -216,10 +216,10 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     if (g_1057840c != 0)
     {
         ecx = (uintptr_t)g_1057840c;
-        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+        *out_eax = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
         *out_edx = edx;
-        t31 = *((uint32_t **)ecx);
-        t32 = XI_CALL_AT(-8, (uintptr_t)(*t31), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t31 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t32 = XI_CALL_AT(-8, (uintptr_t)t31->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t33 = (*out_edx);
         g_1057840c = 0;
         eax = t32;
@@ -229,9 +229,9 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     {
         ecx = (uintptr_t)g_10578410;
         *out_eax = eax;
-        *out_edx = (uintptr_t)(*((uint32_t **)ecx));
-        t34 = *((uint32_t **)ecx);
-        t35 = XI_CALL_AT(-8, (uintptr_t)(*t34), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
+        t34 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t35 = XI_CALL_AT(-8, (uintptr_t)t34->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t36 = (*out_edx);
         g_10578410 = 0;
         eax = t35;
@@ -240,10 +240,10 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     if (g_10578414 != 0)
     {
         ecx = (uintptr_t)g_10578414;
-        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+        *out_eax = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
         *out_edx = edx;
-        t37 = *((uint32_t **)ecx);
-        t38 = XI_CALL_AT(-8, (uintptr_t)(*t37), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t37 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t38 = XI_CALL_AT(-8, (uintptr_t)t37->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t39 = (*out_edx);
         g_10578414 = 0;
         eax = t38;
@@ -253,9 +253,9 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     {
         ecx = (uintptr_t)g_10578418;
         *out_eax = eax;
-        *out_edx = (uintptr_t)(*((uint32_t **)ecx));
-        t40 = *((uint32_t **)ecx);
-        t41 = XI_CALL_AT(-8, (uintptr_t)(*t40), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
+        t40 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t41 = XI_CALL_AT(-8, (uintptr_t)t40->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t42 = (*out_edx);
         g_10578418 = 0;
         eax = t41;
@@ -263,13 +263,13 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     }
     if (g_1057841c != 0)
     {
-        ecx = (uintptr_t)g_1057841c;
-        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+        ecx = g_1057841c;
+        *out_eax = (uintptr_t)((struct o_10146c60_v112 *)ecx)->f_0;
         *out_edx = edx;
-        t43 = *((uint32_t **)ecx);
-        t44 = XI_CALL_AT(-8, (uintptr_t)(*t43), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t43 = ((struct o_10146c60_v112 *)ecx)->f_0;
+        t44 = XI_CALL_AT(-8, (uintptr_t)t43->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t45 = (*out_edx);
-        g_1057841c = 0;
+        g_1057841c = 0u;
         eax = t44;
         edx = t45;
     }
@@ -279,7 +279,7 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
         *out_eax = eax;
         *out_edx = (uintptr_t)((struct o_10146c60_v121 *)ecx)->f_0;
         t46 = ((struct o_10146c60_v121 *)ecx)->f_0;
-        t47 = XI_CALL_AT(-8, (uintptr_t)(*t46), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10146c60_v121 *)ecx), (uintptr_t)1u);
+        t47 = XI_CALL_AT(-8, (uintptr_t)t46->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10146c60_v121 *)ecx), (uintptr_t)1u);
         t48 = (*out_edx);
         g_10578420 = 0;
         eax = t47;
@@ -288,10 +288,10 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     if (g_10578424 != 0)
     {
         ecx = (uintptr_t)g_10578424;
-        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+        *out_eax = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
         *out_edx = edx;
-        t49 = *((uint32_t **)ecx);
-        t50 = XI_CALL_AT(-8, (uintptr_t)(*t49), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t49 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t50 = XI_CALL_AT(-8, (uintptr_t)t49->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t51 = (*out_edx);
         g_10578424 = 0;
         eax = t50;
@@ -315,7 +315,7 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
         *out_eax = (uintptr_t)((struct o_10146c60_v144 *)ecx)->f_0;
         *out_edx = edx;
         t55 = ((struct o_10146c60_v144 *)ecx)->f_0;
-        t56 = XI_CALL_AT(-8, (uintptr_t)(*t55), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t56 = XI_CALL_AT(-8, (uintptr_t)t55->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t57 = (*out_edx);
         g_1057842c = 0u;
         eax = t56;
@@ -336,10 +336,10 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     if (g_10578430 != 0)
     {
         ecx = (uintptr_t)g_10578430;
-        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+        *out_eax = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
         *out_edx = edx;
-        t61 = *((uint32_t **)ecx);
-        t62 = XI_CALL_AT(-8, (uintptr_t)(*t61), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t61 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t62 = XI_CALL_AT(-8, (uintptr_t)t61->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t63 = (*out_edx);
         g_10578430 = 0;
         eax = t62;
@@ -351,7 +351,7 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
         *out_eax = eax;
         *out_edx = (uintptr_t)((struct o_10146c60_v169 *)ecx)->f_0;
         t64 = ((struct o_10146c60_v169 *)ecx)->f_0;
-        t65 = XI_CALL_AT(-8, (uintptr_t)(*t64), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t65 = XI_CALL_AT(-8, (uintptr_t)t64->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t66 = (*out_edx);
         g_10578438 = 0u;
         eax = t65;
@@ -360,10 +360,10 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     if (g_1057843c != 0)
     {
         ecx = (uintptr_t)g_1057843c;
-        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+        *out_eax = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
         *out_edx = edx;
-        t67 = *((uint32_t **)ecx);
-        t68 = XI_CALL_AT(-8, (uintptr_t)(*t67), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t67 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t68 = XI_CALL_AT(-8, (uintptr_t)t67->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t69 = (*out_edx);
         g_1057843c = 0;
         eax = t68;
@@ -375,7 +375,7 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
         *out_eax = eax;
         *out_edx = (uintptr_t)((struct o_10146c60_v185 *)ecx)->f_0;
         t70 = ((struct o_10146c60_v185 *)ecx)->f_0;
-        t71 = XI_CALL_AT(-8, (uintptr_t)(*t70), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t71 = XI_CALL_AT(-8, (uintptr_t)t70->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t72 = (*out_edx);
         g_10578440 = 0u;
         eax = t71;
@@ -384,10 +384,10 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     if (g_10578444 != 0)
     {
         ecx = (uintptr_t)g_10578444;
-        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+        *out_eax = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
         *out_edx = edx;
-        t73 = *((uint32_t **)ecx);
-        t74 = XI_CALL_AT(-8, (uintptr_t)(*t73), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t73 = ((struct o_100013c0_v109 *)ecx)->f_0;
+        t74 = XI_CALL_AT(-8, (uintptr_t)t73->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)1u);
         t75 = (*out_edx);
         g_10578444 = 0;
         eax = t74;
@@ -405,7 +405,7 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
         eax = t77;
         edx = t78;
     }
-    self->a_0[0].f_0 = (uintptr_t)c_10333360;
+    self->f_0 = (uintptr_t)c_10333360;
     *out_edx = edx;
     CTkObject_dtor();
     return;

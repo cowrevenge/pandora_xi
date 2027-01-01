@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsTextInputDisplay_FsTextInputDisplay_count_display_width(struct FsTextInputDisplay *self, uint32_t arg1, uint32_t arg2);
+uint32_t FsTextInputDisplay_FsTextInputDisplay_count_display_width(struct FsTextInputDisplay *self, uint32_t arg1, uint32_t arg2);

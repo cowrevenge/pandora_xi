@@ -1,33 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023da70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1023da70 */
+#define XI_TYPED
 #include "CIwPassMenu_wraps_GetCurPos_1023da70.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-uint32_t CIwPassMenu_wraps_GetCurPos(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+struct o_10004eb0_0 *CIwPassMenu_wraps_GetCurPos(struct o_1023da70_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t eax;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));
+    t1 = (uint32_t)YkWndList_GetCurPos((struct o_101f7100_0 *)self, (*out_eax), (uintptr_t)self, (*out_edx), &reg_ecx);
     t2 = (*out_edx);
-    if ((int32_t)t1 >= 0)
+    if (((int32_t)t1) >= 0)
     {
         eax = t1;
         edx = t2;
         goto L_1023da80;
     }
-    return 0u;
-L_1023da80: ;
+    return 0;
+L_1023da80:;
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));
-    return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + t3 * 0xd4u + 0x5cu);
-    return eax;
+    t3 = (uint32_t)YkWndList_GetCurPos((struct o_101f7100_0 *)self, (*out_eax), (uintptr_t)self, (*out_edx), &reg_ecx);
+    return (struct o_10004eb0_0 *)(&self->a_5c[(int32_t)t3]);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwPassMenu_wraps_GetCurPos(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CIwPassMenu_wraps_GetCurPos((struct o_1023da70_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

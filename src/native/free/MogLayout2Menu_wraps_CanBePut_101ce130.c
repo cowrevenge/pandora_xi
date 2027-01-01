@@ -1,29 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ce130.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "MogLayout2Menu_wraps_CanBePut_101ce130.h"
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ce130 */
+#define XI_TYPED
 #include "MogLayout2Menu_wraps_CanBePut_101ce130.h"
 #include "YkFurniture_CanBePut_101cebf0.h"
 
-uint32_t MogLayout2Menu_wraps_CanBePut(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t MogLayout2Menu_wraps_CanBePut(struct o_101ce130_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ebp;
+    uint32_t ebp;
     uint32_t ebx;
-    uint32_t ecx;
+    struct o_101cd150_v27 *ecx;
     uint32_t edx;
-    uint32_t esi;
+    struct o_101cd150_v27 **esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     *out_edx = in_edx;
-    t1 = xi_ld16(self + (12));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(YkFurniture_CanBePut((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-    t3 = (*out_edx);
-    if ((uint8_t)t2 == 0u)
+    t1 = self->f_c;
+    t2 = (uint32_t)YkFurniture_CanBePut((struct o_101cebf0_0 *)self);
+    t3 = (uint32_t)(*out_edx);
+    if (((uint8_t)t2) == 0u)
     {
         ebp = t1;
     }
@@ -31,29 +27,30 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         edx = t3;
         ebp = t1;
-        if ((int32_t)xi_ld32(self + (108)) > 0)
+        if (((int32_t)self->f_6c) > 0)
         {
             ebx = 0u;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x70u);
-L_101ce151: ;
-            if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != 0u)
+            esi = &self->a_70[0];
+        L_101ce151:;
+            if ((*esi) != 0)
             {
-                ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+                ecx = *esi;
                 *out_edx = edx;
-                pnx_esp = pnx_sp0_src - 0xcu;
-                t4 = MogLayout2Menu_wraps_CanBePut(XI_CAST(unsigned char *, ecx), edx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
-                t5 = (*out_edx);
+                t4 = MogLayout2Menu_wraps_CanBePut((struct o_101ce130_0 *)ecx, (uint32_t)(*out_edx), out_edx);
+                t5 = (uint32_t)(*out_edx);
                 edx = t5;
                 ebp = ebp + t4;
             }
-            if ((int32_t)(ebx + 1u) < (int32_t)xi_ld32(self + (108)))
+            if (((int32_t)(ebx + 1u)) < ((int32_t)self->f_6c))
             {
                 ebx = ebx + 1u;
-                esi = esi + 4u;
+                esi = esi + (1);
                 goto L_101ce151;
             }
         }
     }
     return ebp;
-    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MogLayout2Menu_wraps_CanBePut(a0, a1, a2, a3) MogLayout2Menu_wraps_CanBePut((struct o_101ce130_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))

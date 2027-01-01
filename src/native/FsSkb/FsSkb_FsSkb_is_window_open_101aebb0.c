@@ -23,10 +23,10 @@ void FsSkb_FsSkb_is_window_open(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_
     *out_eax = g_10456a28;
     if (((int32_t)((struct o_10001240_v326 *)g_10456a28)->f_8_4) == 0)
     {
-        CTkMenuMng_IsDrawWindow(-8, (uintptr_t)(&g_10621838), (uintptr_t)(&g_1037a898), 0u, (*out_edx), 0u, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        ((uint32_t)CTkMenuMng_IsDrawWindow(-8, (uintptr_t)(&g_10621838), (uintptr_t)(&g_1037a898), 0u, (*out_edx), 0u, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         return;
     }
-    CTkMenuMng_IsDrawWindow(-8, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&g_1037c3c4), 0u, (*out_edx), 0u, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    ((uint32_t)CTkMenuMng_IsDrawWindow(-8, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&g_1037c3c4), 0u, (*out_edx), 0u, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

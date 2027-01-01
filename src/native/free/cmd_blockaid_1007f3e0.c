@@ -10,17 +10,18 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
 #ifdef XI_STACK
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_14;
     uintptr_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = in_eax;
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
@@ -40,7 +41,7 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    uintptr_t t7;
+    uint32_t t7;
     uint32_t t8;
     uint32_t zf;
     switch (pnx_entry)
@@ -100,12 +101,12 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f3fe;
         case 5:
             eax = in_eax;
@@ -119,12 +120,12 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f419;
         case 6:
             eax = in_eax;
@@ -139,12 +140,12 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f41e;
         case 7:
             eax = in_eax;
@@ -159,12 +160,12 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f422;
         case 8:
             eax = in_eax;
@@ -181,12 +182,12 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             of = in_of;
             loc_14 = l_14;
             loc_10 = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f432;
         case 9:
             eax = in_eax;
@@ -201,12 +202,12 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f43d;
         case 10:
             eax = in_eax;
@@ -220,12 +221,12 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f44f;
         case 11:
             eax = in_eax;
@@ -240,12 +241,12 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f454;
         case 12:
             eax = in_eax;
@@ -260,12 +261,12 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f458;
         case 13:
             eax = in_eax;
@@ -280,12 +281,12 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f45d;
         case 14:
             eax = in_eax;
@@ -302,12 +303,12 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             of = in_of;
             loc_14 = l_14;
             loc_10 = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f461;
         case 15:
             eax = in_eax;
@@ -324,17 +325,16 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             of = in_of;
             loc_14 = l_14;
             loc_10 = l_10;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_1007f46f;
         default:
             break;
     }
-E_1007f3e0:;
     *out_edx = in_edx;
     t1 = gcZoneCharID(out_edx);
     t2 = (*out_edx);
@@ -358,7 +358,7 @@ E_1007f3f0:;
         goto L_1007f45d;
     }
 E_1007f3fe:;
-    t3 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
+    t3 = ((struct o_10078260_v92 *)g_103551e0)->f_4;
     esi = t3;
     edi = (uintptr_t)(&g_1034f488);
     ecx = 4u;
@@ -406,9 +406,12 @@ E_1007f41e:;
         goto L_1007f43d;
     }
 E_1007f422:;
-    t4 = ((struct o_1007a150_v29 *)eax)->f_4;
+    t4 = ((struct o_100037d0_3 *)eax)->f_4;
     *out_edx = t4;
-    (send_0x01A_action_wrapper(((struct o_1007a150_v29 *)eax)->f_0, t4, 0x18u, edx, edx, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    {
+        pnx_callee_eax = reg_eax;
+        ((XI_AT(-36) send_0x01A_action_wrapper(((struct o_100037d0_3 *)eax)->f_0, t4, 0x18u, edx, edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t5 = (uint32_t)(*out_edx);
     edx = t5;
 E_1007f432:;
@@ -468,10 +471,13 @@ E_1007f458:;
     loc_14 = 1u;
 L_1007f461:;
 E_1007f461:;
-    t6 = ((struct o_1007a150_v29 *)eax)->f_4;
-    *out_edx = ((struct o_1007a150_v29 *)eax)->f_0;
-    t7 = ((struct o_1007a150_v29 *)eax)->f_0;
-    (send_0x01A_action_wrapper(t7, t6, 0x18u, loc_14, loc_10, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t6 = ((struct o_100037d0_3 *)eax)->f_4;
+    *out_edx = ((struct o_100037d0_3 *)eax)->f_0;
+    t7 = ((struct o_100037d0_3 *)eax)->f_0;
+    {
+        pnx_callee_eax = reg_eax;
+        ((XI_AT(-36) send_0x01A_action_wrapper(t7, t6, 0x18u, loc_14, loc_10, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t8 = (uint32_t)(*out_edx);
     edx = t8;
 E_1007f46f:;
@@ -485,7 +491,7 @@ E_1007f45d:;
     loc_10 = 0u;
     loc_14 = 2u;
     goto L_1007f461;
-    return (uint32_t)eax;
+    return 0u;
 }
 
 #undef l_10

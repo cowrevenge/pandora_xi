@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Actor_IsInTable_10080d90.h"
 
-uint32_t Actor_IsInTable(struct o_1007ffa0_v195 *arg1, uint32_t in_edx)
+uint32_t Actor_IsInTable(struct o_1007ffa0_v199 *arg1, uint32_t in_edx)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -35,4 +35,4 @@ L_10080dbb:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Actor_IsInTable(a0, a1) Actor_IsInTable((struct o_1007ffa0_v195 *)(uintptr_t)(a0), (a1))
+#define Actor_IsInTable(a0, a1) Actor_IsInTable((struct o_1007ffa0_v199 *)(uintptr_t)(a0), (a1))

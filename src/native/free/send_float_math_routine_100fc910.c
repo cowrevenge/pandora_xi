@@ -1,24 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc910.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fc910 */
+#define XI_TYPED
 #include "send_float_math_routine_100fc910.h"
 
-void send_float_math_routine(uint32_t *out_eax)
+void send_float_math_routine(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    XI_GLOBAL(uint32_t, 0x104dfd98u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104dfd94u)) + (0)));
-;
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246624), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246640))));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246628), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246644))));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246632), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246648))));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246636), (uint32_t)(0x3f800000));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246656), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246660), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246652))));
-      iVar1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246664), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246668), (uint32_t)(0x3f800000));
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)((((uint32_t)(((uint32_t)iVar1 >> 8)) & 0xffffffu) << 8 | ((uint32_t)(1) & 0xffu))) & 0xffu)); return;
-/* COW_LIFTED END */
+    uint32_t reg_edx = 0u;
+    double d2;
+    double d3;
+    double d4;
+    double d5;
+    uintptr_t t1;
+    uintptr_t t6;
+    t1 = ((struct o_100f9ca0_v1 *)g_104dfd94)->f_0;
+    g_104dfd98 = t1;
+    d2 = (double)((struct o_100f9a30_v130 *)t1)->f_3c370;
+    ((struct o_100f9a30_v130 *)t1)->f_3c360 = (float)((float)d2);
+    d3 = (double)((struct o_10014220_v6 *)g_104dfd98)->f_3c374;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_3c364 = (float)((float)d3);
+    d4 = (double)((struct o_10014220_v6 *)g_104dfd98)->f_3c378;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_3c368 = (float)((float)d4);
+    *(uint32_t *)&((struct o_10014220_v6 *)g_104dfd98)->f_3c36c = 0x3f800000u;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_3c380 = 0u;
+    d5 = (double)((struct o_10014220_v6 *)g_104dfd98)->f_3c37c;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_3c384 = (float)((float)d5);
+    t6 = g_104dfd98;
+    ((struct o_10014220_v6 *)t6)->f_3c388 = 0u;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_3c38c = 0x3f800000u;
+    reg_edx = 0x3f800000u;
+    {
+        *out_eax = ((uint32_t)t6 & 0xffffff00u) | 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define send_float_math_routine(a0) send_float_math_routine((uintptr_t *)(uintptr_t)(a0))

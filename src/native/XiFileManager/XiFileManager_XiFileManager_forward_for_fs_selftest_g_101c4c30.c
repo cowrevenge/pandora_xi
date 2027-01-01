@@ -14,17 +14,23 @@
 extern uintptr_t XiFileImpl_XiFileImpl_get_file_name_buffer(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define XiFileImpl_XiFileImpl_get_file_name_buffer(sp, ...) (XiFileImpl_XiFileImpl_get_file_name_buffer)(__VA_ARGS__)
 #endif
-uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest_g(struct o_101c4c30_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
+uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest_g(struct x_XiFileManager *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    return ((uint32_t)XiFileImpl_XiFileImpl_get_file_name_buffer(0, (uintptr_t)self->f_4, arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, arg_0x4, arg_0x8, arg_0xc));
-    return 0u;
+    uint32_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = in_edx;
+    uint32_t reg_esi = 0u;
+    {
+        reg_edx = in_edx;
+        return ((uint32_t)XiFileImpl_XiFileImpl_get_file_name_buffer(0, (uintptr_t)self->m_fileImpl, arg_0x4, arg_0x8, arg_0xc, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx, arg_0x4, arg_0x8, arg_0xc));
+    }
 }
 
 #undef XiFileImpl_XiFileImpl_get_file_name_buffer
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_XiFileManager_forward_for_fs_selftest_g(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) XiFileManager_XiFileManager_forward_for_fs_selftest_g((struct o_101c4c30_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (a5), (a6)))
+#define XiFileManager_XiFileManager_forward_for_fs_selftest_g(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) XiFileManager_XiFileManager_forward_for_fs_selftest_g((struct x_XiFileManager *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (a5), (a6)))

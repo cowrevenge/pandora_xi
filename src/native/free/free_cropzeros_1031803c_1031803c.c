@@ -23,22 +23,22 @@ L_1031804c:;
     {
         goto L_10318058;
     }
-    if (((struct o_10004f10_v366 *)eax)[1].f_0 != 0u)
+    if (((struct o_10004f10_v370 *)eax)[1].f_0 != 0u)
     {
-        ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_10004f10_v366 *)eax)[1].f_0;
-        eax = (uintptr_t)((((struct o_10004f10_v366 *)eax) + (1)));
+        ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_10004f10_v370 *)eax)[1].f_0;
+        eax = (uintptr_t)((((struct o_10004f10_v370 *)eax) + (1)));
         goto L_1031804c;
     }
-    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_10004f10_v366 *)eax)[1].f_0;
-    eax = (uintptr_t)((((struct o_10004f10_v366 *)eax) + (1)));
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_10004f10_v370 *)eax)[1].f_0;
+    eax = (uintptr_t)((((struct o_10004f10_v370 *)eax) + (1)));
 L_10318058:;
-    if (((struct o_10235730_v2846 *)eax)->f_0 == 0u)
+    if (((struct o_1010c590_v74 *)eax)->f_0 == 0u)
     {
-        eax = (uintptr_t)(&((struct o_10235730_v2846 *)eax)->p_1);
+        eax = (uintptr_t)(&((struct o_1010c590_v74 *)eax)->p_1);
         goto L_10318089;
     }
-    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_10235730_v2846 *)eax)->f_0;
-    eax = (uintptr_t)(&((struct o_10235730_v2846 *)eax)->p_1);
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_1010c590_v74 *)eax)->f_0;
+    eax = (uintptr_t)(&((struct o_1010c590_v74 *)eax)->p_1);
 L_1031805f:;
     if (((struct o_1031803c_v21 *)eax)->f_0 == 0u)
     {

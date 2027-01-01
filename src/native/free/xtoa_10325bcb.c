@@ -18,7 +18,7 @@ void xtoa(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t par
     }
     do
     {
-        pcVar2 = (uintptr_t)((struct o_10004f10_v366 *)pcVar1);
+        pcVar2 = (uintptr_t)((struct o_10004f10_v370 *)pcVar1);
         uVar3 = (uint32_t)param_1 % (uint32_t)param_3;
         param_1 = (uint32_t)param_1 / (uint32_t)param_3;
         cVar4 = (char)uVar3;
@@ -30,11 +30,11 @@ void xtoa(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t par
         {
             cVar4 = cVar4 + 'W';
         }
-        ((struct o_10004f10_v366 *)pcVar2)->f_0 = (uint8_t)cVar4;
-        pcVar1 = (uintptr_t)((((struct o_10004f10_v366 *)pcVar2) + (1)));
+        ((struct o_10004f10_v370 *)pcVar2)->f_0 = (uint8_t)cVar4;
+        pcVar1 = (uintptr_t)((((struct o_10004f10_v370 *)pcVar2) + (1)));
     }
     while (((uint32_t)param_1) != 0);
-    ((struct o_10004f10_v366 *)pcVar2)[1].f_0 = (uint8_t)'\0';
+    ((struct o_10004f10_v370 *)pcVar2)[1].f_0 = (uint8_t)'\0';
     do
     {
         cVar4 = *((uint8_t *)pcVar2);

@@ -1,15 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f12c0 */
 #define XI_TYPED
 #include "POL_ComIdlePreCreateFunc_100f12c0.h"
+#include "NetCellFont_AllocRecord_100f1300.h"
 #include "POL_PossibleCheck_100f1410.h"
 
-/* not converted yet: NetCellFont_AllocRecord */
-#ifdef XI_JUDGE32
-#include "NetCellFont_AllocRecord_100f1300.h"
-#define NetCellFont_AllocRecord(a0, a1, a2, a3, a4) (NetCellFont_AllocRecord)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void NetCellFont_AllocRecord(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
 void POL_ComIdlePreCreateFunc(uint32_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
@@ -26,8 +20,6 @@ void POL_ComIdlePreCreateFunc(uint32_t param_1, uintptr_t param_2, uintptr_t par
     NetCellFont_AllocRecord(param_1, param_2, param_3, param_4, out_eax);
     return;
 }
-
-#undef NetCellFont_AllocRecord
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define POL_ComIdlePreCreateFunc(a0, a1, a2, a3, a4, a5, a6, a7, a8) POL_ComIdlePreCreateFunc((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

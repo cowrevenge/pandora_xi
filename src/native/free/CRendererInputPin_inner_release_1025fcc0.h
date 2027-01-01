@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CRendererInputPin_inner_release(uintptr_t in_edx, uintptr_t arg_0x4);
+void CRendererInputPin_inner_release(uint32_t in_edx, uintptr_t arg_0x4);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CRendererInputPin_inner_release(a0, a1, a2) (XI_SP(a1) CRendererInputPin_inner_release((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2)))
+#define CRendererInputPin_inner_release(a0, a1, a2) (XI_SP(a1) CRendererInputPin_inner_release((a0), (uintptr_t)(uintptr_t)(a2)))
 #endif

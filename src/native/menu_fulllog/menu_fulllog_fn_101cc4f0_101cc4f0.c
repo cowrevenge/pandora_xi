@@ -10,7 +10,7 @@ uintptr_t menu_fulllog_fn_101cc4f0(void)
         return 0u;
     }
     uint32_t idx = (uint32_t)((int32_t)((int16_t)((uint16_t)w)));
-    uintptr_t entry = g_10480af0[(int32_t)idx];
+    uintptr_t entry = g_10480af0.a_0[(int32_t)idx];
     return ((entry == 0) ? 0u : entry);
     return 0u;
 }

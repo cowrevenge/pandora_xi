@@ -4,7 +4,7 @@
 
 void menu_itemyinf_fn_1013ab50(uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)(((struct o_1036fd98 *)&g_1036fd94.f_4));
+    *out_eax = (uintptr_t)(((struct o_1036fd98 *)&g_1036fd94.a_4[0]));
     return;
 }
 

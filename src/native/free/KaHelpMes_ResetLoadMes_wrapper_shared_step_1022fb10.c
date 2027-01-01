@@ -38,34 +38,47 @@ extern void quest_do_free_buffers(uint32_t, uintptr_t, uintptr_t, uintptr_t, uin
 extern void quest_window_set_page2(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define quest_window_set_page2(sp, ...) (quest_window_set_page2)(__VA_ARGS__)
 #endif
-uintptr_t KaHelpMes_ResetLoadMes_wrapper_shared_step(struct o_1022fb10_0 *param_1, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t KaHelpMes_ResetLoadMes_wrapper_shared_step(struct o_1022fb10_0 *param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t iVar1;
-    iVar1 = param_1->f_68;
-    if (iVar1 == 0)
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    if (param_1->f_68 == 0)
     {
-        return (quest_window_set_page(0, (uintptr_t)((struct o_1022fb10_6 *)(*out_ecx)), in_eax, in_ebx, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
-        return 1;
+        eax = param_1->f_68;
+        goto L_1022fb28;
     }
-    if (iVar1 == 1)
+    eax = param_1->f_68;
+    if (eax == 1u)
     {
-        return (quest_do_free_buffers(0, 0x0u, (uintptr_t)((struct o_1022fb10_6 *)(*out_ecx)), in_eax, in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
-        return 1;
+        eax = (uint32_t)eax - 1u;
+        goto L_1022fb23;
     }
-    if (iVar1 == 2)
+    eax = (uint32_t)eax - 1u;
+    if (((uint32_t)eax) != 1u)
     {
-        return (quest_window_set_page2(0, (uintptr_t)((struct o_1022fb10_6 *)(*out_ecx)), 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
-        return 1;
+        goto L_1022fb2d;
     }
-    return 0;
-    return 0;
-    return 0u;
+    eax = ((uint32_t)eax) - 1u;
+    reg_eax = (quest_window_set_page2(0, (uintptr_t)param_1, reg_edi, in_edx, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    return reg_eax;
+L_1022fb23:;
+    reg_eax = (quest_do_free_buffers(0, 0x0u, (uintptr_t)param_1, (uint32_t)eax, reg_ebx, reg_edi, in_edx, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    return reg_eax;
+L_1022fb28:;
+    reg_eax = (quest_window_set_page(0, (uintptr_t)param_1, eax, reg_ebx, reg_edi, in_edx, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (uint32_t)pnx_callee_eax);
+    return reg_eax;
+L_1022fb2d:;
+    return (uint32_t)reg_eax;
 }
 
 #undef quest_window_set_page
@@ -73,4 +86,4 @@ uintptr_t KaHelpMes_ResetLoadMes_wrapper_shared_step(struct o_1022fb10_0 *param_
 #undef quest_window_set_page2
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaHelpMes_ResetLoadMes_wrapper_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) KaHelpMes_ResetLoadMes_wrapper_shared_step((struct o_1022fb10_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define KaHelpMes_ResetLoadMes_wrapper_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) KaHelpMes_ResetLoadMes_wrapper_shared_step((struct o_1022fb10_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

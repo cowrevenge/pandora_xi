@@ -14,18 +14,18 @@
 extern uintptr_t SqsnScene_LayerAddItem(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define SqsnScene_LayerAddItem(sp, ...) (SqsnScene_LayerAddItem)(__VA_ARGS__)
 #endif
-void SqsnScene_LayerAddItem_wrapper(struct o_1028ede0_0 *param_1, uintptr_t param_2, uintptr_t param_3, struct o_1026ea20_v331 *param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqsnScene_LayerAddItem_wrapper(struct o_1028ede0_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (uintptr_t)param_4;
+    *out_eax = param_4;
     *out_ecx = param_3;
     *out_edx = param_2;
-    *out_eax = ((uint32_t)SqsnScene_LayerAddItem(-24, (uintptr_t)param_4, 0, param_2, param_3, 0, 0u, (uint32_t)(*out_edx), 0u, (uintptr_t)param_1, &pnx_callee_ecx));
+    *out_eax = ((uint32_t)SqsnScene_LayerAddItem(-24, param_4, 0, param_2, param_3, 0, 0u, (*out_edx), 0u, (uintptr_t)param_1, &pnx_callee_ecx));
     return;
 }
 
 #undef SqsnScene_LayerAddItem
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsnScene_LayerAddItem_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) SqsnScene_LayerAddItem_wrapper((struct o_1028ede0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1026ea20_v331 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define SqsnScene_LayerAddItem_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) SqsnScene_LayerAddItem_wrapper((struct o_1028ede0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

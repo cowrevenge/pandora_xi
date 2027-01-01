@@ -2,15 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxTextureDecal_10281c70.h"
 
-void sqgxTextureDecal(uint32_t param_1)
+uint32_t sqgxTextureDecal(uint32_t param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t t1;
 
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x8c0 + (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2840)) * 4), (uint32_t)(param_1));
-      XI_GLOBAL(uint32_t, 0x109a2618u) = (uint32_t)(1);
-;
-      return;
-/* COW_LIFTED END */
+    t1 = (XI_GLOBAL(uint32_t, 0x1099d200u));
+    xi_st32(XI_PTR(unsigned char *, t1 + xi_ld32(XI_PTR(unsigned char *, t1 + 0xb18u)) * 4u + 0x8c0u), (uint32_t)(param_1));
+    XI_GLOBAL(uint32_t, 0x109a2618u) = (uint32_t)(1u);
+    return t1;
 }

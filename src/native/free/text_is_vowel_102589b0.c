@@ -39,7 +39,7 @@ L_102589ca:;
     eax = t1;
     ecx = t2;
     edx = t3;
-    if (arg1->f_0_1 == (*esi))
+    if (arg1->a_0[0].f_0_1 == (*esi))
     {
         goto L_10258a06;
     }
@@ -55,19 +55,19 @@ L_10258a00:;
     *out_edx = edx;
     return 0u;
 L_102589e4:;
-    if (arg1->f_0_1 != (*esi))
+    if (arg1->a_0[0].f_0_1 != (*esi))
     {
-        ecx = (((uint32_t)ecx) & 0xffffff00u) | arg1->f_0_1;
+        ecx = (((uint32_t)ecx) & 0xffffff00u) | arg1->a_0[0].f_0_1;
         goto L_102589f5;
     }
     eax = (eax & 0xffffff00u) | (*esi);
-    ecx = (((uint32_t)ecx) & 0xffffff00u) | arg1->f_0_1;
-    if (arg1->f_1_1 == (*((uint8_t *)edi)))
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | arg1->a_0[0].f_0_1;
+    if (arg1->f_1 == (*((uint8_t *)edi)))
     {
-        edx = ((uint32_t)edx & 0xffffff00u) | arg1->f_1_1;
+        edx = ((uint32_t)edx & 0xffffff00u) | arg1->f_1;
         goto L_10258a06;
     }
-    edx = ((uint32_t)edx & 0xffffff00u) | arg1->f_1_1;
+    edx = ((uint32_t)edx & 0xffffff00u) | arg1->f_1;
 L_102589f5:;
     esi = esi + (2);
     edi = (uintptr_t)(((uint8_t *)edi) + (2));

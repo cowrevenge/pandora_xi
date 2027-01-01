@@ -11,12 +11,12 @@ void cmd_blockhelp_toggle(uint32_t arg1)
     }
     else
     {
-        eax = (arg1 & 0xffffff00u) | (((struct o_10578175 *)((unsigned char *)&g_10578174.f_0_4 + 1))->f_0_1 == 0u);
+        eax = (arg1 & 0xffffff00u) | (g_10578175 == 0u);
     }
-    ((struct o_10578175 *)((unsigned char *)&g_10578174.f_0_4 + 1))->f_0_1 = (uint8_t)((uint8_t)eax);
+    g_10578175 = (uint8_t)((uint8_t)eax);
     if (((uint8_t)eax) != 0u)
     {
-        g_10578174.f_0_1 = (uint8_t)0u;
+        g_10578174 = (uint8_t)0u;
     }
     return;
 }

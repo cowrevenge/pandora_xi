@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "menu_lnowin_OnInitialUpdatePrimitive_1013f1a0.h"
 
-void menu_lnowin_OnInitialUpdatePrimitive(struct o_10028cd0_v254 *param_1)
+void menu_lnowin_OnInitialUpdatePrimitive(struct o_10028cd0_v255 *param_1)
 {
     param_1->f_14 = 0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_lnowin_OnInitialUpdatePrimitive(a0) menu_lnowin_OnInitialUpdatePrimitive((struct o_10028cd0_v254 *)(uintptr_t)(a0))
+#define menu_lnowin_OnInitialUpdatePrimitive(a0) menu_lnowin_OnInitialUpdatePrimitive((struct o_10028cd0_v255 *)(uintptr_t)(a0))

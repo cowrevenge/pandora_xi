@@ -18,9 +18,9 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 /* not converted yet: SqNibbleSwap_SwapNibblesXor */
 #ifdef XI_JUDGE32
 #include "SqNibbleSwap_SwapNibblesXor_102924b0.h"
-#define SqNibbleSwap_SwapNibblesXor(a0, a1, a2, a3) (SqNibbleSwap_SwapNibblesXor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3))
+#define SqNibbleSwap_SwapNibblesXor(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(SqNibbleSwap_SwapNibblesXor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
 #else
-extern void SqNibbleSwap_SwapNibblesXor(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+extern uintptr_t SqNibbleSwap_SwapNibblesXor(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #endif
 uintptr_t sqIOReadItems(void *self, struct o_100de9a0_0 *arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
@@ -40,7 +40,7 @@ uintptr_t sqIOReadItems(void *self, struct o_100de9a0_0 *arg4, uintptr_t arg1, u
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (XI_AT(-36) sqIORead(((void *)(*out_ecx)), arg4, (struct o_102795c0_v118 *)arg1, arg2, arg3, 0u, edx, 0u, out_eax, out_ecx, out_edx));
+    t1 = (XI_AT(-36) sqIORead((uintptr_t)((void *)(*out_ecx)), arg4, (struct o_100da750_v752 *)arg1, arg2, arg3, 0u, edx, 0u, out_eax, out_ecx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == arg3)
@@ -64,12 +64,12 @@ uintptr_t sqIOReadItems(void *self, struct o_100de9a0_0 *arg4, uintptr_t arg1, u
             *out_eax = eax;
             *out_ecx = (uintptr_t)arg4;
             *out_edx = edx;
-            t4 = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103bb100));
+            t4 = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
             t5 = (*out_ecx);
             t6 = (*out_edx);
             *out_ecx = t5;
             *out_edx = t6;
-            t7 = sq_debug_printf(-44, (uintptr_t)(&g_103bb218), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb218), arg3);
+            t7 = sq_debug_printf(-44, (uintptr_t)(&g_103bb218), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb218));
             t8 = (*out_ecx);
             t9 = (*out_edx);
             eax = t7;
@@ -80,7 +80,7 @@ uintptr_t sqIOReadItems(void *self, struct o_100de9a0_0 *arg4, uintptr_t arg1, u
     if (g_109f8269 != 0u)
     {
         eax = ((uint32_t)eax & 0xffffff00u) | g_109f8269;
-        (SqNibbleSwap_SwapNibblesXor(arg1, (uint32_t)arg2 * (uint32_t)arg3, eax, edx), 0u);
+        (((uint32_t)SqNibbleSwap_SwapNibblesXor(arg1, (uint32_t)arg2 * (uint32_t)arg3, (uint32_t)eax, edx)), 0u);
     }
     return ebx;
     return eax;

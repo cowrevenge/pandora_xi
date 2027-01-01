@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t acos_fragment(uintptr_t p1, uintptr_t p2, uintptr_t p3, uintptr_t p4, uintptr_t in_ebx, uintptr_t *out_ecx, uintptr_t *out_edx);
+uint32_t acos_fragment(uintptr_t p1, uintptr_t p2, uintptr_t p3, uintptr_t p4, uint32_t in_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t in_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define acos_fragment(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) acos_fragment((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define acos_fragment(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) acos_fragment((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8)))
 #endif

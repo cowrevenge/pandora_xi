@@ -13,29 +13,29 @@ uintptr_t KaListBox_KaListBox_get_entry(struct o_1022a7d0_0 *self, uintptr_t arg
         eax = arg1;
         goto L_1022a7e7;
     }
-    if (((int32_t)arg1) >= ((int32_t)self->a_10[0].f_34))
+    if (((int32_t)arg1) >= ((int32_t)self->f_44))
     {
         eax = arg1;
         goto L_1022a7e7;
     }
-    if ((((uint32_t)arg1 * 8u) + (uint32_t)self->a_10[0].f_10) != 0u)
+    if ((((uint32_t)arg1 * 8u) + (uint32_t)self->f_20) != 0u)
     {
-        eax = ((uint32_t)arg1 * 8u) + (uint32_t)self->a_10[0].f_10;
+        eax = ((uint32_t)arg1 * 8u) + (uint32_t)self->f_20;
         goto L_1022a7ed;
     }
-    eax = ((uint32_t)arg1 * 8u) + (uint32_t)self->a_10[0].f_10;
+    eax = ((uint32_t)arg1 * 8u) + (uint32_t)self->f_20;
 L_1022a7e7:;
     return 0xffffffffu;
 L_1022a7ed:;
-    if ((*((struct o_1003de40_1 **)eax)) != 0)
+    if ((*((struct o_10024a70_8 **)eax)) != 0)
     {
-        eax = (uintptr_t)(*((struct o_1003de40_1 **)eax));
+        eax = (uintptr_t)(*((struct o_10024a70_8 **)eax));
         goto L_1022a7f9;
     }
-    eax = (uintptr_t)(*((struct o_1003de40_1 **)eax));
+    eax = (uintptr_t)(*((struct o_10024a70_8 **)eax));
     return 0xffffffffu;
 L_1022a7f9:;
-    t1 = (KaListBox_get_entry_get_member_helper((struct o_1003de40_v44 *)((struct o_1003de40_1 *)eax), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t1 = (KaListBox_get_entry_get_member_helper((struct o_10057e10_v161 *)((struct o_10024a70_8 *)eax), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     return (uint32_t)((int16_t)t1);
     return eax;
 }

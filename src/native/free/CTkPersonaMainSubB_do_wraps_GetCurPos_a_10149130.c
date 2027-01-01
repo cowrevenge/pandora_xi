@@ -1,38 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10149130.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10149130 */
+#define XI_TYPED
 #include "CTkPersonaMainSubB_do_wraps_GetCurPos_a_10149130.h"
 #include "CTkMenuResource_do_RecvEquipList_10160fb0.h"
 #include "CTkPersonaMainSubB_wraps_GetCurPos_a_10149070.h"
 #include "YkWndItem_get_row_color_101f4b60.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-uint32_t CTkPersonaMainSubB_do_wraps_GetCurPos_a(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkPersonaMainSubB_do_wraps_GetCurPos_a(struct o_101490c0_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx = in_edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    struct o_100bd9f0_v0 *t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = CTkPersonaMainSubB_wraps_GetCurPos_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578408u))), (pnx_sp0_src - 0x8u));
+    t1 = CTkPersonaMainSubB_wraps_GetCurPos_a((struct o_10149070_0 *)g_10578408);
     t2 = (*out_edx);
-    *out_ecx = (XI_GLOBAL(uint32_t, 0x106218fcu));
+    *out_ecx = (uintptr_t)g_106218fc;
     *out_edx = t2;
-    t3 = (XI_GLOBAL(uint32_t, 0x106218fcu));
-    t4 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, (*out_ecx)), t1, edx, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = g_106218fc;
+    t4 = CTkMenuResource_do_RecvEquipList((void *)((struct o_100bd9f0_v0 *)(*out_ecx)), t1, (*out_edx), out_ecx, out_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    if (t4 == 0u)
+    if (t4 == 0)
     {
         eax = t4;
         goto L_10149190;
@@ -40,34 +38,43 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = t4;
     ecx = t5;
     edx = t6;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (3)) == 0u) goto L_10149190;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_ecx)));
-    if (xi_ld32(self + (56)) == 0u)
+    if (((struct o_1003e660_0 *)eax)->f_3 == 0u)
+    {
+        goto L_10149190;
+    }
+    t7 = YkWndList_GetCurPos((struct o_101f7100_0 *)self, reg_eax, (uintptr_t)self, (*out_edx), out_ecx);
+    if (self->f_38 == 0u)
     {
         eax = t7;
         goto L_1014918c;
     }
     eax = t7;
-    edx = xi_ld32(self + (56));
-    if ((int32_t)eax >= (int16_t)xi_ld16(self + (32))) goto L_1014918c;
-    if (eax * 0x54u + edx == 0u)
+    edx = self->f_38;
+    if (((int32_t)eax) >= ((int16_t)self->f_20))
     {
-        eax = eax * 0x15u;
         goto L_1014918c;
     }
-    ecx = eax * 0x54u + edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t8 = (YkWndItem_get_row_color(ecx, 1u, &pnx_callee_eax), pnx_callee_eax);
+    if ((((uint32_t)eax * 0x54u) + ((uint32_t)edx)) == 0u)
+    {
+        eax = (uint32_t)eax * 0x15u;
+        goto L_1014918c;
+    }
+    ecx = ((uint32_t)eax * 0x54u) + ((uint32_t)edx);
+    {
+        pnx_callee_eax = reg_eax;
+        t8 = (YkWndItem_get_row_color((struct o_101f4b60_0 *)((struct o_101490c0_v34 *)ecx), 1u, &pnx_callee_eax), pnx_callee_eax);
+    }
     if (t8 == 0x80404040u)
     {
         eax = t8;
         goto L_10149190;
     }
     eax = t8;
-L_1014918c: ;
-    return (eax & 0xffffff00u) | 1u;
-L_10149190: ;
-    return eax & 0xffffff00u;
-    return eax;
+L_1014918c:;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_10149190:;
+    return (uint32_t)eax & 0xffffff00u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPersonaMainSubB_do_wraps_GetCurPos_a(a0, a1, a2, a3, a4) CTkPersonaMainSubB_do_wraps_GetCurPos_a((struct o_101490c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

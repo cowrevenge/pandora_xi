@@ -4,7 +4,7 @@
 
 void chat_touch_globals_indirect(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)(((((uint64_t)(*(&g_10662e98.f_2f4))) & 0xffffffffu) << 32) | (((uint64_t)((struct o_10663188 *)&g_10662e98.f_2f0)->f_0) & 0xffffffffu));
+    *out_eax = (uint32_t)(((((uint64_t)g_1066318c) & 0xffffffffu) << 32) | (((uint64_t)g_10663188) & 0xffffffffu));
     return;
 }
 

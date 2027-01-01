@@ -1,69 +1,89 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b2dd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b2dd0 */
+#define XI_TYPED
 #include "XiEvent_CodeMESWAIT_100b2dd0.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
-#include "XiSkeletonActor_XiSkeletonActor_SpeakStop_100ce160.h"
 
-void XiEvent_CodeMESWAIT(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: XiSkeletonActor_XiSkeletonActor_SpeakStop */
+#ifdef XI_JUDGE32
+#include "XiSkeletonActor_XiSkeletonActor_SpeakStop_100ce160.h"
+#ifdef XI_STACK
+#define XiSkeletonActor_XiSkeletonActor_SpeakStop(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(XiSkeletonActor_XiSkeletonActor_SpeakStop)((struct XiSkeletonActor *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define XiSkeletonActor_XiSkeletonActor_SpeakStop(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(XiSkeletonActor_XiSkeletonActor_SpeakStop)((struct XiSkeletonActor *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t XiSkeletonActor_XiSkeletonActor_SpeakStop(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define XiSkeletonActor_XiSkeletonActor_SpeakStop(sp, ...) (XiSkeletonActor_XiSkeletonActor_SpeakStop)(__VA_ARGS__)
+#endif
+void XiEvent_CodeMESWAIT(struct o_100b2dd0_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    if ((uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10488208u)) == 0u) goto L_100b2e0b;
-    eax = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10488208u));
-    if (eax == 1u) goto L_100b2e02;
-    eax = eax - 1u;
-    if (eax != 1u) goto L_100b2e93;
-    eax = eax - 1u;
-    XI_GLOBAL(uint8_t, 0x104804c2u) = (uint8_t)(1u);
-;
-    XI_GLOBAL(uint8_t, 0x104808f0u) = (uint8_t)(1u);
-;
-    XI_GLOBAL(uint8_t, 0x10487034u) = (uint8_t)(1u);
-;
-    xi_st8(self + (602), (uint8_t)(1u));
-    return;
-L_100b2e02: ;
-    xi_st8(self + (602), (uint8_t)(1u));
-    return;
-L_100b2e0b: ;
-    t1 = xi_ld32(self + (608));
-    xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 1u)));
-    if (xi_ld16(XI_PTR(unsigned char *, t1) + (356)) != 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if (((uint32_t)((int8_t)g_10488208)) == 0u)
     {
-        eax = (t1 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, t1) + (356));
-        if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u)) != 0u)
+        goto L_100b2e0b;
+    }
+    eax = (uint32_t)((int8_t)g_10488208);
+    if (((uint32_t)eax) == 1u)
+    {
+        goto L_100b2e02;
+    }
+    eax = ((uint32_t)eax) - 1u;
+    if (((uint32_t)eax) != 1u)
+    {
+        goto L_100b2e93;
+    }
+    eax = ((uint32_t)eax) - 1u;
+    g_104804c2 = (uint8_t)1u;
+    g_104808f0 = (uint8_t)1u;
+    g_10487034 = (uint8_t)1u;
+    self->f_25a = (uint8_t)1u;
+    return;
+L_100b2e02:;
+    self->f_25a = (uint8_t)1u;
+    return;
+L_100b2e0b:;
+    t1 = self->f_260;
+    self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 1u));
+    if (((struct o_100b1fa0_v2 *)t1)->f_164 != 0u)
+    {
+        eax = ((uint32_t)t1 & 0xffff0000u) | ((struct o_100b1fa0_v2 *)t1)->f_164;
+        if (g_10480af0.a_0[(uint16_t)((uint32_t)eax)] != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u));
-            xi_st16(XI_PTR(unsigned char *, eax) + (334), (uint16_t)(0u));
-            if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (356)) * 4u))) + (288)) >> 9u & 1u)
+            eax = g_10480af0.a_0[(uint16_t)((uint32_t)eax)];
+            ((struct o_10077cf0_v12 *)eax)->f_14e = (uint16_t)0u;
+            if (((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[((struct o_100b1fa0_v2 *)self->f_260)->f_164])->f_120_4 >> 9u) & 1u)
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (356)) * 4u));
-                edx = xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (356));
-                if (xi_ld32(XI_PTR(unsigned char *, eax) + (160)) != 0u)
+                eax = g_10480af0.a_0[((struct o_100b1fa0_v2 *)self->f_260)->f_164];
+                edx = ((struct o_100b1fa0_v2 *)self->f_260)->f_164;
+                if (((struct o_10077cf0_v12 *)eax)->f_a0 != 0)
                 {
-                    edi = xi_ld32(XI_PTR(unsigned char *, eax) + (160));
+                    edi = ((struct o_10077cf0_v12 *)eax)->f_a0;
                     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                    t2 = CYyObject_IsKindOf(XI_CAST(unsigned char *, edi), 0x10330ebcu, edx, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+                    t2 = CYyObject_IsKindOf((uintptr_t *)edi, (uintptr_t)(&g_10330ebc), edx, &pnx_callee_eax, out_edx);
                     t3 = (*out_edx);
-                    if ((uint8_t)t2 != 0u)
+                    if (((uint8_t)t2) != 0u)
                     {
                         eax = t2;
                         edx = t3;
-                        pnx_esp = pnx_sp0_src - 0x8u;
-                        XiSkeletonActor_XiSkeletonActor_SpeakStop(XI_CAST(struct XiSkeletonActor *, edi), edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+                        ((uint32_t)XiSkeletonActor_XiSkeletonActor_SpeakStop(-12, edi, (*out_edx), &pnx_callee_eax, out_edx));
                     }
                 }
             }
         }
     }
-    xi_st16(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (356), (uint16_t)(0u));
-L_100b2e93: ;
+    ((struct o_100b1fa0_v2 *)self->f_260)->f_164 = (uint16_t)0u;
+L_100b2e93:;
     return;
 }
+
+#undef XiSkeletonActor_XiSkeletonActor_SpeakStop
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeMESWAIT(a0, a1, a2, a3) (XI_SP(a1) XiEvent_CodeMESWAIT((struct o_100b2dd0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

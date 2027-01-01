@@ -11,7 +11,7 @@ uint32_t CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step(uint8_t *arg4, uintpt
     uintptr_t eax;
     uintptr_t t1;
     uint32_t t2;
-    t1 = (item_info_format_imbue_puzzle_line_shared_step(arg1, arg2, (uint8_t *)arg3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    t1 = (item_info_format_imbue_puzzle_line_shared_step(arg1, arg2, (struct o_100feec0_2 *)arg3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if (t1 == 0)
     {
         eax = t1;
@@ -20,7 +20,7 @@ uint32_t CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step(uint8_t *arg4, uintpt
     eax = t1;
     if (arg4 != 0)
     {
-        t2 = ((struct o_1003e640_0 *)eax)->f_1;
+        t2 = ((struct o_100a29f0_v11 *)eax)->f_1;
         *arg4 = (uint8_t)((uint8_t)t2);
         eax = ((uint32_t)eax & 0xffffff00u) | t2;
     }

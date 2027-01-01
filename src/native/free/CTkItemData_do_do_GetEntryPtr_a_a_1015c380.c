@@ -1,69 +1,91 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015c380.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015c380 */
+#define XI_TYPED
 #include "CTkItemData_do_do_GetEntryPtr_a_a_1015c380.h"
-#include "CTkItemData_do_GetEntryPtr_a_1015be00.h"
 
-uint32_t CTkItemData_do_do_GetEntryPtr_a_a(uint32_t arg1, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: CTkItemData_do_GetEntryPtr_a */
+#ifdef XI_JUDGE32
+#include "CTkItemData_do_GetEntryPtr_a_1015be00.h"
+#ifdef XI_STACK
+#define CTkItemData_do_GetEntryPtr_a(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20) (CTkItemData_do_GetEntryPtr_a)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
+#else
+#define CTkItemData_do_GetEntryPtr_a(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20) (CTkItemData_do_GetEntryPtr_a)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
+#endif
+#else
+extern void CTkItemData_do_GetEntryPtr_a(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkItemData_do_GetEntryPtr_a(sp, ...) (CTkItemData_do_GetEntryPtr_a)(__VA_ARGS__)
+#endif
+uintptr_t CTkItemData_do_do_GetEntryPtr_a_a(uintptr_t arg1, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5304), (uint32_t)(arg1 + 0xb0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5308), (uint32_t)(arg1 + 0xb4u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5312), (uint32_t)(arg1 + 0xb8u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5300), (uint32_t)(arg1 + 0xbau));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5364), (uint32_t)(arg1 + 0xbcu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5316), (uint32_t)(arg1 + 0xbeu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5332), (uint32_t)(arg1 + 0xc0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5340), (uint32_t)(arg1 + 0xc4u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5344), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5336), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5348), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5384), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5432), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5436), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5440), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5444), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5448), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5420), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5452), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5508), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5456), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5460), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5464), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5468), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5472), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5476), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5480), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5484), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5488), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5492), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5496), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5500), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5512), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5516), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5520), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5524), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5528), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5532), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5536), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5540), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5428), (uint32_t)(arg1 + 0xcau));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5356), (uint32_t)(arg1 + 0x330u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5352), (uint32_t)(arg1 + 0x334u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5328), (uint32_t)(arg1 + 0xc8u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (5360), (uint32_t)(arg1 + 0x14afu));
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    ((struct o_1015c380_0 *)arg1)->f_14b8 = arg1 + 0xb0u;
+    ((struct o_1015c380_0 *)arg1)->f_14bc = arg1 + 0xb4u;
+    ((struct o_1015c380_0 *)arg1)->f_14c0 = arg1 + 0xb8u;
+    ((struct o_1015c380_0 *)arg1)->f_14b4 = arg1 + 0xbau;
+    ((struct o_1015c380_0 *)arg1)->f_14f4 = arg1 + 0xbcu;
+    ((struct o_1015c380_0 *)arg1)->f_14c4 = arg1 + 0xbeu;
+    ((struct o_1015c380_0 *)arg1)->f_14d4 = arg1 + 0xc0u;
+    ((struct o_1015c380_0 *)arg1)->f_14dc = arg1 + 0xc4u;
+    ((struct o_1015c380_0 *)arg1)->f_14e0 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_14d8 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_14e4 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1508 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1538 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_153c = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1540 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1544 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1548 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_152c = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_154c = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1584 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1550 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1554 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1558 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_155c = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1560 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1564 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1568 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_156c = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1570 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1574 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1578 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_157c = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1588 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_158c = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1590 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1594 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1598 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_159c = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_15a0 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_15a4 = 0u;
+    ((struct o_1015c380_0 *)arg1)->f_1534 = arg1 + 0xcau;
+    ((struct o_1015c380_0 *)arg1)->f_14ec = arg1 + 0x330u;
+    ((struct o_1015c380_0 *)arg1)->f_14e8 = arg1 + 0x334u;
+    ((struct o_1015c380_0 *)arg1)->f_14d0 = arg1 + 0xc8u;
+    ((struct o_1015c380_0 *)arg1)->f_14f0 = arg1 + 0x14afu;
     *out_eax = arg1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkItemData_do_GetEntryPtr_a(0u, arg1, arg1 + 0xccu, 1u, in_cf, in_ebp, in_ebx, in_edi, arg1 + 0x14afu, in_esi, in_zf, in_edi, in_esi, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        reg_ecx = arg1 + 0xccu;
+        t1 = (CTkItemData_do_GetEntryPtr_a(-20, 0x0u, arg1, arg1 + 0xccu, 1u, in_cf, reg_ebp, reg_ebx, reg_edi, arg1 + 0x14afu, reg_esi, in_zf, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    }
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
-    return 0u;
 }
+
+#undef CTkItemData_do_GetEntryPtr_a
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkItemData_do_do_GetEntryPtr_a_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) CTkItemData_do_do_GetEntryPtr_a_a((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

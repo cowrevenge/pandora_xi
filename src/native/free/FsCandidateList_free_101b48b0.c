@@ -6,12 +6,13 @@
 void FsCandidateList_free(struct o_101b48b0_0 *self, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uint32_t *t1;
+    struct o_100013c0_t3 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -30,16 +31,16 @@ void FsCandidateList_free(struct o_101b48b0_0 *self, uintptr_t in_df, uintptr_t 
         else
         {
             ecx = (uintptr_t)self->f_21d0;
-            *out_eax = (uintptr_t)(*((uint32_t **)ecx));
+            *out_eax = (uintptr_t)((struct o_100013c0_v109 *)ecx)->f_0;
             *out_edx = in_edx;
-            t1 = *((uint32_t **)ecx);
-            t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)3u);
+            t1 = ((struct o_100013c0_v109 *)ecx)->f_0;
+            t2 = XI_CALL_AT(-8, (uintptr_t)t1->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100013c0_v109 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)3u);
             t3 = (*out_edx);
             eax = t2;
             edx = t3;
         }
         t4 = self->f_21d8;
-        (XI_AT(-16) operator_delete(t4, out_eax, &pnx_callee_ecx));
+        (XI_AT(-16) operator_delete(t4, &pnx_callee_eax, &reg_ecx));
         t5 = (*out_edx);
         edx = t5;
     }
@@ -51,12 +52,11 @@ void FsCandidateList_free(struct o_101b48b0_0 *self, uintptr_t in_df, uintptr_t 
     ecx = 0x780u;
     while ((uint32_t)ecx)
     {
-        ((struct o_1008a350_v69 *)edi)->f_0_4 = (uint32_t)eax;
+        ((struct o_10078260_v172 *)edi)->f_0_4 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_1008a350_v69 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
-    edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+    ((struct o_10078260_v172 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
     *out_edx = edx;
     return;
 }

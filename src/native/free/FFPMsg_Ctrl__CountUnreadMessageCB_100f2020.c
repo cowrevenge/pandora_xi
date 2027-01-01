@@ -4,32 +4,30 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "FFMsg_MsgOperation_InitCheckMessageOperation_100f3380.h"
 #include "FFMsg_MsgOperation_ctor_100f29e0.h"
-#include "gcFriendSttsFlgMsgSet_100e63b0.h"
-
-/* not converted yet: gcFrinedNumGet */
-#ifdef XI_JUDGE32
-#include "gcFrinedNumGet_100e6b10.h"
-#define gcFrinedNumGet(a0) (gcFrinedNumGet)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void gcFrinedNumGet(uintptr_t *);
-#endif
-/* not converted yet: gcFriendRefGet */
-#ifdef XI_JUDGE32
 #include "gcFriendRefGet_100e6c40.h"
-#define gcFriendRefGet(a0) ((uintptr_t)(uint32_t)(gcFriendRefGet)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t gcFriendRefGet(uintptr_t);
-#endif
+#include "gcFriendSttsFlgMsgSet_100e63b0.h"
+#include "gcFrinedNumGet_100e6b10.h"
+
 uint32_t FFPMsg_Ctrl__CountUnreadMessageCB(uintptr_t arg5, uintptr_t arg1, uintptr_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ebp;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edi = in_edi;
+    uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi = in_esi;
+    uintptr_t esi;
     uintptr_t t1;
     uint32_t t10;
     uintptr_t t11;
@@ -42,7 +40,7 @@ uint32_t FFPMsg_Ctrl__CountUnreadMessageCB(uintptr_t arg5, uintptr_t arg1, uintp
     uint32_t t18;
     uintptr_t t19;
     uint32_t t2;
-    struct o_100f2020_v132 *t20;
+    struct o_100f2020_v136 *t20;
     uint32_t t3;
     uintptr_t t4;
     uint32_t t5;
@@ -77,7 +75,7 @@ L_100f2056:;
     *out_eax = arg1;
     *out_ecx = (uint32_t)ecx;
     *out_edx = in_edx;
-    t1 = (gcFrinedNumGet(out_eax), (*out_eax));
+    t1 = (gcFrinedNumGet(&pnx_callee_eax), pnx_callee_eax);
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (((int16_t)t1) <= 0)
@@ -148,7 +146,7 @@ L_100f206c:;
                             *out_eax = eax;
                             *out_ecx = (uint32_t)ecx;
                             *out_edx = (uint32_t)edx;
-                            t7 = (gcFriendSttsFlgMsgSet((struct o_100e63b0_0 *)esi), 0u);
+                            t7 = gcFriendSttsFlgMsgSet((struct o_100e63b0_0 *)esi);
                             t8 = (uint32_t)(*out_ecx);
                             t9 = (uint32_t)(*out_edx);
                             eax = t7;
@@ -213,7 +211,13 @@ L_100f210b:;
     else
     {
         *out_eax = eax;
-        t13 = (XI_AT(-24) Allocator_Generic(XI_ROOM(0x1060u), out_eax, out_ecx, out_edx));
+        {
+            l_10.f_0 = in_edi;
+            l_c.f_0 = in_esi;
+            pnx_callee_eax = (*out_eax);
+            *out_edx = in_edx;
+            t13 = (XI_AT(-24) Allocator_Generic(XI_ROOM(0x1060u), &pnx_callee_eax, out_ecx, out_edx));
+        }
         t14 = (uint32_t)(*out_edx);
         if (t13 == 0)
         {
@@ -226,7 +230,7 @@ L_100f210b:;
             edx = t14;
             *out_eax = eax;
             *out_edx = (uint32_t)edx;
-            t15 = (FFMsg_MsgOperation_ctor((struct o_100f29e0_0 *)eax), 0u);
+            t15 = FFMsg_MsgOperation_ctor((struct o_100f29e0_0 *)eax);
             t16 = (uint32_t)(*out_ecx);
             t17 = (uint32_t)(*out_edx);
             if (t15 == 0)
@@ -247,11 +251,11 @@ L_100f210b:;
                 }
                 t18 = (((uint32_t)ecx) & 0xffff0000u) | ((struct o_100f2020_1 *)arg1)->f_8;
                 *out_eax = eax;
-                t19 = (XI_AT(-28) FFMsg_MsgOperation_InitCheckMessageOperation((struct o_100f3380_0 *)edi, arg1, t18, edi, esi, out_eax));
+                t19 = (XI_AT(-28) FFMsg_MsgOperation_InitCheckMessageOperation((struct o_100f3380_0 *)edi, arg1, t18, reg_edi, reg_esi, &pnx_callee_eax));
                 t20 = ((struct o_100f2020_1 *)arg1)->f_1c;
                 ((struct o_100f2020_1 *)arg1)->f_18 = (uint16_t)((uint16_t)(((struct o_100f2020_1 *)arg1)->f_18 + 1u));
-                ((struct o_100f2020_v108 *)edi)->f_4 = t20;
-                ((struct o_100f2020_1 *)arg1)->f_1c = (struct o_100f2020_v132 *)edi;
+                ((struct o_100f2020_v102 *)edi)->f_4 = t20;
+                ((struct o_100f2020_1 *)arg1)->f_1c = (struct o_100f2020_v136 *)edi;
                 eax = t19;
                 edx = (uintptr_t)t20;
             }
@@ -269,15 +273,14 @@ L_100f2160:;
     t10 = ((uint32_t)eax & 0xffff0000u) | ((struct o_100f2020_1 *)arg1)->f_8;
     *out_eax = t10;
     *out_edx = in_edx;
-    t11 = (XI_AT(-28) FFMsg_MsgOperation_InitCheckMessageOperation((struct o_100f3380_0 *)((struct o_100f2020_v90 *)ecx), arg1, t10, edi, esi, out_eax));
+    t11 = (XI_AT(-28) FFMsg_MsgOperation_InitCheckMessageOperation((struct o_100f3380_0 *)((struct o_100f2020_v90 *)ecx), arg1, t10, reg_edi, reg_esi, &pnx_callee_eax));
     t12 = (uint32_t)(*out_edx);
     *out_edx = t12;
     return ((uint32_t)t11 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
 }
 
-#undef gcFrinedNumGet
-#undef gcFriendRefGet
+#undef l_10
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FFPMsg_Ctrl__CountUnreadMessageCB(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FFPMsg_Ctrl__CountUnreadMessageCB((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

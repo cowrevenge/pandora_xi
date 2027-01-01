@@ -26,15 +26,20 @@ extern uintptr_t GNString__expand(uint32_t, uintptr_t, uintptr_t, uintptr_t, uin
 extern uintptr_t GNString__copyData(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define GNString__copyData(sp, ...) (GNString__copyData)(__VA_ARGS__)
 #endif
-uintptr_t GNString_assign_substring(struct o_10109340_0 *self, struct o_10001e70_v183 *arg1, uintptr_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_edx)
+uintptr_t GNString_assign_substring(struct o_10109340_0 *self, struct o_10001e70_v187 *arg1, uintptr_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
@@ -42,7 +47,7 @@ uintptr_t GNString_assign_substring(struct o_10109340_0 *self, struct o_10001e70
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_10109340_t3 *t3;
+    struct o_10109000_v5 *t3;
     uintptr_t t4;
     if (self->f_4 == 0)
     {
@@ -51,15 +56,15 @@ uintptr_t GNString_assign_substring(struct o_10109340_0 *self, struct o_10001e70
     else
     {
         eax = (uintptr_t)self->f_4;
-        if (((struct o_10109340_v1 *)eax)->f_2_2 <= 1u)
+        if (((struct o_10109340_v3 *)eax)->f_2_2 <= 1u)
         {
             edx = in_edx;
         }
         else
         {
-            t1 = ((struct o_10109340_v1 *)eax)->a_0_4[1].f_0;
+            t1 = ((struct o_10109340_v3 *)eax)->f_4;
             *out_edx = in_edx;
-            GNString__copyData(-20, (uintptr_t)self, t1, in_df, t1, in_ebx, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+            GNString__copyData(-20, (uintptr_t)self, t1, in_df, t1, reg_ebx, (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx);
             t2 = (*out_edx);
             edx = t2;
         }
@@ -69,7 +74,7 @@ uintptr_t GNString_assign_substring(struct o_10109340_0 *self, struct o_10001e70
         if (((uint16_t)arg2) != 0u)
         {
             *out_edx = edx;
-            t3 = ((struct o_10109340_t3 *)GNString__expand(-20, 0x0u, (uintptr_t)self, arg2, in_af, in_cf, in_df, eax, in_ebp, in_ebx, edi, esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t3 = ((struct o_10109000_v5 *)GNString__expand(-20, 0x0u, (uintptr_t)self, arg2, in_af, in_cf, in_df, reg_eax, reg_ebp, reg_ebx, reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t4 = (*out_edx);
             if (t3 == 0)
             {
@@ -79,11 +84,11 @@ uintptr_t GNString_assign_substring(struct o_10109340_0 *self, struct o_10001e70
             {
                 eax = (uintptr_t)t3;
                 esi = (uintptr_t)arg1;
-                edi = (uintptr_t)((struct o_10109340_t3 *)eax);
+                edi = (uintptr_t)((struct o_10109000_v5 *)eax);
                 ecx = ((uint16_t)arg2) >> 2u;
                 while (ecx)
                 {
-                    *((uint32_t *)edi) = *((uint32_t *)esi);
+                    ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
                     esi = (uint32_t)esi + (in_df ? (-4) : 4u);
                     edi = (uint32_t)edi + (in_df ? (-4) : 4u);
                     ecx--;
@@ -96,18 +101,17 @@ uintptr_t GNString_assign_substring(struct o_10109340_0 *self, struct o_10001e70
                     edi = (uint32_t)edi + (in_df ? (-1) : 1u);
                     ecx--;
                 }
-                ((struct o_10109340_t3 *)eax)->a_0[(uint16_t)arg2] = (uint8_t)0u;
+                ((struct o_10109000_v5 *)eax)->a_0[(uint16_t)arg2] = (uint8_t)0u;
                 edx = (uint16_t)arg2;
             }
         }
     }
     *out_edx = edx;
     return (uintptr_t)self;
-    return eax;
 }
 
 #undef GNString__expand
 #undef GNString__copyData
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_assign_substring(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a13) GNString_assign_substring((struct o_10109340_0 *)(uintptr_t)(a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14))))
+#define GNString_assign_substring(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a13) GNString_assign_substring((struct o_10109340_0 *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14))))

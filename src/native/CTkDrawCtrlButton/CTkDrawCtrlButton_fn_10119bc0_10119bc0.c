@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CTkDrawCtrlButton_fn_10119bc0_10119bc0.h"
 
-uint32_t CTkDrawCtrlButton_fn_10119bc0(struct o_10119bc0_0 *self, struct o_10056160_v51 *arg1, uintptr_t in_eax)
+uint32_t CTkDrawCtrlButton_fn_10119bc0(struct o_10119bc0_0 *self, struct o_100ad950_2 *arg1, uintptr_t in_eax)
 {
     uintptr_t eax;
-    uint32_t edi;
-    uint32_t edx;
+    uintptr_t edi;
+    uintptr_t edx;
     uint32_t esi;
     if (((int16_t)((uintptr_t)self->f_2a)) > ((int32_t)arg1->f_0))
     {
@@ -37,4 +37,4 @@ L_10119bf8:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDrawCtrlButton_fn_10119bc0(a0, a1, a2) CTkDrawCtrlButton_fn_10119bc0((struct o_10119bc0_0 *)(uintptr_t)(a0), (struct o_10056160_v51 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
+#define CTkDrawCtrlButton_fn_10119bc0(a0, a1, a2) CTkDrawCtrlButton_fn_10119bc0((struct o_10119bc0_0 *)(uintptr_t)(a0), (struct o_100ad950_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

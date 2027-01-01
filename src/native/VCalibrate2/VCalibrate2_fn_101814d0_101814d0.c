@@ -1,23 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101814d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101814d0 */
+#define XI_TYPED
 #include "VCalibrate2_fn_101814d0_101814d0.h"
 #include "DbgDrawStrip_10169290.h"
 
-void VCalibrate2_fn_101814d0(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void VCalibrate2_fn_101814d0(struct o_101814d0_0 *param_1, struct x_menu_lnowin *param_2, struct x_menu_lnowin *param_3, uint32_t param_4, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x10377324u));
-*out_edx = (XI_GLOBAL(uint32_t, 0x10377320u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    DbgDrawStrip(XI_CAST(unsigned char *, (param_1 + 376u)), param_2, param_3, param_4, xi_ld32(XI_PTR(unsigned char *, param_1) + (364)), (XI_GLOBAL(uint32_t, 0x10377320u)), (XI_GLOBAL(uint32_t, 0x10377324u)), 0u, 0u, (pnx_esp - 0x1cu), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (364))), (XI_GLOBAL(uint32_t, 0x10377320u)), (XI_GLOBAL(uint32_t, 0x10377324u)), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-      return;
-/* COW_LIFTED END */
+    uint32_t pnx_callee_top = 0u;
+    uint32_t eax;
+    uintptr_t t1;
+    uint32_t t2;
+    t1 = param_1->f_16c;
+    t2 = (XI_AT(-28) DbgDrawStrip((struct o_10169290_0 *)(&param_1->a_170[2]), (struct o_10169290_1 *)param_2, (struct o_1000d950_0 *)param_3, param_4, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, xi_as_f32((uint32_t)t1), xi_as_f32(g_10377320), xi_as_f32((uint32_t)g_10377324), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    eax = t2;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define VCalibrate2_fn_101814d0(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) VCalibrate2_fn_101814d0((struct o_101814d0_0 *)(uintptr_t)(a0), (struct x_menu_lnowin *)(uintptr_t)(a1), (struct x_menu_lnowin *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

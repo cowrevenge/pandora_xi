@@ -4,28 +4,30 @@
 
 void YmSoundElem_GetDataBuffer(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi)
 {
-*out_ecx = 64u;
-*out_eax = 0u;
-*out_edi = 0x10462590u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    uint32_t puVar3;
-    puVar3 = 0x10462590u;
-      for (iVar2 = 0x40; iVar1 = (XI_GLOBAL(uint32_t, 0x104638f8u)), iVar2 != 0; iVar2 = iVar2 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar3) + (0), (uint32_t)(0));
-        puVar3 = puVar3 + 1;
-      }
-      for (; iVar1 != 0; iVar1 = xi_ld32(XI_PTR(unsigned char *, iVar1) + (404))) {
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (480), (uint32_t)(0));
-      }
-      XI_GLOBAL(uint32_t, 0x10463940u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x10463944u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    edi = 0x10462590u;
+    eax = 0u;
+    ecx = 0x40u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+    if ((XI_GLOBAL(uint32_t, 0x104638f8u)) == 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x104638f8u));
+        goto L_1003621b;
+    }
+    eax = (XI_GLOBAL(uint32_t, 0x104638f8u));
+L_1003620b: ;
+    xi_st32(XI_PTR(unsigned char *, eax + 0x1e0u), (uint32_t)(0u));
+    if (xi_ld32(XI_PTR(unsigned char *, eax + 0x194u)) != 0u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, eax + 0x194u));
+        goto L_1003620b;
+    }
+    eax = xi_ld32(XI_PTR(unsigned char *, eax + 0x194u));
+L_1003621b: ;
+    XI_GLOBAL(uint32_t, 0x10463940u) = (uint32_t)(0u);
+    XI_GLOBAL(uint32_t, 0x10463944u) = (uint32_t)(0u);
+    { *out_eax = eax; return; }
 }

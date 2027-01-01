@@ -22,20 +22,18 @@ uintptr_t SqDebug_bit_math_small(uint32_t pnx_entry, uint32_t in_eax, uint32_t i
         default:
             break;
     }
-E_10285850:;
-    if (((struct o_10001cc0_1 *)arg_0x4)->f_18 == 0u)
+    if (((struct o_100013c0_v172 *)arg_0x4)->f_18 == 0u)
     {
         goto L_10285861;
     }
-    eax = ((struct o_10001cc0_1 *)arg_0x4)->f_18;
-    ecx = (uintptr_t)((struct o_10001cc0_1 *)arg_0x4);
+    eax = ((struct o_100013c0_v172 *)arg_0x4)->f_18;
+    ecx = (uintptr_t)((struct o_100013c0_v172 *)arg_0x4);
 E_1028585b:;
     arg_0x4 = ecx;
-    return XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edx);
+    return XI_CALL_AT(0, (uintptr_t)eax, 0x17u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
 L_10285861:;
 E_10285861:;
     return 0u;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -31,8 +31,8 @@ void TexObj_CreateAndUpload(struct o_10039a30_0 *param_1, uintptr_t in_ebp, uint
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
-    param_1->a_0[0].f_3c = 3;
-    if (param_1->a_0[0].f_8 != 0)
+    param_1->f_3c = 3;
+    if (param_1->f_8 != 0)
     {
         *out_eax = (YmResource_YmResource_release_root_ref((*out_eax), &pnx_callee_ecx, out_edx), 0u);
     }

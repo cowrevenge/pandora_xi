@@ -107,16 +107,16 @@ void menu_bluinven_fn_101fdcc0(struct o_101fdcc0_0 *self, uintptr_t in_esi, uint
     {
         eax = t3;
         ebx = t2;
-        t11 = ((uint32_t)((int16_t)((struct o_101ee7b0_v310 *)ebp)->f_22)) - ((uint32_t)((int16_t)((struct o_101ee7b0_v310 *)ebp)->f_20));
-        t12 = ((struct o_101ee7b0_v310 *)ebp)->f_20;
+        t11 = ((uint32_t)((int16_t)((struct o_101ee7b0_v309 *)ebp)->f_22)) - ((uint32_t)((int16_t)((struct o_101ee7b0_v309 *)ebp)->f_20));
+        t12 = ((struct o_101ee7b0_v309 *)ebp)->f_20;
         arg_0x10 = t11;
         *out_edx = (uint32_t)((int16_t)t12);
         d13 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x10))) * ((double)(*(float *)&g_10385128[(int32_t)((uint32_t)ebx)])));
         xi_fpush(pnx_st, pnx_top, d13);
         t14 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
         t15 = (*out_edx);
-        t16 = ((uint32_t)((int16_t)((struct o_101ee7b0_v310 *)ebp)->f_26)) - ((uint32_t)((int16_t)((struct o_101ee7b0_v310 *)ebp)->f_24));
-        t17 = ((struct o_101ee7b0_v310 *)ebp)->f_24;
+        t16 = ((uint32_t)((int16_t)((struct o_101ee7b0_v309 *)ebp)->f_26)) - ((uint32_t)((int16_t)((struct o_101ee7b0_v309 *)ebp)->f_24));
+        t17 = ((struct o_101ee7b0_v309 *)ebp)->f_24;
         arg_0x10 = t16;
         eax = t16;
         ecx = (uint32_t)((int16_t)t17);
@@ -127,16 +127,16 @@ void menu_bluinven_fn_101fdcc0(struct o_101fdcc0_0 *self, uintptr_t in_esi, uint
     else
     {
         ebx = t2;
-        t4 = ((uint32_t)((int16_t)((struct o_101ee7b0_v310 *)ebp)->f_26)) - ((uint32_t)((int16_t)((struct o_101ee7b0_v310 *)ebp)->f_24));
-        t5 = ((struct o_101ee7b0_v310 *)ebp)->f_24;
+        t4 = ((uint32_t)((int16_t)((struct o_101ee7b0_v309 *)ebp)->f_26)) - ((uint32_t)((int16_t)((struct o_101ee7b0_v309 *)ebp)->f_24));
+        t5 = ((struct o_101ee7b0_v309 *)ebp)->f_24;
         arg_0x10 = t4;
         *out_ecx = (uint32_t)((int16_t)t5);
         d6 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x10))) * ((double)(*(float *)&g_10385128[(int32_t)((uint32_t)ebx)])));
         xi_fpush(pnx_st, pnx_top, d6);
         t7 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
         t8 = (uint32_t)(*out_ecx);
-        t9 = ((uint32_t)((int16_t)((struct o_101ee7b0_v310 *)ebp)->f_22)) - ((uint32_t)((int16_t)((struct o_101ee7b0_v310 *)ebp)->f_20));
-        t10 = ((struct o_101ee7b0_v310 *)ebp)->f_20;
+        t9 = ((uint32_t)((int16_t)((struct o_101ee7b0_v309 *)ebp)->f_22)) - ((uint32_t)((int16_t)((struct o_101ee7b0_v309 *)ebp)->f_20));
+        t10 = ((struct o_101ee7b0_v309 *)ebp)->f_20;
         arg_0x10 = t9;
         eax = (uint32_t)((int16_t)t10);
         ecx = t8;

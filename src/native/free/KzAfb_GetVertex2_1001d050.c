@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KzAfb_GetVertex2_1001d050.h"
 
-void KzAfb_GetVertex2(struct o_1001d050_0 *self, struct o_1001d000_1 *arg2, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t KzAfb_GetVertex2(struct o_1001d050_0 *self, struct o_1001d000_1 *arg2, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d4;
     double d6;
@@ -27,7 +27,7 @@ void KzAfb_GetVertex2(struct o_1001d050_0 *self, struct o_1001d000_1 *arg2, uint
     d8 = xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) * ((double)self->f_c));
     arg2->f_c = 0x3f800000u;
     arg2->f_8 = (float)((float)d8);
-    return;
+    return t7;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

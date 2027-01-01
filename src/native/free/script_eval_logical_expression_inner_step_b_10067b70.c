@@ -6,82 +6,77 @@
 uint32_t script_eval_logical_expression_inner_step_b(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t ebx, uint32_t edi, uint32_t esi, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x400u;
-const unsigned char *buf = pnx_sp0 + (-1024);
-    uint32_t src = xi_ld32(self + (4));
-    uint32_t dst = (uint32_t)(uintptr_t)(buf);
-    uint32_t len1 = 0u;
+    uint32_t reg_eax = 0u;
+    uint32_t reg_edx = 0u;
+    unsigned af;
+    unsigned cf;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t v_edi;
+    uint32_t edx;
+    uint32_t v_esi;
+    unsigned of;
+    unsigned pf;
+    unsigned sf;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    unsigned zf;
 
-    for (;;) {
-        const uint32_t c = xi_ld8(XI_PTR(unsigned char *, src) + (0));
-        xi_st8(XI_PTR(unsigned char *, dst) + (0), (uint8_t)(c));
-        ++src;
-        ++dst;
-        ++len1;
-        if (c == 0u) {
-            break;
-        }
+    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+    ecx = (uint32_t)(uintptr_t)(self);
+    edx = pnx_sp0_src - 0x400u - xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+L_10067b82: ;
+    t1 = xi_ld8(XI_PTR(unsigned char *, eax));
+    xi_st8(XI_PTR(unsigned char *, eax + edx), (uint8_t)((uint8_t)t1));
+    if ((uint8_t)t1 != 0u)
+    {
+        eax = eax + 1u;
+        ecx = (ecx & 0xffffff00u) | t1;
+        goto L_10067b82;
     }
-
-    /*
-       repne scasb al, byte ptr es:[edi] with ecx = -1 and al = 0.
-       This computes the length of the string at [arg1 + 4], including its
-       terminating NUL byte.
-    */
-    const uint32_t src2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    uint32_t ecx = 0xFFFFFFFFu;
-    uint32_t p = src2;
-
-    while (ecx != 0u) {
-        const uint32_t c = xi_ld8(XI_PTR(unsigned char *, p) + (0));
-        ++p;
-        --ecx;
-        if (c == 0u) {
-            break;
-        }
-    }
-
-    const uint32_t len2 = ~ecx;
-
-    /*
-       The original then scans the copied buffer for its NUL byte.  Since the
-       first loop copied exactly len1 bytes including the NUL, the append
-       destination is buf + len1 - 1.
-    */
-    uint32_t dst2 = (uint32_t)(uintptr_t)(buf) + len1 - 1u;
-    uint32_t src3 = src2;
-
-    /* rep movsd dword ptr es:[edi], dword ptr [esi] */
-    uint32_t n = len2 >> 2;
-    while (n != 0u) {
-        xi_st32(XI_PTR(unsigned char *, dst2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, src3) + (0))));
-        dst2 += 4u;
-        src3 += 4u;
-        --n;
-    }
-
-    /* rep movsb byte ptr es:[edi], byte ptr [esi] */
-    n = len2 & 3u;
-    while (n != 0u) {
-        xi_st8(XI_PTR(unsigned char *, dst2) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, src3) + (0))));
-        ++dst2;
-        ++src3;
-        --n;
-    }
-
-    /*
-       Save callee-saved registers around the call.  The original pushed
-       ebx/esi/edi before the call and popped them afterward, so they must be
-       unchanged on return.
-    */
-
-    script_eval_logical_expression_inner_step_a_shared_step(XI_CAST(unsigned char *, arg0), (uint32_t)(uintptr_t)(buf), 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x414u));
-
-    *out_ebx = saved_ebx;
-    *out_esi = saved_esi;
-    *out_edi = saved_edi;
-    *out_ebp = saved_ebp;
-
-    return arg0;
-    return 0u;
+    ecx = (ecx & 0xffffff00u) | t1;
+    xi_st32(pnx_sp0 + (-1028), (uint32_t)(ebx));
+    xi_st32(pnx_sp0 + (-1032), (uint32_t)(esi));
+    xi_st32(pnx_sp0 + (-1036), (uint32_t)(edi));
+    t2 = xi_ld32(XI_PTR(unsigned char *, arg1 + 4u));
+    v_edi = t2;
+    eax = 0u;
+    ecx = 0xffffffffu;
+    cf = 0u;
+    pf = PARITY(0u);
+    af = 0u;
+    zf = 1u;
+    sf = 0u;
+    of = 0u;
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, v_edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } v_edi += (0u ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    t3 = v_edi - ~ecx;
+    t4 = ecx;
+    v_edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-1024));
+    ecx = 0xffffffffu;
+    cf = 0u;
+    pf = PARITY(0xffu);
+    af = 0u;
+    zf = 0u;
+    sf = 1u;
+    of = 0u;
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, v_edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } v_edi += (0u ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    t5 = v_edi;
+    v_esi = t3;
+    v_edi = t5 - 1u;
+    ecx = ~t4 >> 2u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, v_edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, v_esi)))); v_esi += (0u ? (uint32_t)-4 : 4u); v_edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+    ecx = ~t4 & 3u;
+    while (ecx) { xi_st8(XI_PTR(unsigned char *, v_edi), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, v_esi)))); v_esi += (0u ? (uint32_t)-1 : 1u); v_edi += (0u ? (uint32_t)-1 : 1u); ecx--; }
+    xi_st32(pnx_sp0 + (-1040), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1024))));
+    t6 = arg0;
+    script_eval_logical_expression_inner_step_a_shared_step(XI_CAST(unsigned char *, t6), (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), 0u, reg_eax, (*out_edi), reg_edx, (*out_esi), (pnx_sp0_src - 0x414u));
+    v_esi = t6;
+    *out_ebx = xi_ld32(pnx_sp0 + (-1028));
+    *out_esi = xi_ld32(pnx_sp0 + (-1032));
+    *out_edi = xi_ld32(pnx_sp0 + (-1036));
+    return v_esi;
 }

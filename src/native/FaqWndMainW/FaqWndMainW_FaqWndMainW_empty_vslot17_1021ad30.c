@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FaqWndMainW_FaqWndMainW_empty_vslot17_1021ad30.h"
 
-void FaqWndMainW_FaqWndMainW_empty_vslot17(void)
+uint32_t FaqWndMainW_FaqWndMainW_empty_vslot17(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

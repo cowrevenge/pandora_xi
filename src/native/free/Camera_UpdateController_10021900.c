@@ -24,26 +24,28 @@ extern uintptr_t Camera_SetTargetIfMoved(uintptr_t, uintptr_t, uintptr_t, uintpt
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uint32_t Camera_UpdateController(uint32_t pnx_entry, uintptr_t self, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t Camera_UpdateController(uint32_t pnx_entry, uintptr_t self, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(float *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uint32_t l_14;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
     uintptr_t l_10;
-    float l_c;
-    float l_8;
-    float l_4;
+    struct o_10014390_v713 l_c;
+    struct o_10014390_v713 l_8;
+    struct o_10014390_v713 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_edi = 0u;
     double d10;
     double d11;
     double d16;
@@ -97,10 +99,10 @@ uint32_t Camera_UpdateController(uint32_t pnx_entry, uintptr_t self, uintptr_t i
             eax = (*out_eax);
             self = (*out_ecx);
             in_edx = (uint32_t)(*out_edx);
-            in_esi = l_18;
-            in_ebx = l_14;
-            *out_ebx = l_14;
-            *out_esi = l_18;
+            in_esi = l_18.f_0;
+            in_ebx = l_14.f_0;
+            *out_ebx = l_14.f_0;
+            *out_esi = l_18.f_0;
             goto E_10021911;
         case 2:
             eax = (*out_eax);
@@ -113,16 +115,16 @@ uint32_t Camera_UpdateController(uint32_t pnx_entry, uintptr_t self, uintptr_t i
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            loc_18 = l_18;
-            loc_14 = l_14;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
             goto E_1002193f;
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            loc_18 = l_18;
-            loc_14 = l_14;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
             goto E_10021947;
         case 5:
             eax = (*out_eax);
@@ -135,24 +137,24 @@ uint32_t Camera_UpdateController(uint32_t pnx_entry, uintptr_t self, uintptr_t i
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            loc_18 = l_18;
-            loc_14 = l_14;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
             goto E_10021977;
         case 7:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            loc_18 = l_18;
-            loc_14 = l_14;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
             goto E_1002197f;
         case 8:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            loc_18 = l_18;
-            loc_14 = l_14;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
             goto E_1002198e;
         case 9:
             eax = (*out_eax);
@@ -329,9 +331,8 @@ uint32_t Camera_UpdateController(uint32_t pnx_entry, uintptr_t self, uintptr_t i
         default:
             break;
     }
-E_10021900:;
-    l_14 = in_ebx;
-    l_18 = in_esi;
+    l_14.f_0 = in_ebx;
+    l_18.f_0 = in_esi;
     t1 = ((struct o_10021900_1 *)self)->f_88;
     if (((uint8_t)t1) == 0u)
     {
@@ -345,15 +346,18 @@ E_10021900:;
     {
     E_10021911:;
         d2 = (double)((float)((double)((struct o_10021900_1 *)self)->f_8c));
-        l_c = (float)((float)d2);
+        l_c.f_0 = (float)((float)d2);
         d3 = (double)((float)((double)((struct o_10021900_1 *)self)->f_90));
-        l_8 = (float)((float)d3);
+        l_8.f_0 = (float)((float)d3);
         d4 = (double)((float)((double)((struct o_10021900_1 *)self)->f_94));
-        l_4 = (float)((float)d4);
-        l_1c = (uintptr_t)(&l_c);
+        l_4.f_0 = (float)((float)d4);
+        l_1c.f_0 = (uintptr_t)(&l_c);
         *out_eax = (uintptr_t)(&l_c);
         *out_edx = in_edx;
-        t5 = (Camera_SetPosition(self, (uintptr_t)(&l_c), out_eax, out_ecx, out_edx), (*out_eax));
+        {
+            pnx_callee_eax = (*out_eax);
+            t5 = (Camera_SetPosition(self, (uintptr_t)(&l_c), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        }
         t6 = (*out_ecx);
         t7 = (*out_edx);
         eax = t5;
@@ -361,8 +365,8 @@ E_10021900:;
         edx = t7;
     E_10021939:;
         ((struct o_10021900_1 *)self)->f_88 = (uint8_t)0u;
-        loc_14 = l_14;
-        loc_18 = l_18;
+        loc_14 = l_14.f_0;
+        loc_18 = l_18.f_0;
     }
 E_1002193f:;
     t8 = ((struct o_10021900_1 *)self)->f_89;
@@ -370,15 +374,15 @@ E_1002193f:;
     {
     E_10021947:;
         d9 = (double)((float)((double)((struct o_10021900_1 *)self)->f_98));
-        l_c = (float)((float)d9);
+        l_c.f_0 = (float)((float)d9);
         d10 = (double)((float)((double)((struct o_10021900_1 *)self)->f_9c));
-        l_8 = (float)((float)d10);
-        l_1c = (uintptr_t)(&l_c);
+        l_8.f_0 = (float)((float)d10);
+        l_1c.f_0 = (uintptr_t)(&l_c);
         d11 = (double)((float)((double)((struct o_10021900_1 *)self)->f_a0));
-        l_4 = (float)((float)d11);
+        l_4.f_0 = (float)((float)d11);
         *out_eax = eax;
         *out_edx = edx;
-        t12 = Camera_SetTargetIfMoved(-32, self, (uintptr_t)(&l_c), 0u, 0u, 0u, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx);
+        t12 = Camera_SetTargetIfMoved(-32, self, (uintptr_t)(&l_c), reg_edi, (*out_esi), in_fswx, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx, out_edx);
         t13 = (*out_ecx);
         t14 = (*out_edx);
         eax = t12;
@@ -386,8 +390,8 @@ E_1002193f:;
         edx = t14;
     E_10021971:;
         ((struct o_10021900_1 *)self)->f_89 = (uint8_t)0u;
-        loc_14 = l_14;
-        loc_18 = l_18;
+        loc_14 = l_14.f_0;
+        loc_18 = l_18.f_0;
     }
 E_10021977:;
     t15 = ((struct o_10021900_1 *)self)->f_8a;
@@ -397,13 +401,13 @@ E_10021977:;
         d16 = (double)((struct o_10021900_1 *)self)->f_a4;
         ((struct o_10021900_1 *)self)->f_5c = (float)((float)d16);
         ((struct o_10021900_1 *)self)->f_8a = (uint8_t)0u;
-        loc_14 = l_14;
-        loc_18 = l_18;
+        loc_14 = l_14.f_0;
+        loc_18 = l_18.f_0;
     }
 E_1002198e:;
     *out_ecx = ecx;
     *out_edx = edx;
-    t17 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
+    t17 = CTkInputCtrl_fn_10014cf0(eax, in_fswx, pnx_st, pnx_top, pnx_fcw);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     d20 = xi_fpop(pnx_st, pnx_top);
@@ -414,17 +418,17 @@ E_1002198e:;
 E_10021993:;
     if (!(x0 < ((double)g_1032a40c)))
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a40c, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a40c, (*pnx_top), 0u, (uint32_t)in_fswx));
     E_100219a7:;
         x0 = (double)g_1032a40c;
     }
     else
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a40c, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a40c, (*pnx_top), 0u, (uint32_t)in_fswx));
     E_100219a0:;
         *out_ecx = ecx;
         *out_edx = edx;
-        t21 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
+        t21 = CTkInputCtrl_fn_10014cf0(eax, in_fswx, pnx_st, pnx_top, pnx_fcw);
         t22 = (*out_ecx);
         t23 = (*out_edx);
         d24 = xi_fpop(pnx_st, pnx_top);
@@ -450,51 +454,51 @@ E_100219b2:;
     if (d28 != ((double)g_103295d8))
     {
         loc_10 = eax;
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d28, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d28, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
         goto L_100219dd;
     }
     loc_10 = eax;
-    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d28, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d28, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
 E_100219c6:;
     d29 = (double)((struct o_10021900_1 *)self)->f_80;
     if (d29 == ((double)g_103295d8))
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d29, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d29, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
         goto L_10021ad6;
     }
-    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d29, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d29, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
 L_100219dd:;
 E_100219dd:;
     d30 = (double)((struct o_10021900_1 *)self)->f_7c;
-    if ((xi_fsw(d30, (double)g_103295d8, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d30, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(d30, (double)g_103295d8, (*pnx_top), 1u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d30, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx) & 0x4100u;
         x0 = xi_fr(pnx_fcw, ((double)((int32_t)loc_10)) * ((double)((struct o_10021900_1 *)self)->f_80));
         goto L_10021a12;
     }
-    eax = xi_fsw(d30, (double)g_103295d8, (*pnx_top), 1u, in_fswx) & 0x4100u;
+    eax = xi_fsw(d30, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx) & 0x4100u;
     x0 = xi_fr(pnx_fcw, ((double)((int32_t)loc_10)) * ((double)((struct o_10021900_1 *)self)->f_80));
 E_100219f9:;
     d31 = xi_fr(pnx_fcw, ((double)((struct o_10021900_1 *)self)->f_7c) - x0);
     ((struct o_10021900_1 *)self)->f_7c = (float)((float)d31);
     if (!(d31 < ((double)g_103295d8)))
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d31, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d31, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
         goto L_10021ad6;
     }
-    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d31, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d31, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx));
 E_10021a10:;
 L_10021a2b:;
 E_10021a2b:;
     d33 = (double)((struct o_10021900_1 *)self)->f_7c;
     if (!(d33 < ((double)g_103295d8)))
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d33, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d33, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx));
         x0 = (double)((struct o_10021900_1 *)self)->f_7c;
     }
     else
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d33, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d33, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx));
         x0 = (double)((struct o_10021900_1 *)self)->f_7c;
     E_10021a3e:;
         x0 = -x0;
@@ -502,20 +506,20 @@ E_10021a2b:;
 E_10021a40:;
     if (!(x0 < ((double)g_1032a1a8)))
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a1a8, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a1a8, (*pnx_top), 0u, (uint32_t)in_fswx));
         goto L_10021a86;
     }
-    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a1a8, (*pnx_top), 0u, in_fswx));
+    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a1a8, (*pnx_top), 0u, (uint32_t)in_fswx));
 E_10021a4d:;
     d34 = (double)((struct o_10021900_1 *)self)->f_80;
     if (!(d34 < ((double)g_103295d8)))
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d34, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d34, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx));
         x0 = (double)((struct o_10021900_1 *)self)->f_80;
     }
     else
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d34, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d34, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx));
         x0 = (double)((struct o_10021900_1 *)self)->f_80;
     E_10021a66:;
         x0 = -x0;
@@ -523,26 +527,26 @@ E_10021a4d:;
 E_10021a68:;
     if (!(x0 < ((double)g_1032a1a8)))
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a1a8, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a1a8, (*pnx_top), 0u, (uint32_t)in_fswx));
         goto L_10021a86;
     }
-    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a1a8, (*pnx_top), 0u, in_fswx));
+    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032a1a8, (*pnx_top), 0u, (uint32_t)in_fswx));
 E_10021a75:;
     *(uint32_t *)&((struct o_10021900_1 *)self)->f_80 = 0u;
     *(uint32_t *)&((struct o_10021900_1 *)self)->f_7c = 0u;
-    *out_ebx = l_14;
-    *out_esi = l_18;
+    *out_ebx = l_14.f_0;
+    *out_esi = l_18.f_0;
     return (uint32_t)eax & 0xffffff00u;
 L_10021a12:;
 E_10021a12:;
     d32 = xi_fr(pnx_fcw, x0 + ((double)((struct o_10021900_1 *)self)->f_7c));
     ((struct o_10021900_1 *)self)->f_7c = (float)((float)d32);
-    if ((xi_fsw(d32, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d32, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(d32, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d32, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
         goto L_10021ad6;
     }
-    eax = xi_fsw(d32, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x4100u;
+    eax = xi_fsw(d32, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
     goto L_10021a2b;
 L_10021a86:;
 E_10021a86:;
@@ -553,20 +557,20 @@ E_10021a86:;
     ((struct o_10021900_1 *)self)->f_80 = (float)((float)d36);
     if (!(d36 < d37))
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d36, d37, (*pnx_top), 1u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d36, d37, (*pnx_top), 1u, (uint32_t)in_fswx));
         x0 = d36;
     E_10021ab5:;
     }
     else
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d36, d37, (*pnx_top), 1u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d36, d37, (*pnx_top), 1u, (uint32_t)in_fswx));
         x0 = d36;
     E_10021aab:;
         ((struct o_10021900_1 *)self)->f_80 = (float)((float)(-x0));
     }
 E_10021ab7:;
-    l_1c = 0x41200000u;
-    t38 = (XI_AT(-32) Rand_SignedUniformTimes(0x41200000u, 0u, 0x41200000u, pnx_st, pnx_top, 0u, out_edx));
+    l_1c.f_0 = 0x41200000u;
+    t38 = (XI_AT(-32) Rand_SignedUniformTimes(eax, in_fswx, xi_as_f32(0x41200000u), pnx_st, pnx_top, pnx_fcw, out_edx));
     d39 = xi_fpop(pnx_st, pnx_top);
     eax = t38;
     x0 = d39;
@@ -575,10 +579,9 @@ E_10021ac1:;
     ((struct o_10021900_1 *)self)->f_84 = (float)((float)d40);
 L_10021ad6:;
 E_10021ad6:;
-    *out_ebx = l_14;
-    *out_esi = l_18;
+    *out_ebx = l_14.f_0;
+    *out_esi = l_18.f_0;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
 }
 
 #undef Camera_SetTargetIfMoved
@@ -592,4 +595,4 @@ E_10021ad6:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Camera_UpdateController(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a8) Camera_UpdateController(((a0) == 0x10021911u ? 1u : (a0) == 0x10021939u ? 2u : (a0) == 0x1002193fu ? 3u : (a0) == 0x10021947u ? 4u : (a0) == 0x10021971u ? 5u : (a0) == 0x10021977u ? 6u : (a0) == 0x1002197fu ? 7u : (a0) == 0x1002198eu ? 8u : (a0) == 0x10021993u ? 9u : (a0) == 0x100219a0u ? 10u : (a0) == 0x100219a5u ? 11u : (a0) == 0x100219a7u ? 12u : (a0) == 0x100219adu ? 13u : (a0) == 0x100219b2u ? 14u : (a0) == 0x100219c6u ? 15u : (a0) == 0x100219ddu ? 16u : (a0) == 0x100219f9u ? 17u : (a0) == 0x10021a10u ? 18u : (a0) == 0x10021a12u ? 19u : (a0) == 0x10021a2bu ? 20u : (a0) == 0x10021a3eu ? 21u : (a0) == 0x10021a40u ? 22u : (a0) == 0x10021a4du ? 23u : (a0) == 0x10021a66u ? 24u : (a0) == 0x10021a68u ? 25u : (a0) == 0x10021a75u ? 26u : (a0) == 0x10021a86u ? 27u : (a0) == 0x10021aabu ? 28u : (a0) == 0x10021ab5u ? 29u : (a0) == 0x10021ab7u ? 30u : (a0) == 0x10021ac1u ? 31u : (a0) == 0x10021ad6u ? 32u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))
+#define Camera_UpdateController(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a8) Camera_UpdateController(((a0) == 0x10021911u ? 1u : (a0) == 0x10021939u ? 2u : (a0) == 0x1002193fu ? 3u : (a0) == 0x10021947u ? 4u : (a0) == 0x10021971u ? 5u : (a0) == 0x10021977u ? 6u : (a0) == 0x1002197fu ? 7u : (a0) == 0x1002198eu ? 8u : (a0) == 0x10021993u ? 9u : (a0) == 0x100219a0u ? 10u : (a0) == 0x100219a5u ? 11u : (a0) == 0x100219a7u ? 12u : (a0) == 0x100219adu ? 13u : (a0) == 0x100219b2u ? 14u : (a0) == 0x100219c6u ? 15u : (a0) == 0x100219ddu ? 16u : (a0) == 0x100219f9u ? 17u : (a0) == 0x10021a10u ? 18u : (a0) == 0x10021a12u ? 19u : (a0) == 0x10021a2bu ? 20u : (a0) == 0x10021a3eu ? 21u : (a0) == 0x10021a40u ? 22u : (a0) == 0x10021a4du ? 23u : (a0) == 0x10021a66u ? 24u : (a0) == 0x10021a68u ? 25u : (a0) == 0x10021a75u ? 26u : (a0) == 0x10021a86u ? 27u : (a0) == 0x10021aabu ? 28u : (a0) == 0x10021ab5u ? 29u : (a0) == 0x10021ab7u ? 30u : (a0) == 0x10021ac1u ? 31u : (a0) == 0x10021ad6u ? 32u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

@@ -7,7 +7,7 @@ uint32_t OnDeleteTarget__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript
     XI_ENTER
     uintptr_t eax;
     uint32_t edx;
-    struct o_10001cc0_1 *t1;
+    struct o_100013c0_v172 *t1;
     uintptr_t t2;
     uint32_t t3;
     switch (pnx_entry)
@@ -33,11 +33,10 @@ E_10060ef0:;
     else
     {
     E_10060ef7:;
-        *out_eax = (uintptr_t)((struct o_10001cc0_1 **)self)[-13];
+        *out_eax = (uintptr_t)((struct o_100013c0_v172 **)self)[-13];
         *out_edx = in_edx;
-        t1 = ((struct o_10001cc0_1 **)self)[-13];
-        XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(self - 0x34u), (uintptr_t)1u);
-        t2 = (uint32_t)(*out_eax);
+        t1 = ((struct o_100013c0_v172 **)self)[-13];
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(self - 0x34u), (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         eax = t2;
         edx = t3;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_fep_OnDestroyPrimitive(void);
+uint32_t menu_fep_OnDestroyPrimitive(uint32_t in_eax);

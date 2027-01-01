@@ -3,14 +3,17 @@
 #include "SqsSeVolumeDirect_10038470.h"
 #include "SqsSeVolumeDirect_send_command_10246340.h"
 
-uintptr_t SqsSeVolumeDirect(uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_eax, uintptr_t *out_eax)
+uintptr_t SqsSeVolumeDirect(uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t *out_eax)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = 0u;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_edx = 0u;
+    uint32_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t t1;
+    uint32_t t1;
     if (((int32_t)arg1) < 0)
     {
         eax = in_eax;
@@ -36,7 +39,10 @@ uintptr_t SqsSeVolumeDirect(uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint3
         {
             ecx = (uintptr_t)g_1046393c;
             *out_eax = eax;
-            t1 = ((XI_AT(-20) SqsSeVolumeDirect_send_command((struct o_10035fb0_v13 *)arg1, eax, arg3, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), (*out_eax));
+            {
+                pnx_callee_eax = (*out_eax);
+                t1 = (SqsSeVolumeDirect_send_command((struct o_10038330_v30 *)arg1, eax, arg3, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx), (uint32_t)pnx_callee_eax);
+            }
             eax = t1;
         }
     }
@@ -44,4 +50,4 @@ uintptr_t SqsSeVolumeDirect(uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint3
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsSeVolumeDirect(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) SqsSeVolumeDirect((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))))
+#define SqsSeVolumeDirect(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)SqsSeVolumeDirect((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008e870 */
 #define XI_TYPED
 #include "XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_1008e870.h"
-
-/* not converted yet: XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step */
-#ifdef XI_JUDGE32
 #include "XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step_100936c0.h"
-#ifdef XI_STACK
-#define XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step(sp, a0, a1, a2, a4, a5) (XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step(sp, a0, a1, a2, a4, a5) (XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step(sp, ...) (XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step)(__VA_ARGS__)
-#endif
+
 /* not converted yet: CTkItemData_GetItemDataMenber */
 #ifdef XI_JUDGE32
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
@@ -32,43 +21,47 @@ uintptr_t XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber(struct o_1008e870_0 
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax = 0u;
-    uintptr_t edx = in_edx;
-    struct o_1008e870_v22 *t1;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    struct o_1008e870_v25 *t1;
     uintptr_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    if (((self->f_120_1 >> 8u) & 2u) != 0u)
+    uintptr_t t3;
+    uintptr_t t4;
+    if ((((uint32_t)self->f_120 >> 8u) & 2u) != 0u)
     {
-        eax = self->f_120_1;
-        if (((int8_t)((uintptr_t)self->f_12c_1)) < 0)
+        eax = self->f_120;
+        if (((int8_t)self->f_12c_1) < 0)
         {
             eax = ((uint32_t)eax & 0xffffff00u) | self->f_12c_1;
             if (((uint16_t)(self->f_210 + 0x7000u)) != 0u)
             {
-                eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)(self->f_210 + 0x7000u));
+                eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)(self->f_210 + 0x7000u));
                 *out_edx = in_edx;
-                t1 = ((struct o_1008e870_v22 *)CTkItemData_GetItemDataMenber(-12, 0x0u, (uintptr_t)g_10621808, (uint16_t)eax, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                t1 = ((struct o_1008e870_v25 *)CTkItemData_GetItemDataMenber(-12, 0x0u, (uintptr_t)g_10621808, (uint16_t)((uint32_t)eax), reg_eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebp, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t2 = (*out_edx);
                 if (t1 != 0)
                 {
                     eax = (uintptr_t)t1;
                     edx = t2;
-                    t3 = ((struct o_1008e870_v22 *)eax)->f_1538;
-                    (XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step(-12, (uintptr_t)self, t3, t3, &pnx_callee_eax, &pnx_callee_ecx), (uint32_t)pnx_callee_eax);
-                    t4 = (self->f_12c_1 & 0xffffff00u) | (self->f_12c_1 & 0x7fu);
-                    self->f_12c_1 = t4;
+                    t3 = ((struct o_1008e870_v25 *)eax)->f_1538;
+                    ((XI_AT(-12) XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step((uintptr_t)self, (struct o_10001e70_v187 *)t3, t3, &pnx_callee_eax, &reg_ecx)), (uint32_t)pnx_callee_eax);
+                    t4 = ((uint32_t)self->f_12c_4 & 0xffffff00u) | ((uint32_t)self->f_12c_4 & 0x7fu);
+                    self->f_12c_4 = t4;
                 }
             }
         }
     }
-    return eax;
+    return reg_eax;
 }
 
-#undef XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step
 #undef CTkItemData_GetItemDataMenber
 
 /* the judge's shim includes this file and calls it with 32-bit words */

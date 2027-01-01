@@ -15,28 +15,28 @@ uintptr_t SetSiz(struct o_10161b10_0 *self, uint32_t arg1, uint32_t in_edx, uint
         goto L_10161e6a;
     }
     t1 = g_1062193c;
-    t2 = ((struct o_1012e030_v23 *)g_1062193c)->f_52;
-    self->f_52_2 = (uint16_t)((uint16_t)t2);
+    t2 = ((struct o_1012bd10_v218 *)g_1062193c)->f_52;
+    self->f_52 = (uint16_t)((uint16_t)t2);
     *out_edx = (in_edx & 0xffff0000u) | t2;
     return t1;
 L_10161e6a:;
-    q3 = (int64_t)cow_muls(0x51eb851fu, ((uint32_t)((int16_t)(((uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4) - 0x200u))) * ((uint32_t)((int16_t)arg1)));
+    q3 = (int64_t)cow_muls(0x51eb851fu, ((uint32_t)((int16_t)(((uint32_t)((struct o_106218b8 *)&g_10621838.a_7c[1])->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.a_7c[0])->f_0_4) - 0x200u))) * ((uint32_t)((int16_t)arg1)));
     t4 = (uint32_t)(((int32_t)cow_qhi(q3)) >> 5u);
-    if (((int16_t)((t4 + (t4 >> 0x1fu)) + 0x160u)) <= ((int32_t)(((uint32_t)((int16_t)((uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4))) - 0xa0u)))
+    if (((int16_t)((t4 + (t4 >> 0x1fu)) + 0x160u)) <= ((int32_t)(((uint32_t)((int16_t)((uint32_t)((struct o_106218b8 *)&g_10621838.a_7c[1])->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.a_7c[0])->f_0_4))) - 0xa0u)))
     {
-        eax = (uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4;
+        eax = (uint32_t)((struct o_106218b8 *)&g_10621838.a_7c[1])->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.a_7c[0])->f_0_4;
         edx = (t4 + (t4 >> 0x1fu)) + 0x160u;
     }
     else
     {
-        eax = (uint32_t)((struct o_106218b8 *)&g_10621838.f_80)->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.f_7c)->f_0_4;
+        eax = (uint32_t)((struct o_106218b8 *)&g_10621838.a_7c[1])->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.a_7c[0])->f_0_4;
         edx = eax - 0xa0u;
     }
     if (((int16_t)edx) < 352)
     {
         edx = 0x160u;
     }
-    self->f_52_2 = (uint16_t)((uint16_t)edx);
+    self->f_52 = (uint16_t)((uint16_t)edx);
     *out_edx = edx;
     return eax;
 }

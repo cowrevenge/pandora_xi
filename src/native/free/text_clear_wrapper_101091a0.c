@@ -5,12 +5,20 @@
 
 void text_clear_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
 
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332e30u));
-      (GNString_set__rec_const(XI_CAST(uint32_t *, param_1)), 0u);
-      *out_eax = (uint32_t)((*out_ecx)); return;
-/* COW_LIFTED END */
+    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x10332e30u));
+    *out_edx = in_edx;
+    GNString_set__rec_const(XI_CAST(uint32_t *, param_1), (*out_eax));
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
+    ecx = t1;
+    edx = t2;
+    *out_edx = edx;
+    { *out_eax = ecx; return; }
 }

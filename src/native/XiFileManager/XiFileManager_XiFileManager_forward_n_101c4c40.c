@@ -14,15 +14,14 @@
 extern uintptr_t XiFileImpl_XiFileImpl_step_state_machine(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define XiFileImpl_XiFileImpl_step_state_machine(sp, ...) (XiFileImpl_XiFileImpl_step_state_machine)(__VA_ARGS__)
 #endif
-uint32_t XiFileManager_XiFileManager_forward_n(struct o_101c4a00_0 *self, uint32_t in_eax, struct o_101c4c40_2 *in_edx, uintptr_t arg_0x4)
+uint32_t XiFileManager_XiFileManager_forward_n(struct o_101c4c40_0 *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4)
 {
     XI_ENTER
-    uintptr_t pnx_callee_edx = 0u;
-    return ((uint32_t)XiFileImpl_XiFileImpl_step_state_machine(0, (uintptr_t)in_edx, (uintptr_t)self->f_4, arg_0x4, &pnx_callee_edx));
-    return 0u;
+    uintptr_t reg_edx = in_edx;
+    return ((uint32_t)XiFileImpl_XiFileImpl_step_state_machine(0, (uintptr_t)self->f_4, in_edx, arg_0x4, &reg_edx));
 }
 
 #undef XiFileImpl_XiFileImpl_step_state_machine
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_XiFileManager_forward_n(a0, a1, a2, a3, a4) (XI_SP(a3) XiFileManager_XiFileManager_forward_n((struct o_101c4a00_0 *)(uintptr_t)(a0), (a1), (struct o_101c4c40_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4)))
+#define XiFileManager_XiFileManager_forward_n(a0, a1, a2, a3, a4) (XI_SP(a3) XiFileManager_XiFileManager_forward_n((struct o_101c4c40_0 *)(uintptr_t)(a0), (a1), (a2), (a4)))

@@ -1,52 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10167800.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10167800 */
+#define XI_TYPED
 #include "KO_ctor_inner_step_10167800.h"
 
-void KO_ctor_inner_step(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KO_ctor_inner_step(struct o_10167800_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_edx = (*out_ecx);
-*out_ecx = 27u;
-*out_eax = 0u;
-*out_edx = (uint32_t)(param_1);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10336634u));
-      puVar1 = param_1 + 4u * (uint32_t)(2);
-      for (iVar2 = 0x1b; iVar2 != 0; iVar2 = iVar2 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));
-        puVar1 = puVar1 + 4u * (uint32_t)(1);
-      }
-      puVar1 = 0x10621994u;
-      xi_st32(XI_PTR(unsigned char *, param_1) + (104700), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (98428), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (213308), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (213312), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (213316), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (213320), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (213324), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (213328), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (213336), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (213332), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (213340), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (213341), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (213342), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (213343), (uint8_t)(0));
-      do {
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0x80800808));
-        puVar1 = puVar1 + 4u * (uint32_t)(4);
-      } while ((int)puVar1 < 0x10621a14);
-      XI_GLOBAL(uint32_t, 0x106219f4u) = (uint32_t)(0x80088008);
-;
-      XI_GLOBAL(uint32_t, 0x10621a04u) = (uint32_t)(0x80088008);
-;
-      xi_st8(XI_PTR(unsigned char *, param_1) + (213304), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (213305), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (213306), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (213307), (uint8_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    param_1->f_0 = (uintptr_t)c_10336634;
+    edi = (uintptr_t)(&param_1->a_4[1]);
+    eax = 0u;
+    ecx = 0x1bu;
+    while (ecx)
+    {
+        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    param_1->f_198fc = 0u;
+    param_1->f_1807c = 0u;
+    param_1->f_3413c = 0u;
+    param_1->f_34140 = 0u;
+    param_1->f_34144 = 0u;
+    param_1->f_34148 = 0u;
+    param_1->f_3414c = 0u;
+    param_1->f_34150 = 0u;
+    param_1->f_34158 = 0u;
+    param_1->f_34154 = 0u;
+    param_1->f_3415c_1 = (uint8_t)0u;
+    param_1->f_3415d_1 = (uint8_t)0u;
+    param_1->f_3415e_1 = (uint8_t)0u;
+    param_1->f_3415f_1 = (uint8_t)0u;
+    eax = (uintptr_t)(&g_10621994);
+L_10167871:;
+    ((struct o_100283c0_v9 *)eax)->f_0 = 0x80800808u;
+    if ((uintptr_t)((((struct o_100283c0_v9 *)eax) + (1))) < (uintptr_t)(&g_10621a14))
+    {
+        eax = (uintptr_t)((((struct o_100283c0_v9 *)eax) + (1)));
+        goto L_10167871;
+    }
+    g_106219f4 = 0x80088008u;
+    g_10621a04 = 0x80088008u;
+    param_1->f_34138_1 = (uint8_t)0u;
+    param_1->f_34139_1 = (uint8_t)0u;
+    param_1->f_3413a_1 = (uint8_t)0u;
+    param_1->f_3413b_1 = (uint8_t)0u;
+    {
+        *out_eax = (uintptr_t)param_1;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KO_ctor_inner_step(a0, a1, a2, a3) KO_ctor_inner_step((struct o_10167800_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

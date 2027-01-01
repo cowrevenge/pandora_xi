@@ -1,24 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102833e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102833e0 */
+#define XI_TYPED
 #include "Drawable_wraps_SetInverseFactor_102833e0.h"
 #include "SqgxContext_SetInverseFactor_10283f40.h"
 
-void Drawable_wraps_SetInverseFactor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void Drawable_wraps_SetInverseFactor(uint32_t param_1, uintptr_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x1099d200u));
-*out_edx = param_2;
-*out_eax = param_3;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (1908), (uint32_t)(param_3));
-      (SqgxContext_SetInverseFactor((*out_edx), (*out_edx), pnx_callee_st, &pnx_callee_top, 0u), 0u);
-      XI_GLOBAL(uint32_t, 0x109a2720u) = (uint32_t)(1);
-;
-      return;
-/* COW_LIFTED END */
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t t1;
+    t1 = g_1099d200;
+    ((struct o_1024d2e0_v104 *)t1)->f_774 = param_3;
+    SqgxContext_SetInverseFactor(xi_as_f32((uint32_t)param_2), pnx_callee_st, &pnx_callee_top, 0x27fu);
+    g_109a2720 = 1u;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Drawable_wraps_SetInverseFactor(a0, a1, a2, a3, a4, a5) Drawable_wraps_SetInverseFactor((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

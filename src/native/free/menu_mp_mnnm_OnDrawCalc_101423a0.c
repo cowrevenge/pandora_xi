@@ -16,15 +16,15 @@
 extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
 #endif
-uintptr_t menu_mp_mnnm_OnDrawCalc(struct x_menu_lnowin *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t menu_mp_mnnm_OnDrawCalc(struct o_10028850_v77 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
-    struct o_101423a0_4 *ecx;
+    struct o_10004eb0_0 *ecx;
     uintptr_t edx = in_edx;
     uintptr_t t1;
-    struct o_101423a0_4 *t2;
+    struct o_10004eb0_0 *t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -39,7 +39,7 @@ uintptr_t menu_mp_mnnm_OnDrawCalc(struct x_menu_lnowin *self, uint32_t in_eax, u
     }
     *out_edx = in_edx;
     t1 = XiActorHandle_GetActor(-8, (uintptr_t)(&g_1047d600), edx, 0u, &pnx_callee_eax, out_edx);
-    t2 = ((struct o_101423a0_4 *)(*out_ecx));
+    t2 = ((struct o_10004eb0_0 *)(*out_ecx));
     t3 = (*out_edx);
     if (t1 == 0)
     {
@@ -51,7 +51,7 @@ uintptr_t menu_mp_mnnm_OnDrawCalc(struct x_menu_lnowin *self, uint32_t in_eax, u
     ecx = t2;
     edx = t3;
     *out_edx = edx;
-    t4 = (XI_AT(-24) YmScheduler_IsLoadedSchedulerMoving((struct o_10062ed0_0 *)ecx, eax, 0x72617473u, (struct o_10056ef0_1 *)eax, eax, 0u, 0u, edx, 0u, 0x113bdu, &pnx_callee_eax, out_edx));
+    t4 = (XI_AT(-24) YmScheduler_IsLoadedSchedulerMoving(ecx, eax, 0x72617473u, (struct o_10056ef0_1 *)eax, eax, 0u, 0u, edx, 0u, 0x113bdu, &pnx_callee_eax, out_edx));
     t5 = (*out_edx);
     if (((uint8_t)t4) != 0u)
     {
@@ -80,4 +80,4 @@ L_101423e6:;
 #undef XiActorHandle_GetActor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_mp_mnnm_OnDrawCalc(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) menu_mp_mnnm_OnDrawCalc((struct x_menu_lnowin *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define menu_mp_mnnm_OnDrawCalc(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) menu_mp_mnnm_OnDrawCalc((struct o_10028850_v77 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

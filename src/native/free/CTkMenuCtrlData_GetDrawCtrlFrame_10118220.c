@@ -1,76 +1,83 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10118220.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10118220 */
+#define XI_TYPED
 #include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
+
+/* not converted yet: CTkObList_GetNext */
+#ifdef XI_JUDGE32
 #include "CTkObList_GetNext_10126520.h"
-
-uint32_t CTkMenuCtrlData_GetDrawCtrlFrame(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+#define CTkObList_GetNext(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkObList_GetNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uintptr_t CTkMenuCtrlData_GetDrawCtrlFrame(struct o_101181d0_0 *self, uintptr_t eax, uintptr_t ecx, uintptr_t saved_ebp, uintptr_t saved_ebx, uintptr_t saved_edi, uintptr_t saved_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t esi = 0u;
-    uint32_t esp = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
-    const uint32_t local = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));   /* original [esp + 4] after push ecx / push esi */
-
-
-    uint32_t result;
-
-    /* 10118227: call 0x10126500
-       Original state before call:
-         ecx = esi
-         esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-8))
-       No stack arguments; callee returns with bare ret.
-    */
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    result = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax);
-
-    /* 1011822c: mov dword ptr [esp + 4], eax */
-    xi_st32(XI_PTR(unsigned char *, local) + (0), (uint32_t)(result));
-
-    for (;;)
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = eax;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edx = 0u;
+    uintptr_t in_edx = 0u;
+    uintptr_t v_eax;
+    uintptr_t edx;
+    uintptr_t loc_4;
+    uintptr_t loc_8;
+    uint32_t t1;
+    uintptr_t t2;
+    uint16_t *t3;
+    uintptr_t t4;
+    uint32_t t5;
+    l_4.f_0 = (uintptr_t)self;
+    l_8.f_0 = saved_esi;
+    reg_edx = in_edx;
     {
-        /* 10118230: mov eax, dword ptr [esp + 4] */
-        result = xi_ld32(XI_PTR(unsigned char *, local) + (0));
-
-        /* 10118234: test eax, eax / 10118236: je 0x1011824d */
-        if (result == 0u)
-        {
-            *out_ebx = saved_ebx;
-            *out_esi = saved_esi;
-            *out_edi = saved_edi;
-            *out_ebp = saved_ebp;
-            pnx_esp = pnx_sp0_src - 0x8u;
-            return 0u;
-        }
-
-        /* 10118238: lea eax, [esp + 4]
-           1011823c: mov ecx, esi
-           1011823e: push eax
-           1011823f: call 0x10126520
-           Original state before call:
-             ecx = esi
-             esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-8))
-             one stack argument: local
-             callee ends with ret 4
-        */
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        result = CTkObList_GetNext(local, 0u, &pnx_callee_edx);
-
-        /* 10118244: cmp word ptr [eax], 0
-           10118248: jne 0x10118230
-        */
-        if (xi_ld16(XI_PTR(unsigned char *, result) + (0)) == 0u)
-        {
-            *out_ebx = saved_ebx;
-            *out_esi = saved_esi;
-            *out_edi = saved_edi;
-            *out_ebp = saved_ebp;
-            pnx_esp = pnx_sp0_src - 0x8u;
-            return result;
-        }
+        pnx_callee_eax = reg_eax;
+        t1 = (CTkObList_GetHeadPosition((struct o_100013c0_t3 *)(&self->p_14), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
+    t2 = reg_edx;
+    v_eax = t1;
+    edx = t2;
+    l_4.f_0 = v_eax;
+    loc_4 = v_eax;
+    loc_8 = saved_esi;
+L_10118230:;
+    if (loc_4 == 0)
+    {
+        goto L_1011824d;
+    }
+    l_c.f_0 = (uintptr_t)(&l_4);
+    reg_eax = (uintptr_t)(&l_4);
+    t3 = ((uint16_t *)CTkObList_GetNext((uintptr_t)(&l_4), edx, &reg_edx));
+    t4 = reg_edx;
+    v_eax = (uintptr_t)t3;
+    edx = t4;
+    t5 = *((uint16_t *)v_eax);
+    if (((uint16_t)t5) != 0u)
+    {
+        loc_4 = l_4.f_0;
+        loc_8 = l_8.f_0;
+        goto L_10118230;
+    }
+    *out_esi = l_8.f_0;
+    return (uintptr_t)((uint16_t *)v_eax);
+L_1011824d:;
+    *out_esi = loc_8;
     return 0u;
 }
+
+#undef CTkObList_GetNext
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuCtrlData_GetDrawCtrlFrame(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) CTkMenuCtrlData_GetDrawCtrlFrame((struct o_101181d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

@@ -7,34 +7,59 @@
 
 void FsTextInput_FsTextInput_getCandidateList(uint32_t param_1, uint32_t param_2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
+    uint32_t in0_eax = (*out_eax);
+    uint32_t in_eax = in0_eax;
+    uint32_t eax;
+    uint32_t ebx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    int iVar2;
-    int iVar3;
-    cVar1 = (FsTextInput_get_wordCompletionOn(XI_CAST(uint32_t *, param_1), out_eax), (*out_eax));
-      if (cVar1 == '\0') {
-        *out_eax = (uint32_t)(0xffffffff); return;
-      }
-      *out_eax = (FsTextInput_alloc_candidate_list(0u, XI_CAST(unsigned char *, param_2), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456)), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456)) * 0x1c3, (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456)) * 0x1c3, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_esi, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
-      iVar3 = 0;
-      if (((int32_t)(0) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456))))) {
-        iVar2 = param_1 + 0x8c88;
-        do {
-          *out_eax = FsTextInput_getCandidateList_step_convertPhrase(XI_CAST(unsigned char *, param_2), iVar2, param_1 + 0x7e30, 0u, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x1cu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-          iVar3 = iVar3 + 1;
-          iVar2 = iVar2 + 0x18;
-        } while (((int32_t)(iVar3) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456)))));
-      }
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    { pnx_callee_eax = in_eax; t1 = (FsTextInput_get_wordCompletionOn(XI_CAST(uint32_t *, param_1), &pnx_callee_eax), pnx_callee_eax); }
+    eax = t1;
+    if ((uint8_t)eax == 0u) goto L_101b5739;
+    t2 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xec28u)) * 0x1c3u;
+    t3 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xec28u));
+    (FsTextInput_alloc_candidate_list(0u, XI_CAST(unsigned char *, param_2), t3, t2, 0u, t3, reg_ebp, reg_ebx, reg_edi, t2, (*out_esi), reg_ebp, reg_ebx, (*out_esi), (pnx_sp0_src - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t4 = (*out_edx);
+    edx = t4;
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0xec28u)) > 0)
+    {
+        ebx = param_1 + 0x8c88u;
+        edi = 0u;
+L_101b5710: ;
+        *out_edx = edx;
+        FsTextInput_getCandidateList_step_convertPhrase(XI_CAST(unsigned char *, param_2), ebx, param_1 + 0x7e30u, 0u, param_1 + 0x7e30u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), (pnx_sp0_src - 0x1cu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t5 = (*out_edx);
+        edx = t5;
+        if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0xec28u)))
+        {
+            ebx = ebx + 0x18u;
+            edi = edi + 1u;
+            goto L_101b5710;
+        }
+    }
+    reg_ebx = in_ebx;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    { *out_eax = 1u; return; }
+L_101b5739: ;
+    reg_ebx = in_ebx;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    { *out_eax = 0xffffffffu; return; }
 }

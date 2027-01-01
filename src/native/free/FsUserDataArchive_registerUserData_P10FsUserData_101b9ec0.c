@@ -13,11 +13,11 @@ uint32_t FsUserDataArchive_registerUserData_P10FsUserData(struct o_101b9ec0_0 *s
     uintptr_t ecx;
     uintptr_t edx;
     struct o_101b9ec0_t3 *t1;
-    uintptr_t t2;
+    uint32_t t2;
     struct o_101b9ec0_t3 *t3;
     *out_edx = in_edx;
     t1 = ((struct o_101b9ec0_t3 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x124u), &pnx_callee_eax, &pnx_callee_ecx, out_edx)));
-    t2 = (*out_edx);
+    t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
         eax = 0;

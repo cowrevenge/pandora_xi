@@ -2,7 +2,6 @@
 #define XI_TYPED
 #include "sqimImageTIFFRead_in_file_sqimImageTIFF_102a8010.h"
 #include "SqMem_AllocZeroed_10275d60.h"
-#include "sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF_102a8100.h"
 
 /* not converted yet: sqMemFree */
 #ifdef XI_JUDGE32
@@ -15,6 +14,18 @@
 #else
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
+#endif
+/* not converted yet: sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF */
+#ifdef XI_JUDGE32
+#include "sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF_102a8100.h"
+#ifdef XI_STACK
+#define sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
+#else
+#define sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
+#endif
+#else
+extern uintptr_t sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF(uintptr_t, uintptr_t, uintptr_t *);
+#define sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF(sp, ...) (sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF)(__VA_ARGS__)
 #endif
 void sqimImageTIFFRead_in_file_sqimImageTIFF(void *self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
@@ -86,7 +97,7 @@ L_102a805b:;
     *out_ecx = ecx;
     *out_edx = edx;
     t6 = ((struct o_102a8010_5 *)esi)->f_62c;
-    t7 = (XI_AT(-16) sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF((struct o_102a8100_0 *)((struct o_102a8010_5 *)esi), (uint32_t)edi, &pnx_callee_eax));
+    t7 = ((uint32_t)sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF(-16, (uintptr_t)((struct o_102a8010_5 *)esi), (uint32_t)edi, &pnx_callee_eax));
     t8 = (*out_ecx);
     t9 = (uint32_t)(*out_edx);
     if (((uint8_t)t7) == 0u)
@@ -109,9 +120,9 @@ L_102a805b:;
         edx = t13;
         goto L_102a80d3;
     }
-    t14 = (uint32_t)arg_0x4 + ((struct o_102a8010_5 *)esi)->f_608[(int32_t)((uint32_t)ebx)];
+    t14 = (uint32_t)arg_0x4 + ((struct o_102a8010_5 *)esi)->f_608->a_0[(int32_t)((uint32_t)ebx)];
     t15 = ((struct o_102a8010_5 *)esi)->f_604;
-    t16 = ((struct o_102a8010_5 *)esi)->f_608[(int32_t)((uint32_t)ebx)];
+    t16 = ((struct o_102a8010_5 *)esi)->f_608->a_0[(int32_t)((uint32_t)ebx)];
     arg_0x4 = t14;
     if (((int32_t)(((uint32_t)ebx) + 1u)) < ((int32_t)t15))
     {
@@ -127,12 +138,13 @@ L_102a805b:;
 L_102a80d3:;
     edi = loc_4;
 L_102a80d7:;
-    ((uint32_t)sqMemFree(-36, *((uintptr_t *)esi), (uintptr_t)(&g_103be434), 0x380u, 0u, out_eax, out_ecx, out_edx));
-    *((uintptr_t *)esi) = edi;
+    ((uint32_t)sqMemFree(-36, ((struct o_10004ed0_0 *)esi)->f_0, (uintptr_t)(&g_103be434), 0x380u, 0u, out_eax, out_ecx, out_edx));
+    ((struct o_10004ed0_0 *)esi)->f_0 = edi;
     return;
 }
 
 #undef sqMemFree
+#undef sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF
 #undef a_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

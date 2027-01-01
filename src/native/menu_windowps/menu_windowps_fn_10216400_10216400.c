@@ -7,22 +7,52 @@
 void menu_windowps_fn_10216400(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (sqKBSearchUnInit(((void *)(*out_ecx)), (*out_edx)), 0u);
-    if (g_1066454c != 0)
+    uintptr_t pnx_callee_eax = 0u;
+    void *in0_ecx = ((void *)(*out_ecx));
+    void *self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uint32_t t3;
+    uintptr_t t4;
+    uint32_t t5;
+    uintptr_t t6;
+    *out_ecx = (uintptr_t)self;
+    *out_edx = in_edx;
+    sqKBSearchUnInit(((void *)(*out_ecx)), (*out_edx));
+    t1 = (uintptr_t)((void *)(*out_ecx));
+    t2 = (*out_edx);
+    ecx = t1;
+    edx = t2;
+    if (g_1066454c != 0u)
     {
-        *out_eax = (XI_AT(-8) operator_delete(g_1066454c, out_eax, &pnx_callee_ecx));
-        g_1066454c = 0;
+        eax = g_1066454c;
+        (XI_AT(-8) operator_delete(eax, &pnx_callee_eax, out_ecx));
+        t3 = (uint32_t)(*out_ecx);
+        t4 = (*out_edx);
+        ecx = t3;
+        edx = t4;
+        g_1066454c = 0u;
     }
     if (g_10664548 != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete((uintptr_t)g_10664548, out_eax, &pnx_callee_ecx));
+        eax = (uintptr_t)g_10664548;
+        (XI_AT(-8) operator_delete(eax, &pnx_callee_eax, out_ecx));
+        t5 = (uint32_t)(*out_ecx);
+        t6 = (*out_edx);
+        ecx = t5;
+        edx = t6;
         g_10664548 = 0;
     }
     if (g_10664540 != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete(g_10664540, out_eax, &pnx_callee_ecx));
-        g_10664540 = 0;
+        eax = g_10664540;
+        (XI_AT(-8) operator_delete(eax, &pnx_callee_eax, out_ecx));
+        g_10664540 = 0u;
     }
     return;
 }

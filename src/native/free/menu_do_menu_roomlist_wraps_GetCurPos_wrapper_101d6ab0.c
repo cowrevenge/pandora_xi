@@ -1,41 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d6ab0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d6ab0 */
+#define XI_TYPED
 #include "menu_do_menu_roomlist_wraps_GetCurPos_wrapper_101d6ab0.h"
-#include "menu_do_menu_roomlist_wraps_GetCurPos_101d6ad0.h"
 
-uint32_t menu_do_menu_roomlist_wraps_GetCurPos_wrapper(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t menu_do_menu_roomlist_wraps_GetCurPos_wrapper(uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x106631E0u));
-    *out_ecx = ecx;
-
-    if (ecx == 0u)
+    XI_ENTER
+    uint32_t in0_eax = (uint32_t)(*out_eax);
+    uint32_t in_eax = in0_eax;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uint32_t edx;
+    uintptr_t t1;
+    uint32_t t2;
+    if (g_106631e0 == 0)
     {
-        /* Original jumps to ret before loading eax/edx from the stack. */
-        return (*out_eax);
+        eax = in_eax;
+        edx = in_edx;
     }
-
-    const uint32_t eax = arg_0x8;
-    const uint32_t edx = arg_0x4;
-
-    /*
-       Original:
-         mov eax, [esp+8]
-         mov edx, [esp+4]
-         push eax
-         push edx
-         call 0x101d6ad0
-
-       The callee is thiscall and ends in ret 8.  The last pushed value is
-       the first argument, so the callee receives (edx, eax).
-    */
-    *out_eax = eax;
+    else
+    {
+        ecx = (uintptr_t)g_106631e0;
+        *out_edx = arg_0x4;
+        t1 = XI_CALL_AT(0, (uintptr_t)c_101d6ad0, 0x7u, (uintptr_t)arg_0x8, (uintptr_t)ecx, (uintptr_t)((uint32_t)(*out_edx)), 2u, (uintptr_t)arg_0x4, (uintptr_t)arg_0x8);
+        t2 = (uint32_t)(*out_edx);
+        eax = t1;
+        edx = t2;
+    }
     *out_edx = edx;
-
-    const uint32_t result = (menu_do_menu_roomlist_wraps_GetCurPos(XI_CAST(unsigned char *, ecx), edx, eax, ecx, edx, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, out_edx), 0u);
-
-    *out_eax = result;
-    return result;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_do_menu_roomlist_wraps_GetCurPos_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a0) menu_do_menu_roomlist_wraps_GetCurPos_wrapper((a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

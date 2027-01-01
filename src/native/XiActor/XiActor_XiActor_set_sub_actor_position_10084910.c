@@ -1,38 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084910.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10084910 */
+#define XI_TYPED
 #include "XiActor_XiActor_set_sub_actor_position_10084910.h"
 
-uint32_t XiActor_XiActor_set_sub_actor_position(struct XiActor *self, uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+uintptr_t XiActor_XiActor_set_sub_actor_position(struct o_10084910_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_edx)
 {
-uint32_t cf;
-    uint32_t eax = 0u;
+    uint32_t cf;
+    uintptr_t eax;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
     uint32_t zf;
-
-    if ((self->atel_work) == 0u)
+    if (self->f_70 == 0)
     {
-        eax = (self->atel_work);
+        eax = self->f_70;
         goto L_1008495d;
     }
-    eax = (self->atel_work);
-    if (xi_ld16(XI_PTR(unsigned char *, eax + (uint32_t)(int8_t)arg1 * 2u + 0xfcu)) == (uint16_t)arg2) goto L_10084951;
-    cf = xi_ld16(XI_PTR(unsigned char *, eax + (uint32_t)(int8_t)arg1 * 2u + 0xfcu)) < (uint16_t)arg2;
-    pf = PARITY((uint8_t)(xi_ld16(XI_PTR(unsigned char *, eax + (uint32_t)(int8_t)arg1 * 2u + 0xfcu)) - (uint16_t)arg2));
-    zf = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, eax + (uint32_t)(int8_t)arg1 * 2u + 0xfcu)) - (uint16_t)arg2) == 0u;
-    sf = (int16_t)(xi_ld16(XI_PTR(unsigned char *, eax + (uint32_t)(int8_t)arg1 * 2u + 0xfcu)) - (uint16_t)arg2) < 0;
-    of = ((xi_ld16(XI_PTR(unsigned char *, eax + (uint32_t)(int8_t)arg1 * 2u + 0xfcu)) ^ (uint16_t)arg2) & (xi_ld16(XI_PTR(unsigned char *, eax + (uint32_t)(int8_t)arg1 * 2u + 0xfcu)) ^ (uint16_t)(xi_ld16(XI_PTR(unsigned char *, eax + (uint32_t)(int8_t)arg1 * 2u + 0xfcu)) - (uint16_t)arg2))) >> 0xfu;
-    xi_st16(XI_PTR(unsigned char *, eax + (uint32_t)(int8_t)arg1 * 2u + 0xfcu), (uint16_t)((uint16_t)arg2));
-    xi_st16(XI_PTR(unsigned char *, eax) + (244), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, eax) + (244)) | 1u << (arg1 & 0x1fu))));
-    xi_st16(XI_PTR(unsigned char *, 0x1047d61cu + arg1 * 2u), (uint16_t)((uint16_t)arg2));
+    eax = self->f_70;
+    if (((struct o_10084910_v0 *)eax)->a_fc[(int32_t)((uint32_t)((int8_t)arg1))] == ((uint16_t)arg2))
+    {
+        goto L_10084951;
+    }
+    cf = ((struct o_10084910_v0 *)eax)->a_fc[(int32_t)((uint32_t)((int8_t)arg1))] < ((uint16_t)arg2);
+    pf = PARITY((uint8_t)(((struct o_10084910_v0 *)eax)->a_fc[(int32_t)((uint32_t)((int8_t)arg1))] - ((uint16_t)arg2)));
+    zf = ((uint16_t)(((struct o_10084910_v0 *)eax)->a_fc[(int32_t)((uint32_t)((int8_t)arg1))] - ((uint16_t)arg2))) == 0u;
+    sf = ((int16_t)(((struct o_10084910_v0 *)eax)->a_fc[(int32_t)((uint32_t)((int8_t)arg1))] - ((uint16_t)arg2))) < 0;
+    of = ((((struct o_10084910_v0 *)eax)->a_fc[(int32_t)((uint32_t)((int8_t)arg1))] ^ ((uint16_t)arg2)) & (((struct o_10084910_v0 *)eax)->a_fc[(int32_t)((uint32_t)((int8_t)arg1))] ^ ((uint16_t)(((struct o_10084910_v0 *)eax)->a_fc[(int32_t)((uint32_t)((int8_t)arg1))] - ((uint16_t)arg2))))) >> 0xfu;
+    ((struct o_10084910_v0 *)eax)->a_fc[(int32_t)((uint32_t)((int8_t)arg1))] = (uint16_t)((uint16_t)arg2);
+    ((struct o_10084910_v0 *)eax)->f_f4 = (uint16_t)((uint16_t)(((struct o_10084910_v0 *)eax)->f_f4 | (1u << (arg1 & 0x1fu))));
+    g_1047d61c.a_0_2[(int32_t)arg1] = (uint16_t)((uint16_t)arg2);
     *out_edx = arg2;
-    return (uint32_t)(eax);
-L_10084951: ;
-    xi_st16(XI_PTR(unsigned char *, 0x1047d61cu + arg1 * 2u), (uint16_t)((uint16_t)arg2));
+    return eax;
+L_10084951:;
+    g_1047d61c.a_0_2[(int32_t)arg1] = (uint16_t)((uint16_t)arg2);
     *out_edx = arg2;
-    return (uint32_t)(eax);
-L_1008495d: ;
-    xi_st16(XI_PTR(unsigned char *, 0x1047d61cu + arg1 * 2u), (uint16_t)((uint16_t)arg2));
-    return (uint32_t)(eax);
+    return eax;
+L_1008495d:;
+    g_1047d61c.a_0_2[(int32_t)arg1] = (uint16_t)((uint16_t)arg2);
+    return ((uint32_t)eax & 0xffff0000u) | ((uint16_t)arg2);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_XiActor_set_sub_actor_position(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiActor_XiActor_set_sub_actor_position((struct o_10084910_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))

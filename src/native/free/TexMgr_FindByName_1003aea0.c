@@ -1,40 +1,109 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003aea0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003aea0 */
+#define XI_TYPED
 #include "TexMgr_FindByName_1003aea0.h"
 #include "TexMgr_GetField8_1003aab0.h"
 
-void TexMgr_FindByName(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void TexMgr_FindByName(uint8_t *param_1, uintptr_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t piVar2;
-    uint32_t uVar3;
-    int iVar4;
-    piVar2 = (uint32_t)(TexMgr_GetField8((*out_ecx), out_eax), (*out_eax));
-      iVar1 = xi_ld32(XI_PTR(unsigned char *, piVar2) + (0));
-      do {
-        if (iVar1 == 0) {
-          *out_eax = (uint32_t)(0); return;
-        }
-        uVar3 = xi_ld32(XI_PTR(unsigned char *, iVar1) + (44)) >> 3;
-        if ((char)param_3 == '\x01') {
-          if ((uVar3 & 1) != 0) {
-    L_1003aed2:
-            iVar4 = 0;
-            do {
-              if ((int8_t)xi_ld8(XI_PTR(unsigned char *, iVar1 + 0xc + iVar4)) != (int8_t)xi_ld8(XI_PTR(unsigned char *, iVar4 + param_1))) break;
-              iVar4 = iVar4 + 1;
-            } while (iVar4 < 0x10);
-            if ((iVar4 == 0x10) && ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (8)) == param_2)) {
-              *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, piVar2) + (0))); return;
-            }
-          }
-        }
-        else if ((uVar3 & 1) == 0) goto L_1003aed2;
-        piVar2 = (uint32_t)(iVar1 + 0x38);
-        iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (56));
-      } while( 1 );
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uint32_t in_ebx = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
+    uint32_t in_ebp = 0u;
+    uintptr_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uint32_t t2;
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = (TexMgr_GetField8(self, &pnx_callee_eax), pnx_callee_eax);
+    }
+    eax = t1;
+    if ((*((struct o_n17853 **)eax)) == 0)
+    {
+        goto L_1003aef7;
+    }
+    edx = (uintptr_t)(*((struct o_n17853 **)eax));
+    esi = eax;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)param_3);
+    ebx = in_ebx;
+L_1003aebd:;
+    if (((uint8_t)((uint32_t)eax)) != 1u)
+    {
+        ecx = ((struct o_1003aea0_v14 *)edx)->f_2c >> 3u;
+        goto L_1003aecd;
+    }
+    ecx = ((struct o_1003aea0_v14 *)edx)->f_2c >> 3u;
+    if ((((uint8_t)((uint32_t)eax)) & ((uint8_t)ecx)) == 0u)
+    {
+        goto L_1003aeed;
+    }
+L_1003aed2:;
+    ecx = 0u;
+L_1003aed4:;
+    if (((struct o_1003aea0_v14 *)edx)->a_c[(int32_t)ecx] != param_1[(int32_t)ecx])
+    {
+        ebx = (ebx & 0xffffff00u) | ((struct o_1003aea0_v14 *)edx)->a_c[(int32_t)ecx];
+        goto L_1003aee3;
+    }
+    ebx = (ebx & 0xffffff00u) | ((struct o_1003aea0_v14 *)edx)->a_c[(int32_t)ecx];
+    if (((int32_t)(ecx + 1u)) < 16)
+    {
+        ecx = ecx + 1u;
+        goto L_1003aed4;
+    }
+    ecx = ecx + 1u;
+L_1003aee3:;
+    if (ecx != 0x10u)
+    {
+        goto L_1003aeed;
+    }
+    t2 = ((struct o_1003aea0_v14 *)edx)->f_8;
+    if (t2 == param_2)
+    {
+        goto L_1003af00;
+    }
+L_1003aeed:;
+    if (((struct o_1003aea0_v14 *)edx)->f_38 != 0)
+    {
+        esi = (uintptr_t)(&((struct o_1003aea0_v14 *)edx)->f_38);
+        edx = (uintptr_t)((struct o_1003aea0_v14 *)edx)->f_38;
+        goto L_1003aebd;
+    }
+L_1003aef7:;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    {
+        *out_eax = 0u;
+        return;
+    }
+L_1003aecd:;
+    if (ecx & 1u)
+    {
+        goto L_1003aeed;
+    }
+    goto L_1003aed2;
+L_1003af00:;
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    {
+        *out_eax = ((struct o_10002780_0 *)esi)->f_0;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TexMgr_FindByName(a0, a1, a2, a3, a4, a5) TexMgr_FindByName((uint8_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

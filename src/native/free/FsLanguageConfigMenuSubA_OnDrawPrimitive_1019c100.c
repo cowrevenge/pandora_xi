@@ -32,7 +32,7 @@ L_1019c10d:;
     *out_ebx = (uintptr_t)self;
     *out_eax = eax;
     *out_edx = edx;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-20) FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate((struct o_1019c060_0 *)self, loc_10, 0u, 0u, (uintptr_t)((uint8_t *)edi), edx, esi, 0u, &pnx_callee_edi)), 0u));
+    t1 = (uint32_t)((uint32_t)((XI_AT(-20) FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate((struct o_10196a20_0 *)self, loc_10, 0u, 0u, (uintptr_t)((uint8_t *)edi), edx, esi, 0u, &pnx_callee_edi)), 0u));
     t2 = (*out_edx);
     if (((int32_t)((uint32_t)esi + 2u)) < 15)
     {

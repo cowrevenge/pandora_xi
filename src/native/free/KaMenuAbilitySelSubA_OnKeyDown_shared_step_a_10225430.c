@@ -5,18 +5,28 @@
 
 void KaMenuAbilitySelSubA_OnKeyDown_shared_step_a(struct o_10064440_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    uintptr_t eax;
+    struct o_10064440_0 *ecx;
+    uintptr_t t1;
+    struct o_10064440_0 *t2;
     *out_ecx = (uintptr_t)param_1;
-    uint32_t uVar1;
-    uint32_t uVar2;
-    uVar1 = KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_inner_step((uintptr_t)((struct o_10064440_0 *)(*out_ecx)));
-    if (((char)uVar1) == '\0')
+    t1 = KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_inner_step((uintptr_t)param_1);
+    t2 = ((struct o_10064440_0 *)(*out_ecx));
+    eax = t1;
+    ecx = t2;
+    if (((uint8_t)eax) != 0u)
     {
-        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (uVar1 & 0xffu));
+        goto L_10225442;
+    }
+    {
+        *out_eax = eax;
         return;
     }
-    uVar2 = 1 << ((((struct o_10064440_0 *)(*out_ecx))->f_0 + 0x9dU) & 0x1f);
-    *out_eax = (uint32_t)(((((uint32_t)(uVar2 >> 8)) & 0xffffffu) << 8) | (((uint32_t)(((g_1066716c.f_0_4 & 0xffff) & uVar2) == 0)) & 0xffu));
-    return;
+L_10225442:;
+    {
+        *out_eax = ((1u << ((ecx->f_0 - 0x63u) & 0x1fu)) & 0xffffff00u) | ((((uint16_t)g_1066716c.f_0_4) & (1u << ((ecx->f_0 - 0x63u) & 0x1fu))) == 0u);
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

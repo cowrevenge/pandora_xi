@@ -35,7 +35,7 @@ void file_buffer_free(struct o_101c8230_0 *self, uintptr_t in_edx, uintptr_t *ou
     *out_eax = t3;
     t4 = (uint32_t)(XI_AT(-16) operator_delete(t3, out_eax, out_ecx));
     t5 = (uint32_t)(*out_edx);
-    t6 = (uint32_t)((XI_AT(-12) file_buffer_release_data((struct o_10257b40_0 *)(&self->f_58), out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+    t6 = (uint32_t)((XI_AT(-12) file_buffer_release_data((struct o_10257b40_0 *)(&self->a_58[0]), out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
     file_request_list_cancel_and_free(-12, (uintptr_t)(&self->p_c), t7, out_eax, out_edx);

@@ -14,9 +14,9 @@ void menu_shape_sheet_create_step_ClearWords(struct o_1011e2d0_0 *param_1, uintp
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (NetCellFont_ClearWords((struct o_10023290_v51 *)param_1), 0u);
-    *out_eax = (CTkObList_ctor((struct o_10126350_0 *)(&param_1->f_4), &pnx_callee_eax, &pnx_callee_ecx), 0u);
-    *out_eax = ((XI_AT(-12) CTkObList_RemoveAll((struct o_101265d0_0 *)(&param_1->f_4), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx)), 0u);
+    *out_eax = (NetCellFont_ClearWords((struct o_10023290_v50 *)param_1), 0u);
+    *out_eax = (CTkObList_ctor((struct o_10126350_0 *)(&param_1->a_4[0]), &pnx_callee_eax, &pnx_callee_ecx), 0u);
+    *out_eax = ((XI_AT(-12) CTkObList_RemoveAll((struct o_101265d0_0 *)(&param_1->a_4[0]), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx)), 0u);
     *out_eax = (uintptr_t)param_1;
     return;
 }

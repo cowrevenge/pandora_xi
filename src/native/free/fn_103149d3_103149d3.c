@@ -19,8 +19,8 @@ void fn_103149d3(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintpt
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_1019cff0_v83 *iVar1;
-    iVar1 = ((struct o_1019cff0_v83 *)free_getptd_1031a04d(-4, (*out_ecx), 0u, 0u, 0u, (*out_edx), 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    struct o_10073ba0_v61 *iVar1;
+    iVar1 = ((struct o_10073ba0_v61 *)free_getptd_1031a04d(-4, (*out_ecx), 0u, 0u, 0u, (*out_edx), 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     iVar1->f_14 = param_1;
     return;
 }

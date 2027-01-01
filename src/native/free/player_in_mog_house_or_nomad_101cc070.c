@@ -3,7 +3,7 @@
 #include "player_in_mog_house_or_nomad_101cc070.h"
 #include "KmItem_fn_100fc160_100fc160.h"
 
-uintptr_t player_in_mog_house_or_nomad(uint32_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t player_in_mog_house_or_nomad(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t edx;
@@ -43,4 +43,4 @@ L_101cc096:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define player_in_mog_house_or_nomad(a0, a1, a2) ((uint32_t)(uintptr_t)player_in_mog_house_or_nomad((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))
+#define player_in_mog_house_or_nomad(a0, a1, a2) ((uint32_t)(uintptr_t)player_in_mog_house_or_nomad((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

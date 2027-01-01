@@ -14,13 +14,15 @@ void CAMThread_Reply(struct o_10265e10_0 *self, uint32_t arg_0x4, uintptr_t *out
     t2 = self->f_4;
     self->f_10 = t1;
     *out_eax = t1;
-    t3 = XI_CALL_AT(0, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)t2);
+    t3 = XI_CALL_AT(-4, (uintptr_t)g_103291fc, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 1u, (uintptr_t)t2);
     t4 = (uint32_t)(*out_ecx);
     t5 = self->f_8;
     arg_0x4 = t5;
     *out_edx = t5;
-    (void)XI_CALL_AT(-4, (uintptr_t)g_103291c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t3, (uintptr_t)t4, (uintptr_t)t5);
-    return;
+    {
+        *out_eax = XI_CALL_AT(0, (uintptr_t)g_103291c4, 0x17u, (uintptr_t)t3, (uintptr_t)t4, (uintptr_t)t5, 1u, (uintptr_t)arg_0x4);
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "KaListBox_fn_10233f90_10233f90.h"
 
-void KaListBox_fn_10233f90(struct o_10233f90_0 *self, uint32_t in_eax, uint32_t arg_0x4)
+uint32_t KaListBox_fn_10233f90(struct o_10233f90_0 *self, uint32_t in_eax, uint32_t arg_0x4)
 {
     uint32_t eax;
     uint32_t edx;
-    eax = (in_eax & 0xffffff00u) | arg_0x4;
+    eax = (in_eax & 0xffffff00u) | ((uint8_t)arg_0x4);
     edx = 0u;
 L_10233f98:;
-    arg_0x4 = (uint32_t)((uint8_t)(((uint8_t)eax) + 1u));
+    arg_0x4 = (arg_0x4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)((uint8_t)(((uint8_t)eax) + 1u)))) << 0);
     if (((uint8_t)(((uint8_t)eax) + 1u)) < 8u)
     {
         eax = (eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) + 1u));
@@ -17,7 +17,7 @@ L_10233f98:;
     else
     {
         eax = (eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) + 1u));
-        arg_0x4 = 0u;
+        arg_0x4 = (arg_0x4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)0u)) << 0);
         eax = eax & 0xffffff00u;
     }
     if (self->a_68[(uint8_t)arg_0x4] != 0)
@@ -30,7 +30,7 @@ L_10233f98:;
         goto L_10233f98;
     }
 L_10233fc0:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

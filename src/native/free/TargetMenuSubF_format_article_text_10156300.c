@@ -38,31 +38,45 @@ extern void TargetMenuSubF_do_AppendN(uintptr_t, uintptr_t, uintptr_t, uintptr_t
 extern void TargetMenuSubF_do_clear(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define TargetMenuSubF_do_clear(sp, ...) (TargetMenuSubF_do_clear)(__VA_ARGS__)
 #endif
-uint32_t TargetMenuSubF_format_article_text(struct o_10156300_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t TargetMenuSubF_format_article_text(struct o_10156300_0 *self, struct o_10154bf0_1 *arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10010020_4 l_30;
+    struct o_10010020_4 l_2c;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+#endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebp = in_ebp;
+    uint32_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uint32_t reg_edi = in_edi;
+    uint32_t reg_esi = in_esi;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    struct o_10078260_15 *t12;
+    struct x_menu_conf1 *t12;
     uintptr_t t13;
     uintptr_t t14;
-    uintptr_t t15;
+    uint32_t t15;
     uintptr_t t16;
-    uintptr_t t17;
+    struct o_10155ea0_6 *t17;
     uint32_t t18;
     uint32_t t19;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_10078260_15 *t5;
+    struct x_menu_conf1 *t5;
     uint32_t t6;
     uint32_t t7;
     uintptr_t t8;
@@ -71,32 +85,46 @@ uint32_t TargetMenuSubF_format_article_text(struct o_10156300_0 *self, uintptr_t
     {
         goto L_10156339;
     }
-    t1 = self->a_8[0];
-    t2 = self->a_8[1];
+    t1 = self->f_8;
+    t2 = self->f_c;
     t3 = self->f_18;
     t4 = self->f_14;
     t5 = self->f_10;
     *out_eax = t4;
     *out_edx = t3;
-    t6 = (TargetMenuSubF_do_clear_a(-40, 0x0u, arg1, arg2, arg3, t2, t1, (uintptr_t)t5, t4, t3, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    {
+        pnx_callee_eax = (*out_eax);
+        t6 = (TargetMenuSubF_do_clear_a(-40, 0x0u, (uintptr_t)arg1, arg2, arg3, t2, t1, (uintptr_t)t5, t4, t3, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    }
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
     return t6;
 L_10156339:;
-    t8 = self->a_8[0];
-    t9 = self->a_8[1];
+    t8 = self->f_8;
+    t9 = self->f_c;
     t10 = self->f_18;
     t11 = self->f_14;
     t12 = self->f_10;
-    TargetMenuSubF_do_clear(-4, 0x0u, 0u, arg1, arg2, arg3, t9, t8, (uintptr_t)t12, t11, t10, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, 0u, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    {
+        l_c.f_0 = in_edi;
+        l_8.f_0 = in_ebx;
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        (TargetMenuSubF_do_clear(-52, 0x0u, 0u, (uintptr_t)arg1, arg2, arg3, t9, t8, (uintptr_t)t12, t11, t10, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    }
     t13 = self->f_20;
     t14 = self->f_24;
     t15 = self->f_30;
     t16 = self->f_2c;
     t17 = self->f_28;
-    *out_eax = t17;
+    *out_eax = (uintptr_t)t17;
     *out_edx = t16;
-    t18 = (TargetMenuSubF_do_AppendN(-84, t17, t16, t15, arg1, 0xffffffffu, arg3, t14, t13, in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, 0u, in_sf, in_zf, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
+    {
+        l_30.f_0 = (uintptr_t)t12;
+        l_2c.f_0 = t11;
+        pnx_callee_eax = (*out_eax);
+        reg_ecx = t15;
+        t18 = (TargetMenuSubF_do_AppendN(-84, (uintptr_t)t17, t16, t15, (uintptr_t)arg1, 0xffffffffu, arg3, t14, t13, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx), (uint32_t)pnx_callee_eax);
+    }
     t19 = (uint32_t)(*out_edx);
     *out_edx = t19;
     return t18;
@@ -105,6 +133,10 @@ L_10156339:;
 #undef TargetMenuSubF_do_clear_a
 #undef TargetMenuSubF_do_AppendN
 #undef TargetMenuSubF_do_clear
+#undef l_2c
+#undef l_30
+#undef l_8
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenuSubF_format_article_text(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a15) TargetMenuSubF_format_article_text((struct o_10156300_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define TargetMenuSubF_format_article_text(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a15) TargetMenuSubF_format_article_text((struct o_10156300_0 *)(uintptr_t)(a0), (struct o_10154bf0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string(uintptr_t self, uint32_t in_eax, uint32_t in_edx);
+uintptr_t YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string(uintptr_t self, uint32_t in_eax, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string(a0, a1, a2, a3) (XI_SP(a3) YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string((uintptr_t)(uintptr_t)(a0), (a1), (a2)))
+#define YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a3) YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string((uintptr_t)(uintptr_t)(a0), (a1), (a2))))
 #endif

@@ -4,8 +4,7 @@
 
 void ParseZoneMeshData_inner_step(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t ebx;
+    uint32_t ebx;
     uint32_t edi;
     uint32_t edx;
     uint32_t t1;
@@ -14,6 +13,7 @@ uint32_t ebx;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
+
     if ((arg_0x4 & 0xffff0000u) == 0xffff0000u)
     {
         t1 = xi_ld8(XI_PTR(unsigned char *, 0x10376de8u + (uint8_t)arg3));
@@ -24,7 +24,7 @@ uint32_t ebx;
             ebx = arg3;
 L_10170ec2: ;
             t2 = ebx + edi + 9u;
-            arg_0x4 = (uint32_t)(t2);
+            arg_0x4 = t2;
             if (!(edi & 1u))
             {
                 ebx = ebx + 9u;

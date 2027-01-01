@@ -2,15 +2,15 @@
 #define XI_TYPED
 #include "SceneCamera_do__CIacos_1027b2e0.h"
 
-uintptr_t SceneCamera_do__CIacos(uint32_t pnx_entry, struct o_1027aee0_0 *arg1, uintptr_t in_eax, uintptr_t in_edi, uint32_t in_esi, uintptr_t in_fswx, struct o_1000a550_3 *machine_edi, struct o_1000a550_3 *machine_esi, uintptr_t arg_0x8, uintptr_t arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edi, uintptr_t *out_esi)
+uintptr_t SceneCamera_do__CIacos(uint32_t pnx_entry, struct o_1027a9f0_2 *arg1, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t in_fswx, struct o_1024e000_v164 *machine_edi, struct o_1024e000_v164 *machine_esi, uintptr_t arg_0x8, uintptr_t arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     double d1;
     double d10;
@@ -45,60 +45,60 @@ uintptr_t SceneCamera_do__CIacos(uint32_t pnx_entry, struct o_1027aee0_0 *arg1, 
             eax = in_eax;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1027b323;
         case 2:
             eax = in_eax;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1027b33c;
         case 3:
             eax = in_eax;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1027b345;
         case 4:
             eax = in_eax;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1027b37d;
         case 5:
             eax = in_eax;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
             x1 = xi_st(pnx_st, pnx_top, 0);
             x0 = xi_st(pnx_st, pnx_top, 1);
             (*pnx_top) = ((*pnx_top) + 2u) & 7u;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1027b38b;
         case 6:
             eax = in_eax;
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1027b3c9;
         default:
             break;
@@ -142,36 +142,36 @@ E_1027b323:;
         x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin(xi_fr(pnx_fcw, xi_fr(pnx_fcw, g_1032a100 - ((double)arg_0x10)) * ((double)((uint32_t)arg_0x8))))) * ((double)((uint32_t)arg_0xc)));
     }
 E_1027b38b:;
-    d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * ((double)((struct o_1027aee0_0 *)esi)->f_0)) + xi_fr(pnx_fcw, x1 * ((double)((struct o_1027aee0_0 *)edi)->f_0)));
+    d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * ((double)((struct o_1027a9f0_2 *)esi)->f_0)) + xi_fr(pnx_fcw, x1 * ((double)((struct o_1027a9f0_2 *)edi)->f_0)));
     arg1->f_0 = (float)((float)d9);
-    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * ((double)((struct o_1027aee0_0 *)esi)->f_4)) + xi_fr(pnx_fcw, x1 * ((double)((struct o_1027aee0_0 *)edi)->f_4)));
+    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * ((double)((struct o_1027a9f0_2 *)esi)->f_4)) + xi_fr(pnx_fcw, x1 * ((double)((struct o_1027a9f0_2 *)edi)->f_4)));
     arg1->f_4 = (float)((float)d10);
-    d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * ((double)((struct o_1027aee0_0 *)esi)->f_8)) + xi_fr(pnx_fcw, x1 * ((double)((struct o_1027aee0_0 *)edi)->f_8)));
+    d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * ((double)((struct o_1027a9f0_2 *)esi)->f_8)) + xi_fr(pnx_fcw, x1 * ((double)((struct o_1027a9f0_2 *)edi)->f_8)));
     arg1->f_8 = (float)((float)d11);
-    d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x1 * ((double)((struct o_1027aee0_0 *)edi)->f_c)) + xi_fr(pnx_fcw, x0 * ((double)((struct o_1027aee0_0 *)esi)->f_c)));
+    d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x1 * ((double)((struct o_1027a9f0_2 *)edi)->f_c)) + xi_fr(pnx_fcw, x0 * ((double)((struct o_1027a9f0_2 *)esi)->f_c)));
     arg1->f_c = (float)((float)d12);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return eax;
 L_1027b3c9:;
 E_1027b3c9:;
-    d13 = (double)((struct o_1027aee0_0 *)esi)->f_4;
+    d13 = (double)((struct o_1027a9f0_2 *)esi)->f_4;
     arg1->f_0 = (float)((float)(-d13));
-    *(uint32_t *)&arg1->f_4 = *(uint32_t *)&((struct o_1027aee0_0 *)esi)->f_0;
-    d14 = (double)((struct o_1027aee0_0 *)esi)->f_c;
+    *(uint32_t *)&arg1->f_4 = *(uint32_t *)&((struct o_1027a9f0_2 *)esi)->f_0;
+    d14 = (double)((struct o_1027a9f0_2 *)esi)->f_c;
     arg1->f_8 = (float)((float)(-d14));
-    t15 = *(uint32_t *)&((struct o_1027aee0_0 *)esi)->f_8;
+    t15 = *(uint32_t *)&((struct o_1027a9f0_2 *)esi)->f_8;
     d16 = xi_fr(pnx_fcw, g_1032ab90 - ((double)arg_0x10));
     *(uint32_t *)&arg1->f_c = (uint32_t)t15;
     d17 = xi_fr(pnx_fcw, sin(xi_fr(pnx_fcw, ((double)arg_0x10) * ((double)g_1032df98))));
     d18 = xi_fr(pnx_fcw, sin(xi_fr(pnx_fcw, d16 * g_10340b38)));
-    d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d17 * ((double)arg1->f_0)) + xi_fr(pnx_fcw, d18 * ((double)((struct o_1027aee0_0 *)esi)->f_0)));
+    d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d17 * ((double)arg1->f_0)) + xi_fr(pnx_fcw, d18 * ((double)((struct o_1027a9f0_2 *)esi)->f_0)));
     arg1->f_0 = (float)((float)d19);
-    d20 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d18 * ((double)((struct o_1027aee0_0 *)esi)->f_4)) + xi_fr(pnx_fcw, d17 * ((double)arg1->f_4)));
+    d20 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d18 * ((double)((struct o_1027a9f0_2 *)esi)->f_4)) + xi_fr(pnx_fcw, d17 * ((double)arg1->f_4)));
     arg1->f_4 = (float)((float)d20);
-    d21 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d17 * ((double)arg1->f_8)) + xi_fr(pnx_fcw, d18 * ((double)((struct o_1027aee0_0 *)esi)->f_8)));
+    d21 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d17 * ((double)arg1->f_8)) + xi_fr(pnx_fcw, d18 * ((double)((struct o_1027a9f0_2 *)esi)->f_8)));
     arg1->f_8 = (float)((float)d21);
-    d22 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d17 * ((double)arg1->f_c)) + xi_fr(pnx_fcw, d18 * ((double)((struct o_1027aee0_0 *)esi)->f_c)));
+    d22 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d17 * ((double)arg1->f_c)) + xi_fr(pnx_fcw, d18 * ((double)((struct o_1027a9f0_2 *)esi)->f_c)));
     arg1->f_c = (float)((float)d22);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -182,4 +182,4 @@ E_1027b3c9:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SceneCamera_do__CIacos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a8) SceneCamera_do__CIacos(((a0) == 0x1027b323u ? 1u : (a0) == 0x1027b33cu ? 2u : (a0) == 0x1027b345u ? 3u : (a0) == 0x1027b37du ? 4u : (a0) == 0x1027b38bu ? 5u : (a0) == 0x1027b3c9u ? 6u : 0u), (struct o_1027aee0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (struct o_1000a550_3 *)(uintptr_t)(a6), (struct o_1000a550_3 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))
+#define SceneCamera_do__CIacos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a8) SceneCamera_do__CIacos(((a0) == 0x1027b323u ? 1u : (a0) == 0x1027b33cu ? 2u : (a0) == 0x1027b345u ? 3u : (a0) == 0x1027b37du ? 4u : (a0) == 0x1027b38bu ? 5u : (a0) == 0x1027b3c9u ? 6u : 0u), (struct o_1027a9f0_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_1024e000_v164 *)(uintptr_t)(a6), (struct o_1024e000_v164 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))

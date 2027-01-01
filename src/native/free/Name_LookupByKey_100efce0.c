@@ -1,25 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100efce0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100efce0 */
+#define XI_TYPED
 #include "Name_LookupByKey_100efce0.h"
 
-void Name_LookupByKey(uint32_t param_1, uint32_t *out_eax)
+void Name_LookupByKey(uintptr_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uint32_t piVar2;
-    uVar1 = 0;
-      if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (82240)) != 0) {
-        piVar2 = (uint32_t)((XI_GLOBAL(uint32_t, 0x104df770u)) + 0x14144);
-        do {
-          if (xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) == param_1) {
-            *out_eax = (uint32_t)((uint32_t)((XI_GLOBAL(uint32_t, 0x104df770u)) + 0x14148 + uVar1 * 0x14)); return;
-          }
-          uVar1 = uVar1 + 1;
-          piVar2 = piVar2 + 4u * (uint32_t)(5);
-        } while (uVar1 < xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (82240)));
-      }
-      *out_eax = (uint32_t)(0x1036203cu); return;
-/* COW_LIFTED END */
+    uint32_t eax;
+    uintptr_t ecx;
+    uint32_t edx;
+    uintptr_t esi;
+    uint32_t t1;
+    if (((struct o_100e19a0_v0 *)g_104df770)->f_14140 == 0u)
+    {
+        goto L_100efd0a;
+    }
+    edx = ((struct o_100e19a0_v0 *)g_104df770)->f_14140;
+    esi = g_104df770;
+    eax = 0u;
+    ecx = (uint32_t)esi + 0x14144u;
+L_100efcfe:;
+    t1 = ((struct o_1000b1b0_v11 *)ecx)->f_0;
+    if (t1 == param_1)
+    {
+        goto L_100efd12;
+    }
+    if ((eax + 1u) < edx)
+    {
+        eax = eax + 1u;
+        ecx = (uintptr_t)((((struct o_1000b1b0_v11 *)ecx) + (1)));
+        goto L_100efcfe;
+    }
+L_100efd0a:;
+    {
+        *out_eax = (uintptr_t)(&g_1036203c);
+        return;
+    }
+L_100efd12:;
+    {
+        *out_eax = ((eax * 0x14u) + (uint32_t)esi) + 0x14148u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Name_LookupByKey(a0, a1) Name_LookupByKey((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

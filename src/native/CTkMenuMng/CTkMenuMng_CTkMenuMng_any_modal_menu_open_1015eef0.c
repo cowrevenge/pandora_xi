@@ -14,20 +14,20 @@ void CTkMenuMng_CTkMenuMng_any_modal_menu_open(uintptr_t *out_eax)
     L_1015eeff:;
         if (((struct o_1015eea0_v1 *)esi)->f_0 == 0)
         {
-            eax = (uintptr_t)((struct o_1015eea0_v1 *)esi)->f_0;
+            eax = ((struct o_1015eea0_v1 *)esi)->f_0;
         }
         else
         {
-            eax = (uintptr_t)((struct o_1015eea0_v1 *)esi)->f_0;
-            if ((*((uintptr_t **)eax)) == 0)
+            eax = ((struct o_1015eea0_v1 *)esi)->f_0;
+            if ((*((uintptr_t *)eax)) == 0)
             {
-                eax = (uintptr_t)(*((uintptr_t **)eax));
+                eax = *((uintptr_t *)eax);
             }
             else
             {
-                eax = (uintptr_t)(*((uintptr_t **)eax));
-                *out_eax = (uintptr_t)((uintptr_t *)eax);
-                t1 = XI_CALL_AT(0, (uintptr_t)((struct o_1002dc10_v2404 *)(*((uintptr_t *)eax)))->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uintptr_t *)eax));
+                eax = *((uintptr_t *)eax);
+                *out_eax = eax;
+                t1 = XI_CALL_AT(0, (uintptr_t)((struct o_1002dc10_v2401 *)(*((uintptr_t *)eax)))->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
                 eax = t1;
             }
         }

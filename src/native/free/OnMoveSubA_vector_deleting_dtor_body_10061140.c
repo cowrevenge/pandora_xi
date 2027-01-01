@@ -7,33 +7,115 @@
 
 void OnMoveSubA_vector_deleting_dtor_body(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_esi = (*out_ecx);
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t in0_eax = (*out_eax);
+    uint32_t in_eax = in0_eax;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in_ebx = 0u;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uint32_t in_ebp = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if ((param_2 & 2) == 0) {
-        *out_eax = (YmResource_dtor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), out_edx), 0u);
-        *out_eax = CMoTask_Destructor((*out_ecx), (*out_eax), (pnx_esp - 0x4u), out_edx);
-        if ((param_2 & 1) != 0) {
-          *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), pnx_esp, param_1, &pnx_callee_edx);
+    if ((param_2 & 2u) == 0u) goto L_10061196;
+    if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, param_1 - 4u)) - 1u) < 0)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, param_1 - 4u)) - 1u;
+        ecx = xi_ld32(XI_PTR(unsigned char *, param_1 - 4u)) * 0xfu;
+        edx = in_edx;
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, param_1 - 4u)) - 1u;
+        esi = param_1 + xi_ld32(XI_PTR(unsigned char *, param_1 - 4u)) * 0x78u;
+        edx = in_edx;
+        edi = eax + 1u;
+L_10061164: ;
+        if (esi == 0x78u)
+        {
+            esi = esi - 0x78u;
+            ecx = 0u;
         }
-        *out_eax = (uint32_t)(param_1); return;
-      }
-      iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (-4));
-      if (-1 < iVar1 + -1) {
-        do {
-          *out_eax = (YmResource_dtor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), out_edx), 0u);
-          *out_eax = CMoTask_Destructor((*out_ecx), (*out_eax), (pnx_esp - 0x4u), out_edx);
-          iVar1 = iVar1 + -1;
-        } while (iVar1 != 0);
-      }
-      if ((param_2 & 1) != 0) {
-        *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), pnx_esp, param_1 + -4, &pnx_callee_edx);
-      }
-      *out_eax = (uint32_t)(param_1 + -4); return;
-/* COW_LIFTED END */
+        else
+        {
+            esi = esi - 0x78u;
+            ecx = esi + 0x34u;
+        }
+        *out_eax = eax;
+        *out_edx = edx;
+        t1 = YmResource_dtor(XI_CAST(unsigned char *, ecx), (*out_edx), (pnx_sp0_src - 0x14u), out_edx);
+        t2 = (*out_edx);
+        eax = t1;
+        edx = t2;
+        *out_eax = eax;
+        { *out_edx = edx; t3 = CMoTask_Destructor(esi, (*out_eax), (pnx_sp0_src - 0x14u), out_edx); }
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
+        eax = t3;
+        ecx = t4;
+        edx = t5;
+        if (edi != 1u)
+        {
+            edi = edi - 1u;
+            goto L_10061164;
+        }
+    }
+    if (param_2 & 1u)
+    {
+        Mem_FreeBlockMergeNeighbours((*out_edx), (pnx_sp0_src - 0x14u), param_1 - 4u, out_edx);
+    }
+    reg_ebx = in_ebx;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    { *out_eax = param_1 - 4u; return; }
+L_10061196: ;
+    if (param_1 == 0u)
+    {
+        ecx = 0u;
+    }
+    else
+    {
+        ecx = param_1 + 0x34u;
+    }
+    *out_eax = in_eax;
+    *out_edx = in_edx;
+    t6 = YmResource_dtor(XI_CAST(unsigned char *, ecx), (*out_edx), (pnx_sp0_src - 0xcu), out_edx);
+    t7 = (*out_edx);
+    eax = t6;
+    edx = t7;
+    *out_eax = eax;
+    { *out_edx = edx; t8 = CMoTask_Destructor(param_1, (*out_eax), (pnx_sp0_src - 0xcu), out_edx); }
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
+    eax = t8;
+    ecx = t9;
+    edx = t10;
+    if (param_2 & 1u)
+    {
+        Mem_FreeBlockMergeNeighbours((*out_edx), (pnx_sp0_src - 0x10u), param_1, out_edx);
+    }
+    reg_ebx = in_ebx;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    reg_ebp = in_ebp;
+    { *out_eax = param_1; return; }
 }

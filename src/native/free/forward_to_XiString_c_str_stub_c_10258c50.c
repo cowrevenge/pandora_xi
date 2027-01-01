@@ -1,16 +1,14 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10258c50 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10258c50.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "forward_to_XiString_c_str_stub_c_10258c50.h"
 #include "XiString_c_str_1018d470.h"
 
-void forward_to_XiString_c_str_stub_c(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t forward_to_XiString_c_str_stub_c(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    void pnx_tail_1018d470_10258c50(uintptr_t, uintptr_t);
-    uintptr_t pnx_callee_eax = 0u;
-    pnx_tail_1018d470_10258c50((uintptr_t)((struct o_1018d470_0 *)((struct o_1007b1c0_v283 *)(*out_ecx))), (uintptr_t)(&pnx_callee_eax));
-    return;
-    return;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t in0_ecx = (*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    { pnx_callee_eax = in_eax; return (XiString_c_str(XI_CAST(uint32_t *, self + 4u), &pnx_callee_eax), pnx_callee_eax); }
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define forward_to_XiString_c_str_stub_c(a0, a1, a2) forward_to_XiString_c_str_stub_c((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b(uint32_t *arg4, float *arg1, uint32_t in_fswx, uint32_t arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b(struct o_100013c0_t3 *arg4, float *arg1, uint32_t in_fswx, uint32_t arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -60,36 +60,36 @@ void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b(uint32_t *ar
         goto L_102938ac;
     }
     eax = t3;
-    *arg4 = eax;
+    arg4->f_0 = eax;
     return;
 L_102938ac:;
     if (((int32_t)eax) >= 2)
     {
         goto L_102938bd;
     }
-    *arg4 = 2u;
+    arg4->f_0 = 2u;
     return;
 L_102938bd:;
     if (((int32_t)eax) >= 8)
     {
         goto L_102938ce;
     }
-    *arg4 = 4u;
+    arg4->f_0 = 4u;
     return;
 L_102938ce:;
     if (((int32_t)eax) >= 128)
     {
         goto L_102938e1;
     }
-    *arg4 = 8u;
+    arg4->f_0 = 8u;
     return;
 L_102938e1:;
     t4 = (((((int32_t)eax) >= 32768) - 1u) & 0xfffffff0u) + 0x20u;
-    *arg4 = t4;
+    arg4->f_0 = t4;
     return;
 }
 
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b((uint32_t *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b((struct o_100013c0_t3 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

@@ -7,11 +7,11 @@ void d3d_present(uint32_t pnx_entry, struct o_100035b0_1 *self, uintptr_t in_edi
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uint32_t ecx;
@@ -31,10 +31,10 @@ void d3d_present(uint32_t pnx_entry, struct o_100035b0_1 *self, uintptr_t in_edi
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100035b9;
         case 2:
             eax = (uint32_t)(*out_eax);
@@ -42,10 +42,10 @@ void d3d_present(uint32_t pnx_entry, struct o_100035b0_1 *self, uintptr_t in_edi
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100035cf;
         case 3:
             eax = (uint32_t)(*out_eax);
@@ -53,10 +53,10 @@ void d3d_present(uint32_t pnx_entry, struct o_100035b0_1 *self, uintptr_t in_edi
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100035d6;
         case 4:
             eax = (uint32_t)(*out_eax);
@@ -64,25 +64,24 @@ void d3d_present(uint32_t pnx_entry, struct o_100035b0_1 *self, uintptr_t in_edi
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100035e3;
         case 5:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_100035e7;
         default:
             break;
     }
-E_100035b0:;
     edx = in_edx;
     esi = 0x64u;
 L_100035b9:;
@@ -91,7 +90,7 @@ E_100035b9:;
     *out_eax = t1;
     *out_edx = edx;
     t2 = *self->f_8;
-    t3 = XI_CALL_AT(-8, (uintptr_t)t2->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u);
+    t3 = XI_CALL_AT(-8, (uintptr_t)t2->f_3c, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 5u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u);
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);
     if (t3 == 0)
@@ -107,7 +106,7 @@ E_100035cf:;
     {
     E_100035d6:;
         *out_edx = edx;
-        (ErrorReport_NoOpVarargsA(), 0u);
+        ErrorReport_NoOpVarargsA();
         t6 = (uint32_t)(*out_edx);
         edx = t6;
     }

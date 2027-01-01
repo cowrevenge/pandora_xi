@@ -40,10 +40,10 @@ uint32_t gcItemTradeMakeSet(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out
 L_100ebacb:;
     return (uint32_t)eax & 0xffffff00u;
 L_100ebace:;
-    ((struct o_100a2720_v11 *)eax)->f_4 = 2u;
+    ((struct o_10099ae0_v251 *)eax)->f_4 = 2u;
     t3 = g_104dfd98;
     t4 = ((struct o_10014220_v6 *)g_104dfd98)->f_19518;
-    ((struct o_100a2720_v11 *)eax)->f_8_2 = (uint16_t)((uint16_t)t4);
+    ((struct o_10099ae0_v251 *)eax)->f_8 = (uint16_t)((uint16_t)t4);
     *out_eax = eax;
     t5 = enQueSet((struct o_100ddd20_0 *)eax, 0xcu, 0u, &pnx_callee_edx);
     return ((uint32_t)t5 & 0xffffff00u) | 1u;

@@ -1,16 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a3780.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a3780 */
+#define XI_TYPED
 #include "Sqgx_ResetCounter_102a3780.h"
 
-void Sqgx_ResetCounter(uint32_t *out_eax)
+void Sqgx_ResetCounter(uintptr_t *out_eax)
 {
-*out_eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2840), (uint32_t)(0));
-      return;
-/* COW_LIFTED END */
+    ((struct o_1024d2e0_v104 *)g_1099d200)->f_b18 = 0u;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Sqgx_ResetCounter(a0) Sqgx_ResetCounter((uintptr_t *)(uintptr_t)(a0))

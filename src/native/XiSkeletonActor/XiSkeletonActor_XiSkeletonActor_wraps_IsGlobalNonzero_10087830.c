@@ -5,10 +5,20 @@
 
 void XiSkeletonActor_XiSkeletonActor_wraps_IsGlobalNonzero(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    char cVar1;
-    cVar1 = XiSkeletonActor_fn_10087670();
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)((-(cVar1 != '\0')) & ((struct o_10480825 *)((unsigned char *)&g_10480824.f_0_4 + 1))->f_0_4)) & 0xffu));
-    return;
+    uint32_t reg_ecx = param_1;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t t1;
+    uint32_t t2;
+    reg_ecx = param_1;
+    t1 = XiSkeletonActor_fn_10087670();
+    t2 = reg_ecx;
+    eax = t1;
+    ecx = t2;
+    {
+        *out_eax = (eax & 0xffffff00u) | (((uint8_t)(-(((uint8_t)eax) != 0u))) & (*((uint8_t *)((unsigned char *)&g_10480824.f_0_4 + 1))));
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

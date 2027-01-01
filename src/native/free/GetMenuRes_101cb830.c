@@ -4,7 +4,7 @@
 
 uint32_t GetMenuRes(uint32_t arg1, uint32_t in_eax)
 {
-uint32_t ecx;
+    uint32_t ecx;
 
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
     {
@@ -14,5 +14,4 @@ uint32_t ecx;
     return in_eax & 0xffff0000u;
 L_101cb83e: ;
     return (arg1 * 0xbu & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 * 0x2cu + ecx + 0x9868u));
-    return 0u;
 }

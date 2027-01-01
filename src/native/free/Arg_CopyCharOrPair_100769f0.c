@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "Arg_CopyCharOrPair_100769f0.h"
 
-uint32_t Arg_CopyCharOrPair(struct o_100769f0_0 *arg1, struct o_100769f0_0 *arg2, uint32_t arg3, uintptr_t in_edx)
+uintptr_t Arg_CopyCharOrPair(struct o_100769f0_0 *arg1, struct o_100769f0_0 *arg2, uintptr_t arg3, uintptr_t in_edx)
 {
     uintptr_t ebx;
     uintptr_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     if (((int32_t)arg3) <= 0)
     {
         esi = arg3;
@@ -45,12 +45,12 @@ L_10076a1a:;
     {
         ecx = (uintptr_t)(((uint8_t *)ecx) + (1));
         ebx = (uintptr_t)(((uint8_t *)ebx) + (1));
-        esi = esi - 1u;
+        esi = (uint32_t)esi - 1u;
         edi = edi + 1u;
         goto L_10076a1a;
     }
-    esi = esi - 1u;
-    return arg3 - esi;
+    esi = (uint32_t)esi - 1u;
+    return (uint32_t)arg3 - ((uint32_t)esi);
 L_10076a31:;
     if (((int8_t)((uint32_t)ebx)) >= 0)
     {
@@ -71,11 +71,11 @@ L_10076a31:;
     return 2u;
 L_10076a56:;
     arg1->f_0 = (uint8_t)((uint8_t)edx);
-    esi = arg3 - 1u;
+    esi = (uint32_t)arg3 - 1u;
 L_10076a5d:;
-    return arg3 - esi;
+    return (uint32_t)arg3 - (uint32_t)esi;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Arg_CopyCharOrPair(a0, a1, a2, a3) Arg_CopyCharOrPair((struct o_100769f0_0 *)(uintptr_t)(a0), (struct o_100769f0_0 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))
+#define Arg_CopyCharOrPair(a0, a1, a2, a3) ((uint32_t)(uintptr_t)Arg_CopyCharOrPair((struct o_100769f0_0 *)(uintptr_t)(a0), (struct o_100769f0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))

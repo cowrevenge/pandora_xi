@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkZip_GetResFile(uint32_t param_1);
+uint32_t YkZip_GetResFile(uint32_t param_1);

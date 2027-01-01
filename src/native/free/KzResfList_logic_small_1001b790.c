@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "KzResfList_logic_small_1001b790.h"
 
-void KzResfList_logic_small(struct o_10001cc0_1 *param_1)
+void KzResfList_logic_small(struct o_100013c0_v172 *param_1)
 {
-    int iVar1;
-    iVar1 = (int)(uint32_t)((uint32_t)(param_1->f_18 + (-1)));
-    param_1->f_18 = (uint32_t)iVar1;
+    uint32_t iVar1;
+    iVar1 = (uint32_t)((uint32_t)(param_1->f_18 + (-1)));
+    param_1->f_18 = iVar1;
     if (iVar1 < 0)
     {
         param_1->f_18 = 0;
@@ -15,4 +15,4 @@ void KzResfList_logic_small(struct o_10001cc0_1 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzResfList_logic_small(a0) KzResfList_logic_small((struct o_10001cc0_1 *)(uintptr_t)(a0))
+#define KzResfList_logic_small(a0) KzResfList_logic_small((struct o_100013c0_v172 *)(uintptr_t)(a0))

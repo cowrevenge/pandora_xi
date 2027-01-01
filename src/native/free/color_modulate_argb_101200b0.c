@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "color_modulate_argb_101200b0.h"
 
-uint32_t color_modulate_argb(uintptr_t arg1, uintptr_t arg2, uintptr_t *out_edx)
+uintptr_t color_modulate_argb(uintptr_t arg1, uintptr_t arg2, uintptr_t *out_edx)
 {
     uint32_t ecx;
     uint32_t edi;
@@ -50,4 +50,4 @@ uint32_t color_modulate_argb(uintptr_t arg1, uintptr_t arg2, uintptr_t *out_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define color_modulate_argb(a0, a1, a2) color_modulate_argb((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define color_modulate_argb(a0, a1, a2) ((uint32_t)(uintptr_t)color_modulate_argb((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

@@ -5,27 +5,24 @@
 
 void FireMagic_inner_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
+    uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
+
     if (arg1 >= 0x400u) goto L_1022b3aa;
     if ((XI_GLOBAL(uint32_t, 0x10667a74u)) == 0u) goto L_1022b3aa;
     edi = (XI_GLOBAL(uint32_t, 0x10667a74u));
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = Acter_NoneOfIdsInTable_shared_step(0x30u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 0u) goto L_1022b3a0;
     ecx = t2;
     edx = t3;
-    pnx_esp = pnx_sp0_src - 0x8u;
     t4 = Acter_NoneOfIdsInTable_shared_step(0xe6u);
     if ((uint8_t)t4 != 0u) goto L_1022b3a0;
     if (arg2 != 0u) goto L_1022b38c;

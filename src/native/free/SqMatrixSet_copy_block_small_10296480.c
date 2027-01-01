@@ -8,7 +8,7 @@ uint32_t SqMatrixSet_copy_block_small(uintptr_t dst, uintptr_t src, uint32_t in_
     {
         for (uint32_t i = 0u; i < 9u; ++i)
         {
-            *((uint32_t *)dst) = *((uint32_t *)src);
+            ((struct o_100013c0_t3 *)dst)->f_0 = ((struct o_100013c0_t3 *)src)->f_0;
             dst = (uint32_t)dst - (4u);
             src = (uint32_t)src - (4u);
         }
@@ -17,7 +17,7 @@ uint32_t SqMatrixSet_copy_block_small(uintptr_t dst, uintptr_t src, uint32_t in_
     {
         for (uint32_t i = 0u; i < 9u; ++i)
         {
-            *((uint32_t *)dst) = *((uint32_t *)src);
+            ((struct o_100013c0_t3 *)dst)->f_0 = ((struct o_100013c0_t3 *)src)->f_0;
             dst = (uint32_t)dst + (4u);
             src = (uint32_t)src + (4u);
         }

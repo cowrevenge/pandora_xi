@@ -23,8 +23,8 @@ void sqsdGlowNew(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10298ec0_v13 *uVar1;
-    uVar1 = ((struct o_10298ec0_v13 *)sqMemPoolAlloc(-24, 0x0u, 33u, 1u, 100u, (uintptr_t)(&g_103bc06c), 33u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    struct o_102908c0_v26 *uVar1;
+    uVar1 = ((struct o_102908c0_v26 *)sqMemPoolAlloc(-24, 0x0u, 33u, 1u, 100u, (uintptr_t)(&g_103bc06c), 33u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     (sqsdGlow_Init((struct o_10299890_0 *)uVar1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;

@@ -21,15 +21,15 @@ uint32_t soldier_bit_math_routine(struct o_101d7020_0 *self, uint32_t arg1, uint
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10028cd0_v172 *eax;
+    struct o_10028cd0_v170 *eax;
     uint32_t ecx;
     uint32_t edx;
-    struct o_10028cd0_v172 *t1;
+    struct o_10028cd0_v170 *t1;
     uint32_t t2;
     struct o_1000da80_t3 *t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = (YkSoldier_bit_math_small_a((struct o_101d6e20_0 *)self, arg1, &pnx_callee_eax), ((struct o_10028cd0_v172 *)pnx_callee_eax));
+    t1 = (YkSoldier_bit_math_small_a((struct o_101d6e20_0 *)self, arg1, &pnx_callee_eax), ((struct o_10028cd0_v170 *)pnx_callee_eax));
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {

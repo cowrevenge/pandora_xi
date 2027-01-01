@@ -25,7 +25,7 @@ uint32_t TargetMenuSubB_copy_first_text_bounded(struct o_10154b30_0 *self, uintp
     uint32_t t4;
     uint32_t t5;
     arg1[0] = (uint8_t)0u;
-    t1 = self->a_4[3];
+    t1 = self->f_10;
     t2 = ((uint32_t)TargetMenuSubB_do_IsTypeOne(-40, arg4, t1, (uintptr_t)arg1, arg2, arg3, 0u, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_ecx, out_edx));
     if (t2 == 0u)
     {
@@ -37,12 +37,12 @@ uint32_t TargetMenuSubB_copy_first_text_bounded(struct o_10154b30_0 *self, uintp
         arg1[(int32_t)eax] = (uint8_t)0x20u;
         eax = eax + 1u;
     }
-    t3 = self->a_4[5];
+    t3 = self->f_18;
     *out_edx = t3;
     t4 = ((uint32_t)TargetMenuSubB_do_IsTypeOne(-40, arg4, t3, (uintptr_t)(&arg1[(int32_t)eax]), (uint32_t)arg2 - eax, arg3, 0u, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_ecx, out_edx));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    return t4;
+    return eax;
 }
 
 #undef TargetMenuSubB_do_IsTypeOne

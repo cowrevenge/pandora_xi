@@ -14,7 +14,7 @@
 extern uintptr_t DmsgText_Bind(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define DmsgText_Bind(sp, ...) (DmsgText_Bind)(__VA_ARGS__)
 #endif
-uintptr_t DmsgText_Assign(struct o_102579a0_0 *self, struct o_10072fd0_11 *arg1, uintptr_t arg2, uintptr_t in_edx)
+uintptr_t DmsgText_Assign(struct o_102579a0_0 *self, struct o_10153ef0_v30 *arg1, uintptr_t arg2, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -41,4 +41,4 @@ uintptr_t DmsgText_Assign(struct o_102579a0_0 *self, struct o_10072fd0_11 *arg1,
 #undef DmsgText_Bind
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_Assign(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a4) DmsgText_Assign((struct o_102579a0_0 *)(uintptr_t)(a0), (struct o_10072fd0_11 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))))
+#define DmsgText_Assign(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a4) DmsgText_Assign((struct o_102579a0_0 *)(uintptr_t)(a0), (struct o_10153ef0_v30 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))))

@@ -1,44 +1,46 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10261730 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10261730.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseFilter_StreamTime_10261730.h"
 
-uintptr_t CBaseFilter_StreamTime(struct o_10261730_0 *self, struct o_10056160_v51 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t CBaseFilter_StreamTime(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t eax;
-    uintptr_t edx;
-    uintptr_t t1;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uintptr_t t5;
+    uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    if (self->f_18 != 0)
+    if (xi_ld32(self + (24)) != 0u)
     {
-        eax = (uintptr_t)self->f_18;
+        eax = xi_ld32(self + (24));
         goto L_10261745;
     }
     return 0x80040213u;
-L_10261745:;
-    *out_eax = (uintptr_t)((struct o_n17444 **)eax);
+L_10261745: ;
+    *out_eax = eax;
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(-8, (uintptr_t)(*((struct o_n17444 **)eax))->f_c, 0x10u, (uintptr_t)(*((struct o_n17444 **)eax)), (uintptr_t)in_edx, (uintptr_t)((struct o_n17444 **)eax), 2u, (uintptr_t)((struct o_n17444 **)eax), (uintptr_t)arg1);
-    t2 = (uint32_t)(*out_edx);
-    if (((int32_t)t1) < 0)
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 8u);
+    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (12))), 0x10u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(eax), 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg1));
+    t2 = (*out_edx);
+    if ((int32_t)t1 < 0)
     {
         eax = t1;
         edx = t2;
     }
     else
     {
-        t3 = arg1->f_0 - (uint32_t)self->f_20;
-        t4 = arg1->f_4;
-        t5 = self->f_20;
-        t6 = arg1->f_0;
-        arg1->f_0 = t3;
-        t7 = (t4 - (uint32_t)self->f_24) - (t6 < (uint32_t)t5);
-        arg1->f_4 = t7;
+        t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) - xi_ld32(self + (32));
+        t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+        t5 = xi_ld32(self + (32));
+        t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+        xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t3));
+        t7 = t4 - xi_ld32(self + (36)) - (t6 < t5);
+        xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t7));
         eax = 0u;
         edx = t5;
     }
@@ -46,6 +48,3 @@ L_10261745:;
     return eax;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseFilter_StreamTime(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CBaseFilter_StreamTime((struct o_10261730_0 *)(uintptr_t)(a0), (struct o_10056160_v51 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -3,17 +3,16 @@
 #include "XiDateTime_AddFrames_1018c060.h"
 #include "Time_Normalize_1018bc40.h"
 
-uintptr_t XiDateTime_AddFrames(uintptr_t *self, uint32_t arg, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiDateTime_AddFrames(struct o_10037ef0_v12 *self, uintptr_t arg, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t sum = (uint32_t)self[0] + arg;
-    *out_eax = sum;
-    *out_edx = arg;
-    *out_ecx = (uintptr_t)self;
-    (void)(Time_Normalize(self, sum, (*out_eax), (*out_edx), out_edx), 0u);
-    *out_edx = (uint32_t)(*out_edx);
-    return (*out_eax);
-    return 0u;
+    uintptr_t t1;
+    uintptr_t t2;
+    t1 = (uint32_t)self->f_0 + ((uint32_t)arg);
+    t2 = (uint32_t)arg;
+    arg = t1;
+    *out_edx = t2;
+    return Time_Normalize(self, arg, t1, t2, out_edx);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiDateTime_AddFrames(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)XiDateTime_AddFrames((uintptr_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define XiDateTime_AddFrames(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)XiDateTime_AddFrames((struct o_10037ef0_v12 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

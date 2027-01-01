@@ -23,7 +23,7 @@ uintptr_t sqmdDMBAlignMem(void *self, uintptr_t arg1, uintptr_t in_eax, uintptr_
     uintptr_t edx;
     uintptr_t esi = in_esi;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     if (((uint32_t)arg1 & 0xfu) == 0u)
@@ -42,7 +42,7 @@ uintptr_t sqmdDMBAlignMem(void *self, uintptr_t arg1, uintptr_t in_eax, uintptr_
             t1 = 0x10u - ((uint32_t)arg1 & 0xfu);
             *out_ecx = (uintptr_t)self;
             *out_edx = edx;
-            t2 = (uint32_t)(SqmdDMB_TraceDelta(arg1, &pnx_callee_eax), pnx_callee_eax);
+            t2 = (SqmdDMB_TraceDelta(arg1, &pnx_callee_eax), pnx_callee_eax);
             t3 = (*out_ecx);
             t4 = (*out_edx);
             ((uint32_t)fn_10314d95(-28, (*out_ecx), t4, (uintptr_t)(&g_103b8ec8), 0u, edi, t4, esi, &pnx_callee_eax, out_ecx, out_edx, t4, (uintptr_t)(&g_103b8ec8)));

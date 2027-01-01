@@ -6,9 +6,9 @@
 /* not converted yet: YkJpeg_YkJpeg_PutBytes */
 #ifdef XI_JUDGE32
 #include "YkJpeg_YkJpeg_PutBytes_101d09e0.h"
-#define YkJpeg_YkJpeg_PutBytes(a0, a1, a2) (YkJpeg_YkJpeg_PutBytes)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
+#define YkJpeg_YkJpeg_PutBytes(a0, a1, a2) ((uintptr_t)(uint32_t)(YkJpeg_YkJpeg_PutBytes)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
 #else
-extern void YkJpeg_YkJpeg_PutBytes(uintptr_t, uintptr_t, uintptr_t);
+extern uintptr_t YkJpeg_YkJpeg_PutBytes(uintptr_t, uintptr_t, uintptr_t);
 #endif
 uint32_t YkJpeg_do_YkChangeDebug(struct o_101d0740_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
@@ -25,7 +25,7 @@ uint32_t YkJpeg_do_YkChangeDebug(struct o_101d0740_0 *self, uint32_t in_eax, uin
 L_101d0751:;
     t1 = (YkChangeDebug((struct o_101d0a60_0 *)ecx), 0u);
     t2 = (uint32_t)(*out_edx);
-    (YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, (uintptr_t)(&g_1037e32a), 2u), 0u);
+    (((uint32_t)YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, (uintptr_t)(&g_1037e32a), 2u)), 0u);
     t3 = ((int32_t)self->f_8->f_c) >= ((int32_t)self->f_8->f_10);
     *out_edx = self->f_8->f_10;
     return t3;

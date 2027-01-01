@@ -19,7 +19,7 @@ uintptr_t YkWndParty_LeaderCallBack(void *self, uint32_t arg2, uint32_t in_eax, 
     uintptr_t edx;
     uintptr_t t1;
     void *t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
@@ -31,19 +31,19 @@ uintptr_t YkWndParty_LeaderCallBack(void *self, uint32_t arg2, uint32_t in_eax, 
     }
     else
     {
-        if (((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0 == 0)
+        if (g_106643a8 == 0)
         {
-            ecx = ((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0;
+            ecx = g_106643a8;
             edx = in_edx;
         }
         else
         {
-            ecx = ((struct o_106643a8 *)&g_10662e98.a_1510[0])->f_0;
+            ecx = g_106643a8;
             *out_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg2);
             *out_edx = in_edx;
             t1 = (gcGroupChangeSet2(out_eax, out_ecx, out_edx), (*out_eax));
             t2 = ((void *)(*out_ecx));
-            t3 = (uint32_t)(*out_edx);
+            t3 = (*out_edx);
             if (t1 == 0)
             {
                 ecx = (uintptr_t)t2;
@@ -55,7 +55,7 @@ uintptr_t YkWndParty_LeaderCallBack(void *self, uint32_t arg2, uint32_t in_eax, 
                 ecx = (uintptr_t)t2;
                 edx = t3;
                 *out_ecx = (uintptr_t)((void *)ecx);
-                *out_edx = (uint32_t)edx;
+                *out_edx = edx;
                 send_0x077_group_change2(((void *)(*out_ecx)), 0u, (uint32_t)eax + 2u, 7u, 0u, out_eax, out_ecx, out_edx);
                 t4 = (*out_ecx);
                 t5 = (*out_edx);

@@ -3,7 +3,7 @@
 #include "SqMatrixConnect_do_M4fRotateInOrder_10280740.h"
 #include "M4fRotateInOrder_102807a0.h"
 
-uint32_t SqMatrixConnect_do_M4fRotateInOrder(uintptr_t arg5, uintptr_t arg1, uint32_t in_edx, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t SqMatrixConnect_do_M4fRotateInOrder(uintptr_t arg5, uintptr_t arg1, uint32_t in_edx, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -13,7 +13,7 @@ uint32_t SqMatrixConnect_do_M4fRotateInOrder(uintptr_t arg5, uintptr_t arg1, uin
     double d4;
     double d5;
     double d6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     d1 = (double)((float)xi_fr(pnx_fcw, sin((double)arg_0x10)));
     d2 = (double)((float)xi_fr(pnx_fcw, cos((double)arg_0x10)));
@@ -23,7 +23,7 @@ uint32_t SqMatrixConnect_do_M4fRotateInOrder(uintptr_t arg5, uintptr_t arg1, uin
     d6 = (double)((float)xi_fr(pnx_fcw, cos((double)arg_0x8)));
     *out_eax = arg5;
     *out_edx = in_edx;
-    t7 = ((XI_AT(-36) M4fRotateInOrder(0u, (void *)(*out_ecx), cow_f2bits(d3), cow_f2bits(d1), arg5, (struct o_10032fe0_1 *)arg1, cow_f2bits(d5), cow_f2bits(d2), cow_f2bits(d1), arg5, cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
+    t7 = ((XI_AT(-36) M4fRotateInOrder(0u, (void *)(*out_ecx), cow_f2bits(d3), cow_f2bits(d1), arg5, (struct o_10032fe0_1 *)arg1, cow_f2bits(d5), cow_f2bits(d2), cow_f2bits(d1), arg5, cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
     return t7;
@@ -31,4 +31,4 @@ uint32_t SqMatrixConnect_do_M4fRotateInOrder(uintptr_t arg5, uintptr_t arg1, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMatrixConnect_do_M4fRotateInOrder(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a3) SqMatrixConnect_do_M4fRotateInOrder((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define SqMatrixConnect_do_M4fRotateInOrder(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a3) SqMatrixConnect_do_M4fRotateInOrder((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

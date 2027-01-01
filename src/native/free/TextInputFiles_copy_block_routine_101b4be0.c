@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "TextInputFiles_copy_block_routine_101b4be0.h"
 
-uint32_t TextInputFiles_copy_block_routine(struct o_101b4bb0_0 *self, struct o_10001e70_v183 *arg1, uint32_t arg2, uint32_t in_df, uintptr_t *out_edx)
+uint32_t TextInputFiles_copy_block_routine(struct o_101b4bb0_0 *self, struct o_10001e70_v187 *arg1, uint32_t arg2, uint32_t in_df, uintptr_t *out_edx)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -16,7 +16,7 @@ uint32_t TextInputFiles_copy_block_routine(struct o_101b4bb0_0 *self, struct o_1
     ecx = arg2 >> 2u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -40,4 +40,4 @@ L_101b4c18:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_copy_block_routine(a0, a1, a2, a3, a4) TextInputFiles_copy_block_routine((struct o_101b4bb0_0 *)(uintptr_t)(a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define TextInputFiles_copy_block_routine(a0, a1, a2, a3, a4) TextInputFiles_copy_block_routine((struct o_101b4bb0_0 *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

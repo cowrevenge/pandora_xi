@@ -16,9 +16,20 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uint32_t QfInvert(void *self, struct o_10026ef0_0 *arg1, uintptr_t in_edx, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t QfInvert(void *self, struct o_1027a9f0_2 *arg1, uintptr_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_100013c0_t3 l_1c;
+    struct o_10010020_4 l_10;
+    struct o_10010020_4 l_c;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_esi = 0u;
     double d1;
     double d2;
     double d3;
@@ -28,14 +39,14 @@ uint32_t QfInvert(void *self, struct o_10026ef0_0 *arg1, uintptr_t in_edx, uintp
     double d7;
     double d8;
     double d9;
-    uintptr_t eax;
+    uint32_t eax;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     void *t14;
     uintptr_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
     double x0;
@@ -43,9 +54,9 @@ uint32_t QfInvert(void *self, struct o_10026ef0_0 *arg1, uintptr_t in_edx, uintp
     d2 = (double)arg1->f_8;
     d3 = (double)arg1->f_c;
     d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg1->f_0) * ((double)arg1->f_0)) + xi_fr(pnx_fcw, d1 * d1)) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3));
-    if ((xi_fsw(d4, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d4, (double)g_103295d8, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(d4, (double)g_103295d8, (*pnx_top), 1u, (uint32_t)in_fswx) & 0x4100u;
+        eax = xi_fsw(d4, (double)g_103295d8, (*pnx_top), 1u, in_fswx) & 0x4100u;
         x0 = d4;
         goto L_1027b03e;
     }
@@ -64,25 +75,36 @@ L_1027b03e:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t10 = sq_debug_printf(-20, (uintptr_t)(&g_103b27fc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
+    {
+        l_c.f_0 = (uintptr_t)(&g_103b40c0);
+        t10 = sq_debug_printf(-20, (uintptr_t)(&g_103b27fc), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
+    }
     t11 = (*out_ecx);
     t12 = (*out_edx);
     *out_ecx = t11;
     *out_edx = t12;
-    t13 = sq_debug_printf(-24, (uintptr_t)(&g_103b408c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b408c));
+    {
+        l_10.f_0 = (uintptr_t)(&g_103b27fc);
+        t13 = sq_debug_printf(-24, (uintptr_t)(&g_103b408c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b408c));
+    }
     t14 = ((void *)(*out_ecx));
     t15 = (*out_edx);
     *out_ecx = (uintptr_t)t14;
     *out_edx = t15;
-    t16 = ((XI_AT(-36) Sq_PrintFloat4Indented(0u, ((void *)(*out_ecx)), (uintptr_t)arg1, 0u, eax, (*out_edx), 0u, out_ecx, out_edx)), 0u);
+    {
+        l_1c.f_0 = 0u;
+        t16 = (XI_AT(-36) Sq_PrintFloat4Indented(0u, ((void *)(*out_ecx)), (uintptr_t)arg1, 0u, (*out_eax), (*out_edx), reg_esi, out_ecx, out_edx));
+    }
     t17 = (*out_ecx);
     t18 = (*out_edx);
-    (SqQuat_SetIdentity((struct o_1000f790_1 *)arg1), 0u);
+    SqQuat_SetIdentity((struct o_1027ae70_0 *)arg1);
     return 0u;
-    return (uint32_t)eax;
 }
 
 #undef sq_debug_printf
+#undef l_10
+#undef l_1c
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define QfInvert(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a4) QfInvert((void *)(uintptr_t)(a0), (struct o_10026ef0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define QfInvert(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a4) QfInvert((void *)(uintptr_t)(a0), (struct o_1027a9f0_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

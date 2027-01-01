@@ -7,7 +7,7 @@ void forward_to_YkWndItemCtrlEquip_dtor_stub(struct o_10135880_0 *param_1, uintp
 {
     uintptr_t pnx_callee_ecx = 0u;
     param_1->f_0 = (struct o_101315c0_v9 *)c_10333898;
-    YkWndItemCtrlEquip_dtor((struct o_1000d3d0_0 *)(*out_ecx), in_eax, &pnx_callee_ecx, out_edx);
+    YkWndItemCtrlEquip_dtor((struct o_1012ac00_0 *)(*out_ecx), in_eax, &pnx_callee_ecx, out_edx);
     return;
     return;
 }

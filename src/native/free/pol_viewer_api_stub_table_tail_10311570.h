@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void pol_viewer_api_stub_table_tail(unsigned char *self, uint32_t in_cf, uint32_t in_eax, uint32_t in_edx);
+uint32_t pol_viewer_api_stub_table_tail(unsigned char *self, uint32_t in_cf, uint32_t in_eax, uint32_t in_edx);

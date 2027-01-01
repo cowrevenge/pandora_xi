@@ -4,12 +4,7 @@
 
 uintptr_t CMoProcessor_fn_1006cc50(struct o_1005e0e0_0 **self, uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_eax)
 {
-    struct o_1005e0e0_0 *vtable = *self;
-    uint32_t target = vtable->f_2c;
-    *out_eax = (uintptr_t)vtable;
-    XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
-    return (*out_eax);
-    return eax;
+    return XI_CALL((uintptr_t)(*self)->f_2c, 0x17u, (uintptr_t)(*self), (uintptr_t)self, (uintptr_t)edx, 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

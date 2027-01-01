@@ -2,27 +2,36 @@
 #define XI_TYPED
 #include "fn_1006b630_1006b630.h"
 
-void fn_1006b630(uint8_t *param_1)
+uint32_t fn_1006b630(struct o_1006b630_0 *param_1)
 {
-    char cVar1;
-    uint32_t iVar2;
-    cVar1 = param_1[0];
-    iVar2 = 0;
-    if (cVar1 != '\0')
+    uint32_t in_eax = 0u;
+    uint32_t eax;
+    uint32_t edx;
+    if (param_1->a_0[0] == 0u)
     {
-        while (cVar1 != '\n')
-        {
-            cVar1 = param_1[(int32_t)((uint32_t)(iVar2 + 1))];
-            iVar2 = iVar2 + 1;
-            if (cVar1 == '\0')
-            {
-                return;
-            }
-        }
-        param_1[(int32_t)iVar2] = (uint8_t)'\0';
+        eax = (in_eax & 0xffffff00u) | param_1->a_0[0];
+        goto L_1006b64a;
     }
-    return;
+    eax = (in_eax & 0xffffff00u) | param_1->a_0[0];
+    edx = 0u;
+L_1006b638:;
+    if (((uint8_t)eax) == 0xau)
+    {
+        goto L_1006b646;
+    }
+    if (param_1->a_1[(int32_t)edx] != 0u)
+    {
+        eax = (eax & 0xffffff00u) | param_1->a_1[(int32_t)edx];
+        edx = edx + 1u;
+        goto L_1006b638;
+    }
+    eax = (eax & 0xffffff00u) | param_1->a_1[(int32_t)edx];
+    return eax;
+L_1006b646:;
+    param_1->a_0[(int32_t)edx] = (uint8_t)0u;
+L_1006b64a:;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_1006b630(a0) fn_1006b630((uint8_t *)(uintptr_t)(a0))
+#define fn_1006b630(a0) fn_1006b630((struct o_1006b630_0 *)(uintptr_t)(a0))

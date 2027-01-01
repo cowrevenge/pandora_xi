@@ -16,29 +16,29 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uintptr_t format_quest_number(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t format_quest_number(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-8)))
 #else
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uint32_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
+    struct o_10010020_4 l_1c;
+    struct o_10010020_4 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
     struct x_YmMcb l_8;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uint32_t edi;
     uintptr_t edx = (uintptr_t)((struct o_10213c90_v15 **)(*out_edx));
     uintptr_t esi = in_esi;
     uint32_t t1;
@@ -50,76 +50,76 @@ uintptr_t format_quest_number(uint32_t pnx_entry, uintptr_t self, uintptr_t in_e
     switch (pnx_entry)
     {
         case 1:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct o_10213c90_v15 *)(*out_ecx));
             edx = (uintptr_t)((struct o_10213c90_v15 **)(*out_edx));
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_102150fb;
         case 2:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct o_10213c90_v15 *)(*out_ecx));
             edx = (uintptr_t)((struct o_10213c90_v15 **)(*out_edx));
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10215106;
         case 3:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct o_10213c90_v15 *)(*out_ecx));
             edx = (uintptr_t)((struct o_10213c90_v15 **)(*out_edx));
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_1021510c;
         case 4:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct o_10213c90_v15 *)(*out_ecx));
             edx = (uintptr_t)((struct o_10213c90_v15 **)(*out_edx));
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10215111;
         case 5:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((struct o_10213c90_v15 *)(*out_ecx));
             edx = (uintptr_t)((struct o_10213c90_v15 **)(*out_edx));
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
-            in_esi = l_c;
-            *out_edi = l_10;
-            *out_esi = l_c;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
             goto E_10215117;
         default:
             break;
     }
 E_102150c0:;
-    l_c = in_esi;
-    l_10 = in_edi;
-    t1 = ((struct o_102150c0_1 *)self)->a_10[(int32_t)((uint32_t)((struct o_102150c0_1 *)self)->f_138)]->f_24;
-    l_14 = t1;
-    l_18 = (uintptr_t)(&g_10385c7c);
-    l_1c = (uintptr_t)(&l_8);
+    l_c.f_0 = in_esi;
+    l_10.f_0 = in_edi;
+    t1 = ((struct o_102150c0_1 *)self)->a_10[(int32_t)(((struct o_102150c0_1 *)self)->f_138)]->f_24;
+    l_14.f_0 = t1;
+    l_18.f_0 = (uintptr_t)(&g_10385c7c);
+    l_1c.f_0 = (uintptr_t)(&l_8);
     *out_eax = (uintptr_t)(&l_8);
     *out_edx = t1;
     t2 = ((uint32_t)fn_10312031(-32, 0x0u, (uintptr_t)((struct o_10213c90_v15 *)(*out_ecx)), (uintptr_t)(&l_8), (uintptr_t)(&g_10385c7c), in_ebp, edx, esi, esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_8), (uintptr_t)(&g_10385c7c)));
     t3 = (*out_edx);
-    l_14 = 0u;
-    l_18 = (uintptr_t)(&l_8);
+    l_14.f_0 = 0u;
+    l_18.f_0 = (uintptr_t)(&l_8);
     t4 = (pol_viewer_api_slot_698_wrapper_wrapper((uintptr_t)(&l_8), 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     if (((int32_t)t4) <= 0)
     {
@@ -168,4 +168,4 @@ E_10215117:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define format_quest_number(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a7) format_quest_number(((a0) == 0x102150fbu ? 1u : (a0) == 0x10215106u ? 2u : (a0) == 0x1021510cu ? 3u : (a0) == 0x10215111u ? 4u : (a0) == 0x10215117u ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))
+#define format_quest_number(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) format_quest_number(((a0) == 0x102150fbu ? 1u : (a0) == 0x10215106u ? 2u : (a0) == 0x1021510cu ? 3u : (a0) == 0x10215111u ? 4u : (a0) == 0x10215117u ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

@@ -5,16 +5,16 @@
 
 uint32_t SqBounds_SumAxis_wrapper(uint32_t arg1, uint32_t arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-double d3;
+    double d3;
     uint32_t t1;
     uint32_t t2;
 
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1 * 0xc0u + (XI_GLOBAL(uint32_t, 0x1099aedcu)) + 0xb8u));
     *out_edx = t1;
-    SqBounds_SumAxis(t1, pnx_st, pnx_top, 0u);
+    SqBounds_SumAxis(t1, pnx_st, pnx_top, pnx_fcw);
     t2 = (*out_edx);
     d3 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)d3));
+    xi_stf32(XI_PTR(unsigned char *, arg2), (float)((float)d3));
     *out_edx = t2;
     return arg2;
 }

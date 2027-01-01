@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndConquestMain_menu_campsan_inner_step(uint32_t param_1, uint32_t param_2);
+uint32_t YkWndConquestMain_menu_campsan_inner_step(uint32_t param_1, uint32_t param_2);

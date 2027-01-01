@@ -3,12 +3,25 @@
 #include "fn_10312f57_10312f57.h"
 #include "free_unlock_1031d077_1031d077.h"
 
-void fn_10312f57(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_edx)
+uint32_t fn_10312f57(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    free_unlock_1031d077(9u, &pnx_callee_eax, &pnx_callee_edx);
-    return;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uint32_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    {
+        *out_edx = in_edx;
+        t1 = (uint32_t)free_unlock_1031d077(9u, &pnx_callee_eax, out_edx);
+    }
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

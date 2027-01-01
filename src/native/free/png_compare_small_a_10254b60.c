@@ -1,20 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10254b60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10254b60 */
+#define XI_TYPED
 #include "png_compare_small_a_10254b60.h"
 
-uint32_t png_compare_small_a(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+uintptr_t png_compare_small_a(struct o_10254b30_0 *self, uint32_t arg1, uintptr_t *out_edx)
 {
-uint32_t eax;
-
-    if (xi_ld32(XI_PTR(unsigned char *, arg1 * 8u + xi_ld32(self + (36)))) == 0u)
+    struct o_10254b30_v3 *eax;
+    if (self->f_24->a_0[(int32_t)arg1].f_0 == 0u)
     {
-        eax = arg1 * 8u + xi_ld32(self + (36));
+        eax = &self->f_24->a_0[(int32_t)arg1];
         goto L_10254b77;
     }
     *out_edx = arg1;
-    return 0x10669428u;
-L_10254b77: ;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (4)) * 8u - xi_ld32(XI_PTR(unsigned char *, eax) + (4));
-    return xi_ld32(XI_PTR(unsigned char *, eax) + (4)) * 0x1cu + xi_ld32(self + (4));
-    return eax;
+    return (uintptr_t)(&g_10669428);
+L_10254b77:;
+    *out_edx = (eax->f_4 * 8u) - eax->f_4;
+    return (eax->f_4 * 0x1cu) + self->f_4;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_compare_small_a(a0, a1, a2) ((uint32_t)(uintptr_t)png_compare_small_a((struct o_10254b30_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2)))

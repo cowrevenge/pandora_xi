@@ -14,37 +14,42 @@
 extern uintptr_t CTkMenuMng_CTkMenuMng_OpenDrawMenu(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define CTkMenuMng_CTkMenuMng_OpenDrawMenu(sp, ...) (CTkMenuMng_CTkMenuMng_OpenDrawMenu)(__VA_ARGS__)
 #endif
-uintptr_t SynthFavoriteToggleMenu_OnDestroyPrimitive(uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t SynthFavoriteToggleMenu_OnDestroyPrimitive(uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
-    struct o_101e0f20_v1 *ecx;
+    uintptr_t ecx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    if ((*(&g_10662e98.f_630)) == 0)
+    if (g_106634c8 == 0)
     {
         eax = in_eax;
     }
     else
     {
-        ecx = *(&g_10662e98.f_630);
-        *out_eax = ecx->f_0;
-        t1 = ecx->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)((struct o_101e2920_v3 *)t1)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
-        *(&g_10662e98.f_630) = 0;
+        ecx = g_106634c8;
+        *out_eax = ((struct o_101e0f20_v1 *)ecx)->f_0;
+        t1 = ((struct o_101e0f20_v1 *)ecx)->f_0;
+        t2 = XI_CALL_AT(0, (uintptr_t)((struct o_100fca00_0 *)t1)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        g_106634c8 = 0u;
         eax = t2;
     }
-    t3 = ((struct o_1013fa50_v11 *)g_1057823c)->f_8;
+    t3 = ((struct o_101faff0_v32 *)g_1057823c)->f_8;
     *out_edx = t3;
-    t4 = CTkMenuMng_CTkMenuMng_OpenDrawMenu(-8, 0x0u, (uintptr_t)(&g_10621838), t3, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, t3, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t3);
+    t4 = CTkMenuMng_CTkMenuMng_OpenDrawMenu(-8, 0x0u, (uintptr_t)(&g_10621838), eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, t3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t3);
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;
@@ -53,4 +58,4 @@ uintptr_t SynthFavoriteToggleMenu_OnDestroyPrimitive(uint32_t in_eax, uintptr_t 
 #undef CTkMenuMng_CTkMenuMng_OpenDrawMenu
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SynthFavoriteToggleMenu_OnDestroyPrimitive(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) SynthFavoriteToggleMenu_OnDestroyPrimitive((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define SynthFavoriteToggleMenu_OnDestroyPrimitive(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) SynthFavoriteToggleMenu_OnDestroyPrimitive((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

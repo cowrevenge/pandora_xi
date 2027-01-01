@@ -1,20 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013e4f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013e4f0 */
+#define XI_TYPED
 #include "TargetMenu_DockWindowLeft_1013e4f0.h"
 #include "UI_DockReset_1015f760.h"
 
-void TargetMenu_DockWindowLeft(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t TargetMenu_DockWindowLeft(struct o_1013e4f0_0 *param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u)));
-      if ((iVar1 != 0) && ((*(uint8_t *)((char *)(param_1) + 39u)) == '\0')) {
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (52), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, iVar1) + (52)) | 0x1000));
-        (UI_DockReset(XI_CAST(unsigned char *, 274864184u), 0, (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_edx), 0u);
-      }
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if (param_1->f_8 == 0)
+    {
+        eax = param_1->f_8;
+    }
+    else
+    {
+        eax = param_1->f_8;
+        if (param_1->f_27 == 0u)
+        {
+            t1 = ((uint32_t)((struct o_100b9d30_t3 *)eax)->f_34 & 0xffff00ffu) | (((uint32_t)((uint8_t)(((uint32_t)((struct o_100b9d30_t3 *)eax)->f_34 >> 8u) | 0x10u))) << 8u);
+            ((struct o_100b9d30_t3 *)eax)->f_34 = t1;
+            t2 = param_1->f_8;
+            reg_eax = t2;
+            t3 = (XI_AT(-12) UI_DockReset((struct o_1015f760_0 *)(&g_10621838), 0u, (struct o_1015e530_v256 *)t2, reg_ebp, reg_ebx, reg_edi, reg_esi, out_edx));
+            eax = t3;
+        }
+    }
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_DockWindowLeft(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) TargetMenu_DockWindowLeft((struct o_1013e4f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

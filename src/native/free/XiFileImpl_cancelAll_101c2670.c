@@ -3,12 +3,17 @@
 #include "XiFileImpl_cancelAll_101c2670.h"
 #include "FsFileThreadManager_FsFileThreadManager_cancelAllEvents_1019fa30.h"
 
-void XiFileImpl_cancelAll(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t XiFileImpl_cancelAll(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    FsFileThreadManager_FsFileThreadManager_cancelAllEvents(in_eax, &pnx_callee_ecx, out_edx);
-    return;
-    return;
+    struct o_101beb90_0 *in0_ecx = ((struct o_101beb90_0 *)(*out_ecx));
+    struct o_101beb90_0 *self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    {
+        *out_ecx = self->f_1f0;
+        *out_edx = in_edx;
+        return FsFileThreadManager_FsFileThreadManager_cancelAllEvents(in_eax, out_ecx, out_edx);
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

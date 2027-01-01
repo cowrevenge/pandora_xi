@@ -1,19 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9920.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f9920 */
+#define XI_TYPED
 #include "recv_0x061_clistatus_inner_step_100f9920.h"
 
-void recv_0x061_clistatus_inner_step(uint32_t param1, uint32_t pnx_sp0_src, uint32_t arg_0x8)
+void recv_0x061_clistatus_inner_step(struct o_1007c570_13 *param1, uint32_t arg_0x8)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t target = param1;
-    if (target == 0u)
+    uintptr_t eax;
+    if (param1 != 0)
     {
-        target = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-        if (target == 0u)
-        {
-            return;
-        }
+        eax = (uintptr_t)param1;
+        goto L_100f9931;
     }
-
-    xi_st8(XI_PTR(unsigned char *, target) + (265702), (uint8_t)((uint8_t)arg_0x8));
+    if (g_104dfd98 == 0)
+    {
+        goto L_100f993b;
+    }
+    eax = g_104dfd98;
+L_100f9931:;
+    ((struct o_100f9900_v2 *)eax)->f_40de6 = (uint8_t)((uint8_t)arg_0x8);
+L_100f993b:;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x061_clistatus_inner_step(a0, a1, a2) recv_0x061_clistatus_inner_step((struct o_1007c570_13 *)(uintptr_t)(a0), (a2))

@@ -5,13 +5,14 @@
 uint32_t sqshQuadMeshCalcVertexIndices_float_math_routine(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    uint32_t reg_eax = 0u;
+    double d1;
     double d2;
     double d4;
     double d5;
     double d7;
     double d8;
-    uint32_t eax = 0u;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -23,12 +24,12 @@ double d1;
     uint32_t t6;
     double x0;
     double x1;
-;
+
     d1 = (double)arg_0x4;
     if (d1 == (double)(XI_GLOBAL(float, 0x1032961cu)))
     {
         d2 = xi_fr(pnx_fcw, (double)arg_0x4 - (double)(XI_GLOBAL(float, 0x10340be8u)));
-        arg_0x4 = (float)((float)d2);
+        arg_0x4 = xi_as_f32(xi_as_u32((float)((float)d2)));
     }
     xi_st32(pnx_sp0 + (-32), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(in_ebp));
@@ -36,8 +37,8 @@ double d1;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(in_edi));
     t3 = arg_0x8;
     d4 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)arg_0x4);
-    xi_st32(XI_PTR(unsigned char *, t3) + (0), (uint32_t)(0x3f800000u));
-    arg_0x8 = (uint32_t)(0u);
+    xi_st32(XI_PTR(unsigned char *, t3), (uint32_t)(0x3f800000u));
+    arg_0x8 = 0u;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t3 + 4u));
     ebx = t3;
     ebp = 0u;
@@ -47,36 +48,36 @@ double d1;
 L_102bc319: ;
     d5 = xi_fr(pnx_fcw, (double)arg_0x4 + (double)(int32_t)arg_0x8);
     t6 = arg_0x8;
-    xi_stf32(XI_PTR(unsigned char *, edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (float)((float)d5));
-    xi_stf32(XI_PTR(unsigned char *, edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (float)((float)xi_fr(pnx_fcw, x0 + (double)(int32_t)t6)));
+    xi_stf32(XI_PTR(unsigned char *, edi + pnx_sp0_src - 0xcu), (float)((float)d5));
+    xi_stf32(XI_PTR(unsigned char *, edi + pnx_sp0_src - 0x18u), (float)((float)xi_fr(pnx_fcw, x0 + (double)(int32_t)t6)));
     if ((int32_t)edi < 0)
     {
         x1 = (double)(XI_GLOBAL(float, 0x103295d8u));
     }
     else
     {
-        ecx = edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
+        ecx = edi + pnx_sp0_src - 0xcu;
         x1 = (double)(XI_GLOBAL(float, 0x103295d8u));
         eax = ebx;
-        edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)) - ebx;
+        edx = pnx_sp0_src - 0x18u - ebx;
         esi = ebp + 1u;
 L_102bc348: ;
-        d7 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)) / xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) + (double)xi_ldf32(XI_PTR(unsigned char *, eax + edx))));
+        d7 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax)) / xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx)) + (double)xi_ldf32(XI_PTR(unsigned char *, eax + edx))));
         arg_0x8 = xi_as_u32((float)((float)d7));
         d8 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d7 * (double)xi_ldf32(XI_PTR(unsigned char *, eax + edx))) + x1);
-        xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d8));
+        xi_stf32(XI_PTR(unsigned char *, eax), (float)((float)d8));
         if (esi != 1u)
         {
             eax = eax + 4u;
             esi = esi - 1u;
-            x1 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x8) * (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)));
+            x1 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x8) * (double)xi_ldf32(XI_PTR(unsigned char *, ecx)));
             ecx = ecx - 4u;
             goto L_102bc348;
         }
-        x1 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x8) * (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)));
+        x1 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x8) * (double)xi_ldf32(XI_PTR(unsigned char *, ecx)));
     }
-    xi_stf32(XI_PTR(unsigned char *, loc_1c) + (0), (float)((float)x1));
-    arg_0x8 = (uint32_t)(ebp + 1u);
+    xi_stf32(XI_PTR(unsigned char *, loc_1c), (float)((float)x1));
+    arg_0x8 = ebp + 1u;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(loc_1c + 4u));
     if ((int32_t)(edi + 4u) < 12)
     {
@@ -85,5 +86,5 @@ L_102bc348: ;
         loc_1c = loc_1c + 4u;
         goto L_102bc319;
     }
-    return (uint32_t)(eax);
+    return reg_eax;
 }

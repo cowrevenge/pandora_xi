@@ -5,18 +5,27 @@
 
 void YkMyroom_YkMyroom_place_furniture_by_item(struct o_101d4ba0_0 *param_1, struct o_10004f10_18 *param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    *out_eax = (uintptr_t)param_2;
-    short sVar1;
-    uint32_t iVar2;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
     if (param_2 != 0)
     {
-        sVar1 = (YkMyroom_fn_101d4c20((uint16_t *)((struct o_10004f10_18 *)(*out_eax)), out_eax), (uint32_t)(*out_eax));
-        if ((-1) < sVar1)
+        *out_eax = (uintptr_t)param_2;
         {
-            iVar2 = ((int)(((int)sVar1) + ((((int)sVar1) >> 0x1f) & 0x1fU))) >> 5;
-            param_1->a_44[(int32_t)iVar2] = (uint32_t)(param_1->a_44[(int32_t)iVar2] | (1 << (((uint8_t)sVar1) & 0x1f)));
+            pnx_callee_eax = (*out_eax);
+            t1 = (YkMyroom_fn_101d4c20((uint16_t *)param_2, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        }
+        eax = t1;
+        if (((int16_t)eax) >= 0)
+        {
+            t2 = param_1->a_44[(int32_t)((uint32_t)(((int32_t)(((uint32_t)((int16_t)eax)) + (((uint32_t)(((int32_t)((uint32_t)((int16_t)eax))) >> 0x1fu)) & 0x1fu))) >> 5u))] | (1u << (((uint32_t)((int16_t)eax)) & 0x1fu));
+            param_1->a_44[(int32_t)((uint32_t)(((int32_t)(((uint32_t)((int16_t)eax)) + (((uint32_t)(((int32_t)((uint32_t)((int16_t)eax))) >> 0x1fu)) & 0x1fu))) >> 5u))] = t2;
         }
     }
+    reg_esi = in_esi;
     return;
 }
 

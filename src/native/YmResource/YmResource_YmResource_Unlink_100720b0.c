@@ -7,8 +7,7 @@
 uint32_t YmResource_YmResource_Unlink(struct YmResource *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -25,12 +24,12 @@ uint32_t eax = 0u;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
+
+    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(uintptr_t)(self)));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
-    if (!((self->field_0x24) >> 0x1bu & 1u))
+    if (!(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u)) >> 0x1bu & 1u))
     {
-        eax = (self->field_0x24) >> 0x1bu;
+        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u)) >> 0x1bu;
         edx = in_edx;
         edi = in_edi;
     }
@@ -38,12 +37,11 @@ uint32_t eax = 0u;
     {
         xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-        t1 = YmResource_GetPrev(XI_PTRP(unsigned char *, self), (uint32_t *)(uintptr_t)(out_edx));
+        t1 = YmResource_GetPrev(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), out_edx);
         t2 = (*out_edx);
         if (t1 == 0u)
         {
-            t4 = (self->field_0x2c);
+            t4 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x2cu));
             xi_st32(pnx_sp0 + (-16), (uint32_t)(t4));
             xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
             eax = t4;
@@ -55,82 +53,79 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
         {
             eax = t1;
             edx = t2;
-            t3 = (self->field_0x2c);
+            t3 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x2cu));
             xi_st32(pnx_sp0 + (-16), (uint32_t)(t3));
             xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
             ecx = eax + 0x2cu;
             loc_10 = t3;
         }
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        (GeneratorClone_SetDwordAndCopyOut(XI_CAST(uint32_t *, ecx), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), loc_10), 0u);
+        GeneratorClone_SetDwordAndCopyOut(XI_CAST(uint32_t *, ecx), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), loc_10);
         t5 = (*out_edx);
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
         *out_edx = t5;
-        (GeneratorClone_SetDwordAndCopyOut(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x2cu), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 0u), 0u);
+        GeneratorClone_SetDwordAndCopyOut(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x2cu), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 0u);
         t6 = (*out_edx);
-        if ((self->field_0xc) == 0u)
+        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu)) == 0u)
         {
             edi = xi_ld32(pnx_sp0 + (-12));
         }
         else
         {
-            eax = (self->field_0xc);
+            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu));
             edx = t6;
             edi = xi_ld32(pnx_sp0 + (-12));
-            t7 = ((uint32_t)(uintptr_t)self->field_0x10);
+            t7 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u));
             xi_st32(pnx_sp0 + (-12), (uint32_t)(t7));
             xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
-            pnx_esp = pnx_sp0_src - 0xcu;
-            (GeneratorClone_SetDwordAndCopyOut(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, eax) + (0)) + 0x10u), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), t7), 0u);
+            GeneratorClone_SetDwordAndCopyOut(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, eax)) + 0x10u), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), t7);
         }
-        if (((uint32_t)(uintptr_t)self->field_0x10) != 0u)
+        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)) != 0u)
         {
-            eax = ((uint32_t)(uintptr_t)self->field_0x10);
-            t8 = (self->field_0xc);
-            xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (12), (uint32_t)(t8));
+            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u));
+            t8 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu));
+            xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax)) + 0xcu), (uint32_t)(t8));
         }
-        if ((int32_t)((self->field_0x24) & 0x7fu) < 97)
+        if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u)) & 0x7fu) < 97)
         {
-            eax = (self->field_0x24) & 0x7fu;
+            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u)) & 0x7fu;
         }
         else
         {
             eax = 4u;
         }
-        if (xi_ld32(XI_PTR(unsigned char *, 0x1047cf80u + eax * 4u)) != (self->field_0x14))
+        if (xi_ld32(XI_PTR(unsigned char *, 0x1047cf80u + eax * 4u)) != xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)))
         {
             edx = xi_ld32(XI_PTR(unsigned char *, 0x1047cf80u + eax * 4u));
         }
         else
         {
             edx = xi_ld32(XI_PTR(unsigned char *, 0x1047cf80u + eax * 4u));
-            t9 = ((uint32_t)(uintptr_t)self->field_0x10);
+            t9 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u));
             xi_st32(XI_PTR(unsigned char *, 0x1047cf80u + eax * 4u), (uint32_t)(t9));
         }
-        if (((uint32_t)(uintptr_t)self->field_0x4) != 0u)
+        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) != 0u)
         {
-            eax = ((uint32_t)(uintptr_t)self->field_0x4);
-            t10 = (self->field_0x8);
-            xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8), (uint32_t)(t10));
+            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+            t10 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax)) + 8u), (uint32_t)(t10));
         }
-        if ((self->field_0x8) == 0u)
+        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) == 0u)
         {
-            eax = (self->field_0x8);
+            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
         }
         else
         {
-            eax = (self->field_0x8);
-            t11 = ((uint32_t)(uintptr_t)self->field_0x4);
-            t12 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-            xi_st32(XI_PTR(unsigned char *, t12) + (4), (uint32_t)(t11));
+            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            t11 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+            t12 = xi_ld32(XI_PTR(unsigned char *, eax));
+            xi_st32(XI_PTR(unsigned char *, t12 + 4u), (uint32_t)(t11));
             edx = t12;
         }
-        self->field_0x24 = (uint32_t)((self->field_0x24) & 0xf7ffffffu);
-;
+        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u)) & 0xf7ffffffu));
     }
     *out_edi = edi;
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }

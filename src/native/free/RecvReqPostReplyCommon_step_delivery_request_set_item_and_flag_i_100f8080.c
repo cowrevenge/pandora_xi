@@ -25,7 +25,7 @@ void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_i(struct o_1
         iVar2 = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step((uintptr_t)param_1, (int)((int8_t)param_2->f_5), (int)((int8_t)param_2->f_6), out_eax), ((struct o_100f8080_v5 *)(*out_eax)));
         if (iVar2 != 0)
         {
-            uVar1 = RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b((uintptr_t)iVar2, (struct o_100f80f0_1 *)(&param_2->p_10), (uintptr_t)param_1, (int)((int8_t)param_2->f_5), (int)((int8_t)param_2->f_6), 0u);
+            uVar1 = RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b((struct o_100f80f0_0 *)iVar2, (struct o_100f80f0_1 *)(&param_2->p_10), (uintptr_t)param_1, (int)((int8_t)param_2->f_5), (int)((int8_t)param_2->f_6), 0u);
             *out_eax = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a((uintptr_t)param_1, (int)((int8_t)param_2->f_5), (int)((int8_t)param_2->f_d), &pnx_callee_eax), 0u);
         }
     }

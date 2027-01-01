@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkWndBank_YkWndBank_clear_sort_flags(struct o_101db090_0 *param_1);
+void YkWndBank_YkWndBank_clear_sort_flags(struct o_101d9690_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndBank_YkWndBank_clear_sort_flags(a0) YkWndBank_YkWndBank_clear_sort_flags((struct o_101db090_0 *)(uintptr_t)(a0))
+#define YkWndBank_YkWndBank_clear_sort_flags(a0) YkWndBank_YkWndBank_clear_sort_flags((struct o_101d9690_0 *)(uintptr_t)(a0))
 #endif

@@ -18,9 +18,11 @@ void XiActorHandle_GetActor_on_static_object(uint32_t in_eax, uintptr_t *out_edx
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    XiActorHandle_GetActor(0, (uintptr_t)(&g_1047d600), (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_edx);
-    return;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_esi = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uintptr_t in_edx = in0_edx;
+    reg_eax = XiActorHandle_GetActor(0, (uintptr_t)(&g_1047d600), in_edx, reg_esi, &pnx_callee_eax, out_edx);
     return;
 }
 

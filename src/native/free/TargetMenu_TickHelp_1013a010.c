@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013a010 */
 #define XI_TYPED
 #include "TargetMenu_TickHelp_1013a010.h"
+#include "CTkHelp_timer_step_1013a0d0.h"
 #include "TargetMenu_AdvanceHelpTimer_1013a070.h"
 
-/* not converted yet: CTkHelp_timer_step */
-#ifdef XI_JUDGE32
-#include "CTkHelp_timer_step_1013a0d0.h"
-#ifdef XI_STACK
-#define CTkHelp_timer_step(sp, a0, a1, a2, a3, a4, a6, a7) (CTkHelp_timer_step)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#else
-#define CTkHelp_timer_step(sp, a0, a1, a2, a3, a4, a6, a7) (CTkHelp_timer_step)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#endif
-#else
-extern void CTkHelp_timer_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CTkHelp_timer_step(sp, ...) (CTkHelp_timer_step)(__VA_ARGS__)
-#endif
 /* not converted yet: TargetMenu_ResetHelpAndTitle */
 #ifdef XI_JUDGE32
 #include "TargetMenu_ResetHelpAndTitle_1013a100.h"
@@ -33,11 +22,11 @@ void TargetMenu_TickHelp(struct o_10139f90_3 *self, uintptr_t in_eax, uint32_t i
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uint32_t r = 0u;
-    r = (XI_AT(-4) TargetMenu_AdvanceHelpTimer((struct o_1013a070_0 *)self, in_edx, &pnx_callee_ecx, &pnx_callee_edx));
+    r = TargetMenu_AdvanceHelpTimer((struct o_1013a070_0 *)self, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
     if (((uint8_t)r) != 0u)
     {
         *out_eax = r;
-        (CTkHelp_timer_step(-4, 0x0u, (uintptr_t)self, in_eax, in_ebx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        ((XI_AT(-4) CTkHelp_timer_step(0u, (struct o_1013a0d0_1 *)self, in_eax, in_ebx, in_edx, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
     }
     else
     {
@@ -46,7 +35,6 @@ void TargetMenu_TickHelp(struct o_10139f90_3 *self, uintptr_t in_eax, uint32_t i
     }
 }
 
-#undef CTkHelp_timer_step
 #undef TargetMenu_ResetHelpAndTitle
 
 /* the judge's shim includes this file and calls it with 32-bit words */

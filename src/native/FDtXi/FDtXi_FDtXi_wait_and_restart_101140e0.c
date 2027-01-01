@@ -6,9 +6,9 @@ uint32_t FDtXi_FDtXi_wait_and_restart(uint32_t pnx_entry, struct o_101140e0_1 *s
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t edx;
     uintptr_t t1;
@@ -20,35 +20,33 @@ uint32_t FDtXi_FDtXi_wait_and_restart(uint32_t pnx_entry, struct o_101140e0_1 *s
         case 1:
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101140f3;
         case 2:
             edx = (uint32_t)(*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1011410c;
         default:
             break;
     }
-E_101140e0:;
-    *out_eax = self->a_0[0].f_0;
+    *out_eax = self->f_0;
     *out_edx = in_edx;
-    t1 = self->a_0[0].f_0;
+    t1 = self->f_0;
     t2 = XI_CALL_AT(-4, (uintptr_t)g_103291c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)0xffffffffu);
     t3 = (*out_edx);
     if (t2 != 0xffffffffu)
     {
         edx = t3;
     E_101140f3:;
-        t4 = self->a_0[0].f_0;
+        t4 = self->f_0;
         self->f_10a = (uint16_t)0u;
         self->f_108 = (uint16_t)0u;
         XI_CALL_AT(-4, (uintptr_t)g_103291cc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t4);
     }
 E_1011410c:;
     *out_esi = in_esi;
-    return 0u;
     return 0u;
 }
 

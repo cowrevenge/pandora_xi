@@ -38,14 +38,24 @@ extern void VCalibrate2_fn_10184fe0(uint32_t, uintptr_t, uintptr_t, uintptr_t, u
 extern void VCalibrate2_fn_10185ca0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define VCalibrate2_fn_10185ca0(sp, ...) (VCalibrate2_fn_10185ca0)(__VA_ARGS__)
 #endif
-uint32_t Shadow_DrawByMode(struct o_10033da0_0 *self, struct o_10026990_16 *arg1, uintptr_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t Shadow_DrawByMode(struct o_10033da0_0 *self, struct o_100255c0_10 *arg1, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10010020_4 l_8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     double d1;
     double d3;
     uintptr_t eax;
@@ -70,7 +80,11 @@ uint32_t Shadow_DrawByMode(struct o_10033da0_0 *self, struct o_10026990_16 *arg1
     }
     d1 = (double)((float)xi_fr(pnx_fcw, ((double)g_1045b810) * ((double)g_1032a84c)));
     *out_eax = (uintptr_t)arg1;
-    t2 = (VCalibrate2_fn_10184c90(-20, 0x0u, g_10631f24, (uintptr_t)arg1, cow_f2bits(d1), (uintptr_t)(&self->p_14), in_esi, cow_f2bits(d1), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    {
+        l_8.f_0 = (uintptr_t)(&self->p_14);
+        pnx_callee_eax = (uintptr_t)((struct o_100255c0_10 *)(*out_eax));
+        t2 = (VCalibrate2_fn_10184c90(-20, 0x0u, g_10631f24, (uintptr_t)arg1, cow_f2bits(d1), reg_esi, reg_esi, xi_as_f32(cow_f2bits(d1)), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    }
     return (t2 & 0xffffff00u) | 1u;
 L_10033df1:;
     if (((uint16_t)((uint32_t)eax)) != 1u)
@@ -91,7 +105,7 @@ L_10033df1:;
     return ((uint32_t)eax) & 0xffffff00u;
 L_10033e0f:;
     d3 = (double)((float)xi_fr(pnx_fcw, ((double)g_1045b810) * ((double)g_1032a848)));
-    t4 = (VCalibrate2_fn_10185ca0(-24, 0x0u, g_10631f24, (uintptr_t)arg1, (uintptr_t)(&self->p_14), (uint32_t)eax, cow_f2bits(d3), in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, cow_f2bits(d3), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    t4 = (VCalibrate2_fn_10185ca0(-24, 0x0u, g_10631f24, (uintptr_t)arg1, (uintptr_t)(&self->p_14), (uint32_t)eax, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, xi_as_f32(cow_f2bits(d3)), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
     self->f_4 = (uint8_t)0u;
     return (t4 & 0xffffff00u) | 1u;
 L_10033e3e:;
@@ -101,25 +115,29 @@ L_10033e3e:;
     }
     if (!(((double)g_1045b80c) < ((double)g_10329ce0)))
     {
-        eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw((double)g_1045b80c, (double)g_10329ce0, (*pnx_top), 1u, in_fswx));
+        eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw((double)g_1045b80c, (double)g_10329ce0, (*pnx_top), 1u, (uint32_t)in_fswx));
         x0 = xi_fr(pnx_fcw, ((double)g_1045b810) * ((double)g_1032a84c));
         goto L_10033e81;
     }
     x0 = xi_fr(pnx_fcw, ((double)g_1045b810) * ((double)g_1032a84c));
-    t5 = (VCalibrate2_fn_10184fe0(-16, 0x0u, g_10631f24, (uintptr_t)arg1, cow_f2bits((double)((float)x0)), in_ebx, in_edi, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, cow_f2bits((double)((float)x0)), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    t5 = (VCalibrate2_fn_10184fe0(-16, 0x0u, g_10631f24, (uintptr_t)arg1, reg_ebp, reg_ebx, reg_edi, reg_esi, in_fswx, reg_ebp, reg_ebx, reg_edi, reg_esi, xi_as_f32(cow_f2bits((double)((float)x0))), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
     return (t5 & 0xffffff00u) | 1u;
 L_10033e81:;
-    *out_eax = (uintptr_t)((struct o_10026990_16 *)eax);
-    t6 = (VCalibrate2_fn_10184c90(-20, 0x0u, g_10631f24, (uintptr_t)arg1, cow_f2bits((double)((float)x0)), (uintptr_t)(&self->p_14), in_esi, cow_f2bits((double)((float)x0)), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    *out_eax = (uintptr_t)((struct o_100255c0_10 *)eax);
+    {
+        l_8.f_0 = (uintptr_t)(&self->p_14);
+        pnx_callee_eax = (uintptr_t)((struct o_100255c0_10 *)(*out_eax));
+        t6 = (VCalibrate2_fn_10184c90(-20, 0x0u, g_10631f24, (uintptr_t)arg1, cow_f2bits((double)((float)x0)), reg_esi, reg_esi, xi_as_f32(cow_f2bits((double)((float)x0))), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    }
     eax = t6;
 L_10033e99:;
     return (((uint32_t)eax) & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
 }
 
 #undef VCalibrate2_fn_10184c90
 #undef VCalibrate2_fn_10184fe0
 #undef VCalibrate2_fn_10185ca0
+#undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Shadow_DrawByMode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) Shadow_DrawByMode((struct o_10033da0_0 *)(uintptr_t)(a0), (struct o_10026990_16 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define Shadow_DrawByMode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) Shadow_DrawByMode((struct o_10033da0_0 *)(uintptr_t)(a0), (struct o_100255c0_10 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

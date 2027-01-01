@@ -17,7 +17,7 @@
 extern void debug_hex_dump(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define debug_hex_dump(sp, ...) (debug_hex_dump)(__VA_ARGS__)
 #endif
-void FDtXiTerminate(void *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void FDtXiTerminate(void *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -26,58 +26,58 @@ void FDtXiTerminate(void *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uintptr_t t12;
-    struct o_10108350_0 *t13;
-    uint32_t t14;
+    struct o_10003710_t3 *t13;
+    uintptr_t t14;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
     struct o_10114e30_v25 *t8;
     uintptr_t t9;
-    if ((*(&g_104e1958.a_0[0].f_214)) == 0)
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_214)) == 0)
     {
         ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
-        esi = *(&g_104e1958.a_0[0].f_214);
+        esi = *((uintptr_t *)&g_104e1958.a_0[0].p_214);
         *out_eax = in_eax;
         t1 = ((XI_AT(-8) FDtXi_FDtXi_free_global_buffers((struct o_10114070_0 *)esi, in_edi, esi, out_eax, out_edx)), (*out_eax));
         t2 = (*out_ecx);
-        t3 = (uint32_t)(*out_edx);
+        t3 = (*out_edx);
         *out_ecx = t2;
         *out_edx = t3;
         *out_eax = (XI_AT(-8) operator_delete(esi, out_eax, out_ecx));
         t4 = (uint32_t)(*out_ecx);
-        t5 = (uint32_t)(*out_edx);
+        t5 = (*out_edx);
         ecx = t4;
         edx = t5;
     }
-    if ((*(&g_104e1958.a_0[0].f_210)) == 0)
+    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_210)) == 0)
     {
-        eax = *(&g_104e1958.a_0[0].f_210);
+        eax = *((uintptr_t *)&g_104e1958.a_0[0].p_210);
     }
     else
     {
-        eax = *(&g_104e1958.a_0[0].f_210);
+        eax = *((uintptr_t *)&g_104e1958.a_0[0].p_210);
         if (1u)
         {
-            *(&g_104e1958.a_0[0].f_210) = 0u;
+            *((uintptr_t *)&g_104e1958.a_0[0].p_210) = 0u;
         }
         *out_eax = eax;
         *out_edx = edx;
-        t6 = (uint32_t)(XI_AT(-12) operator_delete(eax, out_eax, out_ecx));
-        t7 = (uint32_t)(*out_edx);
-        *(&g_104e1958.a_0[0].f_210) = 0u;
+        t6 = (XI_AT(-12) operator_delete(eax, out_eax, out_ecx));
+        t7 = (*out_edx);
+        *((uintptr_t *)&g_104e1958.a_0[0].p_210) = 0u;
         eax = t6;
         edx = t7;
     }
@@ -88,12 +88,12 @@ void FDtXiTerminate(void *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in
     else
     {
         ecx = (uintptr_t)g_104e170c;
-        *out_eax = (uintptr_t)((struct o_101133c0_v0 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_101133c0_v5 *)ecx)->f_0;
         *out_edx = edx;
-        t8 = ((struct o_101133c0_v0 *)ecx)->f_0;
-        t9 = XI_CALL_AT(0, (uintptr_t)t8->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101133c0_v0 *)ecx), (uintptr_t)1u);
+        t8 = ((struct o_101133c0_v5 *)ecx)->f_0;
+        t9 = XI_CALL_AT(0, (uintptr_t)t8->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101133c0_v5 *)ecx), (uintptr_t)1u);
         t10 = (*out_ecx);
-        t11 = (uint32_t)(*out_edx);
+        t11 = (*out_edx);
         eax = t9;
         ecx = t10;
         edx = t11;
@@ -102,8 +102,8 @@ void FDtXiTerminate(void *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in
     *out_eax = eax;
     *out_ecx = ecx;
     t12 = ((XI_AT(-4) FDtXiTerminate_free_data_set(0u, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
-    t13 = ((struct o_10108350_0 *)(*out_ecx));
-    t14 = (uint32_t)(*out_edx);
+    t13 = ((struct o_10003710_t3 *)(*out_ecx));
+    t14 = (*out_edx);
     *out_edx = t14;
     debug_hex_dump(0, 0x0u, (uintptr_t)t13, in_ebp, in_ebx, in_edi, t14, esi, in_ebp, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return;
@@ -113,4 +113,4 @@ void FDtXiTerminate(void *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in
 #undef debug_hex_dump
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtXiTerminate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FDtXiTerminate((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define FDtXiTerminate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FDtXiTerminate((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

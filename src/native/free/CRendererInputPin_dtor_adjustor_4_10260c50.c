@@ -3,14 +3,16 @@
 #include "CRendererInputPin_dtor_adjustor_4_10260c50.h"
 #include "CRendererInputPin_dtor_1025f970.h"
 
-void CRendererInputPin_dtor_adjustor_4(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4)
+uint32_t CRendererInputPin_dtor_adjustor_4(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
     uint32_t t1;
     t1 = (uint32_t)arg_0x4;
-    arg_0x4 = (uint32_t)(t1 - 4u);
-    (XI_AT(0) CRendererInputPin_dtor((uintptr_t)self, arg_0x4));
-    return;
+    arg_0x4 = t1 - 4u;
+    {
+        (XI_AT(0) CRendererInputPin_dtor(in_edx, arg_0x4));
+        return 0u;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

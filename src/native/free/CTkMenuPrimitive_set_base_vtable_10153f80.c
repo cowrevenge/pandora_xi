@@ -2,11 +2,12 @@
 #define XI_TYPED
 #include "CTkMenuPrimitive_set_base_vtable_10153f80.h"
 
-void CTkMenuPrimitive_set_base_vtable(struct o_100108b0_v497 *param_1)
+uint32_t CTkMenuPrimitive_set_base_vtable(struct o_10002780_0 *param_1)
 {
+    uint32_t in_eax = 0u;
     param_1->f_0 = (uintptr_t)c_103350ec;
-    return;
+    return in_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuPrimitive_set_base_vtable(a0) CTkMenuPrimitive_set_base_vtable((struct o_100108b0_v497 *)(uintptr_t)(a0))
+#define CTkMenuPrimitive_set_base_vtable(a0) CTkMenuPrimitive_set_base_vtable((struct o_10002780_0 *)(uintptr_t)(a0))

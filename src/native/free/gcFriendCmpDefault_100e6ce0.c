@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e6ce0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e6ce0 */
+#define XI_TYPED
 #include "gcFriendCmpDefault_100e6ce0.h"
 #include "gcFriendAutoReplyCheck_100e7710.h"
 #include "gcFriendBlackCheck_100e7600.h"
@@ -7,61 +7,213 @@
 #include "gcFriendOnlineCheck_100e76e0.h"
 #include "gcFriendRealCheck_100e76a0.h"
 
-void gcFriendCmpDefault(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcFriendCmpDefault(uintptr_t param_1, struct o_100e6ce0_0 *param_2, uint32_t in_ebx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    uint32_t uVar2;
-    uint32_t uVar3;
-    int iVar4;
-    cVar1 = (gcFriendBlackCheck(XI_CAST(uint32_t *, in_ebx), out_eax), (*out_eax));
-      if (cVar1 == '\0') {
-        cVar1 = (gcFriendRealCheck(XI_CAST(uint32_t *, param_1), out_eax), (*out_eax));
-        if (cVar1 == '\0') {
-          uVar3 = 3;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebx = in_ebx;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_ecx = (uint32_t)(*out_ecx);
+    uint32_t self = in0_ecx;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in_esi = 0u;
+    uint32_t in_edi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t22;
+    uint32_t t23;
+    uint32_t t24;
+    uint32_t t25;
+    uint32_t t26;
+    uint32_t t27;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_ecx = self;
+    *out_edx = in_edx;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t1 = (gcFriendBlackCheck((struct o_100e7600_0 *)param_1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (uint32_t)(*out_edx);
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if (((uint8_t)eax) == 0u)
+    {
+        *out_eax = eax;
+        *out_ecx = ecx;
+        *out_edx = edx;
+        {
+            pnx_callee_eax = (uint32_t)(*out_eax);
+            t4 = (gcFriendRealCheck((struct o_100e7680_0 *)param_1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
         }
-        else {
-          cVar1 = (gcFriendAutoReplyCheck(param_1, out_eax, &pnx_callee_ecx), (*out_eax));
-          if (cVar1 == '\0') {
-            cVar1 = (gcFriendOnlineCheck(XI_CAST(uint32_t *, param_1), out_eax), (*out_eax));
-            uVar3 = (uint32_t)(cVar1 == '\0');
-          }
-          else {
-            uVar3 = 2;
-          }
+        t5 = (uint32_t)(*out_ecx);
+        t6 = (uint32_t)(*out_edx);
+        eax = t4;
+        ecx = t5;
+        edx = t6;
+        if (((uint8_t)eax) != 0u)
+        {
+            *out_eax = eax;
+            *out_ecx = ecx;
+            *out_edx = edx;
+            {
+                pnx_callee_eax = (uint32_t)(*out_eax);
+                t7 = (gcFriendAutoReplyCheck((struct o_100e7680_0 *)param_1, &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
+            }
+            t8 = (uint32_t)(*out_ecx);
+            t9 = (uint32_t)(*out_edx);
+            eax = t7;
+            ecx = t8;
+            edx = t9;
+            if (((uint8_t)eax) == 0u)
+            {
+                *out_eax = eax;
+                *out_ecx = ecx;
+                *out_edx = edx;
+                {
+                    pnx_callee_eax = (uint32_t)(*out_eax);
+                    t10 = (gcFriendOnlineCheck((struct o_100e7680_0 *)param_1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+                }
+                t11 = (uint32_t)(*out_ecx);
+                t12 = (uint32_t)(*out_edx);
+                eax = t10;
+                ecx = t11;
+                edx = t12;
+                t13 = (-(((uint8_t)eax) != 0u)) + 1u;
+                eax = t13;
+                esi = t13;
+            }
+            else
+            {
+                esi = 2u;
+            }
         }
-      }
-      else {
-        uVar3 = 4;
-      }
-      cVar1 = (gcFriendBlackCheck(XI_CAST(uint32_t *, param_2), out_eax), (*out_eax));
-      if (cVar1 == '\0') {
-        cVar1 = (gcFriendRealCheck(XI_CAST(uint32_t *, param_2), out_eax), (*out_eax));
-        if (cVar1 == '\0') {
-          uVar2 = 3;
+        else
+        {
+            esi = 3u;
         }
-        else {
-          cVar1 = (gcFriendAutoReplyCheck(param_2, out_eax, &pnx_callee_ecx), (*out_eax));
-          if (cVar1 == '\0') {
-            cVar1 = (gcFriendOnlineCheck(XI_CAST(uint32_t *, param_2), out_eax), (*out_eax));
-            uVar2 = (uint32_t)(cVar1 == '\0');
-          }
-          else {
-            uVar2 = 2;
-          }
+    }
+    else
+    {
+        esi = 4u;
+    }
+    *out_eax = eax;
+    *out_ecx = ecx;
+    *out_edx = edx;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t14 = (gcFriendBlackCheck((struct o_100e7600_0 *)param_2, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    }
+    t15 = (uint32_t)(*out_ecx);
+    t16 = (uint32_t)(*out_edx);
+    eax = t14;
+    ecx = t15;
+    edx = t16;
+    if (((uint8_t)eax) == 0u)
+    {
+        *out_eax = eax;
+        *out_ecx = ecx;
+        *out_edx = edx;
+        {
+            pnx_callee_eax = (uint32_t)(*out_eax);
+            t17 = (gcFriendRealCheck((struct o_100e7680_0 *)param_2, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
         }
-      }
-      else {
-        uVar2 = 4;
-      }
-      iVar4 = uVar3 - uVar2;
-      if (iVar4 == 0) {
-        iVar4 = gcFriendCmpDefault_inner_step(param_1, param_2, in_ebx, (*out_edx));
-      }
-      *out_eax = (uint32_t)(iVar4); return;
-/* COW_LIFTED END */
+        t18 = (uint32_t)(*out_ecx);
+        t19 = (uint32_t)(*out_edx);
+        eax = t17;
+        ecx = t18;
+        edx = t19;
+        if (((uint8_t)eax) != 0u)
+        {
+            *out_eax = eax;
+            *out_ecx = ecx;
+            *out_edx = edx;
+            {
+                pnx_callee_eax = (uint32_t)(*out_eax);
+                t20 = (gcFriendAutoReplyCheck((struct o_100e7680_0 *)param_2, &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
+            }
+            t21 = (uint32_t)(*out_ecx);
+            t22 = (uint32_t)(*out_edx);
+            eax = t20;
+            ecx = t21;
+            edx = t22;
+            if (((uint8_t)eax) == 0u)
+            {
+                *out_eax = eax;
+                *out_ecx = ecx;
+                *out_edx = edx;
+                {
+                    pnx_callee_eax = (uint32_t)(*out_eax);
+                    t23 = (gcFriendOnlineCheck((struct o_100e7680_0 *)param_2, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+                }
+                t24 = (uint32_t)(*out_ecx);
+                t25 = (uint32_t)(*out_edx);
+                eax = t23;
+                ecx = t24;
+                edx = t25;
+                eax = (-(((uint8_t)eax) != 0u)) + 1u;
+            }
+            else
+            {
+                eax = 2u;
+            }
+        }
+        else
+        {
+            eax = 3u;
+        }
+    }
+    else
+    {
+        eax = 4u;
+    }
+    if (esi != eax)
+    {
+        eax = esi - eax;
+    }
+    else
+    {
+        eax = esi - eax;
+        reg_ebx = param_1;
+        *out_eax = eax;
+        t26 = gcFriendCmpDefault_inner_step(param_1, (uintptr_t)param_2, reg_ebx, edx);
+        t27 = (uint32_t)(*out_edx);
+        eax = t26;
+        edx = t27;
+    }
+    reg_ebx = in_ebx;
+    reg_esi = in_esi;
+    reg_edi = in_edi;
+    *out_edx = edx;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcFriendCmpDefault(a0, a1, a2, a3, a4, a5) gcFriendCmpDefault((uintptr_t)(uintptr_t)(a0), (struct o_100e6ce0_0 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -8,10 +8,10 @@ void CTkMenuMng_fn_10160250(struct o_101601d0_0 *self, float *arg2, uintptr_t ar
     double d4;
     uint32_t t1;
     uint32_t t3;
-    t1 = (uint32_t)((int16_t)((uintptr_t)self->f_80_4));
+    t1 = (uint32_t)((int16_t)self->f_80_2);
     d2 = xi_fr(pnx_fcw, ((double)((int32_t)t1)) * ((double)g_1032ac88));
     *((float *)arg_0x4) = (float)((float)d2);
-    t3 = (uint32_t)((int16_t)((uintptr_t)self->f_82_2));
+    t3 = (uint32_t)((int16_t)self->f_82_2);
     arg_0x4 = t3;
     d4 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10335310));
     *arg2 = (float)((float)d4);

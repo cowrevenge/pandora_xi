@@ -8,17 +8,20 @@
 void CTkPersonaMainSubB_do_free_buffers(struct o_10160ea0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     uint32_t eax;
-    uintptr_t edx;
+    uint32_t edx;
     uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uintptr_t t5;
-    t1 = ((XI_AT(-12) CTkMenuResource_free_buffers((void *)self, 0u, esi, 0u, (struct o_101c7fe0_4 *)esi, out_eax, &pnx_callee_edi, &pnx_callee_esi)), (uint32_t)(*out_eax));
+    t1 = (uint32_t)((XI_AT(-12) CTkMenuResource_free_buffers((void *)self, reg_edi, reg_esi, reg_edi, (struct o_101c7fe0_4 *)reg_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi)), pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);
     if (self->f_61c != 0)
     {
@@ -27,10 +30,10 @@ void CTkPersonaMainSubB_do_free_buffers(struct o_10160ea0_0 *self, uint32_t in_e
         esi = self->f_61c;
         *out_eax = eax;
         *out_edx = edx;
-        t3 = ((XI_AT(-12) file_buffer_free((struct o_101c8230_0 *)esi, edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+        t3 = ((XI_AT(-12) file_buffer_free((struct o_101c8230_0 *)esi, (*out_edx), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
         t4 = (uint32_t)(*out_ecx);
         t5 = (*out_edx);
-        (XI_AT(-16) operator_delete(esi, out_eax, out_ecx));
+        (XI_AT(-16) operator_delete(esi, &pnx_callee_eax, out_ecx));
         self->f_61c = 0u;
     }
     return;

@@ -32,7 +32,7 @@ void YkFurniture_MoveChild(struct o_101cd290_0 *self, uintptr_t arg1, uint32_t a
     self->f_14 = t1;
     self->f_1c = (uint32_t)(arg2 + (uint32_t)t2);
     t3 = self->f_18;
-    t4 = (uint32_t)((int8_t)self->f_6_1);
+    t4 = (uint32_t)((int8_t)self->f_6);
     (YkFurniture_SetPosInt(-24, (uintptr_t)self, t1, t3, t3, arg2 + (uint32_t)t2, 0u, 0u, t4, arg2 + (uint32_t)t2, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     return;
 }

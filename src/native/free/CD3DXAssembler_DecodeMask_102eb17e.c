@@ -18,18 +18,22 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_edi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -42,12 +46,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb192;
         case 2:
             ecx = (*out_ecx);
@@ -55,12 +59,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb19c;
         case 3:
             eax = in_eax;
@@ -69,12 +73,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb19e;
         case 4:
             eax = in_eax;
@@ -83,12 +87,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1a6;
         case 5:
             eax = in_eax;
@@ -97,12 +101,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1a8;
         case 6:
             eax = in_eax;
@@ -111,12 +115,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1ad;
         case 7:
             eax = in_eax;
@@ -125,12 +129,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1b0;
         case 8:
             eax = in_eax;
@@ -139,12 +143,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1b5;
         case 9:
             eax = in_eax;
@@ -153,12 +157,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1ba;
         case 10:
             eax = in_eax;
@@ -167,12 +171,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1c1;
         case 11:
             eax = in_eax;
@@ -181,12 +185,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1c5;
         case 12:
             eax = in_eax;
@@ -195,12 +199,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1ca;
         case 13:
             eax = in_eax;
@@ -208,12 +212,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1d4;
         case 14:
             eax = in_eax;
@@ -222,12 +226,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1d6;
         case 15:
             eax = in_eax;
@@ -236,12 +240,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1e0;
         case 16:
             eax = in_eax;
@@ -250,12 +254,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1e5;
         case 17:
             eax = in_eax;
@@ -264,12 +268,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1e8;
         case 18:
             eax = in_eax;
@@ -278,12 +282,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1eb;
         case 19:
             eax = in_eax;
@@ -292,12 +296,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1f5;
         case 20:
             eax = in_eax;
@@ -306,12 +310,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb1ff;
         case 21:
             eax = in_eax;
@@ -320,12 +324,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb20b;
         case 22:
             eax = in_eax;
@@ -333,12 +337,12 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb21c;
         case 23:
             eax = in_eax;
@@ -346,17 +350,16 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             esi = (uintptr_t)machine_esi;
             zf = in_zf;
-            in_esi = l_c;
-            in_ebx = l_8;
-            in_ebp = l_4;
-            *out_ebp = l_4;
-            *out_ebx = l_8;
-            *out_esi = l_c;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
+            *out_ebx = l_8.f_0;
+            *out_esi = l_c.f_0;
             goto E_102eb221;
         default:
             break;
     }
-E_102eb17e:;
     if (arg_0x4 == 0)
     {
         goto L_102eb21c;
@@ -367,7 +370,7 @@ E_102eb192:;
     {
         goto L_102eb21c;
     }
-    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | (*((uint8_t *)esi))));
+    ecx = ((uint32_t)self & 0xffffff00u) | (*((uint8_t *)esi));
 E_102eb19c:;
     eax = 0u;
     edx = (uintptr_t)((struct o_10004f10_18 *)esi);
@@ -427,10 +430,10 @@ E_102eb1c5:;
 L_102eb1ca:;
 E_102eb1ca:;
     arg_0x4 = ecx;
-    if (((struct o_10004f10_v366 *)edx)[1].f_0 != 0u)
+    if (((struct o_10004f10_v370 *)edx)[1].f_0 != 0u)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10004f10_v366 *)edx)[1].f_0;
-        edx = (uintptr_t)((((struct o_10004f10_v366 *)edx) + (1)));
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10004f10_v370 *)edx)[1].f_0;
+        edx = (uintptr_t)((((struct o_10004f10_v370 *)edx) + (1)));
         goto L_102eb19e;
     }
 E_102eb1d4:;
@@ -477,7 +480,10 @@ E_102eb1f5:;
 L_102eb1ff:;
 E_102eb1ff:;
     *out_ebx = self;
-    (((uint32_t)CD3DXAssembler_Error(-28, 0x0u, self, (uintptr_t)(&g_10346784), 0u, 0u, 0u, eax, 0u, 0u, 0u, esi, 0u, 0u, 0u, zf, 0u, esi, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, self, (uintptr_t)(&g_10346784))), 0u);
+    {
+        l_10.f_0 = esi;
+        ((uint32_t)CD3DXAssembler_Error(-28, 0x0u, self, (uintptr_t)(&g_10346784), 0u, 0u, 0u, reg_eax, (uint32_t)(*out_ebp), (*out_ebx), reg_edi, (*out_esi), 0u, 0u, 0u, in_zf, reg_edi, (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, self, (uintptr_t)(&g_10346784)));
+    }
 E_102eb20b:;
     ((struct o_102eb17e_1 *)self)->f_98 = 1u;
     eax = 0u;
@@ -486,10 +492,11 @@ L_102eb21c:;
 E_102eb21c:;
     eax = 0xf0000u;
     goto L_102eb221;
-    return eax;
+    return 0u;
 }
 
 #undef CD3DXAssembler_Error
+#undef l_10
 #undef l_4
 #undef l_8
 #undef l_c

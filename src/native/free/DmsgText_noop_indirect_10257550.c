@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "DmsgText_noop_indirect_10257550.h"
 
-void DmsgText_noop_indirect(void)
+uint32_t DmsgText_noop_indirect(uint32_t in_eax)
 {
-    return;
+    return in_eax;
 }

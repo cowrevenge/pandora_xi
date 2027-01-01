@@ -3,14 +3,8 @@
 #include "CTkMenuWind_OpenMpStatusMenu_inner_step_10141b20.h"
 #include "CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_100fd4a0.h"
 #include "CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a_100fd480.h"
-
-/* not converted yet: CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b */
-#ifdef XI_JUDGE32
 #include "CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b_100fd4f0.h"
-#define CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(a0) ((uintptr_t)(uint32_t)(CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(uintptr_t);
-#endif
+
 void CTkMenuWind_OpenMpStatusMenu_inner_step(uint32_t in_df, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
@@ -31,7 +25,7 @@ void CTkMenuWind_OpenMpStatusMenu_inner_step(uint32_t in_df, uintptr_t in_edx, u
     ecx = 8u;
     while (ecx)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -53,23 +47,21 @@ void CTkMenuWind_OpenMpStatusMenu_inner_step(uint32_t in_df, uintptr_t in_edx, u
         ecx = 6u;
         while (ecx)
         {
-            *((uintptr_t *)edi) = eax;
+            ((struct o_10004ed0_0 *)edi)->f_0 = eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
         *out_ecx = ecx;
         *out_edx = t5;
-        t6 = ((uint32_t)CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(eax));
+        t6 = CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(eax);
         t7 = (uint32_t)(*out_ecx);
         t8 = (*out_edx);
         g_1057827a.a_0[0] = (uint8_t)((uint8_t)t6);
-        t9 = ((uint32_t)CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(1u));
+        t9 = CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(1u);
         *(&g_1057827a.a_0[1]) = (uint8_t)((uint8_t)t9);
     }
     return;
 }
-
-#undef CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkMenuWind_OpenMpStatusMenu_inner_step(a0, a1, a2, a3, a4) CTkMenuWind_OpenMpStatusMenu_inner_step((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

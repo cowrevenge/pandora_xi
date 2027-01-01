@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t QueryInterface_into_null_checked(void *self, struct o_100030c0_v14 ***arg1, struct o_101bc8e0_v3 **arg2, uint32_t in_edx, uintptr_t *out_edx);
+uintptr_t QueryInterface_into_null_checked(void *self, struct o_100030c0_v5 ***arg1, struct o_102634d0_v53 **arg2, uint32_t in_edx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define QueryInterface_into_null_checked(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) QueryInterface_into_null_checked((void *)(uintptr_t)(a0), (struct o_100030c0_v14 ***)(uintptr_t)(a1), (struct o_101bc8e0_v3 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))))
+#define QueryInterface_into_null_checked(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) QueryInterface_into_null_checked((void *)(uintptr_t)(a0), (struct o_100030c0_v5 ***)(uintptr_t)(a1), (struct o_102634d0_v53 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))))
 #endif

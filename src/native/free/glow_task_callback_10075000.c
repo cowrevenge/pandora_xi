@@ -13,7 +13,7 @@ void glow_task_callback(struct o_10075000_v3 **arg1, uint32_t in_edx, uintptr_t 
     *out_eax = (uintptr_t)(*arg1);
     *out_edx = in_edx;
     t1 = *arg1;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    t2 = XI_CALL_AT(-4, (uintptr_t)t1->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 0u);
     t3 = (uint32_t)(*out_edx);
     if (((uint8_t)t2) != 0u)
     {
@@ -23,11 +23,16 @@ void glow_task_callback(struct o_10075000_v3 **arg1, uint32_t in_edx, uintptr_t 
     }
     eax = t2;
     *out_edx = (uintptr_t)(*arg1);
-    (void)XI_CALL_AT(-4, (uintptr_t)(*arg1)->f_24, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)arg1, (uintptr_t)(*arg1));
-    return;
+    {
+        *out_eax = XI_CALL_AT(0, (uintptr_t)(*arg1)->f_24, 0x17u, (uintptr_t)eax, (uintptr_t)arg1, (uintptr_t)(*arg1), 1u, (uintptr_t)arg1);
+        return;
+    }
 L_10075018:;
     *out_edx = edx;
-    return;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

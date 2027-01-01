@@ -10,23 +10,23 @@
 #else
 extern uintptr_t CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a(void);
 #endif
-uint32_t KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    struct o_1008cd90_v762 *eax;
+    struct o_1007b710_v97 *eax;
     uintptr_t ecx;
     uint32_t esi;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
-    struct o_1008cd90_v762 *t4;
+    uintptr_t t3;
+    struct o_1007b710_v97 *t4;
     uintptr_t t5;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = NetCellFont_CeilDiv10Max10_wrapper(arg1);
     t2 = (*out_ecx);
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     *out_ecx = t2;
-    t4 = ((struct o_1008cd90_v762 *)CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a());
+    t4 = ((struct o_1007b710_v97 *)CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a());
     t5 = (*out_ecx);
     if (t4 == 0)
     {
@@ -45,4 +45,4 @@ uint32_t KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper(void *self, uint32_t arg1,
 #undef CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper(a0, a1, a2, a3, a4, a5) KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper(a0, a1, a2, a3, a4, a5) KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

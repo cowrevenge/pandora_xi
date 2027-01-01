@@ -1,9 +1,15 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b5b60 */
 #define XI_TYPED
 #include "FsTextInput_setDecidedString_101b5b60.h"
-#include "FsPhraseConstructor_clear_101abbf0.h"
 #include "TextInputFiles_Nop_101908d0.h"
 
+/* not converted yet: FsPhraseConstructor_clear */
+#ifdef XI_JUDGE32
+#include "FsPhraseConstructor_clear_101abbf0.h"
+#define FsPhraseConstructor_clear(a0, a1, a2, a3, a4) (FsPhraseConstructor_clear)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void FsPhraseConstructor_clear(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
 /* not converted yet: FsPhraseConstructor_FsPhraseConstructor_addString */
 #ifdef XI_JUDGE32
 #include "FsPhraseConstructor_FsPhraseConstructor_addString_101abc50.h"
@@ -23,7 +29,7 @@ uint32_t FsTextInput_setDecidedString(struct o_101b5b60_0 *self, struct x_menu_c
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t af;
+    uint32_t af;
     uintptr_t cf;
     uintptr_t eax;
     uint32_t ecx;
@@ -46,7 +52,7 @@ uint32_t FsTextInput_setDecidedString(struct o_101b5b60_0 *self, struct x_menu_c
         goto L_101b5ba1;
     }
     *out_edx = in_edx;
-    (FsPhraseConstructor_clear((struct o_101abbf0_0 *)(&self->f_7e30), out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    (FsPhraseConstructor_clear((uintptr_t)(&self->f_7e30), out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     t1 = (*out_ecx);
     t2 = (uint32_t)(*out_edx);
     edi = (uintptr_t)arg1;
@@ -90,6 +96,7 @@ L_101b5bae:;
     return (uint32_t)eax;
 }
 
+#undef FsPhraseConstructor_clear
 #undef FsPhraseConstructor_FsPhraseConstructor_addString
 
 /* the judge's shim includes this file and calls it with 32-bit words */

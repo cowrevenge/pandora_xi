@@ -2,22 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkTrade_ClearAllStatus_10151140.h"
 
-void CTkTrade_ClearAllStatus(uint32_t *param_1)
+uint32_t CTkTrade_ClearAllStatus(uint32_t *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 108u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 112u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 192u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x20u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x24u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x6cu), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x70u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0xc0u), (uint32_t)(0u));
+    return 0u;
 }

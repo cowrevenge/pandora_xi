@@ -2,9 +2,15 @@
 #define XI_TYPED
 #include "CD3DXText_Create_102f51a0.h"
 #include "Allocator_Generic_10311bfb.h"
-#include "CD3DXText_ctor_102f47c8.h"
 #include "CD3DXText_scalar_deleting_dtor_102f490f.h"
 
+/* not converted yet: CD3DXText_ctor */
+#ifdef XI_JUDGE32
+#include "CD3DXText_ctor_102f47c8.h"
+#define CD3DXText_ctor(a0, a1, a2, a3) (CD3DXText_ctor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void CD3DXText_ctor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
 /* not converted yet: CD3DXText_Initialize */
 #ifdef XI_JUDGE32
 #include "CD3DXText_Initialize_102f4b4c.h"
@@ -17,7 +23,7 @@
 extern uintptr_t CD3DXText_Initialize(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CD3DXText_Initialize(sp, ...) (CD3DXText_Initialize)(__VA_ARGS__)
 #endif
-uintptr_t CD3DXText_Create(void *self, struct o_n17895 **arg1, uintptr_t *arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CD3DXText_Create(void *self, struct o_n18863 **arg1, struct o_10002780_0 *arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -54,7 +60,7 @@ L_102f51b7:;
         edx = t2;
         *out_eax = (uintptr_t)((struct o_102f51a0_t3 *)eax);
         *out_edx = edx;
-        t3 = (CD3DXText_ctor((struct o_102f47c8_0 *)((struct o_102f51a0_t3 *)eax), (uintptr_t)((struct o_102f51a0_t3 *)eax), out_eax, out_edx), ((struct o_102f51a0_t3 *)(*out_eax)));
+        t3 = (CD3DXText_ctor((uintptr_t)((struct o_102f51a0_t3 *)eax), (uintptr_t)((struct o_102f51a0_t3 *)eax), out_eax, out_edx), ((struct o_102f51a0_t3 *)(*out_eax)));
         t4 = (uint32_t)(*out_edx);
         edx = t4;
         esi = t3;
@@ -65,14 +71,14 @@ L_102f51b7:;
         t6 = (uint32_t)(*out_edx);
         if (((int32_t)t5) >= 0)
         {
-            *arg2 = (uintptr_t)esi;
+            arg2->f_0 = (uintptr_t)esi;
             eax = 0u;
         }
         else
         {
             edx = t6;
             edi = t5;
-            ((XI_AT(-16) CD3DXText_scalar_deleting_dtor((struct o_102e7750_v26 *)esi, 1u, 0u, 0u, edi, (uintptr_t)esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
+            ((XI_AT(-16) CD3DXText_scalar_deleting_dtor((struct o_102e7750_v24 *)esi, 1u, 0u, 0u, edi, (uintptr_t)esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
             eax = edi;
         }
     }
@@ -90,12 +96,13 @@ L_102f51ac:;
     goto L_102f51b7;
 L_102f51d6:;
     ((struct o_102f51a0_v1 *)eax)->f_0 = (uint32_t)(((struct o_102f51a0_v1 *)eax)->f_0 + 1u);
-    *arg2 = (uintptr_t)((struct o_102f51a0_v1 *)eax);
+    arg2->f_0 = (uintptr_t)((struct o_102f51a0_v1 *)eax);
     return 0u;
     return eax;
 }
 
+#undef CD3DXText_ctor
 #undef CD3DXText_Initialize
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXText_Create(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a9) CD3DXText_Create((void *)(uintptr_t)(a0), (struct o_n17895 **)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define CD3DXText_Create(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a9) CD3DXText_Create((void *)(uintptr_t)(a0), (struct o_n18863 **)(uintptr_t)(a1), (struct o_10002780_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

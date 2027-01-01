@@ -3,14 +3,14 @@
 #include "CRendererInputPin_BreakConnect_1025fc50.h"
 #include "CBaseInputPin_BreakConnect_10263550.h"
 
-uintptr_t CRendererInputPin_BreakConnect(uint32_t esi, struct o_10009740_1 *in_eax, uint32_t arg_0x0, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CRendererInputPin_BreakConnect(uint32_t esi, struct o_10130a80_v330 *in_eax, uint32_t arg_0x0, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t iVar1;
     iVar1 = XI_CALL_AT(0, (uintptr_t)in_eax->f_8c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
-    if ((int32_t)iVar1 < 0)
+    if ((uint32_t)iVar1 < 0)
     {
         return 0;
     }
@@ -25,4 +25,4 @@ uintptr_t CRendererInputPin_BreakConnect(uint32_t esi, struct o_10009740_1 *in_e
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CRendererInputPin_BreakConnect(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a2) CRendererInputPin_BreakConnect((a0), (struct o_10009740_1 *)(uintptr_t)(a1), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define CRendererInputPin_BreakConnect(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a2) CRendererInputPin_BreakConnect((a0), (struct o_10130a80_v330 *)(uintptr_t)(a1), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

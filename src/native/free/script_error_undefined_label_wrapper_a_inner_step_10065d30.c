@@ -5,7 +5,7 @@
 
 void script_error_undefined_label_wrapper_a_inner_step(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (script_error_undefined_label_shared_step((struct o_1006ba20_0 *)((struct x_menu_lnowin *)(*out_ecx))), 0u);
+    (script_error_undefined_label_shared_step((struct o_1006ba20_0 *)((struct o_100394d0_10 *)(*out_ecx))), 0u);
     ((struct o_1000da80_t3 *)param_1)->f_4 = 0;
     ((struct o_1000da80_t3 *)param_1)->f_0 = 0;
     *out_eax = param_1;

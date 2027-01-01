@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "QueryInterface_into_null_checked_10266af0.h"
 
-uintptr_t QueryInterface_into_null_checked(void *self, struct o_100030c0_v14 ***arg1, struct o_101bc8e0_v3 **arg2, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t QueryInterface_into_null_checked(void *self, struct o_100030c0_v5 ***arg1, struct o_102634d0_v53 **arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_100030c0_v14 **eax;
+    struct o_100030c0_v5 **eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -28,11 +28,11 @@ uintptr_t QueryInterface_into_null_checked(void *self, struct o_100030c0_v14 ***
         t2 = (uint32_t)(*out_edx);
         edx = t2;
     }
-    *arg1 = (struct o_100030c0_v14 **)arg2;
+    *arg1 = (struct o_100030c0_v5 **)arg2;
     *out_edx = edx;
     return (uintptr_t)arg2;
-    return (uintptr_t)(eax);
+    return (uintptr_t)((uintptr_t)(eax));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define QueryInterface_into_null_checked(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) QueryInterface_into_null_checked((void *)(uintptr_t)(a0), (struct o_100030c0_v14 ***)(uintptr_t)(a1), (struct o_101bc8e0_v3 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))))
+#define QueryInterface_into_null_checked(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) QueryInterface_into_null_checked((void *)(uintptr_t)(a0), (struct o_100030c0_v5 ***)(uintptr_t)(a1), (struct o_102634d0_v53 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))))

@@ -8,8 +8,8 @@ uint32_t IsEqualGUID(uintptr_t lhs, uintptr_t rhs, uint32_t eax, uintptr_t *out_
     uint32_t zf = 1u;
     while (ecx != 0u)
     {
-        uint32_t a = *((uint32_t *)lhs);
-        uint32_t b = *((uint32_t *)rhs);
+        uint32_t a = ((struct o_100013c0_t3 *)lhs)->f_0;
+        uint32_t b = ((struct o_100013c0_t3 *)rhs)->f_0;
         zf = (a == b) ? 1u : 0u;
         lhs = (uint32_t)lhs + (4u);
         rhs = (uint32_t)rhs + (4u);

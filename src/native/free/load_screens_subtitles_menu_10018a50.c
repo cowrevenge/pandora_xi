@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "load_screens_subtitles_menu_10018a50.h"
 #include "OpeningSubtitle_Reset_10018b30.h"
-
-/* not converted yet: YmResource_AddRef */
-#ifdef XI_JUDGE32
 #include "YmResource_AddRef_10071e90.h"
-#define YmResource_AddRef(a0, a1, a2, a3, a4, a5) (YmResource_AddRef)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-extern void YmResource_AddRef(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
+
 /* not converted yet: YmResourceFile_ReferenceLoad */
 #ifdef XI_JUDGE32
 #include "YmResourceFile_ReferenceLoad_100731b0.h"
@@ -38,16 +32,16 @@ uintptr_t load_screens_subtitles_menu(struct o_10018a50_0 *self, uintptr_t arg1,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #define a_4 (*(struct o_10018a50_v25 *)(uintptr_t)(xi_my + (4)))
 #else
-    uintptr_t l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10010020_4 l_c;
+    struct o_10010020_4 l_8;
+    struct o_10010020_4 l_4;
     struct o_10018a50_v25 a_4;
-    a_4.f_0 = (uintptr_t *)arg1;
+    a_4.f_0 = (struct o_10004ed0_0 *)arg1;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -55,14 +49,14 @@ uintptr_t load_screens_subtitles_menu(struct o_10018a50_0 *self, uintptr_t arg1,
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t edx = (uint32_t)(*out_edx);
+    uintptr_t edx = (*out_edx);
     struct o_10018a50_v25 *t1;
     uintptr_t t2;
-    uintptr_t *t3;
+    struct o_10004ed0_0 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    l_4 = in_esi;
+    l_4.f_0 = in_esi;
     self->f_0 = (uintptr_t)c_10329fdc;
     self->f_4 = 0;
     if (arg1 == 0)
@@ -83,11 +77,11 @@ uintptr_t load_screens_subtitles_menu(struct o_10018a50_0 *self, uintptr_t arg1,
     }
     eax = 0xdb67u;
 L_10018a9d:;
-    l_8 = (uintptr_t)((struct o_10018a50_v5 *)eax);
-    l_c = (uintptr_t)(&a_4);
-    *out_eax = (uintptr_t)((struct o_10018a50_v5 *)eax);
+    l_8.f_0 = (uintptr_t)((struct o_10004eb0_0 *)eax);
+    l_c.f_0 = (uintptr_t)(&a_4);
+    *out_eax = (uintptr_t)((struct o_10004eb0_0 *)eax);
     *out_edx = (uintptr_t)(&a_4);
-    t1 = ((struct o_10018a50_v25 *)YmResourceFile_ReferenceLoad(-16, 0x0u, g_1047d128, (uintptr_t)(&a_4), (uintptr_t)((struct o_10018a50_v5 *)eax), in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_4), (uintptr_t)((struct o_10018a50_v5 *)eax)));
+    t1 = ((struct o_10018a50_v25 *)YmResourceFile_ReferenceLoad(-16, 0x0u, (uintptr_t)g_1047d128, (uintptr_t)(&a_4), (uintptr_t)((struct o_10004eb0_0 *)eax), in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_4), (uintptr_t)((struct o_10004eb0_0 *)eax)));
     t2 = (*out_edx);
     t3 = t1->f_0;
     self->f_4 = t3;
@@ -101,11 +95,11 @@ L_10018a9d:;
         eax = (uintptr_t)t3;
         edx = t2;
         *out_edx = edx;
-        (YmResource_AddRef(*((uintptr_t *)eax), (uintptr_t)((uintptr_t *)eax), *((uintptr_t *)eax), (*out_edx), out_eax, out_edx), (*out_eax));
+        (YmResource_AddRef(((struct o_10004ed0_0 *)eax)->f_0, (uintptr_t)((struct o_10004ed0_0 *)eax), ((struct o_10004ed0_0 *)eax)->f_0, (*out_edx), out_eax, out_edx), (*out_eax));
         t4 = (*out_edx);
-        l_8 = (uintptr_t)(&g_10350fd8);
+        l_8.f_0 = (uintptr_t)(&g_10350fd8);
         *out_edx = t4;
-        t5 = ShapeMng_FindShape(-12, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].f_2a0)), (uintptr_t)(&g_10350fd8), (uintptr_t)((uintptr_t *)eax), 0u, 0u, 0u, edx, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t5 = ((uint32_t)ShapeMng_FindShape(-12, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), (uintptr_t)(&g_10350fd8), (uintptr_t)((struct o_10004ed0_0 *)eax), 0u, 0u, 0u, edx, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t6 = (*out_edx);
         self->f_8 = t5;
         eax = t5;
@@ -127,7 +121,6 @@ L_10018a98:;
     return eax;
 }
 
-#undef YmResource_AddRef
 #undef YmResourceFile_ReferenceLoad
 #undef ShapeMng_FindShape
 #undef a_4

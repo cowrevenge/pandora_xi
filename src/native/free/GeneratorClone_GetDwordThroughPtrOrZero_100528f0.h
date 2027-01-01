@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t GeneratorClone_GetDwordThroughPtrOrZero(uint32_t **self);
+uint32_t GeneratorClone_GetDwordThroughPtrOrZero(struct o_100013c0_v109 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define GeneratorClone_GetDwordThroughPtrOrZero(a0) GeneratorClone_GetDwordThroughPtrOrZero((uint32_t **)(uintptr_t)(a0))
+#define GeneratorClone_GetDwordThroughPtrOrZero(a0) GeneratorClone_GetDwordThroughPtrOrZero((struct o_100013c0_v109 *)(uintptr_t)(a0))
 #endif

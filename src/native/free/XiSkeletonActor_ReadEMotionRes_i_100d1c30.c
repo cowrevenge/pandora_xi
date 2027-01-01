@@ -1,40 +1,69 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d1c30 */
 #define XI_TYPED
 #include "XiSkeletonActor_ReadEMotionRes_i_100d1c30.h"
-
-/* not converted yet: CXiActor_GetModelByteEE */
-#ifdef XI_JUDGE32
 #include "CXiActor_GetModelByteEE_10084400.h"
-#define CXiActor_GetModelByteEE(a0) ((uintptr_t)(uint32_t)(CXiActor_GetModelByteEE)((unsigned char *)(uintptr_t)(a0)))
-#else
-extern uintptr_t CXiActor_GetModelByteEE(uintptr_t);
-#endif
-void XiSkeletonActor_ReadEMotionRes_i(struct o_100d1c30_0 *param_1, uint32_t param_2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uintptr_t XiSkeletonActor_ReadEMotionRes_i(struct o_100d1c30_0 *param_1, uintptr_t param_2, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (uint32_t)(*out_ecx);
-    uintptr_t uVar1;
-    if ((int32_t)param_2 < 0x40)
+    uintptr_t reg_eax = in_eax;
+    uint32_t reg_edi = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uint32_t t3;
+    if (((int32_t)param_2) >= 64)
     {
-        uVar1 = CXiActor_GetModelByteEE((uintptr_t)param_1);
-        switch ((uint32_t)uVar1)
-        {
-            case 0:
-                ;
-            case 1:
-                ;
-            case 2:
-                ;
-            case 6:
-                ;
-            case 7:
-                param_1->f_8a0 = param_2;
-                param_1->f_8a4 = (uint8_t)3;
-        }
+        eax = in_eax;
+        edx = in_edx;
+        goto L_100d1c63;
     }
-    return;
+    reg_eax = in_eax;
+    *out_edx = in_edx;
+    t1 = CXiActor_GetModelByteEE((struct o_10084400_0 *)param_1);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    if ((uint32_t)eax > 7u)
+    {
+        goto L_100d1c63;
+    }
+    switch ((uint32_t)eax)
+    {
+        case 0:
+            ;
+        case 1:
+            ;
+        case 2:
+            ;
+        case 6:
+            ;
+        case 7:
+            goto L_100d1c56;
+        case 3:
+            ;
+        case 4:
+            ;
+        case 5:
+            goto L_100d1c63;
+        default:
+            XI_TRAP(0u, "switch");
+    }
+    return 0;
+L_100d1c56:;
+    param_1->f_8a0 = param_2;
+    param_1->f_8a4 = (uint8_t)3u;
+L_100d1c63:;
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    *out_edx = edx;
+    return eax;
 }
 
-#undef CXiActor_GetModelByteEE
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_ReadEMotionRes_i(a0, a1, a2, a3, a4, a5) XiSkeletonActor_ReadEMotionRes_i((struct o_100d1c30_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define XiSkeletonActor_ReadEMotionRes_i(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)XiSkeletonActor_ReadEMotionRes_i((struct o_100d1c30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

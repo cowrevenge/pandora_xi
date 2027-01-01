@@ -18,16 +18,23 @@ void ErrorReport_Step(struct o_10017c20_0 *param_1, uint32_t param_2, uint32_t p
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uintptr_t)((void *)(*out_ecx));
-    char cVar1;
-    if (param_1->f_4 == 1)
+    uint32_t reg_ebx = in_ebx;
+    uint32_t reg_edi = in_edi;
+    uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    if (param_1->f_4 == 1u)
     {
-        cVar1 = ((uint32_t)Gfx_CopySurfaceRectToTexture(-24, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_4, param_2, param_3, param_1->f_30, in_eax, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-        param_1->f_4 = (uint32_t)((cVar1 != '\x01') + 2);
+        t1 = param_1->f_c;
+        t2 = ((uint32_t)Gfx_CopySurfaceRectToTexture(-24, 0x0u, (uintptr_t)param_4, (uintptr_t)param_4, param_2, param_3, t1, param_2, reg_ebx, reg_edi, (uint32_t)(*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        eax = t2;
+        t3 = (((uint8_t)(((uint8_t)eax) - 1u)) != 0u) + 2u;
+        param_1->f_4 = t3;
     }
+    *out_esi = in_esi;
     return;
 }
 

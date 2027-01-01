@@ -1,40 +1,65 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10044800.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10044800 */
+#define XI_TYPED
 #include "XiDoorActor_ActivateEntModel_inner_step_step_FindInScope_10044800.h"
 #include "CMoResource_FindInScope_10072430.h"
 
-uint32_t XiDoorActor_ActivateEntModel_inner_step_step_FindInScope(uint32_t arg1, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t XiDoorActor_ActivateEntModel_inner_step_step_FindInScope(uintptr_t arg1, uint32_t arg3, uint32_t in_esi, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-double d3;
-    uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
+    XI_ENTER
+#ifdef XI_STACK
+#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define a_8 (*(struct o_10044800_v6 *)(uintptr_t)(xi_my + (8)))
+#else
+    struct o_10010020_4 l_14;
+    struct o_10010020_4 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_10010020_4 l_8;
+    struct o_100013c0_t3 l_4;
+    struct o_10044800_v6 a_8;
+    a_8.f_0 = (struct o_n17879 **)arg_0x8;
+#endif
+    double d3;
+    uintptr_t eax;
+    uintptr_t t1;
+    struct o_10044800_v6 *t2;
+    l_4.f_0 = in_esi;
     t1 = arg_0x8;
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(5u));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t2 = (CMoResource_FindInScope(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(8))), arg1, 5u, t1), 0u);
-    if (xi_ld32(XI_PTR(unsigned char *, t2) + (0)) == 0u) goto L_1004484b;
-    eax = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
-    if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (176)) == 0u)
+    l_8.f_0 = t1;
+    l_c.f_0 = 5u;
+    l_10.f_0 = arg1;
+    l_14.f_0 = (uintptr_t)(&a_8);
+    t2 = ((struct o_10044800_v6 *)CMoResource_FindInScope((struct o_10037ef0_v12 *)(&a_8), (struct o_10072430_1 *)arg1, 5u, t1));
+    if (t2->f_0 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (176));
+        goto L_1004484b;
+    }
+    eax = (uintptr_t)t2->f_0;
+    if ((*((struct o_n17879 **)eax))->f_b0 == 0)
+    {
+        eax = (*((struct o_n17879 **)eax))->f_b0;
         goto L_1004484d;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (176));
-    arg_0x8 = (uint32_t)((uint8_t)arg3);
-    d3 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(float, 0x10329e94u)));
-    xi_stf32(XI_PTR(unsigned char *, eax) + (308), (float)((float)d3));
+    eax = (*((struct o_n17879 **)eax))->f_b0;
+    arg_0x8 = (uint8_t)arg3;
+    d3 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)g_10329e94));
+    ((struct o_10044800_v13 *)eax)->f_134 = (float)((float)d3);
     return eax;
-L_1004484b: ;
+L_1004484b:;
     eax = 0u;
-L_1004484d: ;
-    return eax;
+L_1004484d:;
     return eax;
 }
+
+#undef a_8
+#undef l_10
+#undef l_14
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiDoorActor_ActivateEntModel_inner_step_step_FindInScope(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a3) XiDoorActor_ActivateEntModel_inner_step_step_FindInScope((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

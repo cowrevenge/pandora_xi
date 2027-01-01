@@ -9,24 +9,57 @@
 
 void cmd_dig_send_action(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    uint32_t puVar2;
-    uint32_t uVar3;
-    *out_eax = menu_fulllog_fn_101cc4f0();
-      cVar1 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, (*out_ecx)), 255u);
-      if (cVar1 == '\0') {
-        cVar1 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, (*out_ecx)), 255u);
-        if (cVar1 == '\0') {
-          *out_eax = (uint32_t)(0xffffffff); return;
-        }
-      }
-      puVar2 = (uint32_t)gcZoneCharID(out_edx);
-      uVar3 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, puVar2) + (0)), xi_ld32(XI_PTR(unsigned char *, puVar2) + (4)), 0x11, 0, 0, (pnx_esp - 0x18u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      *out_eax = (uint32_t)(uVar3); return;
-/* COW_LIFTED END */
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t in0_eax = (*out_eax);
+    uint32_t in_eax = in0_eax;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+
+    *out_edx = in_edx;
+    t1 = menu_fulllog_fn_101cc4f0();
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_eax = eax;
+    *out_edx = edx;
+    t3 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, eax), 0xffu);
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
+    eax = t3;
+    ecx = t4;
+    edx = t5;
+    if ((uint8_t)eax != 0u) goto L_1009fa97;
+    *out_eax = eax;
+    *out_edx = edx;
+    t6 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, ecx), 0xffu);
+    t7 = (*out_ecx);
+    t8 = (*out_edx);
+    eax = t6;
+    ecx = t7;
+    edx = t8;
+    if ((uint8_t)eax != 0u) goto L_1009fa97;
+    { *out_eax = 0xffffffffu; return; }
+L_1009fa97: ;
+    *out_eax = eax;
+    t9 = gcZoneCharID(out_edx);
+    eax = t9;
+    t10 = xi_ld32(XI_PTR(unsigned char *, eax + 4u));
+    *out_eax = eax;
+    { pnx_callee_eax = (*out_eax); t11 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, eax)), t10, 0x11u, 0u, 0u, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    eax = t11;
+    { *out_eax = eax; return; }
 }

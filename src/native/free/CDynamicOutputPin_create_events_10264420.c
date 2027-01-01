@@ -9,20 +9,22 @@ uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, struct o_10264420_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebx = in_ebx;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi = in_edi;
+    uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t loc_c;
@@ -43,11 +45,11 @@ uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, struct o_10264420_
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_c = l_c;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            loc_c = l_c.f_0;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10264438;
         case 2:
             eax = (*out_eax);
@@ -55,11 +57,11 @@ uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, struct o_10264420_
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             self = machine_edi;
-            loc_c = l_c;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            loc_c = l_c.f_0;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1026443f;
         case 3:
             eax = (*out_eax);
@@ -67,11 +69,11 @@ uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, struct o_10264420_
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_c = l_c;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            loc_c = l_c.f_0;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1026444e;
         case 4:
             eax = (*out_eax);
@@ -79,16 +81,15 @@ uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, struct o_10264420_
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_c = l_c;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            loc_c = l_c.f_0;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10264459;
         default:
             break;
     }
-E_10264420:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = XI_CALL_AT(-8, (uintptr_t)g_103291b8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u);
@@ -112,7 +113,10 @@ E_10264438:;
 L_1026443f:;
 E_1026443f:;
     *out_eax = eax;
-    t4 = (XI_AT(-16) CDynamicOutputPin_block_sync(0u, (uintptr_t)self, esi, in_ebx, (uint32_t)edi, (uint32_t)edx, esi, (uintptr_t *)in_fs_base, in_ebx, (uint32_t)edi, esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    {
+        pnx_callee_eax = (*out_eax);
+        t4 = (XI_AT(-16) CDynamicOutputPin_block_sync(0u, (uintptr_t)self, esi, reg_ebx, (uint32_t)(*out_edi), (uint32_t)edx, (*out_esi), (struct o_10010020_4 *)in_fs_base, reg_ebx, (uint32_t)(*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     t5 = ((void *)(*out_ecx));
     t6 = (*out_edx);
     if (((int32_t)t4) >= 0)
@@ -129,21 +133,23 @@ E_1026443f:;
     edi = t4;
     loc_c = esi;
 E_1026444e:;
-    *out_eax = XI_CALL_AT(-8, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)loc_c);
+    XI_CALL_AT(-8, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)loc_c);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return edi;
 L_10264459:;
 E_10264459:;
     *out_eax = eax;
-    t7 = (XI_AT(-16) CDynamicOutputPin_WaitEvent(0u, ((void *)ecx), loc_c, edx, out_eax, out_ecx, out_edx));
+    {
+        pnx_callee_eax = (*out_eax);
+        t7 = (XI_AT(-16) CDynamicOutputPin_WaitEvent(0u, ((void *)ecx), loc_c, edx, &pnx_callee_eax, out_ecx, out_edx));
+    }
     t8 = (*out_ecx);
     t9 = (*out_edx);
-    *out_eax = XI_CALL_AT(-8, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);
+    XI_CALL_AT(-8, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return ((((int32_t)t7) >= 0) - 1u) & t7;
-    return eax;
 }
 
 #undef l_4

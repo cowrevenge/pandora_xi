@@ -15,34 +15,34 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-uintptr_t SqdfShape_in_file_sqdfShape_d(void *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t SqdfShape_in_file_sqdfShape_d(void *self, struct o_10205310_v5 **arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t eax = 0u;
-    uintptr_t ecx;
+    uint32_t ecx;
     uint32_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uint32_t t2;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    ((XI_AT(-12) SqdfShape_in_file_sqdfShape_b((struct o_102aef20_0 *)(*((struct o_n17975 **)arg1)), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx)), pnx_callee_eax);
-    t1 = (*out_ecx);
+    ((XI_AT(-12) SqdfShape_in_file_sqdfShape_b((struct o_102aef20_0 *)(*arg1), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx)), pnx_callee_eax);
+    t1 = (uint32_t)(*out_ecx);
     t2 = (uint32_t)(*out_edx);
-    if ((*((struct o_n17975 **)arg1)) != 0)
+    if ((*arg1) != 0)
     {
-        eax = (uintptr_t)(*((struct o_n17975 **)arg1));
+        eax = (uintptr_t)(*arg1);
         ecx = t1;
         edx = t2;
         ((uint32_t)sqMemFree(-20, eax, (uintptr_t)(&g_103bf324), 0x86u, 0u, &pnx_callee_eax, out_ecx, out_edx));
-        *((struct o_n17975 **)arg1) = 0;
+        *arg1 = 0;
     }
-    *((struct o_n17975 **)arg1) = 0;
+    *arg1 = 0;
     return eax;
 }
 
 #undef sqMemFree
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqdfShape_in_file_sqdfShape_d(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) SqdfShape_in_file_sqdfShape_d((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define SqdfShape_in_file_sqdfShape_d(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) SqdfShape_in_file_sqdfShape_d((void *)(uintptr_t)(a0), (struct o_10205310_v5 **)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

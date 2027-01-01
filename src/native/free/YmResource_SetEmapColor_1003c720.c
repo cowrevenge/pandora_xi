@@ -1,15 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003c720.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003c720 */
+#define XI_TYPED
 #include "YmResource_SetEmapColor_1003c720.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 
-void YmResource_SetEmapColor(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t YmResource_SetEmapColor(void *self, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    ;
-
-    t1 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (pnx_esp - 0x4u), out_edx));
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
-    ((void)pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (1000))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))); return;
+    XI_ENTER
+    struct o_1003b7b0_v22 **t1;
+    t1 = ((struct o_1003b7b0_v22 **)(XI_AT(-4) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)self, (*out_edx), out_edx)));
+    *out_edx = (uintptr_t)(*t1);
+    return XI_CALL_AT(0, (uintptr_t)(*t1)->f_3e8, 0x17u, (uintptr_t)t1, (uintptr_t)t1, (uintptr_t)(*t1), 0u);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmResource_SetEmapColor(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) YmResource_SetEmapColor((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))))

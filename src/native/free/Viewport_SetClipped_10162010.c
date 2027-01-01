@@ -25,11 +25,11 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -39,7 +39,7 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
     uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t esi = in_esi;
-    struct o_1000aea0_v291 *t1;
+    struct o_1000b7c0_v312 *t1;
     uintptr_t t2;
     switch (pnx_entry)
     {
@@ -49,10 +49,10 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1016201d;
         case 2:
             eax = in_eax;
@@ -60,10 +60,10 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10162045;
         case 3:
             eax = in_eax;
@@ -71,10 +71,10 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10162047;
         case 4:
             eax = in_eax;
@@ -82,10 +82,10 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10162055;
         case 5:
             eax = in_eax;
@@ -93,10 +93,10 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10162057;
         case 6:
             eax = in_eax;
@@ -104,10 +104,10 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10162060;
         case 7:
             eax = in_eax;
@@ -115,10 +115,10 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10162062;
         case 8:
             eax = in_eax;
@@ -126,10 +126,10 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10162071;
         case 9:
             eax = in_eax;
@@ -137,10 +137,10 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_10162073;
         case 10:
             eax = in_eax;
@@ -167,15 +167,15 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             break;
     }
 E_10162010:;
-    t1 = (CAcc_fn_10009e00(g_1045666c, &pnx_callee_eax), ((struct o_1000aea0_v291 *)pnx_callee_eax));
+    t1 = (CAcc_fn_10009e00(g_1045666c, &pnx_callee_eax), ((struct o_1000b7c0_v312 *)pnx_callee_eax));
     eax = (uintptr_t)t1;
 E_1016201d:;
-    esi = (uintptr_t)((struct o_1000aea0_v291 *)eax);
+    esi = (uintptr_t)((struct o_1000b7c0_v312 *)eax);
     edi = (uintptr_t)(&g_10621904);
     ecx = 6u;
     while ((uint32_t)ecx)
     {
-        *((uintptr_t *)edi) = ((struct o_10009dc0_v6 *)esi)->a_0[0].f_0;
+        ((struct o_10004ed0_0 *)edi)->f_0 = ((struct o_10009dc0_v6 *)esi)->a_0[0].f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -185,7 +185,7 @@ E_1016201d:;
     ecx = 6u;
     while ((uint32_t)ecx)
     {
-        *((uintptr_t *)edi) = *((uintptr_t *)esi);
+        ((struct o_10004ed0_0 *)edi)->f_0 = ((struct o_10004ed0_0 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

@@ -15,21 +15,21 @@ void CTkInspect_dtor(struct o_101333c0_0 *self, uint32_t in_edx, uintptr_t *out_
     self->f_0 = (struct o_101315c0_v9 *)c_103337e0;
     if (g_105781b4 == 0)
     {
-        eax = (uintptr_t)g_105781b4;
+        eax = g_105781b4;
         edx = in_edx;
     }
     else
     {
-        eax = (uintptr_t)g_105781b4;
+        eax = g_105781b4;
         *out_eax = eax;
         t1 = (uint32_t)(XI_AT(-12) operator_delete(eax, out_eax, &pnx_callee_ecx));
         t2 = (uint32_t)(*out_edx);
-        g_105781b4 = 0;
+        g_105781b4 = 0u;
         eax = t1;
         edx = t2;
     }
     *out_edx = edx;
-    YkWndItemCtrlEquip_dtor((struct o_1000d3d0_0 *)self, eax, &pnx_callee_ecx, out_edx);
+    YkWndItemCtrlEquip_dtor((struct o_1012ac00_0 *)self, eax, &pnx_callee_ecx, out_edx);
     return;
     return;
 }

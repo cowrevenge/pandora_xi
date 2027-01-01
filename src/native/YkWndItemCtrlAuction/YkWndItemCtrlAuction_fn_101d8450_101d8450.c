@@ -1,64 +1,75 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d8450.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d8450 */
+#define XI_TYPED
 #include "YkWndItemCtrlAuction_fn_101d8450_101d8450.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 
-uint32_t YkWndItemCtrlAuction_fn_101d8450(struct YkWndItemCtrlAuction *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t YkWndItemCtrlAuction_fn_101d8450(struct o_101d8450_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = in_eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    if ((int16_t)(uintptr_t)(self->field_0x89e) < 0)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (((int16_t)self->f_89e) < 0)
     {
-        eax = (in_eax & 0xffff0000u) | (self->field_0x89e);
+        eax = (in_eax & 0xffff0000u) | self->f_89e;
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffff0000u) | (self->field_0x89e);
-        if ((self->field_0x38) == 0u)
+        eax = (in_eax & 0xffff0000u) | self->f_89e;
+        if (self->f_38 == 0)
         {
-            ecx = (uint32_t)(int16_t)eax;
-            edx = (self->field_0x38);
+            ecx = (uint32_t)((int16_t)((uint32_t)eax));
+            edx = self->f_38;
             goto L_101d8489;
         }
-        ecx = (uint32_t)(int16_t)eax;
-        edx = (self->field_0x38);
-        if ((int32_t)ecx >= (int16_t)(uintptr_t)(self->field_0x20)) goto L_101d8489;
-        if (ecx * 0x54u + edx == 0u) goto L_101d8489;
-        eax = ecx * 0x54u + edx;
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (72));
-L_101d848b: ;
-        if (eax != 0u)
+        ecx = (uint32_t)((int16_t)((uint32_t)eax));
+        edx = self->f_38;
+        if (((int32_t)ecx) >= ((int16_t)self->f_20))
         {
-            if (xi_ld16(XI_PTR(unsigned char *, eax) + (4)) != (uint32_t)(int16_t)(uintptr_t)(self->field_0x8a0))
+            goto L_101d8489;
+        }
+        if ((((uint32_t)ecx * 0x54u) + (uint32_t)edx) == 0u)
+        {
+            goto L_101d8489;
+        }
+        eax = ((uint32_t)ecx * 0x54u) + (uint32_t)edx;
+        eax = (uintptr_t)((struct o_101d8450_v10 *)eax)->f_48;
+    L_101d848b:;
+        if (((struct o_10057e10_v161 *)eax) != 0)
+        {
+            if (((struct o_10057e10_v161 *)eax)->f_4 != ((uint32_t)((int16_t)self->f_8a0)))
             {
-                edx = (uint32_t)(int16_t)(uintptr_t)(self->field_0x8a0);
+                edx = (uint32_t)((int16_t)self->f_8a0);
             }
             else
             {
-                edx = (uint32_t)(int16_t)(uintptr_t)(self->field_0x8a0);
+                edx = (uint32_t)((int16_t)self->f_8a0);
                 *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t1 = YkWndList_SetCurPos(XI_PTRP(unsigned char *, self), ecx, 0u, 0u, eax, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+                t1 = (XI_AT(-16) YkWndList_SetCurPos((uintptr_t)self, ecx, 0u, 0u, (uintptr_t)((struct o_10057e10_v161 *)eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx));
                 t2 = (*out_edx);
                 eax = t1;
                 edx = t2;
             }
         }
     }
-    self->field_0x89a = (uint8_t)(1u);
-;
+    self->f_89a = (uint8_t)1u;
     *out_edx = edx;
-    return (uint32_t)(eax);
-L_101d8489: ;
+    return eax;
+L_101d8489:;
     eax = 0u;
     goto L_101d848b;
+    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlAuction_fn_101d8450(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndItemCtrlAuction_fn_101d8450((struct o_101d8450_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))))

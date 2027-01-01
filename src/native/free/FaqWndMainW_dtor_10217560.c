@@ -7,14 +7,14 @@ void FaqWndMainW_dtor(struct o_10217560_0 *self, uint32_t in_eax, uint32_t in_ed
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_10009710_1 **ecx;
+    struct o_100057d0_t3 *ecx;
     uint32_t edi;
     uint32_t edx;
-    struct o_10009710_1 ***esi;
-    struct o_10009710_1 *t1;
+    struct o_100057d0_t3 **esi;
+    struct o_100057d0_v234 *t1;
     uintptr_t t2;
     uint32_t t3;
-    self->a_0[0].f_0 = (uintptr_t)c_1033bd58;
+    self->f_0 = (uintptr_t)c_1033bd58;
     eax = in_eax;
     edx = in_edx;
     esi = &self->a_2c4[0];
@@ -23,10 +23,10 @@ L_10217576:;
     if ((*esi) != 0)
     {
         ecx = *esi;
-        *out_eax = (uintptr_t)(*ecx);
+        *out_eax = (uintptr_t)ecx->f_0;
         *out_edx = edx;
-        t1 = *ecx;
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t1 = ecx->f_0;
+        t2 = XI_CALL_AT(-12, (uintptr_t)t1->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         eax = t2;
         edx = t3;
@@ -38,10 +38,9 @@ L_10217576:;
         edi = edi - 1u;
         goto L_10217576;
     }
-    self->a_0[0].f_0 = (uintptr_t)c_10333360;
+    self->f_0 = (uintptr_t)c_10333360;
     *out_edx = edx;
-    CTkObject_dtor();
-    return;
+    *out_eax = CTkObject_dtor();
     return;
 }
 

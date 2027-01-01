@@ -15,7 +15,7 @@ uint32_t TextInputFiles_global_state_small_b(uint32_t eax, uint32_t ecx, uint32_
         return 0xFFFFFFFFu;
     }
     uintptr_t self = (uint32_t)p + 0xCu;
-    uint32_t result = (XI_AT(-4) FsConfig_do_pol_viewer_api_slot_310(0u, (struct o_10196330_1 *)self, in_edi, in_edx, in_esi, (struct o_10196330_1 *)in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    uint32_t result = (XI_AT(-4) FsConfig_do_pol_viewer_api_slot_310(0u, (struct o_10196410_1 *)self, in_edi, in_edx, in_esi, (struct o_10196410_1 *)in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     return result;
     return eax;
 }

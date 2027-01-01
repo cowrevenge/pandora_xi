@@ -15,15 +15,15 @@
 extern void fn_1032181c(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_1032181c(sp, ...) (fn_1032181c)(__VA_ARGS__)
 #endif
-uintptr_t free_CxxUnhandledExceptionFilter_103209e4(uint32_t pnx_entry, void *self, struct o_n18783 **arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fs_base, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t free_CxxUnhandledExceptionFilter_103209e4(uint32_t pnx_entry, void *self, struct o_n18964 **arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fs_base, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uintptr_t l_4;
+    struct o_100013c0_t3 l_8;
+    struct o_10010020_4 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -44,76 +44,76 @@ uintptr_t free_CxxUnhandledExceptionFilter_103209e4(uint32_t pnx_entry, void *se
             eax = (uintptr_t)((struct o_10178610_9 *)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_103209f3;
         case 2:
             eax = (uintptr_t)((struct o_10178610_9 *)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_103209f9;
         case 3:
             eax = (uintptr_t)((struct o_10178610_9 *)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10320a02;
         case 4:
             eax = (uintptr_t)((struct o_10178610_9 *)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10320a07;
         case 5:
             eax = (uintptr_t)((struct o_10178610_9 *)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10320a10;
         case 6:
             eax = (uintptr_t)((struct o_10178610_9 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            loc_8 = l_8;
-            in_esi = l_4;
-            *out_esi = l_4;
+            loc_8 = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10320a16;
         case 7:
             eax = (uintptr_t)((struct o_10178610_9 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            loc_8 = l_8;
-            in_esi = l_4;
-            *out_esi = l_4;
+            loc_8 = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10320a1b;
         case 8:
             eax = (uintptr_t)((struct o_10178610_9 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            loc_8 = l_8;
-            in_esi = l_4;
-            *out_esi = l_4;
+            loc_8 = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10320a22;
         case 9:
             eax = (uintptr_t)((struct o_10178610_9 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            loc_8 = l_8;
-            in_esi = l_4;
-            *out_esi = l_4;
+            loc_8 = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10320a24;
         case 10:
             eax = (uintptr_t)((struct o_10178610_9 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            loc_8 = l_8;
-            in_esi = l_4;
-            *out_esi = l_4;
+            loc_8 = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10320a26;
         default:
             break;
@@ -132,13 +132,13 @@ E_103209f3:;
         goto L_10320a07;
     }
 E_103209f9:;
-    t3 = ((struct o_10028cd0_v254 *)eax)->f_14;
+    t3 = ((struct o_10028cd0_v255 *)eax)->f_14;
     if (t3 != 0x19930520u)
     {
         goto L_10320a07;
     }
 E_10320a02:;
-    l_4 = in_esi;
+    l_4.f_0 = in_esi;
     *out_esi = (uintptr_t)arg1;
     return (fn_1032181c(-4, 0x0u, (uintptr_t)self, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fs_base, in_ebx, in_edi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, out_esi), (*out_eax));
 L_10320a07:;
@@ -187,4 +187,4 @@ E_10320a24:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_CxxUnhandledExceptionFilter_103209e4(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a9) free_CxxUnhandledExceptionFilter_103209e4(((a0) == 0x103209f3u ? 1u : (a0) == 0x103209f9u ? 2u : (a0) == 0x10320a02u ? 3u : (a0) == 0x10320a07u ? 4u : (a0) == 0x10320a10u ? 5u : (a0) == 0x10320a16u ? 6u : (a0) == 0x10320a1bu ? 7u : (a0) == 0x10320a22u ? 8u : (a0) == 0x10320a24u ? 9u : (a0) == 0x10320a26u ? 10u : 0u), (void *)(uintptr_t)(a1), (struct o_n18783 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define free_CxxUnhandledExceptionFilter_103209e4(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a9) free_CxxUnhandledExceptionFilter_103209e4(((a0) == 0x103209f3u ? 1u : (a0) == 0x103209f9u ? 2u : (a0) == 0x10320a02u ? 3u : (a0) == 0x10320a07u ? 4u : (a0) == 0x10320a10u ? 5u : (a0) == 0x10320a16u ? 6u : (a0) == 0x10320a1bu ? 7u : (a0) == 0x10320a22u ? 8u : (a0) == 0x10320a24u ? 9u : (a0) == 0x10320a26u ? 10u : 0u), (void *)(uintptr_t)(a1), (struct o_n18964 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

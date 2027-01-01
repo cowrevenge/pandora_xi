@@ -3,7 +3,7 @@
 #include "sqParserIsDelimiter_102afbc0.h"
 #include "fn_103129b8_103129b8.h"
 
-uintptr_t sqParserIsDelimiter(struct o_10278010_v572 *arg1, uintptr_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx)
+uintptr_t sqParserIsDelimiter(struct o_10004ed0_0 *arg1, uintptr_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
@@ -44,4 +44,4 @@ L_102afc16:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqParserIsDelimiter(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) sqParserIsDelimiter((struct o_10278010_v572 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))
+#define sqParserIsDelimiter(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) sqParserIsDelimiter((struct o_10004ed0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

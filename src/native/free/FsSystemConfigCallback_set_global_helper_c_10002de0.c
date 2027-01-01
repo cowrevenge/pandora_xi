@@ -2,8 +2,8 @@
 #define XI_TYPED
 #include "FsSystemConfigCallback_set_global_helper_c_10002de0.h"
 
-void FsSystemConfigCallback_set_global_helper_c(uint32_t param_1)
+uint32_t FsSystemConfigCallback_set_global_helper_c(uint32_t param_1)
 {
     *(uint32_t *)&g_10456ab8 = param_1;
-    return;
+    return param_1;
 }

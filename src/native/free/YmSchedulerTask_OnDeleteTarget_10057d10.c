@@ -2,22 +2,33 @@
 #define XI_TYPED
 #include "YmSchedulerTask_OnDeleteTarget_10057d10.h"
 
-uint32_t YmSchedulerTask_OnDeleteTarget(void *self, uint32_t eax, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t YmSchedulerTask_OnDeleteTarget(uintptr_t self, uintptr_t eax, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uintptr_t adjusted = 0u;
-    adjusted = (uintptr_t)(((struct x_YmMusicLoadTask *)((unsigned char *)self - XI_BY(52, 56))));
-    if (((struct x_YmMusicLoadTask *)adjusted) != 0)
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uintptr_t v_eax;
+    uint32_t edx;
+    struct o_100013c0_v172 *t1;
+    uintptr_t t2;
+    uint32_t t3;
+    if (self == 0x34u)
     {
-        struct o_10001cc0_1 *vtable = ((struct x_YmMusicLoadTask *)adjusted)->f_0;
-        uint32_t target = vtable->f_18;
-        *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmMusicLoadTask *)adjusted), (uintptr_t)1u);
+        v_eax = eax;
+        edx = in_edx;
     }
-    eax = (eax & 0xFFFFFF00u) | 1u;
-    *out_eax = eax;
-    *out_edx = (uint32_t)(*out_edx);
-    return eax;
-    return eax;
+    else
+    {
+        *out_eax = (uintptr_t)((struct o_100013c0_v172 **)self)[-13];
+        *out_edx = in_edx;
+        t1 = ((struct o_100013c0_v172 **)self)[-13];
+        t2 = XI_CALL((uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t3 = (uint32_t)(*out_edx);
+        v_eax = t2;
+        edx = t3;
+    }
+    *out_edx = edx;
+    return ((uint32_t)v_eax & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSchedulerTask_OnDeleteTarget(a0, a1, a2, a3) YmSchedulerTask_OnDeleteTarget((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define YmSchedulerTask_OnDeleteTarget(a0, a1, a2, a3) YmSchedulerTask_OnDeleteTarget((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

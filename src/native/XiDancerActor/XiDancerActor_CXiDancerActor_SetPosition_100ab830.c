@@ -6,23 +6,47 @@
 
 void XiDancerActor_CXiDancerActor_SetPosition(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
+    uint32_t reg_ebp = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t in0_eax = (*out_eax);
+    uint32_t in_eax = in0_eax;
+    uint32_t in0_edx = (*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in0_esi = (*out_esi);
+    uint32_t in_esi = in0_esi;
+    uint32_t in_edi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
 
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (112));
-      if (iVar1 != 0) {
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (36), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (0))));
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (40), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (4))));
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (44), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (8))));
-        *out_eax = XiAtelBuff_CopyAllSPos(XI_CAST(uint32_t *, (*out_ecx)), (*out_eax), 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), &pnx_callee_ecx, out_edx);
-      }
-      *out_eax = fn_10026e90(param_1 + 0x5fc, param_2, out_edx);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (1544), (uint32_t)(0x3f800000));
-      return;
-/* COW_LIFTED END */
+    if (xi_ld32(XI_PTR(unsigned char *, param_1 + 0x70u)) == 0u)
+    {
+        eax = in_eax;
+        edx = in_edx;
+    }
+    else
+    {
+        ecx = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x70u));
+        xi_st32(XI_PTR(unsigned char *, ecx + 0x24u), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2))));
+        t1 = xi_ld32(XI_PTR(unsigned char *, param_2 + 4u));
+        xi_st32(XI_PTR(unsigned char *, ecx + 0x28u), (uint32_t)(t1));
+        t2 = xi_ld32(XI_PTR(unsigned char *, param_2 + 8u));
+        xi_st32(XI_PTR(unsigned char *, ecx + 0x2cu), (uint32_t)(t2));
+        *out_eax = t2;
+        *out_edx = t1;
+        t3 = XiAtelBuff_CopyAllSPos(XI_CAST(uint32_t *, ecx), (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_esi), 0u, (pnx_sp0_src - 0xcu), out_ecx, out_edx);
+        t4 = (*out_edx);
+        eax = t3;
+        edx = t4;
+    }
+    fn_10026e90(param_1 + 0x5fcu, param_2, out_edx);
+    xi_st32(XI_PTR(unsigned char *, param_1 + 0x608u), (uint32_t)(0x3f800000u));
+    *out_esi = in_esi;
+    reg_edi = in_edi;
+    return;
 }

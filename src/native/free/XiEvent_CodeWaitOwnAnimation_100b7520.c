@@ -1,19 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b7520.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b7520 */
+#define XI_TYPED
 #include "XiEvent_CodeWaitOwnAnimation_100b7520.h"
 
-void XiEvent_CodeWaitOwnAnimation(uint32_t param_1)
+void XiEvent_CodeWaitOwnAnimation(struct o_100b7520_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2))))) == 0) ||
-         ((int8_t)xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (444)) == '\0')) {
-        xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 1));
-        return;
-      }
-      xi_st8(XI_PTR(unsigned char *, param_1) + (602), (uint8_t)(1));
-      return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uint32_t t1;
+    if (g_10480af0.a_0[param_1->f_2_2] == 0)
+    {
+        goto L_100b7543;
+    }
+    eax = g_10480af0.a_0[param_1->f_2_2];
+    if (((struct o_10077cf0_v12 *)eax)->f_1bc == 0u)
+    {
+        goto L_100b7543;
+    }
+    param_1->f_25a = (uint8_t)1u;
+    return;
+L_100b7543:;
+    t1 = param_1->f_256;
+    param_1->f_256 = (uint16_t)((uint16_t)(t1 + 1u));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeWaitOwnAnimation(a0) XiEvent_CodeWaitOwnAnimation((struct o_100b7520_0 *)(uintptr_t)(a0))

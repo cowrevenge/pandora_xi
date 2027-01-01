@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t IsAsciiChar(uintptr_t param);
+uintptr_t IsAsciiChar(uintptr_t param);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define IsAsciiChar(a0) IsAsciiChar((uintptr_t)(uintptr_t)(a0))
+#define IsAsciiChar(a0) ((uint32_t)(uintptr_t)IsAsciiChar((uintptr_t)(uintptr_t)(a0)))
 #endif

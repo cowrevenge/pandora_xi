@@ -14,16 +14,16 @@ void GetLcidFromLanguage(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t eax;
+    uint32_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t loc_4;
     uintptr_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -34,60 +34,59 @@ void GetLcidFromLanguage(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx,
     switch (pnx_entry)
     {
         case 1:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10323095;
         case 2:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103230a5;
         case 3:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103230b1;
         case 4:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103230bc;
         case 5:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103230c2;
         case 6:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103230cf;
         case 7:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103230d8;
         case 8:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_103230df;
         default:
             break;
     }
-E_1032308a:;
     *out_edx = in_edx;
     t1 = (uintptr_t)g_109b2a2c;
-    t2 = fn_10317480(t1, in_eax, (*out_edx), out_edx);
+    t2 = ((uint32_t)fn_10317480(t1, in_eax, (*out_edx), out_edx));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -97,10 +96,10 @@ E_10323095:;
     g_109b2a28 = t4;
     if (((-(eax != 3u)) + 1u) == 0u)
     {
-        eax = t4;
+        eax = (uint32_t)t4;
         ecx = loc_4;
     E_103230b1:;
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         *out_edx = edx;
         t5 = (uintptr_t)g_109b2a2c;
         t6 = GetPrimaryLen(ecx, (struct x_menu_conf1 *)t5);
@@ -109,12 +108,12 @@ E_10323095:;
         edx = t7;
         loc_4 = t5;
     E_103230bc:;
-        g_109b2a24 = (uint32_t)eax;
+        g_109b2a24 = eax;
         ecx = loc_4;
     }
     else
     {
-        eax = t4;
+        eax = (uint32_t)t4;
         ecx = loc_4;
     E_103230a5:;
         g_109b2a24 = 2u;
@@ -126,7 +125,7 @@ E_103230cf:;
     if ((t8 & 4u) == 0u)
     {
     E_103230d8:;
-        t9 = (uint32_t)g_109b2a34.f_0_4;
+        t9 = g_109b2a34.f_0_4;
         g_109b2a34.f_0_4 = 0u;
     }
 E_103230df:;

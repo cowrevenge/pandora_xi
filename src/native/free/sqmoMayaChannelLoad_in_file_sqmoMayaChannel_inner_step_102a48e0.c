@@ -1,33 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a48e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a48e0 */
+#define XI_TYPED
 #include "sqmoMayaChannelLoad_in_file_sqmoMayaChannel_inner_step_102a48e0.h"
 #include "game_in_file_sqStructArray_e_wrapper_d_102b3ae0.h"
 
-void sqmoMayaChannelLoad_in_file_sqmoMayaChannel_inner_step(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqmoMayaChannelLoad_in_file_sqmoMayaChannel_inner_step(struct o_102a48e0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = param_1;
-*out_ecx = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x50006));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0x102a4950u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x102a4960u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0x102a49a0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0x102a4bd0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0x102a4c00u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(4));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (48), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0x3d4ccccd));
-      (game_in_file_sqStructArray_e_wrapper_d(param_1 + 4u * (uint32_t)(0x10), 0x30, 0, 5, 0x102b3fe0u, 0x102b3f30u, (pnx_esp - 0x1cu), &pnx_callee_ecx, out_edx), 0u);
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    param_1->a_0[0] = 0x50006u;
+    param_1->a_0[2] = (uintptr_t)c_102a4950;
+    param_1->a_0[3] = (uintptr_t)c_102a4960;
+    param_1->a_0[4] = (uintptr_t)c_102a49a0;
+    param_1->a_0[5] = (uintptr_t)c_102a4bd0;
+    param_1->a_0[6] = (uintptr_t)c_102a4c00;
+    param_1->a_0[7] = 1u;
+    param_1->a_0[8] = 0u;
+    param_1->a_0[9] = 4u;
+    param_1->a_0[10] = 0u;
+    param_1->a_0[11] = 0u;
+    param_1->f_30 = (uint8_t)0u;
+    param_1->f_34 = 0x3d4ccccdu;
+    ((XI_AT(-28) game_in_file_sqStructArray_e_wrapper_d((struct o_102b3ae0_0 *)(&param_1->p_40), 0x30u, 0u, 5u, (uintptr_t)c_102b3fe0, (uintptr_t)c_102b3f30, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmoMayaChannelLoad_in_file_sqmoMayaChannel_inner_step(a0, a1, a2, a3, a4) (XI_SP(a1) sqmoMayaChannelLoad_in_file_sqmoMayaChannel_inner_step((struct o_102a48e0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
