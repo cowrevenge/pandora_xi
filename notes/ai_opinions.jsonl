@@ -26548,3 +26548,25 @@
 {"e": "10262470", "model": "nano", "says": "fix", "ts": "2027-01-01T15:57:10", "why": "memory"}
 {"e": "100fc540", "model": "nano", "says": "fix", "ts": "2027-01-01T15:59:12", "why": "memory"}
 {"e": "10262470", "model": "nano", "reason": "wide_string_length returns void and exposes no result register, so the function body cannot obtain the length that REFERENCE reads from eax.", "says": "nochange", "ts": "2027-01-01T15:59:21", "why": "memory"}
+{"e": "101fcc80", "model": "nano", "says": "fix", "ts": "2027-01-01T15:59:41", "why": "fault"}
+{"e": "1019b900", "model": "nano", "says": "fix", "ts": "2027-01-01T16:00:15", "why": "eax"}
+{"e": "100fc540", "model": "nano", "says": "fix", "ts": "2027-01-01T16:00:55", "why": "memory"}
+{"e": "101fcc80", "model": "glimmer", "reason": "The second XI_CALL already passes self as its first argument in the tested edit, and the remaining fault is caused by the XI_CALL glue not restoring the stack pointer for the thiscall, which cannot be fixed inside the function body.", "says": "nochange", "ts": "2027-01-01T16:00:57", "why": "fault"}
+{"e": "1019b900", "model": "nano", "says": "fix", "ts": "2027-01-01T16:02:35", "why": "eax"}
+{"e": "1019b900", "model": "nano", "says": "fix", "ts": "2027-01-01T16:04:48", "why": "eax"}
+{"e": "101c4bc0", "model": "nano", "reason": "The stack-pointer difference comes from the fixed shim’s call seam, and the function body already matches the reference tail call.", "says": "nochange", "ts": "2027-01-01T16:08:19", "why": "fault"}
+{"e": "102f6809", "model": "glimmer", "says": "fix", "ts": "2027-01-01T16:16:50", "why": "eax"}
+{"e": "102f6809", "model": "glimmer", "reason": "D3DX_jpeg_mem_term is declared void with no out_eax parameter, so the eax return value from 0x10302913 that REFERENCE returns in t7 cannot be obtained inside the body.", "says": "nochange", "ts": "2027-01-01T16:17:57", "why": "eax"}
+{"e": "100a97d0", "model": "nano", "reason": "SHIM never copies the callee’s stack-pointer adjustment back to g->esp, so the body cannot reproduce REFERENCE’s tail-call return esp.", "says": "nochange", "ts": "2027-01-01T16:19:05", "why": "esp"}
+{"e": "102167a0", "model": "glimmer", "reason": "The shim does not copy the dereferenced ecx value back to the guest, and UNIT passes the un-dereferenced *out_ecx to the callee instead of loading the value at param_1+0x14.", "says": "nochange", "ts": "2027-01-01T16:19:38", "why": "eax"}
+{"e": "1014df90", "model": "nano", "says": "fix", "ts": "2027-01-01T16:21:07", "why": "call count"}
+{"e": "1014df90", "model": "nano", "reason": "The first called function already receives the arguments required by its four-parameter native wrapper, and the remaining register differences are not copied back by the shim.", "says": "nochange", "ts": "2027-01-01T16:22:59", "why": "call count"}
+{"e": "10316337", "model": "nano", "says": "fix", "ts": "2027-01-01T16:29:13", "why": "call args"}
+{"e": "10316337", "model": "nano", "says": "fix", "ts": "2027-01-01T16:30:58", "why": "call args"}
+{"e": "10316337", "model": "nano", "says": "fix", "ts": "2027-01-01T16:34:33", "why": "call args"}
+{"e": "1028d4b0", "model": "glimmer", "reason": "The sqskSkeletonGetNode header declares only 5 parameters, so the three extra stack arguments in_edi, in_esi and in_ebp cannot be passed to it from inside the function body.", "says": "nochange", "ts": "2027-01-01T16:35:59", "why": "call args"}
+{"e": "10262cd0", "model": "nano", "says": "fix", "ts": "2027-01-01T16:46:49", "why": "memory"}
+{"e": "101cf870", "model": "nano", "reason": "The fault occurs inside the unproven JpegScreenshot_PutFFThenByte (0x101d0a40) call, so it cannot be fixed in UNIT.", "says": "nochange", "ts": "2027-01-01T16:47:05", "why": "fault"}
+{"e": "10262cd0", "model": "nano", "says": "fix", "ts": "2027-01-01T16:47:40", "why": "memory"}
+{"e": "10262cd0", "model": "nano", "says": "fix", "ts": "2027-01-01T16:48:47", "why": "memory"}
+{"e": "1018a260", "model": "glimmer", "reason": "The extra store to self+0x30 originates inside the unproven callee Env_FindNextKey (0x10189f20), whose stack/argument marshalling in UNIT cannot be corrected from this function body.", "says": "nochange", "ts": "2027-01-01T16:50:37", "why": "memory"}

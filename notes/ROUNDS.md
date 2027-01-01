@@ -1,33 +1,33 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T15:57:15. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T16:52:35. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 10417 |
-| fail for their own reason | 1294 |
-| waits for a function it calls | 304 |
+| gold, true 64-bit | 10425 |
+| fail for their own reason | 1291 |
+| waits for a function it calls | 302 |
 | changed since it was judged | 19 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 402 | 12 | 3 |
+| fault.ours-only.calls | 401 | 12 | 3 |
 | no-clean-state.calls | 164 | 0 | 0 |
 | memory.calls | 118 | 6 | 2 |
-| call-args.calls | 101 | 5 | 2 |
-| eax.ours-is-0.calls | 64 | 3 | 0 |
+| call-args.calls | 101 | 6 | 2 |
+| eax.ours-is-0.calls | 64 | 6 | 0 |
 | fault.ours-only.calls.float | 60 | 3 | 0 |
-| eax.other-value.calls | 57 | 2 | 0 |
-| memory.no-calls.float | 39 | 2 | 0 |
-| esp.calls | 38 | 2 | 0 |
-| call-count.calls | 38 | 1 | 0 |
+| eax.other-value.calls | 58 | 3 | 0 |
+| memory.no-calls.float | 39 | 3 | 0 |
+| esp.calls | 38 | 3 | 0 |
+| call-count.calls | 38 | 3 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 36 | 0 | 0 |
-| memory.calls.float | 26 | 1 | 4 |
-| eax.original-is-0.calls | 25 | 1 | 0 |
+| memory.calls.float | 26 | 2 | 4 |
+| eax.original-is-0.calls | 25 | 2 | 0 |
 | no-clean-state.no-calls | 18 | 0 | 0 |
-| st0.calls.float | 13 | 0 | 0 |
-| eax.other-value.calls.float | 10 | 0 | 0 |
-| eax.ours-is-0.calls.float | 10 | 0 | 0 |
+| st0.calls.float | 13 | 1 | 0 |
+| eax.other-value.calls.float | 10 | 1 | 0 |
+| eax.ours-is-0.calls.float | 10 | 1 | 0 |
 | memory.no-calls | 10 | 0 | 0 |
 | call-args.calls.float | 8 | 0 | 0 |
 | eax.other-value.no-calls | 5 | 0 | 0 |
@@ -35,7 +35,6 @@ Written by tools/pnx_rules.py at 2027-01-01T15:57:15. Do not edit.
 | fault.ours-only.no-calls | 4 | 0 | 0 |
 | st0.no-calls.float | 4 | 0 | 0 |
 | call-count.no-calls | 3 | 0 | 0 |
-| out-of-region-write.calls | 3 | 0 | 0 |
 | eax.original-is-0.calls.float | 3 | 0 | 0 |
 | call-count.calls.float | 3 | 0 | 0 |
 | esp.calls.float | 2 | 0 | 0 |
@@ -46,11 +45,12 @@ Written by tools/pnx_rules.py at 2027-01-01T15:57:15. Do not edit.
 | eax.original-is-0.calls.signature-has-no-way-out | 1 | 0 | 0 |
 | edx.ours-is-0.calls.float | 1 | 0 | 0 |
 | out-of-region-write.calls.float | 1 | 0 | 0 |
-| fpu-control-word.calls.float | 1 | 0 | 0 |
 | callee-saved-register.ebx.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls | 1 | 0 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
 | callee-saved-register.ebp.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
+| callee-saved-register.esi.other-value.calls | 1 | 0 | 0 |
+| callee-saved-register.edi.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
 
 Rules that made gold: 34, in notes/rules. Every try: notes/rules.tsv.
 
@@ -76,6 +76,72 @@ The function has no parameter to hand the register back, or the test found no cl
 ## Groups the rules did not move
 
 These need a look by hand (`show`), or a change of the converter. Report them.
+
+### eax.ours-is-0.calls, 64 units
+
+for example 1019c4e0, 10206b40, 10066790, 10152be0, 10152d60, 10152da0
+
+```
+RULE by basalt1:
+import re
+
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+    if str(ev.get("reg", "eax")) not in ("", "eax"):
+        return None
+    if "eax" not in str(ev.get("why", "")) and str(ev.get("reg", "")) != "eax":
+        return None
+
+    first = unit.find("{")
+    last = unit.rfind("}")
+    if first < 0 or last <= first:
+        return None
+    head, body, tail = unit[:first + 1], unit[first + 1:last], unit[last:]
+
+    def balanced(s, i):
+        depth = 0
+        quote = None
+        j = i
+        while j < len(s):
+            c = s[j]
+            if quote:
+                if c == "\\":
+                    j += 2
+                    continue
+                if c == quote:
+                    quote = None
+            elif c in "\"'":
+                quote = c
+            elif c == "(":
+                depth += 1
+            elif c == ")":
+                depth -= 1
+                if depth == 0:
+                    return j
+            j += 1
+        return -1
+
+    def top_comma(s):
+        depth = 0
+        quote = None
+        for k, c in enumerate(s):
+            if quote:
+                if c == "\\":
+                    continue
+                if c == quote:
+                    quote = None
+            elif c in "\"'":
+                quote = c
+            elif c in "([{":
+                depth += 1
+            elif c in ")]}":
+                depth -= 1
+            elif c == "," and depth == 0:
+                return k
+   
+```
 
 ### fault.ours-only.calls.float, 60 units
 
@@ -135,5 +201,217 @@ def fix(unit, ref, shim, ev):
             return None
         if any("cow_f2bits" in a for a in parts[4:]):
           
+```
+
+### eax.other-value.calls, 58 units
+
+for example 100555a0, 10206b10, 10206b50, 10206b60, 10206b70, 10206b80
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+    if ev and ev.get("reg") not in (None, "eax"):
+        return None
+    # Only when the reference makes a call whose eax is returned/used.
+    if not re.search(r'\b(cow_thiscall|cow_cdecl|cow_bridge|cow_tailcall|cow_call|cow_thiscall_cdecl)\s*\(', ref):
+        return None
+    if not re.search(r'(return\s+g->eax|return\s+cow_tailcall|g->eax\s*=|return\s+\w+\s*\()', ref):
+        return None
+
+    lines = unit.splitlines(True)
+    changed = False
+
+    def split_top(s):
+        parts, depth, cur = [], 0, ''
+        for ch in s:
+            if ch in '([{':
+                depth += 1
+            elif ch in ')]}':
+                depth -= 1
+            if ch == ',' and depth == 0:
+                parts.append(cur); cur = ''
+            else:
+                cur += ch
+        if cur.strip():
+            parts.append(cur)
+        return parts
+
+    def call_out_expr(call):
+        # eax captured through a pointer argument of the call
+        if re.search(r'&\s*pnx_callee_eax\b', call):
+            return 'pnx_callee_eax'
+        if re.search(r'(?<![\w&])out_eax(?![\w])', call):
+            return '(*out_eax)'
+        return None
+
+    for i, ln in enumerate(lines):
+        if ln.lstrip().startswith('#'):
+            continue
+        indent = ln[:len(ln) - len(ln.lstrip())]
+        nl = '\n' if ln.endswith('\n') else ''
+
+        # 1) lhs = (CALL(...), 0u);  /  lhs = (CALL(...), 0)
+```
+
+### memory.no-calls.float, 39 units
+
+for example 10189810, 1004e410, 1004e340, 102f1e01, 10027050, 1001e8f0
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+    if "wrf32" not in ref or "rdf32" not in ref:
+        return None
+    if not re.search(r'\bfloat\s+param_\d+\b', ref):
+        return None
+    if not re.search(r'\*\s*\(\s*float\s*\*\s*\)\s*&\s*param_\d+', unit):
+        return None
+
+    m = re.search(r'^[^\n]*\([^;]*\)\s*\n?\{', unit, re.M)
+    if not m:
+        return None
+    start = m.end() - 1
+    depth = 0
+    end = None
+    for i in range(start, len(unit)):
+        if unit[i] == '{':
+            depth += 1
+        elif unit[i] == '}':
+            depth -= 1
+            if depth == 0:
+                end = i
+                break
+    if end is None:
+        return None
+    body = unit[start + 1:end]
+
+    def repl(match):
+        return '((union { uint32_t u; float f; }){ .u = %s }).f' % match.group(1)
+
+    new_body, n1 = re.subn(
+        r'\(\s*(?:uint32_t|uintptr_t|int32_t|uint64_t|int64_t|unsigned\s+int|unsigned|int)\s*\)\s*\(\s*\*\s*\(\s*float\s*\*\s*\)\s*&\s*(param_\d+)\s*\)',
+        lambda mm: repl(mm),
+        body,
+    )
+    new_body, n2 = re.subn(
+        r'\(\s*\*\s*\(\s*float\s*\*\s*\)\s*&\s*(param_\d+)\s*\)',
+        lambda mm: repl(mm),
+        new_body,
+    )
+    if n1 + n2 == 0 or new_body == body:
+        return None
+    return unit[:start + 1] + new_body + unit[end:]
+
+RESULT: The rule changed 22 of 39 units. The judge tested 12: 12x fail/memory. 
+One that still fails:
+--- unit
++++ candidate
+@@ -6
+```
+
+### esp.calls, 38 units
+
+for example 1025f920, 103162d3, 103162da, 103162e1, 1018c0c0, 100ad300
+
+```
+RULE by basalt1:
+import re
+
+def fix(unit, ref, shim, ev):
+    # The reference names the entry and the target of its tail call.
+    m = re.search(r'\bvoid\s+cow_(?:lift|fn|adapter)_([0-9a-fA-F]+)\s*\(', ref)
+    if not m:
+        return None
+    caller = m.group(1).lower()
+
+    m = re.search(r'\bcow_bridge_tail_([0-9a-fA-F]+)\s*\(', ref)
+    if m:
+        callee = m.group(1).lower()
+    else:
+        m = re.search(
+            r'\bcow_tailcall\s*\(\s*[^,]+,\s*'
+            r'(?:COW_IMG\s*\(\s*)?0x([0-9a-fA-F]+)',
+            ref
+        )
+        if not m:
+            # An indirect tail call already has its target in the typed unit.
+            # XI_CALL_AT's first argument is that target; its remaining
+            # arguments are the stack adjustment and the call arguments.
+            m = re.search(r'\bXI_CALL_AT\s*\(', unit)
+            if not m:
+                return None
+            tail = m
+        else:
+            callee = m.group(1).lower()
+            tail = None
+
+    # Locate the translated function body, allowing the opening brace to be
+    # on the line after the signature.
+    lines = unit.splitlines(True)
+    start = None
+    for i, line in enumerate(lines):
+        if line.lstrip().startswith('#'):
+            continue
+        if re.search(r'\)\s*\{', line):
+            start = i
+            break
+        if re.search(r'\)\s*$', line) and i + 1 < len(lines) \
+                and lines[i + 1].lstrip().startswith('{'):
+            start = i + 1
+            break
+```
+
+### call-count.calls, 38 units
+
+for example 100182c0, 10203460, 101a8ae0, 101a8af0, 102cd470, 101a8ac0
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+
+    # Find a thiscall in the reference: cow_thiscall(g, target, this, n, stack...)
+    # The stack arguments are the trailing values after the count.
+    m = re.search(
+        r'cow_thiscall\s*\(\s*g\s*,\s*([^,]+?)\s*,\s*([^,]+?)\s*,\s*(\d+)\s*u?\s*((?:,\s*[^)]+?)?)\)\s*;',
+        ref, re.S)
+    if not m:
+        return None
+    this_expr = m.group(2).strip()
+    n_stack = int(m.group(3))
+    tail = m.group(4).strip()
+    stack_args = []
+    if tail:
+        stack_args = [a.strip() for a in tail.split(',') if a.strip()]
+    if len(stack_args) != n_stack:
+        return None
+
+    # Find the corresponding XI_CALL_AT in the unit.  Its shape is
+    # XI_CALL_AT(delta, target, flags, eax, ecx, edx, nstack, stack...)
+    cm = re.search(
+        r'(?P<indent>[ \t]*)(?P<lhs>[A-Za-z_]\w*)\s*=\s*'
+        r'XI_CALL_AT\s*\(\s*(?P<delta>[^,]+?)\s*,\s*(?P<target>[^,]+?)\s*,\s*'
+        r'(?P<flags>[^,]+?)\s*,\s*(?P<eax>[^,]+?)\s*,\s*(?P<ecx>[^,]+?)\s*,\s*'
+        r'(?P<edx>[^,]+?)\s*,\s*(?P<n>[^,]+?)\s*(?P<rest>,[^)]*)?\)\s*;',
+        unit)
+    if not cm:
+        return None
+
+    # Only repair the characteristic broken form: registers zeroed and
+    # nstack one too large, with the this pointer as first stack word.
+    if cm.group('eax').strip() not in ('(uintptr_t)0u', '(uintptr_t)0', '0u', '0'):
+        return None
+    if cm.group('ecx').strip() not in ('(uintptr_t)0u', '(uintp
 ```
 
