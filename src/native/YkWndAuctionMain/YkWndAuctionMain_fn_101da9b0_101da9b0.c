@@ -20,7 +20,6 @@ void YkWndAuctionMain_fn_101da9b0(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_edx = 0u;
     *out_eax = (uintptr_t)(YkWndAuctionMain_fn_101da6a0(-8, (*out_edx), (*out_edx), out_eax, &pnx_callee_ecx, out_edx), ((struct o_101d8140_12 *)(*out_eax)));
     *out_eax = ((XI_AT(-12) YkWndAuctionItem_Open(0u, (struct o_101d8140_1 *)(*out_ecx), 0u, 0u, 0u, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, (struct o_101d8140_1 *)in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     return;

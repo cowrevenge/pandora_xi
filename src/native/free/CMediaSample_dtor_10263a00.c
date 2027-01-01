@@ -14,7 +14,7 @@ void CMediaSample_dtor(struct o_10263a00_0 *param_1, uint32_t in_eax, uintptr_t 
     param_1->f_0 = (struct o_1000be50_v51 *)c_103407a0;
     if (param_1->f_3c != 0)
     {
-        ((XI_AT(-8) DeleteMediaType(param_1->f_3c, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi)), 0u);
+        ((XI_AT(-8) DeleteMediaType(param_1->f_3c, (uintptr_t)param_1, 0u, in_eax, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi)), 0u);
     }
     return;
 }

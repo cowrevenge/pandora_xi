@@ -15396,6 +15396,7 @@ parameter,10269cb0 CBaseList_AddTailI,arg1,uintptr_t,1,passed on or copied as on
 parameter,10269cb0 CBaseList_AddTailI,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10269e30 CBaseList_AddTail,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1026a2d0 CMediaType_Set,in_eax,uintptr_t,1,passed on or copied as one
+parameter,1026a640 DeleteMediaType,saved_ebp,uint32_t,1,passed on or copied as one
 parameter,1026a640 DeleteMediaType,saved_esi,uintptr_t,1,passed on or copied as one
 parameter,1026a660 CreateMediaType,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1026a6a0 CopyMediaType,arg2,uintptr_t,1,passed on or copied as one

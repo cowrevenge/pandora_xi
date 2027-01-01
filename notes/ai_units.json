@@ -4354,6 +4354,19 @@
   "ts": "2026-12-29T21:12:24",
   "was": "eax"
  },
+ "1011d990": {
+  "attempt": 1,
+  "file": "src/native/free/Font_GetCharWidthAt_1011d990.c",
+  "hsha": "c704b0e9ba824768f389e1fda39709cfc218bfe5",
+  "inc": {
+   "font_usgaiji_shape_find_1011cec0.h": "2568b0d2bb3f5d2c76455eb82d82fe292f50576f",
+   "menu_cnqframe_fn_1011c900_1011c900.h": "7008f392752575990870dc99c63945c36ca41497"
+  },
+  "model": "glimmer",
+  "sha": "e3e4ce12ccf5c3f3e941ac85d890770b50f23a71",
+  "ts": "2027-01-02T02:49:08",
+  "was": "call args"
+ },
  "1011da80": {
   "attempt": 1,
   "file": "src/native/free/char_is_double_byte_lead_1011da80.c",
@@ -5834,13 +5847,13 @@
   "was": "memory"
  },
  "1014e650": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/CTkMenuMng_global_state_small_1014e650.c",
   "hsha": "096447b1306b77691ad938f556d9f1002defc08e",
   "inc": {},
-  "model": "qwen4",
-  "sha": "2418f6d3091e7be937421e951b8ff004ed4ddf1f",
-  "ts": "2026-12-28T19:45:24",
+  "model": "nano",
+  "sha": "d5ae13fdb8c3f9aa1ba7a586d64770bbf9bf3c48",
+  "ts": "2027-01-02T02:52:16",
   "was": "eax"
  },
  "1014e770": {
@@ -6540,6 +6553,21 @@
   "model": "glimmer",
   "sha": "e8e9b1ae797936b005c1038906a728cdbf3cb3c3",
   "ts": "2027-01-01T23:54:30",
+  "was": "eax"
+ },
+ "10161c20": {
+  "attempt": 1,
+  "file": "src/native/CTkDrawMessageWindow/CTkDrawMessageWindow_fn_10161c20_10161c20.c",
+  "hsha": "757139b7ca964fc7dab56e833b6b52ef03d86f41",
+  "inc": {
+   "CTkDrawMessageWindow_fn_10162d60_10162d60.h": "62d7222d452984741662e7283d80407a03a53325",
+   "CTkMsgWinData_StoreLogString_101295d0.h": "c85fa61e637bf06380c8c233d2eac05386b3efe2",
+   "FsBufferedLog_close_1018ebf0.h": "bb6250963173a2bdcbdcd74070e7622be1bbbbf5",
+   "FsBufferedLog_open_1018ebc0.h": "0f2af8111e0d441178952b5db693b6ca7dce1f82"
+  },
+  "model": "nano",
+  "sha": "662b636b04cab0dad8c1745b67423760ee380886",
+  "ts": "2027-01-02T02:42:42",
   "was": "eax"
  },
  "10161fb0": {
@@ -9361,6 +9389,19 @@
   "ts": "2026-12-29T23:15:56",
   "was": "fault"
  },
+ "101da900": {
+  "attempt": 1,
+  "file": "src/native/YkWndAuctionMain/YkWndAuctionMain_fn_101da900_101da900.c",
+  "hsha": "a8895e6e80c41593d297331c21770beae9f2824f",
+  "inc": {
+   "YkWndAuctionItem_Open_101d8140.h": "f9b1f1baeeb286b7546b74196210d61c1e6c2812",
+   "YkWndAuctionMain_fn_101da6a0_101da6a0.h": "b2ad2d4d741ab136b76d0fd6f648f32f7764bf35"
+  },
+  "model": "nano",
+  "sha": "08defb44920e88d64305b04175699c37d62d50f5",
+  "ts": "2027-01-02T02:56:39",
+  "was": "call args"
+ },
  "101da930": {
   "attempt": 2,
   "file": "src/native/YkWndAuctionMain/YkWndAuctionMain_fn_101da930_101da930.c",
@@ -9372,6 +9413,32 @@
   "model": "nano",
   "sha": "831d5202e41085e8d6b8f77a1bf6a459ec6a942f",
   "ts": "2027-01-02T02:01:11",
+  "was": "call args"
+ },
+ "101da9b0": {
+  "attempt": 1,
+  "file": "src/native/YkWndAuctionMain/YkWndAuctionMain_fn_101da9b0_101da9b0.c",
+  "hsha": "e7a60b7cba1e6495990132e53a2ebb023c84fdb5",
+  "inc": {
+   "YkWndAuctionItem_Open_101d8140.h": "f9b1f1baeeb286b7546b74196210d61c1e6c2812",
+   "YkWndAuctionMain_fn_101da6a0_101da6a0.h": "b2ad2d4d741ab136b76d0fd6f648f32f7764bf35"
+  },
+  "model": "nano",
+  "sha": "7f19c3c0b414fb3468f5365d04c2da1bff4b7df8",
+  "ts": "2027-01-02T02:45:07",
+  "was": "call args"
+ },
+ "101da9e0": {
+  "attempt": 3,
+  "file": "src/native/YkWndAuctionMain/YkWndAuctionMain_fn_101da9e0_101da9e0.c",
+  "hsha": "b467c25c77579e68a2cfa7854dc3b9bab8a1aafd",
+  "inc": {
+   "YkWndAuctionItem_Open_101d8140.h": "f9b1f1baeeb286b7546b74196210d61c1e6c2812",
+   "YkWndAuctionMain_fn_101da6a0_101da6a0.h": "b2ad2d4d741ab136b76d0fd6f648f32f7764bf35"
+  },
+  "model": "nano",
+  "sha": "1d019bb5e5b56b1655223edeb406e73563a36af0",
+  "ts": "2027-01-02T02:45:26",
   "was": "call args"
  },
  "101dd080": {
@@ -9937,6 +10004,16 @@
   "sha": "40653b4090f841f5e7e6c24f4397b736f6e7434e",
   "ts": "2026-12-29T23:16:26",
   "was": "fault"
+ },
+ "101ebef0": {
+  "attempt": 1,
+  "file": "src/native/menu_cmbhwin/menu_cmbhwin_fn_101ebef0_101ebef0.c",
+  "hsha": "909fd4824573c0bc4ebc66aedb9494ad3ed9683e",
+  "inc": {},
+  "model": "nano",
+  "sha": "3419d8072108d9f0ecb5f771963c133fb0062656",
+  "ts": "2027-01-02T02:39:12",
+  "was": "eax"
  },
  "101ec110": {
   "attempt": 2,
@@ -12410,6 +12487,18 @@
   "ts": "2027-01-01T05:36:48",
   "was": "memory"
  },
+ "10263a00": {
+  "attempt": 1,
+  "file": "src/native/free/CMediaSample_dtor_10263a00.c",
+  "hsha": "1f1732fb47f27bb42f8f0bf473b29ae7cc92f7d3",
+  "inc": {
+   "DeleteMediaType_1026a640.h": "a130171fa7d797a2b02904f13cb5bab7610e0d44"
+  },
+  "model": "nano",
+  "sha": "336172c9928f89a3e7423bbb2e75fe01eb257556",
+  "ts": "2027-01-02T02:41:55",
+  "was": "fault"
+ },
  "10264220": {
   "attempt": 1,
   "file": "src/native/free/CDynamicOutputPin_dtor_10264220.c",
@@ -12868,13 +12957,13 @@
   "was": "eax"
  },
  "10271c30": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/free/StAvatar_global_state_small_a_10271c30.c",
   "hsha": "41d6fb4240e97ddb3cad87455737777b941e5561",
   "inc": {},
-  "model": "flash",
-  "sha": "0a08eb74631f66f9a57160210f3a478eaaf32422",
-  "ts": "2026-12-29T23:16:11",
+  "model": "glimmer",
+  "sha": "8331ed8f308f5e6e3b1ce4928a2f7ba5a6b854da",
+  "ts": "2027-01-02T02:41:09",
   "was": "eax"
  },
  "10273e10": {
@@ -12937,15 +13026,15 @@
   "was": "edx"
  },
  "10274bc0": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/SqVec_float_math_routine_a_10274bc0.c",
-  "hsha": "a14bd8ad5e58e3247279a003920d7fc4e9676e30",
+  "hsha": "5c6bd35ff4f5cc44361bde8b9dc73f1f30224319",
   "inc": {
    "free_ftol_10311c6c_10311c6c.h": "96e52592fc7a0cf02a1a3bbf44d126d381062a5f"
   },
-  "model": "flash",
-  "sha": "7a045866e81ad814ac3586280b8eed0773b123b1",
-  "ts": "2026-12-28T17:44:22",
+  "model": "nano",
+  "sha": "82970637f6bb74a1cc19e9c99aee9d9042aed3eb",
+  "ts": "2027-01-02T02:49:09",
   "was": "eax"
  },
  "10274db0": {
@@ -13008,6 +13097,19 @@
   "model": "nano",
   "sha": "47b7cf1eb02f808647b68ed00b0cf88ade38cdc0",
   "ts": "2027-01-01T12:41:37",
+  "was": "fault"
+ },
+ "10278e30": {
+  "attempt": 2,
+  "file": "src/native/free/sqmdModelSetLayerSort_10278e30.c",
+  "hsha": "014fcb7f413ae54e9030207ba3f6ec53c4cd06d9",
+  "inc": {
+   "sq_debug_printf_102858b0.h": "06def1bc211997b67d90eb2b6af551fe0965078d",
+   "sqmdModelValidate_10277a70.h": "e340d09aa842b92f669293e6dd159e3d2175d3ec"
+  },
+  "model": "nano",
+  "sha": "cc68c3d44af31854af089cb26066fd103cd64f92",
+  "ts": "2027-01-02T02:40:51",
   "was": "fault"
  },
  "10279210": {

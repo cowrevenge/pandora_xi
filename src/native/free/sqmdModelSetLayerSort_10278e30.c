@@ -60,7 +60,7 @@ void sqmdModelSetLayerSort(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uint
     *out_edx = edx;
     {
         l_c.f_0 = (uintptr_t)(&g_103b37ec);
-        t5 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+        t5 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103b37ec));
     }
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -70,7 +70,7 @@ void sqmdModelSetLayerSort(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uint
     {
         *out_ecx = t6;
         *out_edx = t7;
-        *out_eax = sq_debug_printf(0, arg_0x4, &pnx_callee_eax, out_ecx, out_edx, arg_0x4);
+        *out_eax = sq_debug_printf(0, arg_0x4, &pnx_callee_eax, out_ecx, out_edx, arg_0x4, arg_0x8);
     }
     return;
 L_10278e6f:;

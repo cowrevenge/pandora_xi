@@ -38,7 +38,6 @@ void CTkDrawMessageWindow_fn_10161c20(struct o_10161c20_0 *self, uintptr_t in_ed
     *out_edx = t8;
     {
         (XI_AT(0) CTkDrawMessageWindow_fn_10162d60((struct o_10162d60_0 *)self, t8, &reg_ecx, out_edx));
-        *out_eax = 0u;
         return;
     }
 }

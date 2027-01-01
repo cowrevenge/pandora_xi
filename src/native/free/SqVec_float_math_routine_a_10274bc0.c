@@ -83,7 +83,7 @@ uint32_t SqVec_float_math_routine_a(void *self, struct o_100e0800_v40 *arg1, str
     t13 = (uint32_t)(*out_edx);
     arg1->f_4 = (uint16_t)((uint16_t)t12);
     *out_edx = t13;
-    return eax;
+    return t12;
 }
 
 #undef free_ftol_10311c6c
