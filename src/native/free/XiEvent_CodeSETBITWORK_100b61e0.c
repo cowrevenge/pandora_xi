@@ -23,10 +23,10 @@ void XiEvent_CodeSETBITWORK(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-24) XiEvent_getwork(1u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    t1 = ((XI_AT(-8) XiEvent_getwork(1u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = ((XI_AT(-24) XiEvent_getwork(3u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    t3 = ((XI_AT(-8) XiEvent_getwork(3u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t4 = (*out_edx);
     eax = t3;
     ecx = 0u;
@@ -53,14 +53,14 @@ L_100b61fc:;
     }
     *out_eax = eax;
     *out_edx = edx;
-    t5 = ((XI_AT(-24) XiEvent_getwork(5u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    t5 = ((XI_AT(-8) XiEvent_getwork(5u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t6 = (*out_edx);
     *out_eax = ~ebx;
     *out_edx = t6;
-    t7 = ((XI_AT(-24) XiEvent_getwork(7u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    t7 = ((XI_AT(-8) XiEvent_getwork(7u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t8 = (*out_edx);
     t9 = (((uint32_t)t7 << ((uint32_t)ebp & 0x1fu)) & ebx) | ((uint32_t)t5 & (~ebx));
-    ((XI_AT(-28) XiEvent_setwork(5u, t9, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    ((XI_AT(-12) XiEvent_setwork(5u, t9, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 9u));
     return;
 }

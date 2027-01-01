@@ -63,13 +63,13 @@ void sqmdModelHide(void *self, uint32_t in_ebp, uintptr_t in_edx, uintptr_t arg_
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t5 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t5 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103b37ec));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     arg_0x8 = (uintptr_t)(&g_103b3bec);
     arg_0x4 = (uintptr_t)(&g_103b3ae4);
     *out_edx = t7;
-    sq_debug_printf(-20, t6, out_eax, out_ecx, out_edx, t6);
+    sq_debug_printf(-20, (uintptr_t)(&g_103b3ae4), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b3bec));
     return;
     return;
 L_10278d5f:;

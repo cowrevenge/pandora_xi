@@ -7,12 +7,12 @@
 void DmsgTextSubA_logic_small(uintptr_t *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_ecx = (uintptr_t)(*out_ecx);
     *out_esi = (uint32_t)(*out_ecx);
     *out_eax = (XI_AT(-8) forward_to_ZoneMap_ReleaseBuffers_stub(param_1, (*out_eax), &pnx_callee_ecx, out_edx));
     if ((param_2 & 1) != 0)
     {
-        *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-12) operator_delete((uintptr_t)param_1, out_eax, &pnx_callee_ecx));
     }
     *out_eax = (uintptr_t)param_1;
     return;

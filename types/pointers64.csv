@@ -12153,6 +12153,7 @@ parameter,1013f460 CTkLootMenu_OnKeyDown,in_esi,uint32_t,1,passed on or copied a
 parameter,1013f460 CTkLootMenu_OnKeyDown,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1013f570 CTkLootMenuSubA_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1013f570 CTkLootMenuSubA_deleting_dtor,param_1,uintptr_t,1,passed on or copied as one
+parameter,1013f590 forward_to_CTkObject_dtor_stub_b,in_eax,uint32_t,1,passed on or copied as one
 parameter,1013f5e0 CTkLootMenuSubA_OnInitialUpdatePrimitive,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,1013f5e0 CTkLootMenuSubA_OnInitialUpdatePrimitive,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,1013f5e0 CTkLootMenuSubA_OnInitialUpdatePrimitive,in_edi,uintptr_t,1,passed on or copied as one
@@ -14263,7 +14264,6 @@ parameter,10167650 DmsgTextSubA_do_SqsSePlay,arg1,uint32_t,1,passed on or copied
 parameter,10167650 DmsgTextSubA_do_SqsSePlay,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10167650 DmsgTextSubA_do_SqsSePlay,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10167650 DmsgTextSubA_do_SqsSePlay,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101678b0 DmsgTextSubA_logic_small,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101679a0 ZoneMap_UnlinkSlotCells,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,101679a0 ZoneMap_UnlinkSlotCells,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,101679a0 ZoneMap_UnlinkSlotCells,in_edi,uintptr_t,1,passed on or copied as one

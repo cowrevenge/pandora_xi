@@ -1,10 +1,4 @@
 == conductor (last 150 lines) ==
-01-01 08:20:15   git: recounting the README board (tools/status.py --no-build)
-01-01 08:27:47   git: adding changes
-01-01 08:27:52   git: committed "checkpoint 08:27: true 64-bit gold 10000, boxed 1279 (not counted), judged 21373"
-01-01 08:27:52   git: pushing 1 commit(s) to origin main
-01-01 08:27:56   git: committed, pushed
-01-01 08:47:59 finish asked of the farm and of the repair lane
 01-01 08:58:33 everything finished its job: last commit and push
 01-01 08:58:34 checkpoint: 15155 rows carry a FAIL line; committing and pushing
 01-01 08:58:34   git: recounting the README board (tools/status.py --no-build)
@@ -149,55 +143,14 @@
 01-01 11:02:28   git: committed "checkpoint 11:02: true 64-bit gold 10371, boxed 1279 (not counted), judged 21373"
 01-01 11:02:28   git: pushing 1 commit(s) to origin main
 01-01 11:02:33   git: committed, pushed
+01-01 11:49:16 checkpoint: 15184 rows carry a FAIL line; committing and pushing
+01-01 11:49:16   git: recounting the README board (tools/status.py --no-build)
+01-01 11:55:30   git: adding changes
+01-01 11:55:36   git: committed "checkpoint 11:55: true 64-bit gold 10366, boxed 1279 (not counted), judged 21373"
+01-01 11:55:36   git: pushing 1 commit(s) to origin main
+01-01 11:55:41   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  pool pool_boot_unjudged256 worker 10: 3 rows
-  pool pool_boot_unjudged256 worker 11: 3 rows
-  true 64-bit only: 328 of 343 rows may be judged, 15 still hold 32-bit addresses (notes/true64.tsv)
-  pool pool_wait64 worker 12: 1 rows
-  pool pool_wait64 worker 13: 0 rows
-  pool pool_wait64 worker 14: 0 rows
-  pool pool_wait64 worker 15: 0 rows
-  true 64-bit only: 2106 of 2280 rows may be judged, 174 still hold 32-bit addresses (notes/true64.tsv)
-  pool pool_blocked worker 16: 1 rows
-  pool pool_blocked worker 17: 0 rows
-  pool pool_blocked worker 18: 0 rows
-  pool pool_blocked worker 19: 0 rows
-  reservoir holds 6691 rows
-drain230: pool 6691 rows across 20 workers
-   worker 0: 452 rows -> pool_w0.json
-   worker 1: 452 rows -> pool_w1.json
-   worker 2: 452 rows -> pool_w2.json
-   worker 3: 452 rows -> pool_w3.json
-   worker 4: 1217 rows -> pool_w4.json
-   worker 5: 1217 rows -> pool_w5.json
-   worker 6: 1217 rows -> pool_w6.json
-   worker 7: 1217 rows -> pool_w7.json
-   worker 8: 4 rows -> pool_w8.json
-   worker 9: 3 rows -> pool_w9.json
-   worker 10: 3 rows -> pool_w10.json
-   worker 11: 3 rows -> pool_w11.json
-   worker 12: 1 rows -> pool_w12.json
-   worker 13: 0 rows -> pool_w13.json
-   worker 14: 0 rows -> pool_w14.json
-   worker 15: 0 rows -> pool_w15.json
-   worker 16: 1 rows -> pool_w16.json
-   worker 17: 0 rows -> pool_w17.json
-   worker 18: 0 rows -> pool_w18.json
-   worker 19: 0 rows -> pool_w19.json
-  relaunched worker 8 on 400 rows of the shared plan (pid 40476)
-  relaunched worker 9 on 193 rows of the shared plan (pid 11004)
-  relaunched worker 10 on 400 rows of the shared plan (pid 23760)
-  relaunched worker 11 on 189 rows of the shared plan (pid 39600)
-  relaunched worker 12 on 400 rows of the shared plan (pid 17620)
-  relaunched worker 13 on 400 rows of the shared plan (pid 35036)
-  relaunched worker 14 on 183 rows of the shared plan (pid 31872)
-  relaunched worker 15 on 181 rows of the shared plan (pid 5436)
-  relaunched worker 16 on 206 rows of the shared plan (pid 36328)
-  relaunched worker 17 on 193 rows of the shared plan (pid 21512)
-  relaunched worker 18 on 192 rows of the shared plan (pid 30420)
-  relaunched worker 19 on 190 rows of the shared plan (pid 4108)
-  merge +0 new / 639 updated / 62 machinery answers kept out | gold 11736 (trusted 11556) judged 21373 | last hour: 980 rows booked, 546 of them gold | 6005 rows left in the plan | 20 of 20 workers alive
   relaunched worker 2 on 391 rows (pid 34932)
   relaunched worker 3 on 368 rows (pid 38448)
   relaunched worker 4 on 1109 rows (pid 30772)
@@ -271,15 +224,55 @@ drain230: pool 6691 rows across 20 workers
   relaunched worker 15 on 20 rows of the shared plan (pid 22116)
   relaunched worker 16 on 181 rows of the shared plan (pid 23808)
   relaunched worker 17 on 111 rows of the shared plan (pid 23544)
+  relaunched worker 18 on 145 rows of the shared plan (pid 33460)
+  relaunched worker 19 on 79 rows of the shared plan (pid 40304)
+  merge +0 new / 741 updated / 69 machinery answers kept out | gold 11737 (trusted 11557) judged 21373 | last hour: 1783 rows booked, 1319 of them gold | 3257 rows left in the plan | 22 of 20 workers alive
+  relaunched worker 2 on 400 rows of the shared plan (pid 17816)
+  relaunched worker 3 on 400 rows of the shared plan (pid 36120)
+  relaunched worker 4 on 400 rows of the shared plan (pid 40616)
+  relaunched worker 5 on 400 rows of the shared plan (pid 12660)
+  relaunched worker 6 on 226 rows of the shared plan (pid 3092)
+  relaunched worker 7 on 200 rows of the shared plan (pid 40792)
+  relaunched worker 8 on 198 rows of the shared plan (pid 22064)
+  relaunched worker 9 on 196 rows of the shared plan (pid 35700)
+  relaunched worker 10 on 186 rows of the shared plan (pid 20300)
+  relaunched worker 12 on 157 rows of the shared plan (pid 11604)
+  relaunched worker 13 on 399 rows of the shared plan (pid 38284)
+  relaunched worker 14 on 196 rows of the shared plan (pid 38700)
+  relaunched worker 15 on 107 rows of the shared plan (pid 31504)
+  merge +0 new / 592 updated / 69 machinery answers kept out | gold 11738 (trusted 11559) judged 21373 | last hour: 1938 rows booked, 1427 of them gold | 2669 rows left in the plan | 27 of 20 workers alive
+  relaunched worker 1 on 166 rows (pid 34364)
+  relaunched worker 0 on 293 rows of the shared plan (pid 2244)
+  relaunched worker 11 on 147 rows of the shared plan (pid 21976)
+  relaunched worker 16 on 77 rows of the shared plan (pid 30320)
+  relaunched worker 17 on 67 rows of the shared plan (pid 40272)
+  relaunched worker 19 on 154 rows of the shared plan (pid 4164)
+  merge +0 new / 394 updated / 69 machinery answers kept out | gold 11737 (trusted 11558) judged 21373 | last hour: 2003 rows booked, 1484 of them gold | 2321 rows left in the plan | 21 of 20 workers alive
+  relaunched worker 2 on 114 rows (pid 21828)
+  relaunched worker 3 on 142 rows (pid 34968)
+  relaunched worker 4 on 385 rows (pid 35676)
+  relaunched worker 5 on 475 rows (pid 19984)
+  relaunched worker 6 on 459 rows (pid 33220)
+  relaunched worker 7 on 396 rows (pid 32208)
+  relaunched worker 1 on 41 rows of the shared plan (pid 34464)
+  relaunched worker 8 on 213 rows of the shared plan (pid 5036)
+  relaunched worker 9 on 171 rows of the shared plan (pid 1920)
+  relaunched worker 10 on 188 rows of the shared plan (pid 27696)
+  relaunched worker 12 on 58 rows of the shared plan (pid 33348)
+  relaunched worker 13 on 49 rows of the shared plan (pid 34996)
+  relaunched worker 14 on 21 rows of the shared plan (pid 33148)
+  relaunched worker 15 on 20 rows of the shared plan (pid 23368)
+  relaunched worker 16 on 31 rows of the shared plan (pid 37924)
+  relaunched worker 17 on 5 rows of the shared plan (pid 31256)
+  merge +0 new / 682 updated / 69 machinery answers kept out | gold 11743 (trusted 11564) judged 21373 | last hour: 1892 rows booked, 1281 of them gold | 1634 rows left in the plan | 22 of 20 workers alive
+  relaunched worker 2 on 55 rows (pid 21532)
+  relaunched worker 3 on 62 rows (pid 11604)
+  relaunched worker 4 on 305 rows (pid 40504)
+  relaunched worker 5 on 323 rows (pid 33784)
+  relaunched worker 6 on 362 rows (pid 40432)
+  relaunched worker 7 on 312 rows (pid 32672)
 
 == repair lane (last 80 lines) ==
-  File "D:\Projects\Working\cowrevenge\pandora_xi\tools\pnx_ai.py", line 561 in log_tune
-  File "D:\Projects\Working\cowrevenge\pandora_xi\tools\pnx_tune.py", line 129 in _log
-  File "D:\Projects\Working\cowrevenge\pandora_xi\tools\pnx_tune.py", line 121 in _look
-  File "D:\Projects\Working\cowrevenge\pandora_xi\tools\pnx_tune.py", line 94 in end
-  File "D:\Projects\Working\cowrevenge\pandora_xi\tools\pnx_ai.py", line 805 in propose
-  File "D:\Projects\Working\cowrevenge\pandora_xi\tools\pnx_ai.py", line 871 in proposer
-  File "C:\Program Files\Python313\Lib\threading.py", line 992 in run
   File "C:\Program Files\Python313\Lib\threading.py", line 1041 in _bootstrap_inner
   File "C:\Program Files\Python313\Lib\threading.py", line 1012 in _bootstrap
 
@@ -353,3 +346,10 @@ Thread 0x00009e64 (most recent call first):
 11:27:03 GOLD 10141a20 (fault -> gold, glimmer, attempt 3) installed
 11:35:25 GOLD 10257e30 (edx -> gold, nano, attempt 1) installed
 11:47:28 GOLD 102b29c0 (memory -> gold, glimmer, attempt 1) installed
+11:55:29 GOLD 10191c10 (fault -> gold, nano, attempt 1) installed
+12:02:00 GOLD 102a42d0 (callee-saved register -> gold, nano, attempt 1) installed
+12:04:03 GOLD 1011a460 (fault -> gold, glimmer, attempt 1) installed
+12:06:35 GOLD 1011d050 (eax -> gold, glimmer, attempt 1) installed
+12:10:12 GOLD 101678b0 (fault -> gold, glimmer, attempt 1) installed
+12:41:37 GOLD 10278d20 (fault -> gold, nano, attempt 1) installed
+12:46:53 GOLD 101f7600 (call args -> gold, nano, attempt 2) installed

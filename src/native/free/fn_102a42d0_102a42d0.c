@@ -50,7 +50,7 @@ uintptr_t fn_102a42d0(struct o_102a42d0_0 *arg1, uintptr_t arg2, uint32_t in_ebp
     t1 = (uintptr_t)arg1->f_2c;
     t2 = arg1->f_24;
     t3 = arg1->f_2c->f_3c;
-    t4 = fn_102a4330(0, 0x0u, ebp, in_ebx, in_edi, 0u, esi, in_ebx, in_edi, esi, (uintptr_t)arg1, arg2, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)arg1, arg2);
+    t4 = fn_102a4330(0, 0x0u, in_ebp, in_ebx, in_edi, 0u, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, arg2, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)arg1, arg2);
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     if (arg1->f_28 == 0u)

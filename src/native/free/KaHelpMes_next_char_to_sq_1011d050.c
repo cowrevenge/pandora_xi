@@ -26,6 +26,7 @@ uintptr_t KaHelpMes_next_char_to_sq(uintptr_t self, uintptr_t *arg1, uintptr_t i
     t4 = (*out_edx);
     if (((uint8_t)t2) == 0u)
     {
+        eax = t2;
         ecx = t3;
         edx = t4;
         goto L_1011d072;

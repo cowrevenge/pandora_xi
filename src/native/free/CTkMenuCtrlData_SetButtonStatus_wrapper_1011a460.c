@@ -25,7 +25,7 @@ uint32_t CTkMenuCtrlData_SetButtonStatus_wrapper(struct o_101190f0_0 *self, uint
     esi = 1u;
 L_1011a46f:;
     *out_edx = edx;
-    ((XI_AT(-12) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self, 0u, esi, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    ((XI_AT(-8) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self, 0u, esi, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t1 = (*out_edx);
     if (((int32_t)((uint32_t)esi + 1u)) <= ((int16_t)self->f_58))
     {

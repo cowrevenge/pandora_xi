@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T11:55:35",
- "boxed": 8533,
- "gold_boxed": 1279,
- "gold_true64": 10366,
+ "at": "2027-01-01T12:58:04",
+ "boxed": 8534,
+ "gold_boxed": 1280,
+ "gold_true64": 10371,
  "judged": 21373,
  "must_become_pointers": {
   "field": 374,
@@ -15,7 +15,7 @@
   "guest_stack": 20,
   "image_address": 180,
   "number_as_address": 10,
-  "pointer_in_u32": 471,
+  "pointer_in_u32": 472,
   "raw_offset": 176,
   "unreadable": 1
  },
@@ -26,13 +26,13 @@
   "guest_stack": 6535,
   "image_address": 4836,
   "number_as_address": 7482,
-  "pointer_in_u32": 6447,
+  "pointer_in_u32": 6448,
   "raw_offset": 7321,
   "unreadable": 1
  },
  "total": 21505,
- "true64": 12753,
- "trusted_true64": 10190,
+ "true64": 12752,
+ "trusted_true64": 10196,
  "units": 21286,
  "waiting_for_judge": 66
 }
