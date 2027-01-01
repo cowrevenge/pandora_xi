@@ -25992,3 +25992,24 @@
 {"e": "102d6cae", "model": "nano", "says": "fix", "ts": "2027-01-01T08:26:51", "why": "fault"}
 {"e": "10295850", "model": "nano", "says": "fix", "ts": "2027-01-01T08:27:22", "why": "call args"}
 {"e": "102acfe0", "model": "glimmer", "says": "fix", "ts": "2027-01-01T08:27:30", "why": "call args"}
+{"e": "10295850", "model": "nano", "reason": "SHIM does not copy out_ecx back to g->ecx, so the body cannot propagate the callee’s ecx result.", "says": "nochange", "ts": "2027-01-01T08:29:00", "why": "call args"}
+{"e": "102d6cae", "model": "nano", "says": "fix", "ts": "2027-01-01T08:29:01", "why": "fault"}
+{"e": "102acfe0", "model": "nano", "says": "fix", "ts": "2027-01-01T08:29:12", "why": "call args"}
+{"e": "10015480", "model": "glimmer", "reason": "The shim's cow_lift_10015480 never copies a guest esp value back from Camera_BuildProjection, so the tail call's +4 esp pop cannot be represented inside the function body.", "says": "nochange", "ts": "2027-01-01T08:29:30", "why": "esp"}
+{"e": "10002e60", "model": "nano", "says": "fix", "ts": "2027-01-01T08:29:47", "why": "esp"}
+{"e": "102d6cae", "model": "nano", "says": "fix", "ts": "2027-01-01T08:30:32", "why": "fault"}
+{"e": "10002e60", "model": "nano", "reason": "The esp difference comes from the fixed shim’s tail-call seam, which UNIT’s body cannot adjust.", "says": "nochange", "ts": "2027-01-01T08:31:05", "why": "esp"}
+{"e": "101c4cd0", "model": "glimmer", "reason": "The shim's cow_lift_101c4cd0 never copies back esp (or ecx/eax), so the tail-call ret's +4 esp adjustment cannot be represented inside the function body.", "says": "nochange", "ts": "2027-01-01T08:31:35", "why": "esp"}
+{"e": "1011a770", "model": "nano", "reason": "The fault occurs inside the unproven CTkMenuCtrlData_GetDrawCtrlFrame call, so it cannot be fixed inside UNIT.", "says": "nochange", "ts": "2027-01-01T08:32:38", "why": "fault"}
+{"e": "10147ab0", "model": "nano", "reason": "The differing write occurs inside the unproven CTkHelp_SetHelpString call, so it cannot be fixed in UNIT’s body.", "says": "nochange", "ts": "2027-01-01T08:33:02", "why": "out-of-region write"}
+{"e": "102d9278", "model": "nano", "reason": "SHIM does not pass a 64-bit stack pointer into the function body, so the fault cannot be repaired there without adding 32-bit guest-stack code.", "says": "nochange", "ts": "2027-01-01T08:34:54", "why": "fault"}
+{"e": "100048d0", "model": "nano", "says": "fix", "ts": "2027-01-01T08:36:56", "why": "call args"}
+{"e": "100048d0", "model": "nano", "says": "fix", "ts": "2027-01-01T08:38:20", "why": "call args"}
+{"e": "10004970", "model": "glimmer", "reason": "The second call's stack arguments are supplied through the XI_AT stack frame and the l_11c/l_118 locals, but the shim does not expose the callee's stack-argument handling for fn_1031201e, so the differing call argument cannot be corrected inside the function body.", "says": "nochange", "ts": "2027-01-01T08:38:29", "why": "call args"}
+{"e": "10079c10", "model": "nano", "reason": "The difference comes from the unproven StringPageDestroyAll call at 0x10152f20, which cannot be corrected inside UNIT.", "says": "nochange", "ts": "2027-01-01T08:40:48", "why": "memory"}
+{"e": "10199360", "model": "nano", "says": "fix", "ts": "2027-01-01T08:42:43", "why": "eax"}
+{"e": "10155000", "model": "nano", "says": "fix", "ts": "2027-01-01T08:42:52", "why": "memory"}
+{"e": "10199360", "model": "nano", "says": "fix", "ts": "2027-01-01T08:44:28", "why": "eax"}
+{"e": "100baa60", "model": "glimmer", "reason": "The shim does not copy back out_ecx, so the value UNIT must leave in ecx for the SendPendingTag call cannot be observed by the test.", "says": "nochange", "ts": "2027-01-01T08:45:44", "why": "fault"}
+{"e": "10152f00", "model": "glimmer", "reason": "The difference is an out-of-region write inside the unproven callee StringPageDestroyAll at 0x10152f20, which UNIT calls instead of the reference callee at 0x10152ef0, so it cannot be fixed in this function body.", "says": "nochange", "ts": "2027-01-01T08:45:46", "why": "out-of-region write"}
+{"e": "10199360", "model": "nano", "says": "fix", "ts": "2027-01-01T08:45:57", "why": "eax"}

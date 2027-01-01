@@ -4769,7 +4769,7 @@ entry	state	tier	needs	file
 1011a460	true64	gold	-	free/CTkMenuCtrlData_SetButtonStatus_wrapper_1011a460.c
 1011a560	true64	fail	-	free/CTkMenuCtrlData_DestroySetMessage_1011a560.c
 1011a710	true64	gold	-	free/CTkMenuCtrlData_GetOrignalRect_1011a710.c
-1011a770	true64	gold	-	free/CTkMenuCtrlData_GetDrawCtrlFrame_wrapper_a_1011a770.c
+1011a770	true64	fail	-	free/CTkMenuCtrlData_GetDrawCtrlFrame_wrapper_a_1011a770.c
 1011a790	true64	gold	-	free/CTkMenuCtrlData_GetDrawCtrlFrame_wrapper_1011a790.c
 1011a8d0	true64	gold	-	free/CIwConfirm_logic_small_1011a8d0.c
 1011aa30	true64	gold	-	free/CTkMenuCtrlData_read_members_indirect_1011aa30.c

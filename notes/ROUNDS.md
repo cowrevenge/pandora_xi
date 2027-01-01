@@ -1,6 +1,6 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T08:27:35. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T08:43:07. Do not edit.
 
 | | units |
 | :-- | --: |
@@ -16,7 +16,7 @@ Written by tools/pnx_rules.py at 2027-01-01T08:27:35. Do not edit.
 | no-clean-state.calls | 163 | 0 | 0 |
 | memory.calls | 115 | 6 | 14 |
 | esp.calls | 88 | 6 | 61 |
-| eax.ours-is-0.calls | 61 | 1 | 5 |
+| eax.ours-is-0.calls | 61 | 5 | 5 |
 | eax.other-value.calls | 57 | 3 | 53 |
 | fault.ours-only.calls.float | 53 | 3 | 0 |
 | memory.no-calls.float | 39 | 3 | 0 |
@@ -47,10 +47,10 @@ Written by tools/pnx_rules.py at 2027-01-01T08:27:35. Do not edit.
 | edx.ours-is-0.calls.float | 1 | 0 | 0 |
 | out-of-region-write.calls.float | 1 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls | 1 | 0 | 0 |
+| callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
 | callee-saved-register.edi.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
 | callee-saved-register.esi.other-value.calls | 1 | 0 | 0 |
-| callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
-| edx.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
+| edx.other-value.calls.float | 1 | 0 | 0 |
 
 Rules that made gold: 27, in notes/rules. Every try: notes/rules.tsv.
 
@@ -66,8 +66,8 @@ The function has no parameter to hand the register back, or the test found no cl
 - callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out: 2 units, for example 10120170, 1005e300
 - eax.ours-is-0.calls.signature-has-no-way-out.float: 1 units, for example 10291a40
 - eax.original-is-0.calls.signature-has-no-way-out: 1 units, for example 100a0080
-- callee-saved-register.edi.other-value.calls.signature-has-no-way-out: 1 units, for example 10285f40
 - callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float: 1 units, for example 101fae20
+- callee-saved-register.edi.other-value.calls.signature-has-no-way-out: 1 units, for example 10285f40
 - edx.other-value.calls.signature-has-no-way-out: 1 units, for example 1011dfa0
 - callee-saved-register.ebp.other-value.calls.signature-has-no-way-out: 1 units, for example 1007b0f0
 

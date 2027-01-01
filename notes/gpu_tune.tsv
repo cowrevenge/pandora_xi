@@ -501,3 +501,4 @@ at	server	model	gpu_watts	judge_line	slots	running	tok_s	answers	secs_each	windo
 2027-01-01T07:24:47	basalt1	nano	0:250 1:21	0	16	0.5	0	18	25.1	928	16	not enough work to measure
 2027-01-01T07:58:49	basalt1	nano	0:250 1:20	0	16	0.2	0	7	24.0	944	16	not enough work to measure
 2027-01-01T08:22:19	basalt1	nano	0:250 1:21	0	16	0.6	0	21	27.6	946	16	not enough work to measure
+2027-01-01T08:44:26	basalt1	nano	0:252 1:180	0	16	0.7	0	27	20.0	970	16	not enough work to measure

@@ -1,15 +1,4 @@
 == conductor (last 150 lines) ==
-12-31 21:32:26 [drop]     60 min: 2120 of 3629 judged, 1076 gold | were gold: 395 of 405 back in | count 9320, was 9040
-12-31 21:32:57 [drop]     61 min: 2136 of 3629 judged, 1080 gold | were gold: 395 of 405 back in | count 9324, was 9040
-12-31 21:33:27 [drop]     61 min: 2160 of 3629 judged, 1085 gold | were gold: 395 of 405 back in | count 9329, was 9040
-12-31 21:33:57 [drop]     62 min: 2176 of 3629 judged, 1090 gold | were gold: 395 of 405 back in | count 9334, was 9040
-12-31 21:34:28 [drop]     62 min: 2200 of 3629 judged, 1099 gold | were gold: 395 of 405 back in | count 9343, was 9040
-12-31 21:34:58 [drop]     63 min: 2208 of 3629 judged, 1100 gold | were gold: 395 of 405 back in | count 9344, was 9040
-12-31 21:35:28 [drop]     63 min: 2244 of 3629 judged, 1110 gold | were gold: 395 of 405 back in | count 9354, was 9040
-12-31 21:35:59 [drop]     64 min: 2268 of 3629 judged, 1116 gold | were gold: 395 of 405 back in | count 9360, was 9040
-12-31 21:36:29 [drop]     64 min: 2268 of 3629 judged, 1116 gold | were gold: 395 of 405 back in | count 9360, was 9040
-12-31 21:36:59 [drop]     65 min: 2272 of 3629 judged, 1116 gold | were gold: 395 of 405 back in | count 9360, was 9040
-12-31 21:37:30 [drop]     65 min: 2280 of 3629 judged, 1118 gold | were gold: 395 of 405 back in | count 9362, was 9040
 12-31 21:38:00 [drop]     66 min: 2316 of 3629 judged, 1128 gold | were gold: 395 of 405 back in | count 9372, was 9040
 12-31 21:38:31 [drop]     66 min: 2324 of 3629 judged, 1129 gold | were gold: 395 of 405 back in | count 9373, was 9040
 12-31 21:39:01 [drop]     67 min: 2328 of 3629 judged, 1129 gold | were gold: 395 of 405 back in | count 9373, was 9040
@@ -149,33 +138,19 @@
 01-01 07:28:59   git: committed "checkpoint 07:28: true 64-bit gold 9991, boxed 1279 (not counted), judged 21373"
 01-01 07:28:59   git: pushing 1 commit(s) to origin main
 01-01 07:29:03   git: committed, pushed
+01-01 08:20:15 checkpoint: 15155 rows carry a FAIL line; committing and pushing
+01-01 08:20:15   git: recounting the README board (tools/status.py --no-build)
+01-01 08:27:47   git: adding changes
+01-01 08:27:52   git: committed "checkpoint 08:27: true 64-bit gold 10000, boxed 1279 (not counted), judged 21373"
+01-01 08:27:52   git: pushing 1 commit(s) to origin main
+01-01 08:27:56   git: committed, pushed
+01-01 08:47:59 finish asked of the farm and of the repair lane
+01-01 08:58:33 everything finished its job: last commit and push
+ is on disk
+01-01 08:47:57 [drop]    3 to write, 0 already in place
+01-01 08:47:57 [drop] 3/7 the engine: finish what it is on
 
 == farm supervisor (last 120 lines) ==
-  true 64-bit only: 2186 of 8352 rows may be judged, 6166 still hold 32-bit addresses (notes/true64.tsv)
-  pool calls worker 0: 545 rows
-  pool calls worker 1: 544 rows
-  pool calls worker 2: 544 rows
-  pool calls worker 3: 544 rows
-  stale: 385 rows had a callee proven to move, 5316 gold, 8592 other to re-ask (callee stamp on)
-  true 64-bit only: 6676 of 14293 rows may be judged, 7617 still hold 32-bit addresses (notes/true64.tsv)
-  pool stale worker 4: 1105 rows
-  pool stale worker 5: 1105 rows
-  pool stale worker 6: 1105 rows
-  pool stale worker 7: 1105 rows
-  true 64-bit only: 438 of 649 rows may be judged, 211 still hold 32-bit addresses (notes/true64.tsv)
-  pool pool_boot_unjudged256 worker 8: 4 rows
-  pool pool_boot_unjudged256 worker 9: 3 rows
-  pool pool_boot_unjudged256 worker 10: 3 rows
-  pool pool_boot_unjudged256 worker 11: 3 rows
-  true 64-bit only: 328 of 343 rows may be judged, 15 still hold 32-bit addresses (notes/true64.tsv)
-  pool pool_wait64 worker 12: 1 rows
-  pool pool_wait64 worker 13: 0 rows
-  pool pool_wait64 worker 14: 0 rows
-  pool pool_wait64 worker 15: 0 rows
-  true 64-bit only: 2106 of 2280 rows may be judged, 174 still hold 32-bit addresses (notes/true64.tsv)
-  pool pool_blocked worker 16: 1 rows
-  pool pool_blocked worker 17: 0 rows
-  pool pool_blocked worker 18: 0 rows
   pool pool_blocked worker 19: 0 rows
   111 rows still carry an old stamp but nothing changed since they were asked: not asked again
   plan finished, new plan: 6612 rows
@@ -271,10 +246,33 @@
   relaunched worker 6 on 559 rows (pid 27036)
   relaunched worker 7 on 629 rows (pid 38192)
   merge +0 new / 287 updated / 62 machinery answers kept out | gold 11370 (trusted 11359) judged 21373 | last hour: 1568 rows booked, 1059 of them gold | 3277 rows left in the plan | 20 of 20 workers alive
+  relaunched worker 8 on 136 rows of the shared plan (pid 40040)
+  merge +0 new / 133 updated / 62 machinery answers kept out | gold 11371 (trusted 11360) judged 21373 | last hour: 1589 rows booked, 1071 of them gold | 3161 rows left in the plan | 20 of 20 workers alive
+  relaunched worker 0 on 400 rows of the shared plan (pid 21252)
+  relaunched worker 1 on 189 rows of the shared plan (pid 21756)
+  relaunched worker 2 on 400 rows of the shared plan (pid 7988)
+  relaunched worker 3 on 400 rows of the shared plan (pid 19168)
+  relaunched worker 4 on 400 rows of the shared plan (pid 27236)
+  relaunched worker 5 on 387 rows of the shared plan (pid 35156)
+  relaunched worker 6 on 400 rows of the shared plan (pid 20144)
+  relaunched worker 7 on 161 rows of the shared plan (pid 34336)
+  relaunched worker 9 on 198 rows of the shared plan (pid 39004)
+  relaunched worker 10 on 198 rows of the shared plan (pid 40068)
+  relaunched worker 11 on 196 rows of the shared plan (pid 25524)
+  relaunched worker 12 on 194 rows of the shared plan (pid 34496)
+  relaunched worker 13 on 76 rows of the shared plan (pid 31152)
+  relaunched worker 14 on 188 rows of the shared plan (pid 21048)
+  relaunched worker 15 on 182 rows of the shared plan (pid 31848)
+  relaunched worker 16 on 85 rows of the shared plan (pid 9100)
+  relaunched worker 17 on 73 rows of the shared plan (pid 36504)
+  relaunched worker 18 on 246 rows of the shared plan (pid 35040)
+  relaunched worker 19 on 400 rows of the shared plan (pid 4852)
+  merge +0 new / 711 updated / 62 machinery answers kept out | gold 11370 (trusted 11359) judged 21373 | last hour: 1601 rows booked, 1059 of them gold | 2493 rows left in the plan | 28 of 20 workers alive
+  finishing: 1 worker(s) still on their current chunk
+  finishing: 1 worker(s) still on their current chunk
+drain230: finish asked - every worker booked its chunk and left; supervisor ends
 
 == repair lane (last 80 lines) ==
-23:22:24 basalt2: trying 4 at once. tok/s so far: 2: 192
-23:29:02 basalt2: trying 8 at once. tok/s so far: 2: 192, 4: 159
 23:29:45 GOLD 101a6140 (eax -> gold, nano, attempt 3) installed
 23:32:16 GOLD 1013f3c0 (memory -> gold, nano, attempt 2) installed
 23:33:29 GOLD 101d91d0 (eax -> gold, glimmer, attempt 2) installed
@@ -353,3 +351,5 @@
 07:18:47 GOLD 1007a9a0 (edx -> gold, nano, attempt 2) installed
 07:48:42 GOLD 100afec0 (fault -> gold, nano, attempt 1) installed
 07:55:14 GOLD 10213c90 (fault -> gold, nano, attempt 1) installed
+08:47:59 finish asked: requests and trials in flight complete, nothing new starts
+08:48:06 repair lane: finished
