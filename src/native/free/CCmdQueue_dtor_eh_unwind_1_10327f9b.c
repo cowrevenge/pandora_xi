@@ -9,7 +9,7 @@ uint32_t CCmdQueue_dtor_eh_unwind_1(struct o_1000c050_v5 *ebp, uintptr_t *out_ed
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t ecx = 0u;
-    ecx = ebp->f_10;
+    ecx = *(uint32_t *)((uintptr_t)ebp - 0x10u);
     ecx = (uint32_t)(((uint32_t)ecx) + 0x20u);
     uint32_t result = ((XI_AT(-4) CGenericList_dtor((struct o_10269ac0_0 *)ecx, (*out_edx), 0u, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     *out_edx = (uint32_t)(*out_edx);

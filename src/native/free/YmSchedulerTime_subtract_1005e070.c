@@ -25,9 +25,9 @@ uint32_t YmSchedulerTime_subtract(uint32_t *self, struct o_100013c0_t3 *arg_0x4,
         pnx_callee_eax = reg_eax;
         (Time_SetNormalized(&a_8, t1, &pnx_callee_eax, &reg_edx), pnx_callee_eax);
     }
-    t2 = arg_0x8;
+    t2 = a_8.tick_count;
     arg_0x4->f_0 = t2;
-    return reg_eax;
+    return (uint32_t)pnx_callee_eax;
 }
 
 #undef a_8

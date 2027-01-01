@@ -8,7 +8,8 @@ uint32_t ActorBase_ReleaseQueued(uintptr_t edx, struct x_YmMusicLoadTask *obj, u
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    *out_eax = (XiActor_GetHead(out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    XiActor_GetHead(out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    obj = ((struct x_YmMusicLoadTask *)(*out_eax));
     while (obj != 0)
     {
         uintptr_t edx = (uintptr_t)obj->f_0;

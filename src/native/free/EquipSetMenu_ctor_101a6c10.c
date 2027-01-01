@@ -6,10 +6,10 @@
 void EquipSetMenu_ctor(struct o_101a6c10_0 *param_1, struct o_100141c0_0 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     *out_esi = (*out_ecx);
-    *out_ecx = 8u;
     uint32_t iVar1;
     uintptr_t puVar2;
     (NetCellFont_ClearWords(((struct o_10023290_v50 *)(*out_ecx))), 0u);
+    *out_ecx = 8u;
     param_1->f_14 = param_2;
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;

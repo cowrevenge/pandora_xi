@@ -18,7 +18,7 @@ uint32_t cmd_recruitlist_show_message_wrapper_a(uint32_t arg2, uintptr_t in_eax,
     uint32_t t5;
     uintptr_t t6;
     t1 = arg_0x4;
-    arg_0x4 = (uint32_t)(t1 != 0u);
+    arg_0x4 = (arg_0x4 & 0xffffff00u) | (uint32_t)(t1 != 0u);
     if (((uint8_t)arg2) == 0u)
     {
         eax = ((uint32_t)in_eax & 0xffffff00u) | ((uint8_t)arg2);

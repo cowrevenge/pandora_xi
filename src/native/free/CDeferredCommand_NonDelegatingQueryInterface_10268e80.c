@@ -66,17 +66,17 @@ uintptr_t CDeferredCommand_NonDelegatingQueryInterface(uint32_t arg1, struct o_1
     t2 = (XI_AT(-12) GetInterface(arg1 + 0xcu, (struct o_10004ed0_0 *)arg3));
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    return eax;
+    return t2;
 L_10268eb3:;
     t4 = (XI_AT(-12) GetInterface(0u, (struct o_10004ed0_0 *)arg3));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    return eax;
+    return t4;
 L_10268ec3:;
     arg_0x8 = ((struct o_10004eb0_0 *)eax);
     *out_edx = 0u;
     (XI_AT(0) CUnknown_NonDelegatingQueryInterface(arg_0x4, arg_0x8, (struct o_10004ed0_0 *)arg_0xc, &pnx_callee_eax));
-    return (uintptr_t)((struct o_10004eb0_0 *)eax);
+    return pnx_callee_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

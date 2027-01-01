@@ -18,7 +18,7 @@ void game_in_file_sqStructArray_d(struct o_1006d9c0_v114 *param_1, uintptr_t *ou
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (uintptr_t)param_1;
+    *out_eax = (uintptr_t)param_1->f_24;
     if (param_1->f_24 != 0)
     {
         ((uint32_t)sqMemFree(-16, (*out_eax), (uintptr_t)(&g_103bfe40), 99u, 0u, out_eax, &pnx_callee_ecx, out_edx));

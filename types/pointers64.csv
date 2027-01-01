@@ -306,11 +306,11 @@ field,o_10294520_0,f_38,?,1,passed on or copied as one
 field,o_102984f0_0,f_18,?,1,passed on or copied as one
 field,o_102984f0_0,f_28,?,1,passed on or copied as one
 field,o_102984f0_0,f_38,?,1,passed on or copied as one
-field,o_102ad010_0,f_120,?,1,passed on or copied as one
-field,o_102ad010_0,f_140,?,1,passed on or copied as one
-field,o_102ad010_0,f_180,?,1,passed on or copied as one
-field,o_102ad010_0,f_190,?,1,passed on or copied as one
-field,o_102ad010_0,f_1a0,?,1,passed on or copied as one
+field,o_102ad010_0,f_48,?,1,passed on or copied as one
+field,o_102ad010_0,f_50,?,1,passed on or copied as one
+field,o_102ad010_0,f_60,?,1,passed on or copied as one
+field,o_102ad010_0,f_64,?,1,passed on or copied as one
+field,o_102ad010_0,f_68,?,1,passed on or copied as one
 field,o_102aef20_0,f_14,?,1,passed on or copied as one
 field,o_102aef20_0,f_18,?,1,passed on or copied as one
 field,o_102aef20_0,f_1c,?,1,passed on or copied as one
@@ -318,6 +318,8 @@ field,o_102aef20_0,f_20,?,1,passed on or copied as one
 field,o_102aef20_0,f_24,?,1,passed on or copied as one
 field,o_102b5400_0,f_130,?,1,passed on or copied as one
 field,o_102b5400_0,f_140,?,1,passed on or copied as one
+field,o_102b5400_0,f_4c,?,1,passed on or copied as one
+field,o_102b5400_0,f_50,?,1,passed on or copied as one
 field,o_102b6d90_0,f_4c,?,1,passed on or copied as one
 field,o_102b72c0_0,f_48,?,1,passed on or copied as one
 field,o_102c3b60_0,f_210,?,1,passed on or copied as one

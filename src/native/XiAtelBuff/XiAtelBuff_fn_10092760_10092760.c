@@ -10,9 +10,9 @@ uint32_t XiAtelBuff_fn_10092760(void *self, struct o_10092760_1 *in_edi, uintptr
     *out_esi = 0u;
     for (; ; )
     {
-        *out_eax = (XI_AT(-16) XiAtelBuff_fn_10092780((struct o_10092780_0 *)in_edi, in_esi));
-        *out_esi = (uint32_t)((uint32_t)in_esi + 1u);
-        if (((int32_t)in_esi) >= ((int32_t)10))
+        *out_eax = (XI_AT(-16) XiAtelBuff_fn_10092780((struct o_10092780_0 *)*out_edi, *out_esi));
+        *out_esi = (uint32_t)((uint32_t)*out_esi + 1u);
+        if (((int32_t)*out_esi) >= ((int32_t)10))
         {
             break;
         }

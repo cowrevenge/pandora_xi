@@ -27,8 +27,17 @@ uintptr_t c_D3DXVec3TransformNormal(struct o_100013c0_t3 *arg1, struct o_1001e6d
     esi = &l_10;
     edi = arg1;
     edi->f_0 = *(uint32_t *)&esi->f_0;
-    edi->f_0 = *(uint32_t *)&esi->f_0;
-    edi->f_0 = *(uint32_t *)&esi->f_0;
+    if (in_df) {
+        edi = (struct o_100013c0_t3 *)((uint32_t *)edi - 1);
+        edi->f_0 = l_14.f_0;
+        edi = (struct o_100013c0_t3 *)((uint32_t *)edi - 1);
+        edi->f_0 = l_18.f_0;
+    } else {
+        edi = (struct o_100013c0_t3 *)((uint32_t *)edi + 1);
+        edi->f_0 = *(uint32_t *)&l_c.f_0;
+        edi = (struct o_100013c0_t3 *)((uint32_t *)edi + 1);
+        edi->f_0 = *(uint32_t *)&l_8.f_0;
+    }
     return (uintptr_t)arg1;
 }
 

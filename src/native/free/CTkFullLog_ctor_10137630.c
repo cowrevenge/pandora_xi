@@ -5,9 +5,10 @@
 
 void CTkFullLog_ctor(struct o_10137630_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (*out_ecx);
-    *out_ecx = 1u;
+    *out_esi = (uintptr_t)param_1;
+    *out_ecx = (uintptr_t)param_1 + 4u;
     (NetCellFont_ClearWords(((struct o_10023290_v50 *)(*out_ecx))), 0u);
+    *out_ecx = 1u;
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;

@@ -60,6 +60,7 @@ E_1025fd40:;
         *out_edx = edx;
         t3 = self->f_d8->f_0;
         t4 = XI_CALL_AT(-8, (uintptr_t)t3->f_90, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self->f_d8, (uintptr_t)arg1);
+        t4 = (uintptr_t)(*out_eax);
         t5 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t5;

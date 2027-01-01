@@ -16,7 +16,7 @@ void CMoProcessor_fn_10070ad0(struct o_10019250_0 *param_1, struct x_menu_lnowin
     param_4 = t1;
     {
         CMoProcessorX87_Vec3Lerp((struct o_1006d3b0_0 *)param_1, (struct o_1001e6d0_1 *)param_2, (struct o_1001e6d0_1 *)param_3, xi_as_f32(param_4), pnx_callee_st, &pnx_callee_top, 0x27fu);
-        *out_eax = 0u;
+        *out_eax = (uintptr_t)param_1;
         return;
     }
 }

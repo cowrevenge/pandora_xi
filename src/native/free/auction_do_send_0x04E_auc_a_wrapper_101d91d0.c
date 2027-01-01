@@ -17,6 +17,7 @@ uint32_t auction_do_send_0x04E_auc_a_wrapper(uintptr_t arg1, uint32_t arg2, uint
     else
     {
         *out_eax = arg1;
+        eax = arg1;
         *out_edx = in_edx;
         t1 = auction_do_send_0x04E_auc_a(((void *)(*out_ecx)), arg1, eax, edx, out_eax, out_ecx, out_edx);
         t2 = (uint32_t)(*out_edx);

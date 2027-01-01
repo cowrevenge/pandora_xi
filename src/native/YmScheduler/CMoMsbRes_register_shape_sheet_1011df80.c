@@ -14,7 +14,7 @@ uint32_t CMoMsbRes_register_shape_sheet(struct o_1011df80_0 *self, uintptr_t *ou
     uintptr_t pnx_callee_edx = 0u;
     struct o_10098ad0_v643 **buf = &l_4;
     l_4 = (struct o_10098ad0_v643 *)(&self->f_30);
-    *out_eax = ((XI_AT(-12) menu_shape_sheet_add((struct o_1011e360_v100 *)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), (uintptr_t)buf, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edx)), 0u);
+    (XI_AT(-12) menu_shape_sheet_add((struct o_1011e360_v100 *)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), (uintptr_t)buf, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edx));
     *out_ecx = (uintptr_t)buf;
     return (uint32_t)(*out_eax);
     return 0u;

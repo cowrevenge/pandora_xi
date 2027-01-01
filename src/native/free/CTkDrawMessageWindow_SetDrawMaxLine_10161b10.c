@@ -26,7 +26,7 @@ uint32_t CTkDrawMessageWindow_SetDrawMaxLine(struct o_10161b10_0 *self, uint32_t
     }
     self->f_52 = (uint16_t)0x160u;
     *out_edx = edx;
-    return eax;
+    return 0x160u;
 L_10161b77:;
     self->f_52 = (uint16_t)((uint16_t)edx);
     *out_edx = edx;

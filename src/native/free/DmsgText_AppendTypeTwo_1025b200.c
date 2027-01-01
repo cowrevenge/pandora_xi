@@ -36,7 +36,7 @@ void DmsgText_AppendTypeTwo(struct o_102591a0_1 *self, uint32_t arg1, uintptr_t 
     *out_eax = (uintptr_t)((struct o_100141c0_0 *)eax);
     *out_edx = edx;
     t3 = (uint32_t)((uint32_t)(DmsgText_AppendNode((struct o_10259120_0 *)self, ((struct o_100141c0_0 *)eax), out_edx), 0u));
-    t4 = ((struct o_1018a760_0 *)(*out_ecx));
+    t4 = ((struct o_1018a760_0 *)self);
     t5 = (*out_edx);
     self->f_0 = 1u;
     *out_edx = t5;

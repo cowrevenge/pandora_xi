@@ -8,17 +8,17 @@ uint32_t NetCellFont_CeilDiv10Max10_wrapper_a(uintptr_t self, uint32_t arg4, uin
     uint32_t ecx;
     uintptr_t t1;
     uintptr_t t2;
-    if (((uint32_t)arg_0x4) != 0x10u)
+    if (((uint8_t)arg_0x4) != 0x10u)
     {
-        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((uint32_t)arg_0x4)));
+        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((uint8_t)arg_0x4)));
         goto L_10101c80;
     }
-    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((uint32_t)arg_0x4)));
-    arg_0x4 = (uint32_t)((uint8_t)arg2);
+    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((uint8_t)arg_0x4)));
+    arg_0x4 = (uint32_t)((arg_0x4 & 0xffffff00u) | (uint8_t)arg2);
     t1 = arg_0x4;
     return NetCellFont_CeilDiv10Max10(t1);
 L_10101c80:;
-    arg_0x4 = (uint32_t)((uint8_t)(((ecx & 0xffffff00u) | ((uint8_t)((((uint8_t)arg3) != 0x10u) - 1u))) & arg4));
+    arg_0x4 = (uint32_t)((arg_0x4 & 0xffffff00u) | (uint8_t)(((ecx & 0xffffff00u) | ((uint8_t)((((uint8_t)arg3) != 0x10u) - 1u))) & arg4));
     t2 = arg_0x4;
     return NetCellFont_CeilDiv10Max10(t2);
 }

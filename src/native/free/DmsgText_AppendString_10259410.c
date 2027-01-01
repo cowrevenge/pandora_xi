@@ -53,7 +53,7 @@ uintptr_t DmsgText_AppendString(struct o_10259340_1 *self, struct o_10154bf0_v69
         ((struct o_102593b0_v23 *)edi)->f_4 = 0u;
         ((struct o_102593b0_v23 *)edi)->f_8 = 1u;
         ((struct o_102593b0_v23 *)edi)->f_0 = (uintptr_t)c_1033ceac;
-        TextInputFiles_AssignCStr(-20, (uintptr_t)(&((struct o_102593b0_v23 *)edi)->f_c), (uintptr_t)arg1, in_df, edx, &pnx_callee_eax, out_ecx, out_edx);
+        TextInputFiles_AssignCStr(-20, (uintptr_t)(&((struct o_102593b0_v23 *)edi)->f_c), (uintptr_t)arg1, in_df, edx, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
         ((struct o_102593b0_v23 *)edi)->f_0 = (uintptr_t)c_1033cebc;
         eax = (uintptr_t)((struct o_102593b0_v23 *)edi);
     }

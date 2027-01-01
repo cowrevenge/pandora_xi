@@ -37,7 +37,7 @@ uint32_t YmSchedulerTask_YmSchedulerTask_static_value_init(uintptr_t self, uint3
 L_10069b9d:;
     *out_eax = eax;
     *out_edx = edx;
-    t1 = (script_value_free_owned_string(-12, (uint32_t)esi - 8u, eax, out_edx), 0u);
+    t1 = (uint32_t)script_value_free_owned_string(-12, (uint32_t)esi - 8u, eax, out_edx);
     t2 = (uint32_t)(*out_edx);
     if (edi != 1u)
     {

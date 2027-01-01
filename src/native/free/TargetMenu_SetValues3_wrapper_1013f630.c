@@ -27,13 +27,13 @@ uint32_t TargetMenu_SetValues3_wrapper(uintptr_t in_eax, uint32_t arg_0x4, uint3
     {
         eax = ((uint32_t)in_eax & 0xffffff00u) | 0x19u;
     }
-    arg_0x4 = (arg_0x4 & (~(0xffu << 8))) | (((uint32_t)((uint8_t)((uint8_t)eax))) << 8);
-    arg_0x4 = (arg_0x4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)1u)) << 0);
-    arg_0x4 = (arg_0x4 & (~(0xffu << 16))) | (((uint32_t)((uint8_t)1u)) << 16);
+    a_4.f_0_4 = (arg_0x4 & (~(0xffu << 8))) | (((uint32_t)((uint8_t)((uint8_t)eax))) << 8);
+    a_4.f_0_4 = (a_4.f_0_4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)1u)) << 0);
+    a_4.f_0_4 = (a_4.f_0_4 & (~(0xffu << 16))) | (((uint32_t)((uint8_t)1u)) << 16);
     l_4.f_0 = 1u;
     l_8.f_0 = (uintptr_t)(&a_4);
     t1 = g_1057876c;
-    arg_0x4 = (arg_0x4 & (~(0xffu << 24))) | (((uint32_t)((uint8_t)0u)) << 24);
+    a_4.f_0_4 = (a_4.f_0_4 & (~(0xffu << 24))) | (((uint32_t)((uint8_t)0u)) << 24);
     CTkInputCtrl_fn_10157780((struct o_10157780_0 *)t1, (uint32_t *)(&a_4), 1u);
     return reg_eax;
 }
