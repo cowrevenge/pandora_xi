@@ -14,7 +14,7 @@ uint32_t XiFileBase_global_state_small(uintptr_t self, uint32_t in_eax, uint32_t
     g_10662790 = (uint8_t)((uint8_t)(ecx | 1u));
     {
         XiFileBase_dtor((struct o_10002780_0 *)(&g_1066278c));
-        return 0u;
+        return (in_eax & 0xffffff00u) | 1u;
     }
 L_1019f6ee:;
     return (in_eax & 0xffffff00u) | 1u;

@@ -3443,15 +3443,15 @@
   "was": "eax"
  },
  "101007f0": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/free/item_bit_math_small_ag_101007f0.c",
-  "hsha": "3efd3e3ffafac365cd1c722638ed7170011067c7",
+  "hsha": "5c01861320f64b499281adbdb23aa398826df451",
   "inc": {
-   "item_bit_math_routine_a_101003e0.h": "1d8ca8b27d0b362558019fe9d70fab71ab98f7b1"
+   "item_bit_math_routine_a_101003e0.h": "e9fa5fc8e2259808d479d7b30878e4345b3e5236"
   },
   "model": "nano",
-  "sha": "0c36059016c20db4c8afd75918b263b2517b7170",
-  "ts": "2026-12-31T15:42:59",
+  "sha": "127f1916c0d3db284fe1866d6cb0ec8980e77f4e",
+  "ts": "2027-01-01T23:13:34",
   "was": "memory"
  },
  "10100830": {
@@ -7696,6 +7696,18 @@
   "sha": "cd73227884f9a3576f445e3ba4cde56829c89410",
   "ts": "2027-01-01T00:32:57",
   "was": "esp"
+ },
+ "1019f6d0": {
+  "attempt": 1,
+  "file": "src/native/free/XiFileBase_global_state_small_1019f6d0.c",
+  "hsha": "1c8b83b05a118d43df53fd91d9bc5cec9e7a4379",
+  "inc": {
+   "XiFileBase_dtor_101be440.h": "e4a964bbcc92b94eb45f219dcb12f475a686cc66"
+  },
+  "model": "nano",
+  "sha": "4df101774d121e6017913ba72ebc6e8005c3724b",
+  "ts": "2027-01-01T23:14:36",
+  "was": "eax"
  },
  "1019fab0": {
   "attempt": 1,

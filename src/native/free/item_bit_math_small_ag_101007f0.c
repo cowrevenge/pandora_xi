@@ -17,7 +17,7 @@ uintptr_t item_bit_math_small_ag(struct o_101003c0_1 *arg0, uint32_t arg1, uint3
     *out_eax = eax;
     arg_0xc = eax;
     uint32_t arg2 = arg_0xc;
-    uintptr_t result = item_bit_math_routine_a((uintptr_t)arg0, arg1, arg2);
+    uintptr_t result = item_bit_math_routine_a((uintptr_t)arg0, arg_0x8, arg2);
     *out_edx = (uint32_t)(*out_edx);
     return result;
     return eax;
