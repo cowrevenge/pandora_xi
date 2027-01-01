@@ -350,6 +350,18 @@ def harness_source():
                   '            oorv_note(g_oorv[0][i].a);\n            if (g_noorv[1] > n0)\n            {\n'
                   '                g_oorv[1][n0].old = g_oorv[0][i].old;\n                g_oorv[1][n0].had = g_oorv[0][i].had;\n'
                   '            }\n        }\n        g_logging_b = keep;\n    }\n')
+    # a local variable has no address of its own in C. The original hands a callee `lea eax,[esp+8]`, our unit hands it
+    # the address of the same local, which our compiler put somewhere else: both lie in the frames below the esp the
+    # unit was entered with. The two words are one argument. Every other word is compared as before.
+    ar = '                    if (ca->target != cb->target || ca->nargs != cb->nargs\n                        || memcmp(ca->args, cb->args, sizeof(uint32_t) * na))\n                    {\n                        why_contract = "call args";'
+    en = 'static EntryRun run_entry(uint32_t seed'
+    if t.count(ar) != 1 or t.count(en) != 1:
+        return ''
+    t = t.replace(ar, ar.replace('memcmp(ca->args, cb->args, sizeof(uint32_t) * na)', '!pnx_args_equal(ca, cb, na)'))
+    t = t.replace(en, 'static int pnx_args_equal(const CallRec* ca, const CallRec* cb, unsigned na)\n{\n'
+                  '    for (unsigned k = 0; k < na; ++k)\n    {\n        const uint32_t a = ca->args[k], b = cb->args[k];\n'
+                  '        if (a != b && !(a >= STACK_FLOOR && a < g_sp0 && b >= STACK_FLOOR && b < g_sp0))\n'
+                  '            return 0;\n    }\n    return 1;\n}\n\n' + en)
     d = os.path.join(ROOT, 'build', 'pnx_harness')
     os.makedirs(d, exist_ok=True)
     q = os.path.join(d, 'cowdiff.c')
@@ -1073,6 +1085,8 @@ def assemble(entries):
         for _up in native_files_for(e):
             if _up.endswith('.c'):
                 caller_txt += open(_up, encoding='utf-8', errors='replace').read()
+        import pnx_unseam                                      # a tail call made as a plain call needs no seam
+        shim_txt = pnx_unseam.unseam(shim_txt, caller_txt)
         covered = set()
         if REF_STUBS:
             stub_src, covered, refused = _ref_stub_block(e, caller_txt, entries)
@@ -1714,6 +1728,8 @@ def judge_x86(entries):
             _T['link'] += _tm.time() - _t
             _T['link_n'] += 1
 
+    import pnx_argwords                                        # a cdecl callee's real argument words
+    pnx_argwords.install(LP.cowdiff, VENDOR_WORKING)
     _lock0 = getattr(LP.cowdiff, '_pnx_lock0', None) or LP.cowdiff.harness_lock
     LP.cowdiff._pnx_lock0 = _lock0
 
