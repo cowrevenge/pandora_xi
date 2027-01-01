@@ -1,8 +1,8 @@
 # Vendor v7 batch handoff
 
-Final measured handoff at 2027-01-01 23:23 from checkpoint e1e96e4e8. No new group reviews or rule attempts were started.
+Final measured handoff at 2027-01-01 23:23 from checkpoint e1e96e4e8. No new group reviews or rule attempts were started. The group listing below is the `pnx_rules.py look` live view; its summary uses the rules tool's own current scan.
 
-The final board measured native typed C at 21,336 / 21,505 = 99.2%, exceeding the 98.5% target. True-64-bit gold was 10,510; the 32-bit judge had 12,003 gold of 21,410 judged rows. These are the remaining existing judge groups, not a new drop waiting list.
+The final counted board measured native typed C at 21,336 / 21,505 = 99.2%, exceeding the 98.5% target. The final checkpoint recorded 10,510 true-64-bit gold and 12,003 gold of 21,410 judged rows on the 32-bit judge. These are the remaining existing judge groups, not a new drop waiting list.
 
 ```
  10826  gold, true 64-bit
