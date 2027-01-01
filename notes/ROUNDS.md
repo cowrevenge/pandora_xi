@@ -1,17 +1,17 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T18:38:07. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T19:38:13. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 10426 |
-| fail for their own reason | 1289 |
+| gold, true 64-bit | 10423 |
+| fail for their own reason | 1292 |
 | waits for a function it calls | 301 |
 | changed since it was judged | 19 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 404 | 12 | 3 |
+| fault.ours-only.calls | 407 | 12 | 3 |
 | no-clean-state.calls | 164 | 0 | 0 |
 | memory.calls | 118 | 6 | 2 |
 | call-args.calls | 102 | 6 | 2 |

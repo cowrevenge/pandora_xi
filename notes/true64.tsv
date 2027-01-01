@@ -6199,7 +6199,7 @@ entry	state	tier	needs	file
 101618b0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_CTkDrawMessageWindow_OnCalc_101618b0.c
 101618d0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_101618d0_101618d0.c
 101618e0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_CTkDrawMessageWindow_deleting_dtor_101618e0.c
-10161900	true64	gold	-	free/CTkDrawMessageWindow_dtor_thunk_10161900.c
+10161900	true64	fail	-	free/CTkDrawMessageWindow_dtor_thunk_10161900.c
 10161b10	true64	gold	-	free/CTkDrawMessageWindow_SetDrawMaxLine_10161b10.c
 10161ba0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_10161ba0_10161ba0.c
 10161bb0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_10161bb0_10161bb0.c
@@ -12185,7 +12185,7 @@ entry	state	tier	needs	file
 103159dc	true64	gold	-	free/free_unlockexit_103159dc_103159dc.c
 103159e5	true64	silver	-	free/free_initterm_103159e5_103159e5.c
 10315a28	true64	gold	-	free/type_info_scalar_deleting_dtor_10315a28.c
-10315a44	true64	gold	-	free/type_info_operator_eq_native_10315a44.c
+10315a44	true64	fail	-	free/type_info_operator_eq_native_10315a44.c
 10315c20	true64	gold	-	free/free_allmul_10315c20_10315c20.c
 10315c54	true64	gold	-	free/free_ismbclegal_10315c54_10315c54.c
 10315ce7	true64	fail	-	free/free_threadstartex_10315ce7_10315ce7.c
@@ -12462,7 +12462,7 @@ entry	state	tier	needs	file
 103276c0	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_0_103276c0.c
 103276c8	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_1_103276c8.c
 103276d0	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_2_103276d0.c
-103276d8	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_3_103276d8.c
+103276d8	true64	fail	-	free/CBaseRenderer_Receive_eh_unwind_3_103276d8.c
 103276e0	true64	fail	-	free/CBaseRenderer_Receive_eh_handler_103276e0.c
 103276f0	true64	gold	-	free/CBaseRenderer_ClearPendingSample_eh_unwind_103276f0.c
 103276f8	true64	fail	-	free/CBaseRenderer_ClearPendingSample_eh_handler_103276f8.c

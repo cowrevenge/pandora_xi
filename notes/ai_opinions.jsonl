@@ -26602,3 +26602,4 @@
 {"e": "103276d8", "model": "nano", "says": "fix", "ts": "2027-01-01T18:49:01", "why": "fault"}
 {"e": "103276d8", "model": "nano", "says": "fix", "ts": "2027-01-01T18:49:35", "why": "fault"}
 {"e": "103276d8", "model": "nano", "reason": "The shim never supplies ebp, so the body cannot reproduce REFERENCE's required tail-call argument ecx = ebp - 16.", "says": "nochange", "ts": "2027-01-01T18:50:06", "why": "fault"}
+{"e": "103276d8", "model": "glimmer", "reason": "The SHIM passes only in_eax and out_ecx/out_edx, with no ebp input, so UNIT cannot compute the adapter's ecx = ebp - 16 that REFERENCE uses as the tail-call argument to CCritSec_Unlock.", "says": "nochange", "ts": "2027-01-01T18:56:50", "why": "fault"}
