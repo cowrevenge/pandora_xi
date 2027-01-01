@@ -432,7 +432,7 @@ entry	state	tier	needs	file
 10019120	true64	gold	-	free/CXiTimerLow_GetBaseClass_10019120.c
 10019130	true64	gold	-	free/CXiTimerLow_GetRuntimeClass_10019130.c
 100191b0	true64	gold	-	free/call_timeEndPeriod_100191b0.c
-100191d0	true64	gold	-	free/XiTimerLow_create_100191d0.c
+100191d0	true64	silver	-	free/XiTimerLow_create_100191d0.c
 10019200	true64	gold	-	free/CXiTimer_GetResFile_10019200.c
 10019210	true64	gold	-	CXiTimer/CXiTimer_CXiTimer_ctor_10019210.c
 10019230	true64	gold	-	CXiTimer/CXiTimer_CXiTimer_GetFloat08_10019230.c
@@ -4938,8 +4938,8 @@ entry	state	tier	needs	file
 10123670	true64	gold	-	free/FsShortcutConfigMenu_keyboardStoreToMenu_shared_step_10123670.c
 101236e0	true64	gold	-	free/menu_phase_mode_set_101236e0.c
 101236f0	true64	gold	-	free/menu_get_global_indirect_101236f0.c
-10123dc0	true64	fail	-	free/Cursor_TestAny1DOr9D_10123dc0.c
-10123df0	true64	fail	-	free/Cursor_TestAnyB8Or38_10123df0.c
+10123dc0	true64	gold	-	free/Cursor_TestAny1DOr9D_10123dc0.c
+10123df0	true64	gold	-	free/Cursor_TestAnyB8Or38_10123df0.c
 10123e20	true64	fail	-	free/Cell_TestFlagAny2AOr36Kind4_10123e20.c
 10123e50	true64	gold	-	free/menu_phase_mode_test_10123e50.c
 10123e60	true64	gold	-	free/EventLock_10123e60.c
@@ -6199,7 +6199,7 @@ entry	state	tier	needs	file
 101618b0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_CTkDrawMessageWindow_OnCalc_101618b0.c
 101618d0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_101618d0_101618d0.c
 101618e0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_CTkDrawMessageWindow_deleting_dtor_101618e0.c
-10161900	true64	fail	-	free/CTkDrawMessageWindow_dtor_thunk_10161900.c
+10161900	true64	gold	-	free/CTkDrawMessageWindow_dtor_thunk_10161900.c
 10161b10	true64	gold	-	free/CTkDrawMessageWindow_SetDrawMaxLine_10161b10.c
 10161ba0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_10161ba0_10161ba0.c
 10161bb0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_10161bb0_10161bb0.c
@@ -7023,7 +7023,7 @@ entry	state	tier	needs	file
 101a09b0	true64	gold	-	free/FsFileThreadSync_mainAwake_101a09b0.c
 101a09d0	true64	fail	-	free/FsErrorQueue_hasError_101a09d0.c
 101a0a00	true64	gold	-	free/FsFileThreadSync_threadSemaWait_101a0a00.c
-101a0a20	true64	fail	-	free/FsFileThreadSync_threadSemaSignal_101a0a20.c
+101a0a20	true64	gold	-	free/FsFileThreadSync_threadSemaSignal_101a0a20.c
 101a0a40	true64	gold	-	free/FsFileThreadSync_end_101a0a40.c
 101a0a60	true64	gold	-	free/FsErrorQueue_ctor_101a0a60.c
 101a0b30	true64	gold	-	FsFepPalette/FsFepPalette_fn_101a0b30_101a0b30.c
@@ -7054,7 +7054,7 @@ entry	state	tier	needs	file
 101a1910	true64	gold	-	free/TextInputFiles_GetMcrEntryLine_101a1910.c
 101a19a0	true64	gold	-	free/FsMacro_getName_101a19a0.c
 101a19f0	true64	gold	-	free/YmTask_dtor_inner_step_inner_step_101a19f0.c
-101a1a20	true64	gold	-	free/FsMacroContainer_file_name_for_kind_101a1a20.c
+101a1a20	true64	fail	-	free/FsMacroContainer_file_name_for_kind_101a1a20.c
 101a1b30	true64	gold	-	FsMacroContainer/FsMacroContainer_FsMacroContainer_deleting_dtor_101a1b30.c
 101a1b90	true64	gold	-	FsMacroContainer/FsMacroContainer_FsMacroContainer_setLine_101a1b90.c
 101a1bd0	true64	gold	-	free/FsMacroContainer_getLine_101a1bd0.c
@@ -7082,7 +7082,7 @@ entry	state	tier	needs	file
 101a2b60	true64	weak	-	free/TextInputFiles_do_reload_user_data_101a2b60.c
 101a2bc0	true64	gold	-	free/YkWndMacroButtonEdit_wraps_incrementPage_101a2bc0.c
 101a2be0	true64	gold	-	free/YkWndMacroButtonEdit_do_incrementPage_a_101a2be0.c
-101a2c80	true64	gold	-	free/YkWndMacroButtonEdit_do_incrementPage_101a2c80.c
+101a2c80	true64	weak	-	free/YkWndMacroButtonEdit_do_incrementPage_101a2c80.c
 101a2e00	true64	gold	-	free/MacroBookOptionsMenu_ctor_inner_step_b_101a2e00.c
 101a2e30	true64	gold	-	FsMPaletteOneMenu/FsMPaletteOneMenu_FsMPaletteOneMenu_deleting_dtor_101a2e30.c
 101a2e50	true64	gold	-	free/FsMPaletteOneMenu_deleting_dtor_reset_member_helper_101a2e50.c
@@ -12397,7 +12397,7 @@ entry	state	tier	needs	file
 10324ea8	true64	fail	-	free/free_Getmonths_10324ea8_10324ea8.c
 10325673	true64	gold	-	free/free_store_str_10325673_10325673.c
 10325709	true64	gold	-	free/free_store_number_10325709_10325709.c
-10325b9e	true64	fail	-	free/fn_10325b9e_10325b9e.c
+10325b9e	true64	gold	-	free/fn_10325b9e_10325b9e.c
 10325bcb	true64	gold	-	free/xtoa_10325bcb.c
 10325c27	true64	gold	-	free/free_ltoa_10325c27_10325c27.c
 10325c9d	true64	gold	-	free/x64toa_10325c9d.c
@@ -12462,7 +12462,7 @@ entry	state	tier	needs	file
 103276c0	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_0_103276c0.c
 103276c8	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_1_103276c8.c
 103276d0	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_2_103276d0.c
-103276d8	true64	fail	-	free/CBaseRenderer_Receive_eh_unwind_3_103276d8.c
+103276d8	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_3_103276d8.c
 103276e0	true64	fail	-	free/CBaseRenderer_Receive_eh_handler_103276e0.c
 103276f0	true64	gold	-	free/CBaseRenderer_ClearPendingSample_eh_unwind_103276f0.c
 103276f8	true64	fail	-	free/CBaseRenderer_ClearPendingSample_eh_handler_103276f8.c
