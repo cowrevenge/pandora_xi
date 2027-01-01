@@ -6,6 +6,7 @@ uint32_t frame_call_helper_indirect(struct o_100013c0_v172 *self, uint32_t eax, 
 {
     uint32_t target = g_10329400;
     *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    eax = *out_eax;
     *out_edx = edx;
     self->f_18 = eax;
     return eax;

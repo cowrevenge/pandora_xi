@@ -17,7 +17,7 @@ uint32_t TextInputFiles_ClearAll(uintptr_t param_1)
         ecx--;
     }
     ((struct o_10015cb0_v974 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)eax));
-    ((struct o_10015cb0_v974 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)eax));
+    ((uint8_t *)edi)[2] = (uint8_t)((uint8_t)((uint8_t)eax));
     ((struct o_101b4bb0_0 *)param_1)->f_1c4 = 0u;
     ((struct o_101b4bb0_0 *)param_1)->f_1c8 = 0u;
     return 0u;

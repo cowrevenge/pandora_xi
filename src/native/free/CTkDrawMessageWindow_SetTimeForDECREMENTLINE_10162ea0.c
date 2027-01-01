@@ -29,7 +29,7 @@ void CTkDrawMessageWindow_SetTimeForDECREMENTLINE(struct o_10162ea0_0 *self, uin
         arg_0x4 = 0x40400000u;
     }
     *out_edx = in_edx;
-    d2 = xi_fr(pnx_fcw, ((double)arg_0x4) * ((double)g_10329ce8));
+    d2 = xi_fr(pnx_fcw, ((double)xi_as_f32(arg_0x4)) * ((double)g_10329ce8));
     xi_fpush(pnx_st, pnx_top, d2);
     t3 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     t4 = (uint32_t)(*out_edx);

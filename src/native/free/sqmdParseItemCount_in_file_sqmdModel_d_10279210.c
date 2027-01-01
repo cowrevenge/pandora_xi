@@ -13,7 +13,7 @@ void sqmdParseItemCount_in_file_sqmdModel_d(struct o_10279210_0 *param_1, uintpt
     uintptr_t iVar1;
     char cVar2;
     uintptr_t uVar3;
-    iVar1 = (uintptr_t)(&g_1099d204->a_0[(int32_t)((uint32_t)param_2)]);
+    iVar1 = (uintptr_t)g_1099d204 + param_2;
     cVar2 = (XI_AT(-24) sqmdModelPreallocate((void *)((struct o_10279210_v2 *)(*out_ecx)), in_edi, in_esi, (*out_edx), (*out_edx), out_eax, &pnx_callee_ecx, out_edx));
     if (cVar2 != '\0')
     {

@@ -21,7 +21,7 @@ uintptr_t ListUtil_PopHead(struct o_1002c800_0 *self, struct o_10002780_0 *arg1,
     }
     arg1->f_0 = edx;
     *out_edx = edx;
-    return (uint32_t)eax;
+    return (uintptr_t)arg1;
 L_1002c817:;
     if (edx != 0)
     {

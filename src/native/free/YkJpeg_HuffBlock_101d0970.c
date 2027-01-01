@@ -31,7 +31,7 @@ uint32_t YkJpeg_HuffBlock(struct o_10040220_v620 *self, uint32_t arg1, uint32_t 
         *out_ebx = (uintptr_t)self;
         (YkJpgBit_WriteBits((uintptr_t)self, t3), 0u);
         t4 = (uint32_t)(*out_edx);
-        arg_0x8 = (uint32_t)(arg_0x8 >> 1u);
+        arg_0x8 = (uint32_t)(((arg_0x8 & 0xffffu) >> 1u) | (arg_0x8 & 0xffff0000u));
         if (edi != 1u)
         {
             edx = t4;

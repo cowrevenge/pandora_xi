@@ -11,6 +11,8 @@ void Acter_reset_message_list(struct o_10093e30_0 *ecx, uintptr_t edx, uintptr_t
     uintptr_t pnx_callee_edx = 0u;
     g_104807fc = 0u;
     *out_eax = ((XI_AT(-4) XiAtelMess_XiAtelMess_list_singleton(out_eax, &pnx_callee_ecx, &pnx_callee_edx)), (*out_eax));
+    ecx = (struct o_10093e30_0 *)(uintptr_t)(*out_eax);
+    edx = pnx_callee_edx;
     *out_eax = (XI_AT(-4) XiAtelMess_idle(ecx, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx));
 }
 

@@ -21,16 +21,17 @@ void sqmdModelValidate(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx
     *out_eax = param_1;
     uintptr_t uVar1;
     uVar1 = ((struct o_1026ea20_v195 *)param_1)->f_a8;
+    *out_eax = uVar1;
     if (((uint32_t)uVar1 & 1) == 0)
     {
-        *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+        sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103b37ec), 119u);
         uVar1 = sq_debug_printf(-20, (uintptr_t)(&g_103b3848), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b3848));
         *out_eax = (uint32_t)((uint32_t)uVar1 & 0xffffff00);
         return;
     }
     if (((uint32_t)uVar1 & 2) == 0)
     {
-        *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+        sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103b37ec), 125u);
         uVar1 = sq_debug_printf(-20, (uintptr_t)(&g_103b381c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b381c));
         *out_eax = (uint32_t)((uint32_t)uVar1 & 0xffffff00);
         return;

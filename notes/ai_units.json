@@ -490,13 +490,13 @@
   "was": "esp"
  },
  "10019520": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/frame_call_helper_indirect_10019520.c",
-  "hsha": "b2b0bde46bdcbe7b5355398d5cc7727efc83e810",
+  "hsha": "e2955477ee3606ac8ed993887355fbecad3e18d8",
   "inc": {},
-  "model": "flash",
-  "sha": "b6e343deafc70a2f1e1123f18cd158e77602304e",
-  "ts": "2026-12-28T17:17:34",
+  "model": "nano",
+  "sha": "4e06b9eb4cf73f0a047048500eba23d0d41e857d",
+  "ts": "2027-01-01T23:06:59",
   "was": "eax"
  },
  "100196c0": {
@@ -544,13 +544,13 @@
   "was": "fpu control word"
  },
  "1001b790": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/free/KzResfList_logic_small_1001b790.c",
-  "hsha": "fc1a4123dbe120cc501e4599f61a941f5d9f227b",
+  "hsha": "851103f0df393c7ff97d046cb92cbc34c490e673",
   "inc": {},
-  "model": "flash",
-  "sha": "9c755e00f511468e19d7049e22b1ad1bb3ed7e07",
-  "ts": "2026-12-28T08:47:41",
+  "model": "glimmer",
+  "sha": "e8a668eb651ff5fe62a7edf88fe94fb13851b204",
+  "ts": "2027-01-01T23:06:06",
   "was": "memory"
  },
  "1001b870": {
@@ -857,13 +857,13 @@
   "was": "eax"
  },
  "1002c800": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/ListUtil_PopHead_1002c800.c",
-  "hsha": "1acac5f01db90599dd258ba2fcc21941b0ad8701",
+  "hsha": "6a06d13feb03cbdfa075cd5df0f5b3f871b01016",
   "inc": {},
-  "model": "flash",
-  "sha": "e3c67b64cce936f34dee5c20a8bd15cf45f0ecca",
-  "ts": "2026-12-28T19:38:40",
+  "model": "glimmer",
+  "sha": "cdc03661ed3216c1c75ba8a080023e50dd93dba4",
+  "ts": "2027-01-01T22:56:03",
   "was": "eax"
  },
  "10030b50": {
@@ -2154,16 +2154,16 @@
   "was": "fault"
  },
  "10093e30": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/Acter_reset_message_list_10093e30.c",
   "hsha": "4c38596a84ee6b8aff28c130bead8eaac36820f3",
   "inc": {
    "XiAtelMess_XiAtelMess_list_singleton_100c3190.h": "a09de3f9b6b6d39888ee48c1d168e1fc1cf88524",
-   "XiAtelMess_idle_100c33d0.h": "3007701ce6049ad5278073f3fd53355531a70a50"
+   "XiAtelMess_idle_100c33d0.h": "7f7ef943ac0509b8173f6cec2abbc748f61b3da7"
   },
-  "model": "glimmer",
-  "sha": "6cb99bf7d80e1b25c3189412ec3931c239c00a24",
-  "ts": "2026-12-31T17:34:57",
+  "model": "nano",
+  "sha": "7c9b1e4bc33bbb5661407e7ae92f3c956b8cdae9",
+  "ts": "2027-01-01T23:07:53",
   "was": "fault"
  },
  "10096220": {
@@ -3346,13 +3346,13 @@
   "was": "memory"
  },
  "100fca60": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/dptoul_inner_step_100fca60.c",
-  "hsha": "fb1b29ecee4bcae87afbbb5bf1f0b9d078b141c1",
+  "hsha": "a67bdfbf3b0b15fc35b5a0fcaafe9d035cce74fa",
   "inc": {},
-  "model": "nano",
-  "sha": "36d4db32b550b3e5c8ca79e54ba0996749ea7de4",
-  "ts": "2026-12-31T23:03:40",
+  "model": "glimmer",
+  "sha": "52bed775388e0b43e3583657e73066f12a710db1",
+  "ts": "2027-01-01T23:07:43",
   "was": "memory"
  },
  "100fcea0": {
@@ -3433,13 +3433,13 @@
   "was": "eax"
  },
  "101001e0": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/free/item_logic_small_c_101001e0.c",
-  "hsha": "18aaf1a1b7163206a8079c38688deca6968cdba7",
+  "hsha": "64418f021bfecba671d1fec7e050f486e27baece",
   "inc": {},
-  "model": "qwen4",
-  "sha": "4553a8edd94aa7dead6aeb69df172103aea7b66f",
-  "ts": "2026-12-29T23:16:02",
+  "model": "nano",
+  "sha": "96531b0835223b8d5f3c5e8ba7e882c671b95e9d",
+  "ts": "2027-01-01T23:05:08",
   "was": "eax"
  },
  "101007f0": {
@@ -4086,13 +4086,13 @@
   "was": "memory"
  },
  "1011b900": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/free/CTkMenuData_Store_compute_helper_1011b900.c",
-  "hsha": "c7d6caeb984fcbbc17e6e06e5fce500c20619c12",
+  "hsha": "62d9ca13b65e18573bab87760fe282ff81d5b1c4",
   "inc": {},
   "model": "nano",
-  "sha": "5ac325e6d036a912249a03934779c7120b98660a",
-  "ts": "2026-12-31T15:08:39",
+  "sha": "7a6d8054e2cd12d0adf1198b2d1db70671f216a0",
+  "ts": "2027-01-01T22:57:59",
   "was": "eax"
  },
  "1011c900": {
@@ -6337,16 +6337,16 @@
   "was": "eax"
  },
  "10162ea0": {
-  "attempt": 3,
+  "attempt": 4,
   "file": "src/native/free/CTkDrawMessageWindow_SetTimeForDECREMENTLINE_10162ea0.c",
   "hsha": "cab1bdccdaf65e0fab9d7a9333278ca6ca8c0584",
   "inc": {
-   "CTkDrawMessageWindow_recalcStringNeckTime_toMAX_10162ef0.h": "c299100ad61b2c449efa599d1079ca3e5656301b",
+   "CTkDrawMessageWindow_recalcStringNeckTime_toMAX_10162ef0.h": "5b7fdf5cd080a25515379bc8d14bcbfbb0fbe2d5",
    "free_ftol_10311c6c_10311c6c.h": "96e52592fc7a0cf02a1a3bbf44d126d381062a5f"
   },
   "model": "nano",
-  "sha": "c2633bed5f0c593dd70862f85768cd0f4b1ef201",
-  "ts": "2026-12-31T22:54:15",
+  "sha": "f471b7fc74e1abebf652f3ca7d23e8e8d19fdbbf",
+  "ts": "2027-01-01T22:59:11",
   "was": "memory"
  },
  "10163310": {
@@ -8146,6 +8146,16 @@
   "ts": "2026-12-28T09:49:19",
   "was": "eax"
  },
+ "101b4f90": {
+  "attempt": 1,
+  "file": "src/native/free/TextInputFiles_ClearAll_101b4f90.c",
+  "hsha": "761377cf237ab2d431ed088876034b4b5b192d36",
+  "inc": {},
+  "model": "nano",
+  "sha": "dcc7c764d1b3cf0f190a435c7f5a69a13ef87322",
+  "ts": "2027-01-01T22:51:51",
+  "was": "memory"
+ },
  "101b5740": {
   "attempt": 1,
   "file": "src/native/FsTextInput/FsTextInput_FsTextInput_getCandidateListIndex_101b5740.c",
@@ -8629,15 +8639,15 @@
   "was": "memory"
  },
  "101d0970": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/YkJpeg_HuffBlock_101d0970.c",
-  "hsha": "a8fbc1d224cda5b05badc914929d52698161299d",
+  "hsha": "989ade825e39066bccdad364e9bf1484bd19ec1a",
   "inc": {
    "YkJpgBit_WriteBits_101d0910.h": "dad8eb84e60f55d9987f79affe8d68e94b8bbe69"
   },
   "model": "nano",
-  "sha": "8ccdf8858d64f184e16c3f8f956c3f19c6de3cfa",
-  "ts": "2027-01-01T07:09:42",
+  "sha": "7c36d22ce66ec3b44bc0adb59b5d9bb83dcb3220",
+  "ts": "2027-01-01T22:56:27",
   "was": "memory"
  },
  "101d09e0": {
@@ -8809,11 +8819,11 @@
  "101d31e0": {
   "attempt": 1,
   "file": "src/native/free/YkMyroom_GetFurnitureProperty_101d31e0.c",
-  "hsha": "c4b7c23c1d2e94158bd0e8c0ba988cedd9ae3b13",
+  "hsha": "00c51466d3b79697261f1b6c1e1ad3401d04aef6",
   "inc": {},
-  "model": "rule:eax_other_value_no_calls_b505cb",
-  "sha": "240b1c63e42322aec9b7209f791aff80dd9ff302",
-  "ts": "2026-12-29T18:45:00",
+  "model": "nano",
+  "sha": "5eb6852692c56cf8c4a15b1ed480614a8c4d33c7",
+  "ts": "2027-01-01T22:58:08",
   "was": "eax"
  },
  "101d3290": {
@@ -9807,13 +9817,13 @@
   "was": "fault"
  },
  "101f99a0": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/YkWndMapMain_do_world_to_map_pos_inner_step_101f99a0.c",
-  "hsha": "8c2cfedfc3551fa5cf955471ef1eb2cfcfd41be7",
+  "hsha": "a9d1d4b2137ee0cd17c4e1caf1643331ac18fc32",
   "inc": {},
   "model": "nano",
-  "sha": "a9b5dade505d6263eb5a989b4e125e93ba6ef016",
-  "ts": "2026-12-31T17:58:10",
+  "sha": "a1d58a37473f8ad2d8af84caa01ad14d63ab58df",
+  "ts": "2027-01-01T22:56:36",
   "was": "memory"
  },
  "101fa6f0": {
@@ -10147,15 +10157,15 @@
   "was": "call count"
  },
  "10203520": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/YkPartyListBase_CheckPartyActor_10203520.c",
-  "hsha": "4f5bfea99662f4256ea9e8872eea8531fd840cb8",
+  "hsha": "b54bf282759f065b95c7f9dd78a841a861066eba",
   "inc": {
-   "YkPartyListBase_fn_10203540_10203540.h": "f016c70ea1eb3a8a2ed4a9afa2c51ba4672a78fc"
+   "YkPartyListBase_fn_10203540_10203540.h": "1ae007b866d63266599b855c64821b26ca7d003e"
   },
-  "model": "glimmer",
-  "sha": "cf9f711a351c50480020621043f9569f1e562f05",
-  "ts": "2026-12-31T14:34:35",
+  "model": "nano",
+  "sha": "da1addb393bb4d02cb8b2e07a20e2467ef540625",
+  "ts": "2027-01-01T22:51:52",
   "was": "memory"
  },
  "10204ed0": {
@@ -11118,13 +11128,13 @@
   "was": "callee-saved register"
  },
  "10231e90": {
-  "attempt": 5,
+  "attempt": 6,
   "file": "src/native/free/MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step_a_10231e90.c",
   "hsha": "8633567f87025ddfddb288bf58cc51fa643a4850",
   "inc": {},
   "model": "nano",
-  "sha": "26824c1417bf91fea7d75979539358e20e04fa87",
-  "ts": "2026-12-31T23:01:46",
+  "sha": "a39a4ff667ef81723265f44b65e80c1aa3e19ed0",
+  "ts": "2027-01-01T23:04:55",
   "was": "fault"
  },
  "10233500": {
@@ -11331,13 +11341,13 @@
   "was": "fault"
  },
  "1024a740": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/free/sound_command_play_effect_shared_step_1024a740.c",
   "hsha": "21c5cd0c2334d02e12c54fdefadb7fc76198e418",
   "inc": {},
   "model": "nano",
-  "sha": "4a5957b1e01b05f167ab42764308ff4d3e733c3a",
-  "ts": "2026-12-31T22:35:04",
+  "sha": "9b260ea8a3cb46eab4b74898e8239883d5b433e0",
+  "ts": "2027-01-01T22:51:47",
   "was": "memory"
  },
  "1024b780": {
@@ -12423,15 +12433,15 @@
   "was": "edx"
  },
  "1026e160": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/sq_vec3_copy_wrapper_1026e160.c",
-  "hsha": "cf00867afb04f9392c344e5650ad834c6ab328cd",
+  "hsha": "cbf1476dcfd7e4d3d9892658a6d319bb1f065ba3",
   "inc": {
-   "sq_vec3_copy_10274670.h": "4847f8bcfe1af2d8f6d2b525f931fe0961f38288"
+   "sq_vec3_copy_10274670.h": "ef3f9a7c0e3560b75dd1178da325f23e9857c635"
   },
-  "model": "glimmer",
-  "sha": "e48c9c47b9be2e9fc383ea0356b87c2d0779eb1c",
-  "ts": "2026-12-31T23:00:43",
+  "model": "nano",
+  "sha": "2847f8e50968360201ee14946f582f3918bb18f7",
+  "ts": "2027-01-01T23:05:42",
   "was": "memory"
  },
  "1026f830": {
@@ -12550,15 +12560,15 @@
   "was": "fpu control word"
  },
  "10277a70": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/sqmdModelValidate_10277a70.c",
   "hsha": "e340d09aa842b92f669293e6dd159e3d2175d3ec",
   "inc": {
    "sq_debug_printf_102858b0.h": "06def1bc211997b67d90eb2b6af551fe0965078d"
   },
   "model": "nano",
-  "sha": "1750b0fdc4f093abf6c38a4b1337c12ec34a68ad",
-  "ts": "2026-12-31T22:47:02",
+  "sha": "aeb7deae9d06a003ebffe6737072052a6e912f2b",
+  "ts": "2027-01-01T22:55:11",
   "was": "fault"
  },
  "10278450": {
@@ -12598,6 +12608,19 @@
   "sha": "47b7cf1eb02f808647b68ed00b0cf88ade38cdc0",
   "ts": "2027-01-01T12:41:37",
   "was": "fault"
+ },
+ "10279210": {
+  "attempt": 1,
+  "file": "src/native/free/sqmdParseItemCount_in_file_sqmdModel_d_10279210.c",
+  "hsha": "79fad2d92de69ec066b1cc2e7b404cf119e69b42",
+  "inc": {
+   "SqMem_AllocZeroed_10275d60.h": "55e2810fa3a8d8ff912a92a881fb7fe8a9ea9d5d",
+   "sqmdModelPreallocate_10279130.h": "13a152c151822b96b34d6bc7729a1095711d43d2"
+  },
+  "model": "nano",
+  "sha": "0076d6f9f31c778e3393d6c3e3b750b20107ef3c",
+  "ts": "2027-01-01T22:55:39",
+  "was": "memory"
  },
  "1027a8c0": {
   "attempt": 1,
@@ -12838,15 +12861,15 @@
   "was": "memory"
  },
  "10298350": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/free/StAvatarGetMonolith_shared_step_wrapper_10298350.c",
-  "hsha": "e1de3c6e275628b2b01e5881d0e647092ce95016",
+  "hsha": "83aee19a95ee8b103b8401bffb7147c15fe2b91d",
   "inc": {
-   "StAvatarGetMonolith_shared_step_10274d40.h": "58174bf1a758e75d1a0f331ae958b6fbebccc12b"
+   "StAvatarGetMonolith_shared_step_10274d40.h": "4809917e11056f18271d8adf44705b901705dfcd"
   },
   "model": "nano",
-  "sha": "7b68392a4071ed77904db21d5ba0cd912eed4ae6",
-  "ts": "2026-12-31T16:38:37",
+  "sha": "57a893b88adf3e0240b81c6da65635ca655fdb67",
+  "ts": "2027-01-01T23:08:42",
   "was": "memory"
  },
  "102984f0": {
@@ -13694,13 +13717,13 @@
   "was": "memory"
  },
  "102f5e72": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/free/D3DX_finish_input_pass_102f5e72.c",
   "hsha": "728baf048b546cfb20f33164156b7a50b5cb334f",
   "inc": {},
-  "model": "glimmer",
-  "sha": "50db44419658906133451a0e1e61bf75de76e0be",
-  "ts": "2026-12-31T18:26:32",
+  "model": "nano",
+  "sha": "b57460a59f3cfbcd135d6b57da8c28d9c0ccfbc6",
+  "ts": "2027-01-01T23:05:05",
   "was": "eax"
  },
  "102f5e83": {
@@ -13776,6 +13799,16 @@
   "sha": "ccd146aebaf0f904fd7369635f1c2e7945057b8c",
   "ts": "2027-01-01T04:45:24",
   "was": "eax"
+ },
+ "10308da1": {
+  "attempt": 1,
+  "file": "src/native/free/D3DX_inflate_set_dictionary_10308da1.c",
+  "hsha": "4d171af5afa7ccb44604109ffb0a7be243ffb488",
+  "inc": {},
+  "model": "nano",
+  "sha": "54d7a967133f147e08fe7fc6b510449818dff9ec",
+  "ts": "2027-01-01T23:08:09",
+  "was": "memory"
  },
  "10312800": {
   "attempt": 2,
