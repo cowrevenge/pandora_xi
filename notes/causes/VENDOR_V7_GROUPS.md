@@ -1,21 +1,21 @@
 # Vendor v7 batch handoff
 
-Measured from the existing 32-bit judge groups at 2027-01-01 23:08. No new group reviews or rule attempts were started.
+Final measured handoff at 2027-01-01 23:23 from checkpoint e1e96e4e8. No new group reviews or rule attempts were started.
 
-The native board measured 21,336 / 21,505 = 99.2%, exceeding the 98.5% target. These are the remaining judge groups, not a new drop waiting list.
+The final board measured native typed C at 21,336 / 21,505 = 99.2%, exceeding the 98.5% target. True-64-bit gold was 10,510; the 32-bit judge had 12,003 gold of 21,410 judged rows. These are the remaining existing judge groups, not a new drop waiting list.
 
-`
+```
  10826  gold, true 64-bit
-  1419  changed since it was judged
+  1395  changed since it was judged
    399  fail for their own reason
    109  waits for a function it calls
 
     78  fault.ours-only.calls                                   102d6250 102d6280 101c4c10 101b72e0
-    35  call-args.calls                                         10328185 103282f3 10327db0 101c4a20
+    37  call-args.calls                                         10328185 103282f3 10327db0 101c4a20
     31  eax.other-value.calls                                   101a6660 1030843f 100817a0 100a56d0
     30  no-clean-state.calls                                    102dc580 1019c5b0 1006cc50 10216460
-    26  memory.calls                                            102468b0 102213b0 1024b840 10083230
-    25  eax.ours-is-0.calls                                     10260c40 10260c50 10260c70 10260c80
+    25  memory.calls                                            102468b0 102213b0 1024b840 10083230
+    24  eax.ours-is-0.calls                                     10260c40 10260c50 10260c70 10260c80
     22  esp.calls                                               100555a0 1025fd10 10261d80 10269a30
     18  eax.ours-is-0.no-calls                                  1000d620 10069e90 10017d30 1012a340
     18  fault.ours-only.calls.float                             10181a60 10181510 10181540 10181520
@@ -51,4 +51,4 @@ The native board measured 21,336 / 21,505 = 99.2%, exceeding the 98.5% target. T
      1  eax.original-is-0.no-calls                              102455a0
      1  callee-saved-register.edi.other-value.calls.signature-has-no-way-out 100e5980
      1  call-count.calls.float                                  10234ab0
-`
+```
