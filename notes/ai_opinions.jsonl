@@ -26516,3 +26516,22 @@
 {"e": "10159f20", "model": "glimmer", "reason": "The SHIM does not copy the callee-saved register values produced by the virtual call back into the guest state before UNIT calls XiString_Assign_cstr, so the call arguments cannot be corrected inside the function body.", "says": "nochange", "ts": "2027-01-01T12:53:40", "why": "call args"}
 {"e": "1029ce60", "model": "nano", "says": "fix", "ts": "2027-01-01T12:54:12", "why": "fault"}
 {"e": "1029ce60", "model": "nano", "says": "fix", "ts": "2027-01-01T12:55:31", "why": "fault"}
+{"e": "10272a90", "model": "nano", "says": "fix", "ts": "2027-01-01T13:02:00", "why": "fault"}
+{"e": "102add50", "model": "glimmer", "reason": "The fault is caused by the sq_debug_printf and Blend4Bone macros in the fixed glue passing incorrect stack offsets and arguments, which cannot be corrected inside the function body.", "says": "nochange", "ts": "2027-01-01T13:02:18", "why": "fault"}
+{"e": "10272a90", "model": "glimmer", "reason": "The stack-pointer mismatch on return is caused by the SHIM's XI_SP handling for the tail-call sq_debug_printf path, which UNIT cannot correct inside its body.", "says": "nochange", "ts": "2027-01-01T13:02:53", "why": "fault"}
+{"e": "101a6d60", "model": "glimmer", "says": "fix", "ts": "2027-01-01T13:08:08", "why": "call args"}
+{"e": "101a6d60", "model": "glimmer", "reason": "The difference is in the unproven fn_10312031 call marshalling in the generated macro, not in a statement of the function body that can be corrected with the available parameters.", "says": "nochange", "ts": "2027-01-01T13:11:17", "why": "call args"}
+{"e": "102c85f7", "model": "nano", "reason": "The differing memory write occurs inside the unproven fn_103169e0 call, so it cannot be fixed within png_set_iCCP's body.", "says": "nochange", "ts": "2027-01-01T13:16:04", "why": "memory"}
+{"e": "102441e0", "model": "nano", "says": "fix", "ts": "2027-01-01T13:18:59", "why": "call count"}
+{"e": "101d3cc0", "model": "nano", "says": "fix", "ts": "2027-01-01T13:19:00", "why": "fault"}
+{"e": "1031858a", "model": "glimmer", "reason": "The first call's argument mismatch is caused by the SHIM/macro mapping for free_lock_1031d016, which passes in_ebp/in_ebx/edi in place of the reference's eax/ebx/esi/edi register values and cannot be corrected from inside ctrlevent_capture's body.", "says": "nochange", "ts": "2027-01-01T13:19:26", "why": "call args"}
+{"e": "102441e0", "model": "glimmer", "reason": "The first call's argument/return handling is already determined by the SHIM and callee glue, so the call-count difference cannot be fixed inside the function body.", "says": "nochange", "ts": "2027-01-01T13:20:08", "why": "call count"}
+{"e": "101e2a60", "model": "nano", "says": "fix", "ts": "2027-01-01T13:20:22", "why": "call args"}
+{"e": "101e2a60", "model": "glimmer", "reason": "The SHIM does not copy back the register values that the 0x101e0e30 call must receive, so the call-argument difference cannot be fixed inside the function body.", "says": "nochange", "ts": "2027-01-01T13:22:45", "why": "call args"}
+{"e": "10068890", "model": "nano", "says": "fix", "ts": "2027-01-01T13:26:27", "why": "memory"}
+{"e": "102b3790", "model": "nano", "says": "fix", "ts": "2027-01-01T13:26:27", "why": "fault"}
+{"e": "102b3790", "model": "nano", "reason": "The fault occurs before UNIT reaches the repaired tail-call return, because its early sq_debug_printf call passes the wrong second argument and the shim does not model the reference’s stack-pointer setup.", "says": "nochange", "ts": "2027-01-01T13:26:50", "why": "fault"}
+{"e": "10068890", "model": "nano", "says": "fix", "ts": "2027-01-01T13:27:24", "why": "memory"}
+{"e": "10068890", "model": "nano", "says": "fix", "ts": "2027-01-01T13:29:04", "why": "memory"}
+{"e": "10148b50", "model": "glimmer", "reason": "The shim passes `pnx_sp0_src` as the third argument to the macro, but the UNIT function signature has only three parameters, so the stack-pointer argument is misaligned and the callee is invoked with a null `out_edx` pointer, causing the fault at address 0.", "says": "nochange", "ts": "2027-01-01T13:30:58", "why": "fault"}
+{"e": "102f6809", "model": "nano", "reason": "D3DX_jpeg_mem_term returns void and provides no register result, so UNIT cannot reproduce REFERENCE's eax value inside the function body.", "says": "nochange", "ts": "2027-01-01T13:51:08", "why": "eax"}

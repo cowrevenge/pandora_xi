@@ -1,17 +1,17 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T12:47:08. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T13:32:51. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 10403 |
+| gold, true 64-bit | 10407 |
 | fail for their own reason | 1306 |
-| waits for a function it calls | 305 |
-| changed since it was judged | 22 |
+| waits for a function it calls | 304 |
+| changed since it was judged | 20 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 407 | 0 | 3 |
+| fault.ours-only.calls | 407 | 9 | 3 |
 | no-clean-state.calls | 164 | 0 | 0 |
 | memory.calls | 120 | 2 | 0 |
 | call-args.calls | 101 | 2 | 2 |
@@ -50,7 +50,7 @@ Written by tools/pnx_rules.py at 2027-01-01T12:47:08. Do not edit.
 | callee-saved-register.ebx.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls | 1 | 0 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
-| callee-saved-register.edi.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
+| callee-saved-register.ebp.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
 
 Rules that made gold: 32, in notes/rules. Every try: notes/rules.tsv.
 
@@ -68,11 +68,11 @@ The function has no parameter to hand the register back, or the test found no cl
 - eax.original-is-0.calls.signature-has-no-way-out: 1 units, for example 100a0080
 - callee-saved-register.ebx.other-value.calls.signature-has-no-way-out: 1 units, for example 102b7320
 - callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float: 1 units, for example 101fae20
+- callee-saved-register.ebp.other-value.calls.signature-has-no-way-out: 1 units, for example 1007b0f0
 - callee-saved-register.edi.other-value.calls.signature-has-no-way-out: 1 units, for example 10285f40
 - callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out: 1 units, for example 1018e9f0
 - edx.other-value.calls.signature-has-no-way-out: 1 units, for example 1011dfa0
 - eax.other-value.calls.signature-has-no-way-out: 1 units, for example 10257bc0
-- callee-saved-register.ebp.other-value.calls.signature-has-no-way-out: 1 units, for example 1007b0f0
 
 ## Groups the rules did not move
 

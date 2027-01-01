@@ -8730,13 +8730,14 @@
   "inc": {
    "CTkInspect_fn_100eb490_100eb490.h": "71fe4e3e963d7b3138f6cd2749633ffa415955c1",
    "FurnitureLocatedInfo_Init_101cecf0.h": "9d91e8c163edebf1373e50ffcf71a12d490653bd",
+   "StringPageDestroyAll_10152f20.h": "91183d9169f110f363fd43c99170d4cfa90e6d12",
    "YkMyroom_CloseFurniture_101d3c40.h": "2f27583808f8e2fa2051d01f4d8c5e4421216883",
    "menu_holdtime_fn_10210e30_10210e30.h": "0266ca8064ab67dfac6b76535224081b66baf14f",
-   "menu_holdtime_fn_10210f10_10210f10.h": "7f5006ee7b7d8a04c29329d4b924094c030975a2"
+   "menu_holdtime_fn_10210f10_10210f10.h": "72b2cc65d74fb5ee038f7698bb7dfd0e073cbfd5"
   },
   "model": "nano",
-  "sha": "4fdb8d750675a55aabcd389dc314b475d6ca55e7",
-  "ts": "2026-12-31T18:02:05",
+  "sha": "ebbdfe0427f03a6987fc48159d47c1198239c41a",
+  "ts": "2027-01-01T13:19:28",
   "was": "fault"
  },
  "101d6790": {

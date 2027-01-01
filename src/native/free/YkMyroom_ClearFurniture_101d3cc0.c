@@ -71,9 +71,9 @@ void YkMyroom_ClearFurniture(uintptr_t self, uint32_t arg1, uint32_t arg2, uint3
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    if (((uint32_t)arg_0xc) == 0u)
+    if (((uint8_t)arg_0xc) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | ((uint32_t)arg_0xc);
+        eax = (in_eax & 0xffffff00u) | ((uint8_t)arg_0xc);
         goto L_101d3cff;
     }
     eax = (in_eax & 0xffffff00u) | ((uint32_t)arg_0xc);
