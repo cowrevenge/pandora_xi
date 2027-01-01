@@ -28166,3 +28166,28 @@
 {"e": "10138220", "model": "nano", "reason": "The shim has no out_edx parameter or copy-back, so the function body cannot return the edx value held in reg_edx.", "says": "nochange", "ts": "2027-01-02T06:22:41", "why": "edx"}
 {"e": "1012a340", "model": "nano", "reason": "The shim overwrites eax with the function's return value, but the body has no access to the incoming eax that REFERENCE preserves.", "says": "nochange", "ts": "2027-01-02T06:22:43", "why": "eax"}
 {"e": "10152580", "model": "nano", "reason": "The shim does not copy out_ecx back to the guest, so the function body cannot fix the observed difference.", "says": "nochange", "ts": "2027-01-02T06:22:53", "why": "memory"}
+{"e": "10284f70", "model": "nano", "says": "fix", "ts": "2027-01-02T06:29:05", "why": "eax"}
+{"e": "102eea16", "model": "nano", "says": "fix", "ts": "2027-01-02T06:30:09", "why": "eax"}
+{"e": "10284f70", "model": "nano", "says": "fix", "ts": "2027-01-02T06:30:41", "why": "eax"}
+{"e": "102eea16", "model": "nano", "says": "fix", "ts": "2027-01-02T06:32:17", "why": "eax"}
+{"e": "102f5e3b", "model": "nano", "says": "fix", "ts": "2027-01-02T06:32:49", "why": "eax"}
+{"e": "102eea16", "model": "nano", "says": "fix", "ts": "2027-01-02T06:33:21", "why": "eax"}
+{"e": "10284f70", "model": "nano", "says": "fix", "ts": "2027-01-02T06:36:42", "why": "eax"}
+{"e": "102f5e3b", "model": "nano", "says": "fix", "ts": "2027-01-02T06:36:42", "why": "eax"}
+{"e": "102326b0", "model": "glimmer", "says": "fix", "ts": "2027-01-02T06:36:46", "why": "call args"}
+{"e": "102326b0", "model": "nano", "says": "fix", "ts": "2027-01-02T06:37:38", "why": "call args"}
+{"e": "102326b0", "model": "nano", "says": "fix", "ts": "2027-01-02T06:38:41", "why": "call args"}
+{"e": "102f5e3b", "model": "nano", "reason": "SHIM does not copy UNIT’s returned value into g->eax, so the final out_eax assignment cannot make the register match REFERENCE.", "says": "nochange", "ts": "2027-01-02T06:42:56", "why": "eax"}
+{"e": "10088b50", "model": "nano", "says": "fix", "ts": "2027-01-02T06:51:26", "why": "fault"}
+{"e": "100a4250", "model": "glimmer", "says": "fix", "ts": "2027-01-02T06:52:08", "why": "call args"}
+{"e": "100f6230", "model": "glimmer", "reason": "The SHIM does not copy back the callee-saved register values that the 0x1030ff10 call is expected to preserve, so the call-args difference cannot be fixed inside the function body.", "says": "nochange", "ts": "2027-01-02T06:52:40", "why": "call args"}
+{"e": "10088b50", "model": "nano", "reason": "The fault and return stack-pointer mismatch come from the shim’s guest stack setup, while UNIT’s body already matches REFERENCE’s calls and return values.", "says": "nochange", "ts": "2027-01-02T06:56:11", "why": "fault"}
+{"e": "100a4250", "model": "nano", "reason": "The difference is inside the unproven called function fn_10314a10 (0x10314a10), so it cannot be fixed in UNIT.", "says": "nochange", "ts": "2027-01-02T06:59:22", "why": "call args"}
+{"e": "100e8650", "model": "glimmer", "reason": "The return value of fn_103128b2 is discarded by the comma expression and XI_AT(-24) is an lvalue stack-pointer cast, so capturing it as t4 cannot be expressed with the macros available in the function body.", "says": "nochange", "ts": "2027-01-02T07:06:23", "why": "fault"}
+{"e": "1011dfa0", "model": "nano", "says": "fix", "ts": "2027-01-02T07:09:31", "why": "eax"}
+{"e": "1011dfa0", "model": "glimmer", "reason": "The callee menu_shape_sheet_remove does not hand eax back through the out-pointer UNIT passes, so the correct callee eax cannot be recovered inside the function body.", "says": "nochange", "ts": "2027-01-02T07:12:24", "why": "eax"}
+{"e": "10233b20", "model": "glimmer", "says": "fix", "ts": "2027-01-02T07:17:40", "why": "call count"}
+{"e": "10227680", "model": "glimmer", "says": "fix", "ts": "2027-01-02T07:21:34", "why": "fault"}
+{"e": "10233b20", "model": "glimmer", "says": "fix", "ts": "2027-01-02T07:22:07", "why": "call count"}
+{"e": "101c6dc0", "model": "glimmer", "reason": "The fault occurs inside the unproven callee TextInputFiles_FileMngSubmitPathKind3 (0x101c4920), which UNIT calls with a null dereference, and its return value is not handed out to UNIT, so no change inside album_write_index_header can fix it.", "says": "nochange", "ts": "2027-01-02T07:26:45", "why": "fault"}
+{"e": "102aef20", "model": "glimmer", "says": "fix", "ts": "2027-01-02T07:27:52", "why": "callee-saved register"}
