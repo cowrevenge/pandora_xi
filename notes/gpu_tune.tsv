@@ -562,3 +562,4 @@ at	server	model	gpu_watts	judge_line	slots	running	tok_s	answers	secs_each	windo
 2027-01-02T03:12:52	basalt2	glimmer	0:8 1:240	13	16	11.3	127	18	282.2	981	16	holding 16 (tok/s 4: 113, 8: 112, 16: 118)
 2027-01-02T03:24:18	basalt1	nano	0:249 1:13	9	16	2.9	0	30	70.4	1206	16	not enough work to measure
 2027-01-02T03:28:13	basalt2	glimmer	0:74 1:184	8	16	0.6	0	12	32.8	921	16	not enough work to measure
+2027-01-02T03:53:09	basalt2	glimmer	0:43 1:210	0	16	0.3	0	12	28.7	1496	16	not enough work to measure

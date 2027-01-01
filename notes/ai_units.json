@@ -13509,6 +13509,19 @@
   "ts": "2026-12-26T18:36:28",
   "was": "fault"
  },
+ "1029b1c0": {
+  "attempt": 1,
+  "file": "src/native/free/SqmdSort_in_file_sqmdSort_1029b1c0.c",
+  "hsha": "8d5429924f1691b836d885734ecb19ce788a27d0",
+  "inc": {
+   "SqmdSort_in_file_sqmdSort_a_1029b1f0.h": "91a1e0dcbed41954e857ab6ada25d786a70983dc",
+   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857"
+  },
+  "model": "glimmer",
+  "sha": "e18d9731196d6c900533a23eecc6b873a774db20",
+  "ts": "2027-01-02T03:39:24",
+  "was": "fault"
+ },
  "1029b250": {
   "attempt": 2,
   "file": "src/native/free/sqmdSortValidate_1029b250.c",
@@ -13749,6 +13762,19 @@
   "model": "nano",
   "sha": "e080c7bb0259e6b9a75deac594fe26aa750b1500",
   "ts": "2027-01-02T00:06:42",
+  "was": "fault"
+ },
+ "102b5400": {
+  "attempt": 2,
+  "file": "src/native/free/game_in_file_sqshTriMesh_a_102b5400.c",
+  "hsha": "e03bf53e9b94d176b03dcb9e0ab4b2dc3db05e55",
+  "inc": {
+   "SqObject_Release_10285760.h": "4aa6be1021c32077dd9be9eeff39ddaccbd7d690",
+   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857"
+  },
+  "model": "glimmer",
+  "sha": "fd005d1d229b3aa43d331c88e59f6d82fb7cb19e",
+  "ts": "2027-01-02T03:41:27",
   "was": "fault"
  },
  "102b5d20": {

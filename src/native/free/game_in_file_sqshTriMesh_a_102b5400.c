@@ -25,12 +25,12 @@ void game_in_file_sqshTriMesh_a(struct o_102b5400_0 *param_1, uintptr_t *out_eax
     }
     if (param_1->f_4c != 0)
     {
-        *out_eax = ((uint32_t)sqMemFree(-20, param_1->f_130, (uintptr_t)(&g_103c1fb0), 0x68, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = ((uint32_t)sqMemFree(-20, param_1->f_4c, (uintptr_t)(&g_103c1fb0), 0x68, 0u, out_eax, &pnx_callee_ecx, out_edx));
         param_1->f_4c = 0;
     }
     if (param_1->f_50 != 0)
     {
-        *out_eax = ((uint32_t)sqMemFree(-20, param_1->f_140, (uintptr_t)(&g_103c1fb0), 0x69, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = ((uint32_t)sqMemFree(-20, param_1->f_50, (uintptr_t)(&g_103c1fb0), 0x69, 0u, out_eax, &pnx_callee_ecx, out_edx));
         param_1->f_50 = 0;
     }
     return;
