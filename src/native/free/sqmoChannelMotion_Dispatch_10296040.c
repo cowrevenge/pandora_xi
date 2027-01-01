@@ -53,8 +53,8 @@ void sqmoChannelMotion_Dispatch(uintptr_t param_1, uintptr_t param_2, uintptr_t 
         *out_eax = (uintptr_t)((struct o_1028d930_v10 *)uVar2);
         return;
     }
-    *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-    *out_eax = sq_debug_printf(-28, (uintptr_t)(&g_103bbb20), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bbb20));
+    *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103bbab4), 174u);
+    *out_eax = sq_debug_printf(-28, (uintptr_t)(&g_103bbb20), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bbb20), (uintptr_t)(piVar1->f_0));
     *out_eax = 0;
     return;
 }

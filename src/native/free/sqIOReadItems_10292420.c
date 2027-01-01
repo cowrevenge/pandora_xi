@@ -64,12 +64,12 @@ uintptr_t sqIOReadItems(void *self, struct o_100de9a0_0 *arg4, uintptr_t arg1, u
             *out_eax = eax;
             *out_ecx = (uintptr_t)arg4;
             *out_edx = edx;
-            t4 = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+            t4 = sq_debug_printf(-32, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103bb100));
             t5 = (*out_ecx);
             t6 = (*out_edx);
             *out_ecx = t5;
             *out_edx = t6;
-            t7 = sq_debug_printf(-44, (uintptr_t)(&g_103bb218), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb218));
+            t7 = sq_debug_printf(-44, (uintptr_t)(&g_103bb218), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb218), arg3);
             t8 = (*out_ecx);
             t9 = (*out_edx);
             eax = t7;

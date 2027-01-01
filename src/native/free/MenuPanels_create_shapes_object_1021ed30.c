@@ -26,7 +26,8 @@ uintptr_t MenuPanels_create_shapes_object(void *self, uint32_t in_edx, uintptr_t
     eax = (uintptr_t)t1;
     edx = t2;
     *out_eax = (uintptr_t)((struct o_10023290_v28 *)eax);
-    t3 = (MenuPanels_InitFieldsDTo38((uintptr_t)((struct o_10023290_v28 *)eax), (uintptr_t)((struct o_10023290_v28 *)eax), &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), (struct o_1021ed30_t3 *)0);
+    MenuPanels_InitFieldsDTo38((uintptr_t)((struct o_10023290_v28 *)eax), (uintptr_t)((struct o_10023290_v28 *)eax), &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    t3 = (struct o_1021ed30_t3 *)pnx_callee_eax;
     g_10666e84 = (struct o_1021ed90_v0 *)t3;
     return (uintptr_t)t3;
 L_1021ed4b:;

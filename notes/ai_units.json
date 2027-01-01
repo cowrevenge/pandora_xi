@@ -10248,6 +10248,21 @@
   "ts": "2027-01-01T00:00:35",
   "was": "eax"
  },
+ "1020fee0": {
+  "attempt": 1,
+  "file": "src/native/free/YkWndShop_add_sell_item_1020fee0.c",
+  "hsha": "dff6de2aa8fe237f5b5b6ff72154c0ca7946e922",
+  "inc": {
+   "Allocator_Generic_10311bfb.h": "0da7f3b74899ef780a1d1b9dc087f7bde9db8712",
+   "CTkInspect_fn_100eb490_100eb490.h": "71fe4e3e963d7b3138f6cd2749633ffa415955c1",
+   "YkWndShop_clear_sell_slots_1020fea0.h": "60c812fa6e94027ecb4ce6c0b6099f30a946b5d7",
+   "YkWndShop_set_sell_item_1020fe70.h": "746e62c10e5a122ef942b042d31b693ddf21d684"
+  },
+  "model": "glimmer",
+  "sha": "c21e9a1558766134d4d09be2de772c86cef992ce",
+  "ts": "2027-01-01T09:52:06",
+  "was": "memory"
+ },
  "10210e00": {
   "attempt": 1,
   "file": "src/native/free/YkWndYesno_dtor_10210e00.c",
@@ -10384,6 +10399,19 @@
   "sha": "22edca035cc4c8402d9661562b414f696802eef2",
   "ts": "2026-12-28T17:50:21",
   "was": "fault"
+ },
+ "1021ed30": {
+  "attempt": 1,
+  "file": "src/native/free/MenuPanels_create_shapes_object_1021ed30.c",
+  "hsha": "8ee44ab904bed6462db5f8ac5a13c90d93d2898d",
+  "inc": {
+   "Allocator_Generic_10311bfb.h": "0da7f3b74899ef780a1d1b9dc087f7bde9db8712",
+   "MenuPanels_InitFieldsDTo38_1021eeb0.h": "658020647962942be23022aabb0d743f427e312e"
+  },
+  "model": "nano",
+  "sha": "03857841464326adede507c6f4a7672b0015d27d",
+  "ts": "2027-01-01T09:52:20",
+  "was": "memory"
  },
  "10221770": {
   "attempt": 1,
@@ -12087,6 +12115,19 @@
   "ts": "2026-12-29T23:16:11",
   "was": "eax"
  },
+ "10273e10": {
+  "attempt": 1,
+  "file": "src/native/free/Chasm_in_file_chasm_b_10273e10.c",
+  "hsha": "b234809fb1d30d3d2b1501df126341f69e8b8a1f",
+  "inc": {
+   "Chasm_noop_indirect_10273e00.h": "3f2ea3fb20d4fdcbdfccb74b27ed54df35eb98b9",
+   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857"
+  },
+  "model": "nano",
+  "sha": "f0089f01e9be71db8dd0a880d921725cad3b2354",
+  "ts": "2027-01-01T09:55:26",
+  "was": "call count"
+ },
  "10274480": {
   "attempt": 1,
   "file": "src/native/free/D3DXVec2LengthSq_wrapper_10274480.c",
@@ -12338,6 +12379,20 @@
   "ts": "2026-12-31T22:35:47",
   "was": "memory"
  },
+ "10292420": {
+  "attempt": 1,
+  "file": "src/native/free/sqIOReadItems_10292420.c",
+  "hsha": "bb92944507c5a6349c79aecd81936aa9fdeaaf18",
+  "inc": {
+   "SqNibbleSwap_SwapNibblesXor_102924b0.h": "b9d9ca4386a1e72877243f794ca270acb8c97993",
+   "sqIORead_10292320.h": "f0021021fe7daf81ff18a9a9f83f9fd7e0961bf5",
+   "sq_debug_printf_102858b0.h": "06def1bc211997b67d90eb2b6af551fe0965078d"
+  },
+  "model": "nano",
+  "sha": "2466114a9d0a8714c415653784809e7cde853626",
+  "ts": "2027-01-01T09:52:44",
+  "was": "fault"
+ },
  "102934e0": {
   "attempt": 1,
   "file": "src/native/free/SqmoPlaybackChannel_switch_routine_102934e0.c",
@@ -12372,6 +12427,20 @@
   "ts": "2026-12-31T19:07:45",
   "was": "fault"
  },
+ "10296040": {
+  "attempt": 2,
+  "file": "src/native/free/sqmoChannelMotion_Dispatch_10296040.c",
+  "hsha": "20df6914062ff1346f12d03b9f7ab4543f5b4176",
+  "inc": {
+   "sq_debug_printf_102858b0.h": "06def1bc211997b67d90eb2b6af551fe0965078d",
+   "sqmoFrameChannel_GetFramePtr_102943d0.h": "592af5ebdb7b17e3f92a1652a8ca40618537926b",
+   "sqmoKeyChannel_Sample_10292dd0.h": "82e656b4ebb1748ac5fbfdd38aa313dad25c346f"
+  },
+  "model": "glimmer",
+  "sha": "31121a833c88e14e4557681997373033a6426f50",
+  "ts": "2027-01-01T09:58:55",
+  "was": "call args"
+ },
  "102960b0": {
   "attempt": 3,
   "file": "src/native/free/sqmoChannelMotion_logic_small_a_102960b0.c",
@@ -12404,6 +12473,18 @@
   "sha": "7b68392a4071ed77904db21d5ba0cd912eed4ae6",
   "ts": "2026-12-31T16:38:37",
   "was": "memory"
+ },
+ "102984f0": {
+  "attempt": 1,
+  "file": "src/native/free/game_in_file_sqimImage_102984f0.c",
+  "hsha": "1c4dc8d65e1f96c7b559ca241eb665ea24078e96",
+  "inc": {
+   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857"
+  },
+  "model": "glimmer",
+  "sha": "dc055983eb462891baeea61a4b73e2419716853a",
+  "ts": "2027-01-01T09:52:16",
+  "was": "call count"
  },
  "10298b70": {
   "attempt": 1,
@@ -13031,6 +13112,21 @@
   "model": "nano",
   "sha": "0f3c9c875c806b779ee1d294457c8d5cd882b894",
   "ts": "2026-12-31T15:27:56",
+  "was": "eax"
+ },
+ "102dadca": {
+  "attempt": 3,
+  "file": "src/native/free/D3DXCreateSprite_102dadca.c",
+  "hsha": "33346517c806562e4e18e2bbe141a90aaf114cf2",
+  "inc": {
+   "Allocator_Generic_10311bfb.h": "0da7f3b74899ef780a1d1b9dc087f7bde9db8712",
+   "CD3DXSprite_Initialize_102e79a5.h": "4d3d7e4c5875c15a0e9c20dc2ffc1cc507761801",
+   "CD3DXSprite_ctor_102e8404.h": "0b674b9c18ed89714a20f4038611309dffd4b1db",
+   "CD3DXSprite_scalar_deleting_dtor_102da767.h": "a424ea29c2d54fa409e1fc6c1d7be7cb3dc0d316"
+  },
+  "model": "glimmer",
+  "sha": "88afce80f0fe7ab3ce932163bc41daf3d0fe160b",
+  "ts": "2027-01-01T10:02:27",
   "was": "eax"
  },
  "102dbb8e": {

@@ -63,6 +63,7 @@ void YkWndShop_add_sell_item(struct o_1020fee0_0 *self, uintptr_t arg1, uintptr_
                 edx = t5;
                 *out_eax = eax;
                 *out_edx = edx;
+                *out_ecx = ecx;
                 t6 = YkWndShop_clear_sell_slots((struct o_1020fea0_0 *)ecx, out_edx);
                 t7 = (*out_ecx);
                 t8 = (*out_edx);

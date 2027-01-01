@@ -50,7 +50,8 @@ uint32_t D3DXCreateSprite(void *self, struct o_n17804 **arg1, uintptr_t *arg2, u
                 edx = t2;
                 *out_eax = (uintptr_t)((struct o_102dadca_v3 *)eax);
                 *out_edx = edx;
-                t3 = (CD3DXSprite_ctor((struct o_102e8404_0 *)((struct o_102dadca_v3 *)eax), &pnx_callee_eax, &pnx_callee_ecx), (struct o_102dadca_t3 *)0);
+                CD3DXSprite_ctor((struct o_102e8404_0 *)((struct o_102dadca_v3 *)eax), &pnx_callee_eax, &pnx_callee_ecx);
+                t3 = (struct o_102dadca_t3 *)pnx_callee_eax;
                 t4 = (uint32_t)(*out_edx);
                 edx = t4;
                 esi = t3;
