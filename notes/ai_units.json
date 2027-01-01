@@ -13367,6 +13367,20 @@
   "ts": "2026-12-31T19:07:45",
   "was": "fault"
  },
+ "10295c50": {
+  "attempt": 3,
+  "file": "src/native/free/sqmoKeyChannelLoad_10295c50.c",
+  "hsha": "545c8a753e415ca84291929f0ff96579c76807ac",
+  "inc": {
+   "SqmoKeyChannel_in_file_sqmoKeyChannel_10295cc7.h": "7e57bfbc299ce647b81b142c1d816dd8f181742e",
+   "sqIOReadItems_10292420.h": "bb92944507c5a6349c79aecd81936aa9fdeaaf18",
+   "sq_debug_printf_102858b0.h": "06def1bc211997b67d90eb2b6af551fe0965078d"
+  },
+  "model": "nano",
+  "sha": "4335dcd240f1bcac4cfe0b7b3480755f7ea32470",
+  "ts": "2027-01-02T05:43:29",
+  "was": "fault"
+ },
  "10296040": {
   "attempt": 2,
   "file": "src/native/free/sqmoChannelMotion_Dispatch_10296040.c",
@@ -13762,6 +13776,19 @@
   "model": "nano",
   "sha": "e080c7bb0259e6b9a75deac594fe26aa750b1500",
   "ts": "2027-01-02T00:06:42",
+  "was": "fault"
+ },
+ "102b4f50": {
+  "attempt": 2,
+  "file": "src/native/free/sqshQuadMeshCalcFaceNormals_float_math_routine_102b4f50.c",
+  "hsha": "de22795792e06d6ca67cb39076cde2349ddd9ecb",
+  "inc": {
+   "SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step_102b50e0.h": "8437f8440cdd367060d7f65e1396226ad28cee01",
+   "free_ftol_10311c6c_10311c6c.h": "96e52592fc7a0cf02a1a3bbf44d126d381062a5f"
+  },
+  "model": "glimmer",
+  "sha": "02d27efa84dade5a17fedb4552926af792fee61b",
+  "ts": "2027-01-02T05:56:11",
   "was": "fault"
  },
  "102b5400": {

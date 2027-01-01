@@ -282,7 +282,7 @@ L_102b5067:;
     d30 = (double)((float)xi_fr(pnx_fcw, ((double)arg_0x10) - ((double)((int32_t)loc_14))));
     l_4.f_0 = (float)((float)d30);
     *out_edx = edx;
-    SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(0, loc_20, ebp, edi, esi, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx);
+    SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step((void *)&l_10, loc_20, ebp, edi, esi, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx);
     t31 = (uint32_t)(*out_edx);
     d32 = xi_fpop(pnx_st, pnx_top);
     l_14 = (uint32_t)(esi - 1u);

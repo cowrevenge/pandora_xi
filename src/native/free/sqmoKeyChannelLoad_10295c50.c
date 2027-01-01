@@ -175,12 +175,12 @@ E_10295c84:;
     ecx = t4;
     edx = t5;
 E_10295c93:;
-    if (((int32_t)arg_0x4) >= 3)
+    if (((int32_t)a_4.f_0_4) >= 3)
     {
-        eax = arg_0x4;
+        eax = a_4.f_0_4;
         goto L_10010295cc7;
     }
-    eax = arg_0x4;
+    eax = a_4.f_0_4;
 E_10295c9f:;
     l_58.f_0 = 0x13bu;
     l_5c.f_0 = (uintptr_t)(&g_103bb964);
