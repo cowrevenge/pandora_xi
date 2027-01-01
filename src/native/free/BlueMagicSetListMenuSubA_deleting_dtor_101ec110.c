@@ -12,7 +12,7 @@ void BlueMagicSetListMenuSubA_deleting_dtor(struct x_menu_album *param_1, uint32
     *out_eax = (forward_to_CTkObject_dtor_stub_h((struct o_1000d3d0_0 *)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx), 0u);
     if ((param_2 & 1) != 0)
     {
-        *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-12) operator_delete((uintptr_t)param_1, out_eax, &pnx_callee_ecx));
     }
     *out_eax = (uintptr_t)param_1;
     return;

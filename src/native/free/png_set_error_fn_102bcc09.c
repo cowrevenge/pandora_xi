@@ -4,9 +4,9 @@
 
 void png_set_error_fn(struct o_102bcc09_0 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t param_4)
 {
-    param_1->f_48 = param_2;
-    param_1->f_40 = param_3;
-    param_1->f_44 = param_4;
+    *(uint32_t *)((uintptr_t)param_1 + 0x48u) = (uint32_t)(param_2);
+    *(uint32_t *)((uintptr_t)param_1 + 0x40u) = (uint32_t)(param_3);
+    *(uint32_t *)((uintptr_t)param_1 + 0x44u) = (uint32_t)(param_4);
     return;
 }
 

@@ -1,13 +1,13 @@
 {
- "at": "2027-01-01T16:53:43",
+ "at": "2027-01-01T17:56:30",
  "boxed": 8534,
  "gold_boxed": 1280,
- "gold_true64": 10393,
+ "gold_true64": 10396,
  "judged": 21373,
  "must_become_pointers": {
   "field": 374,
   "global": 353,
-  "parameter": 26682
+  "parameter": 26680
  },
  "only_this_reason": {
   "address_as_number": 7,
@@ -32,7 +32,7 @@
  },
  "total": 21505,
  "true64": 12752,
- "trusted_true64": 10217,
+ "trusted_true64": 10220,
  "units": 21286,
  "waiting_for_judge": 66
 }

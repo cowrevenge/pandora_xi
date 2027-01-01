@@ -5,7 +5,7 @@
 void AdjustPointer(uint8_t *param_1, struct o_103217a7_1 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     *out_ecx = (uintptr_t)param_2;
-    uint32_t iVar1;
+    int32_t iVar1;
     uintptr_t iVar2;
     iVar1 = param_2->f_4;
     iVar2 = (uintptr_t)(&param_1[(int32_t)(param_2->f_0)]);

@@ -1,20 +1,20 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T16:52:35. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T17:53:56. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 10425 |
-| fail for their own reason | 1291 |
-| waits for a function it calls | 302 |
+| gold, true 64-bit | 10428 |
+| fail for their own reason | 1287 |
+| waits for a function it calls | 301 |
 | changed since it was judged | 19 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 401 | 12 | 3 |
-| no-clean-state.calls | 164 | 0 | 0 |
+| fault.ours-only.calls | 404 | 12 | 3 |
+| no-clean-state.calls | 163 | 0 | 0 |
 | memory.calls | 118 | 6 | 2 |
-| call-args.calls | 101 | 6 | 2 |
+| call-args.calls | 102 | 6 | 2 |
 | eax.ours-is-0.calls | 64 | 6 | 0 |
 | fault.ours-only.calls.float | 60 | 3 | 0 |
 | eax.other-value.calls | 58 | 3 | 0 |
@@ -22,21 +22,21 @@ Written by tools/pnx_rules.py at 2027-01-01T16:52:35. Do not edit.
 | esp.calls | 38 | 3 | 0 |
 | call-count.calls | 38 | 3 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 36 | 0 | 0 |
-| memory.calls.float | 26 | 2 | 4 |
-| eax.original-is-0.calls | 25 | 2 | 0 |
+| memory.calls.float | 26 | 3 | 4 |
+| eax.original-is-0.calls | 25 | 3 | 0 |
 | no-clean-state.no-calls | 18 | 0 | 0 |
-| st0.calls.float | 13 | 1 | 0 |
-| eax.other-value.calls.float | 10 | 1 | 0 |
-| eax.ours-is-0.calls.float | 10 | 1 | 0 |
-| memory.no-calls | 10 | 0 | 0 |
-| call-args.calls.float | 8 | 0 | 0 |
-| eax.other-value.no-calls | 5 | 0 | 0 |
+| st0.calls.float | 13 | 3 | 0 |
+| eax.other-value.calls.float | 10 | 3 | 0 |
+| call-args.calls.float | 8 | 2 | 0 |
+| eax.ours-is-0.calls.float | 8 | 2 | 2 |
+| memory.no-calls | 8 | 2 | 2 |
 | no-clean-state.calls.float | 4 | 0 | 0 |
-| fault.ours-only.no-calls | 4 | 0 | 0 |
-| st0.no-calls.float | 4 | 0 | 0 |
+| st0.no-calls.float | 4 | 1 | 0 |
 | call-count.no-calls | 3 | 0 | 0 |
 | eax.original-is-0.calls.float | 3 | 0 | 0 |
 | call-count.calls.float | 3 | 0 | 0 |
+| fault.ours-only.no-calls | 3 | 0 | 1 |
+| eax.other-value.no-calls | 3 | 0 | 2 |
 | esp.calls.float | 2 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 2 | 0 | 0 |
 | callee-saved-register.esi.other-value.calls.signature-has-no-way-out | 2 | 0 | 0 |
@@ -52,13 +52,13 @@ Written by tools/pnx_rules.py at 2027-01-01T16:52:35. Do not edit.
 | callee-saved-register.esi.other-value.calls | 1 | 0 | 0 |
 | callee-saved-register.edi.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
 
-Rules that made gold: 34, in notes/rules. Every try: notes/rules.tsv.
+Rules that made gold: 39, in notes/rules. Every try: notes/rules.tsv.
 
 ## Groups no change inside a function can fix
 
 The function has no parameter to hand the register back, or the test found no clean input. The converter has to change. Report the numbers, do not work on them.
 
-- no-clean-state.calls: 164 units, for example 101a07d0, 102dc580, 1019c5b0, 10216460
+- no-clean-state.calls: 163 units, for example 101a07d0, 102dc580, 1019c5b0, 10216460
 - eax.ours-is-0.calls.signature-has-no-way-out: 36 units, for example 1006cc60, 1006cc70, 1006cc80, 10200150
 - no-clean-state.no-calls: 18 units, for example 10316dae, 1031e14e, 1031e531, 1031e512
 - no-clean-state.calls.float: 4 units, for example 100172d0, 100d04c0, 10181ba0, 102e232a
@@ -413,5 +413,158 @@ def fix(unit, ref, shim, ev):
     if cm.group('eax').strip() not in ('(uintptr_t)0u', '(uintptr_t)0', '0u', '0'):
         return None
     if cm.group('ecx').strip() not in ('(uintptr_t)0u', '(uintp
+```
+
+### eax.original-is-0.calls, 25 units
+
+for example 1024b7e0, 10152920, 101cc330, 1015d820, 10152a60, 10223360
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not isinstance(ev, dict) or ev.get("reg") != "eax":
+        return None
+    if not ref or not re.search(r"\b(cow_fastcall|cow_thiscall|cow_cdecl|cow_bridge_\w+|cow_call\w*)\s*\(", ref):
+        return None
+    if not re.search(r"\breturn\s+(?:g->eax|result)\s*;", ref):
+        return None
+
+    start = unit.find("{")
+    end = unit.rfind("}")
+    if start < 0 or end <= start:
+        return None
+    body = unit[start + 1:end]
+    orig_body = body
+
+    # 1) XI_CALL / XI_CALL_AT: void bridge, callee eax is left in *out_eax.
+    #    `lhs = XI_CALL...;`  ->  `XI_CALL...; lhs = (uint32_t)(*out_eax);`
+    #    `*out_eax = XI_CALL...;` -> `XI_CALL...;`  (*out_eax already updated)
+    def xi_repl(m):
+        lhs = m.group("lhs").strip()
+        call = m.group("call").strip()
+        if lhs == "*out_eax":
+            return call + ";"
+        return call + ";\n    " + lhs + " = (uint32_t)(*out_eax);"
+
+    body, n_xi = re.subn(
+        r"(?P<lhs>[A-Za-z_]\w*|\*out_eax)\s*=\s*(?P<call>XI_CALL(?:_AT)?\s*\([^;]*?\))\s*;",
+        xi_repl, body, flags=re.S)
+    if n_xi and "out_eax" in body:
+        # A tail call's result is the callee eax, not the entry eax.
+        body = re.sub(r"\breturn\s+(?:in_eax|eax)\s*;", "return 0u;", body, count=1)
+        # If the XI_CALL result was stored in a local, return that local
+        # when the original returned the entry eax.
+        if body != orig_body:
+            return unit[:start 
+```
+
+### st0.calls.float, 13 units
+
+for example 100154f0, 10027660, 1031ae91, 10184c80, 103138f0, 10089e40
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+    if "pnx_callee_st" not in unit or "pnx_callee_top" not in unit:
+        return None
+    # Only apply when the reference shows a bridge/call through the
+    # guest FPU state and the unit makes a callee call with a local
+    # callee stack.
+    if not re.search(r'\bcow_bridge\b', ref):
+        return None
+
+    lines = unit.splitlines(True)
+    out = []
+    changed = False
+    # Only rewrite inside a function body that uses XI_ENTER, where
+    # the caller stack pnx_st / pnx_top is in scope.
+    in_body = False
+    brace_depth = 0
+
+    for ln in lines:
+        stripped = ln.strip()
+        if not stripped.startswith("#") and re.search(
+            r'^[A-Za-z_][\w\s\*]*\s+[A-Za-z_]\w*\s*\([^;]*\)\s*\{?\s*$', stripped
+        ) and "(" in ln and ")" in ln and not stripped.endswith(";"):
+            in_body = True
+            brace_depth = ln.count("{") - ln.count("}")
+            out.append(ln)
+            continue
+        if in_body:
+            brace_depth += ln.count("{") - ln.count("}")
+            if brace_depth <= 0:
+                in_body = False
+
+        if in_body and "pnx_callee_st" in ln and "pnx_callee_top" in ln:
+            new = ln.replace("pnx_callee_st", "pnx_st")
+            new = new.replace("&pnx_callee_top", "pnx_top")
+            if new != ln:
+                changed = True
+                out.append(new)
+                continue
+        out.append(
+```
+
+### eax.other-value.calls.float, 10 units
+
+for example 10070780, 1006fa30, 10122250, 10122270, 10027620, 1006f730
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+    # Only the dropped-eax-after-call cause.
+    if not re.search(r'\(\s*[^;]*?\)\s*,\s*0u?\s*\)', unit):
+        return None
+    if not re.search(r'cow_(?:bridge|cdecl|thiscall|call)\w*\s*\(|return\s+\w+\s*;', ref):
+        return None
+
+    lines = unit.splitlines(True)
+    start = None
+    for i, ln in enumerate(lines):
+        if ln.rstrip().endswith('{') and not ln.lstrip().startswith('#') and '(' in ln:
+            start = i
+            break
+    if start is None:
+        return None
+    depth = 0
+    end = None
+    for i in range(start, len(lines)):
+        depth += lines[i].count('{') - lines[i].count('}')
+        if depth == 0:
+            end = i
+            break
+    if end is None:
+        return None
+
+    sig = lines[start]
+    has_out_eax = bool(re.search(r'\*\s*out_eax\b', sig))
+
+    def eax_channel(call):
+        m = re.search(r'&\s*(pnx_callee_eax)\b', call)
+        if m:
+            return m.group(1)
+        if re.search(r'\bout_eax\b', call):
+            return 'out_eax'
+        return None
+
+    out = []
+    changed = False
+    for ln in lines[start + 1:end]:
+        m = re.match(r'^(\s*)(?:([A-Za-z_]\w*|\*out_eax)\s*=\s*)?\(\s*(.+?)\s*,\s*0u?\s*\)\s*;\s*$', ln.rstrip('\n'))
+        if not m or '(' not in m.group(3):
+            out.append(ln)
+            continue
+        indent, lhs, call = m.group(1), m.group(2), m.group(3).strip()
+        if not call.
 ```
 

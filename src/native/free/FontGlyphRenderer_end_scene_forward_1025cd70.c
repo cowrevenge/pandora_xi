@@ -21,7 +21,8 @@ uint32_t FontGlyphRenderer_end_scene_forward(struct o_1025cd70_0 *self, uint32_t
     *out_edx = in_edx;
     t1 = self->f_4->f_0;
     t2 = (uintptr_t)self->f_4;
-    t3 = XI_CALL_AT(0, (uintptr_t)t1->a_8[0].f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
+    XI_CALL_AT(0, (uintptr_t)t1->a_8[0].f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
+    t3 = (uint32_t)(*out_eax);
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;

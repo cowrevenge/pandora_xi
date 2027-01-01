@@ -7,7 +7,7 @@ void sqshQuadMeshCalcVertexIndices_logic_small_ac(struct o_102bc800_0 *param_1, 
     *out_eax = (uintptr_t)param_1;
     *out_edx = (uintptr_t)param_2;
     *out_edx = (uintptr_t)param_2;
-    *param_2 = param_1->f_0[(int32_t)((int32_t)(*(uint32_t *)&g_103c7b70[(int32_t)(param_1->f_4 * 4)]))];
+    *param_2 = param_1->f_0[(int32_t)((int32_t)(*(uint32_t *)&g_103c7b70[(int32_t)((char)param_1->f_4 * 4)]))];
     return;
 }
 

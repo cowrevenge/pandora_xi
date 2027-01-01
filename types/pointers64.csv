@@ -13608,7 +13608,6 @@ parameter,10156390 TargetMenuSubF_format_plural_text,in_esi,uintptr_t,1,passed o
 parameter,101564b0 TargetMenuSubF_get_second_form_raw,arg1,uintptr_t,1,passed on or copied as one
 parameter,101564b0 TargetMenuSubF_get_second_form_raw,arg3,uintptr_t,1,passed on or copied as one
 parameter,101564f0 TargetMenuSubF_get_first_form_expanded,arg1,uintptr_t,1,passed on or copied as one
-parameter,10156600 XiString_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101566e0 item_name_strip_suit_or_pair_prefix,arg2,uintptr_t,1,passed on or copied as one
 parameter,10156760 item_name_has_suit_or_pair_prefix,arg1,uintptr_t,1,passed on or copied as one
 parameter,101567a0 XiString_ctor_PCci,count,uintptr_t,1,passed on or copied as one
@@ -18863,7 +18862,6 @@ parameter,101ec010 BlueMagicSetListMenu_do_OpenDrawMenu,in_esi,uintptr_t,1,passe
 parameter,101ec070 menu_cmbhwin_fn_101ec070,in_eax,uint32_t,1,used as an address
 parameter,101ec070 menu_cmbhwin_fn_101ec070,param_1,uint32_t,1,used as an address
 parameter,101ec0b0 menu_mp_invntSubA_OnKey,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101ec110 BlueMagicSetListMenuSubA_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101ec140 BlueMagicSetListMenuSubA_OnInitialUpdatePrimitive,in_ebp,uint32_t,1,passed on or copied as one
 parameter,101ec140 BlueMagicSetListMenuSubA_OnInitialUpdatePrimitive,in_ebx,uint32_t,1,passed on or copied as one
 parameter,101ec140 BlueMagicSetListMenuSubA_OnInitialUpdatePrimitive,in_edi,uint32_t,1,passed on or copied as one
