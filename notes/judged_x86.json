@@ -12662,16 +12662,15 @@
   "ts": "2026-12-26T10:37:49+0900"
  },
  "10024220": {
-  "blocks": "82/82",
-  "by": "pnx_ai",
-  "cfp": "f4c7136b3c924200",
-  "clean": 100,
-  "fp": "28b6f3276f3f0cc4",
-  "src": "native-x86",
   "tier": "gold",
-  "ts": "2027-01-01T15:14:33+0900",
-  "verified": true,
-  "why": ""
+  "why": "",
+  "blocks": "82/82",
+  "clean": 100,
+  "src": "native-x86",
+  "fp": "28b6f3276f3f0cc4",
+  "cfp": "8e1f23c7e64f04c1",
+  "ts": "2027-01-01T20:07:33+0900",
+  "verified": true
  },
  "10024330": {
   "tier": "gold",
@@ -18192,16 +18191,15 @@
   "verified": true
  },
  "10033580": {
-  "blocks": "49/49",
-  "by": "pnx_ai",
-  "cfp": "bf275be8cf6bb9b7",
-  "clean": 100,
-  "fp": "2d68c85f38f6f76c",
-  "src": "native-x86",
   "tier": "gold",
-  "ts": "2027-01-01T15:14:29+0900",
-  "verified": true,
-  "why": ""
+  "why": "",
+  "blocks": "49/49",
+  "clean": 100,
+  "src": "native-x86",
+  "fp": "2d68c85f38f6f76c",
+  "cfp": "d695f7236e7964b0",
+  "ts": "2027-01-01T20:07:28+0900",
+  "verified": true
  },
  "10033630": {
   "tier": "gold",
@@ -121761,16 +121759,15 @@
   "ts": "2026-12-24T08:40:29+0900"
  },
  "1026a1c0": {
-  "blocks": "16/16",
-  "by": "pnx_ai",
-  "cfp": "2223844410b7a482",
-  "clean": 100,
-  "fp": "c7c99d945880f0e4",
-  "src": "native-x86",
   "tier": "gold",
-  "ts": "2027-01-01T14:47:16+0900",
-  "verified": true,
-  "why": ""
+  "why": "",
+  "blocks": "16/16",
+  "clean": 100,
+  "src": "native-x86",
+  "fp": "c7c99d945880f0e4",
+  "cfp": "96dbaab6f00e3a2d",
+  "ts": "2027-01-01T20:07:33+0900",
+  "verified": true
  },
  "1026a2a0": {
   "tier": "fail",
@@ -160597,8 +160594,8 @@
   "clean": 100,
   "src": "native-x86",
   "fp": "b8171859cea3e7b0",
-  "cfp": "2fa640903e953dba",
-  "ts": "2027-01-01T14:41:22+0900",
+  "cfp": "4b71bb8b97df88fa",
+  "ts": "2027-01-01T20:07:26+0900",
   "verified": true
  },
  "1019e880": {
@@ -195542,16 +195539,15 @@
   "verified": true
  },
  "1026a190": {
-  "blocks": "16/16",
-  "by": "pnx_ai",
-  "cfp": "455bd52ce80b01b4",
-  "clean": 100,
-  "fp": "fd7b5b34579530b2",
-  "src": "native-x86",
   "tier": "gold",
-  "ts": "2027-01-01T14:47:16+0900",
-  "verified": true,
-  "why": ""
+  "why": "",
+  "blocks": "16/16",
+  "clean": 100,
+  "src": "native-x86",
+  "fp": "fd7b5b34579530b2",
+  "cfp": "0f279906dd898b88",
+  "ts": "2027-01-01T20:07:31+0900",
+  "verified": true
  },
  "1026a210": {
   "tier": "gold",
