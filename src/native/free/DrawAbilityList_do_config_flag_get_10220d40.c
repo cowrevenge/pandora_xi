@@ -11,7 +11,7 @@ void DrawAbilityList_do_config_flag_get(uintptr_t param_1, uintptr_t param_2, ui
     cVar1 = (KaMenuBuff_fn_10193890(2, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     if ((cVar1 == '\0') && (param_2 != 0xffff))
     {
-        if (999 < (uint32_t)param_2)
+        if (999 < (int32_t)param_2)
         {
             *out_eax = (uintptr_t)Menu_GetTableEntry(6, (uint32_t)param_2 + (-1000));
             return;

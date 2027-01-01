@@ -15,6 +15,7 @@ void FsLanguageConfigMenu_FsLanguageConfigMenu_deleting_dtor(struct o_100a5730_0
         *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
     }
     *out_eax = (uintptr_t)param_1;
+    *out_esi = (uintptr_t)in_esi;
     return;
 }
 

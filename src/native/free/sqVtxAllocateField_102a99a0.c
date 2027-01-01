@@ -27,8 +27,8 @@ void sqVtxAllocateField(struct o_102a99a0_0 *param_1, uintptr_t param_2, uintptr
         param_1->a_54[(int32_t)((uint32_t)param_2)] = uVar1;
         return;
     }
-    *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-    *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103be8e8), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103be8e8));
+    *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103be750), 346u);
+    *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103be8e8), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103be8e8), in_edi);
     return;
 }
 
