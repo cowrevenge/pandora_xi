@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T10:10:23",
+ "at": "2027-01-01T10:20:33",
  "boxed": 8533,
  "gold_boxed": 1279,
- "gold_true64": 10358,
+ "gold_true64": 10365,
  "judged": 21373,
  "must_become_pointers": {
   "field": 374,
@@ -32,7 +32,7 @@
  },
  "total": 21505,
  "true64": 12753,
- "trusted_true64": 10182,
+ "trusted_true64": 10189,
  "units": 21286,
  "waiting_for_judge": 66
 }
