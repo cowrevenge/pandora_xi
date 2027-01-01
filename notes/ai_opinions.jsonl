@@ -26535,3 +26535,16 @@
 {"e": "10068890", "model": "nano", "says": "fix", "ts": "2027-01-01T13:29:04", "why": "memory"}
 {"e": "10148b50", "model": "glimmer", "reason": "The shim passes `pnx_sp0_src` as the third argument to the macro, but the UNIT function signature has only three parameters, so the stack-pointer argument is misaligned and the callee is invoked with a null `out_edx` pointer, causing the fault at address 0.", "says": "nochange", "ts": "2027-01-01T13:30:58", "why": "fault"}
 {"e": "102f6809", "model": "nano", "reason": "D3DX_jpeg_mem_term returns void and provides no register result, so UNIT cannot reproduce REFERENCE's eax value inside the function body.", "says": "nochange", "ts": "2027-01-01T13:51:08", "why": "eax"}
+{"e": "10001e00", "model": "nano", "reason": "UNIT already passes the same seven arguments as REFERENCE, and the fault and stack-pointer difference cannot be corrected inside this body.", "says": "nochange", "ts": "2027-01-01T15:23:59", "why": "fault"}
+{"e": "10181560", "model": "nano", "says": "fix", "ts": "2027-01-01T15:29:28", "why": "fault"}
+{"e": "10181560", "model": "glimmer", "reason": "The 32-bit truncation of the `ecx + 0x34330` adjustment cannot be fixed inside the body because `*out_ecx` is a 64-bit `uintptr_t` and the shim copies it back without 32-bit truncation, so the callee still receives the untruncated value.", "says": "nochange", "ts": "2027-01-01T15:31:40", "why": "fault"}
+{"e": "101a0a20", "model": "nano", "reason": "SHIM does not copy out_ecx back to g->ecx, so the required register load cannot be observed or reproduced by a body-only fix.", "says": "nochange", "ts": "2027-01-01T15:39:59", "why": "fault"}
+{"e": "1014a500", "model": "nano", "says": "fix", "ts": "2027-01-01T15:45:34", "why": "fault"}
+{"e": "1014a500", "model": "nano", "says": "fix", "ts": "2027-01-01T15:46:43", "why": "fault"}
+{"e": "1014a500", "model": "glimmer", "reason": "The first call passes an uninitialized `esi` and a wrong second argument to `CTkMenuResource_get_entry`, and the shim does not supply the incoming `esi` value needed to fix it.", "says": "nochange", "ts": "2027-01-01T15:48:35", "why": "fault"}
+{"e": "101c4ad0", "model": "glimmer", "reason": "The shim does not provide the dereferenced ecx field by name and UNIT's header exposes no named field for the offset-4 pointer, so the required 64-bit field access cannot be expressed without a raw byte offset.", "says": "nochange", "ts": "2027-01-01T15:51:22", "why": "fault"}
+{"e": "100382c0", "model": "nano", "says": "fix", "ts": "2027-01-01T15:56:40", "why": "fpu control word"}
+{"e": "100fc540", "model": "nano", "says": "fix", "ts": "2027-01-01T15:56:59", "why": "memory"}
+{"e": "10262470", "model": "nano", "says": "fix", "ts": "2027-01-01T15:57:10", "why": "memory"}
+{"e": "100fc540", "model": "nano", "says": "fix", "ts": "2027-01-01T15:59:12", "why": "memory"}
+{"e": "10262470", "model": "nano", "reason": "wide_string_length returns void and exposes no result register, so the function body cannot obtain the length that REFERENCE reads from eax.", "says": "nochange", "ts": "2027-01-01T15:59:21", "why": "memory"}

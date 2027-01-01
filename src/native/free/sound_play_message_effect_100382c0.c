@@ -25,7 +25,7 @@ uintptr_t sound_play_message_effect(struct o_100382c0_0 *arg1, uintptr_t arg3, u
     uintptr_t pnx_callee_edx = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    double d1;
+    float d1;
     uint32_t eax;
     uintptr_t t2;
     if (g_1046393c == 0)
@@ -47,8 +47,8 @@ uintptr_t sound_play_message_effect(struct o_100382c0_0 *arg1, uintptr_t arg3, u
     l_14 = arg3;
     l_18 = (uintptr_t)(&l_10);
     l_1c = (uintptr_t)arg1;
-    d1 = (double)(float)(double)(int32_t)arg_0x8;
-    l_10 = (float)d1;
+    d1 = (float)(int32_t)arg_0x8;
+    l_10 = d1;
     l_c = 0u;
     l_8 = 0u;
     t2 = (XI_AT(-32) MusicFont_QueueSoundCmdIfChannelsBelowLimit(arg1, &l_10, arg3, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx));

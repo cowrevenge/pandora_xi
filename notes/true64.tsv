@@ -583,7 +583,7 @@ entry	state	tier	needs	file
 100235c0	true64	gold	-	free/ApplyWeightedBoneMatrix_100235c0.c
 10023620	true64	gold	-	free/cloth_skin_apply_inner_step_10023620.c
 10023ff0	true64	gold	-	free/Skel_get_vertex_remap_10023ff0.c
-10024220	true64	fail	-	free/SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b_10024220.c
+10024220	true64	gold	-	free/SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b_10024220.c
 10024330	true64	gold	-	free/SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_a_10024330.c
 100243c0	true64	gold	-	free/SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_100243c0.c
 10024900	true64	hang	-	free/cloth_skin_apply_step_sceVu0Normalize_10024900.c
@@ -890,7 +890,7 @@ entry	state	tier	needs	file
 10032fe0	true64	gold	-	free/BoneShadow_FromQuat_10032fe0.c
 10033420	true64	gold	-	free/KzFQuat_SetQuatFromVector_Rad_10033420.c
 10033490	true64	gold	-	free/KzFQuat_RotVector_10033490.c
-10033580	true64	fail	-	free/KzFQuat_do_sceVu0InnerProduct_10033580.c
+10033580	true64	gold	-	free/KzFQuat_do_sceVu0InnerProduct_10033580.c
 10033610	true64	gold	-	free/static_init_MathVector_ReturnThis_stub_f_10033610.c
 10033620	true64	gold	-	free/MathVector_ReturnThis_on_static_object_g_10033620.c
 10033630	true64	gold	-	free/call_atexit_stub_10033630.c
@@ -1405,7 +1405,7 @@ entry	state	tier	needs	file
 10056360	true64	gold	-	YmPointLightProgElem/YmPointLightProgElem_YmPointLightProgElem_IsElemKind_10056360.c
 10056370	true64	gold	-	YmPointLightProgElem/YmPointLightProgElem_YmPointLightProgElem_deleting_dtor_10056370.c
 100563e0	true64	gold	-	free/YmPointLightProgElem_GetCameraDistance_100563e0.c
-10056850	true64	fail	-	free/CMoRingProgElem_float_math_routine_10056850.c
+10056850	true64	gold	-	free/CMoRingProgElem_float_math_routine_10056850.c
 10056930	true64	gold	-	free/CMoRingProgElem_return_constant_indirect_10056930.c
 10056940	true64	gold	-	free/CMoPathDriveActorTask_GetRuntimeClass_10056940.c
 10056950	true64	gold	-	free/CMoPathDriveActorTask_return_constant_indirect_10056950.c
@@ -5320,7 +5320,7 @@ entry	state	tier	needs	file
 1013aab0	true64	gold	-	menu_iteminfo/menu_iteminfo_fn_1013aab0_1013aab0.c
 1013aac0	true64	gold	-	menu_iteminfo/menu_iteminfo_fn_1013aac0_1013aac0.c
 1013ab50	true64	gold	-	menu_itemyinf/menu_itemyinf_fn_1013ab50_1013ab50.c
-1013ab60	true64	fail	-	menu_itemyinf/menu_itemyinf_fn_1013ab60_1013ab60.c
+1013ab60	true64	gold	-	menu_itemyinf/menu_itemyinf_fn_1013ab60_1013ab60.c
 1013ab80	true64	gold	-	free/menu_itemyinf_dtor_1013ab80.c
 1013ab90	true64	gold	-	menu_itemyinf/menu_itemyinf_fn_1013ab90_1013ab90.c
 1013ac20	true64	gold	-	free/menu_itemyinf_close_1013ac20.c
@@ -5778,7 +5778,7 @@ entry	state	tier	needs	file
 10152bc0	true64	gold	-	free/rect_clear_on_static_object_p_10152bc0.c
 10152bd0	true64	gold	-	free/atexit_with_fs_free_owned_pointer_thunk_on_static_object_p_10152bd0.c
 10152be0	true64	fail	-	free/fs_free_owned_pointer_thunk_on_static_object_p_10152be0.c
-10152bf0	true64	fail	-	free/static_init_rect_clear_stub_p_10152bf0.c
+10152bf0	true64	gold	-	free/static_init_rect_clear_stub_p_10152bf0.c
 10152c00	true64	gold	-	free/rect_clear_on_static_object_q_10152c00.c
 10152c10	true64	gold	-	free/atexit_with_fs_free_owned_pointer_thunk_on_static_object_q_10152c10.c
 10152c20	true64	fail	-	free/fs_free_owned_pointer_thunk_on_static_object_q_10152c20.c
@@ -7023,7 +7023,7 @@ entry	state	tier	needs	file
 101a09b0	true64	gold	-	free/FsFileThreadSync_mainAwake_101a09b0.c
 101a09d0	true64	fail	-	free/FsErrorQueue_hasError_101a09d0.c
 101a0a00	true64	gold	-	free/FsFileThreadSync_threadSemaWait_101a0a00.c
-101a0a20	true64	gold	-	free/FsFileThreadSync_threadSemaSignal_101a0a20.c
+101a0a20	true64	fail	-	free/FsFileThreadSync_threadSemaSignal_101a0a20.c
 101a0a40	true64	gold	-	free/FsFileThreadSync_end_101a0a40.c
 101a0a60	true64	gold	-	free/FsErrorQueue_ctor_101a0a60.c
 101a0b30	true64	gold	-	FsFepPalette/FsFepPalette_fn_101a0b30_101a0b30.c
@@ -7291,7 +7291,7 @@ entry	state	tier	needs	file
 101aec20	true64	gold	-	free/FsSkb_isKatakana_101aec20.c
 101af0c0	true64	gold	-	free/FsSkb_logic_small_101af0c0.c
 101af0f0	true64	gold	-	free/FsSkb_OnDestroyPrimitive_101af0f0.c
-101af500	true64	gold	-	free/FsSkb_OnRecvRequest_101af500.c
+101af500	true64	weak	-	free/FsSkb_OnRecvRequest_101af500.c
 101af580	true64	gold	-	free/FsSkb__GetKeyboardType_101af580.c
 101af630	true64	gold	-	free/FsSkb__GetCurrentKeyTableData_101af630.c
 101afb40	true64	gold	-	free/FsSkb__GetCurrentKeyTableData_wrapper_shared_step_101afb40.c
@@ -9592,7 +9592,7 @@ entry	state	tier	needs	file
 10257b40	true64	gold	-	free/file_buffer_release_data_10257b40.c
 10257b80	true64	gold	-	free/DmsgText_Clear_10257b80.c
 10257b90	true64	gold	-	free/DmsgText_return_constant_indirect_10257b90.c
-10257bc0	true64	fail	-	free/DmsgText_BindSource_10257bc0.c
+10257bc0	true64	gold	-	free/DmsgText_BindSource_10257bc0.c
 10257bf0	true64	gold	-	free/DmsgText_BindDataAndMark_10257bf0.c
 10257c70	true64	gold	-	free/DmsgText_read_members_indirect_a_10257c70.c
 10257c80	true64	gold	-	free/file_read_whole_now_read_members_helper_10257c80.c
@@ -10233,8 +10233,8 @@ entry	state	tier	needs	file
 1026a140	true64	gold	-	free/CMediaType_dtor_1026a140.c
 1026a150	true64	gold	-	free/CMediaType_ctor_1026a150.c
 1026a160	true64	gold	-	free/CMediaType_ctor_from_major_type_1026a160.c
-1026a190	true64	fail	-	free/CMediaType_ctor_copy_from_am_type_1026a190.c
-1026a1c0	true64	fail	-	free/CMediaType_ctor_copy_1026a1c0.c
+1026a190	true64	gold	-	free/CMediaType_ctor_copy_from_am_type_1026a190.c
+1026a1c0	true64	gold	-	free/CMediaType_ctor_copy_1026a1c0.c
 1026a1f0	true64	gold	-	free/CMediaType_assign_am_type_1026a1f0.c
 1026a210	true64	gold	-	free/CMediaType_assign_1026a210.c
 1026a230	true64	silver	-	free/CMediaType_operator_eq_1026a230.c
@@ -10608,7 +10608,7 @@ entry	state	tier	needs	file
 102806d0	true64	fail	-	free/SqMatrix4_ScaleAxes_102806d0.c
 10280710	true64	gold	-	free/SqMatrixConnect_SetIdentity_wrapper_10280710.c
 10280740	true64	gold	-	free/SqMatrixConnect_do_M4fRotateInOrder_10280740.c
-10280c60	true64	fail	-	free/SqMatrix4_float_math_routine_10280c60.c
+10280c60	true64	gold	-	free/SqMatrix4_float_math_routine_10280c60.c
 10280d30	true64	gold	-	free/M4fPrint_10280d30.c
 10281520	true64	gold	-	free/reset_g_sqgxRenderStateDirty_used_by_StAvatarRender_10281520.c
 10281830	true64	hang	-	free/sqgxCeilLog2_10281830.c
@@ -12451,7 +12451,7 @@ entry	state	tier	needs	file
 10327628	true64	fail	-	free/CBaseRenderer_Pause_eh_handler_10327628.c
 10327640	true64	gold	-	free/CBaseRenderer_Run_eh_unwind_10327640.c
 10327648	true64	fail	-	free/CBaseRenderer_Run_eh_handler_10327648.c
-10327660	true64	fail	-	free/CBaseRenderer_GetPin_eh_unwind_0_10327660.c
+10327660	true64	gold	-	free/CBaseRenderer_GetPin_eh_unwind_0_10327660.c
 10327668	true64	fail	-	free/CBaseRenderer_GetPin_eh_unwind_1_10327668.c
 10327673	true64	fail	-	free/CBaseRenderer_GetPin_eh_handler_10327673.c
 10327680	true64	gold	-	free/CBaseRenderer_GetCurrentSample_eh_unwind_10327680.c
@@ -12459,12 +12459,12 @@ entry	state	tier	needs	file
 103276a0	true64	gold	-	free/CBaseRenderer_PrepareReceive_eh_unwind_0_103276a0.c
 103276a8	true64	gold	-	free/CBaseRenderer_PrepareReceive_eh_unwind_1_103276a8.c
 103276b0	true64	fail	-	free/CBaseRenderer_PrepareReceive_eh_handler_103276b0.c
-103276c0	true64	fail	-	free/CBaseRenderer_Receive_eh_unwind_0_103276c0.c
+103276c0	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_0_103276c0.c
 103276c8	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_1_103276c8.c
 103276d0	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_2_103276d0.c
 103276d8	true64	gold	-	free/CBaseRenderer_Receive_eh_unwind_3_103276d8.c
 103276e0	true64	fail	-	free/CBaseRenderer_Receive_eh_handler_103276e0.c
-103276f0	true64	fail	-	free/CBaseRenderer_ClearPendingSample_eh_unwind_103276f0.c
+103276f0	true64	gold	-	free/CBaseRenderer_ClearPendingSample_eh_unwind_103276f0.c
 103276f8	true64	fail	-	free/CBaseRenderer_ClearPendingSample_eh_handler_103276f8.c
 10327710	true64	gold	-	free/CBaseRenderer_TimerCallback_eh_unwind_10327710.c
 10327718	true64	fail	-	free/CBaseRenderer_TimerCallback_eh_handler_10327718.c

@@ -62,7 +62,8 @@ uintptr_t KzFQuat_do_sceVu0InnerProduct(void *self, struct o_10033580_1 *arg1, s
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
-    arg_0xc = (float)((float)d4);
+    float arg_0xc_f;
+    arg_0xc_f = (float)(d4);
     l_24 = (uintptr_t)t1;
     l_28 = (uintptr_t)arg2;
     l_2c = (uintptr_t)(&l_10);
@@ -71,7 +72,7 @@ uintptr_t KzFQuat_do_sceVu0InnerProduct(void *self, struct o_10033580_1 *arg1, s
     t5 = (uint32_t)(*out_edx);
     d6 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_8) * ((double)t1->f_c)) + xi_fr(pnx_fcw, ((double)t1->f_8) * ((double)arg2->f_c))) + ((double)l_8)));
     l_8 = (float)((float)d6);
-    d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)t1->f_c) * ((double)arg2->f_c)) - ((double)((uint32_t)arg_0xc)));
+    d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)t1->f_c) * ((double)arg2->f_c)) - ((double)arg_0xc_f));
     d8 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)t1->f_c) * ((double)arg2->f_0)) + xi_fr(pnx_fcw, ((double)t1->f_0) * ((double)arg2->f_c))) + ((double)l_10));
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_4) * ((double)t1->f_c)) + xi_fr(pnx_fcw, ((double)t1->f_4) * ((double)arg2->f_c))) + ((double)l_c));
     arg1->f_c = (float)((float)d7);

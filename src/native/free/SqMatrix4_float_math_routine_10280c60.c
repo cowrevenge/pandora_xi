@@ -43,9 +43,10 @@ uintptr_t SqMatrix4_float_math_routine(uintptr_t arg_0x4, float arg_0x8, float a
     d9 = xi_fr(pnx_fcw, d4 * ((double)arg_0x10));
     t1->f_4 = (float)((float)d8);
     d10 = xi_fr(pnx_fcw, d6 * ((double)arg_0x10));
-    arg_0x4 = (float)((float)d10);
+    float arg_0x4_f;
+    arg_0x4_f = (float)(d10);
     d11 = (double)((float)xi_fr(pnx_fcw, d4 * ((double)arg_0xc)));
-    d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * ((double)arg_0xc)) + ((double)((uint32_t)arg_0x4)));
+    d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * ((double)arg_0xc)) + ((double)arg_0x4_f));
     t1->f_8 = (float)((float)d12);
     t1->f_10 = (float)((float)xi_fr(pnx_fcw, d9 + d7));
     d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0xc) * xi_fr(pnx_fcw, ((double)arg_0x14) * ((double)arg_0xc))) + d2);
@@ -55,7 +56,7 @@ uintptr_t SqMatrix4_float_math_routine(uintptr_t arg_0x4, float arg_0x8, float a
     d16 = xi_fr(pnx_fcw, d15 - xi_fr(pnx_fcw, d4 * ((double)arg_0x8)));
     d17 = xi_fr(pnx_fcw, d4 * ((double)arg_0x8));
     t1->f_18 = (float)((float)d16);
-    d18 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) - d11);
+    d18 = xi_fr(pnx_fcw, ((double)arg_0x4_f) - d11);
     t1->f_20 = (float)((float)d18);
     t1->f_24 = (float)((float)xi_fr(pnx_fcw, d17 + d15));
     d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x14) * ((double)arg_0x10)) * ((double)arg_0x10)) + d2);

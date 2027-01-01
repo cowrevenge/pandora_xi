@@ -80,13 +80,14 @@ void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b(struct o_1001e6d0_1
     sceVu0InnerProduct(&l_18, &l_18, pnx_st, pnx_top, 0u);
     t4 = (*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
-    arg_0x8 = (float)((float)d5);
+    float arg_0x8_f;
+    arg_0x8_f = (float)(d5);
     l_44 = (uintptr_t)(&l_c);
     l_48 = (uintptr_t)(&l_c);
     *out_eax = (uintptr_t)(&l_c);
     t6 = sceVu0InnerProduct(&l_c, &l_c, pnx_st, pnx_top, 0u);
     d7 = xi_fpop(pnx_st, pnx_top);
-    d8 = (double)((uint32_t)arg_0x8);
+    d8 = ((double)arg_0x8_f);
     if ((xi_fsw(d8, d7, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
         x0 = d7;
@@ -103,7 +104,7 @@ void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b(struct o_1001e6d0_1
     arg5->f_4 = (float)((float)d12);
     d13 = xi_fr(pnx_fcw, d9 + ((double)esi->f_8));
     arg5->f_8 = (float)((float)d13);
-    d14 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x8)) * ((double)g_10329a08));
+    d14 = xi_fr(pnx_fcw, ((double)arg_0x8_f) * ((double)g_10329a08));
     *arg6 = (float)((float)d14);
     return;
 L_100242d7:;
