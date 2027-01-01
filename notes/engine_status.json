@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T13:49:24",
+ "at": "2027-01-01T14:49:31",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -13,24 +13,24 @@
  },
  "cores": 16,
  "farm": {
-  "eta_hours": 0.2,
-  "provers": 6,
+  "eta_hours": 0.0,
+  "provers": 0,
   "status": {
-   "alive": 18,
-   "at": "2027-01-01T13:35:11",
+   "alive": 0,
+   "at": "2027-01-01T14:42:46",
    "gold": 11747,
-   "gold_hour": 1213,
+   "gold_hour": 233,
    "judged": 21373,
    "note": "",
    "paused": false,
    "pid": 36728,
-   "plan_left": 353,
-   "plan_started": 1798764593.0,
-   "plan_total": 6691,
-   "rows_hour": 1517,
+   "plan_left": 0,
+   "plan_started": 1798781867.0,
+   "plan_total": 1,
+   "rows_hour": 243,
    "set_aside": 0,
    "trusted": 11568,
-   "ts": 1798778111.6562715,
+   "ts": 1798782166.4298735,
    "workers": 20
   },
   "supervisor": "running"
@@ -39,13 +39,13 @@
  "git": {
   "ahead": 0,
   "branch": "main",
-  "changed": 11,
-  "head": "7889461c5 2027-01-01T12:58:06+09:00 checkpoint 12:58: true 64-bit gold 10371, boxed 1280 (not counted), judged 21373",
+  "changed": 10,
+  "head": "de391de32 2027-01-01T13:52:55+09:00 checkpoint 13:52: true 64-bit gold 10375, boxed 1280 (not counted), judged 21373",
   "last": {
-   "at": "2027-01-01T12:49:23",
+   "at": "2027-01-01T13:49:25",
    "committed": true,
-   "head": "7889461c5",
-   "message": "checkpoint 12:58: true 64-bit gold 10371, boxed 1280 (not counted), judged 21373",
+   "head": "de391de32",
+   "message": "checkpoint 13:52: true 64-bit gold 10375, boxed 1280 (not counted), judged 21373",
    "note": "",
    "pushed": true
   }
@@ -54,7 +54,7 @@
  "lane": {
   "running": true,
   "status": {
-   "at": "2027-01-01T13:49:22",
+   "at": "2027-01-01T14:49:31",
    "blocked": 0,
    "by_why": {
     "call args": {
@@ -75,7 +75,7 @@
     },
     "eax": {
      "gold": 299,
-     "tried": 5695
+     "tried": 5696
     },
     "edx": {
      "gold": 56,
@@ -115,7 +115,7 @@
     "gold": 796,
     "machinery": 107,
     "moved": 1,
-    "nochange": 19022,
+    "nochange": 19023,
     "nosource": 385,
     "rejected": 793,
     "sent": 7834,
@@ -128,17 +128,17 @@
    "judges_alive": 6,
    "pid": 40640,
    "ready": 0,
-   "repaired": 1279,
+   "repaired": 1281,
    "servers": [
     {
      "active": 0,
-     "calls": 210,
+     "calls": 212,
      "model": "nano",
      "name": "basalt1",
-     "secs": 15159.8,
+     "secs": 15177.4,
      "slots": 16,
      "tok_s": 295,
-     "tokens": 663118,
+     "tokens": 669351,
      "tune": "not enough work to measure",
      "up": true,
      "url": "http://127.0.0.1:8092"
@@ -157,7 +157,7 @@
      "url": "http://127.0.0.1:8091"
     }
    ],
-   "ts": 1798778962.044104,
+   "ts": 1798782571.1935332,
    "waiting": 0
   },
   "trial_judges": 6
@@ -168,20 +168,20 @@
  "row_scale": 2.0,
  "threads": 32,
  "time": {
-  "calls": 1573,
-  "cl": 8550.9,
-  "compiled": 5,
-  "control": 9645.1,
-  "link": 2512.5,
-  "lock": 10.4,
-  "rows": 1502,
-  "run": 21041.3,
-  "self": 1974.9,
-  "shared": 20306,
-  "split": 1573,
-  "syntax": 8852.5,
-  "total": 43959.6,
-  "trial": 5276.2
+  "calls": 204,
+  "cl": 799.7,
+  "compiled": 0,
+  "control": 1186.6,
+  "link": 164.7,
+  "lock": 0.2,
+  "rows": 178,
+  "run": 928.2,
+  "self": 260.6,
+  "shared": 2538,
+  "split": 204,
+  "syntax": 824.3,
+  "total": 3053.5,
+  "trial": 47.2
  },
- "ts": 1798778964.5765517
+ "ts": 1798782571.268057
 }

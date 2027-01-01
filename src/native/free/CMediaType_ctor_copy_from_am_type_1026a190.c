@@ -8,7 +8,7 @@ void CMediaType_ctor_copy_from_am_type(struct o_10262a10_4 *param_1, struct o_10
     XI_ENTER
     *out_eax = (uintptr_t)param_2;
     *out_esi = (uint32_t)(*out_ecx);
-    uint32_t iVar1;
+    int32_t iVar1;
     iVar1 = (XI_AT(-16) CopyMediaType((struct o_1026a6a0_0 *)param_1, (uintptr_t)param_2, 0u, (uint32_t)(*out_edx), out_eax, out_edx));
     if ((iVar1 < 0) && (param_3 != 0))
     {

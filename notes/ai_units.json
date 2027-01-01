@@ -12201,6 +12201,30 @@
   "ts": "2026-12-26T18:53:02",
   "was": "fault"
  },
+ "1026a190": {
+  "attempt": 1,
+  "file": "src/native/free/CMediaType_ctor_copy_from_am_type_1026a190.c",
+  "hsha": "6731490bc8d36f0a031c5ca5897dfa67bdefe55f",
+  "inc": {
+   "CopyMediaType_1026a6a0.h": "67eba5261cf61caadd71cb36150d4287a3e1f6d1"
+  },
+  "model": "rule:memory_calls_2e9bf7",
+  "sha": "fb8d2a55eb1034e9aa70756c3ede12468ed13579",
+  "ts": "2027-01-01T14:47:16",
+  "was": "memory"
+ },
+ "1026a1c0": {
+  "attempt": 1,
+  "file": "src/native/free/CMediaType_ctor_copy_1026a1c0.c",
+  "hsha": "6cb087e827713eba0fc08df7811ac66f512eefa5",
+  "inc": {
+   "CopyMediaType_1026a6a0.h": "67eba5261cf61caadd71cb36150d4287a3e1f6d1"
+  },
+  "model": "rule:memory_calls_2e9bf7",
+  "sha": "7e26a15de9fa24bc69491688f25fcd1e5a440a5d",
+  "ts": "2027-01-01T14:47:16",
+  "was": "memory"
+ },
  "1026a1f0": {
   "attempt": 1,
   "file": "src/native/free/CMediaType_assign_am_type_1026a1f0.c",

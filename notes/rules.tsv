@@ -1218,3 +1218,16 @@ at	rule	group	units	changed	tested	gold
 2027-01-01T13:34:31	fault_ours_only_calls_0f0a89	fault.ours-only.calls	150	0	0	0
 2027-01-01T13:34:57	fault_ours_only_calls_e2fa4d	fault.ours-only.calls	150	3	3	0
 2027-01-01T13:35:01	fault_ours_only_calls_744c16	fault.ours-only.calls	150	0	0	0
+2027-01-01T14:45:12	fault_ours_only_calls_7db458	fault.ours-only.calls	150	7	2	0
+2027-01-01T14:46:49	memory_calls_9d6fba	memory.calls	120	0	0	0
+2027-01-01T14:46:50	memory_calls_c86c69	memory.calls	120	0	0	0
+2027-01-01T14:47:16	memory_calls_2e9bf7	memory.calls	120	3	3	2
+2027-01-01T14:47:18	memory_calls_5cb2ec	memory.calls	118	15	0	0
+2027-01-01T14:47:35	memory_calls_2e9bf7	memory.calls	118	1	1	0
+2027-01-01T14:49:14	memory_calls_49a4b6	memory.calls	118	0	0	0
+2027-01-01T14:49:14	memory_calls_2e8496	memory.calls	118	0	0	0
+2027-01-01T14:49:15	memory_calls_c43cf7	memory.calls	118	0	0	0
+2027-01-01T14:49:15	memory_calls_fd40a2	memory.calls	118	0	0	0
+2027-01-01T14:50:57	memory_calls_42d689	memory.calls	118	0	0	0
+2027-01-01T14:51:28	memory_calls_4fc6d9	memory.calls	118	13	5	0
+2027-01-01T14:51:28	memory_calls_fe4f5e	memory.calls	118	0	0	0
