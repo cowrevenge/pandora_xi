@@ -16,7 +16,7 @@ void XiAtelMess_XiAtelMess_wraps_GetSingleton(uint32_t arg, uint32_t eax, uint32
     l_4 = arg;
     *out_eax = (uintptr_t)((XI_AT(-8) XiAtelMess_fn_1022bda0(out_eax, out_ecx, &pnx_callee_edx)), ((struct o_1007bb90_v29 *)(*out_eax)));
     *out_ecx = (uintptr_t)((struct o_1007bb90_v29 *)(*out_eax));
-    *out_eax = (XI_AT(-8) CastCallBack_do_GetCell(((struct o_1007bb90_v29 *)(*out_ecx)), 0u, 0u));
+    *out_eax = (XI_AT(-8) CastCallBack_do_GetCell(((struct o_10076ff0_v2238 *)(*out_ecx)), l_4, 0u));
 }
 
 #undef l_4

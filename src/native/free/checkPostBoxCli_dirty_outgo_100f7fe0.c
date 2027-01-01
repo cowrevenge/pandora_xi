@@ -4,7 +4,7 @@
 
 void checkPostBoxCli_dirty_outgo(struct o_100f7fe0_0 *param_1, uintptr_t in_edi, uintptr_t *out_eax, uintptr_t *out_esi)
 {
-    *out_esi = in_edi;
+    *out_esi = *out_esi;
     uint32_t uVar1;
     int32_t iVar2;
     uint32_t uVar3;

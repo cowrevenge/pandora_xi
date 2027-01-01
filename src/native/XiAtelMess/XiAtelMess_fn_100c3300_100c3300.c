@@ -64,7 +64,7 @@ uintptr_t XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uint32_t arg4, uintp
         edx = t6;
         esi = t1;
         t9 = g_10485f7a.f_0_2;
-        arg_0x8 = (uint32_t)((uint16_t)t9);
+        arg_0x8 = (arg_0x8 & 0xffff0000u) | (uint16_t)t9;
         eax = ((uint32_t)eax & 0xffff0000u) | t9;
         ebx = arg_0x8;
     }
@@ -94,7 +94,7 @@ uintptr_t XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uint32_t arg4, uintp
         ecx = t14;
         edx = t15;
         t19 = g_10485f7a.f_0_2;
-        arg_0x8 = (uint32_t)((uint16_t)t19);
+        arg_0x8 = (arg_0x8 & 0xffff0000u) | (uint16_t)t19;
         ecx = ((uint32_t)ecx & 0xffff0000u) | t19;
         edi = (uint32_t)arg_0x8;
     }

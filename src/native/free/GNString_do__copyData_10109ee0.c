@@ -37,6 +37,7 @@ void GNString_do__copyData(struct o_10109700_7 *self, struct o_10109e50_0 *arg1,
     t1 = (*out_edx);
     *out_eax = (uintptr_t)arg2;
     t2 = (XI_AT(-8) GNString_decode_copy(arg1, arg2, t1, out_edx));
+    *out_eax = t2;
     t3 = (*out_edx);
     *out_edx = t3;
     return;

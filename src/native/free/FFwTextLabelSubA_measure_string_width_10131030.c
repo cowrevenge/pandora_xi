@@ -68,14 +68,14 @@ L_10131050:;
     *out_edx = t4;
     t5 = ((uint32_t)font_char_advance(t2, (uintptr_t)(&l_8), t2, out_edx));
     t6 = (*out_edx);
-    if (arg_0x4 == ecx)
+    if ((uintptr_t)a_4 == ecx)
     {
         eax = t5;
         goto L_1013108f;
     }
     edx = t6;
     esi = ecx;
-    ecx = arg_0x4;
+    ecx = (uintptr_t)a_4;
     if (((int32_t)((uint32_t)ecx - (uint32_t)esi)) > 2)
     {
         eax = (uint32_t)ecx - (uint32_t)esi;

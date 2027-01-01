@@ -19,7 +19,7 @@ void sqsdAnisoDestroy(uintptr_t *param_1, uintptr_t *out_eax, uintptr_t *out_ecx
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (XI_AT(-12) sqrdTextureDestroy_wrapper((uintptr_t)((struct o_10299310_2 *)(*out_eax)), (uintptr_t)((struct o_10299310_2 *)(*out_eax))));
+    *out_eax = (XI_AT(-12) sqrdTextureDestroy_wrapper((uintptr_t)((struct o_10299310_2 *)(*out_eax)), (uintptr_t)((struct o_10299310_2 *)(*param_1))));
     *out_eax = ((uint32_t)sqMemFree(-24, *param_1, (uintptr_t)(&g_103bbf60), 0x3b, 0u, out_eax, &pnx_callee_ecx, out_edx));
     *param_1 = 0;
     return;
