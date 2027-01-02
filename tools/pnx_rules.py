@@ -41,7 +41,7 @@ STATE = os.path.join(WORK, 'state.json')
 FINISH = os.path.join(WORK, 'FINISH')
 LOG = os.path.join(WORK, 'rules.log')
 ENGINE = os.path.join(ROOT, 'build', 'engine', 'status.json')
-SAMPLE, ASKS, TURNS = 12, 6, 3
+SAMPLE, ASKS, TURNS = 12, 24, 3
 
 
 def turns(size):
