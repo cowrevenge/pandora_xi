@@ -28,6 +28,7 @@ void CTkEventMsg_dtor(struct o_10136bf0_0 *param_1, uintptr_t param_2, uint32_t 
     uintptr_t t3;
     uintptr_t t4;
     reg_ebx = (uint32_t)param_2;
+    reg_edi = (uintptr_t)param_3;
     {
         l_10.f_0 = param_3;
         t1 = ((XI_AT(-24) menu_rem4line_fn_10136c30((struct o_10136c30_0 *)param_1, param_2, reg_edi, in_edx, (uint32_t)(*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);

@@ -100,7 +100,7 @@ L_100a2958:;
     *out_ebx = 0u;
     {
         pnx_callee_eax = t6;
-        t7 = (YmTask_fn_100a2b70((struct o_100a2b70_0 *)self, (struct o_100a2aa0_1 *)(&self->a_70[0]), 0u, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t7 = (YmTask_fn_100a2b70((struct o_100a2b70_0 *)self, (struct o_100a2aa0_1 *)(&self->a_70[0]), (uint32_t)t6, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     t8 = self->f_6c;
     self->f_34 = 0u;

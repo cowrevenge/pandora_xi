@@ -91,7 +91,7 @@ L_1023bbaf:;
         edx = (uintptr_t)(((uint8_t *)edx) + (1));
         goto L_1023bbaf;
     }
-    t12 = (uintptr_t)(&((struct o_10013ad0_v21 *)g_103601bc)->f_c->a_0[(int32_t)((uint32_t)arg3)]);
+    t12 = (uintptr_t)((uint32_t)arg3 + *((uint32_t *)((uint8_t *)g_103601bc + 0xcu)));
     t13 = *((uintptr_t *)&g_10668c78.a_0[0].p_3e4);
     t14 = g_103601bc;
     arg_0x8 = t12;

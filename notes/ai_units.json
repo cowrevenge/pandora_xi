@@ -1049,6 +1049,21 @@
   "ts": "2027-01-02T15:12:56",
   "was": "eax"
  },
+ "10035d90": {
+  "attempt": 1,
+  "file": "src/native/free/CMoTask_CreateMode1_10035d90.c",
+  "hsha": "c30f63f4a57e775ee657ff7e2ec8ba07c3a68c8e",
+  "inc": {
+   "CMoTask_CtorByMode_10035a00.h": "735cf350338243c9b84c8b736734ad74ab3707af",
+   "Mem_AllocFromArea_10028fd0.h": "ab1823a92dcd02c42aefafb80a72400f597f3f2a",
+   "YmTask_fn_100748f0_100748f0.h": "895044cb7e78b8560b86bc1d387707e4580e7eea",
+   "glow_tasks_walk_100749b0.h": "4291eb0d2ca56ce181fbbb06fc9d7acbd0a21e99"
+  },
+  "model": "nano",
+  "sha": "ccdc16f73732e7992f0eadde65f57ab8d923357a",
+  "ts": "2027-01-03T01:59:28",
+  "was": "fault"
+ },
  "100367c0": {
   "attempt": 1,
   "file": "src/native/free/CYySoundElem_IsTimerPositive_100367c0.c",
@@ -1597,6 +1612,19 @@
   "ts": "2027-01-01T06:59:40",
   "was": "eax"
  },
+ "100612b0": {
+  "attempt": 1,
+  "file": "src/native/free/OnMove__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_100612b0.c",
+  "hsha": "59d1fed2e59ac0a56b21b94a4c936831a778e383",
+  "inc": {
+   "OnMove__Q215YmSchedulerTask32YmActorTask_2616ymschdecript_cppFv_10061110.h": "789b861e576181c78584fb5d754abef4c4be0821",
+   "YmSchedulerTask_GetCaster_a_100611d0.h": "6a0463c3ebee803c0bc67172cf28b4532a91d1f1"
+  },
+  "model": "nano",
+  "sha": "c024c625cd05234118cd402ef2d0470068878a18",
+  "ts": "2027-01-03T02:34:31",
+  "was": "fault"
+ },
  "10061380": {
   "attempt": 1,
   "file": "src/native/free/ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b_10061380.c",
@@ -1623,6 +1651,20 @@
   "model": "glimmer",
   "sha": "5ec523fb5e108f6eeccee89d4a9e93e905d6bc5d",
   "ts": "2027-01-02T16:46:43",
+  "was": "fault"
+ },
+ "10061450": {
+  "attempt": 1,
+  "file": "src/native/free/OnMove__Q215YmSchedulerTask44SpecularPowerDriveActor_2626ymschdecript_cppFv_10061450.c",
+  "hsha": "ed7991824945a747c0fe7331a5b42f454393f116",
+  "inc": {
+   "OnMove__Q215YmSchedulerTask32YmActorTask_2616ymschdecript_cppFv_10061110.h": "789b861e576181c78584fb5d754abef4c4be0821",
+   "YmSchedulerTask_GetCaster_b_10061370.h": "7c1f146dc0e32f21dbc071e5ccd13fdfc11fbdf1",
+   "free_ftol_10311c6c_10311c6c.h": "96e52592fc7a0cf02a1a3bbf44d126d381062a5f"
+  },
+  "model": "nano",
+  "sha": "4d8edf858e9d6b12e7ca35f9387bf5b8e2df7864",
+  "ts": "2027-01-03T02:34:34",
   "was": "fault"
  },
  "100619d0": {
@@ -1973,11 +2015,14 @@
  "10071ce0": {
   "attempt": 1,
   "file": "src/native/YmResource/YmResource_YmResource_empty_vslot46_10071ce0.c",
-  "hsha": "2aeb0d91aa7b7eba82f48b89a4f3f5d94ce73719",
-  "model": "flash",
-  "sha": "32e505683c97ad9da01cc5c7be929e899e23ba74",
-  "ts": "2026-12-26T17:13:12",
-  "was": "edx"
+  "hsha": "37565fd49f3de0ec1639883e0d2d4e3b60a1d741",
+  "inc": {
+   "YmScheduler_dtor_10071de0.h": "9e1305a8c493c3a354fc13addbb5e4a710606a5f"
+  },
+  "model": "glimmer",
+  "sha": "f11b18ece5fde99384d5d47feedb5d1f9464a096",
+  "ts": "2027-01-03T02:58:16",
+  "was": "fault"
  },
  "10071de0": {
   "attempt": 1,
@@ -2770,13 +2815,13 @@
  "100a28e0": {
   "attempt": 1,
   "file": "src/native/YmTask/YmTask_fn_100a28e0_100a28e0.c",
-  "hsha": "60d89ac68095e4bb1882572145370644ed82a9c7",
+  "hsha": "142caa866731eeec1d1ba77225e20b2cbadec66b",
   "inc": {
-   "YmTask_fn_100a2b70_100a2b70.h": "d175b812d752a9f5d48d3e455f8780fdf106f4fb"
+   "YmTask_fn_100a2b70_100a2b70.h": "efb1ca16f94b6b305d0565be31da67fa9d8ebb80"
   },
   "model": "glimmer",
-  "sha": "0c252882fbebae95d710b44471fd32ddcaf5c205",
-  "ts": "2027-01-02T01:13:59",
+  "sha": "28f1a6d10eb0790a606491f5a8f752bac31c5d58",
+  "ts": "2027-01-03T01:58:03",
   "was": "call args"
  },
  "100a2d20": {
@@ -4944,15 +4989,15 @@
   "was": "memory"
  },
  "1011db40": {
-  "attempt": 3,
+  "attempt": 1,
   "file": "src/native/free/Sjis_IsCodeInSet_1011db40.c",
-  "hsha": "9827a970976f0236e6b0d4510586a0b0efa59eff",
+  "hsha": "80e5f8bdeb2bcead58b6d9bd720fbd2089ab55f4",
   "inc": {
-   "sjis_read_char_1011daa0.h": "0cd0a4b153846cf321a06920608aab3ec8d51e64"
+   "sjis_read_char_1011daa0.h": "ef65d2295fde10cc6970dfec68d22f582c8ab217"
   },
-  "model": "nano",
-  "sha": "4a7addcd2c43c5c26c9b8f13d1060f24b92eeee9",
-  "ts": "2026-12-31T22:40:09",
+  "model": "glimmer",
+  "sha": "901a99c873c2c3034d1cef3abb4ca51ad017f004",
+  "ts": "2027-01-03T02:01:27",
   "was": "eax"
  },
  "1011dba0": {
@@ -5566,6 +5611,18 @@
   "sha": "36684ead7e8a20ad19cd0d64caf8cf5641970af4",
   "ts": "2026-12-26T23:47:45",
   "was": "out-of-region write"
+ },
+ "10136bf0": {
+  "attempt": 1,
+  "file": "src/native/free/CTkEventMsg_dtor_10136bf0.c",
+  "hsha": "d2a8adcc794c042b5324fbb54420087ab084365f",
+  "inc": {
+   "menu_rem4line_fn_10136c30_10136c30.h": "fc5294b31a43fa99c99c36de5f389bbc3747fcae"
+  },
+  "model": "glimmer",
+  "sha": "a744c1ddd11b1ec74fd39e521aecedaee7e6e278",
+  "ts": "2027-01-03T02:50:03",
+  "was": "fault"
  },
  "10136fb0": {
   "attempt": 3,
@@ -7217,6 +7274,19 @@
   "sha": "9643073b2fcd13a5ee006718cd33550e91612bc0",
   "ts": "2026-12-27T17:17:59",
   "was": "edx"
+ },
+ "1015b910": {
+  "attempt": 1,
+  "file": "src/native/free/CTkItemData_do_menu_choice_list_get_entry_1015b910.c",
+  "hsha": "faa0afdf75131f99c0f62dafc8cd720ddd857bd8",
+  "inc": {
+   "CTkObList_GetNext_10126520.h": "8efb63724955d672553b0bf7ca6122ea085f130b",
+   "menu_choice_list_get_entry_10126670.h": "2f49a0bd3391939dc97c3313aa976dcba0999848"
+  },
+  "model": "nano",
+  "sha": "c3fb5f2e8048746c85a5a8b2f0679006cb3ea40f",
+  "ts": "2027-01-03T02:08:37",
+  "was": "fault"
  },
  "1015bc10": {
   "attempt": 1,
@@ -12012,14 +12082,14 @@
   "hsha": "dff6de2aa8fe237f5b5b6ff72154c0ca7946e922",
   "inc": {
    "Allocator_Generic_10311bfb.h": "0da7f3b74899ef780a1d1b9dc087f7bde9db8712",
-   "CTkInspect_fn_100eb490_100eb490.h": "71fe4e3e963d7b3138f6cd2749633ffa415955c1",
+   "CTkInspect_fn_100eb490_100eb490.h": "ed731193bb197725e8e85416726148365f632578",
    "YkWndShop_clear_sell_slots_1020fea0.h": "60c812fa6e94027ecb4ce6c0b6099f30a946b5d7",
    "YkWndShop_set_sell_item_1020fe70.h": "746e62c10e5a122ef942b042d31b693ddf21d684"
   },
   "model": "glimmer",
-  "sha": "c21e9a1558766134d4d09be2de772c86cef992ce",
-  "ts": "2027-01-01T09:52:06",
-  "was": "memory"
+  "sha": "16b0710b7df640728148e9af9d373e84c369f862",
+  "ts": "2027-01-03T01:59:27",
+  "was": "call args"
  },
  "10210e00": {
   "attempt": 1,
@@ -12799,6 +12869,21 @@
   "sha": "a1c29f0d77babe97f3f7440f7809689344c5fe02",
   "ts": "2027-01-01T00:10:34",
   "was": "esp"
+ },
+ "1023bb60": {
+  "attempt": 1,
+  "file": "src/native/free/IwNetLoginPhase_wait_mode_1023bb60.c",
+  "hsha": "899f133f1350efa1739148b885f9655ab4123cf6",
+  "inc": {
+   "LobbyUi_WaitForState1_1023e4d0.h": "de82cfaae5776d0de0fa9c07ccab9f621c42f3ef",
+   "NT_NT_SYS_modeGet_100db140.h": "1a6e5178da3deab2c8829d0d3acee37f01004f08",
+   "NT_NT_SYS_modeSet_100db170.h": "09a4a5e920ae5d27c232e59722c51c12f56250a1",
+   "gcLoginGetInfoMationString_100f0020.h": "0beccd32a647ebb2db67f3a70f22cdef231211e1"
+  },
+  "model": "glimmer",
+  "sha": "e487e9e09f52b1b02e630f1021df74ebae719dc5",
+  "ts": "2027-01-03T02:05:02",
+  "was": "memory"
  },
  "1023c160": {
   "attempt": 1,
@@ -15247,11 +15332,11 @@
   "hsha": "588501351ba92a86237ef55106dd358b2ca0a1ad",
   "inc": {
    "SqObject_Release_10285760.h": "4aa6be1021c32077dd9be9eeff39ddaccbd7d690",
-   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857"
+   "sqMemFree_10276110.h": "f173f0b20a10d32c63548e3d4d488721534d1af3"
   },
-  "model": "nano",
-  "sha": "c0069964908427818137d57af41de038d08af321",
-  "ts": "2027-01-01T23:38:20",
+  "model": "glimmer",
+  "sha": "466e47f404141c1dc0787b0720da4f01f8173771",
+  "ts": "2027-01-03T02:35:21",
   "was": "call count"
  },
  "102aef20": {

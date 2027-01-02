@@ -68,7 +68,7 @@ uintptr_t CMoTask_CreateMode1(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
         edx = t4;
         esi = (uintptr_t)t1;
     E_10035db3:;
-        t5 = (XI_AT(-20) CMoTask_CtorByMode((struct o_10035a00_0 *)esi, arg1, arg2, 1u, arg2, edx, out_edx));
+        t5 = (XI_AT(-20) CMoTask_CtorByMode((struct o_10035a00_0 *)esi, arg1, arg2, 1u, esi, edx, out_edx));
         t6 = (*out_edx);
         if (t5 == 0)
         {

@@ -65,7 +65,7 @@ E_100612c2:;
     *out_eax = eax;
     {
         reg_ecx = (uintptr_t)self;
-        t4 = ((struct o_10057fb0_v25993 **)(XI_AT(-12) YmSchedulerTask_GetCaster_a((*out_eax), &reg_ecx, out_edx)));
+        t4 = ((struct o_10057fb0_v25993 **)(XI_AT(-12) YmSchedulerTask_GetCaster_a(0u, &reg_ecx, out_edx)));
     }
     *out_edx = (uintptr_t)(*t4);
     t5 = *t4;

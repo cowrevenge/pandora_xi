@@ -49,6 +49,7 @@ void YkWndShop_add_sell_item(struct o_1020fee0_0 *self, uintptr_t arg1, uintptr_
         {
             *out_edx = edx;
             t4 = (XI_AT(-8) Allocator_Generic(XI_ROOM(0x1e8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+            *out_edx = pnx_callee_edx;
             t5 = (*out_edx);
             if (t4 == 0)
             {

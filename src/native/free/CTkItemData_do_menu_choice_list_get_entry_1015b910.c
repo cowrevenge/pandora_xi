@@ -106,6 +106,7 @@ uintptr_t CTkItemData_do_menu_choice_list_get_entry(uint32_t pnx_entry, struct o
         *out_edx = in_edx;
         t1 = (uintptr_t)(XI_AT(-12) menu_choice_list_get_entry((struct o_10126670_0 *)self, (*out_eax), (*out_edi), (*out_esi), 0x1eu, out_ecx, &pnx_callee_edi));
         t2 = (*out_edx);
+        arg_at_4.f_0_4 = t1;
         arg_0x4 = t1;
         if (t1 == 0)
         {
@@ -145,12 +146,12 @@ uintptr_t CTkItemData_do_menu_choice_list_get_entry(uint32_t pnx_entry, struct o
                 edx = t6;
             }
         E_1015b957:;
-            if (arg_0x4 != 0)
+            if (arg_at_4.f_0_4 != 0)
             {
                 loc_8 = l_8.f_0;
                 goto L_1015b92e;
             }
-            eax = arg_0x4;
+            eax = arg_at_4.f_0_4;
         E_1015b95f:;
             esi = l_8.f_0;
             loc_4 = l_4.f_0;
