@@ -212,7 +212,7 @@ def load(entries,paths,root):
         except Exception as x: bad[e]='parse: '+str(x)[-50:]; continue
         fn=[x for x in ast.ext if isinstance(x,c_ast.FuncDef)]
         if len(fn)!=1 or [x for x in ast.ext if not isinstance(x,(c_ast.FuncDef,c_ast.Typedef))]: bad[e]='shape'; continue
-        u.fn=fn[0]; u.name=u.fn.decl.name; u.fro={}; u.ast=u.fn
+        u.fn=fn[0]; u.name=u.fn.decl.name; u.dt={}; u.ut={}; u.ph={}; u.fro={}; u.fown={}; u.home={}; u.ast=u.fn
         u.entries=sorted(set(int(x,16) for m in re.findall(r'switch\s*\(\s*pnx_entry\s*\)\s*\{(.*?)\n\s*default',T.code(raw),re.S) for x in re.findall(r'case\s+(0x[0-9a-fA-F]+)',m)))
         u.vars={}; u.params=[]
         a=u.fn.decl.type.args
