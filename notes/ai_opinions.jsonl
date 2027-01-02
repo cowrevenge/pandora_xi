@@ -28275,3 +28275,36 @@
 {"e": "1032703b", "model": "glimmer", "says": "fix", "ts": "2027-01-02T10:27:47", "why": "eax"}
 {"e": "100f1a60", "model": "glimmer", "says": "fix", "ts": "2027-01-02T10:28:05", "why": "call args"}
 {"e": "1032703b", "model": "nano", "reason": "The remaining difference is the tail-call stack cleanup, which the fixed shim cannot reproduce from inside the function body.", "says": "nochange", "ts": "2027-01-02T10:29:00", "why": "eax"}
+{"e": "100f1a60", "model": "glimmer", "reason": "The first call's stack argument &l_28 cannot be passed because sqPlayOnlineGetActiveHandleNameNumber is declared with only two parameters, so no body-only edit can supply it.", "says": "nochange", "ts": "2027-01-02T10:29:57", "why": "call args"}
+{"e": "1032703b", "model": "nano", "says": "fix", "ts": "2027-01-02T10:33:50", "why": "eax"}
+{"e": "100f1a60", "model": "glimmer", "says": "fix", "ts": "2027-01-02T10:34:06", "why": "call args"}
+{"e": "1032703b", "model": "nano", "reason": "The shim cannot reproduce REFERENCE’s tail-call return because it always performs a normal return and copies back only eax, ebp, ecx, and edx, so the differing return stack pointer cannot be fixed inside the function body.", "says": "nochange", "ts": "2027-01-02T10:34:12", "why": "eax"}
+{"e": "100f1a60", "model": "nano", "says": "fix", "ts": "2027-01-02T10:34:46", "why": "call args"}
+{"e": "102ca050", "model": "nano", "says": "fix", "ts": "2027-01-02T10:40:37", "why": "eax"}
+{"e": "102ca050", "model": "glimmer", "reason": "The callee's return value is not handed out through any out_ pointer used by UNIT, so the eax computation from iVar1 cannot be corrected inside the function body.", "says": "nochange", "ts": "2027-01-02T10:44:00", "why": "eax"}
+{"e": "101d5370", "model": "nano", "says": "fix", "ts": "2027-01-02T10:45:00", "why": "call args"}
+{"e": "101d5370", "model": "glimmer", "says": "fix", "ts": "2027-01-02T10:47:05", "why": "call args"}
+{"e": "101d5370", "model": "glimmer", "reason": "The shim does not copy back the register values that the 0x100f0f30 call in the L_101d53ef path must preserve, so the differing call arguments cannot be corrected inside the function body.", "says": "nochange", "ts": "2027-01-02T10:48:13", "why": "call args"}
+{"e": "10326f2b", "model": "glimmer", "says": "fix", "ts": "2027-01-02T10:52:21", "why": "eax"}
+{"e": "101c73d0", "model": "glimmer", "reason": "The difference is caused by the unproven callee TextInputFiles_FileMngSubmitPathKind3 (0x101c4920), whose return value UNIT discards with hardcoded `t10 = 0u` / `t13 = 0u`, so a negative result that should return 3 is treated as success and returns 0.", "says": "nochange", "ts": "2027-01-02T10:52:21", "why": "eax"}
+{"e": "10326f2b", "model": "nano", "says": "fix", "ts": "2027-01-02T10:53:49", "why": "eax"}
+{"e": "10306970", "model": "nano", "says": "fix", "ts": "2027-01-02T10:53:49", "why": "fault"}
+{"e": "101c73d0", "model": "glimmer", "reason": "The difference is caused by the unproven callee TextInputFiles_FileMngSubmitPathKind3 (0x101c4920), whose return value UNIT discards with a hardcoded 0, so a negative return that should make REFERENCE return 3 is treated as success.", "says": "nochange", "ts": "2027-01-02T10:54:06", "why": "eax"}
+{"e": "10326f2b", "model": "glimmer", "reason": "The tail call to std_logic_error_dtor must return t3 in eax, but the SHIM copies back only eax/ebp/ecx/edx from UNIT and the dtor wrapper does not hand eax out, so the required eax value cannot be propagated.", "says": "nochange", "ts": "2027-01-02T10:55:21", "why": "eax"}
+{"e": "10306970", "model": "nano", "says": "fix", "ts": "2027-01-02T10:58:17", "why": "fault"}
+{"e": "10306970", "model": "glimmer", "reason": "The tail call to D3DX_jdmerge_build_ycc_rgb_table is mis-marshalled by the fixed SHIM/macro glue, which passes a wrong stack-pointer offset and argument order for the callee, causing the fault and stack imbalance that cannot be corrected inside the function body.", "says": "nochange", "ts": "2027-01-02T10:59:41", "why": "fault"}
+{"e": "100f1a60", "model": "glimmer", "reason": "The SHIM does not copy `g->eax` back from UNIT (`*out_eax` is passed as the `pnx_sp0_src` stack pointer and `g->eax` is never restored), so the first call's `eax` argument cannot be fixed inside the function body.", "says": "nochange", "ts": "2027-01-02T11:03:43", "why": "call args"}
+{"e": "101954f0", "model": "nano", "reason": "The fault occurs inside the unproven TextInputFiles_FileMngSubmitPathKind3 function at 0x101c4920, so it cannot be fixed in FsConfig_write_tig_dat.", "says": "nochange", "ts": "2027-01-02T11:09:29", "why": "fault"}
+{"e": "10252710", "model": "glimmer", "says": "fix", "ts": "2027-01-02T11:09:34", "why": "call count"}
+{"e": "10316337", "model": "nano", "says": "fix", "ts": "2027-01-02T11:15:19", "why": "call args"}
+{"e": "100a1dc0", "model": "nano", "says": "fix", "ts": "2027-01-02T11:17:30", "why": "callee-saved register"}
+{"e": "10252f90", "model": "glimmer", "says": "fix", "ts": "2027-01-02T11:17:36", "why": "call count"}
+{"e": "100fc180", "model": "nano", "says": "fix", "ts": "2027-01-02T11:18:05", "why": "fault"}
+{"e": "10316337", "model": "glimmer", "says": "fix", "ts": "2027-01-02T11:20:14", "why": "call args"}
+{"e": "100fc180", "model": "glimmer", "reason": "The fault is caused by the shim not restoring the stack pointer and by fn_10312031 being unconverted, so no body-only edit can reproduce the reference call sequence.", "says": "nochange", "ts": "2027-01-02T11:20:20", "why": "fault"}
+{"e": "100a1dc0", "model": "glimmer", "says": "fix", "ts": "2027-01-02T11:20:20", "why": "callee-saved register"}
+{"e": "10252f90", "model": "glimmer", "says": "fix", "ts": "2027-01-02T11:20:52", "why": "call count"}
+{"e": "10252f90", "model": "glimmer", "says": "fix", "ts": "2027-01-02T11:23:05", "why": "call count"}
+{"e": "102ee1b1", "model": "glimmer", "says": "fix", "ts": "2027-01-02T11:27:18", "why": "eax"}
+{"e": "10026990", "model": "nano", "says": "fix", "ts": "2027-01-02T11:27:46", "why": "eax"}
+{"e": "100a1dc0", "model": "nano", "says": "fix", "ts": "2027-01-02T11:28:24", "why": "callee-saved register"}

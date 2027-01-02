@@ -11914,6 +11914,21 @@
   "ts": "2026-12-26T17:36:34",
   "was": "memory"
  },
+ "10252710": {
+  "attempt": 1,
+  "file": "src/native/free/StModelItemReadAllocMain_10252710.c",
+  "hsha": "a1054a7bccac1396d65d9a31dc5cd77f09e1e801",
+  "inc": {
+   "StChannel_AllocFromPool_set_global_helper_10275c50.h": "de435fdcbaa673fc7a41fdf28ee645a2b3178685",
+   "StChannel_AllocFromPool_shared_step_10275c80.h": "9ede5baede94211029208e400e6913e0fd672009",
+   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857",
+   "sqMemPoolAlloc_10275da0.h": "eeb82bb3d17e57948a9ad23aa34a3299b77638e4"
+  },
+  "model": "glimmer",
+  "sha": "969c7d9573405f6577dc7534bf8d9f61271957ab",
+  "ts": "2027-01-02T11:10:32",
+  "was": "call count"
+ },
  "102528a0": {
   "attempt": 1,
   "file": "src/native/free/StModelItemReadFinishDMP_102528a0.c",
@@ -11925,6 +11940,21 @@
   "sha": "778e9e325fce40e3c5387222f4116dd4fb2721d1",
   "ts": "2026-12-31T16:13:32",
   "was": "eax"
+ },
+ "10252f90": {
+  "attempt": 2,
+  "file": "src/native/free/StTrigger_AllocFromPool_10252f90.c",
+  "hsha": "26073dc7427a52f983a0828cb347c8b2bdef731b",
+  "inc": {
+   "StChannel_AllocFromPool_set_global_helper_10275c50.h": "de435fdcbaa673fc7a41fdf28ee645a2b3178685",
+   "StChannel_AllocFromPool_shared_step_10275c80.h": "9ede5baede94211029208e400e6913e0fd672009",
+   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857",
+   "sqMemPoolAlloc_10275da0.h": "eeb82bb3d17e57948a9ad23aa34a3299b77638e4"
+  },
+  "model": "glimmer",
+  "sha": "92195a8b9f24e4341b946df4c9bb861746bec101",
+  "ts": "2027-01-02T11:22:28",
+  "was": "call count"
  },
  "10254090": {
   "attempt": 1,
