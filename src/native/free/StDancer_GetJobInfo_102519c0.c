@@ -117,7 +117,7 @@ E_102519f8:;
     {
         eax = arg_0xc;
     E_10251a00:;
-        t3 = (uint32_t)arg_0x8 + 1u;
+        t3 = (uint32_t)arg_at_8.tick_count + 1u;
         ((struct o_100013c0_t3 *)eax)->f_0 = t3;
     }
 E_10251a07:;

@@ -125,6 +125,7 @@ L_100f034b:;
     t12 = ((struct o_10103440_v5 *)g_104e0af4)->f_c;
     t13 = ((struct o_100e19a0_v0 *)eax)->f_118;
     *out_eax = t13;
+    *out_edx = t12;
     t14 = gcLoginCliinitProcStart_shared_step((uint32_t)(*out_eax));
     t15 = (uint32_t)(g_104df770 + 0xb8u);
     t16 = ((struct o_100e19a0_v0 *)g_104df770)->f_b4;

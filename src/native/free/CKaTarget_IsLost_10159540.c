@@ -39,6 +39,14 @@ void CKaTarget_IsLost(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx,
         }
     }
     eax = ((uint32_t)in_eax & 0xffffff00u) | ((struct o_10159540_0 *)param_1)->f_20;
+    if (((uint32_t)eax & 0xffu) == 0u)
+    {
+        *out_esi = in_esi;
+        {
+            *out_eax = ((uint32_t)eax) & 0xffffff00u;
+            return;
+        }
+    }
 L_1015954e:;
     {
         pnx_callee_eax = (uint32_t)eax;

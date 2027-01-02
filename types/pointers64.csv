@@ -3118,11 +3118,14 @@ parameter,100f9620 recv_0x067_pet_sync_inner_step_d,arg1,uintptr_t,1,passed on o
 parameter,100f9780 recv_0x067_pet_sync_inner_step_b,arg_0x8,uint32_t,1,passed on or copied as one
 parameter,100f9780 recv_0x067_pet_sync_inner_step_b,param1,uintptr_t,1,passed on or copied as one
 parameter,100f98a0 recv_0x067_pet_sync_inner_step_a,value,uintptr_t,1,passed on or copied as one
+parameter,100f9940 gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a,arg1,uintptr_t,1,passed on or copied as one
 parameter,100f9a30 gcLoginCliinitProc_begin_zone,arg4,uintptr_t,1,passed on or copied as one
 parameter,100f9a30 gcLoginCliinitProc_begin_zone,arg5,uintptr_t,1,passed on or copied as one
+parameter,100f9a30 gcLoginCliinitProc_begin_zone,arg9,uintptr_t,1,passed on or copied as one
 parameter,100f9df0 gcZoneDelete,param,uintptr_t,1,passed on or copied as one
 parameter,100f9eb0 gcZoneInit,arg6,uintptr_t,1,passed on or copied as one
 parameter,100f9eb0 gcZoneInit,arg7,uintptr_t,1,passed on or copied as one
+parameter,100f9eb0 gcZoneInit,arg9,uintptr_t,1,passed on or copied as one
 parameter,100fa150 gcLogin_set_character_name,arg2,uintptr_t,1,passed on or copied as one
 parameter,100fa4a0 gcZonePOLProc,arg1,uint32_t,1,used as an address
 parameter,100fb6f0 ntSysChatPrint_wrapper,in_af,uint32_t,1,passed on or copied as one
@@ -5754,7 +5757,6 @@ parameter,1019dc60 FsKeyboardConfigMenu_select_key_entry,in_zf,uint32_t,1,passed
 parameter,1019dc60 FsKeyboardConfigMenu_select_key_entry,self,uintptr_t,1,passed on or copied as one
 parameter,1019df40 FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate,in_edx,uintptr_t,1,passed on or copied as one
 parameter,1019df40 FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate,in_fswx,uintptr_t,1,passed on or copied as one
-parameter,1019dfc0 FsKeyboardConfigMenuSubA_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1019e260 XiEvent_open_password_window_forward_helper_inner_step,param_3,uintptr_t,1,passed on or copied as one
 parameter,1019e290 TextInputFiles_DrawTextLines_step_ExtraDraw_a,arg2,uintptr_t,1,passed on or copied as one
 parameter,1019e290 TextInputFiles_DrawTextLines_step_ExtraDraw_a,arg3,uintptr_t,1,passed on or copied as one

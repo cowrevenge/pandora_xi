@@ -191,7 +191,7 @@ E_100f9a5b:;
 E_100f9a65:;
     l_11c.f_0 = arg9;
     *out_eax = eax;
-    t9 = (XI_AT(-288) gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(((void *)(*out_ecx)), arg9, in_df, (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
+        t9 = (XI_AT(-288) gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(((void *)(uintptr_t)arg9), arg9, in_df, (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
     eax = t9;
 E_100f9a72:;
     if (((uint8_t)eax) == 0u)

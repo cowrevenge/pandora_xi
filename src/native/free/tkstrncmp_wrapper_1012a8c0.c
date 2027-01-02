@@ -28,7 +28,7 @@ uint32_t tkstrncmp_wrapper(void *self, uintptr_t arg1, uint32_t in_af, uint32_t 
     l_84.f_0 = in_esi;
     l_88.f_0 = (uintptr_t)(&l_80);
     l_8c.f_0 = arg1;
-    (tkstrncmp(self, (struct o_10004f10_18 *)arg1, &l_80, (uint32_t)(*out_edx), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    (tkstrncmp(self, (struct o_10004f10_18 *)arg1, &l_80, 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
     l_88.f_0 = (uintptr_t)(&l_80);
     *out_edx = (uintptr_t)(&l_80);
     t1 = (XI_AT(-140) tkstrncmp_wrapper_step_strncmp(0u, self, (uintptr_t)(&l_80), in_af, in_cf, in_df, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));

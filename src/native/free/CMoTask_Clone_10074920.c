@@ -176,6 +176,7 @@ E_10074990:;
         t7 = ((XI_AT(-16) YmTask_fn_100749f0((struct o_100749d0_0 *)ebp, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     XI_CALL_AT(-12, (uintptr_t)self->f_0->f_28, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)ebp);
+    *out_ecx = (uintptr_t)((void *)self);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

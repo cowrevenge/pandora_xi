@@ -47,7 +47,7 @@ uintptr_t CTkLootMenu_OnDrawCalc(struct o_1013f430_0 *self, uint32_t in_eax, uin
 L_1013f44e:;
     *out_eax = eax;
     *out_edx = edx;
-    t7 = (XI_AT(-4) CTkLootMenu_CTkLootMenu_DestroyMenu(eax, out_edx));
+    t7 = (XI_AT(-4) CTkLootMenu_CTkLootMenu_DestroyMenu(edx, out_edx));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;

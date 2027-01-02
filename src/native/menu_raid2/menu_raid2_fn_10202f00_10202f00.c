@@ -212,7 +212,7 @@ E_10202f39:;
                 l_c.f_0 = t7;
                 *out_edx = edx;
                 t8 = g_106643ec;
-                t9 = CTkMenuMng_CTkMenuMng_OpenDrawMenu(-16, 0x0u, (uintptr_t)(&g_10621838), t8, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t7);
+                t9 = CTkMenuMng_CTkMenuMng_OpenDrawMenu(-16, t8, (uintptr_t)(&g_10621838), (*out_edx), reg_ebp, reg_ebx, reg_edi, reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, 0x0u, t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t7);
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 eax = t9;

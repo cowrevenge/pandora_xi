@@ -43,6 +43,7 @@ uint32_t CBaseList_AddTail_list(struct o_10269320_v190 *self, uint32_t in_edi, u
     }
     t3 = (uint32_t)(*out_edx);
     arg_0x4 = t2;
+    arg_at_4 = (struct o_10269b20_v4 *)t2;
     if (t2 == 0)
     {
         goto L_10269dc7;
@@ -68,7 +69,7 @@ L_10269da7:;
         goto L_10269dd1;
     }
     edx = t7;
-    if (arg_0x4 != 0)
+    if (arg_at_4 != 0)
     {
         goto L_10269da7;
     }

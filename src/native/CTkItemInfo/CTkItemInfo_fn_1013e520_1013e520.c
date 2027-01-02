@@ -58,7 +58,7 @@ E_1013e530:;
     eax = t1;
     edx = t2;
 E_1013e548:;
-    (XI_AT(-8) TargetMenu_DockWindowLeft((struct o_1013e4f0_0 *)self, (*out_eax), out_edx));
+    (XI_AT(-8) TargetMenu_DockWindowLeft((struct o_1013e4f0_0 *)self, edx, out_edx));
 E_1013e54f:;
     *out_esi = in_esi;
     return;
