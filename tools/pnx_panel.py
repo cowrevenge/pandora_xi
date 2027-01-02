@@ -372,9 +372,18 @@ class Model:
             score32.append(('boot judged', '%s/%s' % (boot_judged, boot), pct(boot_judged, int(boot))))
         except (OSError, ValueError):
             pass
-        score_engine = engine_rows(eng, eng_age, wanted, watt)
+        engine_all = engine_rows(eng, eng_age, wanted, watt)
+
+        def is_gpu_row(row):
+            label = row[0].strip()
+            return label.startswith('GPU') or label == 'requests at once'
+
+        score_gpu = [row for row in engine_all if is_gpu_row(row)]
+        score_engine = [row for row in engine_all if not is_gpu_row(row)]
+        if not watt:
+            score_gpu.insert(0, ('GPU power', 'NOT TRACKED', 'start tools/pnx_watt.py'))
         # Keep the old flat value for callers that only need the selftest output.
-        score = score64 + score32 + score_engine
+        score = score64 + score32 + score_gpu + score_engine
 
         def age_of(path):
             try:
@@ -396,8 +405,8 @@ class Model:
                 worker_tail=self.worker_tail(repo),
                 last_push=(last_push[0] if last_push else '(no git)'),
                 stop_armed=os.path.isfile(os.path.join(repo, 'build', 'STOP256')),
-                score=score, score64=score64, score32=score32, score_engine=score_engine,
-                git32=git32, drops=self.drops_cached(),
+                score=score, score64=score64, score32=score32, score_gpu=score_gpu,
+                score_engine=score_engine, git32=git32, drops=self.drops_cached(),
                 t64=t64, watt=watt, eng=eng, eng_age=eng_age, eng_live=eng_live, eng_wanted=wanted,
                 eng_tail=tail(os.path.join(repo, 'build', 'engine', 'conductor.log'), 14),
                 lane_tail=tail(os.path.join(repo, 'build', 'ai_lane', 'lane.log'), 14),
@@ -615,30 +624,22 @@ class View:
         self.choice.pack(side='left', padx=8)
         self.logwhen = tk.Label(btns, text='', bg='#0d1117', fg='#8b949e', font=('Consolas', 10))
         self.logwhen.pack(side='left')
-        nb = ttk.Notebook(root)
-        nb.pack(fill='both', expand=True, padx=12, pady=(0, 12))
-        self.score64 = self._score_tab(nb, '64-bit goal')
-        self.score32 = self._score_tab(nb, '32-bit background')
-        self.score_engine = self._score_tab(nb, 'Engine & jobs')
-        logpane = tk.Frame(nb, bg='#161b22')
-        self.log = tk.Text(logpane, bg='#161b22', fg='#e6edf3', font=('Consolas', 10),
-                           relief='flat', wrap='none')
-        self.log.pack(fill='both', expand=True)
-        nb.add(logpane, text='Logs')
-        self.nb = nb
+        scoref = tk.Frame(root, bg='#0d1117')
+        scoref.pack(fill='both', expand=True, padx=12, pady=(0, 12))
+        self.score = ttk.Treeview(scoref, columns=('n', 'c', 'p'), height=30, show='headings')
+        self.score.pack(side='left', fill='both', expand=True)
+        self.score.heading('n', text='metric')
+        self.score.heading('c', text='count')
+        self.score.heading('p', text='percent / note')
+        self.score.column('n', width=330, anchor='w', stretch=False)
+        self.score.column('c', width=150, anchor='e', stretch=False)
+        self.score.column('p', width=680, anchor='w')
+        vsb = ttk.Scrollbar(scoref, orient='vertical', command=self.score.yview)
+        vsb.pack(side='right', fill='y')
+        self.score.configure(yscrollcommand=vsb.set)
+        self.score.tag_configure('section', foreground='#3fb950', font=('Consolas', 10, 'bold'))
         model.start()
         threading.Thread(target=self._loop, daemon=True).start()
-
-    def _score_tab(self, nb, title):
-        tree = ttk.Treeview(nb, columns=('n', 'c', 'p'), height=30, show='headings')
-        tree.heading('n', text='metric')
-        tree.heading('c', text='count')
-        tree.heading('p', text='percent / note')
-        tree.column('n', width=330, anchor='w', stretch=False)
-        tree.column('c', width=150, anchor='e', stretch=False)
-        tree.column('p', width=680, anchor='w')
-        nb.add(tree, text=title)
-        return tree
 
     def btn(self, parent, label, fn, main=False):
         # main=True runs on the UI thread (Tk dialogs must); heavy work inside those handlers
@@ -872,9 +873,18 @@ class View:
                                            float(g.get('cap') or 0))
                      for g in watt.get('gpus') or []]
         gpu_text = ' | '.join(gpu_parts) if gpu_parts else 'GPU watts: NOT TRACKED'
+        engine = d.get('eng') or {}
+        farm = engine.get('farm') or {}
+        farm_status = farm.get('status') or {}
+        live_engine = bool(d.get('eng_live'))
+        gold_hour = farm_status.get('gold_hour') if live_engine else '-'
+        rows_hour = farm_status.get('rows_hour') if live_engine else '-'
+        provers = farm.get('provers') if live_engine else d.get('farm_n')
+        work_text = 'GOLD %s/h | ROWS %s/h | %s provers%s' % (
+            gold_hour, rows_hour, provers, '' if live_engine else ' (stale)')
         self.provs.configure(
-            text='%s   |   data %ss ago   |   stop %s'
-                 % (gpu_text,
+            text='%s   |   %s   |   data %ss ago   |   stop %s'
+                 % (gpu_text, work_text,
                     int(time.time() - self.model.polled_at) if self.model.polled_at else '...',
                     'ARMED' if d.get('stop_armed') else 'clear'),
             fg='#8b949e')
@@ -885,19 +895,26 @@ class View:
                  'Engine': d.get('eng_tail'),
                  'Repair lane': d.get('lane_tail'),
                  'Drop output': getattr(self, '_droplog', [])[-200:]}.get(pick) or []
-        self.log.delete('1.0', 'end')
-        self.log.insert('end', '\n'.join(lines) + '\n')
+        if isinstance(lines, str):
+            lines = lines.splitlines()
         age = {'Pipeline log': d.get('camp_age'), 'Farm supervisor': d.get('sup_age'),
                'Engine': d.get('eng_log_age'), 'Repair lane': d.get('lane_log_age')}.get(pick)
         self.logwhen.configure(text='(written %s ago)' % ago(age) if age is not None else '')
-        for tree, key in ((self.score64, 'score64'), (self.score32, 'score32'),
-                          (self.score_engine, 'score_engine')):
-            for iid in tree.get_children():
-                tree.delete(iid)
-            for name, count, note in (d.get(key) or []):
-                tree.insert('', 'end', values=(name, count, note))
-            if not tree.get_children():
-                tree.insert('', 'end', values=('(no rows yet)', '', ''))
+        for iid in self.score.get_children():
+            self.score.delete(iid)
+        sections = (
+            ('64-BIT GOAL', d.get('score64') or []),
+            ('32-BIT BACKGROUND', d.get('score32') or []),
+            ('GPU POWER', d.get('score_gpu') or []),
+            ('ENGINE & JOBS', d.get('score_engine') or []),
+            ('LOGS', [('log', '', line) for line in lines]),
+        )
+        for title, rows in sections:
+            self.score.insert('', 'end', values=(title, '', ''), tags=('section',))
+            for name, count, note in rows:
+                self.score.insert('', 'end', values=(name, count, note))
+        if not self.score.get_children():
+            self.score.insert('', 'end', values=('(no rows yet)', '', ''))
         names = [os.path.basename(p) for p, _has in (d.get('drops') or [])]
         self.dropbox.configure(values=names)
         if names and self.dropbox.get() not in names:
@@ -940,12 +957,12 @@ def main():
         print('32-bit judge background: %s / %s gold (%.2f%% of judged rows)' %
               (gold, judged, 100.0 * gold / judged if judged else 0.0))
         for label, key in (('64-BIT DETAIL', 'score64'), ('32-BIT DETAIL', 'score32'),
-                           ('ENGINE & JOBS', 'score_engine')):
+                           ('GPU POWER', 'score_gpu'), ('ENGINE & JOBS', 'score_engine')):
             print('\n' + label)
             for name, count, note in d.get(key) or []:
                 print('%-46s %-14s %s' % (name, count, note))
         print('selftest ok: %d detail rows, engine %s' %
-              (sum(len(d.get(k) or []) for k in ('score64', 'score32', 'score_engine')),
+              (sum(len(d.get(k) or []) for k in ('score64', 'score32', 'score_gpu', 'score_engine')),
                'live' if d.get('eng_live') else 'not live'))
         return 0
     if a.after or a.replace:
