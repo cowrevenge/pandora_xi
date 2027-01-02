@@ -55,7 +55,7 @@ L_100180fb:;
     *out_edx = t4;
     return;
 L_10018107:;
-    *out_eax = (uint32_t)eax;
+    *out_eax = eax;
     *out_edx = in_edx;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);

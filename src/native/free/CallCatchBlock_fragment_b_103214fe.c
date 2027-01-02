@@ -9,7 +9,7 @@ uint32_t CallCatchBlock_fragment_b(struct o_100a2dd0_v187 *ebp, uintptr_t in_ebp
     uintptr_t pnx_callee_edx = 0u;
     *out_esi = ebp->f_c;
     *out_edi = ebp->f_8;
-    *out_eax = ((XI_AT(-4) CallCatchBlock_restore_state(0u, (void *)(*out_ecx), in_ebp, in_edi, in_edx, in_esi, (void *)in_ebp, (struct o_100031f0_4 *)in_edi, in_esi, out_eax, out_ecx, &pnx_callee_edx)), (uint32_t)(*out_eax));
+    *out_eax = ((XI_AT(-4) CallCatchBlock_restore_state(0u, (void *)(*out_ecx), in_ebp, *out_edi, in_edx, *out_esi, (void *)in_ebp, (struct o_100031f0_4 *)(*out_edi), *out_esi, out_eax, out_ecx, &pnx_callee_edx)), (uint32_t)(*out_eax));
     return (uint32_t)(*out_eax);
     return 0u;
 }

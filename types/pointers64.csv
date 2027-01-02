@@ -452,8 +452,8 @@ field,o_102ad010_0,f_190,?,1,passed on or copied as one
 field,o_102ad010_0,f_1a0,?,1,passed on or copied as one
 field,o_102b5400_0,f_4c,?,1,passed on or copied as one
 field,o_102b5400_0,f_50,?,1,passed on or copied as one
-field,o_102b5d60_0,f_130,?,1,passed on or copied as one
-field,o_102b5d60_0,f_140,?,1,passed on or copied as one
+field,o_102b5d60_0,f_4c,?,1,passed on or copied as one
+field,o_102b5d60_0,f_50,?,1,passed on or copied as one
 field,o_102b6d90_0,f_4c,?,1,passed on or copied as one
 field,o_102b72c0_0,f_48,?,1,passed on or copied as one
 field,o_102c2eff_1,f_10,?,1,passed on or copied as one
@@ -5596,7 +5596,6 @@ parameter,10198fc0 FsTextColorColorMenu__handleColorAdjust,in_zf,uint32_t,1,pass
 parameter,101990f0 menu_confyn_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101991e0 FsWindowConfigMenu_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10199240 FsWindowConfigMenu_OnKeyDown_a,in_zf,uint32_t,1,passed on or copied as one
-parameter,101992c0 FsWindowConfigMenuSubA_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10199630 FsWindowConfigMenu_OnDrawPrimitive,in_fswx,uintptr_t,1,passed on or copied as one
 parameter,10199750 FsWindowConfigMenuSubB_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10199810 FsWindowConfigMenu_OnDrawCalc,in_af,uintptr_t,1,passed on or copied as one
@@ -5625,8 +5624,6 @@ parameter,10199ea0 FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate,i
 parameter,10199ea0 FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate,in_pf,uint32_t,1,passed on or copied as one
 parameter,10199ea0 FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate,in_sf,uint32_t,1,passed on or copied as one
 parameter,10199ea0 FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate,in_zf,uint32_t,1,passed on or copied as one
-parameter,10199f60 FsWindowConfigMenuSubC_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
-parameter,1019a030 FsWindowConfigMenuSubD_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1019a0e0 menu_confynSubA_OnKeyDown,in_af,uintptr_t,1,passed on or copied as one
 parameter,1019a0e0 menu_confynSubA_OnKeyDown,in_cf,uintptr_t,1,passed on or copied as one
 parameter,1019a0e0 menu_confynSubA_OnKeyDown,in_df,uintptr_t,1,passed on or copied as one
@@ -11013,7 +11010,6 @@ parameter,10321437 CallCatchBlock,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,10321437 CallCatchBlock,in_edi,uintptr_t,1,passed on or copied as one
 parameter,10321437 CallCatchBlock,in_edx,uintptr_t,1,passed on or copied as one
 parameter,103214fe CallCatchBlock_fragment_b,in_ebp,uintptr_t,1,passed on or copied as one
-parameter,103214fe CallCatchBlock_fragment_b,in_edi,uintptr_t,1,passed on or copied as one
 parameter,103214fe CallCatchBlock_fragment_b,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10321504 CallCatchBlock_restore_state,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,10321504 CallCatchBlock_restore_state,in_edi,uintptr_t,1,passed on or copied as one

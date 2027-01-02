@@ -52,7 +52,7 @@ L_10043e75:;
     *out_edx = t4;
     {
         pnx_callee_eax = reg_eax;
-        t5 = (VBPool_FindMatch((struct o_1006b1d0_0 *)ebx, (void *)ebx, &pnx_callee_eax, (*out_ebx), (struct o_1006b1d0_4 *)g_1047bff8), ((struct x_XiDateTime *)pnx_callee_eax));
+        t5 = (VBPool_FindMatch((struct o_1006b1d0_0 *)g_1047bff8, (void *)ebx, &pnx_callee_eax, (*out_ebx), (struct o_1006b1d0_4 *)g_1047bff8), ((struct x_XiDateTime *)pnx_callee_eax));
     }
     t6 = (*out_edx);
     if (t5 == 0)

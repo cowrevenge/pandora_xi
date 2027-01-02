@@ -32,7 +32,7 @@ uintptr_t FDtBrowser_MoveTo(struct o_1010a420_0 *self, uintptr_t arg1, uint32_t 
         goto L_1010a464;
     }
     *out_edx = in_edx;
-    t1 = ((struct o_1000d400_0 *)(XI_AT(-12) FDtHist_DispSlot(0u, ecx, (uint32_t)arg1 - 1u, eax, in_edi, edx, in_esi, in_edi, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
+    t1 = ((struct o_1000d400_0 *)(XI_AT(-12) FDtHist_DispSlot(1u, ecx, (uint32_t)arg1 - 1u, eax, in_edi, edx, in_esi, in_edi, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     t2 = (*out_edx);
     if (t1 == 0)
     {

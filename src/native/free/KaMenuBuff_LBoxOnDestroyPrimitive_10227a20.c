@@ -48,10 +48,11 @@ L_10227a38:;
         ecx = t5;
         edx = t6;
         *out_eax = eax;
-        t7 = (KaListBox_dtor((struct o_102270b0_0 *)ecx, eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+        t7 = KaListBox_dtor((struct o_102270b0_0 *)ecx, edx, out_ecx, out_edx, &pnx_callee_esi);
         t8 = (uint32_t)(*out_edx);
         eax = t7;
         edx = t8;
+        *out_eax = eax;
     }
     if (edi != 1u)
     {

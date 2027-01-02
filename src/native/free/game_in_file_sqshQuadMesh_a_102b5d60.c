@@ -7,19 +7,19 @@
 void game_in_file_sqshQuadMesh_a(struct o_102b5d60_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_ecx = *out_ecx;
     if (param_1->f_34 != 0)
     {
         *out_eax = (XI_AT(-12) SqObject_Release((*out_eax), (*out_eax), &pnx_callee_ecx, out_edx));
     }
     if (param_1->f_4c != 0)
     {
-        *out_eax = (XI_AT(-20) sqMemFree(param_1->f_130, (uintptr_t)(&g_103c2074), 0x6a, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = (XI_AT(-20) sqMemFree(param_1->f_4c, (uintptr_t)(&g_103c2074), 0x6a, *out_ecx, out_eax, &pnx_callee_ecx, out_edx));
         param_1->f_4c = 0;
     }
     if (param_1->f_50 != 0)
     {
-        *out_eax = (XI_AT(-20) sqMemFree(param_1->f_140, (uintptr_t)(&g_103c2074), 0x6b, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = (XI_AT(-20) sqMemFree(param_1->f_50, (uintptr_t)(&g_103c2074), 0x6b, *out_ecx, out_eax, &pnx_callee_ecx, out_edx));
         param_1->f_50 = 0;
     }
     return;

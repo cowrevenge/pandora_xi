@@ -25,7 +25,7 @@ uint32_t YkJpeg_HuffBlock(struct x_YkAlbum *self, uintptr_t arg1, uint32_t in_eb
         *out_ebx = (uintptr_t)self;
         (YkJpgBit_WriteBits((struct o_101d0910_0 *)self, t3), 0u);
         t4 = (uint32_t)(*out_edx);
-        arg_0x8 = (uint32_t)(((uint32_t)arg_0x8) >> 1u);
+        arg_0x8 = (uint32_t)(((uint16_t)arg_0x8) >> 1u) | (arg_0x8 & 0xffff0000u);
         if (edi != 1u)
         {
             edx = t4;

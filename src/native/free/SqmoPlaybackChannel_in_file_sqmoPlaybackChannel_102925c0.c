@@ -8,6 +8,7 @@ void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel(struct o_10005a40_v6732 *pa
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = param_1->f_0;
     *out_eax = (XI_AT(-12) SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_c((uintptr_t)((void *)(*out_ecx)), (struct o_102925f0_1 *)((struct o_102925c0_2 *)(*out_eax)), 0u, (uint32_t)(*out_edx), 0u, &pnx_callee_ecx, out_edx));
     *out_eax = (XI_AT(-24) sqMemFree(param_1->f_0, (uintptr_t)(&g_103bb254), 0x14c, 0u, out_eax, &pnx_callee_ecx, out_edx));
     param_1->f_0 = 0;

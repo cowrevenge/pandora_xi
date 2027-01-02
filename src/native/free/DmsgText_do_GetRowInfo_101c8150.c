@@ -301,7 +301,7 @@ E_101c81ce:;
 E_101c81db:;
     t15 = self->f_58;
     l_14.f_0 = t15;
-    t16 = arg_0x4;
+    t16 = arg_at_4.f_0;
     l_18.f_0 = t16;
     t17 = (uintptr_t)self->f_54;
     l_1c.f_0 = t17;
