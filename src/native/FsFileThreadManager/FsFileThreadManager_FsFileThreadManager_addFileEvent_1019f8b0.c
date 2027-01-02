@@ -56,7 +56,7 @@ L_1019f8ce:;
     {
         pnx_callee_eax = reg_eax;
         *out_edx = edx;
-        t6 = ((XI_AT(-24) FsFileThreadSync_mainSleep((uintptr_t)self->f_8, 0x3e8u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        t6 = ((FsFileThreadSync_mainSleep((uintptr_t)self->f_8, 0x3e8u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     }
     t7 = (*out_edx);
     if (((int32_t)t6) < 0)

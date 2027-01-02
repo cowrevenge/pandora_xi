@@ -35,7 +35,7 @@ L_10152fa6:;
         pnx_callee_eax = (*out_eax);
         *out_ecx = ecx;
         *out_edx = edx;
-        t1 = ((XI_AT(-16) TargetMenu_ReleaseOne(esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        t1 = ((XI_AT(-4u) XI_AT(-16) TargetMenu_ReleaseOne(esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);

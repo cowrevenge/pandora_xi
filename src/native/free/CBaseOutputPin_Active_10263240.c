@@ -28,7 +28,8 @@ E_1026324a:;
 L_10263250:;
 E_10263250:;
     *out_eax = (uintptr_t)((struct o_10028cd0_v255 **)eax);
-    t1 = XI_CALL_AT(0, (uintptr_t)(*((struct o_10028cd0_v255 **)eax))->f_14, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_10028cd0_v255 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_10028cd0_v255 **)eax));
+    XI_CALL_AT(0, (uintptr_t)(*((struct o_10028cd0_v255 **)eax))->f_14, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_10028cd0_v255 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_10028cd0_v255 **)eax));
+    t1 = (*out_eax);
     return t1;
 }
 

@@ -69,7 +69,8 @@ uintptr_t menu_windowps_fn_10216720(struct o_10216720_0 *self, uint32_t in_edx, 
         *out_eax = (uintptr_t)((struct o_100108b0_v517 *)ecx)->f_0;
         *out_edx = edx;
         t7 = ((struct o_100108b0_v517 *)ecx)->f_0;
-        t8 = XI_CALL_AT(-4, (uintptr_t)t7->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100108b0_v517 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)t7->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100108b0_v517 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t8 = (*out_eax);
         t9 = (uint32_t)(*out_edx);
         self->f_14 = 0;
         eax = t8;

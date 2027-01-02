@@ -66,8 +66,14 @@ uintptr_t c_D3DXVec4Cross(struct o_100013c0_t3 *arg1, uint32_t in_df, uint32_t i
     esi = &l_20;
     edi = arg1;
     edi->f_0 = *(uint32_t *)&esi->f_0;
+    esi = &l_1c;
+    edi = (struct o_100013c0_t3 *)((uintptr_t)edi + (in_df ? (uintptr_t)-4 : (uintptr_t)4u));
     edi->f_0 = *(uint32_t *)&esi->f_0;
+    esi = &l_18;
+    edi = (struct o_100013c0_t3 *)((uintptr_t)edi + (in_df ? (uintptr_t)-4 : (uintptr_t)4u));
     edi->f_0 = *(uint32_t *)&esi->f_0;
+    esi = &l_14;
+    edi = (struct o_100013c0_t3 *)((uintptr_t)edi + (in_df ? (uintptr_t)-4 : (uintptr_t)4u));
     edi->f_0 = *(uint32_t *)&esi->f_0;
     *out_edx = (uintptr_t)t3;
     return (uintptr_t)arg1;

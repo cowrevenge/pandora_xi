@@ -24,7 +24,7 @@ uintptr_t D3DX_d3dx_jpeg_output_message(struct o_100057d0_t3 *arg1, uint32_t in_
     t1 = XI_CALL_AT(-204, (uintptr_t)arg1->f_0->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)arg1->f_0, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)(&l_cc));
     t2 = (*out_edx);
     *out_edx = t2;
-    return t1;
+    return (uintptr_t)arg1;
 }
 
 #undef l_cc

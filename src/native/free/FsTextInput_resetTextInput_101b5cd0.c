@@ -29,7 +29,8 @@ uintptr_t FsTextInput_resetTextInput(struct o_101b5cd0_0 *self, uint32_t in_edx,
         *out_eax = (uintptr_t)self->f_0;
         *out_edx = in_edx;
         t1 = self->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_34, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+        XI_CALL_AT(0, (uintptr_t)t1->f_34, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+        t2 = (*out_eax);
         t3 = (uint32_t)(*out_edx);
         eax = t2;
         edx = t3;

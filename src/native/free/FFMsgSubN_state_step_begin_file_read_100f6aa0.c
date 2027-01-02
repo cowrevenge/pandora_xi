@@ -133,8 +133,8 @@ E_100f6aa0:;
         l_1c.f_0 = (uintptr_t)(&arg1->f_e48);
         l_20.f_0 = 1u;
         *out_eax = in_eax;
-        *out_edx = in_edx;
-        t1 = (pol_viewer_api_slot_1fc(((void *)(*out_ecx)), (uint32_t)edx), 0u);
+        *out_edx = in_edx;    t1 = pol_viewer_api_slot_1fc(((void *)(*out_ecx)), (uint32_t)edx);
+
         t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;

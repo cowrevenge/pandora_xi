@@ -31,9 +31,12 @@ uintptr_t c_D3DXVec4Transform(struct o_100013c0_t3 *arg1, struct o_10026ef0_0 *a
     esi = &l_14;
     edi = arg1;
     edi->f_0 = *(uint32_t *)&esi->f_0;
-    edi->f_0 = *(uint32_t *)&esi->f_0;
-    edi->f_0 = *(uint32_t *)&esi->f_0;
-    edi->f_0 = *(uint32_t *)&esi->f_0;
+    edi = (struct o_100013c0_t3 *)((uintptr_t)edi + (in_df ? (uintptr_t)-4 : (uintptr_t)4));
+    edi->f_0 = *(uint32_t *)&l_10.f_0;
+    edi = (struct o_100013c0_t3 *)((uintptr_t)edi + (in_df ? (uintptr_t)-4 : (uintptr_t)4));
+    edi->f_0 = *(uint32_t *)&l_c.f_0;
+    edi = (struct o_100013c0_t3 *)((uintptr_t)edi + (in_df ? (uintptr_t)-4 : (uintptr_t)4));
+    edi->f_0 = *(uint32_t *)&l_8.f_0;
     return (uintptr_t)arg1;
 }
 
