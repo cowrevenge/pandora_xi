@@ -28,19 +28,14 @@ uintptr_t c_D3DXVec3Transform(uintptr_t arg1, struct o_10003890_v392 *arg2, stru
     l_c.f_0 = (float)((float)d3);
     d4 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg3->f_2c) * ((double)arg2->f_8)) + xi_fr(pnx_fcw, ((double)arg3->f_1c) * ((double)arg2->f_4))) + xi_fr(pnx_fcw, ((double)arg3->f_c) * ((double)arg2->f_0))) + ((double)arg3->f_3c)));
     l_8.f_0 = (float)((float)d4);
-    esi = (uintptr_t)(&l_14);
     edi = arg1;
-    ((struct o_100013c0_t3 *)edi)->f_0 = *(uint32_t *)&((struct o_10005a40_v6653 *)esi)->f_0;
-    esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+    ((struct o_100013c0_t3 *)edi)->f_0 = *(uint32_t *)&l_14.f_0;
     edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-    ((struct o_100013c0_t3 *)edi)->f_0 = *(uint32_t *)&((struct o_10005a40_v6653 *)esi)->f_0;
-    esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+    ((struct o_100013c0_t3 *)edi)->f_0 = *(uint32_t *)&l_10.f_0;
     edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-    ((struct o_100013c0_t3 *)edi)->f_0 = *(uint32_t *)&((struct o_10005a40_v6653 *)esi)->f_0;
-    esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+    ((struct o_100013c0_t3 *)edi)->f_0 = *(uint32_t *)&l_c.f_0;
     edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-    ((struct o_100013c0_t3 *)edi)->f_0 = *(uint32_t *)&((struct o_10005a40_v6653 *)esi)->f_0;
-    esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+    ((struct o_100013c0_t3 *)edi)->f_0 = *(uint32_t *)&l_8.f_0;
     edi = (uint32_t)edi + (in_df ? (-4) : 4u);
     return arg1;
 }

@@ -61,7 +61,8 @@ uint32_t SqVec_do_Dot(void *self, struct o_10003890_v392 *arg1, struct o_1000389
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
-    arg_0xc = (float)((float)d5);
+    l_8.f_0 = (float)d5;
+    arg_0xc = (uintptr_t)(*(uint32_t *)&l_8.f_0);
     if (!(d5 < g_10340b18))
     {
         ecx = t3;

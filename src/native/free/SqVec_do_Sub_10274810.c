@@ -53,7 +53,7 @@ uint32_t SqVec_do_Sub(struct o_10003890_v392 *arg1, struct o_10003890_v392 *arg2
     l_28.f_0 = (uintptr_t)arg3;
     l_2c.f_0 = (uintptr_t)(&l_c);
     *out_edx = t1;
-    t2 = (uint32_t)SqVec_Dot((struct o_10003890_v392 *)(&l_c), arg3, pnx_st, pnx_top, 0u);
+    t2 = (uint32_t)SqVec_Dot((struct o_10003890_v392 *)(&l_c), arg3, pnx_st, pnx_top, pnx_fcw);
     t3 = (uint32_t)(*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     d5 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * ((double)arg3->f_4)) + ((double)arg2->f_4)));

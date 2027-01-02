@@ -26,7 +26,7 @@ uint32_t StModelItemReadFinishDMP(uintptr_t arg1, uint32_t arg2, struct o_102528
     arg3->f_1c = arg1;
     t1 = (eax & 0xffffff00u) | ((uint8_t)(eax | 2u));
     arg3->f_0 = t1;
-    return eax;
+    return t1;
 L_102528c3:;
     if (arg1 == 0)
     {
@@ -42,7 +42,7 @@ L_102528c3:;
     t3 = (arg3->f_0 & 0xffffff00u) | (arg3->f_0 & 0xefu);
     arg3->f_0 = t3;
     *out_edx = edx;
-    return eax;
+    return t3;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

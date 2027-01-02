@@ -30,7 +30,7 @@ uintptr_t init_D3DXQuaternionRotationMatrix(uint32_t eax, uint32_t edx, uintptr_
     ecx = t2;
     v_edx = t3;
     reg_edx = v_edx;
-    return XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[23])), 0x17u, (uintptr_t)v_eax, (uintptr_t)ecx, (uintptr_t)v_edx, 0u);
+    return XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[23])), 8u, (uintptr_t)v_eax, (uintptr_t)ecx, (uintptr_t)v_edx, 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

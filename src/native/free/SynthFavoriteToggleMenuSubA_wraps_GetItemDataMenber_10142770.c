@@ -31,17 +31,12 @@ void SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(uintptr_t param_1, uint
         return;
     }
 L_10142788:;
-    if (((struct o_10142770_v24 *)eax)->f_153c != 0)
-    {
-        eax = (uintptr_t)((struct o_10142770_v24 *)eax)->f_153c;
-        goto L_10142796;
-    }
-    eax = (uintptr_t)((struct o_10142770_v24 *)eax)->f_153c;
+    if (*((uint16_t *)((uintptr_t)((struct o_10142770_v24 *)eax) + 0x153c)) == 0)
     {
         *out_eax = 0xffffffffu;
         return;
     }
-L_10142796:;
+    eax = (uintptr_t)(*(uint32_t *)((uintptr_t)((struct o_10142770_v24 *)eax) + 0x153c));
     {
         *out_eax = *((uint16_t *)eax);
         return;

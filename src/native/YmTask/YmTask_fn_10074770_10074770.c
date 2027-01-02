@@ -13,7 +13,7 @@ uintptr_t YmTask_fn_10074770(void *self, uint32_t arg1, uint32_t in_edx, uintptr
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    t1 = ((XI_AT(-4) CMoTask_Destructor((uintptr_t)self, eax, out_edx)), 0u);
+    t1 = (uint32_t)(XI_AT(-4) CMoTask_Destructor((uintptr_t)self, in_edx, out_edx));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (!(arg1 & 1u))

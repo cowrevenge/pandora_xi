@@ -11,7 +11,7 @@ struct o_102033c0_r *YkWindows_GetSelectedActer(uintptr_t arg_0x4, uint32_t arg_
     uint32_t t1;
     uint32_t t2;
     struct o_102033c0_r *t3;
-    if (arg_0x8 != 0u)
+    if ((uint8_t)arg_0x8 != 0u)
     {
         eax = g_106643e0;
         goto L_1020344a;
@@ -28,7 +28,7 @@ L_1020344a:;
     arg_0x4 = eax;
     arg_0x8 = t2;
     edx = t2;
-    if (arg_0x8 == 0u)
+    if ((uint8_t)arg_0x8 == 0u)
     {
         eax = arg_0x4;
         goto L_10203496;

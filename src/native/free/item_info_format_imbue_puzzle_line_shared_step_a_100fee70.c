@@ -12,6 +12,7 @@ void item_info_format_imbue_puzzle_line_shared_step_a(uintptr_t param_1, uintptr
     uintptr_t t2;
     uint32_t t3;
     *out_eax = (uintptr_t)param_3;
+    *out_ecx = param_2;
     *out_edx = param_1;
     {
         pnx_callee_eax = (*out_eax);

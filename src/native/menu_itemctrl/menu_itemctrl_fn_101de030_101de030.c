@@ -25,6 +25,7 @@ uint32_t menu_itemctrl_fn_101de030(struct o_101de030_0 *self, uint32_t in_edx, u
     {
         pnx_callee_eax = reg_eax;
         t1 = (menu_itemctrl_fn_100e5700(&pnx_callee_eax), pnx_callee_eax);
+        reg_eax = (uint32_t)pnx_callee_eax;
     }
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
@@ -32,13 +33,14 @@ uint32_t menu_itemctrl_fn_101de030(struct o_101de030_0 *self, uint32_t in_edx, u
     {
         pnx_callee_eax = reg_eax;
         t4 = (gcEquipInspectedUniqNo(&pnx_callee_eax), pnx_callee_eax);
+        reg_eax = (uint32_t)pnx_callee_eax;
     }
     t5 = (uint32_t)(*out_edx);
     *out_esi = (uintptr_t)self;
     *out_edx = t5;
     {
         pnx_callee_eax = reg_eax;
-        t6 = ((XI_AT(-16) YkWndBazarBuyCtrl_SetBazarChar((struct o_101de060_0 *)self, t4, t1, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
+        t6 = ((XI_AT(-16) YkWndBazarBuyCtrl_SetBazarChar((struct o_1012d210_0 *)self, t4, t1, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
     }
     t7 = (*out_edx);
     *out_esi = in_esi;

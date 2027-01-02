@@ -13,11 +13,14 @@ uint32_t CD3DXCodec_X8R8G8B8_scalar_deleting_dtor(struct o_102e1799_0 *self, uin
     ((XI_AT(-4) CD3DXCodec_dtor(self, 0u, out_edx)), 0u);
     if ((arg_0x4 & 1u) != 0u)
     {
-        (XI_AT(-12) operator_delete(in_esi, &pnx_callee_eax, &pnx_callee_ecx));
-        *out_ecx = in_esi;
+        (XI_AT(-12) operator_delete(*out_esi, &pnx_callee_eax, &pnx_callee_ecx));
+        *out_ecx = *out_esi;
     }
-    *out_esi = saved_esi;
-    return result;
+    {
+        uint32_t result = (uint32_t)*out_esi;
+        *out_esi = saved_esi;
+        return result;
+    }
     return 0u;
 }
 

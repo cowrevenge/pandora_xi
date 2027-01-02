@@ -10407,7 +10407,6 @@ parameter,102e3ebc CD3DXCodec_D3DX_A16L16_Encode,pnx_sp0_src,uint32_t,1,used as 
 parameter,102e3faa CD3DXCodec_D3DX_R16G16B16_Encode,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102e4099 CD3DXCodec_D3DX_A16R16G16B16_Encode,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102e5537 CD3DXCodec_A8R8G8B8_scalar_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
-parameter,102e5574 CD3DXCodec_X8R8G8B8_scalar_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,102e579d CD3DXCodec_R5G6B5_scalar_deleting_dtor,self,uintptr_t,1,passed on or copied as one
 parameter,102e5b9f CD3DXCodec_A8_scalar_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,102e5bdc CD3DXCodec_A8R3G3B2_scalar_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one

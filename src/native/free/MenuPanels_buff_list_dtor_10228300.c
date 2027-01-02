@@ -36,7 +36,7 @@ L_1022830d:;
         ecx = t2;
         edx = (uint32_t)t3;
         *out_eax = eax;
-        t4 = (KaListBox_dtor((struct o_102270b0_0 *)ecx, eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+        t4 = KaListBox_dtor((struct o_102270b0_0 *)ecx, eax, out_ecx, out_edx, &pnx_callee_esi);
         t5 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t5;

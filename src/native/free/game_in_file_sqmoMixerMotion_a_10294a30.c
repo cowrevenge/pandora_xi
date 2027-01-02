@@ -8,6 +8,7 @@ void game_in_file_sqmoMixerMotion_a(struct o_10005a40_v6732 *param_1, uintptr_t 
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = (uintptr_t)param_1->f_0;
     *out_eax = (XI_AT(-12) game_in_file_sqmoMixerMotion_c((struct o_10294a60_0 *)((struct o_10294a30_2 *)(*out_eax)), (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx));
     *out_eax = (XI_AT(-24) sqMemFree(param_1->f_0, (uintptr_t)(&g_103bb674), 0x5b, 0u, out_eax, &pnx_callee_ecx, out_edx));
     param_1->f_0 = 0;

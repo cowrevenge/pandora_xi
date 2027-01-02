@@ -54,7 +54,7 @@ uint32_t TargetMenu_AdvanceHelpTimer(struct o_1013a070_0 *self, uintptr_t in_edx
 L_1013a099:;
     *out_edx = edx;
     {
-        pnx_callee_eax = reg_eax;
+        pnx_callee_eax = eax;
         *out_ecx = g_105781f8;
         t3 = (TargetMenu_AdvanceHelpTimer_call_helper_helper(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }

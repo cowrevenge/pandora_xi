@@ -30,6 +30,7 @@ uintptr_t language_name_by_index(void *self, uintptr_t in_eax, uint32_t in_edx, 
     {
         pnx_callee_eax = reg_eax;
         t1 = (CTkMsgWinData_fn_101d29c0(4u, 0u, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        reg_eax = pnx_callee_eax;
     }
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);

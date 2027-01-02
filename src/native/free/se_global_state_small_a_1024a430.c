@@ -7,7 +7,7 @@ void se_global_state_small_a(uint32_t param_1, uintptr_t *out_eax, uintptr_t *ou
     *out_edx = param_1;
     *out_edx = param_1;
     uintptr_t uVar1;
-    if (0 < param_1)
+    if (0 < (int32_t)param_1)
     {
         uVar1 = *((uintptr_t *)&g_10668c78.a_0[0].p_450);
         do

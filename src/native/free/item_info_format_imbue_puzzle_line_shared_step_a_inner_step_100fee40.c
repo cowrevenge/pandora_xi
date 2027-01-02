@@ -18,7 +18,7 @@ void item_info_format_imbue_puzzle_line_shared_step_a_inner_step(uintptr_t param
     uintptr_t t5;
     *out_ecx = param_1;
     *out_edx = in_edx;
-    t1 = item_info_format_imbue_puzzle_line_shared_step_a_inner_step_shared_step(param_1, param_2, param_2);
+    t1 = item_info_format_imbue_puzzle_line_shared_step_a_inner_step_shared_step(param_1, param_2, in_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -30,13 +30,13 @@ void item_info_format_imbue_puzzle_line_shared_step_a_inner_step(uintptr_t param
     }
     *out_eax = (uint32_t)eax;
     *out_edx = (uintptr_t)param_3;
-    t4 = item_info_format_imbue_puzzle_line_shared_step_a_inner_step_inner_step(ecx, (uint8_t *)param_3, ecx);
+    t4 = item_info_format_imbue_puzzle_line_shared_step_a_inner_step_inner_step(ecx, (uint8_t *)param_3, in_edx);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
     *out_edx = edx;
     {
-        *out_eax = eax;
+        *out_eax = (eax & 0xffffff00u) | (t4 & 0xffu);
         return;
     }
 L_100fee65:;

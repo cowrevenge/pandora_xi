@@ -32,7 +32,7 @@ void YkPartyListBase_do_GetActor(struct o_102022b0_0 *self, uintptr_t arg1, uint
     uintptr_t t9;
     *out_edx = in_edx;
     t1 = *((uint32_t *)&g_10385298.a_0[0].p_14);
-    t2 = ((struct o_101501a0_v627 *)(XI_AT(-20) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx)));
+    t2 = ((struct o_101501a0_v627 *)(XI_AT(-4) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx)));
     t3 = (*out_edx);
     *out_edx = t3;
     {
@@ -41,11 +41,11 @@ void YkPartyListBase_do_GetActor(struct o_102022b0_0 *self, uintptr_t arg1, uint
     }
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (XI_AT(-40) CTkTarget_get_name_color(0xe0d04040u, 0xe0d0d040u, (struct o_101505a0_2 *)t2, (struct o_101505a0_2 *)t4, t1, (*out_eax), (*out_edx), out_ecx, out_edx));
+    t6 = (XI_AT(-24) CTkTarget_get_name_color(0xe0d04040u, 0xe0d0d040u, (struct o_101505a0_2 *)t2, (struct o_101505a0_2 *)t4, t1, (*out_eax), (*out_edx), out_ecx, out_edx));
     t7 = (*out_edx);
     *out_eax = arg2;
     *out_edx = t7;
-    t8 = (XI_AT(-32) YkPartyListBase_do_GetCursolShape(self, arg1, arg2, t6, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u));
+    t8 = (XI_AT(-16) YkPartyListBase_do_GetCursolShape(self, arg1, arg2, t6, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     {

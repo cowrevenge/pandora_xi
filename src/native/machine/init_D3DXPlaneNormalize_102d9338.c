@@ -27,7 +27,7 @@ void init_D3DXPlaneNormalize_102d9338(uint32_t self, uint32_t in_edx, uintptr_t 
     ecx = t2;
     edx = t3;
     *out_edx = edx;
-    *out_eax = XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[20])), 0x17u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx, 0u);
+    *out_eax = XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[20])), 8u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx, 0u);
     return;
 }
 

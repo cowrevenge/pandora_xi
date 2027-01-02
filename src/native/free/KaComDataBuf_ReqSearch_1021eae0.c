@@ -10,7 +10,7 @@ void KaComDataBuf_ReqSearch(struct o_1021eae0_0 *param_1, uintptr_t param_2, uin
     uint32_t iVar1;
     uintptr_t piVar2;
     iVar1 = 0;
-    if (0 < (uint32_t)param_3)
+    if (0 < (int32_t)param_3)
     {
         piVar2 = (uintptr_t)param_1->f_c;
         do

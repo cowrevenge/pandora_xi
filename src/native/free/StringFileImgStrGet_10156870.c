@@ -137,7 +137,7 @@ L_101568de:;
     }
     edx = ((uint32_t)edx & 0xffffff00u) | t3;
     arg1->f_4 = (uintptr_t)(&arg1->a_14[0]);
-    t4 = (uintptr_t)(&arg1->a_14[(int32_t)ebp]);
+    t4 = (uintptr_t)arg1 + ebp + 0x14u;
     eax = t4;
     ecx = (uintptr_t)arg6;
     edi = (uint32_t)(t4 - (uintptr_t)arg6);

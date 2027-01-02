@@ -332,7 +332,7 @@ E_100a2dad:;
 L_100a2db8:;
 E_100a2db8:;
     *out_eax = eax;
-    t10 = (uint32_t)((uint32_t)((XI_AT(-12) getMOTDSigForLang(0u, (struct o_100a29f0_1 *)self, eax, esi, (struct o_100a29f0_1 *)esi, out_ecx, &pnx_callee_esi)), 0u));
+    t10 = (uint32_t)((uint32_t)((XI_AT(-8) getMOTDSigForLang(0u, (struct o_100a29f0_1 *)self, eax, esi, (struct o_100a29f0_1 *)esi, out_ecx, &pnx_callee_esi)), 0u));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

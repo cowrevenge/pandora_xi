@@ -31,7 +31,7 @@ void init_D3DXMatrixTranspose(uint32_t in_edx)
     ecx = t2;
     edx = t3;
     reg_edx = edx;
-    reg_eax = XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[36])), 0x17u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx, 0u);
+    reg_eax = XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[36])), 8u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx, 0u);
     return;
 }
 

@@ -326,7 +326,10 @@ E_100100a1eb2:;
         pnx_callee_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        return (XI_AT(0) recv_do_SearthPcNameIndex(0u, 0u, (*out_ebp), reg_ebx, reg_edi, reg_esi, (*out_ebp), reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        pnx_callee_eax = (XI_AT(0) recv_do_SearthPcNameIndex(0u, 0u, (*out_ebp), reg_ebx, reg_edi, reg_esi, (*out_ebp), reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        *out_eax = pnx_callee_eax;
+        *out_ebp = in_ebp;
+        return pnx_callee_eax;
     }
 }
 

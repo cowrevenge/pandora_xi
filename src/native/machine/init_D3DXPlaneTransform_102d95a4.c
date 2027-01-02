@@ -28,7 +28,7 @@ uintptr_t init_D3DXPlaneTransform_102d95a4(uint32_t self, uint32_t in_edx, uintp
     ecx = t2;
     edx = t3;
     *out_edx = edx;
-    return XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[33])), 0x17u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx, 0u);
+    return XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[33])), 12u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx, 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -15,7 +15,7 @@ uint32_t gcGuildGetList_shared_step_wrapper_wrapper(void *self, struct o_1007b0f
     uintptr_t t4;
     t1 = (in_eax & 0xffff0000u) | arg3->f_4;
     *out_ecx = (uintptr_t)self;
-    *out_edx = in_edx;
+    *out_edx = (uintptr_t)(uint32_t)in_edx;
     t2 = (gcGuildGetList_shared_step_wrapper(1u, t1, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t3 = (*out_ecx);
     t4 = (*out_edx);
