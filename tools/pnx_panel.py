@@ -47,6 +47,9 @@ NOWIN = 0x08000000 if os.name == 'nt' else 0
 DETACH = (0x00000200 | 0x08000000) if os.name == 'nt' else 0    # hidden shared console for children
 FAST_SECS = 3
 SLOW_SECS = 30
+# The completed 32-bit Git checkpoint.  Do not follow a moving HEAD while the
+# 64-bit judge is still rewriting the working tree.
+GIT32_CHECKPOINT = 'ac3350a61'
 
 PIPE_RE = re.compile(r'campaign256|build256\.py|quarantine256|gen_seam_defs256')
 FARM_RE = re.compile(r'drain230|queue32')
@@ -128,6 +131,48 @@ def ago(secs):
     return '%.1fh' % (secs / 3600.0)
 
 
+def git_checkpoint32(repo, head=None):
+    """Read the committed 32-bit board, never the dirty working-tree store."""
+    if head is None:
+        head = GIT32_CHECKPOINT
+
+    def show(rel):
+        rc, lines = run(['git', 'show', '%s:%s' % (head, rel)], repo, 60)
+        return '\n'.join(lines) if rc == 0 else None
+
+    readme = show('README.md')
+    if not readme:
+        return {'head': head[:12]}
+    native = re.search(r'^native\s+[#.]+\s+([0-9.]+)%\s+([\d,]+)\s+/\s+([\d,]+)',
+                       readme, re.M)
+    judged_line = re.search(
+        r'^judged\s+[#.]+\s+([0-9.]+)%\s+([\d,]+)\s+/\s+([\d,]+).*?([\d,]+)\s+rows judged there',
+        readme, re.M)
+    result = {'head': head[:12]}
+    if native:
+        result.update(native=int(native.group(2).replace(',', '')),
+                      native_total=int(native.group(3).replace(',', '')),
+                      native_pct=100.0 * int(native.group(2).replace(',', '')) /
+                      int(native.group(3).replace(',', '')))
+    if judged_line:
+        result.update(judged_gold=int(judged_line.group(2).replace(',', '')),
+                      judge_total=int(judged_line.group(3).replace(',', '')),
+                      judged=int(judged_line.group(4).replace(',', '')))
+    store_text = show('notes/judged_x86.json')
+    if store_text:
+        try:
+            store = json.loads(store_text)
+            result['judged'] = len(store)
+            result['judged_gold'] = sum(1 for v in store.values()
+                                        if isinstance(v, dict) and v.get('tier') == 'gold')
+            result['trusted'] = sum(1 for v in store.values()
+                                    if isinstance(v, dict) and v.get('tier') == 'gold'
+                                    and v.get('verified'))
+        except (TypeError, ValueError, AttributeError):
+            pass
+    return result
+
+
 class Model:
     def __init__(self, repo):
         self.repo = repo
@@ -141,6 +186,8 @@ class Model:
         self._procs = None
         self._procs_at = 0.0
         self._revive_at = 0.0
+        self._checkpoint_key = None
+        self._checkpoint = {}
 
     def start(self):
         # poll on ITS OWN thread: a process list costs seconds (PowerShell), and it must never
@@ -270,6 +317,15 @@ class Model:
                 break
 
         last_push = run(['git', 'log', '--oneline', '-1'], repo, 20)[1]
+        checkpoint_key = GIT32_CHECKPOINT
+        if checkpoint_key != self._checkpoint_key:
+            self._checkpoint_key = checkpoint_key
+            self._checkpoint = git_checkpoint32(repo)
+        git32 = self._checkpoint
+        # The 32-bit card is a Git measurement, not the live dirty verdict store.
+        judged = int(git32.get('judged') or 0)
+        gold = int(git32.get('judged_gold') or 0)
+        trusted = int(git32.get('trusted') or 0)
 
         # scoreboard numbers: everything is a fraction of a named denominator, never a bare claim
         def pct(a, b):
@@ -282,16 +338,20 @@ class Model:
             t64 = json.load(open(os.path.join(repo, 'notes', 'true64.json'), encoding='utf-8'))
         except (OSError, ValueError):
             pass
-        score = true64_rows(t64) + engine_rows(eng, eng_age, wanted, watt) + [
-            ('units native', '%s' % units, ''),
-            ('compiled x64', '%s' % b.get('compiled_x64'), pct(int(b.get('compiled_x64') or 0), units)),
-            ('compiled x86', '%s' % b.get('compiled_x86'), pct(int(b.get('compiled_x86') or 0), units)),
-            ('judged (32-bit)', '%s' % judged, pct(judged, den)),
-            ('gold, boxed included', '%s' % gold, 'equal to the original; NOT the score'),
-            ('trusted, boxed included', '%s' % trusted, ''),
-            ('DLL linked', 'YES' if b.get('dll_linked') == 1 else 'NO',
+        # The two cards at the top own the headline numbers.  The tabs below own
+        # their supporting detail, so a number is not printed in both places.
+        score64 = true64_rows(t64, include_gold=False)
+        score32 = [
+            ('Git checkpoint', git32.get('head') or 'NOT AVAILABLE', 'committed result; dirty tree not used'),
+            ('judged gold (Git, background)', '%s / %s' % (gold, judged), pct(gold, judged)),
+            ('trusted (Git)', '%s' % trusted, 'gold with sabotage control passed'),
+            ('compiled x64 (working tree)', '%s' % b.get('compiled_x64'),
+             pct(int(b.get('compiled_x64') or 0), units)),
+            ('compiled x86 (working tree)', '%s' % b.get('compiled_x86'),
+             pct(int(b.get('compiled_x86') or 0), units)),
+            ('DLL linked (working tree)', 'YES' if b.get('dll_linked') == 1 else 'NO',
              '%s link errors' % b.get('link_errors')),
-            ('compile failures', '%s' % fails, ''),
+            ('compile failures (working tree)', '%s' % fails, ''),
             ('boot set', '%s' % boot, ''),
         ]
         for tag in ('boot_unjudged', 'boot_fail', 'frame'):
@@ -301,7 +361,7 @@ class Model:
                                                   'boot_fail': 'pool_boot_fail256.json',
                                                   'frame': 'pool_frame256.json'}[tag]),
                                     encoding='utf-8'))
-                score.append(('pool %s' % tag, '%s' % len(pl), 'queued for farm'))
+                score32.append(('pool %s' % tag, '%s' % len(pl), 'queued for farm'))
             except (OSError, ValueError):
                 pass
         boot_judged = None
@@ -309,9 +369,12 @@ class Model:
             unj = json.load(open(os.path.join(repo, 'build', 'judge', 'pool_boot_unjudged256.json'),
                                  encoding='utf-8'))
             boot_judged = int(boot) - len(unj)
-            score.append(('boot judged', '%s/%s' % (boot_judged, boot), pct(boot_judged, int(boot))))
+            score32.append(('boot judged', '%s/%s' % (boot_judged, boot), pct(boot_judged, int(boot))))
         except (OSError, ValueError):
             pass
+        score_engine = engine_rows(eng, eng_age, wanted, watt)
+        # Keep the old flat value for callers that only need the selftest output.
+        score = score64 + score32 + score_engine
 
         def age_of(path):
             try:
@@ -333,7 +396,8 @@ class Model:
                 worker_tail=self.worker_tail(repo),
                 last_push=(last_push[0] if last_push else '(no git)'),
                 stop_armed=os.path.isfile(os.path.join(repo, 'build', 'STOP256')),
-                score=score, drops=self.drops_cached(),
+                score=score, score64=score64, score32=score32, score_engine=score_engine,
+                git32=git32, drops=self.drops_cached(),
                 t64=t64, eng=eng, eng_age=eng_age, eng_live=eng_live, eng_wanted=wanted,
                 eng_tail=tail(os.path.join(repo, 'build', 'engine', 'conductor.log'), 14),
                 lane_tail=tail(os.path.join(repo, 'build', 'ai_lane', 'lane.log'), 14),
@@ -357,16 +421,23 @@ class Model:
             return dict(self.snap)
 
 
-def true64_rows(t):
-    """The score. Only true 64-bit units count (tools/pnx_true64.py); notes/true64.json is recounted every 5 minutes."""
+def true64_rows(t, include_gold=True):
+    """The 64-bit detail. Only true 64-bit units count (tools/pnx_true64.py).
+
+    The headline is optionally supplied by the panel's goal card instead of being
+    repeated in the detail tab.
+    """
     if not t:
         return [('TRUE 64-BIT', 'NOT COUNTED YET', 'python tools/pnx_true64.py')]
     tot = float(t.get('total') or 21505)
-    rows = [('TRUE 64-BIT GOLD', '%s' % t.get('gold_true64'), '%.2f%% of %d | counted %s'
-             % (100.0 * int(t.get('gold_true64') or 0) / tot, tot, t.get('at'))),
-            ('  64-bit, waiting for the judge', '%s' % t.get('waiting_for_judge', 0), 'rewritten, new text not judged yet'),
-            ('  gold but boxed', '%s' % t.get('gold_boxed'), 'still 32-bit inside, not counted'),
-            ('  units true 64-bit', '%s' % t.get('true64'), '%s boxed' % t.get('boxed'))]
+    rows = []
+    if include_gold:
+        rows.append(('TRUE 64-BIT GOLD', '%s' % t.get('gold_true64'), '%.2f%% of %d | counted %s'
+                     % (100.0 * int(t.get('gold_true64') or 0) / tot, tot, t.get('at'))))
+    rows.extend([
+        ('  64-bit, waiting for the judge', '%s' % t.get('waiting_for_judge', 0), 'rewritten, new text not judged yet'),
+        ('  gold but boxed', '%s' % t.get('gold_boxed'), 'still 32-bit inside, not counted'),
+        ('  units true 64-bit', '%s' % t.get('true64'), '%s boxed' % t.get('boxed'))])
     alone = t.get('only_this_reason') or {}
     for k, n in sorted((t.get('reasons') or {}).items(), key=lambda x: -x[1]):
         rows.append(('    needs ' + k.replace('_', ' '), '%s' % n, '%s need only this' % alone.get(k, 0)))
@@ -485,15 +556,37 @@ class View:
         self.header = tk.Label(root, text='...', bg='#0d1117', fg='#f85149',
                                font=('Consolas', 14, 'bold'), anchor='w', justify='left')
         self.header.pack(fill='x', padx=12, pady=(10, 0))
-        self.big = tk.Label(root, text='...', bg='#0d1117', fg='#3fb950',
-                            font=('Consolas', 30, 'bold'), anchor='w')
-        self.big.pack(fill='x', padx=12)
-        self.sub = tk.Label(root, text='', bg='#0d1117', fg='#e6edf3',
-                            font=('Consolas', 11), anchor='w', justify='left')
-        self.sub.pack(fill='x', padx=12)
+        # Two headline cards: the main 64-bit goal and the separate 32-bit
+        # background job.  Detailed numbers live in their own tabs below.
+        cards = tk.Frame(root, bg='#0d1117')
+        cards.pack(fill='x', padx=12, pady=(8, 0))
+        self.goal_card = tk.Frame(cards, bg='#161b22', highlightbackground='#30363d',
+                                  highlightthickness=1, padx=10, pady=8)
+        self.goal_card.pack(side='left', fill='both', expand=True, padx=(0, 6))
+        self.goal_title = tk.Label(self.goal_card, text='64-BIT / MAIN GOAL', bg='#161b22',
+                                   fg='#3fb950', font=('Consolas', 12, 'bold'), anchor='w')
+        self.goal_title.pack(fill='x')
+        self.goal_big = tk.Label(self.goal_card, text='...', bg='#161b22', fg='#3fb950',
+                                 font=('Consolas', 22, 'bold'), anchor='w')
+        self.goal_big.pack(fill='x', pady=(5, 0))
+        self.goal_sub = tk.Label(self.goal_card, text='', bg='#161b22', fg='#e6edf3',
+                                 font=('Consolas', 10), anchor='w', justify='left', wraplength=520)
+        self.goal_sub.pack(fill='x')
+        self.bg_card = tk.Frame(cards, bg='#161b22', highlightbackground='#30363d',
+                                highlightthickness=1, padx=10, pady=8)
+        self.bg_card.pack(side='left', fill='both', expand=True, padx=(6, 0))
+        self.bg_title = tk.Label(self.bg_card, text='32-BIT / GIT CHECKPOINT', bg='#161b22',
+                                 fg='#d29922', font=('Consolas', 12, 'bold'), anchor='w')
+        self.bg_title.pack(fill='x')
+        self.bg_big = tk.Label(self.bg_card, text='...', bg='#161b22', fg='#d29922',
+                               font=('Consolas', 22, 'bold'), anchor='w')
+        self.bg_big.pack(fill='x', pady=(5, 0))
+        self.bg_sub = tk.Label(self.bg_card, text='', bg='#161b22', fg='#e6edf3',
+                               font=('Consolas', 10), anchor='w', justify='left', wraplength=520)
+        self.bg_sub.pack(fill='x')
         self.provs = tk.Label(root, text='', bg='#0d1117', fg='#8b949e',
                               font=('Consolas', 10), anchor='w', justify='left')
-        self.provs.pack(fill='x', padx=12)
+        self.provs.pack(fill='x', padx=12, pady=(5, 0))
         dropf = tk.Frame(root, bg='#0d1117')
         dropf.pack(fill='x', padx=12, pady=(8, 0))
         tk.Label(dropf, text='Drops (zips in Downloads)', bg='#0d1117', fg='#8b949e',
@@ -524,14 +617,9 @@ class View:
         self.logwhen.pack(side='left')
         nb = ttk.Notebook(root)
         nb.pack(fill='both', expand=True, padx=12, pady=(0, 12))
-        self.score = ttk.Treeview(nb, columns=('n', 'c', 'p'), height=30, show='headings')
-        self.score.heading('n', text='metric')
-        self.score.heading('c', text='count')
-        self.score.heading('p', text='percent / note')
-        self.score.column('n', width=330, anchor='w', stretch=False)
-        self.score.column('c', width=130, anchor='e', stretch=False)
-        self.score.column('p', width=680, anchor='w')       # left: right-aligned text was cut off in a wide window
-        nb.add(self.score, text='Scoreboard')
+        self.score64 = self._score_tab(nb, '64-bit goal')
+        self.score32 = self._score_tab(nb, '32-bit background')
+        self.score_engine = self._score_tab(nb, 'Engine & jobs')
         logpane = tk.Frame(nb, bg='#161b22')
         self.log = tk.Text(logpane, bg='#161b22', fg='#e6edf3', font=('Consolas', 10),
                            relief='flat', wrap='none')
@@ -540,6 +628,17 @@ class View:
         self.nb = nb
         model.start()
         threading.Thread(target=self._loop, daemon=True).start()
+
+    def _score_tab(self, nb, title):
+        tree = ttk.Treeview(nb, columns=('n', 'c', 'p'), height=30, show='headings')
+        tree.heading('n', text='metric')
+        tree.heading('c', text='count')
+        tree.heading('p', text='percent / note')
+        tree.column('n', width=330, anchor='w', stretch=False)
+        tree.column('c', width=150, anchor='e', stretch=False)
+        tree.column('p', width=680, anchor='w')
+        nb.add(tree, text=title)
+        return tree
 
     def btn(self, parent, label, fn, main=False):
         # main=True runs on the UI thread (Tk dialogs must); heavy work inside those handlers
@@ -736,39 +835,42 @@ class View:
         else:
             provers, rate = '%s' % d.get('farm_n'), d.get('rate') or '?'
             gpu = 'engine %s' % ('STARTING' if d.get('eng_wanted') else 'not started')
-        # two lines: the one-line header ran off the right edge of the window before the engine was added to it
+        # One status line only.  Farm/GPU/build detail belongs in Engine & jobs,
+        # not repeated here and in the score tabs.
         self.header.configure(
-            text='%s: pipeline %s   |   board %s   |   up %ds\nfarm %s (%s provers, %s)   |   %s'
-                 % ('RUNNING' if running else 'IDLE', pipe_txt,
-                    'GREEN' if green else 'RED', int(time.time() - self._t0),
-                    f_txt, provers, rate, gpu),
+            text='%s: pipeline %s   |   up %ds'
+                 % ('RUNNING' if running else 'IDLE', pipe_txt, int(time.time() - self._t0)),
             fg='#f85149' if running else '#8b949e')
         note = getattr(self, '_note', None)
         self.engline.configure(text=note[1] if note and time.time() - note[0] < 120 else '')
         units = int(b.get('units_total') or 0)
-        gold, judged = d.get('gold') or 0, d.get('judged') or 0
-        allf = int(d.get('vendor_total') or 0) or units     # the README's 21,505 - never divide judged by native-only
+        allf = int(d.get('vendor_total') or 0) or units
         t64 = d.get('t64') or {}
         tg = t64.get('gold_true64')
-        gpct = ('%.2f%% true 64-bit%s' % (100.0 * int(tg) / allf, self._delta('true64', int(tg)))
-                if allf and tg is not None else 'true 64-bit: not counted yet')
-        jpct = '%.1f%% judged%s' % (100.0 * judged / allf, self._delta('judged', judged)) if allf else ''
-        self.big.configure(text=gpct + ('   |   %s' % jpct if jpct else ''),
-                           fg='#3fb950' if gold > 0 else '#d29922')
-        self.sub.configure(
-            text='true 64-bit gold %s  |  boxed gold %s (not counted)  |  judged %s / all %s  |  compiled x64 %s/%s  |  '
-                 'boot judged %s/%s  |  link_errors %s  |  failures %s'
-                 % (tg if tg is not None else '-', t64.get('gold_boxed', '-'), d.get('judged'),
-                    d.get('vendor_total') or b.get('units_total'),
-                    b.get('compiled_x64'), units, '-', d.get('boot'),
-                    b.get('link_errors'), d.get('fails')),
-            fg='#e6edf3')
+        total64 = int(t64.get('total') or allf or 0)
+        if total64 and tg is not None:
+            goal_text = '%s / %s gold  (%.2f%%)' % (tg, total64, 100.0 * int(tg) / total64)
+        else:
+            goal_text = 'TRUE 64-BIT: NOT COUNTED YET'
+        self.goal_big.configure(text=goal_text)
+        self.goal_sub.configure(
+            text='Gold true-64-bit functions. Main goal: zero boxed units; boxed code is not counted.')
+        git32 = d.get('git32') or {}
+        native32 = git32.get('native')
+        total32 = git32.get('native_total') or allf
+        if native32 is not None and total32:
+            bg_text = ('%s / %s native  (%.2f%%)' %
+                       (native32, total32, 100.0 * int(native32) / total32))
+        else:
+            bg_text = '32-BIT GIT RESULT: NOT AVAILABLE'
+        self.bg_big.configure(text=bg_text)
+        self.bg_sub.configure(
+            text='Completed 32-bit project in Git (%s). Judge reruns are background only.'
+                 % (git32.get('head') or '?'))
         self.provs.configure(
-            text='Provers: %s running   |   pipeline log %s ago   farm log %s ago   |   data refreshed %ss ago   |   stop %s   |   %s'
-                 % (efarm.get('provers') if d.get('eng_live') else d.get('farm_n'),
-                    ago(d.get('camp_age')), ago(d.get('sup_age')),
-                    int(time.time() - self.model.polled_at) if self.model.polled_at else '...',
-                    'ARMED' if d.get('stop_armed') else 'clear', d.get('last_push')),
+            text='Data refreshed %ss ago   |   stop %s'
+                 % (int(time.time() - self.model.polled_at) if self.model.polled_at else '...',
+                    'ARMED' if d.get('stop_armed') else 'clear'),
             fg='#8b949e')
         pick = self.choice.get()
         lines = {'Pipeline log': d.get('camp_tail'),
@@ -782,12 +884,14 @@ class View:
         age = {'Pipeline log': d.get('camp_age'), 'Farm supervisor': d.get('sup_age'),
                'Engine': d.get('eng_log_age'), 'Repair lane': d.get('lane_log_age')}.get(pick)
         self.logwhen.configure(text='(written %s ago)' % ago(age) if age is not None else '')
-        for iid in self.score.get_children():
-            self.score.delete(iid)
-        for name, count, note in (d.get('score') or []):
-            self.score.insert('', 'end', values=(name, count, note))
-        if not self.score.get_children():
-            self.score.insert('', 'end', values=('(no scoreboard yet)', '', ''))
+        for tree, key in ((self.score64, 'score64'), (self.score32, 'score32'),
+                          (self.score_engine, 'score_engine')):
+            for iid in tree.get_children():
+                tree.delete(iid)
+            for name, count, note in (d.get(key) or []):
+                tree.insert('', 'end', values=(name, count, note))
+            if not tree.get_children():
+                tree.insert('', 'end', values=('(no rows yet)', '', ''))
         names = [os.path.basename(p) for p, _has in (d.get('drops') or [])]
         self.dropbox.configure(values=names)
         if names and self.dropbox.get() not in names:
@@ -808,10 +912,35 @@ def main():
         m = Model(a.repo)
         m.poll()
         d = m.get()
-        for name, count, note in d.get('score') or []:
-            print('%-46s %-14s %s' % (name, count, note))
-        print('selftest ok: %d scoreboard rows, engine %s' % (len(d.get('score') or []),
-                                                               'live' if d.get('eng_live') else 'not live'))
+        t64 = d.get('t64') or {}
+        total64 = int(t64.get('total') or d.get('vendor_total') or 0)
+        tg = t64.get('gold_true64')
+        print('64-BIT / MAIN GOAL')
+        if total64 and tg is not None:
+            print('%s / %s gold (%.2f%% of all functions)' %
+                  (tg, total64, 100.0 * int(tg) / total64))
+        else:
+            print('TRUE 64-BIT: NOT COUNTED YET')
+        git32 = d.get('git32') or {}
+        native32 = git32.get('native')
+        total32 = git32.get('native_total') or d.get('vendor_total') or 0
+        print('\n32-BIT / GIT CHECKPOINT')
+        if native32 is not None and total32:
+            print('%s / %s native (%.2f%%)' %
+                  (native32, total32, 100.0 * int(native32) / total32))
+        else:
+            print('32-BIT GIT RESULT: NOT AVAILABLE')
+        judged, gold = int(git32.get('judged') or 0), int(git32.get('judged_gold') or 0)
+        print('32-bit judge background: %s / %s gold (%.2f%% of judged rows)' %
+              (gold, judged, 100.0 * gold / judged if judged else 0.0))
+        for label, key in (('64-BIT DETAIL', 'score64'), ('32-BIT DETAIL', 'score32'),
+                           ('ENGINE & JOBS', 'score_engine')):
+            print('\n' + label)
+            for name, count, note in d.get(key) or []:
+                print('%-46s %-14s %s' % (name, count, note))
+        print('selftest ok: %d detail rows, engine %s' %
+              (sum(len(d.get(k) or []) for k in ('score64', 'score32', 'score_engine')),
+               'live' if d.get('eng_live') else 'not live'))
         return 0
     if a.after or a.replace:
         import ctypes

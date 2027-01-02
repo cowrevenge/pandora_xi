@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""finaljudgeXXX: drive the 64-bit judge and its grouped repair pass.
+
+No Git checkpoint is used as a score source.  The conductor runs the judge and
+repair lane; pnx_rules.py groups failures and proves one rule over a whole group.
+The script stops only when the 64-bit judge is drained or the deadline expires.
+"""
+import json
+import os
+import subprocess
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+PY = sys.executable.replace('pythonw.exe', 'python.exe')
+NOWIN = 0x08000000 if os.name == 'nt' else 0
+CONDUCTOR = os.path.join(ROOT, 'tools', 'pnx_conductor.py')
+RULES = os.path.join(ROOT, 'tools', 'pnx_rules.py')
+TRUE64 = os.path.join(ROOT, 'notes', 'true64.json')
+ENGINE_STATUS = os.path.join(ROOT, 'build', 'engine', 'status.json')
+DEADLINE_SECS = 24 * 60 * 60
+
+
+def call(args):
+    try:
+        p = subprocess.run(args, cwd=ROOT, stdout=subprocess.PIPE,
+                           stderr=subprocess.STDOUT, text=True, encoding='utf-8',
+                           errors='replace', timeout=120, creationflags=NOWIN)
+        if p.stdout:
+            print(p.stdout.rstrip(), flush=True)
+        return p.returncode
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        print('%s: %r' % (args, exc), flush=True)
+        return 99
+
+
+def load(path):
+    try:
+        with open(path, encoding='utf-8') as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def score():
+    d = load(TRUE64)
+    total = int(d.get('total') or 0)
+    gold = int(d.get('gold_true64') or 0)
+    return {
+        'total': total, 'gold': gold, 'true64': int(d.get('true64') or 0),
+        'boxed': int(d.get('boxed') or 0), 'waiting': int(d.get('waiting_for_judge') or 0),
+        'at': d.get('at') or '?',
+    }
+
+
+def grouped_failures():
+    """Use the existing grouper; large causes are handled as one rule group."""
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import pnx_rules as R
+    groups, counts = R.world()
+    top = sorted(groups.items(), key=lambda item: -len(item[1]))[:5]
+    return counts.get('fail for their own reason', 0), [
+        '%s=%d' % (name, len(cases)) for name, cases in top]
+
+
+def request_finish():
+    call([PY, RULES, 'finish'])
+    call([PY, CONDUCTOR, 'finish'])
+
+
+def wait_for_conductor(seconds=900):
+    deadline = time.time() + seconds
+    while time.time() < deadline:
+        if load(ENGINE_STATUS).get('note') == 'finished':
+            return True
+        time.sleep(15)
+    return False
+
+
+def main():
+    # Both commands refuse to start a duplicate owner.
+    call([PY, CONDUCTOR, 'start'])
+    call([PY, RULES, 'start'])
+    deadline = time.time() + DEADLINE_SECS
+    last_report = 0.0
+    fail_own = None
+    while time.time() < deadline:
+        s = score()
+        now = time.time()
+        if now - last_report >= 300:
+            try:
+                fail_own, top = grouped_failures()
+                print('64-bit judge: %d/%d gold (%.2f%%), waiting=%d, boxed=%d, failed groups=%d; largest=%s'
+                      % (s['gold'], s['total'], 100.0 * s['gold'] / s['total'] if s['total'] else 0,
+                         s['waiting'], s['boxed'], fail_own, ', '.join(top) or 'none'), flush=True)
+            except Exception as exc:  # a bad scan must not stop the judge
+                print('group scan: %r' % (exc,), flush=True)
+            last_report = now
+        # Full coverage is the target.  Also recognize a drained judge when all
+        # currently true-64-bit units are gold; boxed units remain explicitly
+        # excluded instead of being mislabeled as 100%.
+        full = s['total'] > 0 and s['gold'] >= s['total']
+        drained = (s['total'] > 0 and s['waiting'] == 0 and fail_own == 0
+                   and s['gold'] >= s['true64'])
+        if full or drained:
+            print('finaljudgeXXX: judge complete: %d/%d gold; boxed=%d; waiting=%d'
+                  % (s['gold'], s['total'], s['boxed'], s['waiting']), flush=True)
+            request_finish()
+            wait_for_conductor()
+            return 0
+        time.sleep(30)
+    print('finaljudgeXXX: deadline reached; requesting graceful finish', flush=True)
+    request_finish()
+    wait_for_conductor()
+    return 2
+
+
+if __name__ == '__main__':
+    sys.exit(main())
