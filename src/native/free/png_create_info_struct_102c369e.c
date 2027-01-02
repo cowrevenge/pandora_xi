@@ -65,6 +65,7 @@ L_102c36aa:;
     t4 = ((void *)(*out_ecx));
     t5 = (*out_edx);
     arg_0x4 = t3;
+    a_4.f_0 = t3;
     if (t3 != 0)
     {
         ecx = t4;

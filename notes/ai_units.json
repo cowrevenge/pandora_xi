@@ -13968,6 +13968,19 @@
   "ts": "2026-12-26T18:37:14",
   "was": "memory"
  },
+ "102c369e": {
+  "attempt": 3,
+  "file": "src/native/free/png_create_info_struct_102c369e.c",
+  "hsha": "98e14ffc46179ccea977bd51b509b9d455f38dda",
+  "inc": {
+   "png_create_struct_2_102c4359.h": "c12833747e9971ba811cb6175bef5f00b735d6e9",
+   "png_info_init_3_102c3723.h": "a7119cf28ec038f84739abad90fd4eeada74969c"
+  },
+  "model": "nano",
+  "sha": "6e15ba7dadeb43d31b048cd03ec58ed70253b2dc",
+  "ts": "2027-01-02T10:28:34",
+  "was": "memory"
+ },
  "102c9d40": {
   "attempt": 1,
   "file": "src/native/free/atrac3_enc_reinit_102c9d40.c",
