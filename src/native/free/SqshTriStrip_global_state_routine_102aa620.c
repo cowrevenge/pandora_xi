@@ -38,7 +38,7 @@ uintptr_t SqshTriStrip_global_state_routine(uintptr_t arg_0x4, uintptr_t arg_0x8
     t6 = g_109aaac0;
     t7 = g_109aaabc;
     arg_0x8 = t5;
-    t8 = (uintptr_t)(&t7->a_0[(int32_t)t6]);
+    t8 = (uintptr_t)t7 + (uintptr_t)t6 * 0xcu;
     arg_0x4 = t8;
     *out_edx = t8;
     (XI_AT(0) sqshUtilMakeNormal((void *)t7, arg_0x10, arg_0x4, arg_0x8, arg_0xc, t6 * 3u, 0u, 0u, t8, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));

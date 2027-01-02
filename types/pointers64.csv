@@ -9627,7 +9627,6 @@ parameter,10289f70 SqxfXformM_Init,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10289fb0 sqxfXformTD_do_ZeroDwords_inner_step,arg_0x4,uintptr_t,1,passed on or copied as one
 parameter,10289fb0 sqxfXformTD_do_ZeroDwords_inner_step,param_1,uintptr_t,1,passed on or copied as one
 parameter,1028a010 sqxfXformMNew,param_1,uintptr_t,1,passed on or copied as one
-parameter,1028a040 sqxfXformMNew_shared_step,arg_0x4,uintptr_t,1,passed on or copied as one
 parameter,1028a040 sqxfXformMNew_shared_step,arg_0x8,uintptr_t,1,passed on or copied as one
 parameter,1028a040 sqxfXformMNew_shared_step,param1,uintptr_t,1,passed on or copied as one
 parameter,1028a040 sqxfXformMNew_shared_step,param2,uintptr_t,1,passed on or copied as one
@@ -9693,6 +9692,8 @@ parameter,1028dc20 sqmdSnapNew,in_edi,uintptr_t,1,passed on or copied as one
 parameter,1028dc20 sqmdSnapNew,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1028e170 sqsnSceneNew,in_edi,uintptr_t,1,passed on or copied as one
 parameter,1028e170 sqsnSceneNew,in_esi,uintptr_t,1,passed on or copied as one
+parameter,1028e1d0 SqsnScene_Free,arg_0x4,uintptr_t,1,passed on or copied as one
+parameter,1028e1d0 SqsnScene_Free,in_eax,uintptr_t,1,passed on or copied as one
 parameter,1028ed20 SqsnScene_AddCamera,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,1028ed20 SqsnScene_AddCamera,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1028ee00 SqsnScene_LayerAddItem,arg_0x4,uintptr_t,1,passed on or copied as one

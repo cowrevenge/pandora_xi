@@ -4,7 +4,7 @@
 
 uintptr_t D3DXVec2Normalize(void *self, uint32_t in_eax, uint32_t in_edx)
 {
-    return XI_CALL((uintptr_t)(*(&g_103cc410.a_4[45])), 0x17u, (uintptr_t)in_eax, (uintptr_t)self, (uintptr_t)in_edx, 0u);
+    return XI_CALL((uintptr_t)(*(&g_103cc410.a_4[45])), 0xcu, (uintptr_t)in_eax, (uintptr_t)self, (uintptr_t)in_edx, 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

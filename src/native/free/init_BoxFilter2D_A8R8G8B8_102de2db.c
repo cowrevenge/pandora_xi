@@ -52,7 +52,7 @@ uintptr_t init_BoxFilter2D_A8R8G8B8(void *self, uint32_t in_ebp, uint32_t in_edi
         eax = (uintptr_t)c_102de199;
     }
     *out_edx = edx;
-    return XI_CALL_AT(0, (uintptr_t)g_103ccb48, 0x17u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx, 0u);
+    return XI_CALL_AT(0, (uintptr_t)g_103ccb48, 0xcu, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx, 0u);
 }
 
 #undef isMMXprocessor

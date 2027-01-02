@@ -7,8 +7,8 @@
 void sqrdTextureDestroy(uintptr_t *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = ((XI_AT(-12) SqgxTexture_FreeSlot_wrapper((struct o_10298bf0_0 *)((struct o_10298b80_2 *)(*out_eax)), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    uintptr_t pnx_callee_ecx = *out_ecx;
+    *out_eax = ((XI_AT(-12) SqgxTexture_FreeSlot_wrapper((struct o_10298bf0_0 *)((struct o_10298b80_2 *)(*param_1)), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     *out_eax = (XI_AT(-24) sqMemFree(*param_1, (uintptr_t)(&g_103bbde4), 0x40, 0u, out_eax, &pnx_callee_ecx, out_edx));
     *param_1 = 0;
     return;

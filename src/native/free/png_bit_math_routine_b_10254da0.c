@@ -57,6 +57,7 @@ L_10254dc5:;
     self->f_8 = 0u;
     self->f_c = 0u;
     *out_edx = t8;
+    *out_eax = 0u;
     return;
 }
 

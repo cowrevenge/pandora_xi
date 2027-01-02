@@ -90,7 +90,7 @@ L_1010205e:;
     arg_0x4 = t8;
     eax = t8;
     t9 = arg_0x4;
-    if (arg7[(uint8_t)t9] > arg_0x8)
+    if (arg7[(uint8_t)t9] > (uint8_t)arg_0x8)
     {
         ecx = (uint8_t)t9;
         ebx = ((uint32_t)in_ebx & 0xffffff00u) | arg_0x18;
@@ -148,7 +148,7 @@ L_1010215d:;
     }
 L_1010217a:;
     t10 = arg_0xc;
-    if (arg7[(uint8_t)t10] > arg_0x10)
+    if (arg7[(uint8_t)t10] > (uint8_t)arg_0x10)
     {
         cf = arg7[(uint8_t)t10] < arg_0x10;
         pf = PARITY((uint8_t)(arg7[(uint8_t)t10] - arg_0x10));
@@ -209,12 +209,12 @@ L_101021d4:;
         eax = arg9;
         goto L_10102208;
     }
-    if (arg_0x8 < 0x63u)
+    if ((uint8_t)arg_0x8 < 0x63u)
     {
         eax = arg9;
         goto L_10102208;
     }
-    if (((uint16_t)((uint32_t)esi)) > (uint32_t)arg_0x28)
+    if (((uint16_t)((uint32_t)esi)) > (uint16_t)arg_0x28)
     {
         eax = arg9;
         goto L_10102208;

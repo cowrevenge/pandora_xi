@@ -38,7 +38,7 @@ L_101a8653:;
     t1 = self->f_66c;
     self->a_644[(uint8_t)arg1].f_1 = (uint8_t)((uint8_t)t1);
     self->a_644[(uint8_t)arg1].f_0 = (uint8_t)arg_0x8;
-    arg_0x8 = (uint32_t)((uint8_t)arg1);
+    arg_0x8 = ((uint32_t)arg_0x8 & 0xffffff00u) | ((uint32_t)((uint8_t)arg1));
     t2 = (uint32_t)arg_0x8;
     self->f_66c = (uint8_t)((uint8_t)arg1);
     eax = t2;
@@ -69,7 +69,7 @@ L_101a8696:;
         goto L_101a86b1;
     }
     eax = self->a_644[(uint8_t)((uint32_t)eax)].f_1;
-    arg_0x8 = (uint32_t)((uint8_t)((uint32_t)eax));
+    arg_0x8 = ((uint32_t)arg_0x8 & 0xffffff00u) | ((uint32_t)((uint8_t)((uint32_t)eax)));
     eax = (uint32_t)arg_0x8;
     goto L_101a86ab;
     return (uint32_t)eax;

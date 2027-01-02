@@ -6,8 +6,7 @@
 void FsConfig_setConfigValue_wrapper(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = 0u;
+    uintptr_t pnx_callee_ecx = param_1;
     ((XI_AT(-12) FsConfig_setConfigValue(178u, (*out_eax), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     return;
 }

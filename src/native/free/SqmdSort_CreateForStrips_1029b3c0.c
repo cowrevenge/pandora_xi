@@ -29,10 +29,10 @@ uintptr_t SqmdSort_CreateForStrips(void *self, uint32_t arg4, uintptr_t *arg1, u
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t1 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103bc66c));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    sq_debug_printf(-24, (uintptr_t)(&g_103bc69c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc69c));
+    sq_debug_printf(-24, (uintptr_t)(&g_103bc69c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc69c), (uintptr_t)(&g_103b379c));
     return 0u;
 L_1029b3f2:;
     t4 = ((XI_AT(-12) sqmdSortNew(0u, 0u, in_edi, in_esi, out_eax, out_ecx, out_edx)), ((struct o_1029b3c0_v16 *)(*out_eax)));

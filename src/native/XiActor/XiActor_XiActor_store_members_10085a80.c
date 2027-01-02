@@ -12,7 +12,7 @@ uint32_t XiActor_XiActor_store_members(struct o_10085a80_0 *self, uint32_t arg1)
     }
     eax = (arg1 & 0xffffff00u) | self->f_b2_1;
     self->f_b2_1 = (uint8_t)(eax & 0xfdu);
-    return eax;
+    return (eax & 0xffffff00u) | (eax & 0xfdu);
 L_10085a99:;
     self->f_b2_1 = (uint8_t)((uint8_t)(eax | 2u));
     return (uint32_t)((eax & 0xffffff00u) | ((uint8_t)(eax | 2u)));

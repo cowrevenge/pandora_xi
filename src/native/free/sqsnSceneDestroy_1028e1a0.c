@@ -8,7 +8,7 @@ void sqsnSceneDestroy(struct o_10005a40_v6732 *param_1, uintptr_t *out_eax, uint
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (XI_AT(-12) SqsnScene_Free((void *)(*out_ecx), (*out_eax), (*out_edx), (*out_eax), &pnx_callee_ecx, out_edx));
+    *out_eax = (XI_AT(-12) SqsnScene_Free((void *)(*out_ecx), param_1->f_0, (*out_edx), param_1->f_0, &pnx_callee_ecx, out_edx));
     *out_eax = (XI_AT(-24) sqMemFree(param_1->f_0, (uintptr_t)(&g_103ba694), 0x4b, 0u, out_eax, &pnx_callee_ecx, out_edx));
     param_1->f_0 = 0;
     return;

@@ -24,7 +24,7 @@ uintptr_t YkWndMapMain_LoadGroup(uintptr_t self, uintptr_t *out_ecx)
         {
             eax = g_105781f8;
             KaHelpMes_SetLoadMes((struct o_10221270_0 *)(eax + 0x20u), 4u, &pnx_callee_eax, &reg_edx);
-            t1 = (*out_ecx);
+            t1 = eax + 0x20u;
             ecx = t1;
         }
         t2 = ((uint32_t)ecx & 0xffff0000u) | ((struct o_1007d2c0_v32 *)g_10663888)->a_0[1].f_6e_2;

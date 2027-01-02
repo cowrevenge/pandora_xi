@@ -12,7 +12,7 @@ uint32_t CXiControlActor_IsControlLock_Set(struct o_100aa8b0_0 *self, uint32_t a
     }
     t1 = self->f_fc + 1u;
     self->f_fc = t1;
-    return eax;
+    return t1;
 L_100aa8c8:;
     if (((uint8_t)arg1) != 0u)
     {

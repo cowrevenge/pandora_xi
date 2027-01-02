@@ -45,7 +45,7 @@ void XiDancerActor_CXiDancerActor_ApplyStateBlock(struct o_100ab9a0_0 *self, str
     uintptr_t t9;
     t1 = arg_0x10;
     *out_edx = in_edx;
-    Acter_CopySixDwordsTo7C((struct o_10093430_0 *)arg1, 0u);
+    Acter_CopySixDwordsTo7C((struct o_10093430_0 *)arg1, t1);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_eax = (uintptr_t)(&arg1->a_4[0]);

@@ -19,8 +19,7 @@ void sound_command_set_listener_b(struct o_1024b7e0_0 *param_1, uintptr_t *out_e
     t3 = param_1->f_4;
     *out_eax = (uintptr_t)param_1;
     t4 = param_1->f_0;
-    (XI_AT(-20) sound_command_set_listener_b_inner_step(t3, t1, t4, (uintptr_t)t3, t2, t4, out_edx));
-    t5 = 0u;
+    t5 = (uint32_t)(XI_AT(-20) sound_command_set_listener_b_inner_step(t3, t1, t4, (uintptr_t)t3, t2, t4, out_edx));
     t6 = (uint32_t)(*out_edx);
     eax = t5;
     edx = t6;

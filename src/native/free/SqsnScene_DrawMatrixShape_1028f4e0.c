@@ -18,7 +18,7 @@ void SqsnScene_DrawMatrixShape(struct o_1028f4e0_0 *param_1, struct o_1028f4e0_1
     sqgxMatrixShape(t1, (*out_eax), out_ecx, out_edx);
     t2 = param_1->f_18 + (param_1->f_1c * 0xcu);
     t3 = param_2->f_18;
-    (XI_AT(-24) SqsnScene_DrawPassByKind(0u, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, (uintptr_t)t3, 0, out_ecx, out_edx));
+    (XI_AT(-24) SqsnScene_DrawPassByKind(0u, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, (uintptr_t)t3, (struct o_102993d0_t3 **)param_2, out_ecx, out_edx));
     reg_esi = in_esi;
     return;
 }

@@ -4,12 +4,13 @@
 
 void XiActor_GetMou4(struct o_100846b0_0 *param_1, uintptr_t *out_eax)
 {
-    if (param_1->f_70 == 0)
+    uint32_t f_70 = *(uint32_t *)((uintptr_t)param_1 + 0x70);
+    if (f_70 == 0)
     {
         *out_eax = 0x34756f6d;
         return;
     }
-    *out_eax = param_1->f_70->a_0[3].f_0_4;
+    *out_eax = *(uint32_t *)((uintptr_t)f_70 + 0x168);
     return;
 }
 

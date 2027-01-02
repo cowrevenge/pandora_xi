@@ -22,7 +22,7 @@ uintptr_t init_D3DXMatrixShadow(void *self, uint32_t in_edx, uintptr_t *out_ecx,
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    return XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[26])), 0x17u, (uintptr_t)t1, (uintptr_t)t2, (uintptr_t)t3, 0u);
+    return XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[26])), 0xcu, (uintptr_t)t1, (uintptr_t)t2, (uintptr_t)t3, 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

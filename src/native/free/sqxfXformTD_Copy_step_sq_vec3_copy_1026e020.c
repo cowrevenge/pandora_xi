@@ -12,7 +12,7 @@ void sqxfXformTD_Copy_step_sq_vec3_copy(struct o_1026e020_0 *arg1, struct o_1026
     uintptr_t t2;
     uint32_t t3;
     *out_edx = in_edx;
-    (XI_AT(-20) sqxfXformMNew_shared_step((uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg1, (uintptr_t)arg2));
+    (XI_AT(-20) sqxfXformMNew_shared_step((uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)out_ecx, (uintptr_t)out_edx));
     t1 = (uint32_t)(*out_edx);
     *out_ecx = (uintptr_t)(&arg1->a_5c[0]);
     sq_vec3_copy((struct o_10274670_0 *)(&arg1->a_5c[0]), (struct o_1010b4a0_v134 *)(&arg2->p_5c));

@@ -33,6 +33,7 @@ uint32_t YkWndCombine_IsSelected(void *self, uint32_t arg1, uint32_t arg2, uintp
     *out_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
     *out_edx = in_edx;
     t1 = ((XI_AT(-8) YkWindows_LoadDatListSync((struct o_n22433 **)g_106634b8, (uint32_t)(*out_eax), (*out_edx), &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
+    *out_eax = t1;
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (uint32_t)menu_tskill2_fn_101e15f0((struct o_1005e4e0_0 *)self, (*out_eax));

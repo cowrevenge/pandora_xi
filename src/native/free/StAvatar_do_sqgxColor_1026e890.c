@@ -63,7 +63,7 @@ void StAvatar_do_sqgxColor(struct o_1000d950_0 *param_1, struct o_10054430_1 *pa
         edx = t3;
         ecx = (((param_3 & 0x8000000fu) - 1u) | 0xfffffff0u) + 1u;
     }
-    t5 = (uintptr_t)(&g_103b11a8.a_0[(int32_t)((uint32_t)ecx)]);
+    t5 = (uintptr_t)(&g_103b11a8.a_0[0]) + (uintptr_t)((uint32_t)ecx * 0x10u);
     *out_eax = (uint32_t)eax;
     *out_ecx = t5;
     *out_edx = edx;

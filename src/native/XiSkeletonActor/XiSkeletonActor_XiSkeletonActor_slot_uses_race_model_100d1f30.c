@@ -9,7 +9,7 @@ void XiSkeletonActor_XiSkeletonActor_slot_uses_race_model(struct o_100d1f30_0 *p
     if (((int32_t)param_2) < 0x20)
     {
         iVar1 = CXiActor_GetModelByteEE((struct o_10084400_0 *)param_1);
-        if (((-1) < (uint32_t)iVar1) && (((uint32_t)iVar1 < 2) || (iVar1 == 6)))
+        if (((-1) < (int32_t)iVar1) && (((uint32_t)iVar1 < 2) || (iVar1 == 6)))
         {
             param_1->f_8a0 = param_2;
             param_1->f_8a4 = (uint8_t)5;

@@ -8,7 +8,6 @@ void SqVtx_in_file_sqVtx(struct o_10299b50_v211 **param_1, uintptr_t *out_eax, u
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = 0u;
     uintptr_t iVar1;
     iVar1 = 0;
     do

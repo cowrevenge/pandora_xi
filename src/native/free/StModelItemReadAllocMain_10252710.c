@@ -175,14 +175,14 @@ E_10252735:;
     t2 = (*out_ecx);
     ecx = t2;
 E_1025274c:;
-    if (arg_0x4 == arg_0x8)
+    if (arg_at_4.tick_count == arg_at_8.tick_count)
     {
-        eax = arg_0x8;
-        edx = arg_0x4;
+        eax = arg_at_8.tick_count;
+        edx = arg_at_4.tick_count;
         goto L_1025278d;
     }
-    eax = arg_0x8;
-    edx = arg_0x4;
+    eax = arg_at_8.tick_count;
+    edx = arg_at_4.tick_count;
 E_1025275b:;
     l_8.f_0 = 2u;
     *out_edx = edx;
@@ -204,13 +204,13 @@ E_10252763:;
     t4 = (*out_ecx);
     ecx = t4;
 E_1025277a:;
-    if (arg_0x4 == arg_0x8)
+    if (arg_at_4.tick_count == arg_at_8.tick_count)
     {
-        eax = arg_0x8;
-        edx = arg_0x4;
+        eax = arg_at_8.tick_count;
+        edx = arg_at_4.tick_count;
         goto L_1025278d;
     }
-    edx = arg_0x4;
+    edx = arg_at_4.tick_count;
 E_10252789:;
     *out_esi = l_4.f_0;
     *out_edx = edx;

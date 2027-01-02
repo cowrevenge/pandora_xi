@@ -23,7 +23,7 @@ void init_D3DXMatrixMultiply(void *self, uint32_t in_edx, uintptr_t *out_ecx, ui
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    reg_eax = XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[2])), 0x17u, (uintptr_t)t1, (uintptr_t)t2, (uintptr_t)t3, 0u);
+    reg_eax = XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.a_4[2])), 0xcu, (uintptr_t)t1, (uintptr_t)t2, (uintptr_t)t3, 0u);
     return;
 }
 
