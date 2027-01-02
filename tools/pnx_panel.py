@@ -398,7 +398,7 @@ class Model:
                 stop_armed=os.path.isfile(os.path.join(repo, 'build', 'STOP256')),
                 score=score, score64=score64, score32=score32, score_engine=score_engine,
                 git32=git32, drops=self.drops_cached(),
-                t64=t64, eng=eng, eng_age=eng_age, eng_live=eng_live, eng_wanted=wanted,
+                t64=t64, watt=watt, eng=eng, eng_age=eng_age, eng_live=eng_live, eng_wanted=wanted,
                 eng_tail=tail(os.path.join(repo, 'build', 'engine', 'conductor.log'), 14),
                 lane_tail=tail(os.path.join(repo, 'build', 'ai_lane', 'lane.log'), 14),
                 eng_log_age=age_of(os.path.join(repo, 'build', 'engine', 'conductor.log')),
@@ -867,9 +867,15 @@ class View:
         self.bg_sub.configure(
             text='Completed 32-bit project in Git (%s). Judge reruns are background only.'
                  % (git32.get('head') or '?'))
+        watt = d.get('watt') or {}
+        gpu_parts = ['GPU %s %.0f/%.0fW' % (g.get('i'), float(g.get('draw') or 0),
+                                           float(g.get('cap') or 0))
+                     for g in watt.get('gpus') or []]
+        gpu_text = ' | '.join(gpu_parts) if gpu_parts else 'GPU watts: NOT TRACKED'
         self.provs.configure(
-            text='Data refreshed %ss ago   |   stop %s'
-                 % (int(time.time() - self.model.polled_at) if self.model.polled_at else '...',
+            text='%s   |   data %ss ago   |   stop %s'
+                 % (gpu_text,
+                    int(time.time() - self.model.polled_at) if self.model.polled_at else '...',
                     'ARMED' if d.get('stop_armed') else 'clear'),
             fg='#8b949e')
         pick = self.choice.get()
