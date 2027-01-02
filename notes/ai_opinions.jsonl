@@ -28224,3 +28224,28 @@
 {"e": "1026d568", "model": "glimmer", "reason": "The fault is caused by XI_CALL_AT calling through the IAT slot address g_10329484 instead of dereferencing it to obtain the closesocket function pointer, and the body has no permitted means to dereference that guest IAT entry.", "says": "nochange", "ts": "2027-01-02T08:20:10", "why": "fault"}
 {"e": "102d98bd", "model": "glimmer", "says": "fix", "ts": "2027-01-02T08:20:28", "why": "call args"}
 {"e": "100f5160", "model": "glimmer", "reason": "The SHIM and UNIT call sqPlayOnlineGetDirectoryName with only the ecx/edx register values, but REFERENCE passes four stack arguments (5, arg1+0xc48, 0x200, 0) and the callee header exposed to UNIT does not accept those arguments, so the call cannot be corrected inside the function body.", "says": "nochange", "ts": "2027-01-02T08:26:20", "why": "call args"}
+{"e": "102b70c0", "model": "nano", "says": "fix", "ts": "2027-01-02T08:32:10", "why": "call args"}
+{"e": "102b70c0", "model": "glimmer", "reason": "The first sq_debug_print_indent call's stack arguments are supplied through the XI_STACK l_8/l_4 locals and the XI_AT(-16) frame, which the shim/judge does not correctly marshal for this call, so no change to the function body alone can make the call arguments match REFERENCE.", "says": "nochange", "ts": "2027-01-02T08:35:29", "why": "call args"}
+{"e": "10111820", "model": "glimmer", "reason": "The differing stack store at sp0+0x20 is made by a callee through the XI_AT/XI_CALL_AT stack-frame setup, not by any statement in the function body, so no body-only edit can correct the value passed to it.", "says": "nochange", "ts": "2027-01-02T08:37:26", "why": "memory"}
+{"e": "1019b8c0", "model": "glimmer", "says": "fix", "ts": "2027-01-02T08:39:11", "why": "eax"}
+{"e": "1019b8c0", "model": "nano", "says": "fix", "ts": "2027-01-02T08:47:11", "why": "eax"}
+{"e": "10111820", "model": "nano", "says": "fix", "ts": "2027-01-02T08:52:00", "why": "memory"}
+{"e": "10111820", "model": "nano", "says": "fix", "ts": "2027-01-02T08:53:04", "why": "memory"}
+{"e": "10111820", "model": "nano", "reason": "The first differing stack store is made by a called function, and UNIT already passes the same arguments and handles its results exactly like REFERENCE.", "says": "nochange", "ts": "2027-01-02T08:54:08", "why": "memory"}
+{"e": "1022b680", "model": "nano", "says": "fix", "ts": "2027-01-02T08:54:46", "why": "eax"}
+{"e": "102c7f2d", "model": "nano", "says": "fix", "ts": "2027-01-02T08:57:01", "why": "memory"}
+{"e": "10278c10", "model": "nano", "says": "fix", "ts": "2027-01-02T08:57:10", "why": "fault"}
+{"e": "102c7f2d", "model": "nano", "says": "fix", "ts": "2027-01-02T08:57:58", "why": "memory"}
+{"e": "10318141", "model": "glimmer", "says": "fix", "ts": "2027-01-02T08:58:35", "why": "memory"}
+{"e": "10278c10", "model": "glimmer", "reason": "The 64-bit SqsnScene_GetEntryAddr wrapper used by UNIT does not expose the in_eax/in_edx inputs and the out_edx result that REFERENCE sets and reads around the 0x1028f450 call, so the loop's entry-pointer/return-value handling cannot be corrected inside sqmdModelShow's body.", "says": "nochange", "ts": "2027-01-02T08:58:36", "why": "fault"}
+{"e": "1026d0ea", "model": "nano", "reason": "The fault occurs inside the unproven fn_103169e0 call, so it cannot be fixed inside UNIT.", "says": "nochange", "ts": "2027-01-02T08:58:37", "why": "fault"}
+{"e": "10252a60", "model": "nano", "reason": "The access fault at address 0 occurs inside the unproven XiFileManager_fn_101c4a30 call, so it cannot be fixed within StModelItem_CheckFileRefs.", "says": "nochange", "ts": "2027-01-02T08:58:38", "why": "fault"}
+{"e": "102c7f2d", "model": "glimmer", "reason": "The shim passes arg_0xc as (double)(uint32_t)rd32(esp+0xc) instead of the 64-bit stack value read by REFERENCE, so no in-body change can recover the original x0.", "says": "nochange", "ts": "2027-01-02T09:00:23", "why": "memory"}
+{"e": "10318141", "model": "nano", "says": "fix", "ts": "2027-01-02T09:00:38", "why": "memory"}
+{"e": "10318141", "model": "nano", "reason": "The missing stores come from fn_10317500 receiving a stale out_ecx because UNIT never copies the register left by free_shift_103183e3 into out_ecx before that call.", "says": "nochange", "ts": "2027-01-02T09:06:28", "why": "memory"}
+{"e": "1022b680", "model": "glimmer", "reason": "The callee `MenuPanels_do_GetSingleton` does not expose its return register through the `out_` mechanism used by UNIT, so the final `eax` value from the first branch cannot be stored to `*out_eax` from inside the function body.", "says": "nochange", "ts": "2027-01-02T09:09:57", "why": "eax"}
+{"e": "1022b680", "model": "nano", "says": "fix", "ts": "2027-01-02T09:16:06", "why": "eax"}
+{"e": "1022b680", "model": "nano", "says": "fix", "ts": "2027-01-02T09:18:12", "why": "eax"}
+{"e": "1022b680", "model": "nano", "says": "fix", "ts": "2027-01-02T09:24:06", "why": "eax"}
+{"e": "10278d20", "model": "nano", "reason": "The fault comes from the shim’s missing guest-stack setup, which UNIT’s body cannot correct.", "says": "nochange", "ts": "2027-01-02T09:29:26", "why": "fault"}
+{"e": "10318141", "model": "glimmer", "says": "fix", "ts": "2027-01-02T09:32:29", "why": "memory"}

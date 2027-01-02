@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T08:26:01",
+ "at": "2027-01-02T09:26:09",
  "classes": {
   "fail/call args": {
    "examples": [
@@ -209,7 +209,7 @@
      "raw": "10 mismatch(es), first at state 36 (call count) fault 0/0 @00000000 00000000/00000001 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=10 afault=43 asym=0 judge=2 states=2000 blocks=3/3 samecrash=15 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3fdc,ecx:0fbc3fdc,edx:1019caaf,ebx:00000014,esi:101273e0,edi:0f896310,ebp:0fbc3824,esp:0fbc37d0 args=80000000,0f89fffc,0fbc3820,80000000"
     }
    ],
-   "rows": 45
+   "rows": 44
   },
   "fail/callee-saved register": {
    "examples": [
@@ -376,10 +376,6 @@
      "raw": "1 mismatch(es), first at state 5 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0f8b4040/c1e710f9 esp=0fbc37e4/0fbc37e4 clean=987 afault=1018 asym=3 judge=2 states=2006 blocks=25/30 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:c1e710f9,ecx:00000000,edx:00000001,ebx:00000001,esi:80000000,edi:108564d1,ebp:00000001,esp:0fbc37d0 args=0f8b4040,00000000,00000000,0f8b0040"
     },
     {
-     "e": "100139e0",
-     "raw": "7 mismatch(es), first at state 2 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0f8b8001/00000001 esp=0fbc37d4/0fbc37d4 clean=884 afault=1117 asym=23 judge=2 states=2008 blocks=52/64 samecrash=358 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:1061979e,ecx:0f8b0040,edx:00000129,ebx:10271088,esi:0fbc3cfc,edi:10c14ff8,ebp:0f89fffc,esp:0fbc37d0 args=00000000,00000000,00000000,00000000"
-    },
-    {
      "e": "10017d20",
      "raw": "10 mismatch(es), first at state 0 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0fbc3dac/00000000 esp=0fbc37d4/0fbc37d4 clean=3 afault=0 asym=0 judge=2 states=2000 blocks=2/2 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3dac,ecx:10b41ed4,edx:10452a71,ebx:0fbc3fdc,esi:0fbc3e18,edi:80000000,ebp:10069b98,esp:0fbc37d0 args=0f89c74a,10233aaf,0fbc3f98,0fbc3fdc"
     },
@@ -430,9 +426,13 @@
     {
      "e": "100279a0",
      "raw": "10 mismatch(es), first at state 0 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 80000000/00000000 esp=0fbc37d4/0fbc37d4 clean=9 afault=0 asym=0 judge=2 states=2000 blocks=2/2 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:80000000,ecx:0fbc3ac0,edx:80000000,ebx:0f89e028,esi:0000000e,edi:1087dd1d,ebp:00000001,esp:0fbc37d0 args=10155290,10af9997,0f8910f8,0fbc38fc"
+    },
+    {
+     "e": "10028140",
+     "raw": "10 mismatch(es), first at state 1 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0fbc37c0/00000000 esp=0fbc37d8/0fbc37d8 clean=0 afault=39 asym=0 judge=2 states=2000 blocks=16/20 samecrash=37 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:80000000,ecx:0f890da8,edx:ffffffff,ebx:00000010,esi:00000001,edi:0fbc3dac,ebp:08080808,esp:0fbc37d0 args=10101010,c9526aa0,10101010,c74644e7"
     }
    ],
-   "rows": 461
+   "rows": 459
   },
   "fail/edx": {
    "examples": [
@@ -537,7 +537,7 @@
      "raw": "10 mismatch(es), first at state 1 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx 00000000/0fbc38f0 esp=0fbc37dc/0fbc37dc clean=0 afault=23 asym=0 judge=2 states=2000 blocks=10/31 samecrash=4 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:df5e9489,ecx:0f89e37a,edx:0fbc38f0,ebx:0fbc3cec,esi:0fbc3fdc,edi:00000054,ebp:00000033,esp:0fbc37d0 args=80000000,0f8956f0,1076ae66,80000000"
     }
    ],
-   "rows": 90
+   "rows": 89
   },
   "fail/esp": {
    "examples": [
@@ -747,7 +747,7 @@
      "raw": "10 mismatch(es), first at state 69 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d0 clean=251 afault=661 asym=26 judge=2 states=2000 blocks=19/19 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3dc4,ecx:0f974f20,edx:00000001,ebx:3b1ced36,esi:53e67a5c,edi:80000000,ebp:80000000,esp:0fbc37d0 args=104e7103,00000001,100e6d0d,0fbc3fdc"
     }
    ],
-   "rows": 864
+   "rows": 859
   },
   "fail/fpu control word": {
    "examples": [
@@ -957,7 +957,7 @@
      "raw": "10 mismatch(es), first at state 4 (memory) fault 0/0 @0f892504 000000ea/00000000 x2 arena store=missing A:1/000000ea B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=166 afault=76 asym=0 judge=2 states=2000 blocks=23/23 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10188efe,ecx:0fbc3f60,edx:c2f09af9,ebx:00000088,esi:0000080f,edi:0f89adbc,ebp:7a39778b,esp:0fbc37d0 args=000000ea,80000000,00000000,0fbc3abc"
     }
    ],
-   "rows": 397
+   "rows": 398
   },
   "fail/no clean state": {
    "examples": [
@@ -1062,7 +1062,7 @@
      "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/69 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     }
    ],
-   "rows": 112
+   "rows": 111
   },
   "fail/out-of-region write": {
    "examples": [
@@ -1373,7 +1373,7 @@
      "raw": "COWDIFF PASS 10002be0 states=123 blocks=8/8 clean=100 afault=23 asym=2 grade=contract judge=2"
     }
    ],
-   "rows": 12629
+   "rows": 12658
   },
   "noisy/call args": {
    "examples": [
@@ -1702,7 +1702,7 @@
      "raw": "COWDIFF PASS 10047520 states=1291 blocks=10/13 clean=839 afault=452 asym=40 grade=contract judge=2"
     }
    ],
-   "rows": 435
+   "rows": 441
   },
   "timeout/timeout": {
    "examples": [
@@ -1862,7 +1862,7 @@
     },
     {
      "e": "10038a80",
-     "raw": "COWDIFF PASS 10038a80 states=778 blocks=22/246 clean=366 afault=412 asym=412 grade=contract judge=2"
+     "raw": "COWDIFF PASS 10038a80 states=2053 blocks=170/246 clean=1010 afault=1043 asym=26 grade=contract judge=2 samecrash=410 inconclusive=0 brokeframe=2"
     },
     {
      "e": "10039490",
@@ -1921,8 +1921,8 @@
      "raw": "COWDIFF PASS 10060750 states=2011 blocks=27/42 clean=739 afault=1272 asym=1 grade=contract judge=2 samecrash=543 inconclusive=0"
     }
    ],
-   "rows": 247
+   "rows": 246
   }
  },
- "rows_with_a_line": 16140
+ "rows_with_a_line": 16165
 }

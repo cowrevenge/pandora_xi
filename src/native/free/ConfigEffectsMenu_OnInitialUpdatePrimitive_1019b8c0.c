@@ -49,10 +49,10 @@ uintptr_t ConfigEffectsMenu_OnInitialUpdatePrimitive(struct x_CTkMyRoom2 *self, 
 L_1019b8d5:;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = (uint32_t)((uint32_t)((XI_AT(-12) menu_conf12wi_fn_1019bc60((struct o_1000f790_v123 *)self, 4u, edx, out_edx)), 0u));
+    t6 = (uint32_t)menu_conf12wi_fn_1019bc60((struct o_1000f790_v123 *)self, 4u, edx, out_edx);
     t7 = (*out_edx);
     *out_edx = t7;
-    t8 = (uint32_t)((uint32_t)((XI_AT(-12) menu_conf12wi_fn_1019bc60((struct o_1000f790_v123 *)self, 3u, edx, out_edx)), 0u));
+    t8 = (uint32_t)menu_conf12wi_fn_1019bc60((struct o_1000f790_v123 *)self, 3u, edx, out_edx);
     t9 = (*out_edx);
     eax = t8;
     edx = t9;

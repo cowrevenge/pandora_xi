@@ -7804,6 +7804,20 @@
   "ts": "2027-01-01T00:09:56",
   "was": "esp"
  },
+ "1019b8c0": {
+  "attempt": 2,
+  "file": "src/native/free/ConfigEffectsMenu_OnInitialUpdatePrimitive_1019b8c0.c",
+  "hsha": "8715e83c7da6398e31c34fe2e508eda82a386c17",
+  "inc": {
+   "menu_conf12wi_fn_1019bc60_1019bc60.h": "422643f5adc4b372859d3ac8640b2b09f9bc6fff",
+   "player_can_use_item_gate_10097d50.h": "bc652cbeef1375810da43d7cf9413ac4a78cf775",
+   "style_lock_cooldown_elapsed_101a7d00.h": "8beac6abc52a6a5eba666efd7baf6bb85f4e8813"
+  },
+  "model": "nano",
+  "sha": "ed503b37d04eb30ec275dd927321d4e33d478680",
+  "ts": "2027-01-02T08:49:31",
+  "was": "eax"
+ },
  "1019bc10": {
   "attempt": 1,
   "file": "src/native/free/ConfigEffectsMenu_do_TestBit_wrapper_1019bc10.c",
