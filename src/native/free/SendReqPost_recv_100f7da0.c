@@ -25,7 +25,7 @@ void SendReqPost_recv(uint32_t param_1, uintptr_t param_2, uintptr_t param_3, ui
     }
     else
     {
-        if (((-1) < (uint32_t)param_2) && ((uint32_t)param_2 < 8))
+        if (((int32_t)param_2 > -1) && ((uint32_t)param_2 < 8))
         {
             param_3 = 1;
             goto L_100f7dce;

@@ -5,6 +5,8 @@
 
 uint32_t gcGuildGetList_shared_step_wrapper_wrapper_a(void *self, struct o_1007b0f0_8 *arg3, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
+
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -16,7 +18,7 @@ uint32_t gcGuildGetList_shared_step_wrapper_wrapper_a(void *self, struct o_1007b
     *out_eax = t1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t2 = (gcGuildGetList_shared_step_wrapper(0u, t1, out_eax, out_ecx, out_edx), (*out_eax));
+    t2 = (XI_AT(-4) gcGuildGetList_shared_step_wrapper(0u, t1, out_eax, out_ecx, out_edx), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 != 0)

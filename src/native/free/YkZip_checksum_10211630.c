@@ -7,7 +7,7 @@ void YkZip_checksum(struct o_10211490_0 *param_1, uintptr_t param_2, uintptr_t p
     char cVar1;
     uintptr_t iVar2;
     uintptr_t iVar3;
-    uint32_t iVar4;
+    int32_t iVar4;
     iVar4 = 0;
     iVar2 = 0;
     iVar3 = param_3;

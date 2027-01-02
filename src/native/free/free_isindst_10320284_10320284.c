@@ -14,7 +14,8 @@ void free_isindst_10320284(uintptr_t param_1, uintptr_t in_ebx, uintptr_t in_edi
     uintptr_t pnx_callee_esi = 0u;
     uint32_t uVar1;
     *out_eax = (XI_AT(-12) free_lock_1031d016(0u, (void *)(*out_ecx), 11u, 11u, in_ebx, in_edi, (*out_edx), in_esi, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    uVar1 = free_isindst_lk_103202a5((void *)(*out_ecx), (struct o_103202a5_1 *)param_1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx);
+    free_isindst_lk_103202a5((void *)(*out_ecx), (struct o_103202a5_1 *)param_1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx);
+    uVar1 = *out_eax;
     *out_eax = free_unlock_1031d077(11u, out_eax, out_edx);
     *out_eax = uVar1;
     return;

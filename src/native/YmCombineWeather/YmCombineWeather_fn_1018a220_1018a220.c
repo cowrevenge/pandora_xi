@@ -48,17 +48,18 @@ uintptr_t YmCombineWeather_fn_1018a220(struct o_1018a220_0 *self, uintptr_t *out
     }
     t2 = reg_edx;
     edx = t2;
-    if (self == 0)
+    reg_eax = l_4.f_0;
+    if (reg_eax == 0)
     {
         goto L_1018a24c;
     }
-    t3 = self->f_0;
+    t3 = ((struct o_1018a220_0 *)(uintptr_t)reg_eax)->f_0;
     if (t3 == 0)
     {
         goto L_1018a24c;
     }
     l_c.f_0 = (uintptr_t)self;
-    YmCombineWeather_YmCombineWeather_set_next_weather((struct o_1018a2e0_0 *)self, (uintptr_t)self);
+    YmCombineWeather_YmCombineWeather_set_next_weather((struct o_1018a2e0_0 *)self, reg_eax);
     reg_esi = l_8.f_0;
     return reg_eax;
 L_1018a24c:;

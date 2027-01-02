@@ -55,7 +55,7 @@ L_100b626b:;
     t5 = ((XI_AT(-20) XiEvent_getwork(5u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t6 = (*out_edx);
     t7 = ((uint32_t)t5 & edi) >> ((uint32_t)ebx & 0x1fu);
-    ((XI_AT(-24) XiEvent_setwork(7u, t7, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    ((XI_AT(-24) XiEvent_setwork(7u, t7, 0u, out_eax, &pnx_callee_ecx, out_edx)), self);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 9u));
     return;
 }

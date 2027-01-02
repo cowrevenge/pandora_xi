@@ -6,7 +6,7 @@ void menu_abisortw_fn_10224120(struct o_102240b0_0 *param_1, uintptr_t param_2, 
 {
     *out_eax = param_2;
     uintptr_t piVar1;
-    if ((((uint32_t)param_2 < 0) || (((int32_t)((int32_t)param_1->f_44)) <= ((int32_t)param_2))) || (piVar1 = (uint32_t)(((int32_t)param_1->f_20) + ((uint32_t)param_2 * 8)), piVar1 == 0))
+    if ((((int32_t)param_2 < 0) || (((int32_t)((int32_t)param_1->f_44)) <= ((int32_t)param_2))) || (piVar1 = (uint32_t)(((int32_t)param_1->f_20) + ((uint32_t)param_2 * 8)), piVar1 == 0))
     {
         *out_eax = 0xffffffff;
         return;

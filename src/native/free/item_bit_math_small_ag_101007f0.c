@@ -7,6 +7,7 @@ uintptr_t item_bit_math_small_ag(struct o_101003c0_1 *arg0, uint32_t arg1, uint3
 {
     uint32_t eax = arg_0xc;
     arg_0x8 = 0x62u;
+    arg1 = arg_0x8;
     eax &= 0xFFFFu;
     *out_eax = eax;
     arg_0xc = eax;

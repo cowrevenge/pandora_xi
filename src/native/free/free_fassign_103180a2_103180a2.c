@@ -74,7 +74,7 @@ L_103180cb:;
     (XI_AT(-24) free_atoflt_10323938((void *)self, (uintptr_t)(&arg_at_c), loc_10, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, out_ecx, out_edx));
     t7 = (uint32_t)(*out_edx);
     edx = t7;
-    t8 = number;
+    t8 = arg_at_c.f_0_4;
     t9 = argument;
     t9->f_0 = t8;
     reg_ebp = l_4.f_0;

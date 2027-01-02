@@ -21,7 +21,7 @@ void FDtXi_FDtXi_free_global_buffers(struct o_10114070_0 *self, uintptr_t in_edi
     {
         *((uintptr_t *)&g_104e1958.a_0[0].p_214) = 0u;
     }
-    *out_eax = XI_CALL_AT(0, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)self->f_0);
+    *out_eax = XI_CALL_AT(0, (uintptr_t)g_10329104, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self->f_0);
     esi = &self->a_110[0];
     edi = 0x10u;
 L_1011409b:;

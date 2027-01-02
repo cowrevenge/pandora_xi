@@ -41,7 +41,7 @@ uintptr_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, stru
     uintptr_t t9;
     *out_edx = in_edx;
     t1 = (uint32_t)YkFurniture_CanHang((struct o_101cd3b0_v381 *)arg1);
-    t2 = ((struct o_101cf0a0_6 *)(*out_ecx));
+    t2 = ((struct o_101cf0a0_6 *)(uintptr_t)arg1);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
     {
@@ -90,7 +90,7 @@ L_101cf0d3:;
         pnx_callee_eax = reg_eax;
         t11 = (YkFurniture_GetZ((struct o_101ceae0_0 *)arg1, &pnx_callee_eax), pnx_callee_eax);
     }
-    t12 = ((struct o_101cf0a0_6 *)(*out_ecx));
+    t12 = ((struct o_101cf0a0_6 *)(uintptr_t)arg1);
     t13 = (*out_edx);
     *out_edx = t13;
     {

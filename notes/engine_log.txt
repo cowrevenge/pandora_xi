@@ -1,10 +1,4 @@
 == conductor (last 150 lines) ==
-01-02 14:14:17 [drop]    still judging, 441 s
-01-02 14:14:37 [drop]    still judging, 461 s
-01-02 14:14:57 [drop]    still judging, 481 s
-01-02 14:15:17 [drop]    still judging, 501 s
-01-02 14:15:37 [drop]    still judging, 521 s
-01-02 14:15:57 [drop]    still judging, 541 s
 01-02 14:16:17 [drop]    still judging, 561 s
 01-02 14:16:37 [drop]    still judging, 581 s
 01-02 14:16:57 [drop]    still judging, 601 s
@@ -149,51 +143,14 @@
 01-02 18:45:06   git: committed "checkpoint 18:45: true 64-bit gold 12019, boxed 185 (not counted), judged 21410"
 01-02 18:45:06   git: pushing 1 commit(s) to origin main
 01-02 18:45:11   git: committed, pushed
+01-02 19:30:19 checkpoint: 17454 rows carry a FAIL line; committing and pushing
+01-02 19:30:19   git: recounting the README board (tools/status.py --no-build)
+01-02 19:45:00   git: adding changes
+01-02 19:45:07   git: committed "checkpoint 19:45: true 64-bit gold 12929, boxed 185 (not counted), judged 21410"
+01-02 19:45:07   git: pushing 1 commit(s) to origin main
+01-02 19:45:13   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  merge +0 new / 321 updated / 49 machinery answers kept out | gold 14323 (trusted 14198) judged 21410 | last hour: 1903 rows booked, 1661 of them gold | 11669 rows left in the plan | 20 of 20 workers alive
-  relaunched worker 9 on 400 rows of the shared plan (pid 45088)
-  relaunched worker 10 on 397 rows of the shared plan (pid 24588)
-  relaunched worker 11 on 400 rows of the shared plan (pid 30284)
-  merge +0 new / 176 updated / 49 machinery answers kept out | gold 14364 (trusted 14239) judged 21410 | last hour: 1954 rows booked, 1724 of them gold | 11536 rows left in the plan | 22 of 20 workers alive
-  relaunched worker 0 on 400 rows of the shared plan (pid 22796)
-  relaunched worker 1 on 400 rows of the shared plan (pid 45720)
-  relaunched worker 3 on 400 rows of the shared plan (pid 42616)
-  relaunched worker 4 on 400 rows of the shared plan (pid 3572)
-  relaunched worker 5 on 400 rows of the shared plan (pid 7384)
-  relaunched worker 6 on 400 rows of the shared plan (pid 41208)
-  relaunched worker 7 on 400 rows of the shared plan (pid 14668)
-  relaunched worker 12 on 400 rows of the shared plan (pid 41156)
-  relaunched worker 13 on 400 rows of the shared plan (pid 21852)
-  relaunched worker 14 on 400 rows of the shared plan (pid 39176)
-  relaunched worker 15 on 400 rows of the shared plan (pid 36184)
-  relaunched worker 16 on 400 rows of the shared plan (pid 44296)
-  relaunched worker 17 on 400 rows of the shared plan (pid 35812)
-  relaunched worker 18 on 400 rows of the shared plan (pid 12940)
-  relaunched worker 19 on 400 rows of the shared plan (pid 41196)
-  merge +0 new / 732 updated / 50 machinery answers kept out | gold 14438 (trusted 14314) judged 21410 | last hour: 2005 rows booked, 1816 of them gold | 10793 rows left in the plan | 28 of 20 workers alive
-  relaunched worker 2 on 400 rows of the shared plan (pid 47576)
-  relaunched worker 8 on 400 rows of the shared plan (pid 42476)
-  relaunched worker 9 on 400 rows of the shared plan (pid 27180)
-  relaunched worker 10 on 400 rows of the shared plan (pid 30172)
-  relaunched worker 11 on 400 rows of the shared plan (pid 32004)
-  merge +0 new / 428 updated / 50 machinery answers kept out | gold 14477 (trusted 14353) judged 21410 | last hour: 2029 rows booked, 1822 of them gold | 10384 rows left in the plan | 21 of 20 workers alive
-  relaunched worker 3 on 471 rows (pid 46356)
-  relaunched worker 4 on 2099 rows (pid 46788)
-  relaunched worker 5 on 2142 rows (pid 20644)
-  relaunched worker 6 on 1945 rows (pid 45488)
-  relaunched worker 7 on 2017 rows (pid 33512)
-  relaunched worker 0 on 400 rows of the shared plan (pid 48936)
-  relaunched worker 1 on 400 rows of the shared plan (pid 35956)
-  relaunched worker 12 on 217 rows of the shared plan (pid 23368)
-  relaunched worker 13 on 400 rows of the shared plan (pid 44368)
-  relaunched worker 14 on 400 rows of the shared plan (pid 45016)
-  relaunched worker 15 on 400 rows of the shared plan (pid 7996)
-  relaunched worker 16 on 372 rows of the shared plan (pid 42420)
-  relaunched worker 17 on 136 rows of the shared plan (pid 21032)
-  relaunched worker 18 on 397 rows of the shared plan (pid 44896)
-  relaunched worker 19 on 136 rows of the shared plan (pid 48728)
-  merge +0 new / 718 updated / 46 machinery answers kept out | gold 14540 (trusted 14419) judged 21410 | last hour: 2086 rows booked, 1867 of them gold | 9660 rows left in the plan | 23 of 20 workers alive
   relaunched worker 2 on 496 rows (pid 6564)
   relaunched worker 3 on 400 rows of the shared plan (pid 33632)
   relaunched worker 4 on 400 rows of the shared plan (pid 40624)
@@ -271,41 +228,51 @@
   relaunched worker 8 on 34 rows of the shared plan (pid 20248)
   relaunched worker 9 on 400 rows of the shared plan (pid 32420)
   merge +0 new / 228 updated / 35 machinery answers kept out | gold 14891 (trusted 14772) judged 21410 | last hour: 2383 rows booked, 2097 of them gold | 6217 rows left in the plan | 22 of 20 workers alive
+  relaunched worker 12 on 92 rows of the shared plan (pid 46704)
+  relaunched worker 13 on 143 rows of the shared plan (pid 44520)
+  relaunched worker 14 on 400 rows of the shared plan (pid 23204)
+  relaunched worker 16 on 358 rows of the shared plan (pid 47360)
+  relaunched worker 17 on 194 rows of the shared plan (pid 27832)
+  relaunched worker 18 on 400 rows of the shared plan (pid 33520)
+  relaunched worker 19 on 278 rows of the shared plan (pid 22304)
+  merge +0 new / 365 updated / 35 machinery answers kept out | gold 14935 (trusted 14816) judged 21410 | last hour: 2310 rows booked, 2023 of them gold | 5874 rows left in the plan | 25 of 20 workers alive
+  relaunched worker 3 on 274 rows (pid 44284)
+  relaunched worker 5 on 1136 rows (pid 22448)
+  relaunched worker 6 on 1209 rows (pid 24768)
+  relaunched worker 7 on 1122 rows (pid 45532)
+  relaunched worker 0 on 400 rows of the shared plan (pid 45764)
+  relaunched worker 4 on 400 rows of the shared plan (pid 16844)
+  relaunched worker 8 on 319 rows of the shared plan (pid 39124)
+  relaunched worker 10 on 263 rows of the shared plan (pid 44808)
+  relaunched worker 11 on 324 rows of the shared plan (pid 45620)
+  relaunched worker 15 on 182 rows of the shared plan (pid 32020)
+  merge +0 new / 533 updated / 34 machinery answers kept out | gold 14975 (trusted 14863) judged 21410 | last hour: 2214 rows booked, 1950 of them gold | 5365 rows left in the plan | 22 of 20 workers alive
+  relaunched worker 1 on 279 rows (pid 44400)
+  relaunched worker 2 on 227 rows (pid 24996)
+  relaunched worker 9 on 151 rows of the shared plan (pid 43076)
+  relaunched worker 12 on 306 rows of the shared plan (pid 45592)
+  relaunched worker 13 on 230 rows of the shared plan (pid 46824)
+  relaunched worker 14 on 400 rows of the shared plan (pid 37996)
+  relaunched worker 16 on 400 rows of the shared plan (pid 42204)
+  relaunched worker 17 on 400 rows of the shared plan (pid 11380)
+  relaunched worker 18 on 400 rows of the shared plan (pid 44320)
+  relaunched worker 19 on 400 rows of the shared plan (pid 46348)
+  merge +0 new / 492 updated / 35 machinery answers kept out | gold 15055 (trusted 14950) judged 21410 | last hour: 2127 rows booked, 1878 of them gold | 4878 rows left in the plan | 22 of 20 workers alive
+  relaunched worker 3 on 218 rows (pid 47336)
+  relaunched worker 5 on 961 rows (pid 47552)
+  relaunched worker 6 on 993 rows (pid 47188)
+  relaunched worker 7 on 987 rows (pid 45440)
+  relaunched worker 0 on 400 rows of the shared plan (pid 41244)
+  relaunched worker 1 on 400 rows of the shared plan (pid 38716)
+  relaunched worker 2 on 400 rows of the shared plan (pid 46148)
+  relaunched worker 4 on 298 rows of the shared plan (pid 47432)
+  relaunched worker 8 on 247 rows of the shared plan (pid 24324)
+  relaunched worker 10 on 203 rows of the shared plan (pid 44460)
+  relaunched worker 11 on 263 rows of the shared plan (pid 46548)
+  relaunched worker 15 on 111 rows of the shared plan (pid 47476)
+  merge +0 new / 473 updated / 34 machinery answers kept out | gold 15128 (trusted 15023) judged 21410 | last hour: 1974 rows booked, 1743 of them gold | 4442 rows left in the plan | 24 of 20 workers alive
 
 == repair lane (last 80 lines) ==
-16:50:08 GOLD 101c7220 (fault -> gold, nano, attempt 1) installed
-16:51:07 GOLD 101c72d0 (fault -> gold, nano, attempt 1) installed
-16:53:28 GOLD 1002a040 (eax -> gold, glimmer, attempt 1) installed
-16:59:36 GOLD 102e4a36 (memory -> gold, glimmer, attempt 1) installed
-17:02:35 GOLD 1011aaf0 (memory -> gold, nano, attempt 1) installed
-17:04:17 GOLD 10126670 (fault -> gold, glimmer, attempt 3) installed
-17:05:40 GOLD 100af7e0 (fault -> gold, glimmer, attempt 1) installed
-17:05:40 GOLD 1011dc00 (memory -> gold, nano, attempt 1) installed
-17:05:55 GOLD 10082af0 (fault -> gold, nano, attempt 1) installed
-17:09:11 GOLD 100b4e00 (fault -> gold, nano, attempt 1) installed
-17:15:36 GOLD 101c8c50 (fault -> gold, glimmer, attempt 2) installed
-17:16:04 GOLD 1024a740 (memory -> gold, nano, attempt 3) installed
-17:17:01 GOLD 101ca4e0 (fault -> gold, glimmer, attempt 2) installed
-17:17:01 GOLD 10323c50 (eax -> gold, nano, attempt 2) installed
-17:23:18 GOLD 10251390 (memory -> gold, glimmer, attempt 2) installed
-17:23:30 GOLD 10259910 (fault -> gold, nano, attempt 1) installed
-17:24:03 GOLD 10056ac0 (eax -> gold, glimmer, attempt 1) installed
-17:24:28 GOLD 10074220 (fault -> gold, glimmer, attempt 1) installed
-17:24:52 GOLD 101d31e0 (eax -> gold, glimmer, attempt 2) installed
-17:27:49 GOLD 10252f90 (call count -> gold, glimmer, attempt 4) installed
-17:28:55 GOLD 1025a400 (fault -> gold, nano, attempt 4) installed
-17:28:55 GOLD 1025aeb0 (fault -> gold, nano, attempt 1) installed
-17:39:00 GOLD 1010a420 (call count -> gold, nano, attempt 1) installed
-17:39:19 GOLD 101423a0 (fault -> gold, nano, attempt 1) installed
-17:39:28 GOLD 10155c70 (memory -> gold, nano, attempt 1) installed
-17:40:29 GOLD 10142740 (eax -> gold, nano, attempt 3) installed
-17:42:48 GOLD 100a2840 (eax -> gold, nano, attempt 1) installed
-17:43:26 GOLD 100a27f0 (fault -> gold, nano, attempt 1) installed
-17:45:42 GOLD 10142770 (fault -> gold, nano, attempt 1) installed
-17:45:58 GOLD 1021eae0 (fault -> gold, nano, attempt 3) installed
-17:46:44 GOLD 10074770 (fault -> gold, glimmer, attempt 1) installed
-17:49:47 GOLD 1016f910 (eax -> gold, glimmer, attempt 3) installed
-17:50:57 GOLD 1005e070 (memory -> gold, nano, attempt 2) installed
 17:53:48 GOLD 101dfc40 (eax -> gold, nano, attempt 2) installed
 17:53:54 GOLD 10156870 (memory -> gold, nano, attempt 2) installed
 17:54:49 GOLD 101de030 (eax -> gold, nano, attempt 2) installed
@@ -353,3 +320,36 @@
 19:24:10 GOLD 101a8610 (eax -> gold, nano, attempt 3) installed
 19:25:59 GOLD 1024b7e0 (eax -> gold, nano, attempt 1) installed
 19:26:42 GOLD 1029a080 (fault -> gold, glimmer, attempt 1) installed
+19:30:47 basalt1: slowed from 326 to 228 tok/s with 16 at once
+19:30:47 basalt1: trying 8 at once. tok/s so far: 16: 228
+19:31:16 GOLD 10102050 (eax -> gold, nano, attempt 3) installed
+19:32:04 GOLD 100ab9a0 (call args -> gold, nano, attempt 2) installed
+19:33:57 GOLD 102b53d0 (call args -> gold, glimmer, attempt 3) installed
+19:34:24 GOLD 102acfe0 (call args -> gold, nano, attempt 2) installed
+19:34:39 GOLD 10298b80 (call args -> gold, glimmer, attempt 3) installed
+19:37:14 GOLD 10254da0 (eax -> gold, nano, attempt 1) installed
+19:38:07 basalt1: trying 4 at once. tok/s so far: 8: 309, 16: 228
+19:41:47 GOLD 10252710 (call count -> gold, nano, attempt 3) installed
+19:42:12 basalt1: trying 2 at once. tok/s so far: 4: 308, 8: 309, 16: 228
+19:43:24 GOLD 102513e0 (fault -> gold, nano, attempt 3) installed
+19:44:07 basalt2: slowed from 146 to 89 tok/s with 16 at once
+19:44:07 basalt2: trying 8 at once. tok/s so far: 16: 89
+19:44:28 GOLD 100d1f30 (memory -> gold, nano, attempt 3) installed
+19:48:01 basalt1: runs 2 at once. tok/s measured: 2: 321, 4: 308, 8: 309, 16: 228
+19:48:17 GOLD 102a3830 (fault -> gold, nano, attempt 2) installed
+19:48:32 GOLD 103180a2 (memory -> gold, glimmer, attempt 2) installed
+19:51:59 GOLD 10327db0 (call args -> gold, nano, attempt 3) installed
+19:53:21 GOLD 10224120 (fault -> gold, glimmer, attempt 2) installed
+19:58:06 GOLD 102d0da0 (callee-saved register -> gold, nano, attempt 2) installed
+19:58:25 GOLD 10211630 (memory -> gold, glimmer, attempt 1) installed
+20:00:44 basalt2: trying 4 at once. tok/s so far: 8: 114, 16: 89
+20:00:46 GOLD 1022b850 (memory -> gold, nano, attempt 2) installed
+20:05:09 GOLD 10320284 (eax -> gold, nano, attempt 1) installed
+20:05:30 GOLD 10100120 (eax -> gold, nano, attempt 2) installed
+20:05:54 GOLD 100f7da0 (eax -> gold, nano, attempt 2) installed
+20:06:15 GOLD 101007f0 (memory -> gold, nano, attempt 3) installed
+20:15:17 basalt2: trying 2 at once. tok/s so far: 4: 79, 8: 114, 16: 89
+20:15:35 GOLD 10101d00 (eax -> gold, nano, attempt 2) installed
+20:18:58 GOLD 101cf0a0 (fault -> gold, nano, attempt 2) installed
+20:26:47 basalt2: runs 8 at once. tok/s measured: 2: 113, 4: 79, 8: 114, 16: 89
+20:30:00 GOLD 102f89fb (fault -> gold, nano, attempt 4) installed

@@ -15,7 +15,7 @@ void fn_1018feb0(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintpt
         *out_eax = 1;
         return;
     }
-    if ((uint32_t)param_3 < 0)
+    if ((int32_t)param_3 < 0)
     {
         *out_eax = 2;
         return;

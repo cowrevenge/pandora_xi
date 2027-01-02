@@ -11,6 +11,7 @@ void item_bit_math_small_i(struct o_100ff2f0_v370 *param_1, uint32_t param_2, ui
     sVar1 = (param_2 + (-0x11)) * 0x20;
     param_1->f_14 = (uint16_t)((param_1->f_14 + sVar1) + param_3);
     param_1->f_16 = (uint16_t)((param_1->f_16 + sVar1) + param_3);
+    *out_eax = (uintptr_t)(((param_2 + (-0x11)) * 0x20) + param_3);
     return;
 }
 

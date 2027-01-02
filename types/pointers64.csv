@@ -223,7 +223,6 @@ field,o_10164610_0,f_8,?,1,passed on or copied as one
 field,o_101646a0_0,f_8,?,1,passed on or copied as one
 field,o_101646e0_0,f_8,?,1,passed on or copied as one
 field,o_10164aa0_0,f_8,?,1,passed on or copied as one
-field,o_1018a2e0_0,f_2c,?,1,passed on or copied as one
 field,o_1018a340_0,f_20,?,1,passed on or copied as one
 field,o_1018a340_0,f_24,?,1,passed on or copied as one
 field,o_1018a340_0,f_28,?,1,passed on or copied as one
@@ -5290,7 +5289,6 @@ parameter,10189980 XiWorldEnv_Combine,self,uintptr_t,1,passed on or copied as on
 parameter,1018a260 YmCombineWeather_fn_1018a260,self,uintptr_t,1,passed on or copied as one
 parameter,1018a2a0 YmCombineWeather_fn_1018a2a0,in_ecx,uintptr_t,1,passed on or copied as one
 parameter,1018a2c0 YmCombineWeather_fn_1018a2c0,in_ecx,uintptr_t,1,passed on or copied as one
-parameter,1018a2e0 YmCombineWeather_YmCombineWeather_set_next_weather,param_2,uintptr_t,1,passed on or copied as one
 parameter,1018a7a0 ct_16YmCombineWeatherFP6XiAreaUi10XiDateTime_native,arg3,uintptr_t,1,passed on or copied as one
 parameter,1018a7a0 ct_16YmCombineWeatherFP6XiAreaUi10XiDateTime_native,arg_0x8,uintptr_t,1,passed on or copied as one
 parameter,1018aa50 YmCombineWeather_YmCombineWeather_generator_is_weather_kind_first,in_fswx,uintptr_t,1,passed on or copied as one

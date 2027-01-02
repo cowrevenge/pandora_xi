@@ -31,7 +31,7 @@ L_10129cf4:;
     return 0;
 L_10129cf7:;
     *out_edx = ((uint32_t)in_edx & 0xffff0000u) | ((uint16_t)arg1);
-    return &g_1036e888.a_0[(int32_t)ecx];
+    return (struct x_XiDateTime *)((uintptr_t)&g_1036e888.a_0[0] + (uintptr_t)ecx * 4u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
