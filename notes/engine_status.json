@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T23:30:41",
+ "at": "2027-01-03T00:42:04",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -13,53 +13,53 @@
  },
  "cores": 16,
  "farm": {
-  "eta_hours": 0.1,
-  "provers": 3,
+  "eta_hours": 4.1,
+  "provers": 0,
   "status": {
-   "alive": 14,
-   "at": "2027-01-02T23:26:30",
-   "gold": 15863,
-   "gold_hour": 580,
+   "alive": 0,
+   "at": "2027-01-03T00:41:58",
+   "gold": 15871,
+   "gold_hour": 5,
    "judged": 21410,
-   "note": "",
+   "note": "finished",
    "paused": false,
    "pid": 41316,
-   "plan_left": 45,
-   "plan_started": 1798871434.0,
-   "plan_total": 14284,
-   "rows_hour": 780,
+   "plan_left": 107,
+   "plan_started": 1798903948.0,
+   "plan_total": 107,
+   "rows_hour": 26,
    "set_aside": 0,
-   "trusted": 15768,
-   "ts": 1798899990.603599,
+   "trusted": 15776,
+   "ts": 1798904518.7378726,
    "workers": 20
   },
-  "supervisor": "running"
+  "supervisor": "down"
  },
- "finishing": false,
+ "finishing": true,
  "git": {
   "ahead": 0,
   "branch": "main",
-  "changed": 26,
-  "head": "feba3d6a9c 2027-01-02T23:11:37+09:00 rules: use larger grouped GPU batches",
+  "changed": 12,
+  "head": "379a873f7c 2027-01-02T23:40:44+09:00 checkpoint 23:40: true 64-bit gold 15197, boxed 185 (not counted), judged 21410",
   "last": {
-   "at": "2027-01-02T22:30:31",
+   "at": "2027-01-02T23:30:42",
    "committed": true,
-   "head": "f5826a27b1",
-   "message": "checkpoint 22:45: true 64-bit gold 14953, boxed 185 (not counted), judged 21410",
+   "head": "379a873f7c",
+   "message": "checkpoint 23:40: true 64-bit gold 15197, boxed 185 (not counted), judged 21410",
    "note": "",
    "pushed": true
   }
  },
  "git_pushing": false,
  "lane": {
-  "running": true,
+  "running": false,
   "status": {
-   "at": "2027-01-02T23:30:39",
+   "at": "2027-01-03T00:12:36",
    "blocked": 0,
    "by_why": {
     "call args": {
-     "gold": 69,
-     "tried": 3192
+     "gold": 70,
+     "tried": 3193
     },
     "call count": {
      "gold": 31,
@@ -67,19 +67,19 @@
     },
     "callee-saved register": {
      "gold": 25,
-     "tried": 1720
+     "tried": 1726
     },
     "direction flag": {
      "gold": 0,
      "tried": 78
     },
     "eax": {
-     "gold": 396,
-     "tried": 6536
+     "gold": 397,
+     "tried": 6539
     },
     "edx": {
      "gold": 63,
-     "tried": 2143
+     "tried": 2144
     },
     "esp": {
      "gold": 12,
@@ -91,7 +91,7 @@
     },
     "fpu control word": {
      "gold": 8,
-     "tried": 267
+     "tried": 268
     },
     "memory": {
      "gold": 272,
@@ -111,56 +111,56 @@
     }
    },
    "count": {
-    "failed": 9179,
-    "gold": 1140,
+    "failed": 9186,
+    "gold": 1142,
     "machinery": 127,
     "moved": 3,
-    "nochange": 20512,
+    "nochange": 20515,
     "nosource": 386,
     "rejected": 1032,
-    "sent": 10444,
+    "sent": 10453,
     "server_error": 20
    },
-   "finishing": false,
-   "in_flight": 1,
+   "finishing": true,
+   "in_flight": 0,
    "inbox": 0,
    "judges": 6,
-   "judges_alive": 6,
+   "judges_alive": 0,
    "pid": 45080,
-   "ready": 1,
-   "repaired": 1506,
+   "ready": 0,
+   "repaired": 1509,
    "servers": [
     {
-     "active": 1,
-     "calls": 1991,
+     "active": 0,
+     "calls": 2003,
      "model": "nano",
      "name": "basalt1",
-     "secs": 186379.8,
+     "secs": 186645.2,
      "slots": 16,
      "tok_s": 287,
-     "tokens": 6330774,
+     "tokens": 6366553,
      "tune": "not enough work to measure",
      "up": true,
      "url": "http://127.0.0.1:8092"
     },
     {
      "active": 0,
-     "calls": 787,
+     "calls": 790,
      "model": "glimmer",
      "name": "basalt2",
-     "secs": 256180.0,
+     "secs": 256844.1,
      "slots": 8,
      "tok_s": 91,
-     "tokens": 2488306,
+     "tokens": 2497947,
      "tune": "not enough work to measure",
      "up": true,
      "url": "http://127.0.0.1:8091"
     }
    ],
-   "ts": 1798900239.094151,
+   "ts": 1798902756.7465537,
    "waiting": 0
   },
-  "trial_judges": 6
+  "trial_judges": 0
  },
  "next_push_in_min": 0,
  "note": "",
@@ -168,20 +168,20 @@
  "row_scale": 2.0,
  "threads": 32,
  "time": {
-  "calls": 1076,
-  "cl": 2025.3,
-  "compiled": 9,
-  "control": 6413.6,
-  "link": 1141.7,
-  "lock": 6.1,
-  "rows": 918,
-  "run": 25711.5,
-  "self": 1607.4,
-  "shared": 6577,
-  "split": 1076,
-  "syntax": 1807.4,
-  "total": 32928.2,
-  "trial": 6611.2
+  "calls": 108,
+  "cl": 97.9,
+  "compiled": 0,
+  "control": 73.3,
+  "link": 137.0,
+  "lock": 3.8,
+  "rows": 34,
+  "run": 3174.5,
+  "self": 509.0,
+  "shared": 711,
+  "split": 108,
+  "syntax": 116.7,
+  "total": 4113.8,
+  "trial": 2780.9
  },
- "ts": 1798900241.3719907
+ "ts": 1798904524.7618468
 }

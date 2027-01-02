@@ -239,7 +239,7 @@ E_10072ff8:;
     t2 = *((struct o_10072fd0_v102 **)edx);
     {
         pnx_callee_eax = (*out_eax);
-        t3 = (YmResourceFile_FindFile(0u, &pnx_callee_eax), pnx_callee_eax);
+        t3 = (YmResourceFile_FindFile(pnx_callee_eax, &pnx_callee_eax), pnx_callee_eax);
     }
     t4 = ((struct o_10072fd0_v102 **)(*out_edx));
     if (t3 != (uintptr_t)t2)
@@ -279,7 +279,7 @@ E_10073015:;
     *out_eax = eax;
     *out_edx = edx;
     t5 = g_10662dcc;
-    t6 = (XI_AT(-32) FileMng_ResolveOrExit(0u, (struct o_101c4af0_1 *)t5, (uintptr_t)arg2, (*out_eax), (*out_edx), (*out_esi), out_ecx, out_edx, &pnx_callee_esi));
+    t6 = (XI_AT(-32) FileMng_ResolveOrExit(pnx_callee_eax, (struct o_101c4af0_1 *)t5, (uintptr_t)arg2, (*out_eax), (*out_edx), (*out_esi), out_ecx, out_edx, &pnx_callee_esi));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (((int32_t)t6) <= 0)
@@ -319,7 +319,7 @@ E_1007303e:;
     t11 = g_10662dcc;
     {
         pnx_callee_eax = (*out_eax);
-        t12 = (XI_AT(-44) TextInputFiles_ForwardOrExit(0u, (struct o_1015bc40_v133 *)t11, 0u, (uintptr_t)arg2, (uintptr_t)((struct o_1002a3b0_v477 *)esi), edi, (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+        t12 = (XI_AT(-44) TextInputFiles_ForwardOrExit(pnx_callee_eax, (struct o_1015bc40_v133 *)t11, 0u, (uintptr_t)arg2, (uintptr_t)((struct o_1002a3b0_v477 *)esi), edi, (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
     }
     t13 = (*out_ecx);
     t14 = (*out_edx);
@@ -342,7 +342,7 @@ E_10073053:;
     t16 = (*out_edx);
     l_20.f_0 = (uintptr_t)((struct o_10072a70_v216 *)esi);
     l_24.f_0 = (uintptr_t)(&l_8);
-    t17 = ((XI_AT(-40) MeshResourceMng_ResolveTree(0u, (struct o_10073430_1 *)self, (struct o_10010d20_v859 *)(&l_8), (struct o_10073430_3 *)((struct o_10072a70_v216 *)esi), (struct o_10071270_v407 *)l_1c.f_0, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (struct o_10073430_1 *)(*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), ((struct o_1000a820_v54 *)pnx_callee_eax));
+    t17 = ((XI_AT(-40) MeshResourceMng_ResolveTree(pnx_callee_eax, (struct o_10073430_1 *)self, (struct o_10010d20_v859 *)(&l_8), (struct o_10073430_3 *)((struct o_10072a70_v216 *)esi), (struct o_10071270_v407 *)l_1c.f_0, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (struct o_10073430_1 *)(*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), ((struct o_1000a820_v54 *)pnx_callee_eax));
     l_1c.f_0 = t17->f_0;
     l_20.f_0 = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_4);

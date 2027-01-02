@@ -1975,6 +1975,27 @@
   "ts": "2026-12-31T15:00:09",
   "was": "fault"
  },
+ "10072fd0": {
+  "attempt": 1,
+  "file": "src/native/free/YmResourceFile_Load_ileFiP14YmResourceFile_10072fd0.c",
+  "hsha": "3542740e6bea808d40c4a420044ae0b13e42f720",
+  "inc": {
+   "Allocator_Generic_10311bfb.h": "0da7f3b74899ef780a1d1b9dc087f7bde9db8712",
+   "FileMng_ResolveOrExit_101c4af0.h": "17bbae1a36f616a5f13530b1c3cc0b619ea73320",
+   "GeneratorClone_SetDwordAndCopyOut_10052870.h": "e42747ef740a3ea76a6d19803c94999a6ea45ff0",
+   "MeshResourceMng_ResolveTree_10073430.h": "727ccbf4f0137ad6ca0d00c773c3835c2cb671d4",
+   "SchedularOps_ClearDword0_1005e110.h": "52dd369b702b725ebdea68dd8357fffa491e90f4",
+   "TextInputFiles_ForwardOrExit_101c4740.h": "e87c1ca44e23d08866847327d1078d13e7973e70",
+   "YmResourceFile_FindFile_10072270.h": "d3876ac11844c855111690759f72db0040c5d30a",
+   "YmResourceFile_fn_10072fb0_10072fb0.h": "1966a8a42cad1b068325c5c56a4c2d249a9d9055",
+   "YmResourceFile_fn_10074280_10074280.h": "98948a17e44fdb0675b5d13facc5e0f0d31f12b4",
+   "operator_delete_10311bf0.h": "49625bae3f226f5d934736f9669b51c924eac5f5"
+  },
+  "model": "rule:fault_ours_only_calls_befd8d",
+  "sha": "64278d147f78082757059a92cdb9f3a772fc0a0b",
+  "ts": "2027-01-02T23:42:05",
+  "was": "fault"
+ },
  "10073730": {
   "attempt": 1,
   "file": "src/native/YmResource/YmResource_fn_10073730_10073730.c",

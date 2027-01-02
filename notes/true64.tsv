@@ -2583,7 +2583,7 @@ entry	state	tier	needs	file
 10072e00	true64	silver	-	machine/YmTask_GetDepthScale_step_empty_b_10072e00.c
 10072ed0	true64	gold	-	YmResourceFile/YmResourceFile_fn_10072ed0_10072ed0.c
 10072fb0	true64	gold	-	YmResourceFile/YmResourceFile_fn_10072fb0_10072fb0.c
-10072fd0	true64	fail	-	free/YmResourceFile_Load_ileFiP14YmResourceFile_10072fd0.c
+10072fd0	true64	gold	-	free/YmResourceFile_Load_ileFiP14YmResourceFile_10072fd0.c
 100731b0	true64	gold	-	free/YmResourceFile_ReferenceLoad_100731b0.c
 100732c0	true64	gold	-	YmResourceFile/YmResourceFile_YmResourceFile_Load_ileFPcP14YmResourceFile_wrapper_100732c0.c
 100732f0	true64	fail	-	free/YmResourceFile_Load_ileFPcP14YmResourceFile_100732f0.c
@@ -5319,7 +5319,7 @@ entry	state	tier	needs	file
 100f6680	true64	fail	-	free/FFMsg_MsgOperation__PMsg_CheckLimOnUnreadFolder_100f6680.c
 100f67a0	true64	fail	-	free/FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_100f67a0.c
 100f6890	true64	fail	-	free/FFMsg_MsgOperation__PMsg_CheckLimOnSendFolder_100f6890.c
-100f6aa0	true64	fail	-	free/FFMsgSubN_state_step_begin_file_read_100f6aa0.c
+100f6aa0	true64	gold	-	free/FFMsgSubN_state_step_begin_file_read_100f6aa0.c
 100f6b20	true64	gold	-	free/FFMsgSubN_state_step_file_read_wait_100f6b20.c
 100f6b40	true64	gold	-	free/FFMsgSubN_state_step_file_read_finish_100f6b40.c
 100f6ed0	true64	gold	-	YkWndMessageList/YkWndMessageList_fn_100f6ed0_100f6ed0.c
@@ -6330,7 +6330,7 @@ entry	state	tier	needs	file
 101172c0	true64	gold	-	free/CTkMenuCtrlData_ctor_101172c0.c
 10117460	true64	gold	-	free/CTkMenuCtrlData_dtor_10117460.c
 10117510	true64	gold	-	free/CTkMenuCtrlData_set_member_indirect_10117510.c
-101177d0	true64	weak	-	free/CTkMenuCtrlData_OnDraw_101177d0.c
+101177d0	true64	fail	-	free/CTkMenuCtrlData_OnDraw_101177d0.c
 10117ee0	true64	gold	-	free/CTkMenuCtrlData_Reinit_10117ee0.c
 10117f10	true64	gold	-	free/CTkMenuCtrlData_logic_small_10117f10.c
 10117f30	true64	gold	-	free/CTkMenuCtrlData_OnTargetLost_10117f30.c
@@ -8700,7 +8700,7 @@ entry	state	tier	needs	file
 10183490	true64	fail	-	VCalibrate2/VCalibrate2_fn_10183490_10183490.c
 10183760	true64	fail	-	VCalibrate2/VCalibrate2_fn_10183760_10183760.c
 10183d70	true64	gold	-	free/D3DXMatrixPerspectiveFovRH_wrapper_10183d70.c
-101844c0	true64	weak	-	VCalibrate2/VCalibrate2_fn_101844c0_101844c0.c
+101844c0	true64	gold	-	VCalibrate2/VCalibrate2_fn_101844c0_101844c0.c
 10184c80	true64	fail	-	free/forward_to_zone_get_member_indirect_stub_10184c80.c
 10184c90	true64	gold	-	VCalibrate2/VCalibrate2_fn_10184c90_10184c90.c
 10186b80	true64	gold	-	free/VCalibrate2_es_anmo_step_AllocObject_10186b80.c
@@ -10933,7 +10933,7 @@ entry	state	tier	needs	file
 101e6eb0	true64	gold	-	YkWndConquestMain/YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a_101e6eb0.c
 101e6f10	true64	gold	-	free/YkWndConquestMain_menu_campsan_inner_step_101e6f10.c
 101e6f70	true64	gold	-	YkWndConquestMain/YkWndConquestMain_YkWndConquestMain_clear_row_highlights_101e6f70.c
-101e6fb0	true64	fail	-	free/YkWndConquestMain_ctor_101e6fb0.c
+101e6fb0	true64	gold	-	free/YkWndConquestMain_ctor_101e6fb0.c
 101e7550	true64	gold	-	YkWndConquestMain/YkWndConquestMain_YkWndConquestMain_DrawStr_101e7550.c
 101e7580	true64	gold	-	YkWndConquestMain/YkWndConquestMain_YkWndConquestMain_DrawCursor_101e7580.c
 101e7590	true64	gold	-	YkWndConquestMain/YkWndConquestMain_fn_101e7590_101e7590.c
@@ -15396,7 +15396,7 @@ entry	state	tier	needs	file
 102c627d	true64	fail	-	free/png_handle_unknown_102c627d.c
 102c638c	true64	silver	-	free/png_check_chunk_name_102c638c.c
 102c63ee	true64	weak	-	free/png_combine_row_102c63ee.c
-102c665a	true64	fail	-	free/png_do_read_interlace_102c665a.c
+102c665a	true64	silver	-	free/png_do_read_interlace_102c665a.c
 102c69ef	true64	gold	-	free/png_read_filter_row_102c69ef.c
 102c6fe0	true64	-	-	free/crc32_102c6fe0.c
 102c70f0	true64	fail	-	free/inflate_blocks_reset_102c70f0.c
@@ -15900,7 +15900,7 @@ entry	state	tier	needs	file
 102eb227	true64	gold	-	free/CD3DXAssembler_DecodeSwizzle_102eb227.c
 102eb669	true64	gold	-	free/CD3DXAssembler_SetConstant_102eb669.c
 102eb7e8	true64	gold	-	free/CD3DXAssembler_UpdateDebugFileLine_102eb7e8.c
-102eb95f	true64	weak	-	free/CD3DXAssembler_Token_102eb95f.c
+102eb95f	true64	silver	-	free/CD3DXAssembler_Token_102eb95f.c
 102ed12a	true64	gold	-	free/D3DX_jpeg_CreateDecompress_102ed12a.c
 102ed251	true64	gold	-	free/D3DX_default_decompress_parms_102ed251.c
 102ed3c4	true64	fail	-	free/D3DX_jpeg_consume_input_102ed3c4.c
@@ -16152,7 +16152,7 @@ entry	state	tier	needs	file
 10305630	true64	gold	-	machine/D3DX_noop_upsample_10305630.c
 1030587a	true64	gold	-	free/D3DX_h2v2_fancy_upsample_1030587a.c
 10305981	true64	gold	-	free/D3DX_jinit_upsampler_10305981.c
-10305b42	true64	fail	-	free/D3DX_jdcolor_build_ycc_rgb_table_10305b42.c
+10305b42	true64	gold	-	free/D3DX_jdcolor_build_ycc_rgb_table_10305b42.c
 10305bf2	true64	gold	-	free/D3DX_null_convert_10305bf2.c
 10305c80	true64	-	-	free/D3DX_ycck_cmyk_convert_10305c80.c
 10306498	true64	gold	-	free/D3DX_jdmerge_build_ycc_rgb_table_10306498.c
@@ -16178,13 +16178,13 @@ entry	state	tier	needs	file
 10307a45	true64	hang	-	free/D3DX_select_ncolors_10307a45.c
 10307b10	true64	gold	-	free/D3DX_output_value_10307b10.c
 10307b3c	true64	gold	-	machine/D3DX_create_colormap_10307b3c.c
-10307c69	true64	fail	-	free/D3DX_create_colorindex_10307c69.c
+10307c69	true64	hang	-	free/D3DX_create_colorindex_10307c69.c
 10307df6	true64	gold	-	free/D3DX_create_odither_tables_10307df6.c
 10307ebb	true64	gold	-	free/D3DX_color_quantize_10307ebb.c
 10307f43	true64	gold	-	free/D3DX_color_quantize3_10307f43.c
 10307fd0	true64	error	-	free/D3DX_quantize_ord_dither_10307fd0.c
 103080bb	true64	-	-	free/D3DX_quantize3_ord_dither_103080bb.c
-1030833e	true64	weak	-	free/D3DX_alloc_fs_workspace_1030833e.c
+1030833e	true64	silver	-	free/D3DX_alloc_fs_workspace_1030833e.c
 10308374	true64	fail	-	free/D3DX_start_pass_1_quant_10308374.c
 1030843f	true64	fail	-	free/D3DX_new_color_map_1_quant_1030843f.c
 103084da	true64	fail	-	free/D3DX_inflate_blocks_reset_103084da.c
@@ -16197,7 +16197,7 @@ entry	state	tier	needs	file
 1030aaf8	true64	fail	-	free/D3DX_jpeg_idct_4x4_1030aaf8.c
 1030ae0d	true64	error	-	free/D3DX_jpeg_idct_2x2_1030ae0d.c
 1030afcb	true64	-	-	free/D3DX_jpeg_idct_1x1_1030afcb.c
-1030b481	true64	fail	-	free/D3DX_inflate_codes_new_1030b481.c
+1030b481	true64	gold	-	free/D3DX_inflate_codes_new_1030b481.c
 1030b4b5	true64	gold	-	free/D3DX_inflate_codes_1030b4b5.c
 1030ba19	true64	gold	-	free/D3DX_inflate_codes_free_1030ba19.c
 1030bdaf	true64	gold	-	free/D3DX_inflate_trees_bits_1030bdaf.c
@@ -16387,7 +16387,7 @@ entry	state	tier	needs	file
 10312bee	true64	gold	-	free/fn_10312bee_10312bee.c
 10312c1b	true64	gold	-	free/fn_10312c1b_10312c1b.c
 10312c8d	true64	gold	-	free/fn_10312c8d_10312c8d.c
-10312cf2	true64	fail	-	machine/pow_10312cf2.c
+10312cf2	true64	error	-	machine/pow_10312cf2.c
 10312eed	true64	fail	-	free/fn_10312eed_10312eed.c
 10312f57	true64	gold	-	free/fn_10312f57_10312f57.c
 10312faf	true64	gold	-	free/fn_10312faf_10312faf.c
@@ -16423,7 +16423,7 @@ entry	state	tier	needs	file
 1031418c	true64	error	-	machine/_logb_1031418c.c
 10314273	true64	error	-	machine/_nextafter_10314273.c
 10314508	true64	gold	-	free/free_finite_10314508_10314508.c
-1031454a	true64	fail	-	machine/_fpclass_1031454a.c
+1031454a	true64	error	-	machine/_fpclass_1031454a.c
 1031471e	true64	gold	-	free/fn_1031471e_1031471e.c
 1031474c	true64	gold	-	free/fn_1031474c_1031474c.c
 1031479c	true64	gold	-	free/fn_1031479c_1031479c.c
@@ -16459,7 +16459,7 @@ entry	state	tier	needs	file
 103159ff	true64	gold	-	free/type_info_dtor_103159ff.c
 10315a28	true64	gold	-	free/type_info_scalar_deleting_dtor_10315a28.c
 10315a44	true64	gold	-	free/type_info_operator_eq_native_10315a44.c
-10315aae	true64	fail	-	free/free_CxxThrowException_10315aae_10315aae.c
+10315aae	true64	gold	-	free/free_CxxThrowException_10315aae_10315aae.c
 10315c20	true64	gold	-	free/free_allmul_10315c20_10315c20.c
 10315c54	true64	gold	-	free/free_ismbclegal_10315c54_10315c54.c
 10315c7c	true64	fail	-	free/free_beginthreadex_10315c7c_10315c7c.c
@@ -16473,7 +16473,7 @@ entry	state	tier	needs	file
 10316220	true64	gold	-	free/fn_10316220_10316220.c
 1031629f	true64	gold	-	machine/_JumpToContinuation_1031629f.c
 103162d3	true64	nocompile	-	free/free_CallMemberFunction0_103162d3_103162d3.c
-103162da	true64	fail	-	free/free_CallMemberFunction1_103162da_103162da.c
+103162da	true64	nocompile	-	free/free_CallMemberFunction1_103162da_103162da.c
 103162e1	true64	nocompile	-	free/free_CallMemberFunction2_103162e1_103162e1.c
 10316337	true64	gold	-	free/free_CxxFrameHandler_10316337_10316337.c
 10316387	true64	gold	-	free/free_CallCatchBlock2_10316387_10316387.c
@@ -16492,7 +16492,7 @@ entry	state	tier	needs	file
 10316dab	true64	nocompile	-	free/perror_fragment_10316dab.c
 10316dae	true64	fail	-	free/perror_fragment_b_10316dae.c
 10316dd0	true64	error	-	free/fn_10316dd0_10316dd0.c
-10316e30	true64	fail	-	machine/memset_fragment_10316e30.c
+10316e30	true64	error	-	machine/memset_fragment_10316e30.c
 10316e4d	true64	error	-	machine/exp_core_with_control_word_10316e4d.c
 10316fca	true64	gold	-	free/fn_10316fca_10316fca.c
 10317079	true64	gold	-	free/fn_10317079_10317079.c
@@ -16583,7 +16583,7 @@ entry	state	tier	needs	file
 1031b22b	true64	error	-	machine/_math_exit_1031b22b.c
 1031b269	true64	error	-	machine/_check_range_exit_1031b269.c
 1031b30c	true64	error	-	machine/_powhlp_1031b30c.c
-1031b43c	true64	fail	-	machine/_d_inttype_1031b43c.c
+1031b43c	true64	error	-	machine/_d_inttype_1031b43c.c
 1031b4a1	true64	silver	-	free/free_GetLinkerVersion_1031b4a1_1031b4a1.c
 1031b4ce	true64	fail	-	free/free_heap_select_1031b4ce_1031b4ce.c
 1031b616	true64	noisy	-	free/free_heap_init_1031b616_1031b616.c
@@ -16597,7 +16597,7 @@ entry	state	tier	needs	file
 1031c9b2	true64	gold	-	free/free_old_sbh_find_block_1031c9b2_1031c9b2.c
 1031ca09	true64	gold	-	free/free_old_sbh_free_block_1031ca09_1031ca09.c
 1031cc56	true64	fail	-	free/free_old_sbh_alloc_block_from_page_1031cc56_1031cc56.c
-1031cd7a	true64	silver	-	free/free_old_sbh_resize_block_1031cd7a_1031cd7a.c
+1031cd7a	true64	fail	-	free/free_old_sbh_resize_block_1031cd7a_1031cd7a.c
 1031ce23	true64	fail	-	free/free_old_sbh_heap_check_1031ce23_1031ce23.c
 1031cf81	true64	gold	-	free/free_mtinitlocks_1031cf81_1031cf81.c
 1031cfaa	true64	gold	-	free/free_mtdeletelocks_1031cfaa_1031cfaa.c
@@ -16631,11 +16631,11 @@ entry	state	tier	needs	file
 1031e3ca	true64	fail	-	free/fdiv_fix_dispatch_case_af_1031e3ca.c
 1031e3e9	true64	fail	-	free/fdiv_fix_dispatch_case_ag_1031e3e9.c
 1031e46e	true64	fail	-	free/fdiv_fix_dispatch_case_al_1031e46e.c
-1031e48d	true64	timeout	-	free/fdiv_fix_dispatch_case_am_1031e48d.c
+1031e48d	true64	fail	-	free/fdiv_fix_dispatch_case_am_1031e48d.c
 1031e512	true64	fail	-	free/fdiv_stub_st6_keep_1031e512.c
 1031e531	true64	fail	-	free/fdiv_stub_st7_dup_1031e531.c
 1031e7e6	true64	error	-	machine/_fprem_common_1031e7e6.c
-1031ea9e	true64	weak	-	machine/_fltin_parse_core_1031ea9e.c
+1031ea9e	true64	error	-	machine/_fltin_parse_core_1031ea9e.c
 1031edea	true64	error	-	machine/__crtLCMapStringA_1031edea.c
 1031eefa	true64	gold	-	free/free_crtLCMapStringA_seh_filter_1031eefa_1031eefa.c
 1031efae	true64	gold	-	free/free_crtLCMapStringA_seh_filter_b_1031efae_1031efae.c
@@ -16648,7 +16648,7 @@ entry	state	tier	needs	file
 1031f3d8	true64	error	-	machine/ldexp_1031f3d8.c
 1031f5e7	true64	gold	-	free/free_get_exp_1031f5e7_1031f5e7.c
 1031f64b	true64	gold	-	free/free_sptype_1031f64b_1031f64b.c
-1031f6a5	true64	fail	-	machine/_decomp_1031f6a5.c
+1031f6a5	true64	error	-	machine/_decomp_1031f6a5.c
 1031f766	true64	nocompile	-	free/free_handle_qnan1_1031f766_1031f766.c
 1031f7ba	true64	nocompile	-	free/free_handle_qnan2_1031f7ba_1031f7ba.c
 1031f957	true64	nocompile	-	free/free_raise_exc_1031f957_1031f957.c
@@ -16675,7 +16675,7 @@ entry	state	tier	needs	file
 10320b6b	true64	gold	-	free/free_set_osfhnd_10320b6b_10320b6b.c
 10320be7	true64	gold	-	free/free_free_osfhnd_10320be7_10320be7.c
 10320c66	true64	gold	-	free/free_get_osfhandle_10320c66_10320c66.c
-10320dae	true64	fail	-	free/free_unlock_fhandle_10320dae_10320dae.c
+10320dae	true64	gold	-	free/free_unlock_fhandle_10320dae_10320dae.c
 10320dd0	true64	gold	-	free/free_chsize_10320dd0_10320dd0.c
 10320e29	true64	fail	-	free/free_chsize_lk_10320e29_10320e29.c
 10320f4e	true64	gold	-	free/fn_10320f4e_10320f4e.c
@@ -16700,7 +16700,7 @@ entry	state	tier	needs	file
 103217a7	true64	gold	-	free/AdjustPointer_103217a7.c
 103217d0	true64	gold	-	free/free_CallSettingFrame_103217d0_103217d0.c
 10321864	true64	gold	-	free/terminate_seh_filter_10321864.c
-10321868	true64	fail	-	machine/terminate_seh_handler_10321868.c
+10321868	true64	error	-	machine/terminate_seh_handler_10321868.c
 103218d2	true64	gold	-	free/free_inconsistency_seh_filter_103218d2_103218d2.c
 103218d6	true64	error	-	machine/_inconsistency_seh_handler_103218d6.c
 103218eb	true64	fail	-	free/free_setenvp_103218eb_103218eb.c
@@ -16799,7 +16799,7 @@ entry	state	tier	needs	file
 10326637	true64	fail	-	free/free_wtomb_environ_10326637_10326637.c
 103266a5	true64	error	-	machine/__crtGetLocaleInfoW_103266a5.c
 1032675e	true64	gold	-	free/free_crtGetLocaleInfoW_seh_filter_1032675e_1032675e.c
-103267b8	true64	silver	-	machine/__crtGetLocaleInfoA_103267b8.c
+103267b8	true64	error	-	machine/__crtGetLocaleInfoA_103267b8.c
 10326877	true64	gold	-	free/free_crtGetLocaleInfoA_seh_filter_10326877_10326877.c
 103268d6	true64	error	-	machine/__crtCompareStringA_103268d6.c
 10326a8d	true64	gold	-	free/free_crtCompareStringA_seh_filter_10326a8d_10326a8d.c

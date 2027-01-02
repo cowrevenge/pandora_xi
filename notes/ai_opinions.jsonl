@@ -30639,3 +30639,10 @@
 {"e": "101c7250", "model": "nano", "says": "fix", "ts": "2027-01-02T23:32:36", "why": "eax"}
 {"e": "101c5930", "model": "glimmer", "says": "fix", "ts": "2027-01-02T23:37:38", "why": "callee-saved register"}
 {"e": "101c5930", "model": "nano", "says": "fix", "ts": "2027-01-02T23:38:04", "why": "callee-saved register"}
+{"e": "103194e7", "model": "nano", "reason": "SHIM does not copy an edx result back to the guest register, so no edit inside the function body can fix the returned edx value.", "says": "nochange", "ts": "2027-01-02T23:52:47", "why": "edx"}
+{"e": "1031cd7a", "model": "nano", "says": "fix", "ts": "2027-01-02T23:54:21", "why": "callee-saved register"}
+{"e": "10322bb0", "model": "nano", "says": "fix", "ts": "2027-01-02T23:54:55", "why": "eax"}
+{"e": "1031cd7a", "model": "nano", "says": "fix", "ts": "2027-01-02T23:55:11", "why": "callee-saved register"}
+{"e": "1031cd7a", "model": "nano", "says": "fix", "ts": "2027-01-02T23:56:01", "why": "callee-saved register"}
+{"e": "1031b21e", "model": "glimmer", "reason": "The shim's macro discards the stack-pointer argument (a3), so the UNIT body has no guest-memory source from which to load the value at sp0-4 that REFERENCE reads with rd16/rd32 to set fcw and edx.", "says": "nochange", "ts": "2027-01-02T23:56:45", "why": "fpu control word"}
+{"e": "10322bb0", "model": "glimmer", "reason": "The bitset is indexed from the separate local `l_28` by byte offset, but the UNIT declares `l_28`, `l_24`, `l_20`, etc. as independent structs with no guarantee of contiguity or order, so the `XI_NARROW((uint32_t)&l_28 + (o>>3))` accesses do not reliably address the intended 32-byte array and cannot be fixed by a body-only edit without changing the declarations.", "says": "nochange", "ts": "2027-01-02T23:56:46", "why": "eax"}
