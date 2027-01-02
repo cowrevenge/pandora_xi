@@ -8719,13 +8719,16 @@
   "was": "fault"
  },
  "101c4bd0": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/XiFileManager/XiFileManager_XiFileManager_forward_k_101c4bd0.c",
-  "hsha": "6e0f5ab1c1827b4ab014da8fd7d95893747775e4",
-  "model": "flash",
-  "sha": "a99d69048bebfd6dc809d1d635368d6f80387829",
-  "ts": "2026-12-26T14:07:42",
-  "was": "eax"
+  "hsha": "aa4772b89d16804f005f4be51f37604f379caa61",
+  "inc": {
+   "XiFileImpl_XiFileImpl_request_user_file_delete_101c22a0.h": "6e764eda9e4042a4645cb65af7d7ba44f48493f7"
+  },
+  "model": "nano",
+  "sha": "d4f1b7a33af35e65bd070297f395b94969f4c3d0",
+  "ts": "2027-01-02T12:04:49",
+  "was": "memory"
  },
  "101c4cb0": {
   "attempt": 1,
@@ -8797,13 +8800,13 @@
   "was": "eax"
  },
  "101c7250": {
-  "attempt": 4,
+  "attempt": 5,
   "file": "src/native/free/YkBitmap_ctor_101c7250.c",
-  "hsha": "dd9aeef57ba755432d1431791cffc233ce873e1d",
+  "hsha": "af0beb6fce715d5b556bdc116404ecec318746c4",
   "inc": {},
-  "model": "flash",
-  "sha": "8fc9676f9520a70d7abf4875ba7dfb8a7a774878",
-  "ts": "2026-12-28T17:52:16",
+  "model": "glimmer",
+  "sha": "c5c6caca5ce076ec3b30e0bc561b2d51bd688547",
+  "ts": "2027-01-02T12:18:25",
   "was": "eax"
  },
  "101c7dd0": {
@@ -11942,7 +11945,7 @@
   "was": "eax"
  },
  "10252f90": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/StTrigger_AllocFromPool_10252f90.c",
   "hsha": "26073dc7427a52f983a0828cb347c8b2bdef731b",
   "inc": {
@@ -11952,8 +11955,8 @@
    "sqMemPoolAlloc_10275da0.h": "eeb82bb3d17e57948a9ad23aa34a3299b77638e4"
   },
   "model": "glimmer",
-  "sha": "92195a8b9f24e4341b946df4c9bb861746bec101",
-  "ts": "2027-01-02T11:22:28",
+  "sha": "32cf8ef67f6783bd615fde4a79423cbb5091f733",
+  "ts": "2027-01-02T11:35:18",
   "was": "call count"
  },
  "10254090": {
@@ -14500,6 +14503,16 @@
   "sha": "d6747265920119ca782a8d3e9bfdb6fb1997fc74",
   "ts": "2027-01-01T04:44:43",
   "was": "eax"
+ },
+ "102f89fb": {
+  "attempt": 3,
+  "file": "src/native/free/D3DX_crc32_102f89fb.c",
+  "hsha": "89b5aa492130d78d9f44ff29a51e19e7df5e700d",
+  "inc": {},
+  "model": "glimmer",
+  "sha": "c73f8d474e3c0032e984312c93adf3f84690b2d2",
+  "ts": "2027-01-02T12:13:04",
+  "was": "fault"
  },
  "10302dc7": {
   "attempt": 1,

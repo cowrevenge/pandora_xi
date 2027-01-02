@@ -22,7 +22,6 @@ uint32_t XiFileManager_XiFileManager_forward_k(struct o_101c49c0_0 *self, uintpt
     uint32_t reg_edi = 0u;
     uintptr_t reg_esi = 0u;
     {
-        *out_edx = edx;
         return ((uint32_t)XiFileImpl_XiFileImpl_request_user_file_delete(0, (uintptr_t)self->f_4, arg1, arg2, arg3, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, out_edx));
     }
 }

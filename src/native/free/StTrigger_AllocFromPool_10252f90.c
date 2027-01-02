@@ -171,12 +171,12 @@ uint32_t StTrigger_AllocFromPool(uint32_t pnx_entry, uintptr_t in_df, uint32_t i
             break;
     }
     l_4.f_0 = in_esi;
-    if (arg_0x4 != 0u)
+    if (a_4.f_0 != 0u)
     {
-        esi = arg_0x4;
+        esi = a_4.f_0;
         goto L_10252fb5;
     }
-    esi = arg_0x4;
+    esi = a_4.f_0;
 E_10252f99:;
     if (arg_0x8 == 0u)
     {

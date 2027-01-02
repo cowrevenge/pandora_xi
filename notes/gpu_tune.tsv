@@ -566,3 +566,4 @@ at	server	model	gpu_watts	judge_line	slots	running	tok_s	answers	secs_each	windo
 2027-01-02T05:11:14	basalt2	glimmer	0:73 1:208	0	16	0.1	0	6	20.1	982	16	not enough work to measure
 2027-01-02T07:57:45	basalt2	glimmer	0:7 1:212	0	16	0.2	0	6	31.0	1209	16	not enough work to measure
 2027-01-02T08:20:10	basalt2	glimmer	0:7 1:208	0	16	0.4	0	10	39.7	1075	16	not enough work to measure
+2027-01-02T11:35:58	basalt2	glimmer	0:6 1:12	0	16	0.2	0	6	21.6	991	16	not enough work to measure
