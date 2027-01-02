@@ -77,7 +77,7 @@ uintptr_t PriceYnCallBack_do_format_number_with_separators(struct o_101d7490_0 *
     }
     t7 = (*out_edx);
     *out_edx = t7;
-    t8 = (XI_AT(-36) menu_holdtime_fn_10210f10((struct o_10210f10_0 *)g_10664520, 0u, 0u, 1u, 0u, (uintptr_t)c_101d7510, (uintptr_t)arg1, (uintptr_t)(&g_106631f0), (*out_eax), &pnx_callee_eax, out_edx));
+    t8 = (XI_AT(-36) menu_holdtime_fn_10210f10((struct o_10210f10_0 *)g_10664520, 0u, 0u, 1u, 0u, (uintptr_t)c_101d7510, (uintptr_t)arg1, (uintptr_t)(&g_106631f0), 0u, &pnx_callee_eax, out_edx));
     t9 = (*out_edx);
     *out_edx = t9;
     return t8;

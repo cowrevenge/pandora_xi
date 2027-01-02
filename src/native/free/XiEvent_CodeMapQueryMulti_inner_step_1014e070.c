@@ -7,7 +7,7 @@ void XiEvent_CodeMapQueryMulti_inner_step(uintptr_t param_1, uintptr_t param_2, 
     *out_eax = param_2;
     uint32_t iVar1;
     uintptr_t puVar2;
-    if ((uint32_t)param_2 < 0x20)
+    if ((int32_t)(uint32_t)param_2 < 0x20)
     {
         puVar2 = (uint32_t)((((uint32_t)param_2 * 0x20) + 0x13c) + (uint32_t)param_1);
         for (iVar1 = 8; iVar1 != 0; iVar1 = iVar1 + (-1))

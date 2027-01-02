@@ -34,6 +34,7 @@ uintptr_t CTkMenuWind_CTkMenuWind_send_trade_reply(uintptr_t in_eax, uint32_t ar
     l_8.f_0 = (uintptr_t)(&arg_at_4);
     t1 = g_1057876c;
     arg_0x4 = (arg_0x4 & (~(0xffu << 16))) | (((uint32_t)((uint8_t)0u)) << 16);
+    arg_at_4.f_0_4 = arg_0x4;
     CTkInputCtrl_fn_10157780((struct o_10157780_0 *)t1, (uint32_t *)(&arg_at_4), 1u);
     return reg_eax;
 }

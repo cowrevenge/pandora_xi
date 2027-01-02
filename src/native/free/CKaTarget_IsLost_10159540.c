@@ -29,17 +29,16 @@ void CKaTarget_IsLost(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx,
     uint32_t t6;
     uintptr_t t7;
     uint32_t t8;
-    if (((struct o_10159540_0 *)param_1)->f_20 != 0u)
+    if (((struct o_10159540_0 *)param_1)->f_20 == 0u)
     {
         eax = ((uint32_t)in_eax & 0xffffff00u) | ((struct o_10159540_0 *)param_1)->f_20;
-        goto L_1015954e;
+        *out_esi = in_esi;
+        {
+            *out_eax = ((uint32_t)eax) & 0xffffff00u;
+            return;
+        }
     }
     eax = ((uint32_t)in_eax & 0xffffff00u) | ((struct o_10159540_0 *)param_1)->f_20;
-    *out_esi = in_esi;
-    {
-        *out_eax = ((uint32_t)eax) & 0xffffff00u;
-        return;
-    }
 L_1015954e:;
     {
         pnx_callee_eax = (uint32_t)eax;

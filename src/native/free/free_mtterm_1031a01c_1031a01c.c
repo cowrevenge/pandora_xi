@@ -20,7 +20,7 @@ uintptr_t free_mtterm_1031a01c(void *self, uintptr_t in_edx, uintptr_t *out_ecx,
         eax = g_103d0900;
         ecx = t1;
         edx = t2;
-        XI_CALL_AT(0, (uintptr_t)g_103290c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        XI_CALL_AT(0, (uintptr_t)g_103290c8, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)eax);
         g_103d0900 = 0xffffffffu;
     }
     return eax;

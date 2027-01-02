@@ -16,7 +16,7 @@ uint32_t free_mbsnbicoll_103265f8(void *self, uintptr_t arg1, uintptr_t arg2, ui
     return 0u;
 L_10326605:;
     *out_eax = in_eax;
-    t1 = XI_CALL_AT(0, (uintptr_t)c_103268d6, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)self, (uintptr_t)in_edx, 7u, (uintptr_t)g_109f9664, (uintptr_t)1u, (uintptr_t)arg1, (uintptr_t)arg3, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)g_109f9440);
+    t1 = XI_CALL_AT(-4, (uintptr_t)c_103268d6, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)self, (uintptr_t)in_edx, 7u, (uintptr_t)g_109f9664, (uintptr_t)1u, (uintptr_t)arg1, (uintptr_t)arg3, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)g_109f9440);
     t2 = (*out_edx);
     if (t1 != 0)
     {

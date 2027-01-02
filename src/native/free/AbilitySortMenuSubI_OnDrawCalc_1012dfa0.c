@@ -55,9 +55,10 @@ L_1012dfdc:;
     self->f_20 = 0u;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = ((XI_AT(-8) CTkMenuPrimitive_CTkMenuPrimitive_DestroyMenu(eax, out_edx)), 0u);
+    t6 = (XI_AT(-8) CTkMenuPrimitive_CTkMenuPrimitive_DestroyMenu((uintptr_t)self, out_edx));
     t7 = (*out_edx);
     *out_edx = t7;
+    *out_eax = t6;
     return t6;
 }
 

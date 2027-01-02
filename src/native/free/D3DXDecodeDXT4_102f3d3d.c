@@ -32,7 +32,7 @@ uintptr_t D3DXDecodeDXT4(struct o_1027ba20_20 *arg1, struct o_10003710_v59 *arg2
         eax = t1;
         edx = t2;
         *out_edx = edx;
-        t3 = DecodePremult((struct o_10003710_v59 *)arg1, eax, 0u, pnx_callee_st, &pnx_callee_top, 0u);
+        t3 = (XI_AT(0) DecodePremult((struct o_10003710_v59 *)arg1, eax, 0u, pnx_callee_st, &pnx_callee_top, 0u));
         t4 = (uint32_t)(*out_edx);
         if (((int32_t)t3) < 0)
         {

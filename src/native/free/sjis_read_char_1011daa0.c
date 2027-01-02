@@ -17,7 +17,7 @@ uintptr_t sjis_read_char(uintptr_t self, struct o_1000de20_2 *arg1, struct o_100
     *out_edx = (uintptr_t)arg1;
     IsChar((uint8_t)t1, &pnx_callee_eax);
     t2 = (uint32_t)pnx_callee_eax;
-    t3 = (uint32_t)(*out_ecx);
+    t3 = (uint32_t)(uint8_t)t1;
     t4 = ((struct o_1000de20_2 *)(*out_edx));
     if (t2 != 0u)
     {

@@ -430,8 +430,8 @@ field,o_1027e1b0_0,f_64,?,1,passed on or copied as one
 field,o_10289850_2,f_1c,?,1,passed on or copied as one
 field,o_10289940_1,f_1c,?,1,passed on or copied as one
 field,o_10289d10_2,f_4,?,1,passed on or copied as one
-field,o_1028dcf0_0,f_b0,?,1,passed on or copied as one
-field,o_1028dcf0_0,f_c0,?,1,passed on or copied as one
+field,o_1028dcf0_0,f_2c,?,1,passed on or copied as one
+field,o_1028dcf0_0,f_30,?,1,passed on or copied as one
 field,o_10291f30_1,f_68,?,1,passed on or copied as one
 field,o_10292c20_2,f_1c,?,1,passed on or copied as one
 field,o_10293020_0,f_50,?,1,passed on or copied as one
@@ -3873,6 +3873,7 @@ parameter,1012def0 format_minutes_seconds,in_sf,uint32_t,1,passed on or copied a
 parameter,1012def0 format_minutes_seconds,in_zf,uint32_t,1,passed on or copied as one
 parameter,1012e0c0 CTkMenuPrimitive_CTkMenuPrimitive_menu_dead,in_zf,uint32_t,1,passed on or copied as one
 parameter,1012e130 AbilitySortMenuSubI_menu_dead,in_zf,uint32_t,1,passed on or copied as one
+parameter,1012e180 CTkMenuPrimitive_CTkMenuPrimitive_DestroyMenu,in_eax,uintptr_t,1,passed on or copied as one
 parameter,1012e1a0 YkWndItemCtrlDelivery_DispFilter,arg1,uintptr_t,1,passed on or copied as one
 parameter,1012e1a0 YkWndItemCtrlDelivery_DispFilter,arg2,uintptr_t,1,passed on or copied as one
 parameter,1012e310 YkWndItemCtrlDelivery_OnKey,in_zf,uint32_t,1,passed on or copied as one

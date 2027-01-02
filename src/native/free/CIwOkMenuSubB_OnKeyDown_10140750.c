@@ -32,7 +32,7 @@ uint32_t CIwOkMenuSubB_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_eax, 
     t1 = (uint32_t)(XI_AT(-4) CIwOkMenuSubB_menu_statpup((struct o_10207670_0 *)g_1066442c, 0u, 0u, in_edx, 0u, 0u, out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
-    return eax;
+    return t1;
 L_10140771:;
     *out_edx = in_edx;
     t3 = (uint32_t)(XI_AT(-4) CTkEquip_OpenEquip(((void *)(*out_ecx)), 0u, ((uint32_t)((int16_t)arg2)) - 1u, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_ecx, out_edx));

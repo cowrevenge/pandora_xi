@@ -59,9 +59,9 @@ uintptr_t CTkMyRoom2SubB_OnKeyDown(uint32_t pnx_entry, struct o_10145c20_1 *self
             break;
     }
 E_10145c20:;
-    if (((uint32_t)arg_0x4) != 6u)
+    if (((uint16_t)(uint32_t)arg_0x4) != 6u)
     {
-        eax = (in_eax & 0xffff0000u) | ((uint32_t)arg_0x4);
+        eax = (in_eax & 0xffff0000u) | ((uint16_t)(uint32_t)arg_0x4);
         goto L_10145c44;
     }
 E_10145c2b:;

@@ -83,6 +83,7 @@ uintptr_t localtime(void *self, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in
             goto L_10314e4a;
         }
         t3 = ((uint32_t)eax) - (uint32_t)g_103d2d50;
+        arg_at_4 = t3;
         arg_0x4 = t3;
         l_c.f_0 = (uintptr_t)(&arg_at_4);
         t4 = (uint32_t)(XI_AT(-16) gmtime((void *)ecx, (uint32_t *)(&arg_at_4), in_edi, edx, (uintptr_t)((uint32_t *)esi), out_ecx, out_edx, 0u));
@@ -108,7 +109,8 @@ uintptr_t localtime(void *self, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in
             {
                 ecx = l_c.f_0;
                 edx = t7;
-                arg_at_4 = (uint32_t)(((uint32_t)arg_0x4) - g_103d2d58);
+                arg_at_4 = (uint32_t)(((uint32_t)arg_at_4) - g_103d2d58);
+                arg_0x4 = arg_at_4;
                 l_c.f_0 = (uintptr_t)(&arg_at_4);
                 t8 = ((struct o_10005a40_v6463 *)(XI_AT(-16) gmtime((void *)ecx, (uint32_t *)(&arg_at_4), in_edi, edx, esi, out_ecx, out_edx, 0u)));
                 t9 = (uint32_t)(*out_edx);
@@ -148,6 +150,7 @@ L_10314e4a:;
     l_c.f_0 = in_edi;
     l_10.f_0 = 0x3cu;
     t14 = ((uint32_t)eax) - (uint32_t)g_103d2d50;
+    arg_at_4 = t14;
     arg_0x4 = t14;
     t15 = xi_divs(t14, 0x3cu);
     t16 = xi_mods(t14, 0x3cu);
@@ -156,11 +159,13 @@ L_10314e4a:;
     {
         edx = t16;
         ((struct o_10314dd1_v95 *)esi)->f_0 = (uint32_t)(((uint32_t)edx) + 0x3cu);
-        arg_0x4 = (uint32_t)(((uint32_t)arg_0x4) - 0x3cu);
+        arg_at_4 = (uint32_t)(((uint32_t)arg_at_4) - 0x3cu);
+        arg_0x4 = arg_at_4;
     }
-    t17 = xi_divs((uint32_t)arg_0x4, 0x3cu);
+    t17 = xi_divs((uint32_t)arg_at_4, 0x3cu);
     t18 = xi_mods((uint32_t)arg_0x4, 0x3cu);
     t19 = t17 + ((struct o_10314dd1_v95 *)esi)->f_4;
+    arg_at_4 = t19;
     arg_0x4 = t19;
     t20 = xi_divs(t19, 0x3cu);
     t21 = xi_mods(t19, 0x3cu);
@@ -169,12 +174,14 @@ L_10314e4a:;
     {
         edx = t21;
         ((struct o_10314dd1_v95 *)esi)->f_4 = (uint32_t)(((uint32_t)edx) + 0x3cu);
-        arg_0x4 = (uint32_t)(((uint32_t)arg_0x4) - 0x3cu);
+        arg_at_4 = (uint32_t)(((uint32_t)arg_at_4) - 0x3cu);
+        arg_0x4 = arg_at_4;
     }
     l_c.f_0 = 0x18u;
-    t22 = xi_divs((uint32_t)arg_0x4, 0x3cu);
-    t23 = xi_mods((uint32_t)arg_0x4, 0x3cu);
+    t22 = xi_divs((uint32_t)arg_at_4, 0x3cu);
+    t23 = xi_mods((uint32_t)arg_at_4, 0x3cu);
     t24 = t22 + ((struct o_10314dd1_v95 *)esi)->f_8;
+    arg_at_4 = t24;
     arg_0x4 = t24;
     t25 = xi_divs(t24, 0x18u);
     t26 = xi_mods(t24, 0x18u);
@@ -183,11 +190,13 @@ L_10314e4a:;
     {
         edx = t26;
         ((struct o_10314dd1_v95 *)esi)->f_8 = (uint32_t)(((uint32_t)edx) + 0x18u);
-        arg_0x4 = (uint32_t)(((uint32_t)arg_0x4) - 0x18u);
+        arg_at_4 = (uint32_t)(((uint32_t)arg_at_4) - 0x18u);
+        arg_0x4 = arg_at_4;
     }
     l_c.f_0 = 0x18u;
-    t27 = xi_divs((uint32_t)arg_0x4, 0x18u);
-    t28 = xi_mods((uint32_t)arg_0x4, 0x18u);
+    t27 = xi_divs((uint32_t)arg_at_4, 0x18u);
+    t28 = xi_mods((uint32_t)arg_at_4, 0x18u);
+    arg_at_4 = t27;
     arg_0x4 = t27;
     if (((int32_t)t27) <= 0)
     {

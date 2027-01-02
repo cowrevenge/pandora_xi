@@ -34,6 +34,7 @@ uint32_t TargetMenu_SetValues3_wrapper(uintptr_t in_eax, uint32_t arg_0x4, uint3
     l_8.f_0 = (uintptr_t)(&arg_at_4);
     t1 = g_1057876c;
     arg_0x4 = (arg_0x4 & (~(0xffu << 24))) | (((uint32_t)((uint8_t)0u)) << 24);
+    arg_at_4.f_0_4 = arg_0x4;
     CTkInputCtrl_fn_10157780((struct o_10157780_0 *)t1, (uint32_t *)(&arg_at_4), 1u);
     return reg_eax;
 }

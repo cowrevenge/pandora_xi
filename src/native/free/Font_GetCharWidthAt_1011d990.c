@@ -40,7 +40,7 @@ uintptr_t Font_GetCharWidthAt(uintptr_t self, uintptr_t in_edx, uintptr_t arg_0x
     t5 = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)esi->f_0)));
     arg_0x4 = t5;
     *out_edx = edx;
-    return (XI_AT(-4) font_usgaiji_shape_find(ecx, ecx, (uintptr_t)esi, &pnx_callee_eax, out_edx, &pnx_callee_esi));
+    return (XI_AT(-4) font_usgaiji_shape_find(t5, ecx, (uintptr_t)esi, &pnx_callee_eax, out_edx, &pnx_callee_esi));
     return 0u;
 L_1011d9b0:;
     t6 = ((esi->f_0 << 8u) | ((uint32_t)edx & 0xffff0000u)) | ((uint16_t)((uint32_t)((int8_t)esi->f_1)));

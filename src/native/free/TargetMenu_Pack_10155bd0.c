@@ -104,7 +104,7 @@ L_10155c36:;
     }
     edx = ((uint32_t)edx & 0xffffff00u) | t2;
     arg1->f_c = (uintptr_t)(&arg1->a_1c[0]);
-    t3 = &arg1->a_1c[(int32_t)ebx];
+    t3 = (struct x_menu_conf1 *)((uintptr_t)arg1 + ebx + 0x1cu);
     ecx = (uintptr_t)arg8;
     esi = (uintptr_t)t3;
     edi = (uint32_t)((uintptr_t)t3 - (uintptr_t)arg8);

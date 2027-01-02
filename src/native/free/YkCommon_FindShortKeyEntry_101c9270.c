@@ -33,7 +33,7 @@ L_101c9299:;
     return 0;
 L_101c929e:;
     *out_edx = edx;
-    return &arg1->a_0[(int32_t)edx];
+    return (struct o_10003640_1 *)((uintptr_t)arg1 + (uintptr_t)edx * 0xcu);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

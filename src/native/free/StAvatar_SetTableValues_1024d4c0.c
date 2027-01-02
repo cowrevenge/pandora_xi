@@ -28,7 +28,7 @@ uint32_t StAvatar_SetTableValues(void *self, struct o_1024d4c0_1 *arg1, uintptr_
     t1 = (g_10389518[(int32_t)((uint32_t)arg2)] * 9u) + 0x7c08u;
     {
         pnx_callee_eax = reg_eax;
-        (XI_AT(-16) StChannelItem_Load(0u, (struct o_10250dd0_1 *)(&arg1->a_198[0]), t1, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+        (XI_AT(-4) XI_AT(-16) StChannelItem_Load(0u, (struct o_10250dd0_1 *)(&arg1->a_198[0]), t1, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
     }
     return 0u;
 L_1024d4f2:;

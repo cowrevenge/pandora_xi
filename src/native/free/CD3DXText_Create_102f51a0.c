@@ -30,7 +30,7 @@ L_102f51b7:;
     {
         goto L_102f51ac;
     }
-    t1 = ((struct o_102f51a0_t3 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0xb0u), out_eax, &pnx_callee_ecx, out_edx)));
+    t1 = ((struct o_102f51a0_t3 *)(XI_AT(0) XI_AT(-16) Allocator_Generic(XI_ROOM(0xb0u), out_eax, &pnx_callee_ecx, out_edx)));
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {

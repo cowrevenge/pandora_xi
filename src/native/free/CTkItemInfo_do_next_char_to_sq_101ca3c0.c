@@ -73,9 +73,9 @@ L_101ca3d3:;
     *out_edx = t4;
     t5 = (XI_AT(-24) font_char_advance_width(t2));
     t6 = (*out_edx);
-    if ((*((uint8_t *)arg_0xc)) != 0u)
+    if ((*((uint8_t *)arg_at_c)) != 0u)
     {
-        ecx = arg_0xc;
+        ecx = (uintptr_t)arg_at_c;
         edx = t6;
         esi = esi + (uint32_t)t5;
         goto L_101ca3d3;

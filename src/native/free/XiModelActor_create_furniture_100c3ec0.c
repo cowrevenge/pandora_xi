@@ -94,7 +94,7 @@ L_100c3ef3:;
     }
     g_10480af0.a_0[(int32_t)((uint32_t)esi)] = (uintptr_t)((struct o_10084400_v0 *)eax);
     ((struct o_10084400_v0 *)eax)->f_ee = (uint8_t)3u;
-    Acter_CopySixDwordsTo7C((struct o_10093430_0 *)g_10480af0.a_0[(int32_t)((uint32_t)esi)], 0u);
+    Acter_CopySixDwordsTo7C((struct o_10093430_0 *)g_10480af0.a_0[(int32_t)((uint32_t)esi)], (uintptr_t)c_103306a0 + 0x2cfe4u);
     t7 = g_10480af0.a_0[(int32_t)((uint32_t)esi)];
     param_1->f_70 = t7;
     ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)esi)])->f_a0 = (uintptr_t)param_1;

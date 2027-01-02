@@ -15,7 +15,7 @@ void NpcChoiceListMenu_begin(struct o_1014df50_0 *param_1, struct o_100a3f10_v11
     uintptr_t pnx_callee_edi = 0u;
     *out_esi = (*out_ecx);
     uint16_t uVar1;
-    uint32_t iVar2;
+    int iVar2;
     *out_eax = ((XI_AT(-12) menu_query_fn_1014def0((struct o_1014def0_0 *)param_1, 0u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx)), (*out_eax));
     uVar1 = CTkMsgWinData_fn_101284f0((uintptr_t)param_2, (uintptr_t)(&param_1->a_0[0].f_38_4), 0x80, 0, 0, 0u, &pnx_callee_ecx);
     param_1->a_0[0].f_36_2 = (uint16_t)uVar1;

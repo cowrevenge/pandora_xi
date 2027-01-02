@@ -351,7 +351,7 @@ uintptr_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, uintptr_t self, uint32_t arg
                     l_c.f_0 = l_c.f_0;
                     pnx_callee_eax = (*out_eax);
                     *out_edx = edx;
-                    t6 = (uint32_t)(XI_AT(-24) Allocator_Generic(XI_ROOM(0x1060u), &pnx_callee_eax, out_ecx, out_edx));
+                    t6 = (uint32_t)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x1060u), &pnx_callee_eax, out_ecx, out_edx));
                 }
                 t7 = (uint32_t)(*out_ecx);
                 t8 = (uint32_t)(*out_edx);
@@ -395,7 +395,7 @@ uintptr_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, uintptr_t self, uint32_t arg
                     l_c.f_0 = l_c.f_0;
                     pnx_callee_eax = (*out_eax);
                     *out_edx = edx;
-                    t12 = (uint32_t)(XI_AT(-24) Allocator_Generic(XI_ROOM(0x1060u), &pnx_callee_eax, out_ecx, out_edx));
+                    t12 = (uint32_t)(XI_AT(-20) Allocator_Generic(XI_ROOM(0x1060u), &pnx_callee_eax, out_ecx, out_edx));
                 }
                 t13 = (uint32_t)(*out_ecx);
                 t14 = (uint32_t)(*out_edx);
@@ -515,7 +515,7 @@ uintptr_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, uintptr_t self, uint32_t arg
                 *out_eax = (uintptr_t)(&l_8);
                 *out_edx = edx;
                 t27 = ((struct o_100f1f00_1 *)self)->f_6;
-                t28 = (XI_AT(-40) FFPMsg_Ctrl_ScanMessage((struct o_100f25f0_0 *)self, self, (uintptr_t)(&l_8), 0xffffffffu, (uintptr_t)c_100f2020, &pnx_callee_eax));
+                t28 = (XI_AT(-20) FFPMsg_Ctrl_ScanMessage((struct o_100f25f0_0 *)self, self, (uintptr_t)(&l_8), 0xffffffffu, (uintptr_t)c_100f2020, &pnx_callee_eax));
                 t29 = (*out_edx);
                 if (t28 != 0)
                 {
@@ -556,7 +556,7 @@ uintptr_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, uintptr_t self, uint32_t arg
                     l_1c.f_0 = 0xffffffffu;
                     l_20.f_0 = (uintptr_t)(&l_8);
                     *out_eax = eax;
-                    t30 = (XI_AT(-36) FFPMsg_Ctrl_ScanReadMessage_BG((struct o_100f2690_0 *)self, self, (struct o_10004020_0 *)(&l_8), 0xffffffffu, 0u, (*out_edx), (*out_esi), &pnx_callee_eax));
+                    t30 = (XI_AT(-20) FFPMsg_Ctrl_ScanReadMessage_BG((struct o_100f2690_0 *)self, self, (struct o_10004020_0 *)(&l_8), 0xffffffffu, 0u, (*out_edx), (*out_esi), &pnx_callee_eax));
                     l_14.f_0 = self;
                     l_18.f_0 = 0u;
                     l_1c.f_0 = 0xffffffffu;
